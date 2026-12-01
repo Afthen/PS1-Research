@@ -108,7 +108,7 @@ where $u$ is a characteristic velocity, $D$ is a characteristic length, and $sig
 
 The chemical energy stored in WCO is released through oxidation during combustion. For an idealized fuel represented by $C_x H_y O_z$, complete oxidation can be written as:
 
-#align(center)[$C_x H_y O_z + (x + y/4 - z/2) O_2 -> x CO_2 + (y/2) H_2 O$]
+#align(center)[$C_x H_y O_z + (x + y/4 - z/2) O_2 -> x C O_2 + (y/2) H_2 O$]
 
 Actual WCO is a mixture of compounds rather than a single pure substance. A theoretical air requirement can be estimated only when a suitable elemental or empirical fuel composition is available. The actual air supplied relative to theoretical air is often expressed by the excess-air ratio, $lambda$. In this experiment, the combustion-air setting will be held constant across temperature treatments. No claim of complete combustion, reduced toxic emissions, or regulatory emissions compliance will be made unless appropriate gas-analysis measurements are performed.
 
