@@ -530,6 +530,7 @@ The final system must include pressure relief and independent pressure indicatio
 #pagebreak()
 #align(center)[#heading(level: 1, numbering: none)[REFERENCES]]
 #v(8pt)
+#set text(size: 9pt)
 
 Abrajano, R. M. C., Gaspar, L. A. G., Fabro, G. S. R., Ramos, J. N., & Rabago, R. M. A. (2023). Waste cooking oil disposal practices of selected restaurants in Subic Bay, Olongapo and Zambales. *International Journal of Multidisciplinary: Applied Business and Education Research, 4*(4), 1173–1181. https://doi.org/10.11594/ijmaber.04.04.15
 
