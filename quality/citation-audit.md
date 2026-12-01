@@ -2,7 +2,7 @@
 
 **Audit date:** 2026-12-02  
 **Manuscript:** `manuscript/revised_proposal.typ`  
-**Scope:** Existence and bibliographic metadata of all 24 listed references, plus consistency of the in-text author citations. This is not yet a claim-by-claim full-text audit of every statement.
+**Scope:** Existence and bibliographic metadata of all 28 listed references, plus consistency of the in-text author citations. This is not yet a claim-by-claim full-text audit of every statement.
 
 ## Findings
 
