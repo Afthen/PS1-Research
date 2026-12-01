@@ -25,3 +25,16 @@ The third-party listing metadata identifies the school as University of St. Thom
 5. If authentic, cite it as a thesis or proposal according to its verified status and revise the Philippine research-gap statement.
 
 Until these checks are complete, do not cite this document in the manuscript or describe it as a completed study.
+
+
+## Iloilo Science and Technology University (ISAT U) 2024 thesis record
+
+**Status: CATALOGUE RECORD VERIFIED — FULL TEXT NOT YET REVIEWED**
+
+- **Title:** *Pressurized Used Cooking Oil Stove*
+- **Authors listed:** Andrei DJ F. Gaitan, Kent S. Pardilla, and Alyssa Marie B. Porras
+- **Year/program:** 2024, BSME undergraduate thesis
+- **Institutional record:** ISAT U Library, Undergraduate Theses catalogue
+- **Catalogue:** https://library.isatu.edu.ph/undergraduate-theses/
+
+The official catalogue establishes that a local BSME thesis with this title exists. It does not expose an abstract or full text in the search result. Do not infer its design or results from the title alone. Request the thesis from the library and compare the fuel-delivery arrangement, tank pressure, burner/vaporizer design, any water-steam subsystem, independent variables, measurements, and conclusions. This is a verified local prior-project record, but its technical content remains unknown.
