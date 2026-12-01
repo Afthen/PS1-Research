@@ -28,7 +28,7 @@
   #text(size: 10pt)[Nagtahan, Sampaloc, Manila 1008] \
   #text(size: 11pt, weight: "bold")[COLLEGE OF ENGINEERING]
   #v(25mm)
-  #text(size: 18pt, weight: "bold")[
+  #text(size: 18pt, weight: "bold", hyphenate: false)[
     DESIGN, FABRICATION, AND EXPERIMENTAL EVALUATION OF AN INTEGRATED WASTE COOKING OIL COMBUSTION–STEAM GENERATION SYSTEM: EFFECT OF FUEL PREHEATING TEMPERATURE
   ]
   #v(12mm)
@@ -520,6 +520,7 @@ The two primary outcomes will be analyzed separately. The researchers will state
 - Use independent experimental runs as replicates and do not treat repeated sensor readings from one run as separate experiments.
 - Validate the steam collection or flow measurement method and confirm the steam thermodynamic state before calculating efficiency.
 
+#pagebreak()
 == Safety Considerations
 
 Pressurized steam-generation equipment presents risks of rupture, scalding, fire, and stored-energy release. The boiler or pressure-containing components must be designed, fabricated, inspected, and tested under the supervision of a qualified engineer and in accordance with the applicable codes and legal requirements determined for the project. The design pressure, operating pressure, capacity, materials, joints, heat input, water-level controls, pressure relief devices, instrumentation, inspection requirements, and safe operating procedures must be established before fabrication and operation. An improvised welded tank or a vessel that has merely passed an informal leak check will not be accepted as a safe boiler.
