@@ -433,7 +433,7 @@ Instrument models, ranges, serial numbers, calibration dates, and stated accurac
 === Phase 3. Instrument Calibration and Preliminary Operation
 
 1. Check the calibration status and operating range of the temperature, pressure, mass, flow, timing, and electrical energy instruments.
-2. Check the fuel-delivery system and establish a procedure for maintaining the same WCO mass-flow target at all three temperature levels.
+2. Select and calibrate a continuous fuel-mass-flow control arrangement. The candidate arrangement is a variable-speed positive-displacement pump with feedback from a load-cell-mounted fuel reservoir; verify the actual mass-flow rate independently by timed gravimetric measurement at each treatment temperature and operating pressure. Do not treat intermittent timed solenoid dosing as constant flow unless its delivery and stability have been validated.
 3. Confirm that combustion-air supply, feedwater inlet temperature, water level, and boiler operating condition can be held at the prescribed settings.
 4. Conduct preliminary operation under qualified supervision to confirm stable operation and establish the measurement window. Use these trials to refine the three temperature levels; do not include preliminary commissioning runs as experimental replicates unless the protocol explicitly defines them as such.
 5. Confirm the steam measurement arrangement and the method for determining steam state or quality before using steam enthalpy in the efficiency calculation.
@@ -442,12 +442,12 @@ Instrument models, ranges, serial numbers, calibration dates, and stated accurac
 
 1. Prepare the system for a trial and verify that safety interlocks, water-level controls, pressure relief devices, and emergency shutdown functions are operational.
 2. Set the WCO preheater to the assigned treatment level. Measure the actual WCO temperature immediately upstream of the atomizer.
-3. Adjust and verify WCO mass delivery, combustion-air supply, and feedwater conditions to the prescribed controlled settings. Record any deviations.
+3. Use the validated fuel-delivery controller to maintain the prescribed WCO mass-flow target; independently verify and record the actual gravimetric mass-flow rate, combustion-air supply, and feedwater conditions. Record deviations from every controlled setting.
 4. Ignite and operate the burner according to the approved standard operating procedure. Do not bypass flame-safeguard or pressure-protection devices.
 5. Allow the system to reach the predetermined steady-state condition. Record the start and end of the steady-state measurement interval.
 6. During the measurement interval, record burner-inlet fuel temperature, WCO mass consumed, air-flow condition, feedwater mass and temperature, boiler pressure and temperature, steam mass or condensate mass, auxiliary electrical energy, exhaust-gas temperature, and stability events.
 7. End the test using the approved shutdown and depressurization procedure. Allow equipment to return to the required starting condition before the next independent trial.
-8. Repeat the procedure for all three temperature levels, with a minimum of three independent trials per level and a preferred target of five. Randomize the order of treatments where practical.
+8. Repeat the procedure for all three temperature levels using the replicate count established by the approved a priori power analysis. Randomize treatment order where practical. Any three-to-five-run-per-level shakedown is preliminary and must not be counted as the definitive experimental sample unless the approved protocol explicitly includes it.
 
 === Phase 5. Data Screening and Analysis
 
@@ -526,7 +526,7 @@ The two primary outcomes will be analyzed separately. The researchers will state
 - Use the same characterized WCO batch, preparation procedure, burner configuration, and measurement definitions across all temperature treatments.
 - Locate the burner-inlet temperature sensor close to the atomizer and record actual temperature throughout the steady-state interval.
 - Calibrate or verify mass, flow, temperature, pressure, timing, and electrical instruments before testing; retain calibration records.
-- Control WCO mass-flow rate gravimetrically and document actual deviations from the target setting.
+- Maintain WCO mass-flow using the validated continuous control arrangement, verify it independently by gravimetric measurement, and document deviations from the target setting.
 - Use a consistent start-up, stabilization, measurement, and shutdown procedure for every trial.
 - Record raw observations, not only calculated averages. Preserve trial-level data and note any excluded trial with a documented reason.
 - Use independent experimental runs as replicates and do not treat repeated sensor readings from one run as separate experiments.
