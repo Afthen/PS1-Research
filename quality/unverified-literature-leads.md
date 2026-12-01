@@ -2,7 +2,7 @@
 
 ## Potential University of Southern Mindanao thesis: micro steam generator
 
-**Status:** <badge>UNVERIFIED — DO NOT CITE YET</badge>
+**Status: UNVERIFIED — DO NOT CITE YET**
 
 - **Title shown in document excerpt:** *Design and Development of Used Oil-Powered Stove with Built In Off-Grid Micro Steam Generator*
 - **Name shown:** Churchill C. Lacumbo

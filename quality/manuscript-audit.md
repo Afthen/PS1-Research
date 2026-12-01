@@ -60,6 +60,7 @@ Severity: **S0** fatal; **S1** major; **S2** significant; **S3** minor; **S4** e
 | M-20 | S2 | **Wirawan et al. (2017) reports preheater setpoints of 350–390 °C while citing a WCO flash point of 309 °C.** The flash-point value is cited from an earlier source rather than measured in that study. | Do not transfer these setpoints to the present apparatus. Determine treatment levels from the actual feedstock's measured properties and a licensed PME's safety review. |
 | M-21 | S1 | **A potentially overlapping Philippine thesis was found only through an unauthenticated third-party mirror.** The document excerpt is titled “Design and Development of Used Oil-Powered Stove with Built In Off-Grid Micro Steam Generator” and attributes itself to a BS Electrical Engineering thesis at the University of Southern Mindanao–Kidapawan City Campus. The mirror metadata inconsistently lists a different school/course. | Do not cite the mirror as an academic source. Obtain the original from the USM library, author, or adviser and verify its status, date, design, fuel, steam circuit, and results. If authentic, include it in the Philippine literature review and narrow the novelty claim accordingly. |
 | M-22 | S2 | **Asmoro et al. (2025) is a close WCO-stove comparator.** It reports 54.4% WBT thermal efficiency and 430.1 W electrical consumption, but reports electricity separately from the fuel-only thermal-efficiency denominator. Its fuel feed uses timed solenoid pulses rather than a demonstrated constant mass-flow controller. | Added to the manuscript and evidence matrix. Explicitly distinguish net system efficiency and continuous mass-flow control from this stove's reported thermal efficiency and pulsed fuel delivery. |
+| M-23 | S2 | **Simpao et al. (2026) is a recent Philippine WCO-stove study.** It evaluates WCO, WEO, and a 50:50 blend using a TOYA burner, with thermal efficiency and emissions outcomes. | Added to the Philippine related-studies section. It does not test pressurized steam generation or burner-inlet preheating temperature; the full conference paper should be inspected before detailed numerical comparison. |
 
 ## D. Priority order
 
@@ -67,7 +68,8 @@ Severity: **S0** fatal; **S1** major; **S2** significant; **S3** minor; **S4** e
 2. Resolve M-05 through M-08 before freezing equipment design and measurement procedures.
 3. Resolve M-10 through M-12 before fabrication.
 4. M-09 has been corrected by relabeling the three-column object as Table 1. M-16 has been corrected provisionally with a bounded literature-based gap statement. M-18 adds four close comparators and narrows the novelty claim; the broader search remains open. M-19 and M-20 document comparator limitations and prevent unverified literature values from becoming design targets. M-12 and M-17 remain statutory gates requiring DOLE and licensed-PME confirmation. Resolve M-13 through M-15 during manuscript revision.
-5. Complete typography only after a licensed font route is established.
+5. Authenticate M-21 through the University of Southern Mindanao before accepting the local novelty claim; resolve M-22 and M-23 comparisons in the final literature synthesis.
+6. Complete typography only after a licensed font route is established.
 
 ## E. Current acceptance status
 
