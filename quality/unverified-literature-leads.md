@@ -52,3 +52,14 @@ The official catalogue establishes that a local BSME thesis with this title exis
 - **Accessible source:** Chapters I–III PDF and abstract; Chapters IV–V are restricted to repository staff.
 
 The thesis tests used lubricating oil, WCO, and mixtures with added water vapor. The accessible abstract says the water vapor is used to improve the flame and reports flame temperature, 1 L water evaporation time, fuel consumption, cooking power, and thermal efficiency. The abstract reports a used-oil efficiency value of 1.01; if interpreted as a fraction, this exceeds 100% and cannot be accepted without checking the full calculation. Obtain Chapters IV–V before using its efficiency results. The study is a close WCO/steam-assisted combustion comparator, but its stated configuration uses steam as a combustion aid rather than as the final useful output.
+
+
+## UNTAG Cirebon 2025 WCO-preheater stove thesis cluster
+
+**Status: TWO OFFICIAL REPOSITORY RECORDS AND ABSTRACTS VERIFIED; FULL THESIS TEXTS NOT YET REVIEWED**
+
+- **Wibowo, Cahya Tri (2025):** *Desain Rancang Bangun Tungku Pembakaran Berbahan Bakar Minyak Jelantah Dengan Sistem Pemanasan Awal*. Official record: https://eprints.untagcirebon.ac.id/id/eprint/280/. The abstract describes a WCO-fired stove with preheating and claims a 315–330 °C flash-point range after about six minutes; this is not a validated or safe setpoint and must not be adopted.
+- **Marwanto (2025):** *Pengujian Tungku Pembakaran Berbahan Bakar Minyak Jelantah Dengan Sistem Pemanas Awal*. Official record: https://eprints.untagcirebon.ac.id/id/eprint/243/. The abstract reports a ~450 °C combustion-chamber temperature after about nine minutes and a 21-minute time to boil 2 L of water, but does not report measured WCO inlet temperature or mass flow.
+- **Purnomo, Andromedo Cahyo (2025):** *Pemilihan Bahan Dan Pembuatan Tungku Pembakaran Berbahan Bakar Minyak Jelantah Dengan Sistem Pemanas Awal*. Listed in the official UNTAG Cirebon 2025 repository index: https://eprints.untagcirebon.ac.id/view/year/2025.html. A dedicated record/abstract was not located in this audit.
+
+These titles may be related components of one stove-development project. Do not count them as independent replications until the full documents and project relationships are checked. Obtain all available theses and compare the burner, preheater, actual oil-temperature sensor location, flow control, safety provisions, water-boiling tests, and whether any steam is delivered as useful output.

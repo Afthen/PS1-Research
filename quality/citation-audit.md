@@ -2,7 +2,7 @@
 
 **Audit date:** 2026-12-02  
 **Manuscript:** `manuscript/revised_proposal.typ`  
-**Scope:** Existence and bibliographic metadata of all 36 listed references, plus consistency of the in-text author citations. This is not yet a claim-by-claim full-text audit of every statement.
+**Scope:** Existence and bibliographic metadata of all 38 listed references, plus consistency of the in-text author citations. This is not yet a claim-by-claim full-text audit of every statement.
 
 ## Findings
 
@@ -37,6 +37,7 @@
 | Joint Committee for Guides in Metrology (2026) | Verified: official BIPM Amendment 1 on nonlinearity in measurement models | https://doi.org/10.59161/PPDI3267 |
 | Lapirattanakun and Charoensuk (2017) | Verified: title, authors, *Applied Thermal Engineering*, volume 110, pages 190–201, DOI | https://www.sciencedirect.com/science/article/pii/S135943111631523X |
 | Lefebvre and McDonell (2017) | Verified: 2nd edition, authors, CRC Press, publication year | https://www.routledge.com/Atomization-and-Sprays/Lefebvre-McDonell/p/book/9781498736251 |
+| Marwanto (2025) | Verified: official UNTAG Cirebon repository record and abstract; thesis title, year, institution, WCO preheater, chamber temperature and water-boiling test | https://eprints.untagcirebon.ac.id/id/eprint/243/ |
 | Namoco et al. (2017) | Verified: full PDF; authors, title, journal, volume/issue, pages 435–442; restaurant WCO pressurized stove and 30 psi fuel-tank test | https://www.arpnjournals.org/jeas/research_papers/rp_2017/jeas_0117_5637.pdf |
 | Nur Ichsan (2023) | Verified: official UPS repository record and accessible Chapters I–III/abstract; author, title, year, Mechanical Engineering thesis; Chapters IV–V restricted | https://repository.upstegal.ac.id/7487/ |
 | Pratama et al. (2025) | Verified: publisher PDF; three authors, title, *Mekanika: Jurnal Teknik Mesin*, Vol. 11 No. 1, pages 59–70, DOI; full text inspected | https://jurnal.untag-sby.ac.id/index.php/MEKANIKA/article/download/11875/7718 |
@@ -49,7 +50,9 @@
 | Susilawati et al. (2020) | Verified: title, authors, *Journal of Physics: Conference Series*, volume 1700, article 012052, DOI | https://iopscience.iop.org/article/10.1088/1742-6596/1700/1/012052 |
 | Turns (2012) | Verified: 3rd edition, publisher and year | https://books.google.com/books/about/An_Introduction_to_Combustion.html?id=idM8twAACAAJ |
 | White (2016) | Verified: 8th edition, publisher and year | https://books.google.com/books/about/Fluid_Mechanics.html?id=7AEzjwEACAAJ |
-| Wibowo et al. (2023) | Verified: full publisher PDF; seven authors on PDF title page, Vol. 14 No. 1, pages 95–106, DOI. Publisher HTML citation widget lists only Hadi Wibowo, so author metadata conflict is recorded. | https://engineering.upstegal.ac.id/index.php/Jureng/article/download/39/32/71 |
+| Wibowo et al. (2023) |
+| Wibowo (2025) | Verified: official UNTAG Cirebon repository record and abstract; thesis title, author, year, institution, WCO preheater and reported abstract results | https://eprints.untagcirebon.ac.id/id/eprint/280/ |
+ Verified: full publisher PDF; seven authors on PDF title page, Vol. 14 No. 1, pages 95–106, DOI. Publisher HTML citation widget lists only Hadi Wibowo, so author metadata conflict is recorded. | https://engineering.upstegal.ac.id/index.php/Jureng/article/download/39/32/71 |
 | Wirawan et al. (2017) | Verified: full article PDF; WCO preheating temperature, pressure, droplet-size results, authors, pages and DOI | https://www.enggjournals.com/ijet/docs/IJET17-09-04-250.pdf |
 | Zhao et al. (2020) | Verified: authors, title, *Waste Management*, volume 104, pages 20–32, DOI | https://pubmed.ncbi.nlm.nih.gov/31958662/ |
 | Zuber et al. (2026) | Verified: authors, title, journal, volume/issue, article 043104, DOI | https://okayama.elsevierpure.com/en/publications/experimental-investigation-of-flame-stability-and-the-effect-of-a/ |
