@@ -53,13 +53,14 @@ Severity: **S0** fatal; **S1** major; **S2** significant; **S3** minor; **S4** e
 | M-13 | S3 | **The literature gap remains provisional.** The manuscript correctly limits its claim, but the Philippine search is explicitly incomplete and some adjacent studies are not restaurant-WCO studies. | Expand the search across Philippine repositories, theses, conference proceedings, and international databases; document search terms, dates, and inclusion criteria. |
 | M-14 | S3 | **The working PDF contains researcher-verification notes.** They are explicitly marked not for submission but occupy the final page. | Keep them in the working copy while unresolved; move them to a separate internal checklist before producing a submission copy. |
 | M-15 | S3 | **Repeated future-tense constructions reduce readability.** | Consolidate repeated procedural wording without removing operational detail or changing the researchers' intended methods. |
+| M-16 | S1 | **The original problem statement used a tautological gap:** it described the absence of data for the proposed apparatus and selected feedstock, which is true of any newly proposed apparatus and does not establish a literature gap. | Revised the statement to identify the specific combination not established in the studies reviewed to date, with explicit provisional language and a requirement for a broader search. Reassess this claim after the expanded literature review. |
 
 ## D. Priority order
 
 1. Resolve M-01 through M-04 before claiming that the experiment is adequately specified.
 2. Resolve M-05 through M-08 before freezing equipment design and measurement procedures.
 3. Resolve M-10 through M-12 before fabrication.
-4. M-09 has been corrected by relabeling the three-column object as Table 1. Resolve M-13 through M-15 during manuscript revision.
+4. M-09 has been corrected by relabeling the three-column object as Table 1. M-16 has been corrected provisionally by replacing the tautological problem statement with a bounded, literature-based gap statement; the claim remains conditional on the expanded literature search. Resolve M-13 through M-15 during manuscript revision.
 5. Complete typography only after a licensed font route is established.
 
 ## E. Current acceptance status
