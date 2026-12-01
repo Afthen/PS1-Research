@@ -82,6 +82,22 @@ Flash point alone is not a complete safety limit. Assess hot surfaces, vapor spa
 - Pre-specify the two primary outcomes, statistical model, assumption checks, multiple-comparison correction, and treatment of failed runs.
 - Report effect sizes and confidence intervals alongside p-values, plus individual trial data.
 
+## 6A. Sample-size sensitivity (illustrative only)
+
+For a balanced one-way ANOVA with three groups, a standard noncentral-F sensitivity calculation at α = 0.05 gives the following approximate independent replicates per group for 80% power:
+
+| Cohen's f | Approximate n per group for 80% power |
+|---:|---:|
+| 0.25 (medium) | 53 |
+| 0.40 | 22 |
+| 0.50 | 14 |
+| 0.60 | 10 |
+| 0.80 (large) | 7 |
+
+At n = 3 per group, approximate power is only 0.08 for f = 0.25, 0.17 for f = 0.50, and 0.37 for f = 0.80. At n = 5, the corresponding values are approximately 0.11, 0.31, and 0.68. These are illustrative calculations, not a sample-size prescription; they use α = 0.05 for one outcome and do not yet account for the planned adjustment across two primary outcomes. The final required sample may therefore be larger.
+
+Use pilot data to estimate within-group variance and define the smallest practically important difference. If resources cannot support the powered sample, explicitly classify the work as exploratory and emphasize estimates, confidence intervals, and limitations rather than treating a nonsignificant result as evidence of no effect.
+
 ## 7. Measurement uncertainty
 
 Prepare an uncertainty budget for WCO mass flow, steam/condensate mass flow, fuel inlet temperature, feedwater temperature, steam pressure and temperature, steam quality/superheat, auxiliary electrical power, HHV/LHV, steam enthalpy rise, and calculated system efficiency.
