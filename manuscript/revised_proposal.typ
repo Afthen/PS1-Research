@@ -447,13 +447,13 @@ Instrument models, ranges, serial numbers, calibration dates, and stated accurac
 3. Use the validated fuel-delivery controller to maintain the prescribed WCO mass-flow target; independently verify and record the actual gravimetric mass-flow rate, combustion-air supply, and feedwater conditions. Record deviations from every controlled setting.
 4. Ignite and operate the burner according to the approved standard operating procedure. Do not bypass flame-safeguard or pressure-protection devices.
 5. Allow the system to reach the predetermined steady-state condition. Record the start and end of the steady-state measurement interval.
-6. During the measurement interval, record burner-inlet fuel temperature, WCO mass consumed, air-flow condition, feedwater mass and temperature, boiler pressure and temperature, steam mass or condensate mass, auxiliary electrical energy, exhaust-gas temperature, and stability events.
-7. End the test using the approved shutdown and depressurization procedure. Allow equipment to return to the required starting condition before the next independent trial.
+6. During the measurement interval, record burner-inlet fuel temperature, WCO mass consumed, air-flow condition, feedwater mass and temperature, boiler pressure and temperature, steam mass or condensate mass, auxiliary electrical energy, exhaust-gas temperature, and stability events. Also record any blowdown, venting, pressure-relief discharge, leakage, or condensate not recovered.
+7. End the test using the approved shutdown and depressurization procedure. Allow the apparatus to return to the defined starting condition, including boiler water inventory and thermal condition, before the next independent trial. Record the reset procedure and any carryover that cannot be eliminated.
 8. Repeat the procedure for all three temperature levels using the replicate count established by the approved a priori power analysis. Randomize treatment order where practical. Any three-to-five-run-per-level shakedown is preliminary and must not be counted as the definitive experimental sample unless the approved protocol explicitly includes it.
 
 === Phase 5. Data Screening and Analysis
 
-1. Check recorded data for missing values, sensor faults, timing inconsistencies, leaks, interruptions, and deviations from controlled conditions.
+1. Check recorded data for missing values, sensor faults, timing inconsistencies, leaks, interruptions, deviations from controlled conditions, and unmeasured blowdown or venting.
 2. Calculate mass-flow rates, steam-generation rate, specific fuel consumption, useful steam-energy rate, and overall system efficiency for each independent trial.
 3. Summarize each response by treatment using the mean and sample standard deviation, with individual trial values displayed where practical.
 4. Compare the three temperature treatments using an appropriate statistical procedure only when the independent-trial data and its assumptions support that procedure.
@@ -466,7 +466,7 @@ The steam-generation rate will be calculated from the measured steam mass over t
 
 #align(center)[$dot(m)_s = m_s / t$]
 
-where $dot(m)_s$ is steam mass-flow rate (kg/s or kg/h), $m_s$ is the mass of steam generated during the interval (kg), and $t$ is the measurement time (s or h). If steam is fully condensed and weighed, the mass of collected condensate will be used as the steam mass only after the collection arrangement has been checked for capture losses and the same method is applied to all trials.
+where $dot(m)_s$ is steam mass-flow rate (kg/s or kg/h), $m_s$ is the mass of steam generated during the interval (kg), and $t$ is the measurement time (s or h). If steam is fully condensed and weighed, the mass of collected condensate will be used as the steam mass only after the collection arrangement has been checked for capture losses and the same method is applied to all trials. Feedwater, condensate, blowdown, venting, leakage, and changes in boiler water inventory will be recorded so that the steam mass result can be checked against a water mass balance.
 
 === WCO Mass-Consumption Rate
 
@@ -521,7 +521,7 @@ For each primary response variable, a one-way analysis of variance (ANOVA) will 
 
 Before using conventional one-way ANOVA, the researchers will inspect residual plots and assess the approximate normality of residuals and homogeneity of variance. Given the small planned sample size, such checks will be interpreted cautiously and not treated as definitive proof of assumptions. If variance homogeneity is not supported, Welch’s ANOVA may be considered. If the data are strongly non-normal or the assumptions cannot reasonably be defended, a suitable non-parametric comparison such as Kruskal–Wallis may be considered, with appropriate pairwise procedures if an overall difference is found. If a parametric overall test is significant and its assumptions are satisfied, a suitable post-hoc multiple-comparison procedure such as Tukey’s HSD will identify which temperature pairs differ.
 
-The two primary outcomes will be analyzed separately. The researchers will state the significance level and account for the fact that two primary hypotheses are being tested, for example through a Holm adjustment. Supporting outcomes will primarily be summarized descriptively; inferential analysis of event counts will be used only if the number of independent trials and event frequencies support it. If only three trials per temperature can be completed, statistical power will be limited and conclusions will be framed as preliminary. A final sample-size justification should be made using pilot variability and adviser/statistical consultation before the definitive experiment.
+The two primary outcomes will be analyzed separately. An independent trial will be a separate startup–steady-state–shutdown cycle after the apparatus has returned to its defined starting condition. Treatment order will be randomized where practical; if test day or WCO batch creates a material block effect, the statistical model will account for it rather than assuming all observations are exchangeable. The researchers will state the significance level and account for the fact that two primary hypotheses are being tested, for example through a Holm adjustment. Supporting outcomes will primarily be summarized descriptively; inferential analysis of event counts will be used only if the number of independent trials and event frequencies support it. If only three trials per temperature can be completed, statistical power will be limited and conclusions will be framed as preliminary. A final sample-size justification should be made using pilot variability and adviser/statistical consultation before the definitive experiment.
 
 == Reliability, Validity, and Quality Control
 
@@ -534,6 +534,8 @@ The two primary outcomes will be analyzed separately. The researchers will state
 - Use independent experimental runs as replicates and do not treat repeated sensor readings from one run as separate experiments.
 - Measurement uncertainty will be evaluated following JCGM 100:2008 and its 2026 amendment on nonlinearity in measurement models (Joint Committee for Guides in Metrology [JCGM], 2008, 2026). The uncertainty budget will include calibration, resolution, repeatability, drift, and uncertainty in fuel properties. Combined uncertainty will be propagated through the steam-energy rate and overall-efficiency equations, including covariance where material. The final model and coverage factor will be stated after instrument models and ranges are selected.
 - Validate the steam collection or flow measurement method and confirm the steam thermodynamic state before calculating efficiency.
+- Close a water/steam mass balance for each trial, accounting for feedwater, recovered condensate/steam, blowdown, venting, leakage, and change in boiler inventory; flag trials with unquantified losses.
+- Define an independent run as a separate startup–steady-state–shutdown cycle after the apparatus returns to specified starting conditions. Randomize treatment order and block by day or WCO batch where material variation is present.
 
 #pagebreak()
 == Safety Considerations

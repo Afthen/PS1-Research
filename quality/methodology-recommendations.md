@@ -134,3 +134,15 @@ These links support the stated method scopes. They do not replace the testing la
 
 
 The uncertainty framework is [JCGM 100:2008](https://doi.org/10.59161/JCGM100-2008E) and its [2026 amendment on nonlinearity in measurement models](https://doi.org/10.59161/PPDI3267), both published by the BIPM/JCGM. The framework does not replace an instrument-specific uncertainty budget.
+
+## 10A. Trial independence and water mass balance
+
+Define an independent trial as a separate startup–steady-state–shutdown cycle after the apparatus returns to a documented starting condition (boiler water inventory, thermal condition, fuel-line state, and control settings). Randomize treatment order. If test day, batch, or startup sequence creates systematic variation, use blocking or an appropriate mixed model rather than assuming all observations are independent.
+
+For each run, close the water/steam mass balance:
+
+```
+m_feedwater = m_condensate/steam + m_blowdown + m_vented/leaked + Δm_boiler_inventory
+```
+
+This is a measurement check, not a claim that every term is useful output. Blowdown, venting, leakage, and inventory changes must be measured or bounded. Condensate mass equals generated steam mass only when capture and condensation are demonstrably complete and other water exits are accounted for.
