@@ -116,15 +116,15 @@ Actual WCO is a mixture of compounds rather than a single pure substance. A theo
 
 The useful thermal energy transferred to the feedwater is represented by the increase in specific enthalpy between the feedwater state and the generated-steam state. For a steady measurement interval, the useful steam energy rate is:
 
-#align(center)[$dot(Q)_s = dot(m)_s (h_s - h_(fw))$]
+#align(center)[$dot(Q)_s = dot(m)_s (h_s - h_("fw"))$]
 
-where $dot(m)_s$ is the steam mass-flow rate, $h_s$ is the specific enthalpy of steam at its measured thermodynamic state, and $h_(fw)$ is the specific enthalpy of feedwater at its measured inlet state. The value of $h_s$ depends on pressure, temperature, and, where the steam is wet, quality. Pressure alone does not prove that the steam is dry saturated. Steam condition must therefore be checked using suitable temperature and pressure measurements and, where needed, a suitable calorimetric method. Water and steam properties will be obtained from an accepted steam-property formulation or table, such as the IAPWS industrial formulation (International Association for the Properties of Water and Steam [IAPWS], 2007).
+where $dot(m)_s$ is the steam mass-flow rate, $h_s$ is the specific enthalpy of steam at its measured thermodynamic state, and $h_("fw")$ is the specific enthalpy of feedwater at its measured inlet state. The value of $h_s$ depends on pressure, temperature, and, where the steam is wet, quality. Pressure alone does not prove that the steam is dry saturated. Steam condition must therefore be checked using suitable temperature and pressure measurements and, where needed, a suitable calorimetric method. Water and steam properties will be obtained from an accepted steam-property formulation or table, such as the IAPWS industrial formulation (International Association for the Properties of Water and Steam [IAPWS], 2007).
 
 The overall system efficiency accounts for the useful energy transferred to steam relative to both the WCO chemical-energy input and external auxiliary energy input:
 
-#align(center)[$eta_(system) = (dot(m)_s (h_s - h_(fw))) / (dot(m)_f LHV_(WCO) + dot(E)_(aux)) times 100%$]
+#align(center)[$eta_("system") = (dot(m)_s (h_s - h_("fw"))) / (dot(m)_f upright("LHV")_("WCO") + dot(E)_("aux")) times 100%$]
 
-where $dot(m)_f$ is WCO mass-consumption rate, $LHV_(WCO)$ is the measured lower heating value of the selected WCO, and $dot(E)_(aux)$ is the external electrical power supplied to the preheater, blower, pump, and other included auxiliaries. All terms must be expressed in consistent energy-rate units. If recovered heat rather than external electricity is used for preheating, the system boundary must be defined so that the same energy is not counted twice.
+where $dot(m)_f$ is WCO mass-consumption rate, $upright("LHV")_("WCO")$ is the measured lower heating value of the selected WCO, and $dot(E)_("aux")$ is the external electrical power supplied to the preheater, blower, pump, and other included auxiliaries. All terms must be expressed in consistent energy-rate units. If recovered heat rather than external electricity is used for preheating, the system boundary must be defined so that the same energy is not counted twice.
 
 == Conceptual Framework
 
@@ -458,15 +458,15 @@ where $dot(m)_s$ is steam mass-flow rate (kg/s or kg/h), $m_s$ is the mass of st
 
 Fuel consumption will be determined gravimetrically:
 
-#align(center)[$dot(m)_f = (m_(f,initial) - m_(f,final)) / t$]
+#align(center)[$dot(m)_f = (m_(f, "initial") - m_(f, "final")) / t$]
 
-where $dot(m)_f$ is WCO mass-consumption rate and $m_(f,initial)$ and $m_(f,final)$ are the measured fuel-supply masses before and after the interval. Any return flow, leakage, or fuel remaining in a non-weighed part of the system must be considered in the measurement procedure. A volumetric flow reading alone will not be treated as the primary fuel-consumption measurement.
+where $dot(m)_f$ is WCO mass-consumption rate and $m_(f, "initial")$ and $m_(f, "final")$ are the measured fuel-supply masses before and after the interval. Any return flow, leakage, or fuel remaining in a non-weighed part of the system must be considered in the measurement procedure. A volumetric flow reading alone will not be treated as the primary fuel-consumption measurement.
 
 === Specific Fuel Consumption
 
 Specific fuel consumption will be calculated as:
 
-#align(center)[$SFC = dot(m)_f / dot(m)_s$]
+#align(center)[$upright("SFC") = dot(m)_f / dot(m)_s$]
 
 The resulting unit will be kg WCO per kg steam when both mass-flow rates are expressed using the same time unit.
 
@@ -474,17 +474,17 @@ The resulting unit will be kg WCO per kg steam when both mass-flow rates are exp
 
 The rate of useful energy transferred to the steam will be calculated from the enthalpy rise of the feedwater:
 
-#align(center)[$dot(Q)_s = dot(m)_s (h_s - h_(fw))$]
+#align(center)[$dot(Q)_s = dot(m)_s (h_s - h_("fw"))$]
 
-where $h_s$ is steam specific enthalpy (kJ/kg) at the measured pressure, temperature, and quality or superheat condition, and $h_(fw)$ is feedwater specific enthalpy (kJ/kg) at the measured inlet state. If wet steam is present, the quality $x$ must be determined by a suitable method and the steam enthalpy evaluated accordingly; the study will not assume $x = 1$ without evidence. Steam properties will be obtained from an accepted steam table or formulation.
+where $h_s$ is steam specific enthalpy (kJ/kg) at the measured pressure, temperature, and quality or superheat condition, and $h_("fw")$ is feedwater specific enthalpy (kJ/kg) at the measured inlet state. If wet steam is present, the quality $x$ must be determined by a suitable method and the steam enthalpy evaluated accordingly; the study will not assume $x = 1$ without evidence. Steam properties will be obtained from an accepted steam table or formulation.
 
 === Overall System Energy Efficiency
 
 Overall system energy efficiency will be calculated using a consistent energy-rate basis:
 
-#align(center)[$eta_(system) = (dot(Q)_s / (dot(m)_f times LHV_(WCO) + dot(E)_(aux))) times 100%$]
+#align(center)[$eta_("system") = (dot(Q)_s / (dot(m)_f times upright("LHV")_("WCO") + dot(E)_("aux"))) times 100%$]
 
-where $dot(m)_f times LHV_(WCO)$ is the WCO chemical-energy input rate and $dot(E)_(aux)$ is the external auxiliary electrical power input rate. The numerator and denominator must use compatible units. For example, if mass-flow rates are in kg/s and LHV is in kJ/kg, the fuel-energy rate is in kW; auxiliary electrical power must also be expressed in kW. If mass-flow rates are in kg/h, the energy rates may be kept in kJ/h and electrical power must be converted using 1 kW = 3,600 kJ/h.
+where $dot(m)_f times upright("LHV")_("WCO")$ is the WCO chemical-energy input rate and $dot(E)_("aux")$ is the external auxiliary electrical power input rate. The numerator and denominator must use compatible units. For example, if mass-flow rates are in kg/s and LHV is in kJ/kg, the fuel-energy rate is in kW; auxiliary electrical power must also be expressed in kW. If mass-flow rates are in kg/h, the energy rates may be kept in kJ/h and electrical power must be converted using 1 kW = 3,600 kJ/h.
 
 The auxiliary-energy term will include the electrical power consumed by the fuel preheater, blower, fuel pump, and any other equipment explicitly included within the chosen system boundary. Where the preheater is supplied by recovered combustion heat rather than external electricity, the researchers will state this arrangement and adjust the energy boundary so that recovered heat is not counted twice.
 
