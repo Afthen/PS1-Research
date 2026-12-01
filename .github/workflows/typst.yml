@@ -3,7 +3,9 @@ name: Typst CI
 on:
   pull_request:
     paths:
-      - '**.typ'
+      - '*.typ'
+      - '**/*.typ'
+      - 'manuscript/**'
       - 'scripts/check-typst.sh'
       - '.github/workflows/typst.yml'
   push:
