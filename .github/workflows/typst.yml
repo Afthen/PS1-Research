@@ -1,0 +1,53 @@
+name: Typst CI
+
+on:
+  pull_request:
+    paths:
+      - '*.typ'
+      - '**/*.typ'
+      - 'manuscript/**'
+      - 'scripts/check-typst.sh'
+      - '.github/workflows/typst.yml'
+  push:
+    branches:
+      - '**'
+    paths:
+      - '**.typ'
+      - 'scripts/check-typst.sh'
+      - '.github/workflows/typst.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: typst-ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  compile:
+    name: Compile Typst documents
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Install pinned Typst compiler
+        uses: typst-community/setup-typst@v5
+        with:
+          typst-version: 0.15.1
+
+      - name: Report compiler version
+        run: typst --version
+
+      - name: Compile every Typst source
+        run: bash scripts/check-typst.sh
+
+      - name: Upload compiled PDFs
+        uses: actions/upload-artifact@v4
+        with:
+          name: typst-pdfs
+          path: ${{ runner.temp }}/ps1-research-typst/
+          if-no-files-found: error
+          retention-days: 14
