@@ -11,7 +11,7 @@
   footer: context align(center)[#text(size: 9pt)[#counter(page).display("1")]],
 )
 #set text(font: "Libertinus Serif", size: 11pt, lang: "en", spacing: 200%)
-#set par(justify: true, leading: 0em, spacing: 0.65em, first-line-indent: 1.15em)
+#set par(justify: true, leading: 0.2em, spacing: 0.65em, first-line-indent: 1.15em)
 #set heading(numbering: none)
 #set table(
   stroke: 0.5pt + luma(175),
@@ -23,9 +23,9 @@
 
 #align(center)[
   #v(18mm)
-  #text(size: 12pt, weight: "bold")[REPUBLIC OF THE PHILIPPINES]
-  #text(size: 12pt, weight: "bold")[EULOGIO “AMANG” RODRIGUEZ INSTITUTE OF SCIENCE AND TECHNOLOGY]
-  #text(size: 10pt)[Nagtahan, Sampaloc, Manila 1008]
+  #text(size: 12pt, weight: "bold")[REPUBLIC OF THE PHILIPPINES] \
+  #text(size: 12pt, weight: "bold")[EULOGIO “AMANG” RODRIGUEZ INSTITUTE OF SCIENCE AND TECHNOLOGY] \
+  #text(size: 10pt)[Nagtahan, Sampaloc, Manila 1008] \
   #text(size: 11pt, weight: "bold")[COLLEGE OF ENGINEERING]
   #v(25mm)
   #text(size: 18pt, weight: "bold")[
