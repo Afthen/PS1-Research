@@ -5,13 +5,13 @@
 
 #set page(
   paper: "a4",
-  margin: (top: 25mm, bottom: 25mm, left: 30mm, right: 25mm),
+  margin: 20mm,
   numbering: "1",
   header: context align(right)[#text(size: 8pt, fill: luma(100))[PROJECT STUDY 1 | REVISED PROPOSAL]],
   footer: context align(center)[#text(size: 9pt)[#counter(page).display("1")]],
 )
-#set text(font: "Libertinus Serif", size: 11pt, lang: "en")
-#set par(justify: true, leading: 0.72em, spacing: 0.65em, first-line-indent: 1.15em)
+#set text(font: "Libertinus Serif", size: 11pt, lang: "en", spacing: 200%)
+#set par(justify: true, leading: 0em, spacing: 0.65em, first-line-indent: 1.15em)
 #set heading(numbering: none)
 #set table(
   stroke: 0.5pt + luma(175),
