@@ -38,3 +38,17 @@ Until these checks are complete, do not cite this document in the manuscript or 
 - **Catalogue:** https://library.isatu.edu.ph/undergraduate-theses/
 
 The official catalogue establishes that a local BSME thesis with this title exists. It does not expose an abstract or full text in the search result. Do not infer its design or results from the title alone. Request the thesis from the library and compare the fuel-delivery arrangement, tank pressure, burner/vaporizer design, any water-steam subsystem, independent variables, measurements, and conclusions. This is a verified local prior-project record, but its technical content remains unknown.
+
+
+## Universitas Pancasakti Tegal 2023 thesis: WCO and water-vapor-assisted jet stove
+
+**Status: INSTITUTIONAL RECORD VERIFIED — CHAPTERS IV–V RESTRICTED**
+
+- **Author:** Deny Aditya Nur Ichsan (repository display: Nur Ichsan, Deny Aditya)
+- **Title:** *Analisis Alat Pembakar Sampah Berbahan Bakar Oli Bekas Minyak Jelantah dan Uap Air*
+- **Program:** Mechanical Engineering, Universitas Pancasakti Tegal
+- **Year:** 2023
+- **Official repository record:** https://repository.upstegal.ac.id/7487/
+- **Accessible source:** Chapters I–III PDF and abstract; Chapters IV–V are restricted to repository staff.
+
+The thesis tests used lubricating oil, WCO, and mixtures with added water vapor. The accessible abstract says the water vapor is used to improve the flame and reports flame temperature, 1 L water evaporation time, fuel consumption, cooking power, and thermal efficiency. The abstract reports a used-oil efficiency value of 1.01; if interpreted as a fraction, this exceeds 100% and cannot be accepted without checking the full calculation. Obtain Chapters IV–V before using its efficiency results. The study is a close WCO/steam-assisted combustion comparator, but its stated configuration uses steam as a combustion aid rather than as the final useful output.
