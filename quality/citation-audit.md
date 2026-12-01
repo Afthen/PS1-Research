@@ -18,9 +18,9 @@
 | Reference | Verification result | Primary metadata source |
 |---|---|---|
 | Abrajano et al. (2023) | Verified: authors, title, journal, volume, issue, pages, DOI | https://www.ijmaberjournal.org/index.php/ijmaber/article/view/953 |
-| Asmoro et al. (2025) | Verified: publisher full text; WCO stove, WBT efficiency, 430.1 W electrical consumption, timed fuel valve, authors, pages and DOI | https://rem.umsida.ac.id/index.php/rem/article/view/1779 |
 | Anufriev et al. (2021) | Verified: authors, title, *Fuel*, volume 290, article 120100, DOI | https://www.sciencedirect.com/science/article/pii/S0016236120330970 |
 | Anufriev et al. (2022) | Verified: five authors, title, *Energy*, volume 250, article 123849, DOI | https://www.sciencedirect.com/science/article/pii/S0360544222007526 |
+| Asmoro et al. (2025) | Verified: publisher full text; WCO stove, WBT efficiency, 430.1 W electrical consumption, timed fuel valve, authors, pages and DOI | https://rem.umsida.ac.id/index.php/rem/article/view/1779 |
 | Çengel, Boles, and Kanoğlu (2019) | Verified: 9th edition and publisher/year | https://opac.iitdh.ac.in/cgi-bin/koha/opac-detail.pl?biblionumber=3055 |
 | Department of Labor and Employment (2001) | Verified: Rule 1160 definition of steam boiler, permit requirement, locally fabricated boiler application documents, and adopted standards | https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/10/39869 |
 | Department of Labor and Employment (2005) | Verified: Department Order No. 74-05 amending Rule 1162.02 inspection and test provisions | https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/11/52457 |
@@ -28,9 +28,9 @@
 | Gad et al. (2021) | Verified; author list corrected to M. S. Gad, Ahmed Mahfouz, and Ahmed Emara | https://www.sciencedirect.com/science/article/pii/S0016236120322432 |
 | Ho et al. (2024) | Verified: authors, title, journal, volume/issue, publication date | https://ojs.unud.ac.id/index.php/mekanika/article/view/118504 |
 | IAPWS (2007) | Verified: official revised industrial formulation release | https://iapws.org/public/documents/UWTF-/IF97-Rev.pdf |
+| Irawan et al. (2026) | Verified: publisher full text; authors, title, issue, pages, DOI, WCO use, steam-pressurized burner, air-velocity factor, and incinerator output | https://e-jurnal.pnl.ac.id/polimesin/article/download/8631/5953 |
 | Joint Committee for Guides in Metrology (2008) | Verified: official BIPM JCGM 100:2008 Guide to the Expression of Uncertainty in Measurement | https://doi.org/10.59161/JCGM100-2008E |
 | Joint Committee for Guides in Metrology (2026) | Verified: official BIPM Amendment 1 on nonlinearity in measurement models | https://doi.org/10.59161/PPDI3267 |
-| Irawan et al. (2026) | Verified: publisher full text; authors, title, issue, pages, DOI, WCO use, steam-pressurized burner, air-velocity factor, and incinerator output | https://e-jurnal.pnl.ac.id/polimesin/article/download/8631/5953 |
 | Lapirattanakun and Charoensuk (2017) | Verified: title, authors, *Applied Thermal Engineering*, volume 110, pages 190–201, DOI | https://www.sciencedirect.com/science/article/pii/S135943111631523X |
 | Lefebvre and McDonell (2017) | Verified: 2nd edition, authors, CRC Press, publication year | https://www.routledge.com/Atomization-and-Sprays/Lefebvre-McDonell/p/book/9781498736251 |
 | Pugazhvadivu and Jeyachandran (2005) | Verified: title, authors, *Renewable Energy*, volume 30, issue 14, pages 2189–2202; DOI confirmed correct | https://www.sciencedirect.com/science/article/pii/S0960148105000388 |
