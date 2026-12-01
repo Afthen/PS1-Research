@@ -6,7 +6,7 @@
 
 ## Findings
 
-- All 20 listed works were located through publisher, official institutional, journal, legal, or catalogue records.
+- All 24 listed works were located through publisher, official institutional, journal, legal, or catalogue records.
 - One material bibliographic error was found: the manuscript attributed the second author of Gad et al. (2021) as Abd-Elgawad. The publisher identifies the authors as M. S. Gad, Ahmed Mahfouz, and Ahmed Emara.
 - The manuscript's in-text citation for that work also named the wrong author. Both have been corrected.
 - In-text citations for works with three or more authors have been normalized to APA 7's `et al.` form.
@@ -32,11 +32,18 @@
 | Pugazhvadivu and Jeyachandran (2005) | Verified: title, authors, *Renewable Energy*, volume 30, issue 14, pages 2189–2202; DOI confirmed correct | https://www.sciencedirect.com/science/article/pii/S0960148105000388 |
 | Republic Act No. 8495 (1998) | Verified: Philippine Mechanical Engineering Act; Sections 33(a) and 35 address professional responsibility and signed/sealed mechanical plans | https://www.prc.gov.ph/sites/default/files/RA%208495%20Phil%20Mechanical%20Eng%20Act%20of%201998.PDF |
 | Sabeniano et al. (2018) | Verified: title, authors, journal, volume and issue | https://ejournals.ph/article.php?id=14817 |
+| Sudarno et al. (2024) | Verified: publisher full text; used-motor-oil stove, preheating configurations, WBT steam production and efficiency, pages and DOI | https://www.engineeringscience.rs/storage/old/pdf/48185.pdf |
+| Sudarno et al. (2025) | Verified: publisher full text; WCO fuel condition, WBT steam production and efficiency, authors, pages and DOI | https://ojs.ummetro.ac.id/index.php/turbo/article/download/4106/pdf/10467 |
 | Susilawati et al. (2020) | Verified: title, authors, *Journal of Physics: Conference Series*, volume 1700, article 012052, DOI | https://iopscience.iop.org/article/10.1088/1742-6596/1700/1/012052 |
 | Turns (2012) | Verified: 3rd edition, publisher and year | https://books.google.com/books/about/An_Introduction_to_Combustion.html?id=idM8twAACAAJ |
 | White (2016) | Verified: 8th edition, publisher and year | https://books.google.com/books/about/Fluid_Mechanics.html?id=7AEzjwEACAAJ |
+| Wirawan et al. (2017) | Verified: full article PDF; WCO preheating temperature, pressure, droplet-size results, authors, pages and DOI | https://www.enggjournals.com/ijet/docs/IJET17-09-04-250.pdf |
 | Zhao et al. (2020) | Verified: authors, title, *Waste Management*, volume 104, pages 20–32, DOI | https://pubmed.ncbi.nlm.nih.gov/31958662/ |
 | Zuber et al. (2026) | Verified: authors, title, journal, volume/issue, article 043104, DOI | https://okayama.elsevierpure.com/en/publications/experimental-investigation-of-flame-stability-and-the-effect-of-a/ |
+
+## Directly comparable-study verification
+
+The four newly added papers were checked against available full texts or publisher PDFs. The literature review distinguishes (1) WCO preheating and atomization (Wirawan et al., 2017); (2) used-motor-oil stove preheating with WBT steam production (Sudarno et al., 2024); (3) preheated WCO stove operation with WBT steam production and reported efficiency (Sudarno et al., 2025); and (4) WCO in a steam-pressurized incinerator burner (Irawan et al., 2026). The 2025 study is especially close because it reports 1.697 g/s steam production and 54.51% thermal efficiency for WCO, but its factor is fuel type, its steam measurement uses a water-boiling-test vessel, and its reported efficiency equation does not include external blower power. The 2026 Irawan study uses steam to assist combustion and evaluates incinerator performance, not useful steam output. The 2017 Wirawan study's tested preheater range (350–390 °C) must not be copied as a safe range; the paper cites a flash point below those test setpoints. The Fernanda et al. abstract reports steam flow, heating power, and fuel consumption figures that require reconciliation before quantitative comparison.
 
 ## Legal applicability note
 
