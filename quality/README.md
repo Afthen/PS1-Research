@@ -1,0 +1,8 @@
+# Quality assurance
+
+This directory contains review records, not substitutes for the manuscript or source evidence.
+
+- `citation-audit.md`: bibliographic existence and metadata verification.
+- `manuscript-audit.md`: initial prose, formatting, methodological, and adversarial review findings.
+
+Findings should be updated in place when corrected. Every material finding should identify the affected manuscript location, severity, evidence, corrective action, and verification status.

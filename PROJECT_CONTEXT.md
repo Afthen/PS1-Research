@@ -25,7 +25,7 @@ When a new conversation or work session adds information:
 6. Update the reconciliation date and the short **Latest reconciliation** section below. That section describes only the current reconciliation; it is not a running activity log.
 7. Use Git commits and repository diffs as the durable record of what changed between versions of this file.
 
-Older source records named `model turn 1` through `model turn 8` remain in the repository as imported discussion material. They are historical inputs, not independent current instructions. Their useful decisions and reasoning have been consolidated here. Do not delete those source files unless the user explicitly asks for their removal.
+Older source records named `research/history/model-turn-01.md` through `model-turn-08.md` remain in the repository as imported discussion material. They are historical inputs, not independent current instructions. Their useful decisions and reasoning have been consolidated here. Do not delete those source files unless the user explicitly asks for their removal.
 
 If a future discussion contradicts this document, distinguish a clear new user decision from an assistant suggestion. A clear new user decision supersedes the older state. Otherwise, investigate and record the discrepancy instead of silently choosing one.
 
@@ -256,7 +256,7 @@ After any manuscript or formatting change:
 4. Render and visually inspect the actual PDF pages, including cover, section transitions, tables, equations, references, and page breaks.
 5. Do not claim visual verification unless the generated pages were actually inspected.
 
-The last recorded successful CI run in the prior working context was [run 46708433956](https://github.com/Afthen/PS1-Research/actions/runs/46708433956) for commit `1ca51786d9c02fc78474f58348b8ec45160c5047`. Recheck CI before relying on this status.
+The latest inspected successful Typst CI run is [run 46710831032](https://github.com/Afthen/PS1-Research/actions/runs/46710831032) for commit `550e1df4f907c591fa66c2e6b3fd4d33660096f3`. It compiled the 24-page proposal PDF with Typst 0.15.1. Compilation success does not establish formatting compliance or technical correctness.
 
 ---
 
@@ -264,17 +264,23 @@ The last recorded successful CI run in the prior working context was [run 467084
 
 | Path | Role / authority |
 |---|---|
+| `README.md` | Repository entry point, status, and navigation |
+| `PROJECT_CONTEXT.md` | Canonical reconciled project context |
 | `manuscript/revised_proposal.typ` | Current revised Chapters I–III proposal; primary manuscript source |
-| `wco_boiler_project_study.md` | Text conversion of the original 18-page draft; useful source material, but contains contradictions and formatting/citation issues |
-| `edit.pdf` | Original supplied PDF retained in the repository |
-| `model turn 1` … `model turn 8` | Legacy discussion-source files; consolidated here, not canonical state |
+| `research/source-material/original-draft.pdf` | Original supplied PDF retained as primary historical source |
+| `research/source-material/original-draft-transcription.md` | Text conversion of the original draft; contains source-conversion limitations |
+| `research/history/model-turn-01.md` … `model-turn-08.md` | Historical discussion inputs, preserved for provenance; not current instructions |
+| `quality/citation-audit.md` | Source-existence and bibliographic metadata audit |
+| `quality/manuscript-audit.md` | Initial manuscript, formatting, and adversarial findings |
 | `.github/workflows/typst.yml` | Typst CI workflow |
-| `scripts/check-typst.sh` | Compiles every Typst source |
+| `scripts/check-typst.sh` | Compiles every tracked Typst source |
 
-The original draft's initial title and objectives referred to a WCO-fired boiler for steam and mechanical power. Its methodology included multiple WCO types/viscosity, preheating temperature, and fuel-air ratio as independent variables, and it made environmental/safety/comparison claims not supported by the described methods. The revised manuscript intentionally resolves these contradictions by narrowing the experimental design and removing downstream power-generation claims.
+Generated PDFs are CI artifacts rather than committed source files. The original draft and historical discussion files are retained in their dedicated locations; no research history has been discarded.
+
+The revised manuscript remains a working proposal. Its unresolved researcher-verification items are not evidence of completed fabrication, testing, code review, or safety approval.
 
 ---
-
+ 
 ## 9. Unresolved decisions and next actions
 
 These remain open until confirmed by the researchers, adviser, qualified engineer, or available facilities:
@@ -302,6 +308,6 @@ These remain open until confirmed by the researchers, adviser, qualified enginee
 
 As of 2026-12-02, the current project baseline remains the revised integrated WCO combustion–steam proposal in the open draft PR #1. The paper/machine split (Approach A / Approach B), one controlled WCO feedstock, one independent variable (burner-inlet preheating temperature), steam as the final useful output, and explicit safety/claim limits are the governing decisions.
 
-The uploaded font archive was inspected but rejected for repository/CI use because it contains only the Bold face and carries a restricted embedding flag. The manuscript formatting requirement is therefore still pending a licensed font solution.
+The uploaded font archive was inspected but rejected for repository/CI use because it contains only the Bold face and carries a restricted embedding flag. The manuscript formatting requirement is therefore still pending a licensed font solution. The generated PDF was visually inspected: it is A4 and has no obvious clipping in the sampled pages, but the current source still uses Libertinus Serif 11 pt, 200% word spacing, 9 pt references, and smaller headers/footers. It does not meet the stated Arial Narrow 12 pt throughout requirement. The cover page spacing and author-name layout also need refinement.
 
-This document now consolidates the eight existing `model turn` source files, the original draft conversion, the current manuscript and PR state, and the latest formatting/font decisions. Future sessions should reconcile new discussion into these sections instead of appending raw conversation text.
+This document now consolidates the eight archived `model-turn-*.md` source files, the original draft transcription and PDF, the current manuscript and PR state, and the latest formatting/font decisions. A first citation audit verified the listed publications and identified a wrong author attribution for Gad et al. (2021); the manuscript has been corrected to Ahmed Mahfouz. The Pugazhvadivu and Jeyachandran (2005) DOI already in the manuscript was rechecked and is correct. APA 7 in-text citations for works with three or more authors have also been normalized to et al. Future sessions should reconcile new discussion into these sections instead of appending raw conversation text.
