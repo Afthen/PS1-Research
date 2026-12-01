@@ -36,7 +36,8 @@ The current research direction uses one traceable, characterized WCO feedstock a
     ├── manuscript-audit.md
     ├── claim-evidence-matrix.md
     ├── unverified-literature-leads.md
-    └── methodology-recommendations.md
+    ├── methodology-recommendations.md
+    └── authorship-audit.md
 ```
 
 ## Build
