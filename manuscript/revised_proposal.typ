@@ -153,7 +153,7 @@ Prior research has already examined several parts of this problem. Wirawan et al
 
 Specifically, the study will seek to answer the following questions:
 
-1. What are the measured physical and thermal properties of the selected single-source WCO after the standardized preparation procedure, particularly its density, kinematic viscosity at selected temperatures, moisture content, insoluble-solids content, lower heating value, and flash point?
+1. What are the measured physical and thermal properties of the selected single-source WCO after the standardized preparation procedure, particularly its density, kinematic viscosity at selected temperatures, moisture content, insoluble-solids content, acid value, gross heating value (HHV), lower heating value (LHV), and flash point?
 2. How do the three empirically selected WCO burner-inlet preheating temperatures affect the steam-generation rate of the integrated system?
 3. How do the three burner-inlet preheating temperatures affect the overall system energy efficiency when WCO chemical-energy input and external auxiliary electrical power are both accounted for?
 4. How do the tested temperatures affect supporting performance indicators, including WCO mass-consumption rate, specific fuel consumption, uninterrupted operating duration, flameout frequency, fuel-feed interruptions, nozzle-clogging events, and exhaust-gas temperature?
@@ -190,7 +190,7 @@ The study will focus on the design, fabrication, and experimental evaluation of 
 
 The sole independent variable will be the WCO temperature measured immediately upstream of the burner atomizer. Three temperature levels, $T_1$, $T_2$, and $T_3$, will be selected after characterization and preliminary tests; fixed numerical values are intentionally not assigned in this proposal. The upper level will be limited by the measured fuel properties and by the safe operating envelope established for the fuel system and equipment. Fuel mass-flow rate, combustion-air setting, burner and atomizer configuration, feedwater inlet temperature, boiler operating condition, water level, and measurement interval will be controlled or monitored as specified in Chapter III.
 
-The primary outcomes are steam-generation rate and overall system energy efficiency. Supporting outcomes are WCO mass-consumption rate, specific fuel consumption, objective combustion-stability indicators, and exhaust-gas temperature. WCO density, viscosity, moisture, insoluble solids, lower heating value, and flash point will be characterized to describe the selected fuel and support interpretation of the results.
+The primary outcomes are steam-generation rate and overall system energy efficiency. Supporting outcomes are WCO mass-consumption rate, specific fuel consumption, objective combustion-stability indicators, and exhaust-gas temperature. WCO density, viscosity, moisture, insoluble solids, acid value, HHV/LHV, and flash point will be characterized to describe the selected fuel and support interpretation of the results.
 
 The study will not compare different types of WCO, optimize fuel-air ratio, investigate additives or emulsions, or establish performance for all possible WCO feedstocks. It will not assess commercial-boiler superiority, community-scale deployment, long-term industrial durability, or steam-driven mechanical power generation. It will not claim reductions in toxic emissions or compliance with emissions regulations unless a suitable gas analyzer and a separate measurement protocol are included. The machine may incorporate adjustable preheating, replaceable filtration, controllable fuel delivery, and adjustable air supply as design features, but adaptability to other WCO types will not be claimed as experimentally demonstrated unless those fuels are separately tested.
 
@@ -230,7 +230,7 @@ This chapter reviews literature relevant to the selected fuel, its conditioning 
 
 Waste cooking oil is not a single, uniform fuel. Its composition and physical properties depend on the original edible oil, food products cooked in it, frying temperature and duration, number of reuse cycles, exposure to air and water, storage conditions, and contamination by food particles. Repeated heating may cause oxidation, hydrolysis, and polymerization reactions that alter acidity, viscosity, and other fuel properties. As a result, one WCO sample may not behave identically to another sample, even when both are described as used cooking oil.
 
-For a liquid-fuel burner, the most directly relevant properties are density, viscosity as a function of temperature, moisture content, insoluble solids, heating value, and flash point. Density is required when converting between volumetric and mass quantities. Viscosity influences pumping, pressure losses, and liquid-sheet or jet breakup. Moisture may interfere with stable fuel delivery and combustion. Insoluble solids can accumulate in filters and narrow passages. Heating value establishes the chemical energy input, while flash point is an important fuel-handling and preheating safety property. These characteristics must be measured for the actual feedstock rather than assigned from a literature value for a different oil.
+For a liquid-fuel burner, the most directly relevant properties are density, viscosity as a function of temperature, moisture content, insoluble solids, acid value, heating value, and flash point. Density is required when converting between volumetric and mass quantities. Viscosity influences pumping, pressure losses, and liquid-sheet or jet breakup. Moisture may interfere with stable fuel delivery and combustion. Insoluble solids can accumulate in filters and narrow passages. Heating value establishes the chemical energy input, while flash point is an important fuel-handling and preheating safety property. These characteristics must be measured for the actual feedstock rather than assigned from a literature value for a different oil.
 
 Pugazhvadivu and Jeyachandran (2005) characterized restaurant-derived waste frying oil and measured properties including viscosity at several temperatures, density, flash point, and calorific value. Their work illustrates the value of characterizing the actual oil used in an experiment. It also illustrates why a preheating condition from another application cannot simply be copied: their objective was to prepare waste frying oil for a diesel engine, not to operate the burner and steam-generation system proposed here.
 
@@ -347,12 +347,14 @@ Oil from households, unrelated restaurants, engine-oil sources, mineral-oil sour
 #table(
   columns: (1.1fr, 1.35fr, 1.55fr),
   [*Property*], [*Purpose in the experiment*], [*Proposed measurement approach*],
-  [Density], [Supports conversion between volume and mass and interpretation of fuel delivery.], [Measure at a stated temperature using a calibrated density meter or suitable hydrometer method.],
-  [Kinematic viscosity at several temperatures], [Establishes the viscosity–temperature relationship used to select $T_1$, $T_2$, and $T_3$.], [Use a calibrated viscometer and report temperature and method for every measurement.],
-  [Moisture content], [Checks the effectiveness of dehydration and identifies water contamination.], [Use an appropriate validated moisture method available through the laboratory.],
-  [Insoluble-solids content], [Indicates residual particulate loading relevant to filter and nozzle blockage.], [Use a documented gravimetric filtration or equivalent laboratory method.],
-  [Lower heating value (LHV)], [Provides the fuel chemical-energy input used in the overall efficiency calculation.], [Determine by an appropriate calorimetric method and document the calculation from measured heating value if conversion is required.],
-  [Flash point], [Supports safe fuel storage, handling, and the permissible preheating range.], [Use a suitable closed-cup flash-point method through a qualified laboratory.],
+  [Density], [Supports conversion between volume and mass and interpretation of fuel delivery.], [Use a calibrated density meter or suitable hydrometer at a stated temperature; confirm the selected fats/oils method with the laboratory.],
+  [Kinematic viscosity at several temperatures], [Establishes the viscosity–temperature relationship used to select $T_1$, $T_2$, and $T_3$.], [Use a calibrated capillary or rotational viscometer across the treatment range; confirm method suitability for raw WCO and report temperature and shear conditions.],
+  [Moisture content], [Checks dehydration effectiveness and identifies water contamination.], [Use Karl Fischer or another validated fats/oils moisture method; confirm sample compatibility with the laboratory.],
+  [Insoluble-solids content], [Indicates residual particulate loading relevant to filter and nozzle blockage.], [Use a documented gravimetric method appropriate to fats/oils, with sample conditioning and filtration recorded.],
+  [Acid value], [Describes feedstock degradation and helps characterize batch condition.], [Use a validated titrimetric method for fats/oils and report the result on a stated basis.],
+  [Gross heating value (HHV)], [Provides the measured gross chemical-energy content of the selected WCO.], [Use oxygen-bomb calorimetry with a method validated by the laboratory for raw WCO; state the reporting basis.],
+  [Lower heating value (LHV)], [Provides the fuel chemical-energy input used in the overall efficiency calculation.], [Calculate from HHV using measured hydrogen content and moisture, or use another justified validated method; document the equation, basis, and uncertainty. Do not label HHV as LHV.],
+  [Flash point], [Supports safe fuel storage, handling, and the permissible preheating range.], [Use a closed-cup method accepted by a qualified laboratory for fats/oils; document its range and applicability.],
 )
 
 The actual laboratory methods, applicable standards, test temperatures, and instrument models will be entered in the final protocol after consultation with laboratory personnel. A literature value for a different WCO sample will not be substituted for a measurement of the study feedstock.
@@ -364,7 +366,7 @@ The integrated system will comprise the following functional stages: (1) a WCO s
 #table(
   columns: (1fr, 1.35fr, 1.55fr),
   [*Stage*], [*Function*], [*Key measurements or controls*],
-  [Fuel conditioning], [Prepare one traceable WCO batch using standardized settling, filtration, and dehydration.], [Batch ID, density, viscosity, moisture, solids, LHV, flash point.],
+  [Fuel conditioning], [Prepare one traceable WCO batch using standardized settling, filtration, and dehydration.], [Batch ID, density, viscosity, moisture, solids, acid value, HHV/LHV, flash point.],
   [Preheating and delivery], [Bring WCO to the treatment temperature and deliver it to the atomizer.], [Burner-inlet temperature, WCO mass-flow rate, auxiliary electrical input.],
   [Combustion], [Atomize and burn WCO with controlled air supply.], [Air-flow setting, flameout and interruption events, exhaust-gas temperature.],
   [Heat transfer and steam generation], [Transfer combustion heat to feedwater and produce steam.], [Feedwater inlet condition, boiler pressure and temperature, steam mass rate and quality/condition.],
@@ -427,7 +429,7 @@ Instrument models, ranges, serial numbers, calibration dates, and stated accurac
 1. Secure permission from one selected commercial food establishment and collect the WCO using clean, labeled, compatible containers.
 2. Record source information and collection history. Assign a batch identifier to each collection.
 3. Apply the same settling, filtration, dehydration, homogenization, and storage procedure to the experimental batch.
-4. Measure density, kinematic viscosity at multiple temperatures, moisture, insoluble solids, LHV, and flash point using documented laboratory methods.
+4. Measure density, kinematic viscosity at multiple temperatures, moisture, insoluble solids, acid value, HHV, LHV, and flash point using documented laboratory methods. Determine HHV calorimetrically and derive LHV using measured hydrogen content and moisture, or another justified laboratory-validated method.
 5. Plot or tabulate viscosity against temperature and use the result, equipment limits, and preliminary trials to select three safe and feasible burner-inlet temperatures.
 
 === Phase 3. Instrument Calibration and Preliminary Operation
