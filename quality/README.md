@@ -12,3 +12,4 @@ Findings should be updated in place when corrected. Every material finding shoul
 - `unverified-literature-leads.md`: potentially relevant grey-literature items that must be authenticated before citation.
 
 - `methodology-recommendations.md`: candidate measurement/control approaches and standards-applicability cautions; proposals only, not approved methods.
+- `authorship-audit.md`: text-only prose-quality review and authorship-provenance requirements; it is not an AI-detector score.

@@ -5,10 +5,12 @@ Project Study 1 research repository for the design, fabrication, and experimenta
 ## Current status
 
 - **Default branch:** `main`
-- **Current working proposal:** [`manuscript/revised_proposal.typ`](manuscript/revised_proposal.typ)
+- **Merged baseline:** `main` contains the consolidated proposal from PR #1.
+- **Current working branch:** `research-hardening` (expanded literature review, methodology corrections, and audits; not yet merged).
+- **Current working manuscript:** [`manuscript/revised_proposal.typ`](manuscript/revised_proposal.typ)
 - **Project continuity:** [`PROJECT_CONTEXT.md`](PROJECT_CONTEXT.md)
 - **Baseline consolidation:** [PR #1 — merged](https://github.com/Afthen/PS1-Research/pull/1)
-- **Status:** Working Chapters I–III proposal; not a report of completed fabrication or experiments.
+- **Status:** Working Chapters I–III proposal; not a report of completed fabrication or experiments. The current hardening branch has a 31-page successful Typst build; full citation-to-claim and adversarial review remain open.
 
 The current research direction uses one traceable, characterized WCO feedstock and studies burner-inlet fuel preheating temperature as the sole experimental factor. Steam is the useful output. See `PROJECT_CONTEXT.md` for the full research contract, constraints, and unresolved decisions.
 
