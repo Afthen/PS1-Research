@@ -31,7 +31,8 @@ The current research direction uses one traceable, characterized WCO feedstock a
 │       └── model-turn-01.md … model-turn-08.md
 └── quality/
     ├── citation-audit.md
-    └── manuscript-audit.md
+    ├── manuscript-audit.md
+    └── claim-evidence-matrix.md
 ```
 
 ## Build

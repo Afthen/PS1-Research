@@ -2,7 +2,7 @@
 
 **Audit date:** 2026-12-02  
 **Manuscript:** `manuscript/revised_proposal.typ`  
-**Scope:** Existence and bibliographic metadata of all 17 listed references, plus consistency of the in-text author citations. This is not yet a claim-by-claim full-text audit of every statement.
+**Scope:** Existence and bibliographic metadata of all 24 listed references, plus consistency of the in-text author citations. This is not yet a claim-by-claim full-text audit of every statement.
 
 ## Findings
 
@@ -27,6 +27,7 @@
 | Gad et al. (2021) | Verified; author list corrected to M. S. Gad, Ahmed Mahfouz, and Ahmed Emara | https://www.sciencedirect.com/science/article/pii/S0016236120322432 |
 | Ho et al. (2024) | Verified: authors, title, journal, volume/issue, publication date | https://ojs.unud.ac.id/index.php/mekanika/article/view/118504 |
 | IAPWS (2007) | Verified: official revised industrial formulation release | https://iapws.org/public/documents/UWTF-/IF97-Rev.pdf |
+| Irawan et al. (2026) | Verified: publisher full text; authors, title, issue, pages, DOI, WCO use, steam-pressurized burner, air-velocity factor, and incinerator output | https://e-jurnal.pnl.ac.id/polimesin/article/download/8631/5953 |
 | Lapirattanakun and Charoensuk (2017) | Verified: title, authors, *Applied Thermal Engineering*, volume 110, pages 190–201, DOI | https://www.sciencedirect.com/science/article/pii/S135943111631523X |
 | Lefebvre and McDonell (2017) | Verified: 2nd edition, authors, CRC Press, publication year | https://www.routledge.com/Atomization-and-Sprays/Lefebvre-McDonell/p/book/9781498736251 |
 | Pugazhvadivu and Jeyachandran (2005) | Verified: title, authors, *Renewable Energy*, volume 30, issue 14, pages 2189–2202; DOI confirmed correct | https://www.sciencedirect.com/science/article/pii/S0960148105000388 |

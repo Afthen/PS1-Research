@@ -64,7 +64,7 @@ Severity: **S0** fatal; **S1** major; **S2** significant; **S3** minor; **S4** e
 1. Resolve M-01 through M-04 before claiming that the experiment is adequately specified.
 2. Resolve M-05 through M-08 before freezing equipment design and measurement procedures.
 3. Resolve M-10 through M-12 before fabrication.
-4. M-09 has been corrected by relabeling the three-column object as Table 1. M-16 has been corrected provisionally by replacing the tautological problem statement with a bounded, literature-based gap statement; the claim remains conditional on the expanded literature search. M-12 and M-17 now identify statutory and permit gates, but their application must be confirmed with DOLE and a licensed PME. Resolve M-13 through M-15 during manuscript revision.
+4. M-09 has been corrected by relabeling the three-column object as Table 1. M-16 has been corrected provisionally with a bounded literature-based gap statement. M-18 adds four close comparators and narrows the novelty claim; the broader search remains open. M-19 and M-20 document comparator limitations and prevent unverified literature values from becoming design targets. M-12 and M-17 remain statutory gates requiring DOLE and licensed-PME confirmation. Resolve M-13 through M-15 during manuscript revision.
 5. Complete typography only after a licensed font route is established.
 
 ## E. Current acceptance status
