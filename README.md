@@ -7,7 +7,7 @@ Project Study 1 research repository for the design, fabrication, and experimenta
 - **Default branch:** `main`
 - **Current working proposal:** [`manuscript/revised_proposal.typ`](manuscript/revised_proposal.typ)
 - **Project continuity:** [`PROJECT_CONTEXT.md`](PROJECT_CONTEXT.md)
-- **Active proposal review:** [PR #1](https://github.com/Afthen/PS1-Research/pull/1)
+- **Baseline consolidation:** [PR #1 — merged](https://github.com/Afthen/PS1-Research/pull/1)
 - **Status:** Working Chapters I–III proposal; not a report of completed fabrication or experiments.
 
 The current research direction uses one traceable, characterized WCO feedstock and studies burner-inlet fuel preheating temperature as the sole experimental factor. Steam is the useful output. See `PROJECT_CONTEXT.md` for the full research contract, constraints, and unresolved decisions.

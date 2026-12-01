@@ -4,10 +4,10 @@
 
 **Last reconciled:** 2026-12-02  
 **Repository:** [Afthen/PS1-Research](https://github.com/Afthen/PS1-Research)  
-**Active working branch:** `revised-paper-typst`  
-**Active pull request:** [PR #1 — Add revised WCO combustion–steam proposal in Typst](https://github.com/Afthen/PS1-Research/pull/1)  
-**PR state at last inspection:** Open, draft, targeting `main`; do not merge without explicit user authorization.  
-**Head at last inspection:** `1ca51786d9c02fc78474f58348b8ec45160c5047`
+**Active working branch:** `main` (authoritative baseline)  
+**Baseline consolidation PR:** [PR #1 — merged](https://github.com/Afthen/PS1-Research/pull/1)  
+**PR state at last inspection:** Merged by squash into `main` on 2026-12-01 after explicit user authorization.  
+**Merged baseline commit:** `55e6ad89fb5f1910f91196f1d268c1bac5e34870`
 
 ---
 
@@ -256,7 +256,7 @@ After any manuscript or formatting change:
 4. Render and visually inspect the actual PDF pages, including cover, section transitions, tables, equations, references, and page breaks.
 5. Do not claim visual verification unless the generated pages were actually inspected.
 
-The latest inspected successful Typst CI run is [run 46710831032](https://github.com/Afthen/PS1-Research/actions/runs/46710831032) for commit `550e1df4f907c591fa66c2e6b3fd4d33660096f3`. It compiled the 24-page proposal PDF with Typst 0.15.1. Compilation success does not establish formatting compliance or technical correctness.
+The latest inspected successful Typst CI run on `main` is [run 46717021298](https://github.com/Afthen/PS1-Research/actions/runs/46717021298) for commit `55e6ad89fb5f1910f91196f1d268c1bac5e34870`. It compiled the 26-page proposal PDF with Typst 0.15.1. Compilation success does not establish formatting compliance or technical correctness.
 
 ---
 
@@ -308,8 +308,8 @@ These remain open until confirmed by the researchers, adviser, qualified enginee
 
 ## 10. Latest reconciliation
 
-As of 2026-12-02, the current project baseline remains the revised integrated WCO combustion–steam proposal in the open draft PR #1. The paper/machine split (Approach A / Approach B), one controlled WCO feedstock, one independent variable (burner-inlet preheating temperature), steam as the final useful output, and explicit safety/claim limits are the governing decisions.
+As of 2026-12-02, the revised integrated WCO combustion–steam proposal and repository housekeeping have been squash-merged into `main` in commit `55e6ad89fb5f1910f91196f1d268c1bac5e34870` (PR #1). The paper/machine split (Approach A / Approach B), one controlled WCO feedstock, one independent variable (burner-inlet preheating temperature), steam as the final useful output, and explicit safety/claim limits remain the governing decisions. The merged proposal is a working Chapters I–III draft, not final acceptance.
 
 The uploaded font archive was inspected but rejected for repository/CI use because it contains only the Bold face and carries a restricted embedding flag. The manuscript formatting requirement is therefore still pending a licensed font solution. The generated PDF was visually inspected: it is A4 and has no obvious clipping in the sampled pages, but the current source still uses Libertinus Serif 11 pt, 200% word spacing, 9 pt references, and smaller headers/footers. It does not meet the stated Arial Narrow 12 pt throughout requirement. The cover page spacing and author-name layout also need refinement.
 
-This document now consolidates the eight archived `model-turn-*.md` source files, the original draft transcription and PDF, the current manuscript and PR state, and the latest formatting/font decisions. A first citation audit verified the listed publications and identified a wrong author attribution for Gad et al. (2021); the manuscript has been corrected to Ahmed Mahfouz. The Pugazhvadivu and Jeyachandran (2005) DOI already in the manuscript was rechecked and is correct. APA 7 in-text citations for works with three or more authors have also been normalized to et al. The literature audit subsequently identified four close comparators: Wirawan et al. (2017), Sudarno et al. (2024, 2025), and Irawan et al. (2026). The current gap is now narrowly defined around pressurized useful-steam output, burner-inlet temperature as the sole factor, controlled fuel mass-flow, and full auxiliary-energy accounting; it remains provisional pending a broader search. A USeP 2026 WCO/WEO stove paper and an Asmoro 2025 WCO stove/electrical-consumption paper have been added. An unauthenticated third-party copy of a possible USM micro-steam-generator thesis is an unresolved local-literature lead and must be verified before the novelty claim is accepted. Future sessions should reconcile new discussion into these sections instead of appending raw conversation text.
+This document now consolidates the eight archived `model-turn-*.md` source files, the original draft transcription and PDF, the merged `main` baseline, the current manuscript and PR state, and the latest formatting/font decisions. A first citation audit verified the listed publications and identified a wrong author attribution for Gad et al. (2021); the manuscript has been corrected to Ahmed Mahfouz. The Pugazhvadivu and Jeyachandran (2005) DOI already in the manuscript was rechecked and is correct. APA 7 in-text citations for works with three or more authors have also been normalized to et al. The literature audit subsequently identified four close comparators: Wirawan et al. (2017), Sudarno et al. (2024, 2025), and Irawan et al. (2026). The current gap is now narrowly defined around pressurized useful-steam output, burner-inlet temperature as the sole factor, controlled fuel mass-flow, and full auxiliary-energy accounting; it remains provisional pending a broader search. A USeP 2026 WCO/WEO stove paper and an Asmoro 2025 WCO stove/electrical-consumption paper have been added. An unauthenticated third-party copy of a possible USM micro-steam-generator thesis is an unresolved local-literature lead and must be verified before the novelty claim is accepted. Future sessions should reconcile new discussion into these sections instead of appending raw conversation text.
