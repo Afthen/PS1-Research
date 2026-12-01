@@ -104,3 +104,14 @@ Include calibration traceability, instrument resolution, repeatability, drift, a
 5. Confirm laboratory access for WCO characterization.
 6. Confirm the PME and DOLE regulatory route.
 7. Use pilot variance to determine replicate count and test order.
+
+## 10. Method-source links and scope checks
+
+- [ASTM D445-26](https://store.astm.org/d0445-26.html): kinematic viscosity of transparent/opaque **liquid petroleum products**; the method notes Newtonian-flow behavior. Confirm laboratory suitability before applying it to raw WCO.
+- [ASTM D240-25](https://store.astm.org/standards/d240): bomb-calorimeter heat of combustion for **liquid hydrocarbon fuels**. It is not a blanket authorization to call the result a standardized raw-WCO LHV test.
+- [ASTM D93-26](https://store.astm.org/standards/d93): Pensky-Martens closed-cup flash point for petroleum products and biodiesel; the standard notes that precision is not established above 250 °C. Confirm applicability to the actual WCO matrix with the testing laboratory.
+- [AOCS Ca 2e-84](https://myaccount.aocs.org/PersonifyEbusiness/Store/Product-Details?productId=111476): Karl Fischer moisture method for fats and oils; sample compatibility matters where alkaline compounds or peroxides are present.
+- [AOCS Cd 3d-63](https://myaccount.aocs.org/PersonifyEbusiness/Store/Product-Details?productId=111545): acid value method for crude/refined animal and vegetable fats and oils.
+- [Codex methods for vegetable oils](https://www.fao.org/4/y2774e/y2774e04.htm): identifies ISO 663 for insoluble impurities and ISO 6883 / AOCS methods for density.
+
+These links support the stated method scopes. They do not replace the testing laboratory's confirmation that a particular method is valid for the actual waste-oil matrix and measurement range.
