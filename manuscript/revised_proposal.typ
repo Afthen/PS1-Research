@@ -139,7 +139,7 @@ The conceptual framework treats fuel preheating temperature at the burner inlet 
   [WCO temperature measured immediately upstream of the burner atomizer at three empirically selected levels: $T_1$, $T_2$, and $T_3$.],
   [*Primary:* steam-generation rate and overall system energy efficiency. *Supporting:* WCO consumption rate, specific fuel consumption, uninterrupted operating duration, flameout count, fuel-feed interruptions, nozzle-clogging events, and exhaust-gas temperature.],
 )
-#align(center)[#text(size: 9pt, style: "italic")[Figure 1. Conceptual relationship among controlled conditions, the independent variable, and measured responses.]]
+#align(center)[#text(size: 9pt, style: "italic")[Table 1. Relationship among controlled conditions, the independent variable, and measured responses.]]
 
 The expected mechanism is that changing the burner-inlet fuel temperature changes WCO viscosity and may alter fuel delivery and atomization. These changes can influence combustion stability and the rate at which heat is transferred to feedwater. The direction and magnitude of the net effect on steam production and overall efficiency remain empirical questions.
 
