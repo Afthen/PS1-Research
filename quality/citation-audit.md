@@ -2,7 +2,7 @@
 
 **Audit date:** 2026-12-02  
 **Manuscript:** `manuscript/revised_proposal.typ`  
-**Scope:** Existence and bibliographic metadata of all 38 listed references, plus consistency of the in-text author citations. This is not yet a claim-by-claim full-text audit of every statement.
+**Scope:** Existence and bibliographic metadata of all 39 listed references, plus consistency of the in-text author citations. This is not yet a claim-by-claim full-text audit of every statement.
 
 ## Findings
 
@@ -54,6 +54,7 @@
 | Wibowo (2025) | Verified: official UNTAG Cirebon repository record and abstract; thesis title, author, year, institution, WCO preheater and reported abstract results | https://eprints.untagcirebon.ac.id/id/eprint/280/ |
  Verified: full publisher PDF; seven authors on PDF title page, Vol. 14 No. 1, pages 95–106, DOI. Publisher HTML citation widget lists only Hadi Wibowo, so author metadata conflict is recorded. | https://engineering.upstegal.ac.id/index.php/Jureng/article/download/39/32/71 |
 | Wirawan et al. (2017) | Verified: full article PDF; WCO preheating temperature, pressure, droplet-size results, authors, pages and DOI | https://www.enggjournals.com/ijet/docs/IJET17-09-04-250.pdf |
+| Yulianto (2022) | Verified: official UPS repository record; thesis title, author, year, Mechanical Engineering program, and abstract describing 1/2/3 mm nozzles and pressure/time results | https://repository.upstegal.ac.id/5890/ |
 | Zhao et al. (2020) | Verified: authors, title, *Waste Management*, volume 104, pages 20–32, DOI | https://pubmed.ncbi.nlm.nih.gov/31958662/ |
 | Zuber et al. (2026) | Verified: authors, title, journal, volume/issue, article 043104, DOI | https://okayama.elsevierpure.com/en/publications/experimental-investigation-of-flame-stability-and-the-effect-of-a/ |
 
