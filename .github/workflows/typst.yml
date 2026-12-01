@@ -8,7 +8,7 @@ on:
       - '.github/workflows/typst.yml'
   push:
     branches:
-      - main
+      - '**'
     paths:
       - '**.typ'
       - 'scripts/check-typst.sh'
