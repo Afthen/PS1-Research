@@ -569,11 +569,12 @@ Ho, C. K., Ghurri, A., & Parwata, I. M. (2024). Pengaruh penggunaan cerobong pem
 
 International Association for the Properties of Water and Steam. (2007). *Revised release on the IAPWS industrial formulation 1997 for the thermodynamic properties of water and steam*. https://www.iapws.org/relguide/IF97-Rev.html
 
+Irawan, I., Mubarok, K., Yusron, R. M., & Annisa, R. (2026). Evaluation of diaper waste combustion efficiency in a steam-pressed oil waste stove-based incinerator with two air intakes. *Jurnal Polimesin, 24*(2), 346–353. https://doi.org/10.30811/jpl.v24i2.8631
+
 Joint Committee for Guides in Metrology. (2008). *Evaluation of measurement data—Guide to the expression of uncertainty in measurement* (JCGM 100:2008). Bureau International des Poids et Mesures. https://doi.org/10.59161/JCGM100-2008E
 
 Joint Committee for Guides in Metrology. (2026). *Evaluation of measurement data—Guide to the expression of uncertainty in measurement: Amendment 1, nonlinearity in measurement models* (JCGM 100:2008/Amd.1:2026). Bureau International des Poids et Mesures. https://doi.org/10.59161/PPDI3267
 
-Irawan, I., Mubarok, K., Yusron, R. M., & Annisa, R. (2026). Evaluation of diaper waste combustion efficiency in a steam-pressed oil waste stove-based incinerator with two air intakes. *Jurnal Polimesin, 24*(2), 346–353. https://doi.org/10.30811/jpl.v24i2.8631
 
 
 Lapirattanakun, A., & Charoensuk, J. (2017). Development of porous media burner operating on waste vegetable oil. *Applied Thermal Engineering, 110*, 190–201. https://doi.org/10.1016/j.applthermaleng.2016.08.164
