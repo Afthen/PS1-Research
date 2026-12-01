@@ -118,21 +118,24 @@ Temperature changes can alter density and viscosity. A fixed volumetric delivery
 
 Use one traceable commercial food-establishment WCO source for the paper's experiment. Select the supplier only after access, permission, quantity, and traceability are confirmed. Do not assume that Jollibee, KFC, or any other named establishment has agreed to supply oil.
 
-Record source, collection date, original oil type if known, usage/handling history, and batch identity. Standardize settling, filtration, and dehydration. Characterize relevant properties subject to laboratory capability, including density, viscosity, moisture, insoluble solids, heating value (LHV), and flash point where feasible. Filtration alone must not be treated as proof that water or dissolved contaminants have been removed.
+Record source, collection date, original oil type if known, usage/handling history, and batch identity. Standardize settling, filtration, and dehydration. Characterize relevant properties subject to laboratory capability, including density, viscosity, moisture, insoluble solids, acid value, gross heating value (HHV), derived lower heating value (LHV), and flash point. An oxygen-bomb calorimeter ordinarily determines HHV; LHV must be derived using measured hydrogen content and moisture or another justified, laboratory-validated method. Do not label HHV as LHV. Filtration alone must not be treated as proof that water or dissolved contaminants have been removed.
 
 ### Trial structure
 
 - Conduct preliminary tests to select safe and practical `T1`, `T2`, and `T3`.
 - Verify instrument readings and confirm that fuel mass flow and air supply can be held sufficiently constant.
-- Conduct at least three **independent** trials per temperature; five is the preferred target if resources allow.
-- Randomize treatment order where practical.
+- Determine the definitive replicate count through an a priori power analysis using pilot variance, a pre-specified practically important effect, three treatment groups, and the planned adjustment for two primary outcomes.
+- A three-to-five-run-per-level range is for preliminary shakedown only; it is not presumed statistically powered. If resource limits force a small final sample, classify the study as exploratory and report effect sizes and confidence intervals without treating nonsignificance as proof of no effect.
+- Define an independent trial as a separate startup–steady-state–shutdown cycle after the apparatus returns to documented starting conditions. Randomize treatment order and block by day or WCO batch where material.
 - Repeated sensor readings within one run are not independent experimental replicates.
 
 ### Measurement and data reduction
 
-- Determine steam production by mass over a defined steady-state interval. A condensate collection method is acceptable only after capture losses and repeatability have been checked.
+- Determine steam production by mass over a defined steady-state interval. Condensate mass may represent steam mass only after capture completeness and repeatability have been validated.
+- Close a water/steam mass balance for each run, accounting for feedwater, recovered condensate, blowdown, venting/relief discharge, leakage, and change in boiler inventory. Flag runs with unquantified losses.
 - Establish the steam thermodynamic state. Do not assume dry saturated steam or quality (x=1) without evidence.
-- Determine WCO consumption gravimetrically, accounting for return flow, leakage, and fuel inventory outside the weighed supply where applicable.
+- Determine WCO consumption gravimetrically using a candidate variable-speed positive-displacement pump with load-cell feedback; independently verify mass-flow across treatment temperatures and operating pressure.
+- Measure real auxiliary electrical energy using a suitable true-power analyzer, including the WCO preheater, combustion-air blower, fuel pump, feedwater pump, ignition system, controls, and other loads inside the declared boundary. Do not use nameplate ratings as measured energy.
 - Use accepted steam tables or an accepted water/steam formulation for enthalpy values.
 
 Core relationships in the current manuscript:
@@ -154,11 +157,11 @@ Overall system energy efficiency:
 eta_system = Q_dot_s / (m_dot_f * LHV_WCO + E_dot_aux) * 100%
 ```
 
-All energy-rate terms must use compatible units. Include external auxiliary electricity for equipment inside the chosen system boundary, such as the preheater, blower, and fuel pump. If recovered combustion heat is used for preheating, define the boundary so recovered heat is not double-counted.
+All energy-rate terms must use compatible units. Include measured external auxiliary electricity for all equipment inside the chosen system boundary. If recovered combustion heat is used for preheating, define the boundary so recovered heat is not double-counted.
 
 ### Statistical treatment
 
-Summarize each treatment using mean and sample standard deviation. A one-way ANOVA may be considered for each primary response if independent-trial data and its assumptions support it. Welch's ANOVA or a non-parametric alternative may be appropriate if assumptions are not reasonably supported. Use an appropriate post-hoc method only when justified. Account for testing two primary outcomes, for example with a Holm adjustment. If only three independent trials per level are feasible, state the resulting limitations and treat conclusions cautiously. Final sample-size justification and statistical choices still require adviser/statistical consultation informed by preliminary variability.
+Summarize each treatment using mean, sample standard deviation, effect sizes, and confidence intervals. Complete an a priori power analysis using pilot variance and a practically important difference before definitive data collection. A one-way ANOVA may be considered for each primary response only if independent-trial data and assumptions support it; use Welch's ANOVA, a blocked/mixed model, or a justified non-parametric alternative when the design or diagnostics require it. Account for testing two primary outcomes, for example with a Holm adjustment. If resources force a small final sample, classify the work as exploratory and limit inference. Final choices require adviser/statistician approval.
 
 ---
 
@@ -166,22 +169,17 @@ Summarize each treatment using mean and sample standard deviation. A one-way ANO
 
 The broad idea of burning WCO, preheating it to reduce viscosity, atomizing it, and integrating waste-oil combustion with steam-generation equipment is **not by itself a defensible novelty claim**. Related prior work already exists.
 
-Discussion and manuscript material have identified, among others:
+The expanded search confirms that the broad ideas of WCO combustion, WCO preheating, pressurized WCO stoves, waste-oil/steam-assisted combustion, and integrated boiler/burner systems are not new in isolation. The current source set includes:
 
-- Susilawati et al. (2020): WCO use in a simple stove.
-- Zhao et al. (2020): direct combustion of waste oils in a domestic stove with performance/emissions analysis.
-- Anufriev et al. (2021): diesel and waste-oil combustion in a steam burner.
-- Gad et al. (2021): diesel/waste-cooking-oil blends and spray/combustion characteristics in an industrial boiler.
-- Anufriev et al. (2022): waste-oil combustion with a steam burner and low-power boiler.
-- Lapirattanakun and Charoensuk (2017): porous-media burner using waste vegetable oil.
-- Ho et al. (2024): air-assisted atomization of WCO and a fuel-spray heating funnel.
-- Additional 2026 waste-oil / sludge-palm-oil studies noted in the discussion and manuscript reference list.
+- **Philippine WCO-stove precedents:** Namoco et al. (2017) modified a pressurized kerosene stove for restaurant-derived WCO; the 2024 ISAT U library catalogue records a BSME thesis titled *Pressurized Used Cooking Oil Stove* (Gaitan et al., 2024), but its full text is not yet available.
+- **WCO preheating/burner studies:** Hernady et al. (2019) used direct and burner-heat preheating modes; Wirawan et al. (2017) examined WCO preheating and atomization; Pratama et al. (2025) varied burner air-hole geometry; Wibowo (2025) and Marwanto (2025) describe a UNTAG Cirebon WCO-preheater thesis cluster whose full texts and project relationship require review.
+- **Steam-assisted waste-oil/WCO combustion:** Yulianto (2022) and the apparently related Wibowo et al. (2023) project used water steam to intensify a used-lubricating-oil flame; Nur Ichsan (2023) tested WCO and used oil with water-vapor assistance; Irawan et al. (2025) and Chamidy et al. (2025) also used steam as combustion assistance rather than a separately delivered product.
+- **Other WCO/steam comparators:** Sudarno et al. (2025) measured WCO-stove steam production using a water-boiling-test vessel; Irawan et al. (2026) used WCO in a steam-pressurized incinerator burner; Fernanda et al. (2026) integrated a steam boiler with a waste-oil stove to generate combustion airflow; Asmoro et al. (2025) measured WCO-stove electrical consumption separately from thermal efficiency; Simpao et al. (2026) studied WCO/waste-oil blends in a Philippine stove.
+- **Adjacent waste-oil systems:** Sudarno et al. (2024), Anufriev et al. (2021, 2022), Gad et al. (2021), and other cited works provide burner, atomization, steam-burner, or boiler context.
 
-These are leads and comparisons, not a substitute for checking the actual papers and their exact methods. The Philippine literature search is not exhaustive. Verify each source, publication details, and the specific claims attributed to it before final submission.
+The defensible contribution is therefore not “first WCO burner,” “first preheated WCO stove,” or “first waste-oil steam system.” The provisional contribution is a controlled evaluation of how **measured burner-inlet WCO temperature** affects **pressurized steam delivered as the final useful output** and overall system energy efficiency, while holding WCO mass-flow and combustion-air conditions controlled and including all external auxiliary electricity in the same boundary. This exact combination remains provisional until the full ISAT U and UNTAG theses, the restricted Chapters IV–V of Nur Ichsan (2023), and the potentially overlapping USM micro-steam-generator thesis lead are obtained and compared. Yulianto (2022) and Wibowo et al. (2023) appear to be one project lineage and must not be counted as independent studies without confirmation.
 
-**Provisional contribution to substantiate:** controlled experimental evaluation of how burner-inlet WCO preheating temperature affects operational stability and useful steam-generation performance in this particular small-scale integrated system, using a characterized local commercial WCO feedstock.
-
-Do not claim that no similar system exists until a comprehensive literature review supports that statement.
+The citation register currently contains 39 entries, but source existence is not the same as full claim verification. Several records are abstracts, catalogue entries, or theses with restricted chapters. The claim-evidence matrix and citation audit identify these limitations; the remaining source-by-source claim audit is still open.
 
 ### Explicit exclusions from the current study
 
@@ -256,7 +254,7 @@ After any manuscript or formatting change:
 4. Render and visually inspect the actual PDF pages, including cover, section transitions, tables, equations, references, and page breaks.
 5. Do not claim visual verification unless the generated pages were actually inspected.
 
-The latest inspected successful Typst CI run on `main` is [run 46717021298](https://github.com/Afthen/PS1-Research/actions/runs/46717021298) for commit `55e6ad89fb5f1910f91196f1d268c1bac5e34870`. It compiled the 26-page proposal PDF with Typst 0.15.1. Compilation success does not establish formatting compliance or technical correctness.
+The latest inspected successful Typst CI run on `research-hardening` is [run 46722204542](https://github.com/Afthen/PS1-Research/actions/runs/46722204542) for manuscript commit `4f80ad5507668f441cece8d5ffed501c65856734`. It compiled a 31-page A4 proposal PDF with Typst 0.15.1. The rendered text was extracted for a prose-only review, and sampled pages were inspected. Compilation success does not establish formatting compliance or technical correctness.
 
 ---
 
@@ -271,10 +269,11 @@ The latest inspected successful Typst CI run on `main` is [run 46717021298](http
 | `research/source-material/original-draft-transcription.md` | Text conversion of the original draft; contains source-conversion limitations |
 | `research/history/model-turn-01.md` … `model-turn-08.md` | Historical discussion inputs, preserved for provenance; not current instructions |
 | `quality/citation-audit.md` | Source-existence and bibliographic metadata audit |
-| `quality/manuscript-audit.md` | Initial manuscript, formatting, and adversarial findings |
+| `quality/manuscript-audit.md` | Manuscript, formatting, and adversarial findings |
 | `quality/claim-evidence-matrix.md` | Claim-level boundaries and limitations for cited studies |
 | `quality/unverified-literature-leads.md` | Unauthenticated research leads requiring primary-source verification |
 | `quality/methodology-recommendations.md` | Candidate measurement, control, and analysis methods; not yet approved by the researchers or adviser |
+| `quality/authorship-audit.md` | Text-only prose-quality and authorship-provenance review; not an AI-detector score |
 | `.github/workflows/typst.yml` | Typst CI workflow |
 | `scripts/check-typst.sh` | Compiles every tracked Typst source |
 
@@ -309,8 +308,12 @@ These remain open until confirmed by the researchers, adviser, qualified enginee
 
 ## 10. Latest reconciliation
 
-As of 2026-12-02, the revised integrated WCO combustion–steam proposal and repository housekeeping have been squash-merged into `main` in commit `55e6ad89fb5f1910f91196f1d268c1bac5e34870` (PR #1). The paper/machine split (Approach A / Approach B), one controlled WCO feedstock, one independent variable (burner-inlet preheating temperature), steam as the final useful output, and explicit safety/claim limits remain the governing decisions. The merged proposal is a working Chapters I–III draft, not final acceptance.
+As of 2026-12-02, repository housekeeping and the revised proposal have been consolidated into `main` through PR #1, while the expanded research, methodology, and manuscript hardening work remains on `research-hardening`. The branch has not yet been merged. The current manuscript is a working Chapters I–III proposal, not a final or defense-ready submission.
 
-The uploaded font archive was inspected but rejected for repository/CI use because it contains only the Bold face and carries a restricted embedding flag. The manuscript formatting requirement is therefore still pending a licensed font solution. The generated PDF was visually inspected: it is A4 and has no obvious clipping in the sampled pages, but the current source still uses Libertinus Serif 11 pt, 200% word spacing, 9 pt references, and smaller headers/footers. It does not meet the stated Arial Narrow 12 pt throughout requirement. The cover page spacing and author-name layout also need refinement.
+The expanded literature review now contains 39 registered references and identifies multiple Philippine and international precedents for WCO burners, preheating, steam-assisted combustion, and WCO-stove steam production. The provisional research distinction is steam delivered as the final useful product, with burner-inlet WCO temperature as the sole controlled factor, controlled fuel mass-flow, and a complete energy boundary. The ISAT U and UNTAG thesis records, restricted Pancasakti thesis chapters, and the USM micro-steam-generator lead remain important full-text retrieval tasks. Yulianto (2022) and Wibowo et al. (2023) appear to be one used-oil/steam-assisted project lineage.
 
-This document now consolidates the eight archived `model-turn-*.md` source files, the original draft transcription and PDF, the merged `main` baseline, the current manuscript and PR state, the latest formatting/font decisions, and the candidate methodology recommendations. The literature set now includes Philippine pressurized-WCO-stove precedents by Namoco et al. (2017) and the ISAT U 2024 BSME thesis catalogue record; WCO/steam-assisted combustion by Nur Ichsan (2023); waste-oil/steam-assisted combustion by Yulianto (2022) and the apparently related Wibowo et al. (2023) project; and other comparators by Wirawan et al. (2017), Sudarno et al. (2024, 2025), Asmoro et al. (2025), Irawan et al. (2025, 2026), Chamidy et al. (2025), Fernanda et al. (2026), and Simpao et al. (2026). The USM micro-steam-generator thesis lead remains unauthenticated. The possible USM thesis remains unauthenticated. A first citation audit verified the listed publications and identified a wrong author attribution for Gad et al. (2021); the manuscript has been corrected to Ahmed Mahfouz. The Pugazhvadivu and Jeyachandran (2005) DOI already in the manuscript was rechecked and is correct. APA 7 in-text citations for works with three or more authors have also been normalized to et al. The literature audit now tracks seven close comparators: Wirawan et al. (2017), Sudarno et al. (2024, 2025), Asmoro et al. (2025), Irawan et al. (2026), Fernanda et al. (2026), and Simpao et al. (2026). The current gap is narrowly defined around pressurized useful-steam output, burner-inlet temperature as the sole factor, controlled fuel mass-flow, and full auxiliary-energy accounting; it remains provisional pending a broader search. The latest manuscript revision adds a candidate continuous mass-flow control architecture, replaces arbitrary 3–5 replicate targets with a pilot-based power-analysis requirement, adds a JCGM uncertainty framework, distinguishes HHV measurement from LHV derivation, defines independent trials, and requires a water/steam mass-balance check. A possible University of Southern Mindanao micro-steam-generator thesis remains an unauthenticated local-literature lead and must be verified before the novelty claim is accepted. The citation register contains 28 references; the Gad et al. author attribution is corrected, and the Pugazhvadivu and Jeyachandran DOI was verified as correct. Future sessions should reconcile new discussion into these sections instead of appending raw conversation text.
+The latest successful Typst build is run 46722204542 at commit `4f80ad5507668f441cece8d5ffed501c65856734`, producing a 31-page A4 PDF. A text-only extraction of the rendered manuscript (excluding Typst syntax, running headers, page numbers, and the internal researcher-verification notes) was used for the prose audit. No AI detector score was generated; detector percentages cannot establish human authorship. The manuscript still fails the requested Arial Narrow 12 pt formatting specification because the licensed regular/bold/italic font files have not been obtained.
+
+Methodology hardening has replaced the arbitrary three-to-five final replicate target with an a priori power-analysis requirement; added candidate continuous fuel-mass-flow control, true-power measurement of auxiliary loads, HHV/LHV separation, water/steam mass-balance closure, independent-run definitions, and a JCGM-based uncertainty framework. These are manuscript requirements and candidate methods, not yet confirmed apparatus capabilities or adviser-approved final procedures.
+
+The citation register verifies source existence and basic metadata to varying levels, but claim-by-claim support is not complete. Abstract-only sources, catalogue records, and restricted thesis chapters are explicitly marked. The adversarial audit currently tracks 38 findings, including unresolved major engineering, safety, methodology, source-access, and novelty issues. The next work must prioritize full-text retrieval, final research-scope validation, and resolution of S1 findings before merging `research-hardening` into `main`.
