@@ -565,7 +565,7 @@ Department of Labor and Employment. (2001, December 18). *DOLE Rule 1160: Boiler
 
 Department of Labor and Employment. (2005, November 18). *Department Order No. 74-05: Amended Rule 1162.02 of Rule 1160 on Boiler of the Occupational Safety and Health Standards*. Supreme Court E-Library. https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/11/52457
 
-Fernanda, A. S., Mulyadi, Widodo, E., & Akbar, A. (2026). Steam assisted waste oil stove produces high velocity flow: Kompor minyak limbah bertenaga uap menghasilkan aliran berkecepatan tinggi. *Indonesian Journal of Innovation Studies, 26*(4). https://doi.org/10.21070/ijins.v26i4.2128
+Fernanda, A. S., Mulyadi, Widodo, E., & Akbar, A. (2026). Steam assisted waste oil stove produces high velocity flow. *Indonesian Journal of Innovation Studies, 26*(4). https://doi.org/10.21070/ijins.v26i4.2128
 
 Gad, M. S., Mahfouz, A., & Emara, A. (2021). Spray and combustion characteristics for light diesel/waste cooking oils blended with fuel additives inside an industrial boiler. *Fuel, 286*, 119247. https://doi.org/10.1016/j.fuel.2020.119247
 

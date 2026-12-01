@@ -24,7 +24,7 @@
 | Çengel, Boles, and Kanoğlu (2019) | Verified: 9th edition and publisher/year | https://opac.iitdh.ac.in/cgi-bin/koha/opac-detail.pl?biblionumber=3055 |
 | Department of Labor and Employment (2001) | Verified: Rule 1160 definition of steam boiler, permit requirement, locally fabricated boiler application documents, and adopted standards | https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/10/39869 |
 | Department of Labor and Employment (2005) | Verified: Department Order No. 74-05 amending Rule 1162.02 inspection and test provisions | https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/11/52457 |
-| Fernanda et al. (2026) | Verified: publisher article page, authors, title, DOI; issue/year metadata needs final style decision | https://ijins.umsida.ac.id/index.php/ijins/article/view/2128 |
+| Fernanda et al. (2026) | Verified: publisher article page and DOI; issue is Vol. 26 No. 4 (2025): October, but the publisher's actual publication date is 2026-05-02. The reference uses 2026 as the publication year and retains volume/issue metadata. Abstract-level content only; numerical energy figures require full-text reconciliation. | https://ijins.umsida.ac.id/index.php/ijins/article/view/2128 |
 | Gad et al. (2021) | Verified; author list corrected to M. S. Gad, Ahmed Mahfouz, and Ahmed Emara | https://www.sciencedirect.com/science/article/pii/S0016236120322432 |
 | Ho et al. (2024) | Verified: authors, title, journal, volume/issue, publication date | https://ojs.unud.ac.id/index.php/mekanika/article/view/118504 |
 | IAPWS (2007) | Verified: official revised industrial formulation release | https://iapws.org/public/documents/UWTF-/IF97-Rev.pdf |
