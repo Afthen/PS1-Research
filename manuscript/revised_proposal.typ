@@ -94,12 +94,12 @@ where $Q$ is volumetric flow rate, $D$ is tube inside diameter, $Delta P$ is pre
 
 === Atomization and Spray Formation
 
-Atomization is the breakup of a continuous liquid stream into droplets. Smaller droplets generally provide greater surface area per unit fuel mass and can improve evaporation and mixing with combustion air. Atomization depends on liquid properties, including density, viscosity, and surface tension, as well as nozzle geometry and the relative motion of the liquid and assisting gas. Dimensionless parameters commonly used to describe these effects include the Reynolds number ($Re$), Weber number ($We$), and Ohnesorge number ($Oh$):
+Atomization is the breakup of a continuous liquid stream into droplets. Smaller droplets generally provide greater surface area per unit fuel mass and can improve evaporation and mixing with combustion air. Atomization depends on liquid properties, including density, viscosity, and surface tension, as well as nozzle geometry and the relative motion of the liquid and assisting gas. Dimensionless parameters commonly used to describe these effects include the Reynolds number ($upright("Re")$), Weber number ($upright("We")$), and Ohnesorge number ($upright("Oh")$):
 
 #align(center,)[
-  $Re = (rho u D) / mu$
-  $We = (rho u^2 D) / sigma$
-  $Oh = mu / sqrt(rho sigma D)$
+  $upright("Re") = (rho u D) / mu$
+  $upright("We") = (rho u^2 D) / sigma$
+  $upright("Oh") = mu / sqrt(rho sigma D)$
 ]
 
 where $u$ is a characteristic velocity, $D$ is a characteristic length, and $sigma$ is surface tension. In general, viscosity resists deformation and breakup, while inertial forces and gas–liquid interaction can promote it. Preheating may reduce $mu$ and therefore change spray formation. The magnitude and direction of the practical effect must be measured for the selected fuel and atomizer; the study will not infer droplet size or atomization efficiency solely from fuel temperature.
