@@ -56,10 +56,7 @@ The researchers gratefully acknowledge the guidance of their project adviser and
 #outline(title: [TABLE OF CONTENTS], depth: 3, indent: 1em)
 #pagebreak()
 
-#align(center)[
-  #text(size: 14pt, weight: "bold")[CHAPTER I]
-  #text(size: 13pt, weight: "bold")[THE PROBLEM AND ITS BACKGROUND]
-]
+#align(center)[#heading(level: 1, numbering: none)[CHAPTER I: THE PROBLEM AND ITS BACKGROUND]]
 
 == Introduction
 
@@ -225,10 +222,7 @@ The study will not compare different types of WCO, optimize fuel-air ratio, inve
 )
 
 #pagebreak()
-#align(center)[
-  #text(size: 14pt, weight: "bold")[CHAPTER II]
-  #text(size: 13pt, weight: "bold")[REVIEW OF RELATED LITERATURE AND STUDIES]
-]
+#align(center)[#heading(level: 1, numbering: none)[CHAPTER II: REVIEW OF RELATED LITERATURE AND STUDIES]]
 
 This chapter reviews literature relevant to the selected fuel, its conditioning and temperature-dependent flow behaviour, atomization and combustion, waste-oil burner configurations, and the conversion of combustion heat into useful steam. The review is limited to work that informs the proposed engineering experiment. General descriptions of WCO recycling routes that do not support fuel conditioning, burner operation, steam generation, or the local context have been excluded from the core discussion.
 
@@ -303,10 +297,7 @@ The reviewed studies differ from the present proposal in at least one important 
 The bounded contribution is to evaluate burner-inlet WCO temperature in the proposed integrated combustion-to-useful-steam system. This is not a claim that no prior waste-oil/steam system exists. The final gap statement must be refined after a broader Philippine literature search and adviser approval of the burner and boiler configuration.
 
 #pagebreak()
-#align(center)[
-  #text(size: 14pt, weight: "bold")[CHAPTER III]
-  #text(size: 13pt, weight: "bold")[METHODOLOGY]
-]
+#align(center)[#heading(level: 1, numbering: none)[CHAPTER III: METHODOLOGY]]
 
 This chapter presents the proposed experimental design, feedstock preparation, integrated system boundary, instruments, testing procedure, calculations, statistical treatment, quality-control measures, and safety requirements. The methods are written in the future tense because fabrication and testing are planned activities; no experimental results are represented as having been obtained.
 
@@ -536,7 +527,7 @@ Pressurized steam-generation equipment presents risks of rupture, scalding, fire
 The final system must include pressure relief and independent pressure indication, appropriate high-pressure shutdown, adequate feedwater and low-water protection, safe ignition and flame supervision, emergency fuel shutoff, electrical protection, ventilation, shielding from hot surfaces, safe fuel storage, and an accessible emergency shutdown procedure. The test area must have appropriate fire protection and restricted access. Testing must not proceed if safety devices are unavailable, bypassed, or unverified. Commissioning and pressure testing must be performed by qualified personnel using an approved procedure; this proposal does not certify that any prototype is code-compliant or safe.
 
 #pagebreak()
-#align(center)[#text(size: 14pt, weight: "bold")[REFERENCES]]
+#align(center)[#heading(level: 1, numbering: none)[REFERENCES]]
 #v(8pt)
 
 Abrajano, R. M. C., Gaspar, L. A. G., Fabro, G. S. R., Ramos, J. N., & Rabago, R. M. A. (2023). Waste cooking oil disposal practices of selected restaurants in Subic Bay, Olongapo and Zambales. *International Journal of Multidisciplinary: Applied Business and Education Research, 4*(4), 1173–1181. https://doi.org/10.11594/ijmaber.04.04.15
@@ -574,7 +565,7 @@ Zhao, N., Li, B., Chen, D., Ahmad, R., Zhu, Y., Li, G., Yu, Z., Li, J., Wang, E.
 Zuber, M. A., Yahya, W. J., Muthuswamy, S., Abd Razak, I. F., Mohamed Ismail, M. S., & Noge, H. (2026). Experimental investigation of flame stability and the effect of air intake pressure for utilizing sludge palm oil (SPO) in the waste oil burner. *Journal of Renewable and Sustainable Energy, 18*(4), 043104. https://doi.org/10.1063/5.0313229
 
 #pagebreak()
-#align(center)[#text(size: 14pt, weight: "bold")[RESEARCHER VERIFICATION NOTES — NOT PART OF THE SUBMISSION COPY]]
+#align(center)[#heading(level: 1, numbering: none)[RESEARCHER VERIFICATION NOTES — NOT PART OF THE SUBMISSION COPY]]
 #v(8pt)
 The following items remain unresolved because they require decisions, measurements, facility access, or confirmation by the researchers and adviser. They are not findings of the study. Remove this section from the submitted manuscript after each item has been resolved and the corresponding manuscript text has been updated.
 
