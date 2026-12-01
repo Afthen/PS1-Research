@@ -68,9 +68,10 @@ Severity: **S0** fatal; **S1** major; **S2** significant; **S3** minor; **S4** e
 1. Resolve M-01 through M-04 before claiming that the experiment is adequately specified.
 2. Resolve M-05 through M-08 before freezing equipment design and measurement procedures.
 3. Resolve M-10 through M-12 before fabrication.
-4. M-09 has been corrected by relabeling the three-column object as Table 1. M-16 has been corrected provisionally with a bounded literature-based gap statement. M-18 adds four close comparators and narrows the novelty claim; the broader search remains open. M-19 and M-20 document comparator limitations and prevent unverified literature values from becoming design targets. M-12 and M-17 remain statutory gates requiring DOLE and licensed-PME confirmation. Resolve M-13 through M-15 during manuscript revision.
+4. M-09 has been corrected by relabeling the three-column object as Table 1. M-16 has been corrected provisionally with a bounded literature-based gap statement. M-18 adds four close comparators and narrows the novelty claim; the broader search remains open. M-19 and M-20 document comparator limitations and prevent unverified literature values from becoming design targets. M-22 and M-23 add the WCO-stove electrical-consumption and Philippine stove comparators. M-24 separates HHV measurement from LHV derivation; confirm laboratory capability and the calculation basis. Resolve M-13 through M-15 during manuscript revision.
 5. Authenticate M-21 through the University of Southern Mindanao before accepting the local novelty claim; resolve M-22 and M-23 comparisons in the final literature synthesis.
-6. Complete typography only after a licensed font route is established.
+6. Resolve M-01 by selecting, calibrating, and validating the continuous fuel-flow controller; resolve M-02 by selecting the steam-state measurement method; resolve M-04 through a pilot-based power analysis; and complete the instrument-specific M-08 uncertainty budget.
+7. Complete typography only after a licensed font route is established.
 
 ## E. Current acceptance status
 
