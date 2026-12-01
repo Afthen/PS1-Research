@@ -6,7 +6,7 @@
 
 ## Findings
 
-- All 26 listed works were located through publisher, official institutional, journal, legal, or catalogue records.
+- All 28 listed works were located through publisher, official institutional, journal, legal, or catalogue records.
 - One material bibliographic error was found: the manuscript attributed the second author of Gad et al. (2021) as Abd-Elgawad. The publisher identifies the authors as M. S. Gad, Ahmed Mahfouz, and Ahmed Emara.
 - The manuscript's in-text citation for that work also named the wrong author. Both have been corrected.
 - In-text citations for works with three or more authors have been normalized to APA 7's `et al.` form.
@@ -28,6 +28,8 @@
 | Gad et al. (2021) | Verified; author list corrected to M. S. Gad, Ahmed Mahfouz, and Ahmed Emara | https://www.sciencedirect.com/science/article/pii/S0016236120322432 |
 | Ho et al. (2024) | Verified: authors, title, journal, volume/issue, publication date | https://ojs.unud.ac.id/index.php/mekanika/article/view/118504 |
 | IAPWS (2007) | Verified: official revised industrial formulation release | https://iapws.org/public/documents/UWTF-/IF97-Rev.pdf |
+| Joint Committee for Guides in Metrology (2008) | Verified: official BIPM JCGM 100:2008 Guide to the Expression of Uncertainty in Measurement | https://doi.org/10.59161/JCGM100-2008E |
+| Joint Committee for Guides in Metrology (2026) | Verified: official BIPM Amendment 1 on nonlinearity in measurement models | https://doi.org/10.59161/PPDI3267 |
 | Irawan et al. (2026) | Verified: publisher full text; authors, title, issue, pages, DOI, WCO use, steam-pressurized burner, air-velocity factor, and incinerator output | https://e-jurnal.pnl.ac.id/polimesin/article/download/8631/5953 |
 | Lapirattanakun and Charoensuk (2017) | Verified: title, authors, *Applied Thermal Engineering*, volume 110, pages 190–201, DOI | https://www.sciencedirect.com/science/article/pii/S135943111631523X |
 | Lefebvre and McDonell (2017) | Verified: 2nd edition, authors, CRC Press, publication year | https://www.routledge.com/Atomization-and-Sprays/Lefebvre-McDonell/p/book/9781498736251 |

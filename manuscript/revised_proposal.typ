@@ -530,6 +530,7 @@ The two primary outcomes will be analyzed separately. The researchers will state
 - Use a consistent start-up, stabilization, measurement, and shutdown procedure for every trial.
 - Record raw observations, not only calculated averages. Preserve trial-level data and note any excluded trial with a documented reason.
 - Use independent experimental runs as replicates and do not treat repeated sensor readings from one run as separate experiments.
+- Measurement uncertainty will be evaluated following JCGM 100:2008 and its 2026 amendment on nonlinearity in measurement models (Joint Committee for Guides in Metrology [JCGM], 2008, 2026). The uncertainty budget will include calibration, resolution, repeatability, drift, and uncertainty in fuel properties. Combined uncertainty will be propagated through the steam-energy rate and overall-efficiency equations, including covariance where material. The final model and coverage factor will be stated after instrument models and ranges are selected.
 - Validate the steam collection or flow measurement method and confirm the steam thermodynamic state before calculating efficiency.
 
 #pagebreak()
@@ -567,6 +568,10 @@ Gad, M. S., Mahfouz, A., & Emara, A. (2021). Spray and combustion characteristic
 Ho, C. K., Ghurri, A., & Parwata, I. M. (2024). Pengaruh penggunaan cerobong pemanas fuel spray terhadap atomisasi minyak jelantah sebagai bahan bakar dengan atomizer berbasis air-assist [Effect of using a fuel-spray heating funnel on waste cooking oil atomization as fuel with an air-assist atomizer]. *Teknik Desain Mekanika, 13*(3). https://ojs.unud.ac.id/index.php/mekanika/article/view/118504
 
 International Association for the Properties of Water and Steam. (2007). *Revised release on the IAPWS industrial formulation 1997 for the thermodynamic properties of water and steam*. https://www.iapws.org/relguide/IF97-Rev.html
+
+Joint Committee for Guides in Metrology. (2008). *Evaluation of measurement data—Guide to the expression of uncertainty in measurement* (JCGM 100:2008). Bureau International des Poids et Mesures. https://doi.org/10.59161/JCGM100-2008E
+
+Joint Committee for Guides in Metrology. (2026). *Evaluation of measurement data—Guide to the expression of uncertainty in measurement: Amendment 1, nonlinearity in measurement models* (JCGM 100:2008/Amd.1:2026). Bureau International des Poids et Mesures. https://doi.org/10.59161/PPDI3267
 
 Irawan, I., Mubarok, K., Yusron, R. M., & Annisa, R. (2026). Evaluation of diaper waste combustion efficiency in a steam-pressed oil waste stove-based incinerator with two air intakes. *Jurnal Polimesin, 24*(2), 346–353. https://doi.org/10.30811/jpl.v24i2.8631
 

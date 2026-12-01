@@ -115,3 +115,6 @@ Include calibration traceability, instrument resolution, repeatability, drift, a
 - [Codex methods for vegetable oils](https://www.fao.org/4/y2774e/y2774e04.htm): identifies ISO 663 for insoluble impurities and ISO 6883 / AOCS methods for density.
 
 These links support the stated method scopes. They do not replace the testing laboratory's confirmation that a particular method is valid for the actual waste-oil matrix and measurement range.
+
+
+The uncertainty framework is [JCGM 100:2008](https://doi.org/10.59161/JCGM100-2008E) and its [2026 amendment on nonlinearity in measurement models](https://doi.org/10.59161/PPDI3267), both published by the BIPM/JCGM. The framework does not replace an instrument-specific uncertainty budget.
