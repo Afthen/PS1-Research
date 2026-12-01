@@ -2,7 +2,7 @@
 
 **Audit date:** 2026-12-02  
 **Manuscript:** `manuscript/revised_proposal.typ`  
-**Scope:** Existence and bibliographic metadata of all 34 listed references, plus consistency of the in-text author citations. This is not yet a claim-by-claim full-text audit of every statement.
+**Scope:** Existence and bibliographic metadata of all 36 listed references, plus consistency of the in-text author citations. This is not yet a claim-by-claim full-text audit of every statement.
 
 ## Findings
 
@@ -22,6 +22,7 @@
 | Anufriev et al. (2022) | Verified: five authors, title, *Energy*, volume 250, article 123849, DOI | https://www.sciencedirect.com/science/article/pii/S0360544222007526 |
 | Asmoro et al. (2025) | Verified: publisher full text; WCO stove, WBT efficiency, 430.1 W electrical consumption, timed fuel valve, authors, pages and DOI | https://rem.umsida.ac.id/index.php/rem/article/view/1779 |
 | Çengel, Boles, and Kanoğlu (2019) | Verified: 9th edition and publisher/year | https://opac.iitdh.ac.in/cgi-bin/koha/opac-detail.pl?biblionumber=3055 |
+| Chamidy et al. (2025) | Verified: full publisher PDF; six authors on PDF title page, Vol. 10 No. 3, pages 13759–13765. Publisher HTML citation widget lists only first author; discrepancy recorded. | https://jse.serambimekkah.id/index.php/jse/article/download/928/703 |
 | Department of Labor and Employment (2001) | Verified: Rule 1160 definition of steam boiler, permit requirement, locally fabricated boiler application documents, and adopted standards | https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/10/39869 |
 | Department of Labor and Employment (2005) | Verified: Department Order No. 74-05 amending Rule 1162.02 inspection and test provisions | https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/11/52457 |
 | Fernanda et al. (2026) | Verified: publisher article page and DOI; issue is Vol. 26 No. 4 (2025): October, but the publisher's actual publication date is 2026-05-02. The reference uses 2026 as the publication year and retains volume/issue metadata. Abstract-level content only; numerical energy figures require full-text reconciliation. | https://ijins.umsida.ac.id/index.php/ijins/article/view/2128 |
@@ -30,6 +31,7 @@
 | Hernady et al. (2019) | Verified: full ITENAS conference PDF; title, three authors, event/date, pages TKE-41–TKE-47 | https://eprints.itenas.ac.id/595/1/35%20TKE%2005%20Perancangan%2C%20Pembuatan%2C%20dan%20Pengujian%20Burner%20Dengan%20Bahan%20Bakar%20Oli%20%20Bekas%20Dan%20Minyak%20Jelantah.pdf |
 | Ho et al. (2024) | Verified: authors, title, journal, volume/issue, publication date | https://ojs.unud.ac.id/index.php/mekanika/article/view/118504 |
 | IAPWS (2007) | Verified: official revised industrial formulation release | https://iapws.org/public/documents/UWTF-/IF97-Rev.pdf |
+| Irawan et al. (2025) | Verified: official publisher page and DOI; abstract reports WCO/used-oil steam-assisted incinerator, 0.75 kg/h steam flow, and thermal efficiency values; full text not accessible for equation/boundary audit. | https://e-jurnal.pnl.ac.id/polimesin/article/view/6932 |
 | Irawan et al. (2026) | Verified: publisher full text; authors, title, issue, pages, DOI, WCO use, steam-pressurized burner, air-velocity factor, and incinerator output | https://e-jurnal.pnl.ac.id/polimesin/article/download/8631/5953 |
 | Joint Committee for Guides in Metrology (2008) | Verified: official BIPM JCGM 100:2008 Guide to the Expression of Uncertainty in Measurement | https://doi.org/10.59161/JCGM100-2008E |
 | Joint Committee for Guides in Metrology (2026) | Verified: official BIPM Amendment 1 on nonlinearity in measurement models | https://doi.org/10.59161/PPDI3267 |
