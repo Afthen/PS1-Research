@@ -1,0 +1,106 @@
+# Methodology hardening recommendations
+
+**Status:** Candidate methods only. These recommendations are not approved design specifications. Confirm feasibility, standards applicability, and safety with the adviser, laboratory, DOLE Regional Office, and a licensed Professional Mechanical Engineer (PME) before incorporating them into the formal methodology.
+
+## 1. Fuel mass-flow control
+
+Burner-inlet WCO temperature is the sole independent variable. Fuel **mass-flow rate** must therefore remain at a defined target across all temperature treatments. Measuring total fuel consumed after a run does not prove that flow was controlled during the run.
+
+A practical candidate for a small prototype is a WCO-compatible positive-displacement metering pump with variable-speed drive, a reservoir mounted on a calibrated load cell, and PLC/PID feedback based on the rate of reservoir mass loss. Independently verify average mass flow gravimetrically over each steady-state interval. Calibrate the pump/controller at the actual treatment temperatures and operating pressures because viscosity and volumetric efficiency change with conditions.
+
+A Coriolis mass-flow meter is a more direct option if available and suitable for the flow, viscosity, temperature, and pressure, but cost may make it impractical. Do not substitute timed solenoid pulsing for continuous mass-flow control without validating its time-averaged delivery and combustion stability. Asmoro et al. (2025) used timed solenoid dosing; that is a comparator, not proof of constant flow.
+
+Set the allowable mass-flow deviation before testing, based on instrument uncertainty and the smallest practically meaningful treatment effect.
+
+## 2. Steam mass flow and thermodynamic state
+
+Steam mass flow may be measured with a calibrated steam meter suitable for the expected pressure, temperature, and quality, or by complete condensate collection. If condensate collection is used, demonstrate that all steam is captured and condensed, and quantify losses and collection delay.
+
+The useful steam-energy rate is:
+
+```
+Q̇_s = ṁ_s (h_s − h_fw)
+```
+
+The steam enthalpy must correspond to the measured state:
+
+- For verified superheated steam, use measured pressure and temperature with IAPWS-IF97.
+- For saturated wet steam, pressure and temperature alone do not determine quality. Use a suitable validated calorimeter (for example, a separating/throttling arrangement where appropriate to expected quality and pressure) or another accepted steam-quality method.
+- If quality or superheat cannot be established, the study cannot defensibly calculate the steam-energy numerator from pressure and temperature alone. Add a measurement method or revise the efficiency objective.
+
+Choose the calorimeter only after the target pressure and expected steam condition are defined.
+
+## 3. Overall system energy boundary
+
+A candidate definition is:
+
+```
+η_sys = Q̇_s / (ṁ_f LHV + ΣP_aux)
+```
+
+Include all external electrical loads inside the declared boundary: WCO preheater (if electrically heated), fuel pump, combustion-air blower, feedwater pump, ignition, PLC, and material control electronics. Use a true-power analyzer during each steady-state trial; do not substitute nameplate ratings or infer AC power from current alone without accounting for power factor and waveform.
+
+Draw a system-boundary diagram and identify all energy inputs, useful outputs, losses, blowdown, and accumulation. Define steady-state acceptance so transient heat stored in the boiler and metalwork is not misreported as steady output. Do not double-count recovered exhaust heat as an external input.
+
+Asmoro et al. (2025) is a useful comparator: it reports WCO-stove electrical consumption separately from its fuel-only thermal-efficiency calculation. The proposed study's distinction must be a clearly defined net system boundary, not merely collecting an electrical-power reading.
+
+## 4. WCO characterization: candidate tests and applicability
+
+Use one traceable WCO source and characterize the actual batch used. Candidate tests:
+
+| Property | Candidate method | Applicability caution |
+|---|---|---|
+| Density / relative density | ISO 6883 or AOCS Cc 10c-95 | Measure at a stated reference temperature; if volumetric pumping is used, characterize density over the operating temperature range. |
+| Viscosity | Calibrated capillary or rotational viscometer over the actual treatment-temperature range | ASTM D445 is scoped to liquid petroleum products and primarily Newtonian behavior. Do not claim direct compliance for raw WCO without confirming suitability. Report instrument, temperature, shear rate where relevant, and repeatability. |
+| Moisture | AOCS Ca 2e-84 Karl Fischer method, if sample-compatible | Designed for fats and oils; alkaline compounds/peroxides can cause secondary reactions and high results. |
+| Insoluble impurities | ISO 663, IUPAC 2.604, or AOCS Ca 3a-46, as accepted by the laboratory | Define separation/filtration, sample conditioning, and reporting basis. |
+| Acid value / free fatty acids | AOCS Cd 3d-63 or ISO 660 | Useful for describing degradation and batch condition. |
+| Gross heating value (HHV) | Calibrated oxygen-bomb calorimetry using a laboratory-validated method for fats/oils | ASTM D240 is scoped to liquid hydrocarbon fuels, not raw WCO. Do not claim direct applicability without laboratory justification. |
+| Lower heating value (LHV) | Calculate from HHV using measured hydrogen content and moisture, with stated basis and equation | Do not label bomb-calorimeter HHV as LHV. If hydrogen content is not measured, justify the LHV estimate and its uncertainty. |
+| Flash point | Closed-cup method accepted by the testing laboratory for fats/oils, with documented range and precision | ASTM D93's stated scope covers petroleum products and biodiesel; its precision is not established above 250 °C. Select a suitable method with the laboratory. |
+
+Codex methods for vegetable oils identify ISO 663 for insoluble impurities and ISO 6883/AOCS methods for density. AOCS Ca 2e-84 is a Karl Fischer moisture method for fats and oils; AOCS Cd 3d-63 applies to acid value in fats and oils.
+
+Standardize collection, homogenization, storage, filtration, and conditioning. If WCO is filtered before firing, characterize the batch before and after filtration and define the filter specification. Record source, collection date, batch identifier, and handling history.
+
+## 5. Temperature-treatment selection
+
+Do not copy the 350–390 °C settings used in Wirawan et al. (2017). That paper cites a flash-point value below its preheater test range, and that value is not a characterization of the present WCO batch.
+
+Select T1–T3 only after measuring viscosity as a function of temperature, characterizing moisture/solids/acid value/HHV-LHV/flash point, confirming the safe operating envelope with a licensed PME, and checking that the preheater, pump, seals, hoses, nozzle, sensors, and pressure equipment are rated for the conditions. Run preliminary tests to establish stable combustion and temperature control.
+
+Flash point alone is not a complete safety limit. Assess hot surfaces, vapor spaces, atomized droplets, leakage, ignition sources, and pressure. Set an engineering safety margin and stop conditions before assigning treatment levels.
+
+## 6. Experimental design and statistical plan
+
+- Use pilot data to estimate variance for steam-generation rate and system efficiency.
+- Define the smallest practically meaningful treatment difference before calculating sample size.
+- Select replicate count using power analysis; do not assume three runs are sufficient.
+- Randomize treatment order. If test day, WCO batch, or apparatus startup varies materially, consider blocking and include the block in the analysis.
+- Define steady-state acceptance criteria before each trial.
+- Keep feedwater inlet condition, boiler pressure/setpoint, water level, air supply, and fuel mass-flow target controlled or measured.
+- Pre-specify the two primary outcomes, statistical model, assumption checks, multiple-comparison correction, and treatment of failed runs.
+- Report effect sizes and confidence intervals alongside p-values, plus individual trial data.
+
+## 7. Measurement uncertainty
+
+Prepare an uncertainty budget for WCO mass flow, steam/condensate mass flow, fuel inlet temperature, feedwater temperature, steam pressure and temperature, steam quality/superheat, auxiliary electrical power, HHV/LHV, steam enthalpy rise, and calculated system efficiency.
+
+Include calibration traceability, instrument resolution, repeatability, drift, and uncertainty propagation. State the uncertainty method and report no more precision than the uncertainty supports.
+
+## 8. Regulatory and professional gates
+
+- Confirm the apparatus classification and permit pathway with the DOLE Regional Office under Rule 1160 before design finalization or fabrication.
+- Confirm current code editions, inspection, and test requirements with DOLE and a licensed PME.
+- Engage a licensed PME to take the responsible charge required by RA 8495 for mechanical designs/plans and provide the required professional review/signature/seal.
+- No improvised pressure vessel, informal leak test, or academic approval alone substitutes for applicable engineering and regulatory requirements.
+
+## 9. Decisions required before the methods can be frozen
+
+1. Confirm facility and WCO supplier.
+2. Confirm boiler operating pressure and target steam condition (saturated or superheated).
+3. Confirm steam mass-flow method and steam-quality/enthalpy method.
+4. Select a feasible continuous mass-flow control architecture.
+5. Confirm laboratory access for WCO characterization.
+6. Confirm the PME and DOLE regulatory route.
+7. Use pilot variance to determine replicate count and test order.
