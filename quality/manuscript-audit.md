@@ -71,19 +71,19 @@ Severity: **S0** fatal; **S1** major; **S2** significant; **S3** minor; **S4** e
 1. Resolve M-01 through M-04 before claiming that the experiment is adequately specified.
 2. Resolve M-05 through M-08 before freezing equipment design and measurement procedures.
 3. Resolve M-10 through M-12 before fabrication.
-4. M-09 has been corrected by relabeling the three-column object as Table 1. M-16 has been corrected provisionally with a bounded literature-based gap statement. M-18 adds four close comparators and narrows the novelty claim; the broader search remains open. M-19 and M-20 document comparator limitations and prevent unverified literature values from becoming design targets. M-22 and M-23 add the WCO-stove electrical-consumption and Philippine stove comparators. M-24 separates HHV measurement from LHV derivation; confirm laboratory capability and the calculation basis. Resolve M-13 through M-15 during manuscript revision.
+4. M-09 has been corrected by relabeling the three-column object as Table 1. M-16 has been corrected provisionally with a bounded literature-based gap statement. M-18 adds four close comparators; M-22 and M-23 add WCO-stove electrical-consumption and Philippine stove comparators. M-19, M-20, and M-27 document comparator limitations and prevent unverified literature values or conclusions from becoming design targets. M-24 separates HHV measurement from LHV derivation; confirm laboratory capability and the calculation basis. M-25 and M-26 now require independent-run definitions and water/steam mass-balance closure. Resolve M-13 through M-15 during manuscript revision.
 5. Authenticate M-21 through the University of Southern Mindanao before accepting the local novelty claim; resolve M-22 and M-23 comparisons in the final literature synthesis.
 6. Resolve M-01 by selecting, calibrating, and validating the continuous fuel-flow controller; resolve M-02 by selecting the steam-state measurement method; resolve M-04 through a pilot-based power analysis; and complete the instrument-specific M-08 uncertainty budget.
 7. Complete typography only after a licensed font route is established.
 
 ## E. Current acceptance status
 
-- Typst compilation: **PASS**.
-- PDF generation: **PASS**.
-- Sampled visual inspection: **PASS with formatting defects**.
-- Requested typography: **FAIL / pending licensed font**.
-- Citation existence and metadata: **initial audit completed; one author correction applied**.
-- Citation-to-claim support: **not yet fully audited**.
+- Typst compilation on `research-hardening` commit `8fc4c8b7b21484e927a72cb7280fccd0767a4f86`: **PASS** (run 46719505636).
+- PDF generation: **PASS**, 28-page A4 output.
+- Sampled visual inspection: **PASS with formatting defects**; reviewed fuel-property/instrument tables, experimental procedure, and references. No clipping observed in sampled pages.
+- Requested typography: **FAIL / pending licensed Arial Narrow 12 pt font**; current source still uses a substitute face and smaller body/reference sizes.
+- Citation existence and metadata: **28-reference register completed; one author attribution corrected; new close comparators added**.
+- Citation-to-claim support: **partially audited** with a claim-evidence matrix; not every cited source has received a full-text claim-by-claim check.
 - Experimental design and measurement defensibility: **not yet accepted; S1 findings remain open**.
 - Pressure-equipment compliance: **not established**.
 - AI-detector percentage: **not available and not asserted**.
