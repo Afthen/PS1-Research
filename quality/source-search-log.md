@@ -561,3 +561,8 @@ The previously internal-only Polsri thesis is now cited in the manuscript's prio
 ### 2026-12-03 — Saputra (2015) prior-art disclosure implemented
 
 The Polsri 2015 thesis is now cited in the Chapter I prior-research paragraph and transparency note, with a bibliography entry. The wording states only what the official abstract supports: a literature-study/design method and kerosene/WCO blend scenarios. The methodology/results chapters remain restricted; the abstract's 40.55% efficiency and 7.692 J/s figures are explicitly not used as measured performance benchmarks. It remains pre-cutoff, non-core prior art; the companion thesis records remain internal-only.
+
+
+### 2026-12-03 — M-143: WCO preheating and spray-angle prior-art search
+
+Searches for experimental WCO preheating/atomization and steam/shaft-power combinations surfaced Sulistyo et al. (2025), DOI 10.13044/j.sdewes.d12.0533. The official JSDEWES page and complete 14-page publisher PDF were retrieved and inspected. The article varies WCO heater setpoint (350–390 °C) and injection pressure (3–5 bar), describes multiple thermocouple locations along the fuel path, and reports spray-angle results with stated oil temperatures of 160–240 °C. It does not test combustion, a boiler, useful steam, a steam expander, shaft torque/speed, or a full energy boundary. Its temperature/viscosity/density reporting contains inconsistencies; no numerical result is adopted. Full source details and disposition are in `quality/gap-validation-audit.md`, `quality/claim-evidence-matrix.md`, and `quality/citation-audit.md`. Keep internal-only; no RRL or bibliography change.
