@@ -4,7 +4,7 @@
 
 - **Issue #15 — facility feasibility:** confirm the EARIST ME laboratory inventory/availability first; ITDI CED capability, fees, and timeline remain an alternative inquiry. No institution has been contacted and no facility has been confirmed.
 - **Issue #22 — manuscript lock:** PDF page/layout review remains prohibited until the manuscript is declared final and explicitly locked. No visual review has been performed.
-- **Issues #23/#24 — branch-inactivity notifier:** implementation PR #24 remains open and unmerged. Its recorded test workflow passed; merge/release is still pending review.
+- **Issues #23/#24 — branch-inactivity notifier:** PR #24 has a no-blocking-findings code review comment and successful push-triggered runtime verification; it remains open and unmerged pending researcher-authorized merge. GitHub prevents the connected PR-author account from approving its own PR. The repository-wide five-minute scheduled scan is not active until merge to `main`.
 - **Issue #28 — statistical framing:** researcher decision between a defensible inferential H0/H1 design and exploratory/descriptive framing remains open. No statistical test or sample-size approach has been imposed.
 # PS1-Research
 
