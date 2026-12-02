@@ -1621,3 +1621,10 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 
 - Follow-up scan found several older audit/context phrases still called fuel-to-shaft efficiency the “primary outcome/metric.” Updated active text to distinguish the hierarchy: maximum sustained shaft power is the primary research response; fuel-to-shaft efficiency at that point is the secondary research response and the primary system-efficiency measure.
 - Fixed the README table row break introduced during the hierarchy update. Historical dated log entries remain unchanged.
+
+
+## 2026-12-02 — Notifier rolling-comment decision queued
+
+- Issue #27 asks whether the inactivity notifier should edit one rolling alert comment rather than post a separate comment for each stale branch head.
+- Verified GitHub's current documentation: editing a comment to newly mention a user triggers a notification. The workflow would need to re-add the mention on each update. Reusing one comment changes the existing adaptive feedback model because its 👍/👎 reactions are no longer a per-alert history.
+- Posted the trade-off and one decision question in issue #27. No workflow/PR implementation change was made pending the researcher's choice.
