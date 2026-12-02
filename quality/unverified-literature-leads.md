@@ -58,14 +58,27 @@ The thesis tests used lubricating oil, WCO, and mixtures with added water vapor.
 
 ## UNTAG Cirebon 2025 WCO-preheater stove thesis cluster
 
-**Status: TWO OFFICIAL REPOSITORY RECORDS AND ABSTRACTS VERIFIED; FULL THESIS TEXTS NOT YET REVIEWED**
+**Status: THREE RELATED 2025 RECORDS IDENTIFIED; TWO ABSTRACTS VERIFIED; FULL THESIS TEXTS NOT LOCATED**
 
 - **Wibowo, Cahya Tri (2025):** *Desain Rancang Bangun Tungku Pembakaran Berbahan Bakar Minyak Jelantah Dengan Sistem Pemanasan Awal*. Official record: https://eprints.untagcirebon.ac.id/id/eprint/280/. The abstract describes a WCO-fired stove with preheating and claims a 315–330 °C flash-point range after about six minutes; this is not a validated or safe setpoint and must not be adopted.
 - **Marwanto (2025):** *Pengujian Tungku Pembakaran Berbahan Bakar Minyak Jelantah Dengan Sistem Pemanas Awal*. Official record: https://eprints.untagcirebon.ac.id/id/eprint/243/. The abstract reports a ~450 °C combustion-chamber temperature after about nine minutes and a 21-minute time to boil 2 L of water, but does not report measured WCO inlet temperature or mass flow.
-- **Purnomo, Andromedo Cahyo (2025):** *Pemilihan Bahan Dan Pembuatan Tungku Pembakaran Berbahan Bakar Minyak Jelantah Dengan Sistem Pemanas Awal*. Listed in the official UNTAG Cirebon 2025 repository index: https://eprints.untagcirebon.ac.id/view/year/2025.html. A dedicated record/abstract was not located in this audit.
+- **Purnomo, Andromedo Cahyo (2025):** *Pemilihan Bahan Dan Pembuatan Tungku Pembakaran Berbahan Bakar Minyak Jelantah Dengan Sistem Pemanas Awal*. Listed in the official UNTAG Cirebon 2025 repository index: https://eprints.untagcirebon.ac.id/view/year/2025.html. A dedicated record/abstract was not located; this is index-only and is not counted in the RRL.
 
-These titles may be related components of one stove-development project. Do not count them as independent replications until the full documents and project relationships are checked. Obtain all available theses and compare the burner, preheater, actual oil-temperature sensor location, flow control, safety provisions, water-boiling tests, and whether any steam is delivered as useful output.
+These titles may be related components of one stove-development project. The Wibowo and Marwanto abstracts may describe design/fabrication and testing of the same system; do not count them as independent experimental replications until the full documents establish their relationship. Public searches found no downloadable full texts; the official record pages expose abstracts only in indexed results. No researcher contact is currently requested. Compare burner, preheater, actual oil-temperature sensor location, flow control, safety provisions, water-boiling tests, and whether any steam is delivered as useful output.
 
+
+## UNTAG Cirebon 2025 mini-PLTU prototype thesis — Subagja
+
+**Status: OFFICIAL REPOSITORY RECORD AND ABSTRACT VERIFIED; FULL TEXT NOT LOCATED**
+
+- **Author:** Subagja, Dimas (2025)
+- **Title:** *Pembuatan Prototipe Pembangkit Listrik Tenaga Uap Dengan Memanfaatkan Gravitasi Air*
+- **Official record:** https://eprints.untagcirebon.ac.id/id/eprint/281/
+- **Division:** Fakultas Teknik, S1 Teknik Mesin
+- **Abstract evidence:** Describes a small-scale PLTU prototype in which water gravitational energy provides initial boiler pressure; generated steam drives a turbine and alternator. The abstract lists a boiler, turbine, condenser, heating system, and measuring instruments, with a target electrical capacity of approximately 250 W. It claims the prototype operated, but provides no numerical boiler pressure, steam temperature/quality/flow, measured electrical output, efficiency, or uncertainty.
+- **Limitations:** This is not a WCO-fired system. The abstract does not provide enough information to evaluate pressure-vessel design, steam-state control, or actual performance.
+
+**Disposition:** Include as an abstract-only local steam-generation prototype comparator, not as a WCO burner study. It shows that a small-scale boiler/turbine/alternator prototype is already a local project; the proposed contribution must be specific to WCO-fired heat input, controlled fuel conditioning, and measured useful steam output/energy balance.
 
 ## University of Muhammadiyah Ponorogo 2024 thesis underlying Sudarno et al. (2025)
 
