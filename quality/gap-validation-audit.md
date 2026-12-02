@@ -8,7 +8,7 @@
 
 The researcher has now selected mechanical shaft output as the intended useful end-use; a generator is excluded. Pre-cutoff Indonesian studies by Afriyani (2014) and Lia Ningsih (2014) also establish WCO/kerosene pressure-stove testing, while Erik Saputra's 2015 Chemical Engineering thesis abstract describes a literature-study/design mini steam-power plant with kerosene/WCO blend scenarios, but does not establish physical testing or measured shaft power. The current candidate is therefore:
 
-> Under one traceable and characterized WCO feedstock and a controlled burner/steam-expander configuration, determine how measured WCO temperature immediately upstream of the atomizer affects brake/shaft power and overall fuel-to-shaft efficiency at a defined shaft load, while holding WCO mass flow and other operating conditions controlled and including all external auxiliary electrical input.
+> Under one traceable and characterized WCO feedstock and a controlled burner/steam-expander configuration, determine how measured WCO temperature immediately upstream of the atomizer affects brake/shaft power and steady-state system fuel-to-shaft efficiency at a defined shaft load, while holding WCO mass flow and other operating conditions controlled and including every fuel and external auxiliary electrical input active during the synchronized measurement window. Label the efficiency WCO-to-shaft only if WCO is the sole steady-state fuel.
 
 This is a revised, provisional hypothesis. The engine/expander type and operating point are not yet selected. Steam pressure, temperature/state, flow, and engine speed/torque are supporting measurements. The paper's primary useful output is shaft work, not steam delivered as a final process utility.
 
