@@ -3,7 +3,7 @@
 **Proposal reference date:** 2 December 2026  
 **Ten-year cutoff:** 2 December 2016 inclusive  
 **Year-only rule:** Include 2017 onward; exclude 2016 and earlier.  
-**Current Chapter II:** 11 Philippine/local works; 9 international works.  
+**Current Chapter II:** 11 Philippine/local works; 10 international works.  
 **Status:** Meets the user's requested balance and recency rule at this revision.
 
 ## Counting rules
@@ -32,7 +32,7 @@
 | 10 | Simpao et al. (2026) | University of Southeastern Philippines study | WCO/WEO stove performance and emissions; household WCO, no steam/preheat factor. |
 | 11 | Pepito et al. (2026) | USTP Mechanical Engineering authors and forced-draft burner study | Ethanol-derived WCO biodiesel burner; not raw-WCO or steam-generation study. |
 
-## International works (9)
+## International works (10)
 
 | # | Work | Relevance / evidence limitation |
 |---:|---|---|
@@ -44,7 +44,8 @@
 | 6 | Sudarno et al. (2025) | Preheated WCO stove and WBT steam production; open vessel, fuel type as factor, not pressurized useful steam. |
 | 7 | Irawan et al. (2025) | WCO/used-oil steam-assisted incinerator; major flow and efficiency-equation inconsistencies. |
 | 8 | Irawan et al. (2026) | Steam-pressurized WCO incinerator burner; major fuel-volume and efficiency-reporting inconsistencies. |
-| 9 | Fernanda et al. (2025 preprint/2026 article) | Integrated waste-oil boiler design/CFD; one lineage, not physical validation; calculation/design inconsistencies. |
+| 9 | Asmoro et al. (2025) | WCO gasification stove with separately measured 430.1 W auxiliary electricity; fuel-volume/FCR table inconsistency. |
+| 10 | Fernanda et al. (2025 preprint/2026 article) | Integrated waste-oil boiler design/CFD; one lineage, not physical validation; calculation/design inconsistencies. |
 
 ## Recency audit
 
