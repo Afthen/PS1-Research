@@ -1290,3 +1290,10 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 
 - Updated the unsent ITDI CED capability inquiry to request a raw-WCO-suitable fuel-testing method and exact reporting bases for GCV/HHV, moisture, and CHN hydrogen (dry, as-received, or dry-ash-free).
 - Added questions about direct validated NCV/LHV determination, ash testing if the laboratory reports dry-ash-free results, sample preparation/quantity, fees, and turnaround time. The draft remains unsent; no institution has been contacted.
+
+
+## 2026-12-02 — M-99 startup electrical-energy accounting
+
+- Clarified that startup-only electrical energy (ignition and auxiliary loads used only before steady state) must be recorded separately per run, just like startup/pilot fuel. Exclude those startup-only inputs from the primary steady-state denominator only when they end before the measurement window; include any load that continues during steady state.
+- A start-to-stop cycle efficiency must integrate all fuel and auxiliary energy from startup through shutdown. Updated the methodology recommendation, shaft-power measurement plan, M-99 audit disposition, master plan, project context, and README dashboard.
+- No manuscript edit was made; the recommendation remains pending researcher/adviser confirmation of the actual ignition/startup procedure.
