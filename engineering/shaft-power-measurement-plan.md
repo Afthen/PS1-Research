@@ -68,9 +68,7 @@ where (N) is shaft speed in revolutions per minute and (T) is torque in N·m. Th
 
 ### Load-control requirement
 
-The brake/dynamometer load is a controlled operating condition, not a second experimental factor. Select a feasible load point during preliminary commissioning and hold the same load-setting/control rule across the WCO-temperature treatments. Record actual torque and speed throughout the steady-state interval. Do not claim a fixed torque if the brake cannot maintain it; document the actual control mode and deviations.
-
-A full load-speed map would introduce another experimental dimension and is not part of the current one-factor paper unless the researcher/adviser explicitly revises the design.
+Apply the same predeclared sequence of brake-load points at every WCO-temperature treatment. The sequence is an operating procedure for identifying the highest valid sustained brake-power value among the tested points; it is not a second independent factor and does not justify claiming a complete engine performance map. Record actual torque and speed throughout each point, together with the brake-control mode and any deviations. Define stabilization, dwell, acceptance, and stop criteria before the experimental runs. Keep the point sequence and control rule consistent across temperature treatments, or document a justified blocking/randomization rule if order effects require it. Do not assume torque or speed is constant merely because a brake setting is repeated.
 
 ## 4. Candidate brake/dynamometer architectures
 
@@ -85,18 +83,18 @@ Do not select a brake from a nominal power rating alone. First estimate the expa
 
 ## 5. Energy calculations
 
-Overall fuel-to-shaft efficiency:
+Steady-state system fuel-to-shaft efficiency:
 
-\(\eta_{f\to s} = \frac{P_b}{\dot m_f\,LHV_{WCO}+\sum P_{aux}}\times100\%\)
+\(\eta_{ss} = \frac{P_b}{\sum_j \dot m_{f,j} LHV_j + \sum_k P_{aux,k}}\times100\%\)
 
-Use consistent power units in the numerator and denominator: if WCO LHV is in kJ/kg and mass flow is in kg/s, the fuel chemical-energy rate is in kW, so express measured brake power and auxiliary electrical power in kW (or convert all terms to W). The same consistency applies to the steam-side equation when enthalpy is in kJ/kg and steam flow is in kg/s.
+Use consistent power units in the numerator and denominator. With fuel mass rates in kg/s and as-fired NCV/LHV in kJ/kg, each fuel chemical-energy rate is in kW; express measured brake power and auxiliary electrical power in kW (or convert every term to W). Use the same synchronized steady-state integration window for every fuel, auxiliary, torque, and speed measurement. The summation includes every fuel that continues during that window, not only WCO.
 
 where:
 
 - (P_b) is measured brake/shaft power;
-- (dot m_f) is measured WCO mass-flow rate;
-- (LHV_{WCO}) is the characterized feedstock lower heating value on a stated basis;
-- (sum P_{aux}) is measured external auxiliary electrical power inside the boundary.
+- (dot m_{f,j}) is the mass-consumption rate of fuel j during the steady-state window;
+- (LHV_j) is the as-fired lower/net calorific value of fuel j on a stated basis;
+- (sum P_{aux,k}) is measured external auxiliary electrical power for every active load k inside the declared boundary.
 
 **Fuel heating-value basis:** Use the lower/net calorific value of the conditioned WCO on an as-fired (as-received at the burner) mass basis. A candidate transparent conversion in UK CHPQA Guidance Note 29 v3 (2026), GN29.12, is:
 
@@ -120,9 +118,9 @@ This expression requires the correct exhaust state/enthalpy and a complete mass/
 
 ## 6. Experimental control
 
-- Keep WCO source/batch, preparation, burner/atomizer, combustion-air supply, feedwater inlet condition, and selected shaft-load setting consistent across the three fuel-temperature treatments. Select treatment temperatures only after measuring the conditioned WCO's viscosity-temperature curve, moisture, insoluble solids, and flash point, and after checking the pump/nozzle and heater ratings. The measured factor is the actual bulk WCO temperature immediately upstream of the atomizer, not heater-wall or controller setpoint. Place and calibrate the sensor close to the nozzle inlet. Do not copy the 350–390 °C setpoints reported in Wirawan et al. (2017) as safe design values; verify that paper's sensor location and the thermal-stability/flash/coking implications before using it as a comparison.
+- Keep WCO source/batch, preparation, burner/atomizer, combustion-air supply, feedwater inlet condition, and the same predeclared brake-load sequence/control rule consistent across all three WCO-temperature treatments. The load sequence identifies the highest valid sustained power among tested points; it is not a second independent variable. Select treatment temperatures only after measuring the conditioned WCO's viscosity-temperature curve, moisture, insoluble solids, and flash point, and after checking the pump/nozzle and heater ratings. The measured factor is the actual bulk WCO temperature immediately upstream of the atomizer, not heater-wall or controller setpoint. Place and calibrate the sensor close to the nozzle inlet. Do not copy the 350–390 °C setpoints reported in Wirawan et al. (2017) as safe design values; verify that paper's sensor location and the thermal-stability/flash/coking implications before using it as a comparison.
 - Maintain and independently verify WCO mass flow. Temperature-dependent density/viscosity makes fixed volumetric delivery inadequate as proof of constant mass flow.
-- Select one feasible expander operating point and brake-load control rule during preliminary testing. Do not select treatment temperatures before feedstock characterization and qualified safety review.
+- Select a feasible expander operating envelope and predeclared brake-load sequence/control rule during preliminary testing. Do not select treatment temperatures before feedstock characterization and qualified safety review.
 - Define steady-state criteria for boiler pressure, steam state, fuel temperature, fuel mass flow, shaft speed/torque, and auxiliary loads.
 - Define an independent run as a full startup–steady-state–shutdown cycle after return to the specified starting state. Randomize treatment order and block by day/batch where needed.
 - Record raw time-series torque, speed, steam conditions, fuel mass, and auxiliary power; calculate run-level averages only after predeclared stability criteria are met.
@@ -251,7 +249,7 @@ Two Philippine National Standards provide useful local benchmarks for torque/spe
 1. Expander type and actual candidate unit are selected and its pressure/temperature/speed envelope is documented.
 2. A mechanically controllable shaft load is selected and its torque/speed measurement ranges are suitable.
 3. Torque and speed instruments have a traceable calibration/verification method and an uncertainty budget.
-4. The same defined shaft-load condition can be reproduced across WCO-temperature treatments.
+4. The same predeclared brake-load sequence, stabilization criteria, and control rule can be reproduced at every WCO-temperature treatment.
 5. The system boundary includes every external auxiliary load and the steam/condensate mass balance is defensible.
 6. The revised research gap survives comparison with Saputra (2015), the WCO boiler/power-generation patent records, and Indonesian mini-PLTU/steam-engine projects.
 7. PME/DOLE and adviser/statistician review gates are documented.

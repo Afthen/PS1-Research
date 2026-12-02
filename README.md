@@ -10,7 +10,7 @@ A mechanical-engineering research proposal for a controlled experiment using one
 |---|---|
 | **Working branch** | `research-hardening` — not merged |
 | **Master execution plan** | [Phase tracker, dependencies, and exit criteria](quality/master-execution-plan.md) |
-| **Branch inactivity alerts** | [GitHub Actions workflow](.github/workflows/branch-inactivity.yml) — adaptive push quiet period (currently **90 seconds** from three 👍 ratings; 60–600 s bounds); GitHub-native mention verified in run [46872047673](https://github.com/Afthen/PS1-Research/actions/runs/46872047673). The 5-minute all-branch fallback is in [PR #24](https://github.com/Afthen/PS1-Research/pull/24), awaiting merge to `main`. |
+| **Branch inactivity alerts** | [GitHub Actions workflow](.github/workflows/branch-inactivity.yml) — adaptive push quiet period; the last completed run reported **150 seconds** from five owner ratings. One additional 👍 was added after that run and will be incorporated on the next trigger (60–600 s bounds). GitHub-native mention verified in run [46872047673](https://github.com/Afthen/PS1-Research/actions/runs/46872047673). The 5-minute all-branch fallback is in [PR #24](https://github.com/Afthen/PS1-Research/pull/24), awaiting merge to `main`. |
 | **Baseline** | `main`, PR [#1](https://github.com/Afthen/PS1-Research/pull/1) merged |
 | **Manuscript** | [`manuscript/revised_proposal.typ`](manuscript/revised_proposal.typ) — working Chapters I–III proposal |
 | **Latest PDF** | [Open compiled preview](https://github.com/Afthen/PS1-Research/blob/typst-preview/revised_proposal.pdf) |
@@ -70,7 +70,7 @@ Completed subitems are struck through in the [master execution plan](quality/mas
 | Three-point service allowance | ₱14,283 |
 | Expanded calibration scenario | ₱22,994.25 — exceeds base-case limit |
 
-The service figures are partial allowances, not complete project costs. Current whole-project scenarios do not demonstrate compliance with the ≤₱20,000 base-case limit. A feasible route likely requires verified in-kind equipment and a minimum valid test package. Do not omit required measurements or safety work to force the budget. See [the detailed cost register](quality/research-cost-estimate.md).
+The service figures are partial allowances, not complete project costs. The ₱13,248 trimmed candidate excludes density and acid-value tests, does not price insoluble-solids determination, and excludes ash analysis if a dry-ash-free laboratory basis makes ash necessary. It therefore does not cover the complete characterization scope currently listed in the manuscript. Current whole-project scenarios do not demonstrate compliance with the ≤₱20,000 base-case limit. A feasible route likely requires verified in-kind equipment and a minimum valid test package. Do not omit required measurements or safety work to force the budget. See [the detailed cost register](quality/research-cost-estimate.md).
 
 ## Literature and research-gap status
 

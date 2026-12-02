@@ -1427,3 +1427,13 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 
 - Updated the Typst workflow to `actions/checkout@v5` and `actions/upload-artifact@v6`. The official upload-artifact v6 release runs on Node.js 24; v5 still defaulted to Node.js 20. See [upload-artifact v6 release notes](https://github.com/actions/upload-artifact/releases/tag/v6.0.0).
 - Typst CI run 46890993117 succeeded, published the current 39-page A4 PDF at source commit c3e7f6de173cddea12c18e25e39283d168a34092, and no longer emitted Node.js 20, `punycode`, or `url.parse` deprecation warnings. No visual review was performed.
+
+
+## 2026-12-02 — Measurement-plan and characterization-budget reconciliation
+
+- Read the active branch documentation, master plan, current manuscript, issue threads, and open PR state before continuing work.
+- Found and corrected an internal method conflict (M-103): the manuscript uses the same predeclared brake-load sweep at each WCO-temperature treatment to identify the highest valid sustained shaft-power point, while the shaft-power plan had prescribed one fixed load point and rejected a load sweep. The plan now treats the repeated load sequence as an operating procedure, not a second independent factor or a full engine map; actual points and dwell/stabilization criteria remain provisional. The Section 5 efficiency equation now includes every steady-state fuel and active auxiliary, matching the system boundary in Section 1.
+- Recorded a characterization-cost coverage gap (M-104): insoluble-solids determination has no priced service/in-house method in the current estimate; ash is unpriced if a daf reporting basis is returned; the ₱13,248 trimmed package omits density and acid value. The allowance is explicitly not a complete characterization package. No research-question or manuscript property list was changed without laboratory/adviser confirmation.
+- Reconciled the current manuscript count to 38 bibliography entries while preserving the 8-local/7-international core RRL; updated stale 33-entry statements in the current citation/RRL dashboard sections.
+- Reconciled PROJECT_CONTEXT.md and the master plan with the current shaft-output manuscript, 39-page Typst preview, issue #22 visual-lock rule, and current branch-notifier state. No visual inspection or manuscript edit was performed.
+- Validation: checked each edited section's exact before/after anchors; pending commit and post-commit fetch verification.
