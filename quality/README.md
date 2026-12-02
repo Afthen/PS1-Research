@@ -15,7 +15,7 @@ Findings should be updated in place when corrected. Every material finding shoul
 - `claim-evidence-matrix.md`: what each source actually supports and what it does not establish.
 - `gap-validation-audit.md`: falsifiable gap hypothesis, closest prior art, search protocol, stop rule, and pivot criteria; includes pre-cutoff prior art excluded from the RRL.
 - `source-search-log.md`: dated exact queries, repositories/patents searched, outcomes, evidence levels, and remaining search limitations.
-- `research-cost-estimate.md`: conditional PHP research budget under the researcher-set ₱50,000 total ceiling, EARIST thermal-power-trainer asset lead, price references, calibration/test fees, and pressure-equipment compliance costs.
+- `research-cost-estimate.md`: conditional PHP research budget under the researcher-set ₱40,000 total ceiling (₱10,000 per member × four members), EARIST thermal-power-trainer asset lead, price references, calibration/test fees, and pressure-equipment compliance costs.
 
 - `unverified-literature-leads.md`: potentially relevant grey-literature items that must be authenticated before citation.
 
