@@ -1413,3 +1413,11 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - Refined Research Question 1 to distinguish measured physical properties from determined calorific values. The steady-state fuel-energy method now requires a laboratory-determined or calculated as-fired NCV/LHV rather than implying that LHV must be measured directly.
 - Confirmed the basis-explicit GCV/NCV equations state the 2.442 MJ/kg-water latent-heat correction and require GCV/NCV in MJ/kg. No assumed hydrogen content is used.
 - Typst CI run 46889509817 passed and published the current 39-page A4 PDF at source commit 20b74465a29e6c3e06729727f93bb504631b27ff. Extracted text confirms the revised question, LHV wording, and units. No visual review was performed.
+
+
+## 2026-12-02 — M-98 final basis and energy-rate clarification
+
+- Added the 25 °C reference condition for the 2.442 MJ/kg-water latent-heat correction and stated that GCV/NCV values must be in MJ/kg.
+- Added explicit fuel-energy rate conversions: kg/h × MJ/kg gives MJ/h, divided by 3.6 for kW; kg/s × MJ/kg gives MJ/s (MW), multiplied by 1000 for kW. Shaft, auxiliary, and fuel-input terms must use the same power unit.
+- Clarified that NCV/LHV may be laboratory-reported or calculated from measured GCV/HHV, hydrogen, moisture, and ash on consistent bases; it is not assumed to be directly measured.
+- Typst CI run 46889864338 passed and published the current 39-page A4 PDF at source commit c09d5a4d0a8a37c985ff8eac2db347d44f74d6bc. Text extraction verified the corrected wording and equations. No visual review was performed.
