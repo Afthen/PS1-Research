@@ -297,6 +297,7 @@ International studies provide additional detail on atomization, burner design, s
 }
 #set text(size: 12pt)
 
+#pagebreak()
 === WCO Steam Production and Steam-Assisted Combustion
 
 #{
