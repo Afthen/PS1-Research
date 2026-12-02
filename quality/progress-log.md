@@ -376,3 +376,10 @@ This file is the durable, chronological record of meaningful repository work. Ke
 - At 80% power, illustrative independent runs per group are 63 (f=0.25), 26 (f=0.40), 17 (f=0.50), 12 (f=0.60), and 8 (f=0.80). At 3 or 5 runs/group, power remains low even for large effects; these counts are appropriate for shakedown, not confirmatory claims.
 - The manuscript now states α=0.025 for conservative power planning and Holm step-down adjustment for the two final primary-outcome tests. The actual sample remains blocked on pilot variance and a pre-specified practically meaningful difference.
 - Method recommendation commit: `68753d904f2f207add2bcb6677922be2ad6b9a29`; manuscript commit: `764048ec98b0cd25fb9d42514d4751abe1d74b17`. Typst CI is pending.
+
+
+## 2026-12-02 — Additional official ISAT U burner thesis lead
+
+- The official ISAT U undergraduate-thesis catalogue also lists *Used oil Burner with automatic ignition* by Balandra, Calabit, and Fernandez (2023), BSEE, call no. 0909 B171 2023.
+- Fuel type is not specified in the catalogue, so this is recorded as a local burner/ignition lead only. It is not counted as WCO literature or added to Chapter II until the full thesis is obtained and the fuel is verified.
+- Updated the unverified-literature register, RRL verification queue, and adversarial audit (M-58).
