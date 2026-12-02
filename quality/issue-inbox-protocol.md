@@ -1,0 +1,26 @@
+# GitHub issue inbox protocol
+
+**Message title convention:** `[AGENT INBOX] <short imperative or decision>`
+
+Example: `[AGENT INBOX] Make Philippine RRL sources outnumber international sources`
+
+Use the repository's **Agent inbox message** issue template. One issue should contain one coherent instruction or decision. Include links and acceptance criteria when they matter. Do not put secrets or credentials in issues.
+
+## Agent polling rule
+
+While an agent session is actively working on this repository, the agent must:
+
+1. Check open issues titled with the exact `[AGENT INBOX]` prefix before starting work.
+2. After **each completed micro-step** (a discrete inspection, source verification, coherent edit, commit, or validation), immediately search open issues again before beginning the next micro-step.
+3. If a new inbox issue exists, pause the current task at the next safe boundary, read the full issue and comments, and handle the new instruction before resuming.
+4. If multiple inbox issues are waiting, process them in creation order unless an issue explicitly marks itself `Blocking` or the user explicitly gives a different priority. A blocking instruction takes precedence.
+5. Acknowledge the issue with an interpretation and planned action. After implementation, comment with exact files/decisions, commit SHA(s), test/build status, and any remaining limitations. Close only when the requested work is complete; otherwise leave open and explain the blocker.
+6. Re-check the inbox after responding to an issue and before returning to the interrupted task.
+
+## Important execution limitation
+
+GitHub Issues are a durable **message queue**, not a live connection to an already-running ChatGPT session. Creating an issue does not, by itself, wake an agent, deliver a message into a chat, or guarantee background execution. The agent can poll and react to new issues only while an active session/tool workflow is running or when a later session is started and checks the inbox. No claim of continuous background monitoring should be made unless a separate, explicitly configured automation actually provides it.
+
+## Current working branch
+
+For the current hardening mission, work on `research-hardening`. Push every coherent change promptly. Do not merge to `main` until the acceptance criteria in the project context are met and the user authorizes/requests the merge.
