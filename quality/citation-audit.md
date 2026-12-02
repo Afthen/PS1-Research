@@ -2,7 +2,7 @@
 
 **Audit date:** 2026-12-02  
 **Manuscript:** `manuscript/revised_proposal.typ`  
-**Scope:** Existence and bibliographic metadata of the 35 references currently listed in the manuscript, plus consistency of in-text author citations. The audit register also retains screened/excluded source leads. Selected high-risk/closest-comparator claims have been checked against full text; this is not yet a claim-by-claim full-text audit of every statement.
+**Scope:** Existence and bibliographic metadata of the 36 references currently listed in the manuscript, plus consistency of in-text author citations. The audit register also retains screened/excluded source leads. Selected high-risk/closest-comparator claims have been checked against full text; this is not yet a claim-by-claim full-text audit of every statement.
 
 ## Findings
 
