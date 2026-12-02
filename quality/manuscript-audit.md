@@ -301,3 +301,14 @@ The manuscript previously said only “a suitable calorimetric method,” withou
 - The journal describes itself as peer-reviewed, but its SINTA 3 accreditation starts at Vol. 7 No. 2 (2023); this Vol. 7 No. 1 (2022) article is not labelled SINTA 3 accredited.
 - Author identity requires final verification: the PDF byline says “Nurhikmah Wahab,” while OJS metadata and the publisher's recommended citation use “Nurhikmah Hikmah” / “Hikmah, N.” The manuscript provisionally follows the publisher-recommended citation; the discrepancy is recorded in the citation audit.
 - Chapter II international count increases from 11 to 12; the local majority remains 15 to 12. The bounded gap is narrowed to a controlled, measured WCO inlet-temperature factor and useful pressurized steam output, pending authentication of the USM and ISAT U thesis leads.
+
+
+## J. Adjacent UNTAG Cirebon steam-prototype thesis records — 2026-12-02
+
+Official UNTAG Cirebon repository records identify three 2025 S1 Mechanical Engineering theses with steam-generation prototypes: Wiguna (2025), *Rancang Bangun Prototype Pembangkit Listrik Tenaga Uap Dengan Memanfaatkan Gravitasi Air*; Komaruddin (2025), *Analisa Kinerja Pada Alat Prototype Pembangkit Listrik Tenaga Uap*; and Subagja (2025), *Pembuatan Prototipe Pembangkit Listrik Tenaga Uap Dengan Memanfaatkan Gravitasi Air*. Their abstracts describe gravity-assisted boiler/circulation arrangements, a turbine/alternator, and prototype performance measurement. The Komaruddin abstract, Chapter I, and bibliography are accessible, but its complete report is restricted; Wiguna and Subagja full reports were not located in the public search.
+
+The records may represent related student work or different prototypes in the same institutional laboratory. The accessible metadata does not establish shared hardware, sequential project stages, or independence. Do not count all three as independent experimental studies or merge them into one lineage without full-text comparison. They are not WCO-fired; steam is used for electrical power generation rather than being delivered as useful process steam. They are adjacent local engineering context, not direct evidence against the proposed WCO burner-inlet-temperature experiment.
+
+Official records: https://eprints.untagcirebon.ac.id/id/eprint/157/ ; https://eprints.untagcirebon.ac.id/id/eprint/232/ ; https://eprints.untagcirebon.ac.id/id/eprint/281/.
+
+**Disposition:** Retain in the internal source register. Do not add to the Chapter II count or submission bibliography until relevance and lineage treatment are explicitly settled. The related WCO-preheater thesis records by Wibowo and Marwanto (with Purnomo index-only) remain a separate possible project cluster; their abstracts do not establish controlled burner-inlet temperature or useful pressurized steam output.
