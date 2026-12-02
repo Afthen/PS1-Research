@@ -2,11 +2,11 @@
 
 **Audit date:** 2026-12-02  
 **Manuscript:** `manuscript/revised_proposal.typ`  
-**Scope:** Existence and bibliographic metadata of the 38 references currently listed in the manuscript, plus consistency of in-text author citations. The audit register also retains screened/excluded source leads and does not imply that every lead is part of the submitted bibliography. Selected high-risk/closest-comparator claims have been checked against full text; this is not yet a claim-by-claim full-text audit of every statement.
+**Scope:** Existence and bibliographic metadata of the 40 references currently listed in the manuscript, plus consistency of in-text author citations. The audit register also retains screened/excluded source leads and does not imply that every lead is part of the submitted bibliography. Selected high-risk/closest-comparator claims have been checked against full text; this is not yet a claim-by-claim full-text audit of every statement.
 
 ## Findings
 
-- The current manuscript bibliography contains 38 cited entries. The source register also retains screened/excluded leads for audit traceability; those are not all in the submission bibliography. Each has a located publisher, official institutional, journal, legal, library, or other primary metadata record, but verification depth differs: some are full-text inspected, some are abstract/catalogue-only, and some still require full-text claim checks. This is an existence/metadata audit, not proof that every manuscript claim is supported.
+- The current manuscript bibliography contains 40 cited entries. The source register also retains screened/excluded leads for audit traceability; those are not all in the submission bibliography. Each has a located publisher, official institutional, journal, legal, library, or other primary metadata record, but verification depth differs: some are full-text inspected, some are abstract/catalogue-only, and some still require full-text claim checks. This is an existence/metadata audit, not proof that every manuscript claim is supported.
 - One material bibliographic error was found: the manuscript attributed the second author of Gad et al. (2021) as Abd-Elgawad. The publisher identifies the authors as M. S. Gad, Ahmed Mahfouz, and Ahmed Emara.
 - The manuscript's in-text citation for that work also named the wrong author. Both have been corrected.
 - In-text citations for works with three or more authors have been normalized to APA 7's `et al.` form.
@@ -104,6 +104,9 @@ The existence and text of Rule 1160 and RA 8495 are verified against the Supreme
 
 | Rozzia et al. (2011) | Official ENEA/CIRTEN technical report (NNFISS-LP3-032; RdS/2011/50), September 2011. Sections 6.2.2–6.2.6 (pp. 89–93) describe separating, throttling, combined separating/throttling, and electrical calorimeters. The report states that throttling alone is limited to high-quality steam and recommends at least 5 °C downstream superheat for confidence; a separator can be used upstream for wetter steam. | https://iris.enea.it/retrieve/dd11e37c-d7e6-5d97-e053-d805fe0a6f04/NNFISS-LP3-032.pdf |
 
+
+| Bureau of Agriculture and Fisheries Standards (2020) | Official PNS/BAFS PABES 302:2020 PDF verified. Title, issuing agency, year, scope, Table 1 minimum scale of accuracy (1% of measured value for rotational speed and torque), and Annex A Prony-brake option inspected. This is a four-wheel tractor/PTO test standard, not a steam-expander requirement. | https://amtec.uplb.edu.ph/wp-content/uploads/2021/01/BPS-End_FWT_MoT.pdf |
+| Bureau of Agriculture and Fisheries Standards (2024) | Official PNS/BAFS 397:2024 PDF verified. Scope is reciprocating internal-combustion engines up to 20 kW for agricultural/biosystems purposes; the standard requires regular calibration/physical checks and describes stabilized dynamometer testing. Full-text search found no torque/speed accuracy values; prior attribution of ±1% torque and ±0.5% speed was incorrect and has been withdrawn. | https://amtec.uplb.edu.ph/wp-content/uploads/2025/01/PNS-BAFS-397-2024-Internal-Combustion-Engine-%E2%80%94-Methods-of-Test.pdf |
 
 ## Final bibliography-to-citation reconciliation — 2026-12-02
 
