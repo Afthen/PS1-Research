@@ -1064,4 +1064,4 @@ Commits: README `b3d95967055d4b034574dc1243bc68c1bcb8eb0f`; cost register `ebb86
 - Moved Asmoro out of the manuscript RRL and bibliography. Its gasification-only study is retained in internal notes as an auxiliary-energy example but is not counted in the core RRL.
 - The 2022 JUSTEK Nugroho version is treated as the same project lineage and is not separately cited; use the valid 2021 JMIO DOI only.
 - Updated the manuscript synthesis/table/gap statement, bibliography, RRL balance audit, claim-evidence matrix, citation audit, manuscript audit, gap audit, master plan, and project context.
-- Preserved 8 Philippine/local + 7 international core RRL studies and the 31-entry manuscript bibliography. No new international row was added.
+- Preserved 8 Philippine/local + 7 international core RRL studies and the 31-entry manuscript bibliography. No new international row was added. Typst CI run 46863274505 compiled every .typ source successfully and published the refreshed proposal PDF to the typst-preview branch.
