@@ -376,3 +376,16 @@ The USM micro-steam-generator lead remains unauthenticated after public-source s
 - Typst CI for the bibliography/synthesis layout commit passed; the later DOST corporate-author citation and PROJECT_CONTEXT-only updates still require the next CI check.
 
 **Disposition:** RRL and bibliography visual review passes for the inspected pages. Full-document contact-sheet/typography review remains open.
+
+
+### M-60 — S2: local boiler-design thesis identified; abstract pressure basis is ambiguous
+
+The official Universitas Pancasakti Tegal repository identifies Nur Yasin (2024), *Perancangan Tabung Boiler Untuk Pembuatan Mesin Uap*, a Mechanical Engineering thesis. The abstract describes an LPG-fired wet-steam generator and reports 17 psi operating pressure alongside a separate 100 psi “internal pressure,” a 5 mm alloy-steel shell, an 85% joint coefficient, and SolidWorks static-analysis results including a safety factor of 22. Chapters I–III and references/appendices are listed publicly; Chapters IV–V are restricted.
+
+**Challenge:** The abstract does not explain whether 100 psi is a design, test, or other internal pressure, nor reconcile it with the 17 psi operating value. It does not expose the applicable ASME code section/edition, design calculation basis, material certification, weld examination, relief-device sizing, inspection, or regulatory approval. The abstract's safety-factor claim is not proof of code compliance.
+
+**Disposition:** Added to the internal prior-art register and claim-evidence matrix as local boiler-design context only. It is LPG-fired, not WCO-fired, and does not test the proposed fuel-temperature factor; do not add it to the WCO RRL or bibliography and do not use its dimensions/pressure/thickness/safety factor as design benchmarks. Full technical review would require the accessible document and independent qualified code review. Source: https://repository.upstegal.ac.id/9642/.
+
+### Issue #13 — atmospheric steam usefulness clarified; end-use still unresolved
+
+The researcher asked whether non-pressurized steam is useful. Atmospheric saturated steam is approximately 100 °C and can serve direct, nearby applications such as steaming/cooking, cleaning, humidification, and low-temperature heating. It cannot be conveyed along a steam pipe under its own pressure and is not equivalent to a pressurized process-steam utility. The pressure requirement must follow the actual intended task, not be chosen to protect a novelty claim. The agent replied in issue #13 with references from Spirax Sarco, TLV, and ASHRAE and asked the researcher to identify the steam's intended use. No pressure boundary or novelty claim is to be finalized until that decision is received.
