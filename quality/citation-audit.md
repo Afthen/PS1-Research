@@ -6,7 +6,7 @@
 
 ## Findings
 
-- The current manuscript bibliography contains 31 cited entries. The source register also retains screened/excluded leads for audit traceability; those are not all in the submission bibliography. Each has a located publisher, official institutional, journal, legal, library, or other primary metadata record, but verification depth differs: some are full-text inspected, some are abstract/catalogue-only, and some still require full-text claim checks. This is an existence/metadata audit, not proof that every manuscript claim is supported.
+- The current manuscript bibliography contains 34 cited entries. The source register also retains screened/excluded leads for audit traceability; those are not all in the submission bibliography. Each has a located publisher, official institutional, journal, legal, library, or other primary metadata record, but verification depth differs: some are full-text inspected, some are abstract/catalogue-only, and some still require full-text claim checks. This is an existence/metadata audit, not proof that every manuscript claim is supported.
 - One material bibliographic error was found: the manuscript attributed the second author of Gad et al. (2021) as Abd-Elgawad. The publisher identifies the authors as M. S. Gad, Ahmed Mahfouz, and Ahmed Emara.
 - The manuscript's in-text citation for that work also named the wrong author. Both have been corrected.
 - In-text citations for works with three or more authors have been normalized to APA 7's `et al.` form.
