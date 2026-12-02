@@ -1594,3 +1594,10 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - No unsupported numerical benchmark, source-scope mismatch, or missing evidence-register link requiring a manuscript correction was identified. Existing source limitations remain stated; no core RRL or bibliography changes were made (8 local / 7 international; 38 references).
 - Retained documented author-metadata discrepancies for Hikmah (2022) and Sudarno et al. (2025); manuscript citations follow the publisher-recommended or primary-PDF/official-thesis-supported forms already recorded in the citation audit.
 - M-97's two Chapter I background citations remain deliberately deferred to the post-Phase 03/04 rewrite. M-81 and the remaining design/instrumentation/statistical/safety audit are still open.
+
+
+## 2026-12-02 — M-107 synchronized brake-power data reduction
+
+- Cross-checked the manuscript's brake-power calculation against the engineering measurement plan. The plan already required calculating instantaneous power from matched torque/speed samples and averaging those products over the steady-state interval; the manuscript did not state that averaging rule explicitly.
+- Added the rule to Chapter III and documented why multiplying separately averaged torque and speed is not generally equivalent when both fluctuate. If synchronized acquisition is unavailable, the approximation and uncertainty impact must be recorded.
+- Added M-107 to the manuscript audit and Phase 04.6.3 tracker. No instrument or acquisition system is assumed to be selected; synchronization and time-base validation remain open. Typst CI verification is pending.
