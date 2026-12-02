@@ -24,12 +24,14 @@ Project Study 1 research repository for the design, fabrication, and experimenta
 | Indicative WCO characterization tests (one sample bundle) | ₱7,490 |
 | One temperature-probe/indicator calibration allowance | ₱3,250 |
 | **Currently identifiable external-service subtotal** | **₱10,740** |
-| 15% reserve on that subtotal only | ₱1,611 |
-| **Partial planning allowance** | **₱12,351** |
+| Two additional viscosity-temperature points (provisional, 2 × ₱840) | ₱1,680 |
+| **Three-point service subtotal** | **₱12,420** |
+| 15% reserve on that subtotal only | ₱1,863 |
+| **Partial three-point planning allowance** | **₱14,283** |
 
 **Important:** This is a partial estimate, not the total prototype budget.
 
-The ₱12,351 figure excludes the boiler/pressure boundary, burner, pump, steam expander, brake/dynamometer, pressure and flow instruments, power analyzer, fabrication, safety inspection/testing, transport, consumables, and equipment not available through EARIST. The all-in cost is **not yet determinable**.
+The ₱14,283 figure provisionally includes a three-point WCO-viscosity screening allowance; ITDI must confirm whether the ₱840 Brookfield fee is charged per temperature point. The one-point baseline is ₱12,351 including the 15% reserve. Both figures exclude the boiler/pressure boundary, burner, pump, steam expander, brake/dynamometer, pressure and flow instruments, power analyzer, fabrication, safety inspection/testing, transport, consumables, and equipment not available through EARIST. The all-in cost is **not yet determinable**.
 
 - **Detailed line items and assumptions:** [quality/research-cost-estimate.md](quality/research-cost-estimate.md)
 - **Inventory status:** EARIST's current ME laboratory inventory, calibration status, serviceability, and student access have not been publicly verified. Do not assume equipment is available until the lab custodian confirms it.
