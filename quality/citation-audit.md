@@ -6,7 +6,7 @@
 
 ## Findings
 
-- All 28 listed works were located through publisher, official institutional, journal, legal, or catalogue records.
+- The register contains 39 entries. Each has a located publisher, official institutional, journal, legal, library, or other primary metadata record, but verification depth differs: some are full-text inspected, some are abstract/catalogue-only, and some still require full-text claim checks. This is an existence/metadata audit, not proof that every manuscript claim is supported.
 - One material bibliographic error was found: the manuscript attributed the second author of Gad et al. (2021) as Abd-Elgawad. The publisher identifies the authors as M. S. Gad, Ahmed Mahfouz, and Ahmed Emara.
 - The manuscript's in-text citation for that work also named the wrong author. Both have been corrected.
 - In-text citations for works with three or more authors have been normalized to APA 7's `et al.` form.
@@ -50,7 +50,7 @@
 | Susilawati et al. (2020) | Verified: title, authors, *Journal of Physics: Conference Series*, volume 1700, article 012052, DOI | https://iopscience.iop.org/article/10.1088/1742-6596/1700/1/012052 |
 | Turns (2012) | Verified: 3rd edition, publisher and year | https://books.google.com/books/about/An_Introduction_to_Combustion.html?id=idM8twAACAAJ |
 | White (2016) | Verified: 8th edition, publisher and year | https://books.google.com/books/about/Fluid_Mechanics.html?id=7AEzjwEACAAJ |
-| Wibowo et al. (2023) |
+| Wibowo et al. (2023) | Verified: publisher article and PDF inspected; PDF title page lists seven authors, while the publisher HTML citation widget lists one. Journal, volume/issue, pages 95–106, title, and DOI recorded. Similar 1/2/3 mm nozzle configurations and pressure/time results to Yulianto (2022) suggest a possible shared project lineage, pending full-text comparison. | https://doi.org/10.24905/jureng.v14i1.39 |
 | Wibowo (2025) | Verified: official UNTAG Cirebon repository record and abstract; thesis title, author, year, institution, WCO preheater and reported abstract results | https://eprints.untagcirebon.ac.id/id/eprint/280/ |
  Verified: full publisher PDF; seven authors on PDF title page, Vol. 14 No. 1, pages 95–106, DOI. Publisher HTML citation widget lists only Hadi Wibowo, so author metadata conflict is recorded. | https://engineering.upstegal.ac.id/index.php/Jureng/article/download/39/32/71 |
 | Wirawan et al. (2017) | Verified: full article PDF; WCO preheating temperature, pressure, droplet-size results, authors, pages and DOI | https://www.enggjournals.com/ijet/docs/IJET17-09-04-250.pdf |
