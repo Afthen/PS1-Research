@@ -135,7 +135,7 @@ The repository pins Typst **0.15.1** in GitHub Actions. With Typst 0.15.1 instal
 bash scripts/check-typst.sh
 ```
 
-CI compiles every `.typ` source, uploads PDFs as workflow artifacts, and publishes the latest proposal preview to the orphan `typst-preview` branch. Source files remain authoritative; generated PDFs are not committed to the working branch.
+On every push to `research-hardening` that changes a `.typ` source or anything under `manuscript/`, CI compiles every Typst source, uploads PDFs as workflow artifacts, and publishes the latest proposal preview to the orphan `typst-preview` branch. The README's **Latest PDF** link points to that branch. Source files remain authoritative; generated PDFs are not committed to the working branch. This is a build/publish step, not a visual-review step.
 
 ## Working rules
 
