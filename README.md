@@ -67,3 +67,8 @@ The script compiles every `.typ` source to a temporary output directory. CI uplo
 ## Important limitations
 
 The proposal is not yet approved by the adviser, the test facility and WCO supplier are not confirmed, treatment temperatures remain to be established experimentally, and pressure-equipment requirements require qualified engineering determination. The manuscript's exact Arial Narrow formatting is also pending a properly licensed, embeddable font solution.
+
+
+## Timing limitation
+
+GitHub Actions documents a five-minute minimum schedule interval; scheduled runs can also be delayed or dropped under load. Push-triggered checks only run on branches containing this workflow. Therefore the 140-second threshold is a detection threshold, not a guaranteed two-minute notification SLA for every branch. See https://docs.github.com/en/actions/reference/workflows-and-actions/workflow-syntax#onschedule and https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows#schedule.
