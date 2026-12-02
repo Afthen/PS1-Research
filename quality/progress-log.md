@@ -1523,3 +1523,9 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - Updated stale current-state 33-entry statements to 38 where appropriate, and corrected the Louis (2017) status: it is now cited as a Chapter III method-only rope-brake precedent and included in the 38-entry bibliography, but remains outside the 8/7 core RRL.
 - Preserved explicitly dated historical snapshots (31, 33, and 37 entries) in the progress and citation logs rather than rewriting their historical record.
 - No source was added or removed; this was an evidence-register consistency pass.
+
+
+## 2026-12-02 — Preview provenance refresh
+
+- Updated the root README and canonical project context to point to the current Typst preview source commit `b5ebb13e584cf625730cb24052c6ce415e049cec`, which contains the M-106 manuscript correction.
+- Verified against the `typst-preview` branch README and successful Typst CI run 46899929349. Earlier preview SHAs remain in dated history as historical build records.
