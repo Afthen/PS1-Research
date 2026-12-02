@@ -110,6 +110,18 @@ These are catalogue observations, not binding quotations. The final selection mu
 
 Low-cost hobby load-cell/HX711 kits and generic thermocouple probes appear in Philippine retail listings, but those listings do **not** establish suitable accuracy, overload rating, temperature/pressure compatibility, calibration traceability, or fitness for safety-critical measurement. They are not accepted as substitutes for calibrated instrumentation or pressure-rated controls.
 
+## 4A. Pressure-equipment compliance and safety cost risk
+
+A steam expander requires a pressure-rated boiler and steam circuit. This is not a normal student-fabrication allowance.
+
+- DOLE Occupational Safety and Health Standards 2020, Rule 1160, defines a steam boiler and states that no boiler may be installed or operated in the Philippines without the required permit. Applications for new installations require manufacturer data, working drawings, foundation/design computations, installation/location plans, and processing with an available professional mechanical engineer. Locally fabricated boilers require design drawings, computations, and specifications.
+- A miniature boiler is not automatically exempt from boiler rules. The actual classification and permit route must be confirmed with DOLE and the institution's PME.
+- Published RS Philippines catalogue examples for industrial steam safety/relief valves were approximately **₱26,700–₱81,600**, depending on model, size, and set pressure. This is a price reference only; the actual valve must be selected for boiler capacity, steam service, code, and set pressure.
+- Boiler/pressure-vessel fabrication, code-compliant fittings, NDT/hydrostatic testing, installation, inspection, permit fees, and professional sign-off remain **TBD**. Obtain written quotations only after the expander and pressure envelope are selected.
+- Do not use a generic low-cost relief valve or an improvised pressure vessel. If EARIST's thermal-power trainer is unavailable, pause procurement until the PME/vendor/DOLE route is clear.
+
+Regulatory source: DOLE Occupational Safety and Health Standards 2020, Rule 1160 (Boiler), https://oshc.dole.gov.ph/wp-content/uploads/2020/12/OSH-Standard-2020.pdf#page=74.
+
 ## 5. EARIST equipment-availability audit
 
 No current public inventory was found that confirms which specific Mechanical Engineering laboratory instruments are available, serviceable, calibrated, bookable, or accessible to this student group. Therefore, every item in the list below remains **availability unknown** until confirmed by the relevant laboratory custodian.
@@ -157,6 +169,12 @@ For each new amount, record source URL, quote date, quantity, specification, shi
 
 - DOST-ITDI, *Testing and Analysis / Standard Test Fees*: https://itdi.dost.gov.ph/technical-services-fees/testing-and-analysis/ — published liquid-fuel and fats/oils analysis fees used above. Method suitability for raw WCO still requires laboratory confirmation.
 - DOST-MIRDC, *In-house Calibration Services*: https://mirdc.dost.gov.ph/in-house-testing-services-2/ ; 2025 Citizens Charter fee table: https://mirdc.dost.gov.ph/wp-content/uploads/2025/06/MIRDC_Citizens_Charter.pdf#page=62 — published thermocouple probe/wire and temperature-indicator calibration fees.
+- DOST-ITDI National Metrology Division calibration fees: https://itdi.dost.gov.ph/technical-services-fees/nmd-calibration-fees/ — published load-cell/proving-ring, pressure-gauge, tachometer, digital thermometer, and thermocouple calibration fees.
+- EARIST FY2023 Annual Procurement Plan, page 54: https://earist.edu.ph/wp-content/uploads/2023/02/EARIST-APP-FY-2023.pdf — Thermal Power Plant Trainer, ₱12M ABC including ₱10M CHED grant, Q2/Q3 2023 schedule; this is a plan, not proof of delivery.
+- EARIST President's Corner: https://www.earist.education/presidents-corner — reports the ₱10M CHED grant.
+- DOLE Occupational Safety and Health Standards 2020, Rule 1160 (Boiler): https://oshc.dole.gov.ph/wp-content/uploads/2020/12/OSH-Standard-2020.pdf#page=74 — boiler definitions and permit/design requirements.
+- RS Philippines product catalogue: https://ph.rs-online.com/ — catalogue checks for pressure transmitters/gauges, industrial thermocouples, and steam safety valves.
+- element14 Philippines product catalogue: https://ph.element14.com/ — catalogue check for the KERN 6 N force gauge.
 - EARIST, *Indicative Annual Procurement Plan FY 2026*: https://earist.edu.ph/wp-content/uploads/Indicative-Annual-Procurement-Plan-2026.pdf — planned equipment entries, not a current lab inventory.
 - EARIST, *Annual Report 2020*: https://earist.edu.ph/wp-content/uploads/annual_final2020.pdf — Institute Science Laboratory rehabilitation record.
 - CHED BSME program standards (laboratory facilities/equipment section): https://www.cmu.edu.ph/wp-content/uploads/2023/07/CMO-PSG.-COE-Bachelor-of-Science-in-Mechanical-Engineering.pdf — program-level facility requirements, not proof of current EARIST stock.
