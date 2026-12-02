@@ -7,12 +7,15 @@
   paper: "a4",
   margin: 20mm,
   numbering: "1",
-  header: context align(right)[#text(size: 8pt, fill: luma(100))[PROJECT STUDY 1 | REVISED PROPOSAL]],
-  footer: context align(center)[#text(size: 9pt)[#counter(page).display("1")]],
+  header: context align(right)[#text(size: 12pt, fill: luma(100))[PROJECT STUDY 1 | REVISED PROPOSAL]],
+  footer: context align(center)[#text(size: 12pt)[#counter(page).display("1")]],
 )
-#set text(font: "Libertinus Serif", size: 11pt, lang: "en", spacing: 200%, top-edge: "ascender", bottom-edge: "descender")
+#set text(font: "Libertinus Serif", size: 12pt, lang: "en", spacing: 200%, top-edge: "ascender", bottom-edge: "descender")
 #set par(justify: true, leading: 0em, spacing: 0.65em, first-line-indent: 1.15em)
 #set heading(numbering: none)
+#show heading.where(level: 1): set text(size: 12pt, weight: "bold")
+#show heading.where(level: 2): set text(size: 12pt, weight: "bold")
+#show heading.where(level: 3): set text(size: 12pt, weight: "bold", style: "italic")
 #set table(
   stroke: 0.5pt + luma(175),
   inset: 5pt,
@@ -25,30 +28,30 @@
   #v(18mm)
   #text(size: 12pt, weight: "bold")[REPUBLIC OF THE PHILIPPINES] \
   #text(size: 12pt, weight: "bold")[EULOGIO “AMANG” RODRIGUEZ INSTITUTE OF SCIENCE AND TECHNOLOGY] \
-  #text(size: 10pt)[Nagtahan, Sampaloc, Manila 1008] \
-  #text(size: 11pt, weight: "bold")[COLLEGE OF ENGINEERING]
+  #text(size: 12pt)[Nagtahan, Sampaloc, Manila 1008] \
+  #text(size: 12pt, weight: "bold")[COLLEGE OF ENGINEERING]
   #v(25mm)
-  #text(size: 18pt, weight: "bold", hyphenate: false)[
+  #text(size: 12pt, weight: "bold", hyphenate: false)[
     DESIGN, FABRICATION, AND EXPERIMENTAL EVALUATION OF AN INTEGRATED WASTE COOKING OIL COMBUSTION–STEAM GENERATION SYSTEM: EFFECT OF FUEL PREHEATING TEMPERATURE
   ]
   #v(12mm)
   #text(size: 12pt)[A Project Study 1 Proposal]
-  #text(size: 11pt)[In Partial Fulfillment of the Requirements for the Course Project Study 1]
+  #text(size: 12pt)[In Partial Fulfillment of the Requirements for the Course Project Study 1]
   #v(16mm)
-  #text(size: 11pt, weight: "bold")[Submitted to:]
-  #text(size: 11pt)[Engr. Mark Nino Javier]
+  #text(size: 12pt, weight: "bold")[Submitted to:]
+  #text(size: 12pt)[Engr. Mark Nino Javier]
   #v(8mm)
-  #text(size: 11pt, weight: "bold")[Submitted by:]
-  #text(size: 11pt)[Barotilla, Mark Neil C.]
-  #text(size: 11pt)[Dangka, Iman E.]
-  #text(size: 11pt)[Enriquez, Ernest Jan]
-  #text(size: 11pt)[Malgapo, Mark Justin]
+  #text(size: 12pt, weight: "bold")[Submitted by:]
+  #text(size: 12pt)[Barotilla, Mark Neil C.]
+  #text(size: 12pt)[Dangka, Iman E.]
+  #text(size: 12pt)[Enriquez, Ernest Jan]
+  #text(size: 12pt)[Malgapo, Mark Justin]
   #v(16mm)
-  #text(size: 11pt)[December 2, 2026]
+  #text(size: 12pt)[December 2, 2026]
 ]
 #pagebreak()
 
-#align(center)[#text(size: 14pt, weight: "bold")[ACKNOWLEDGMENT]]
+#align(center)[#text(size: 12pt, weight: "bold")[ACKNOWLEDGMENT]]
 #v(8pt)
 The researchers gratefully acknowledge the guidance of their project adviser and the support of the College of Engineering faculty and staff throughout the preparation of this proposal. The researchers also thank their families for their encouragement and the prospective partner establishment and laboratory personnel whose cooperation will be important to the eventual conduct of the study. Any individual or organization that provides material, technical, or laboratory assistance will be properly acknowledged in the final manuscript.
 #pagebreak()
@@ -139,7 +142,7 @@ The conceptual framework treats fuel preheating temperature at the burner inlet 
   [WCO temperature measured immediately upstream of the burner atomizer at three empirically selected levels: $T_1$, $T_2$, and $T_3$.],
   [*Primary:* steam-generation rate and overall system energy efficiency. *Supporting:* WCO consumption rate, specific fuel consumption, uninterrupted operating duration, flameout count, fuel-feed interruptions, nozzle-clogging events, and exhaust-gas temperature.],
 )
-#align(center)[#text(size: 9pt, style: "italic")[Table 1. Relationship among controlled conditions, the independent variable, and measured responses.]]
+#align(center)[#text(size: 12pt, style: "italic")[Table 1. Relationship among controlled conditions, the independent variable, and measured responses.]]
 
 The expected mechanism is that changing the burner-inlet fuel temperature changes WCO viscosity and may alter fuel delivery and atomization. These changes can influence combustion stability and the rate at which heat is transferred to feedwater. The direction and magnitude of the net effect on steam production and overall efficiency remain empirical questions.
 
@@ -234,7 +237,7 @@ The Philippine studies below are grouped by their contribution to the proposed w
 
 === WCO Supply, Feedstock, and Conversion Context
 
-#set text(size: 8.5pt)
+#set text(size: 12pt)
 #table(
   columns: (1.15fr, 2.65fr, 2.2fr),
   [*Study / setting*], [*Method or reported evidence*], [*Relevance and limitation*],
@@ -248,12 +251,12 @@ The Philippine studies below are grouped by their contribution to the proposed w
   [Beron et al. (2024), Mindoro State University MIMAROPA], [Used vacuum-fryer WCO from the Food Innovation Center; applied activated-charcoal filtration and biodiesel processing/characterization.], [Defined local food-processing feedstock; biodiesel pathway, not direct WCO combustion.],
   [Pepito et al. (2026), University of Science and Technology of Southern Philippines], [Evaluated ethanol-derived WCO biodiesel in a forced-draft commercial burner against LPG; reported 19.46% thermal efficiency.], [Recent local ME burner study; fuel is biodiesel, not raw WCO, and no pressurized steam was measured.],
 )
-#set text(size: 11pt)
+#set text(size: 12pt)
 
 #pagebreak()
 === Philippine Stove, Burner, and Industrial R&D
 
-#set text(size: 8.5pt)
+#set text(size: 12pt)
 #table(
   columns: (1.15fr, 2.65fr, 2.2fr),
   [*Study / setting*], [*Method or reported evidence*], [*Relevance and limitation*],
@@ -264,7 +267,7 @@ The Philippine studies below are grouped by their contribution to the proposed w
   [DOST-PCIEERD / Xavier University project (2024 listing), Cagayan de Oro], [Official project list records design, fabrication, and testing of a waste-oil porous-media burner for noodle production; project ran 2023–2025.], [Direct local industrial burner R&D; public listing gives objectives, not completed technical results.],
   [Simpao et al. (2026), University of Southeastern Philippines], [Compared WCO, waste engine oil, and a 50:50 blend in a commercial TOYA stove; assessed WBT performance, combustion, and emissions.], [Recent local waste-oil stove study; no WCO temperature factor or steam output; household-collected WCO.],
 )
-#set text(size: 11pt)
+#set text(size: 12pt)
 
 The local studies establish practical Philippine relevance across WCO collection, conversion equipment, pressurized cooking stoves, and industrial burner development. Their evidence is heterogeneous: the strongest direct raw-WCO burner precedent is Namoco et al. (2017), while several engineering studies convert WCO to biodiesel and therefore cannot be treated as raw-oil combustion tests. The Gaitan thesis and DOST-PCIEERD project require final-report retrieval before their technical details can be used.
 
@@ -274,7 +277,7 @@ International studies provide additional detail on atomization, burner design, s
 
 === Fuel Conditioning, Atomization, and Burner Design
 
-#set text(size: 8.5pt)
+#set text(size: 12pt)
 #table(
   columns: (1.15fr, 2.65fr, 2.2fr),
   [*Study*], [*Method or reported evidence*], [*Relevance and limitation*],
@@ -284,12 +287,12 @@ International studies provide additional detail on atomization, burner design, s
   [Anufriev et al. (2022)], [Described liquid waste-fuel combustion with superheated-steam injection in a low-power boiler arrangement.], [Steam-assisted atomization precedent; feedstock is not established as restaurant WCO and steam is not the final product.],
   [Ho et al. (2024)], [Compared air-assisted WCO atomization with and without a heating funnel; atomization percentage increased from 71.2% to 82.9%.], [Supports heating/atomization relevance; does not establish an optimum or safe burner setpoint.],
 )
-#set text(size: 11pt)
+#set text(size: 12pt)
 
 #pagebreak()
 === WCO Steam Production and Steam-Assisted Combustion
 
-#set text(size: 8.5pt)
+#set text(size: 12pt)
 #table(
   columns: (1.15fr, 2.65fr, 2.2fr),
   [*Study*], [*Method or reported evidence*], [*Relevance and limitation*],
@@ -300,7 +303,7 @@ International studies provide additional detail on atomization, burner design, s
   [Irawan et al. (2026)], [Evaluated a steam-pressurized WCO/used-oil incinerator while varying air-inlet velocity.], [Configuration precedent only; 300 mL charge conflicts with 0.9–2.0 L tabulated consumption, and abstract/results disagree on fuel efficiency ranking.],
   [Fernanda et al. (2026)], [Calculation/CFD design of a waste-oil stove with an integrated boiler producing steam for combustion airflow; preprint and article are one lineage.], [Steam assists combustion; unresolved fuel, steam-property, and vessel-geometry calculations prevent quantitative or safety claims.],
 )
-#set text(size: 11pt)
+#set text(size: 12pt)
 
 == Comparative Synthesis
 
@@ -556,7 +559,7 @@ The final system must include pressure relief and independent pressure indicatio
 #pagebreak()
 #align(center)[#heading(level: 1, numbering: none)[REFERENCES]]
 #v(8pt)
-#set text(size: 9pt)
+#set text(size: 12pt)
 
 Abrajano, R. M. C., Gaspar, L. A. G., Fabro, G. S. R., Ramos, J. N., & Rabago, R. M. A. (2023). Waste cooking oil disposal practices of selected restaurants in Subic Bay, Olongapo and Zambales. *International Journal of Multidisciplinary: Applied Business and Education Research, 4*(4), 1173–1181. https://doi.org/10.11594/ijmaber.04.04.15
 
