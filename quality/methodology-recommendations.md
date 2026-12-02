@@ -116,7 +116,7 @@ Before calculating specific WCO consumption, express fuel mass rate in kg/h and 
 
 **Experimental design controls**
 
-- Use one characterized WCO batch and the same preparation procedure for all treatments.
+- Use one characterized WCO batch and the same preparation procedure for all treatments. Allocate sealed, labelled aliquots to independent runs where practical and avoid repeatedly heating/cooling the same oil between treatments. If reuse is unavoidable, record and balance the number of heat/cool cycles and cumulative residence time at each treatment temperature; include aliquot ID and thermal history in the raw data.
 - Control or independently measure WCO mass flow; fixed volumetric flow is not sufficient when temperature changes density and viscosity.
 - Hold the expander, the same predeclared brake-load sequence and control/stabilization rule, boiler/feedwater conditions, combustion-air supply, furnace draft/combustion-chamber pressure if draft-controlled, expander exhaust/backpressure, and auxiliary equipment consistent across treatments, or measure and account for deviations. If an air-assisted atomizer is selected, hold atomizing-air pressure/flow constant and record it separately from combustion air. If a condenser is used, hold and record exhaust/condensing pressure and cooling-water inlet temperature/flow; if atmospheric exhaust is used, document the fixed discharge arrangement. The repeated load sequence identifies the highest valid sustained power among tested points; it is not a second independent factor or a complete engine map.
 - Randomize treatment order where practical. If day, startup, or batch effects are material, block the sequence and report the block.
