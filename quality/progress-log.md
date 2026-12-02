@@ -415,3 +415,11 @@ This file is the durable, chronological record of meaningful repository work. Ke
 - Verified pages 18–22 in the rebuilt PDF: headers repeat on continuation pages and each table row remains intact. Typst CI passed on commit b5a0db049d9dbfaba5d2dc716b741507334b4c04 (run 46804327670); the PDF remains 32 A4 pages.
 - Noted one bibliography entry (Durante et al., 2023) split across pages 30–31, with the URL continuation at the top of page 31. Queued for Phase 07; not addressed while formatting is paused.
 - Researcher issue #8 clarified priority: the substantive paper is not finished. Phase 06 remains active and not passed; broad Phase 07 formatting/layout work is parked until Phase 06 exit criteria are met. The issue #3 12 pt/equation work and narrow table-pagination legibility corrections are complete; this does not constitute final manuscript acceptance.
+## 2026-12-02 — Add direct pressurized-WCO stove comparator
+
+- Retrieved and reviewed the official EduMatSains article page and full PDF for Hikmah (2022), DOI 10.33541/edumatsains.v7i1.3869.
+- Added it to Chapter II, the bibliography, claim-evidence matrix, citation audit, and RRL balance audit. The Chapter II balance is now 15 Philippine/local records to 12 international studies.
+- The study is direct prior art for pressurized WCO combustion and kerosene-assisted burner preheating. It uses a compressor receiver charged to 5 atm, air-assisted fuel pressurization/atomization, a kerosene-heated coil/stabilization chamber, primary AFR variation, thermocouple temperature measurements, and exhaust-gas analysis.
+- It does not report a controlled WCO inlet-temperature factor, useful steam output, full system energy balance, uncertainty, or repeatability. Do not claim first pressurized WCO combustion or first WCO preheating. The remaining gap is narrower and still provisional pending full-text retrieval/authentication of the USM and ISAT U leads.
+- The journal is peer-reviewed; SINTA 3 accreditation begins with Vol. 7 No. 2 (2023), so the 2022 article is not described as SINTA 3 accredited. PDF author byline and OJS citation metadata disagree; publisher-recommended “Hikmah, N.” is used provisionally.
+- Researcher-action issues #9 (USM-KCC thesis) and #10 (ISAT U theses) now track the official library retrieval requests.
