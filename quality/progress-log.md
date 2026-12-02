@@ -1608,3 +1608,10 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - Typst CI run [46904908707](https://github.com/Afthen/PS1-Research/actions/runs/46904908707) completed successfully. The job compiled every Typst source, uploaded PDFs, and published the proposal preview.
 - The `typst-preview` branch README identifies source commit `075dd3446bf69b5337d0fff2f8c7263f032f42d3`, which contains the M-107 instantaneous torque×speed averaging rule.
 - Updated the root README and canonical project context to the verified preview source and marked the M-107 Phase 04/07 records build-verified. No visual/layout inspection was performed under issue #22.
+
+
+## 2026-12-02 — Primary/secondary response hierarchy reconciled
+
+- Rechecked the manuscript's Chapter I scope and objectives against the dashboard, canonical context, governing research contract, and engineering/methodology plans. The manuscript already defines maximum sustained brake/shaft power as the **primary response** and fuel-to-shaft efficiency at the corresponding maximum-power point as the **secondary response**.
+- Corrected the active dashboard, project context, master-plan contract, engineering measurement plan, methodology recommendations, and M-81 audit summary so efficiency is no longer listed as a co-equal primary outcome. It remains the primary system-efficiency metric, but secondary in the overall research-response hierarchy.
+- No manuscript edit was needed. Historical progress-log entries retain the terminology used at the time they were written.
