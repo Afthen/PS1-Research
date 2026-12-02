@@ -583,3 +583,14 @@ A focused search for wet-steam expander test stands identified Zima, Cebula, Mor
 **Abstract-level lead:** Anufriev et al. (2022), *Energy*, article 123849, DOI 10.1016/j.energy.2022.123849. Publisher record: https://www.sciencedirect.com/science/article/pii/S0360544222007526. Abstract/highlights describe liquid hydrocarbon waste from oil production/refining, an oil-steam burner, and a 10–40 kW boiler; full text was not accessible. WCO feedstock and shaft-expander output are not established.
 
 **Disposition:** All three are adjacent, not exact comparators. Do not add them to the core RRL or bibliography. Xa and Razzaq support only the established prior-art fact that processed WCO-derived fuels have been tested on CI-engine dynamometers; Anufriev supports only abstract-level liquid-waste burner/boiler context. No change to the manuscript or bounded gap statement is warranted. The exact raw-WCO/controlled-inlet-temperature/steam-expander/direct-shaft/complete-energy-boundary combination remains provisional, not proven absent.
+
+
+## 2026-12-03 — USM-KCC Lacumbo used-oil micro-steam-generator lead
+
+**Searches:** exact title and author; title plus site:usm.edu.ph; Kidapawan campus repository/thesis catalog; site:opac.usm.edu.ph title/author.
+
+**Third-party record:** https://www.collegesidekick.com/study-docs/15867107. The two-page preview's embedded title page identifies Churchill C. Lacumbo, BSEE, University of Southern Mindanao–Kidapawan City Campus, and the title *Design and Development of Used Oil-Powered Stove with Built in Off-Grid Micro Steam Generator*. The preview describes used engine oil and cooking oil as fuel sources, a boiler, a micro-steam motor, and a generator. The platform metadata incorrectly labels the school “University of St Thomas”; only two of 23 pages are accessible and the document may be a research outline.
+
+**Institutional verification attempts:** official USM library page https://www.usm.edu.ph/student/kundo-e-pahm-learning-resource-center/ lists the university OPAC at https://opac.usm.edu.ph and USM-KCC library staff. The OPAC did not load in this pass; exact-title/author searches restricted to usm.edu.ph and opac.usm.edu.ph returned no official record.
+
+**Disposition:** High-priority local prior-art lead; not authenticated and not a bibliography source. Request full text or catalog record through USM-KCC library; see issue #31. If obtained, verify whether the study uses raw WCO alone or mixed used engine/cooking oil, whether the prototype was built and tested, burner/boiler and micro-steam-motor arrangement, fuel preheat temperature, steam conditions, direct shaft torque/speed versus generator-only output, fuel consumption, and system-efficiency boundary. No gap closure or national-absence claim until this is resolved.
