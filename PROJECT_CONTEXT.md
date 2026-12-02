@@ -297,7 +297,7 @@ The revised manuscript remains a working proposal. Its unresolved researcher-ver
 These remain open until confirmed by the researchers, adviser, qualified engineer, or available facilities:
 
 - [ ] Adviser approval of the revised research direction, title, and experimental factor.
-- [ ] Set the minimum useful shaft-power target or authorize a technically justified target derivation (issue #16); this determines expander/boiler/brake sizing and instrumentation range.
+- [ ] Verify the actual safe expander/boiler/brake/instrument inventory and derive the maximum sustained shaft-power operating point that fits the 2× budget rule (issue #16); confirm whether the conservative ≤₱20,000 base-case interpretation is correct.
 - [ ] Confirmed fabrication/testing facility and site constraints.
 - [ ] EARIST ME laboratory/workshop inventory: confirm each required instrument/facility's presence, condition, calibration status, operating limits, booking rules, and permission for this project.
 - [ ] Replace the partial PHP research-cost allowance with a complete, quote-backed budget after the apparatus and EARIST resource gaps are known.
