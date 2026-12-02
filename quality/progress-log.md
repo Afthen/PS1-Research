@@ -1477,3 +1477,10 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - Re-read the full issue #23 thread and confirmed a subsequent bot alert on `branch-inactivity-activation` reported a **140-second** threshold from six owner reactions (4 👍, 2 👎). This supersedes the previous dashboard wording that described 140 seconds as merely the next expected threshold after a 150-second run.
 - Updated the research-hardening README, master execution plan, isolated PR #24 description and README, and edited the existing agent reply in issue #23 in place. PR #24 remains open and unmerged; its five-minute scheduled scan still requires explicit review/merge to `main`. No branch was merged or modified by the notifier.
 - Commits: research README `55f8b5d620a963c17c422f790820b694098d1aac`; master plan `9cd6b728dc692c9c914fa7b91deaa32da00287a0`; PR README `4982738cbbb0f3a4549e85798acc7d5d5c1536a1`. Issue comment `7345550914` was edited in place.
+
+
+## 2026-12-02 — Branch notifier delivery guarantee clarified
+
+- Verified against GitHub's official Actions documentation that scheduled workflows have a five-minute minimum interval and may be delayed or dropped under load. Push-triggered checks only apply to branches containing the workflow file.
+- Updated README, PR #24 description/README, and the existing issue #23 agent reply. The 140-second adaptive value is an inactivity threshold, not a guaranteed two-minute end-to-end notification SLA for all branches.
+- Added a blocking decision in issue #23: accept the native best-effort five-minute scan for branches without the workflow, or authorize a separate GitHub App/webhook service for a closer two-minute window. PR #24 remains unmerged.
