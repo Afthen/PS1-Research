@@ -14,6 +14,25 @@ Set the allowable mass-flow deviation before testing, based on instrument uncert
 
 ## 2. Steam mass flow and thermodynamic state
 
+### Candidate steam-quality measurement: combined separating and throttling calorimeter
+
+A pressure-temperature pair identifies the steam state only when the state is single-phase or superheated. In the two-phase region, pressure and temperature are linked by saturation and do not identify dryness fraction. Do not assume dry saturated steam.
+
+If wet steam is possible, the candidate method is a representative steam sample through a **separating calorimeter followed by a throttling calorimeter**:
+
+1. Extract a representative sample through a properly designed sampling probe from the steam line. The sample branch, valves, fittings, separator, throttle, pressure instruments, and drains must be rated for the maximum design pressure and temperature, and reviewed by the responsible PME. Insulate the sample path to limit heat loss.
+2. The separator removes a portion of entrained liquid. Collect and weigh the separated liquid mass, \\(m_l\\).
+3. Pass the remaining sample through an insulated throttling restriction. Measure absolute pressure immediately upstream of the throttle, \\(p_s\\), and downstream pressure and temperature, \\(p_t,T_t\\). The throttling process is treated as approximately isenthalpic only when heat/work and kinetic/potential-energy changes are negligible.
+4. Confirm that the downstream state is measurably superheated. A technical ENEA report recommends at least 5 °C superheat for confidence in a throttling-calorimeter reading; the project's acceptance margin must be set from the actual sensor uncertainty and operating range. If the downstream sample remains saturated or wet, its enthalpy is not identifiable from pressure and temperature and the throttling result is invalid.
+5. Obtain (h(p_t,T_t)), (h_f(p_s)), and (h_{fg}(p_s)) from IAPWS-IF97. The quality of the partially dried stream is:
+   \\[x_t = \\frac{h(p_t,T_t)-h_f(p_s)}{h_{fg}(p_s)}\\]
+6. Condense and weigh the vapor stream leaving the separator, (m_v). Reconstruct the quality of the original sample:
+   \\[x_{main}=\\frac{m_v}{m_v+m_l}x_t\\]
+7. Repeat representative samples and include separator carryover, sample representativeness, heat loss, mass measurement, pressure, temperature, and steam-property uncertainty in the quality uncertainty budget.
+
+A throttling calorimeter alone is acceptable only if the outlet is demonstrably superheated. A separating calorimeter alone can be biased by incomplete droplet separation. If the combined arrangement is impractical or cannot meet its uncertainty requirement, select another validated calorimetric method or redesign the steam outlet to a verified superheated state. Do not infer quality from boiler pressure alone. This candidate method is based on the ENEA technical report's discussion of separating, throttling, and combined calorimeters (Rozzia et al., 2011, pp. 89–93).
+
+
 Steam mass flow may be measured with a calibrated steam meter suitable for the expected pressure, temperature, and quality, or by complete condensate collection. If condensate collection is used, demonstrate that all steam is captured and condensed, and quantify losses and collection delay.
 
 The useful steam-energy rate is:
