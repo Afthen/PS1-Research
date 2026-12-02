@@ -92,3 +92,12 @@ This file is the durable, chronological record of meaningful repository work. Ke
 - Typst CI run 46787109586 completed successfully for manuscript commit 63a7ba4f2e7e12e25785f701a3bdff4cb1e9c103.
 - Verified the generated preview branch README now points to that exact source commit. Preview: https://github.com/Afthen/PS1-Research/blob/typst-preview/revised_proposal.pdf.
 - Build success confirms compilation only; the PDF still requires full visual inspection, and the Arial Narrow 12 pt/capital-I-height typography blocker remains open.
+
+
+## 2026-12-02 — Resolved Sudarno et al. (2025) author spelling and traced thesis lineage
+
+- Located the official University of Muhammadiyah Ponorogo repository record for the 2024 undergraduate thesis by Arya Eka Rahmatulloh: https://eprints.umpo.ac.id/14757/.
+- The official repository record/front matter identifies the author as Arya Eka Rahmatulloh. This resolves the byline conflict in favor of the article PDF and thesis identity; the publisher HTML/Crossref metadata spelling “Ramatulloh” is a metadata error.
+- The thesis abstract and 2025 journal article describe the same spiral-preheated stove and three-fuel comparison with matching WCO efficiency result (54.51%). Treat them as one study lineage, not two independent experiments. Thesis Chapters II–V remain restricted; only metadata, abstract, front matter, and Chapter I are accessible.
+- Corrected the manuscript reference to “Rahmatulloh, A. E.” and updated the citation audit, manuscript audit, and literature leads.
+- Remaining: obtain restricted chapters if detailed methodology comparison is required; continue claim-to-source verification.
