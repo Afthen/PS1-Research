@@ -1979,3 +1979,10 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - Revised `manuscript/revised_proposal.typ` so only an external thermal utility or directly injected auxiliary-steam/thermal stream crossing the declared boundary contributes to `Q̇_ext`. An electrically powered heater inside the boundary is represented once by measured real power in `ΣP_aux`; its delivered process-side heat duty is not added to `Q̇_ext`.
 - Reconciled the corresponding energy-accounting paragraph in `PROJECT_CONTEXT.md` and the external-thermal-input item in `quality/researcher-verification-notes.md`. Added M-136 to `quality/manuscript-audit.md` and `quality/master-execution-plan.md`.
 - Manuscript source commit: `4e8c400d04153048f9c6e7b1155887bd789825cf`. Typst CI run [46930427479](https://github.com/Afthen/PS1-Research/actions/runs/46930427479) passed all compile, artifact-upload, and preview-publication steps. The `typst-pdfs` artifact is `15632627818`; the `typst-preview` README independently identifies the same exact source commit. No visual inspection performed under issue #22.
+
+
+### 2026-12-03 — PR #24 code review
+
+- Re-read the branch-inactivity workflow, implementation, tests, and PR discussion after polling issues #23/#27. Verified [run 46909726502](https://github.com/Afthen/PS1-Research/actions/runs/46909726502): Node tests, branch-specific wait, and rolling-comment update all passed. The remove-then-re-add owner-mention path executed successfully.
+- No blocking correctness finding was identified in the reviewed implementation. Posted a PR review comment recording the verification. GitHub rejected an `APPROVE` review because the connected account is the PR author; the comment review was accepted instead. No merge was attempted.
+- Repository-wide scheduled coverage remains inactive until the researcher authorizes and merges PR #24 to `main`; the five-minute schedule is best-effort, while push-triggered waits apply only to branches containing the workflow.
