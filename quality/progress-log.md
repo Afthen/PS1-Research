@@ -196,3 +196,9 @@ This file is the durable, chronological record of meaningful repository work. Ke
 - The Chapter II balance is now 11 Philippine/local works to 10 international works. Local literature remains the majority after deduplicating research lineages.
 - Removed 12 bibliography entries that were no longer cited after Chapter II was narrowed, including old or less relevant burner/steam studies not discussed in the final review. Their earlier source-verification notes remain in the audit trail; excluded sources are not counted as RRL or included in the submission reference list.
 - The manuscript bibliography now contains 32 entries, alphabetized. Current manuscript commit: 51fe12dbe618d29bc9f3981fadb08acb3d49bf79.
+
+
+## 2026-12-02 — Removed final uncited bibliography entry
+
+- Rechecked the manuscript reference list against in-text citations after the RRL restructuring. Removed the remaining uncited Nur Ichsan (2023) reference from the submission bibliography; its source evaluation remains in the claim-evidence audit as a screened comparator, but it is not discussed/cited in the revised manuscript.
+- The current bibliography now contains 31 entries. The source audit retains records of excluded candidates separately from the manuscript's cited reference list.
