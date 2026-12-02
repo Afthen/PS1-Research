@@ -1718,3 +1718,10 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - Compared the manuscript Safety Considerations against the engineering plan's explicit preheater safety hold points. The manuscript did not explicitly require an independent overtemperature cutout separate from the normal controller, or a fail-safe fuel shutoff if heating continues during loss of fuel flow/sensor failure.
 - Added the independent cutout, fail-safe fuel shutoff, and stop/trip criteria for sensor failure and loss of fuel flow during heating. No numerical setpoint or hardware is assumed; the heater/fuel architecture, reset logic, interlocks, and qualified PME/process-safety review remain open.
 - Typst CI/preview verification is pending. No visual inspection was performed under issue #22.
+
+
+## 2026-12-02 — M-112 Typst preview verification
+
+- Typst CI run [46913502006](https://github.com/Afthen/PS1-Research/actions/runs/46913502006) passed compilation, artifact upload, and preview publication after the M-112 safety-section correction.
+- The `typst-preview` branch README identifies manuscript source commit `c28001fececd54fe4102c277dfd42575b2edf8b3`, which includes the independent preheater overtemperature cutout, fail-safe fuel shutoff, and stop/trip criteria.
+- Updated the root README, canonical project context, and Phase 07 preview record. No visual inspection was performed under issue #22.
