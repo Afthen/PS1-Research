@@ -1833,3 +1833,15 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - Typst CI run [46919334109](https://github.com/Afthen/PS1-Research/actions/runs/46919334109) passed compilation, artifact upload, and preview publication.
 - The `typst-preview` branch README identifies source commit `c338e6bb210d8849069e896cedb9073b7417d8f0`; the current manuscript blob matches that source. No visual/layout inspection was performed under issue #22.
 - Updated the README dashboard, canonical project context, and Phase 07 preview record. No condenser arrangement or pressure range was assumed.
+
+
+## 2026-12-02 — M-121 powered furnace-draft/exhaust auxiliary energy
+
+- M-119 added conditional furnace-draft monitoring, but the system electrical boundary did not explicitly include a separate induced-draft/exhaust fan or powered draft-control device. If the selected burner/boiler uses one, omitting it would understate steady-state energy input and overstate fuel-to-shaft efficiency.
+- Added any separate induced-draft/exhaust fan or powered draft-control device to the system boundary and true-power-analyzer row. The same device must not be counted twice if the combustion-air blower also provides the draft function. Updated the engineering plan, methodology recommendations, cost register, audit, README, project context, and researcher verification checklist. No separate fan is assumed; the actual arrangement remains unselected.
+
+## 2026-12-02 — M-121 Typst preview verification
+
+- Typst CI run [46919730497](https://github.com/Afthen/PS1-Research/actions/runs/46919730497) passed compilation, artifact upload, and preview publication.
+- The `typst-preview` branch README identifies source commit `7e7c16562ab7d9ff2bf97471e1914ee98f101a33`; the current manuscript blob matches that source. No visual/layout inspection was performed under issue #22.
+- Updated the README dashboard, canonical project context, and Phase 07 preview record. No separate induced-draft fan or additional electrical load was assumed.
