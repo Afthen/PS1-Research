@@ -68,7 +68,7 @@
 
 ## Unverified Philippine thesis lead — public search exhausted
 
-A third-party mirror exposes an excerpt of a document titled *Design and Development of Used Oil-Powered Stove with Built In Off-Grid Micro Steam Generator*, attributed in the document text to Churchill C. Lacumbo and a BS Electrical Engineering thesis at the University of Southern Mindanao–Kidapawan City Campus. The mirror metadata inconsistently lists University of St. Thomas and a different course; no authenticated official catalogue record or full text was located in the public-source search. The excerpt is not authenticated. The researcher cannot contact USM, and no outreach is requested. **Disposition:** exclude from the RRL, bibliography, and technical claims; retain only as an unresolved internal prior-art risk. Do not cite the mirror or claim that no similar Philippine work exists. See issue #9 (closed) and quality/unverified-literature-leads.md.
+A two-page preview of a 23-page third-party file titled *Design and Development of Used Oil-Powered Stove with Built in Off-Grid Micro Steam Generator* was inspected. The embedded title page identifies Churchill C. Lacumbo, BSEE, and the University of Southern Mindanao–Kidapawan City Campus; the document may be a thesis manuscript/research outline, not a completed thesis. The preview says used engine oil and cooking oil are fuel sources and boiler steam drives a micro-steam motor/generator for electricity generation. It exposes no methods/results, fuel-inlet temperature, steam conditions, measured torque/speed, or system-energy boundary. College Sidekick metadata inconsistently lists University of St. Thomas and a different course. The official USM OPAC was inaccessible and no authenticated official catalogue record/full text was located. The researcher cannot contact USM, and no outreach is requested. **Disposition:** exclude from the RRL, bibliography, and technical claims; retain only as an unresolved internal prior-art risk. Do not cite the mirror or claim that no similar Philippine work exists. See issue #9 (closed) and quality/unverified-literature-leads.md.
 
 ## M-98 — lower/net calorific value calculation and reporting basis
 
@@ -80,7 +80,7 @@ A third-party mirror exposes an excerpt of a document titled *Design and Develop
 1. Obtain and inspect the full text of Fernanda et al. (2026) to reconcile the abstract's reported steam rate, heating power, and fuel-consumption rate.
 2. Verify the full method and instrument details in Wirawan et al. (2017), especially the provenance and test method for the cited 309 °C flash point.
 3. Inspect the full text of all sources where only abstracts or bibliographic records were available before making detailed numerical comparisons.
-4. Continue the Philippine thesis/repository search before making a national novelty claim.
+4. Continue public-source Philippine thesis/repository searches before making a national novelty claim; do not request researcher contact for the USM or ISAT U leads (issues #9, #10, and #17).
 
 
 ## Additional Philippine records screened (not all included in the current core RRL)
