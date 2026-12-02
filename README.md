@@ -12,9 +12,9 @@
 | Execution plan | [Master plan](quality/master-execution-plan.md) |
 | Manuscript | [Revised Chapters I–III](manuscript/revised_proposal.typ) |
 | Core RRL | 8 Philippine/local + 7 international; 45 bibliography entries |
-| Costed partial | ₱14,800.50 trimmed package including M-145 paired moisture checks; omits density, acid value, insoluble solids, and ash-if-needed; **not** all-in |
+| Costed partial | ₱14,800.50 including M-145 paired moisture checks; partial, not all-in |
 | Latest preview | [Compiled PDF](https://github.com/Afthen/PS1-Research/blob/typst-preview/revised_proposal.pdf) |
-| Preview build | **Stale / dispatch pending** — last successful run [46940625338](https://github.com/Afthen/PS1-Research/actions/runs/46940625338) covers source `9d91f2f5834cc01d22e9219fe3cc979e4a5f9581`; last manuscript-changing commit `6ff05302d8c74d039860b7849502700300eaef08` (blob `d6bfbbeaadd8766b1a94df540c7aef8d0a777b85`) remains the current manuscript source; later branch commits are documentation-only. Dispatch the latest `research-hardening` branch head; verify it still contains this manuscript blob. This manuscript blob is not yet in the PDF. See [issue #29](https://github.com/Afthen/PS1-Research/issues/29). |
+| Preview build | **Stale** — last successful run [46940625338](https://github.com/Afthen/PS1-Research/actions/runs/46940625338); manuscript source `6ff05302d8c74d039860b7849502700300eaef08` is not in the PDF. Dispatch current branch head; see [issue #29](https://github.com/Afthen/PS1-Research/issues/29). |
 | Submission status | **Not ready** — facility, safe apparatus, budget, regulatory route, and adviser approval remain open |
 
 ## Research contract
@@ -31,7 +31,7 @@
 
 - [ ] **Facility and cost feasibility:** [issue #15](https://github.com/Afthen/PS1-Research/issues/15) — EARIST inventory/access and qualified test route remain unverified.
 - [ ] **Statistical framing:** [issue #28](https://github.com/Afthen/PS1-Research/issues/28) — H0/H1 inferential design or descriptive exploratory evaluation.
-- [ ] **Research gap:** provisional after M-143 and the 3 Dec adjacent comparator screen; the USM-KCC Lacumbo lead remains unauthenticated after public-only search, and no researcher contact is requested ([issue #9](https://github.com/Afthen/PS1-Research/issues/9)). See [gap-validation audit](quality/gap-validation-audit.md).
+- [ ] **Research gap:** provisional; USM-KCC lead unauthenticated; no researcher contact requested. See [issue #9](https://github.com/Afthen/PS1-Research/issues/9) and [gap audit](quality/gap-validation-audit.md).
 - [ ] **Manuscript lock:** visual review is deferred until the researcher declares the manuscript final; [issue #22](https://github.com/Afthen/PS1-Research/issues/22) is closed with that instruction.
 
 ## Key records
