@@ -589,7 +589,6 @@ Abrajano, R. M. C., Gaspar, L. A. G., Fabro, G. S. R., Ramos, J. N., & Rabago, R
 
 Ali, I. F. (2024). *Pengaruh penggunaan filter zeolit pada minyak jelantah terhadap hasil pembakaran* [Undergraduate thesis, Universitas Lampung]. Digital Library Universitas Lampung. https://digilib.unila.ac.id/83292/3/digilib%20ali%20imrhan%20tanpa%20pembahasan%20-%20Ali%20Imrhan.pdf
 
-Nugroho, A. S., Rahayu, A. T., & Rubiandana, N. A. (2021). Studi eksperimental pengaruh diameter nozzle terhadap pembakaran bahan bakar [Experimental study of the effect of nozzle diameter on fuel combustion]. *Jurnal Mesin Industri & Otomotif, 2*(2), 21–26. https://doi.org/10.46365/jmio.v2i02.435
 
 Balaria, F. E., Pascual, M. P., Crisostomo, V. S., Reyes, C. J., & Cawagas, G. D. (2021). Disposal of waste cooking oil of restaurants and eateries: A potential hazard to the environment. *International Journal of Advanced Engineering, Management and Science, 7*(1), 16–18. https://doi.org/10.22161/ijaems.71.3
 
@@ -628,6 +627,7 @@ Magnaye, R. C., Briones, C. F. B., Fillartos, W. R. L., Otsuki, M. E., & Rada, F
 Magnaye, R. C., Repollo, N. A. M., Manarin, S. M. P., Mendoza, D. M. Z., & Regondola, E. D. (2023). Design and development of a portable biodiesel reactor using aeration-assisted alkali catalyzed transesterification of waste cooking oil. *International Research Journal on Innovations in Engineering, Science and Technology, 9*, 6–12. https://ojs.batstate-u.edu.ph/index.php/IRJIEST/article/view/91
 
 Namoco, C. S., Jr., Comaling, V. C., & Buna, C. C., Jr. (2017). Utilization of used cooking oil as an alternative cooking fuel resource. *ARPN Journal of Engineering and Applied Sciences, 12*(2), 435–442. https://www.arpnjournals.org/jeas/research_papers/rp_2017/jeas_0117_5637.pdf
+Nugroho, A. S., Rahayu, A. T., & Rubiandana, N. A. (2021). Studi eksperimental pengaruh diameter nozzle terhadap pembakaran bahan bakar [Experimental study of the effect of nozzle diameter on fuel combustion]. *Jurnal Mesin Industri & Otomotif, 2*(2), 21–26. https://doi.org/10.46365/jmio.v2i02.435
 
 Pepito, M. L. M. B., Acierto, J. V., Raiz, K. M. S., Sambaan, L. E. J., & Tabasa, A. M. S. (2026). Performance evaluation of ethanol-derived waste cooking oil biodiesel in a forced-draft commercial burner system. *Innovation in Engineering, 3*(1), 55–68. https://doi.org/10.58712/ie.v3i1.44
 
