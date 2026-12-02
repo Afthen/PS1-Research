@@ -573,3 +573,17 @@ The publisher record for Hussain, M. N., and Singh, P. H. (2022), *Performance a
 **Unresolved:** The full article was not accessible. The abstract does not describe the apparatus, define the applied load, identify the prime mover, or specify how/where brake power was measured. It does not establish a steam expander, dynamometer, torque transducer, or direct shaft measurement. Do not infer a boiler-to-shaft system from the title/abstract. The fuel is WCO-derived biodiesel blended with petroleum diesel, not raw WCO.
 
 **Disposition:** Retain as an abstract-only adjacent prior-art lead and pursue full text if accessible. Do not cite/count it in the 8-local/7-international core RRL or bibliography, and do not use its unverified brake-power wording as evidence that the proposed raw-WCO steam-to-shaft experiment has already been performed.
+
+ 
+### M-84 — S2: Pepito et al. (2026) is a local biodiesel-burner comparator, but its efficiency omits blower electricity and several claims require qualification
+
+The full open-access article by Pepito et al. (2026), *Innovation in Engineering*, 3(1), 55–68, DOI 10.58712/ie.v3i1.44, was inspected. It evaluates ethanol-derived WCO biodiesel in a forced-draft commercial burner using a 1 L open-vessel water-boiling test against LPG. It reports 19.46% thermal efficiency, 0.401 L/h fuel consumption, 22.3 ppm CO, and 0 ppm HC.
+
+**Method/data limitations:**
+- The burner uses a 12 V, 2.94 A blower (nominal 35.3 W if those are operating ratings). Actual blower electrical power is not measured, and the stated thermal-efficiency denominator includes fuel energy only. It is not an auxiliary-inclusive system efficiency.
+- The paper labels 1.48 MJ/L as specific fuel consumption, but its equation defines total energy supplied divided by volume of water boiled; this is an energy-per-water-volume index, not conventional fuel-specific consumption.
+- The text treats zero HC as proof of complete combustion, although CO is 22.3 ppm and NOx/SOx were not measured. Do not repeat the complete-combustion claim.
+- The 165.85 g crude biodiesel mass per 100 g WCO is attributed by the authors to residual ethanol; density is 0.9756 g/mL (above the cited ASTM D6751 range) and pH is 10.63. The product is not demonstrated to meet the full biodiesel standard.
+- Equation 8's fuel-mass notation does not clearly distinguish mass from mass flow. The reported thermal efficiency is the authors' open-vessel WBT result, not a validated benchmark for a steam/shaft system.
+
+**Disposition:** Retain in the 8-local core RRL as a relevant local WCO-derived-biodiesel burner/WBT study, but qualify its reported efficiency and fuel properties. It uses biodiesel rather than raw WCO and does not measure useful steam, shaft torque/power, or fuel-to-shaft efficiency. Do not use its 19.46% as a design target or its results as evidence of raw-WCO steam-to-shaft performance.
