@@ -57,7 +57,7 @@ See the [gap-validation audit](quality/gap-validation-audit.md), [RRL balance au
 3. **Phase 03 — engineering feasibility:** verify expander, brake/torque/speed measurement, fuel mass-flow control, steam state/flow, uncertainty, and the PME/DOLE route.
 4. **Phase 05/06:** revise the manuscript as one coherent scope change only after the evidence and feasibility gates; then complete adversarial and visual review.
 
-The maximum-power objective and 2× budget interpretation are recorded in [issue #16](https://github.com/Afthen/PS1-Research/issues/16) (closed). The computation-first response to the statistics question is in [issue #19](https://github.com/Afthen/PS1-Research/issues/19) (answered and closed). Dashboard readability was requested in [issue #20](https://github.com/Afthen/PS1-Research/issues/20).
+The maximum-power objective and 2× budget interpretation are recorded in [issue #16](https://github.com/Afthen/PS1-Research/issues/16) (closed). The computation-first response to the statistics question is in [issue #19](https://github.com/Afthen/PS1-Research/issues/19) (answered and closed). Dashboard readability was improved in response to [issue #20](https://github.com/Afthen/PS1-Research/issues/20) (closed).
 
 ## Project records
 
