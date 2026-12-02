@@ -77,3 +77,10 @@ The current compact-table Chapter II contains **13 Philippine/local studies or r
 | Javier et al. (2024) | MSEUF completed institutional engineering project; used coconut cooking oil converted to biodiesel in a prototype machine with stated 30 L capacity, followed by engine combustibility test. | Full report access restricted; abstract only. | Local WCO processing equipment and engine-fuel context, not raw-WCO combustion. |
 
 | Nur Ichsan (2023) | Indonesian Mechanical Engineering thesis; jet stove tested used oil, WCO, and blend with water-vapor injection. WCO abstract values: 1 L water evaporation 8.75 min, fuel consumption 0.17 mL/s, power 248.23 W, reported efficiency 0.36. | Steam is injected into the flame as combustion assistance; fuel type is compared, not WCO inlet temperature. Chapters IV–V restricted; abstract also reports 1.01 efficiency for used oil, indicating calculation/boundary concern. | Close WCO/steam-assisted combustion comparator; not pressurized useful-steam output and not reliable quantitative efficiency benchmark. |
+
+
+## Pre-cutoff prior art retained for gap validation only
+
+| Source | What the inspected source supports | What it does not establish / limits | Manuscript treatment |
+|---|---|---|---|
+| Sjaffriadi & Sasongko (2011) | 3rd APTECS proceedings paper describes the BPPT biofuel pressure stove; dual fuel tanks; kerosene-assisted startup/preheating; WCO tank pressure above 2 bar; 2 kg water-boiling tests over 30 min; reported 55–60% combustion efficiency and 0.8–3.54 kW output. | Pre-2017, therefore outside the researcher's ten-year RRL window. The paper is a technology-introduction/diffusion account; reported performance is not necessarily comparable or independently validated. It does not establish pressurized steam as a separately delivered useful product. | Internal prior-art warning only. Excluded from Chapter II and submission bibliography. Prevents broad claims of first WCO pressure stove or first WCO water-boiling test. |
