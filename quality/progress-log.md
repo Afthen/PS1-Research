@@ -1845,3 +1845,10 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - Typst CI run [46919730497](https://github.com/Afthen/PS1-Research/actions/runs/46919730497) passed compilation, artifact upload, and preview publication.
 - The `typst-preview` branch README identifies source commit `7e7c16562ab7d9ff2bf97471e1914ee98f101a33`; the current manuscript blob matches that source. No visual/layout inspection was performed under issue #22.
 - Updated the README dashboard, canonical project context, and Phase 07 preview record. No separate induced-draft fan or additional electrical load was assumed.
+
+
+## 2026-12-02 — M-81 decision queued in GitHub inbox
+
+- Created [issue #28 — Resolve H0/H1 inference path](https://github.com/Afthen/PS1-Research/issues/28) using the repository's Agent inbox template. It asks the researcher to choose between (A) retaining formal H0/H1 with an approved independent-run inferential plan or (B) reframing as a descriptive exploratory engineering evaluation without significance claims.
+- Posted an `[AGENT REPLY]` interpretation and recommendation. The decision is high priority after facility/run-feasibility and adviser/statistician gates; no isolated manuscript/statistics edit was made.
+- Added issue #28 to the README dashboard, canonical project context, M-81 audit disposition, and Phase 04 execution plan. Acceptance criteria prohibit inventing a test or sample size before pilot/design evidence.
