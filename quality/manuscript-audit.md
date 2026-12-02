@@ -20,17 +20,17 @@ Repeated future-tense procedural phrasing such as “the researchers will” and
 
 **Verified:** The latest CI run successfully compiled the Typst source using Typst 0.15.1. The output is a 24-page A4 PDF. Sampled pages show no obvious clipping or missing text.
 
-**Not compliant with the stated document specification:**
+**Historical non-compliance at the initial audit source commit:**
 
-- Global text is set to Libertinus Serif, 11 pt, rather than the requested Arial Narrow, 12 pt.
-- References are explicitly reduced to 9 pt.
-- Running header and footer use 8 pt and 9 pt.
-- Word spacing is set to 200%, creating visibly excessive spacing on the cover and some justified lines.
-- The cover's author list is compressed into one long line.
-- The requested capital-I-height base word spacing has not been measured or implemented.
-- The available font archive was not suitable for repository/CI use because it contained only a Bold face and had restricted embedding metadata. Do not commit or embed it without a valid licence.
+- Global text was set to Libertinus Serif, 11 pt, rather than the requested Arial Narrow, 12 pt.
+- References were explicitly reduced to 9 pt.
+- Running header and footer used 8 pt and 9 pt.
+- Word spacing was set to 200%, creating visibly excessive spacing on the cover and some justified lines.
+- The cover's author list was compressed into one long line.
+- The requested capital-I-height base word spacing had not been measured or implemented.
+- The available font archive was not suitable for repository/CI use because it contained only a Bold face and had restricted embedding metadata.
 
-Do not claim that the current PDF satisfies the required typography. Resolve font licensing and implementation first, then recompile and inspect the complete PDF.
+These findings describe the initial audited source, not the current branch head. The font-family and word-spacing blockers remain open; the uniform 12 pt and equation-height follow-up is recorded in Section G below.
 
 ## C. Adversarial findings
 
@@ -271,3 +271,15 @@ The official ISAT U Library undergraduate-thesis catalogue lists *Used oil Burne
 The manuscript previously said only “a suitable calorimetric method,” without specifying a workable measurement path. A candidate combined separating-and-throttling calorimeter is now described. The separator removes and weighs entrained liquid; the remaining sample is throttled; downstream absolute pressure and temperature determine its enthalpy only if it is measurably superheated; the quality of the original sample is reconstructed from the separated-liquid and condensed-vapor masses. The ENEA/CIRTEN report NNFISS-LP3-032 (Rozzia et al., 2011, pp. 89–93) describes separating, throttling, and combined calorimeters and recommends at least 5 °C downstream superheat for confidence.
 
 **Disposition:** Method principle and conditional equations are now specified in the manuscript. This does not validate the apparatus. Operating pressure, expected quality, sampling representativeness, pressure-rated sample line/components, sensor ranges, uncertainty, and qualified PME/DOLE review remain blocking inputs. The 5 °C value is a reference guideline, not a substitute for the project's uncertainty-based acceptance margin.
+
+
+## G. Uniform 12 pt and full-height equation typography — 2026-12-02
+
+**Status:** Uniform ordinary-text sizing and equation visual-height matching implemented; full institutional typography remains blocked by the unlicensed Arial Narrow route and incorrect base word spacing.
+
+- Body, headings, tables, captions, references, headers, and footers are all declared at 12 pt. Headings are differentiated by bold/italic weight and paragraph hierarchy, not larger type.
+- The bundled New Computer Modern Math face is explicitly set to 12.056 pt. The measured lowercase x glyph bounds are 433/1000 em for Libertinus Serif Regular and 431/1000 em for New Computer Modern Math; 12 × 433/431 = 12.0557 pt. The rendered PDF uses NewCMMath-Book for regular math glyphs, whose x-height is also 431/1000 em. This matches visible lowercase equation height to the 12 pt body text rather than matching nominal em-square sizes.
+- All fractions are forced to display style. The two calorimeter quality fractions were moved from inline prose into centered display equations so full-height numerators and denominators do not create irregular paragraph line boxes.
+- PDF text extraction reports 12.0 pt for ordinary text and 12.056 pt for main math glyphs. The 8.439 pt and 6.028 pt spans are ordinary subscript/nested-subscript math styles, not reduced body text.
+- Commit 66ef0fe303b21ba60d04a39b161a00a4c85bfbcb; Typst CI run 46803350850 passed. The 32-page A4 PDF was visually inspected on pages 5–7 and 24–25; displayed fractions are full-height and no clipping was observed on those pages.
+- **Still open:** Arial Narrow regular/bold/italic licensing and embedding; replacing spacing: 200% with the required measured capital-I-height base word spacing; full-PDF visual inspection. Do not claim complete institutional-format compliance.
