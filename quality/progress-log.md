@@ -369,3 +369,10 @@ This file is the durable, chronological record of meaningful repository work. Ke
 - Full-document contact-sheet review identified that the internal “Researcher Verification Notes — Not Part of the Submission Copy” page was still appended to the submission PDF and listed in the TOC. Preserved all 13 items in `quality/researcher-verification-notes.md` and removed the section from `manuscript/revised_proposal.typ` so the main PDF is a submission-only artifact.
 - The same full-page review found a standalone closing brace before the references. Traced it to an overly broad previous wrapper replacement and removed it in manuscript commit `c60531d02484c0e741e08d7d29dcc58c3c5e4711`.
 - Notes file commit: `f813c39b8e78928410eee8ec13017e3fa86379ce`; manuscript cleanup commit: `6ed665f7912bcafce07383f14952863973748a84`. Build and final PDF check pending.
+
+## 2026-12-02 — Two-outcome sample-size sensitivity
+
+- Replaced the single-outcome α=0.05 sensitivity table with a conservative two-primary-outcome planning table using Bonferroni α=0.025 per outcome and three groups.
+- At 80% power, illustrative independent runs per group are 63 (f=0.25), 26 (f=0.40), 17 (f=0.50), 12 (f=0.60), and 8 (f=0.80). At 3 or 5 runs/group, power remains low even for large effects; these counts are appropriate for shakedown, not confirmatory claims.
+- The manuscript now states α=0.025 for conservative power planning and Holm step-down adjustment for the two final primary-outcome tests. The actual sample remains blocked on pilot variance and a pre-specified practically meaningful difference.
+- Method recommendation commit: `68753d904f2f207add2bcb6677922be2ad6b9a29`; manuscript commit: `764048ec98b0cd25fb9d42514d4751abe1d74b17`. Typst CI is pending.
