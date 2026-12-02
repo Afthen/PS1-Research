@@ -12,6 +12,7 @@ Project Study 1 research repository for the design, fabrication, and experimenta
 - **Project continuity:** [`PROJECT_CONTEXT.md`](PROJECT_CONTEXT.md)
 - **Master execution plan:** [`quality/master-execution-plan.md`](quality/master-execution-plan.md) — durable phase hierarchy, exit criteria, current status, and execution rules.
 - **Open researcher blocker:** [Issue #15 — EARIST facility inventory/access](https://github.com/Afthen/PS1-Research/issues/15). The shaft-power optimization decision in [issue #16](https://github.com/Afthen/PS1-Research/issues/16) is implemented and closed; its numerical maximum remains dependent on #15.
+- **Agent inbox:** [Issue #19 — computation vs statistical inference](https://github.com/Afthen/PS1-Research/issues/19) has been answered; it remains open for researcher follow-up. Planning now treats calculated engineering outputs and measurement uncertainty as primary, with formal inference conditional.
 
 - **Progress log:** [`quality/progress-log.md`](quality/progress-log.md)
 - **Baseline consolidation:** [PR #1 — merged](https://github.com/Afthen/PS1-Research/pull/1)
