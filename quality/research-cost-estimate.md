@@ -6,12 +6,12 @@
 
 ## Executive estimate
 
-The currently identifiable external-service floor is **₱10,740**:
+The currently identifiable one-point external-service baseline is **₱10,740**:
 
 - **₱7,490** for one indicative WCO characterization bundle using published DOST-ITDI fee entries.
 - **₱3,250** as a provisional temperature-measurement calibration allowance: one 0–200 °C thermocouple probe/wire service and one temperature-indicator service using published DOST-MIRDC rates.
 
-A 15% planning reserve on this limited subtotal is ₱1,611, giving **₱12,351**. This is only a partially costed research-services allowance. It is **not** the total project budget and excludes the boiler, burner, expander, pressure-rated piping/valves/safety devices, fuel-delivery hardware, brake/dynamometer, electrical instrumentation, fabrication, inspection, transport, consumables, and any equipment EARIST cannot lend.
+For a more realistic three-point viscosity screening profile, provisionally add two further Brookfield-viscosity measurements at ₱840 each (₱1,680), subject to ITDI confirming whether the fee is charged per temperature point and whether one sample can be used. This gives a provisional three-point service subtotal of **₱12,420** and, with a 15% reserve of ₱1,863, a **₱14,283 partial planning allowance**. The ₱12,351 figure remains the one-point baseline only. These are partially costed research-services allowances. It is **not** the total project budget and excludes the boiler, burner, expander, pressure-rated piping/valves/safety devices, fuel-delivery hardware, brake/dynamometer, electrical instrumentation, fabrication, inspection, transport, consumables, and any equipment EARIST cannot lend.
 
 Do not present ₱12,351 as the total cost of the machine. A defensible all-in estimate is blocked until the EARIST inventory is checked, the expander and load are selected, the pressure-equipment design is reviewed by a licensed PME, and supplier quotations are obtained.
 
@@ -19,13 +19,13 @@ Do not present ₱12,351 as the total cost of the machine. A defensible all-in e
 
 | Item | Published fee | Budget quantity | Planning amount | Evidence / qualification |
 |---|---:|---:|---:|---|
-| Specific gravity of fats/oils | ₱500 | 1 sample | ₱500 | DOST-ITDI lists AOAC 985.19. |
-| Brookfield viscosity | ₱840 | 1 sample | ₱840 | DOST-ITDI lists this fee; confirm range, spindle, temperature control, and suitability for the actual WCO. |
+| Specific gravity of fats/oils | ₱500 | 1 sample (200 mL listed) | ₱500 | DOST-ITDI lists AOAC 985.19. |
+| Brookfield viscosity | ₱840 | 1 sample (1 L listed) | ₱840 | DOST-ITDI lists ASTM D 2564/1084; confirm range, spindle, temperature control, whether the fee is per temperature point, and suitability for the actual WCO. |
 | Moisture/volatile matter | ₱450 | 1 sample | ₱450 | DOST-ITDI fats-and-oils listing; confirm whether this method is adequate for the study's dehydration acceptance criterion. |
-| Free fatty acid/acid number | ₱400 | 1 sample | ₱400 | DOST-ITDI lists AOAC 940.28. |
-| Flash point (Pensky-Martens closed cup) | ₱700 | 1 sample | ₱700 | DOST-ITDI lists ASTM D93; confirm matrix/method applicability with the laboratory. |
-| Heating value | ₱1,500 | 1 sample | ₱1,500 | DOST-ITDI lists ASTM D240. ASTM D240 is scoped to liquid hydrocarbon fuels; the laboratory must confirm a validated method for raw WCO before booking. |
-| CHN elemental analysis | ₱3,100 | 1 sample | ₱3,100 | DOST-ITDI lists CHN combustion analysis; confirm hydrogen reporting basis and whether the result is suitable for the intended LHV calculation. |
+| Free fatty acid/acid number | ₱400 | 1 sample (200 mL/analyte listed) | ₱400 | DOST-ITDI lists AOAC 940.28. |
+| Flash point (Pensky-Martens closed cup) | ₱700 | 1 sample (500 mL listed) | ₱700 | DOST-ITDI lists ASTM D93; confirm matrix/method applicability with the laboratory. |
+| Heating value | ₱1,500 | 1 sample (100 mL listed) | ₱1,500 | DOST-ITDI lists ASTM D240. ASTM D240 is scoped to liquid hydrocarbon fuels; the laboratory must confirm a validated method for raw WCO before booking. |
+| CHN elemental analysis | ₱3,100 | 1 sample (100 mL listed) | ₱3,100 | DOST-ITDI lists CHN combustion analysis; confirm hydrogen reporting basis and whether the result is suitable for the intended LHV calculation. |
 | **Indicative characterization subtotal** |  |  | **₱7,490** | One sample per listed test; repeat tests, extra samples, preparation, and shipping are excluded. |
 
 **Method warning:** Published fee availability does not establish that every listed petroleum/fats-and-oils method is technically valid for this waste-oil matrix. The laboratory must confirm sample quantity, preparation, range, method scope, reporting basis, and whether the results can support the intended calculations. In particular, do not treat an ASTM D240 result as a raw-WCO LHV without a validated basis; it is normally a gross/HHV-type measurement and LHV needs a justified derivation.
@@ -50,7 +50,19 @@ The actual treatment-temperature range is not yet selected. If the eventual rang
 | 15% planning reserve on the subtotal only | ₱1,611 |
 | **Partial planning allowance** | **₱12,351** |
 
-The reserve is a budgeting allowance, not a supplier quote. It does not cover the unpriced machine or equipment categories below.
+The reserve is a budgeting allowance, not a supplier quote. The base bundle contains only one measurement per listed test. It does not cover repeatability replicates, additional viscosity-temperature points, multiple WCO batches, or the unpriced machine/equipment categories below.
+
+### Three-point viscosity screening scenario (provisional)
+
+| Component | Amount |
+|---|---:|
+| One-point characterization + one temperature-channel calibration baseline | ₱10,740 |
+| Two additional Brookfield viscosity points (2 × ₱840, assumed per-point fee) | ₱1,680 |
+| **Three-point service subtotal** | **₱12,420** |
+| 15% planning reserve | ₱1,863 |
+| **Partial three-point planning allowance** | **₱14,283** |
+
+This scenario is more appropriate for preliminary viscosity-versus-temperature screening across three candidate treatment levels, but it is not a confirmed ITDI quotation. Ask ITDI whether multiple temperature readings are charged as separate tests, whether a single sample volume is sufficient, and whether a different method/instrument is recommended for WCO. Do not mistake three characterization points for the final experimental replicate count.
 
 ## 4. Equipment and fabrication — not yet responsibly priceable
 
@@ -105,7 +117,7 @@ For each new amount, record source URL, quote date, quantity, specification, shi
 ## 7. Public price and facility references
 
 - DOST-ITDI, *Testing and Analysis / Standard Test Fees*: https://itdi.dost.gov.ph/technical-services-fees/testing-and-analysis/ — published liquid-fuel and fats/oils analysis fees used above. Method suitability for raw WCO still requires laboratory confirmation.
-- DOST-MIRDC, *In-house Calibration Services*: https://mirdc.dost.gov.ph/in-house-testing-services-2/ — published thermocouple probe/wire and temperature-indicator calibration fees.
+- DOST-MIRDC, *In-house Calibration Services*: https://mirdc.dost.gov.ph/in-house-testing-services-2/ ; 2025 Citizens Charter fee table: https://mirdc.dost.gov.ph/wp-content/uploads/2025/06/MIRDC_Citizens_Charter.pdf#page=62 — published thermocouple probe/wire and temperature-indicator calibration fees.
 - EARIST, *Indicative Annual Procurement Plan FY 2026*: https://earist.edu.ph/wp-content/uploads/Indicative-Annual-Procurement-Plan-2026.pdf — planned equipment entries, not a current lab inventory.
 - EARIST, *Annual Report 2020*: https://earist.edu.ph/wp-content/uploads/annual_final2020.pdf — Institute Science Laboratory rehabilitation record.
 - CHED BSME program standards (laboratory facilities/equipment section): https://www.cmu.edu.ph/wp-content/uploads/2023/07/CMO-PSG.-COE-Bachelor-of-Science-in-Mechanical-Engineering.pdf — program-level facility requirements, not proof of current EARIST stock.
