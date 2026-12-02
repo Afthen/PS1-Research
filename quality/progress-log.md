@@ -1741,11 +1741,17 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - Updated the root README, canonical project context, and Phase 07 preview record. No visual inspection was performed under issue #22.
 
 
+## 2026-12-02 — M-114 combustion-exhaust/workplace-atmosphere correction
+
+- Added source capture and safe discharge of combustion gases/vapors/mists, an OSH-approved general/local ventilation and workplace-monitoring plan for indoor or near-occupied tests, and calibrated ambient CO/other contaminant measurements where warranted by risk assessment.
+- Added the official OSHC-hosted DOLE OSH Standards (as amended) as an n.d. reference and updated the evidence/citation registers. No numeric exposure limit, continuous-monitoring mandate, or emissions-performance claim is inferred; qualified OSH personnel set the sampling and stop/evacuation criteria.
+
+
 ## 2026-12-02 — M-115 temperature-treatment resolvability
 
 - Rechecked the treatment-level selection procedure against the measurement-uncertainty requirements. The manuscript used viscosity, flash point, equipment limits, and preliminary trials to choose T1–T3, but did not explicitly require adjacent levels to be resolvable relative to atomizer-inlet temperature uncertainty and achieved control variation.
 - Added a rule to widen treatment spacing or improve the sensor/control chain before definitive trials if combined measurement uncertainty or control variation is comparable to the level spacing. Sensor range, resolution, calibration, and response must be suitable for the selected levels.
-- Numerical T1–T3 remain blocked on feedstock characterization, equipment capability, and PME/process-safety approval. Typst CI/preview verification is pending; no visual inspection was performed under issue #22.
+- Numerical T1–T3 remain blocked on feedstock characterization, equipment capability, and PME/process-safety approval. Typst CI/preview verification completed in run [46914813614](https://github.com/Afthen/PS1-Research/actions/runs/46914813614), source commit `11a05f79825dde1f25d123d7599ecbfdb3251f1a`; no visual inspection was performed under issue #22.
 
 
 ## 2026-12-02 — M-114/M-115 Typst preview verification
