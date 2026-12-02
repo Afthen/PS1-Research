@@ -236,3 +236,10 @@ The methodology proposed deriving LHV from HHV using hydrogen content and moistu
 The feedstock-property table described flash point as supporting the permissible preheating range. That phrasing could be interpreted as treating flash point as the maximum safe operating temperature. Flash point is a test-specific flammability indicator, not a standalone safe operating limit for a heated, pressurized fuel-delivery system.
 
 **Disposition:** Reworded the table and temperature-selection procedure. The final preheat envelope must be established through qualified PME/process-safety review considering vapor generation, hot surfaces, oxygen ingress, ignition sources, pressure, and material compatibility. The flash-point test informs this assessment but does not set the safe maximum by itself.
+
+
+### M-55 — S3: Magnaye et al. (2024) preheating condition must not be transferred to raw-WCO burner setpoints
+
+The full PDF for Magnaye et al. (2024) confirms a 55–60 °C WCO preheating step, but this is part of feedstock preparation for aeration-assisted transesterification. The study varies catalyst concentration and reaction time, not burner-inlet temperature, and its product is biodiesel. It is a local pretreatment/process-design comparator, not evidence that 55–60 °C is an appropriate or safe burner preheat setpoint.
+
+**Disposition:** Corrected the RRL paragraph and marked the full text inspected. Do not transfer the reported biodiesel-process temperature to the proposed burner; select the burner temperature range from the project's own WCO characterization and safety review.
