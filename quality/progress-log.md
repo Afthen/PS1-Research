@@ -1347,9 +1347,9 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - Updated the methodology register, engineering measurement plan, and researcher verification checklist. No manuscript edit was made.
 
 
-## 2026-12-02 — Saputro et al. (2026) publisher-indexed full-introduction retrieval (M-100)
+## 2026-12-02 — Saputro et al. (2026) publisher-indexed full-introduction retrieval (M-66 update)
 
 - Rechecked the ScienceDirect publisher record for Fuel 416, 138536 (DOI 10.1016/j.fuel.2026.138536). Its indexed text now exposes the full abstract and introduction, confirming D100/B25/B50, 50–80 °C preheating, engine-speed variation, and RSM optimization of torque, power, and BSFC.
 - This is direct prior art for WCO-containing-fuel preheating linked to engine performance/optimization, but it remains an internal-combustion diesel/WCO-blend study rather than raw-WCO external combustion with a boiler/steam expander and auxiliary-inclusive fuel-to-shaft measurement.
 - The abstract's 1.07 °C optimum conflicts with the stated 50–80 °C treatments; 4,489.51 kW and 1,612 N·m at 2,779.57 rpm are unreconciled. No numerical performance value is used. Full methods/tables remain inaccessible.
-- Updated the gap audit, source-search log, manuscript audit (M-100), claim–evidence matrix, citation audit, and project context. No manuscript source changed; no core RRL count change.
+- Updated the gap audit, source-search log, manuscript audit (M-66), claim–evidence matrix, citation audit, and project context. No manuscript source changed; no core RRL count change.
