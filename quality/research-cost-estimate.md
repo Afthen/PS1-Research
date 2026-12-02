@@ -45,6 +45,16 @@ Do not present ₱12,351 as the total cost of the machine. Conditional whole-pro
 
 The actual treatment-temperature range is not yet selected. If the eventual range exceeds 0–200 °C, the 0–200 °C calibration line must be replaced with the correct range and quote. The ITDI NMD fees shown for pressure gauge, load cell, and tachometer are published reference fees but are **not included** in the ₱3,250 baseline subtotal. Calibration of the selected torque transducer, electrical power analyzer, and flow instruments remains unpriced.
 
+### Lower-cost calibration alternatives to quote before selecting the measurement chain
+
+The current official ITDI National Metrology Division fee page also lists **₱1,300** for comparative calibration of a push-pull gauge/dynamometer/low-accuracy force transducer below 0.2 kN, alongside the **₱5,800 per direction** ISO 376 load-cell/proving-ring service below 5 kN. The ₱1,300 service is explicitly a comparative, low-accuracy category and must not be assumed adequate for the small reaction forces expected from a miniature expander. Ask ITDI to confirm the applicable range, uncertainty, traceability, and whether the exact sensor/fixture is accepted before using this lower fee.
+
+DOST-MIRDC's current published in-house schedule also lists a torque meter (single direction) at ₱1,950, tachometer at ₱700, thermocouple probe/wire at ₱1,450 for 0–200 °C/first five points, and temperature indicator at ₱1,800. These are potential alternatives to the mixed ITDI/MIRDC allowance above, but the exact sensor type, calibration range, uncertainty, and certificate scope must be confirmed. A torque meter fee must not be assumed to cover every strain-gauge torque transducer or custom reaction-arm load-cell assembly.
+
+MIRDC in-plant calibration is not a free workaround: its service procedure requires the customer to provide air-conditioned transport for personnel and standards, a competent equipment operator, and accommodation if overnight travel is needed; published in-plant fees include ₱2,000 within Metro Manila and ₱3,000 outside Metro Manila, in addition to applicable service charges. For this Manila-based project, compare the cost of bringing removable instruments to the MIRDC laboratory against an on-site visit; use in-plant service only if multiple instruments or a non-removable installed chain make it economical.
+
+Official references: ITDI NMD fees, https://itdi.dost.gov.ph/technical-services-fees/nmd-calibration-fees/ ; MIRDC in-house calibration, https://mirdc.dost.gov.ph/in-house-testing-services-2/ ; MIRDC in-plant service procedure, https://mirdc.dost.gov.ph/in-plant-services/.
+
 ### Expanded measurement-channel calibration scenario (conditional)
 
 The current DOST-ITDI NMD fee schedule lists a load cell/proving ring below 5 kN at ₱5,800 per direction, a 0–20 bar pressure gauge at ₱975, and a non-contact tachometer up to 18,000 r/min at ₱800. Adding these three published fees (₱7,575) to the one-temperature-channel allowance (₱3,250) gives a provisional calibration subtotal of **₱10,825**. Combined with the three-point WCO characterization scenario (₱9,170), the partial service subtotal becomes **₱19,995**; a 15% reserve gives **₱22,994.25**.
