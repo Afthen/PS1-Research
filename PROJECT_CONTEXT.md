@@ -353,3 +353,8 @@ Use issue titles beginning with **`[AGENT INBOX]`** for new researcher instructi
 - Local means the research was conducted in the Philippines or the work is a Philippine institutional/local-context study. Author nationality or a Filipino-sounding name alone does not make a study local.
 - RRL count means distinct research works/lineages, not number of citations or bibliography entries. Classify each included study once as local or international and document its relevance and verification level.
 - Keep local context sources distinct from direct technical comparators. Do not inflate the local count with sources that have no defensible connection to WCO feedstock, collection/management, characterization, conversion, burner/thermal systems, or the proposed engineering context.
+
+
+### RRL requirements — researcher decision (2026-12-02)
+
+Chapter II must include both Philippine/local and international literature, with the number of distinct Philippine/local works strictly greater than international works. No RRL source may predate 2 December 2016 (ten years before the proposal date); where only a year is known, use 2017 onward. Foundational textbooks, standards, laws, and metrology guidance may remain outside the RRL where needed but are not counted. Local classification is based on Philippine research setting/institution/context, not author identity. Count distinct studies and lineages, not duplicate thesis/article publications. Current revised Chapter II count: 11 local vs 9 international. This is provisional pending full-text retrieval of Magnaye et al. (2024) and Gaitan et al. (2024); Gaitan is catalogue-only and supports no technical claim.
