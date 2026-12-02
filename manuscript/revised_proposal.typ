@@ -329,8 +329,8 @@ International studies provide additional detail on atomization, burner design, s
 The literature can be compared across four distinct functions:
 
 - **Feedstock and local context:** Philippine surveys and conversion studies establish WCO availability, collection issues, and local valorization pathways. They do not establish the supply quality or properties of the specific commercial source selected for this experiment.
-- **Fuel conditioning and combustion:** WCO preheating, atomization, filtration, and pressurized WCO stoves have prior art. Wirawan et al. (2017) varied WCO preheater setpoints and fuel pressure and measured spray-droplet size; Kaushik and Muthukumar (2020) evaluated WCO/kerosene blends in a porous-radiant pressure cook-stove; Hikmah (2022) varied primary air–fuel ratio in a pressurized WCO stove with kerosene-assisted coil/stabilization-chamber preheating; and Ali (2024) varied fuel-tank pressure in a zeolite-filtered WCO stove using an open-vessel water-boiling test. Siricharoenpanich et al. (2026) directly demonstrates used-vegetable-oil-fired boiler steam generation, but does not report boiler pressure or fuel-inlet temperature and has inconsistencies in its WBT mass accounting; Feri et al. (2025) designs a 2 bar boiler listing WCO as an alternative fuel but does not experimentally test WCO. Thus, neither establishes a verified WCO-fired pressurized-steam performance envelope with measured fuel-inlet temperature and auxiliary-energy-inclusive efficiency. These studies show that the operating range is equipment- and feedstock-specific.
-- **Steam as an output versus a combustion aid:** Sudarno et al. (2025) is the closest WCO steam-production comparator, but uses an open-vessel water-boiling test. Several other integrated systems inject steam into the flame or use it to intensify incineration. They do not establish pressurized steam as the final useful product.
+- **Fuel conditioning and combustion:** The full-text studies establish prior art for WCO preheating, atomization, and pressurized combustion. Wirawan et al. (2017) varied WCO preheater setpoints and fuel pressure and measured spray-droplet size; Hikmah (2022) tested a pressurized WCO stove with kerosene-assisted coil/stabilization-chamber preheating and varied primary air–fuel ratio; Ho et al. (2024) measured the effect of a heating funnel on air-assisted WCO atomization; and Gad et al. (2021) characterized WCO/diesel spray and combustion in an industrial boiler combustor. These studies do not establish a measured burner-inlet temperature effect on pressurized useful-steam output with auxiliary electricity included.
+- **Steam as useful output:** Sudarno et al. (2025) reports WCO-stove steam production using an open-vessel water-boiling test. Siricharoenpanich et al. (2026) tests a 100 L used-vegetable-oil boiler/steaming system and reports steam-outlet temperature and flow, but does not report boiler pressure or fuel-inlet temperature; its WBT mass accounting is inconsistent. Neither study establishes a verified pressure-rated WCO-fired steam-performance envelope.
 - **System energy boundary:** Asmoro et al. (2025) measured electrical consumption separately from fuel-based WBT efficiency. The proposed study will include external auxiliary electricity in its overall system energy balance rather than treating it as an uncounted operating cost.
 
 **Provisional research gap.** Under a fixed and characterized WCO feedstock, burner configuration, fuel mass-flow target, combustion-air condition, and boiler operating condition, determine how measured WCO temperature immediately upstream of the atomizer affects the rate and energy efficiency of pressurized steam delivered as the useful product, with all external auxiliary electrical inputs included. This is a bounded configuration-specific question, not a claim of first-ever WCO steam generation. The ISAT U thesis remains catalogue-only; the USM lead could not be authenticated and is excluded from the verified source set. These uncertainties prevent a claim that no similar Philippine work exists. Adviser approval of the final apparatus remains necessary.
@@ -598,10 +598,6 @@ Balaria, F. E., Pascual, M. P., Crisostomo, V. S., Reyes, C. J., & Cawagas, G. D
 
 Beron, G. C., Faina, A. J. M., Onal, M. K. S., Joco, R. A., & Paralejas, F. A., Jr. (2024). Potentials of waste cooking oil from vacuum fryer as biodiesel. *Agricultural Engineering International: CIGR Journal, 26*(4), 105–116. https://cigrjournal.org/index.php/Ejounral/article/view/9299
 
-Bitang, J. F. H., Cabeza, J. M. B., & Pacot, E. R. S. (2021). *Waste cooking oil as feedstock for small-scale biodiesel production* [Undergraduate thesis, University of Mindanao Tagum College]. University of Mindanao Institutional Repository. https://repository.umindanao.edu.ph/handle/20.500.14045/1150
-
-Catao, R. J., Leysa, M. M., & Moctar, J. N. (2023). *Transesterification of waste cooking oil for synthesizing biodiesel by KOH-supported biochar catalyst from durian shell (Durio zibethinus)* [Undergraduate thesis, University of Mindanao]. University of Mindanao Institutional Repository. https://repository.umindanao.edu.ph/handle/20.500.14045/1916
-
 Çengel, Y. A., Boles, M. A., & Kanoğlu, M. (2019). *Thermodynamics: An engineering approach* (9th ed.). McGraw-Hill Education.
 
 Department of Labor and Employment. (2001, December 18). *DOLE Rule 1160: Boiler* (Occupational Safety and Health Standards). Supreme Court E-Library. https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/10/39869
@@ -610,11 +606,7 @@ Department of Labor and Employment. (2005, November 18). *Department Order No. 7
 
 Department of Science and Technology–Philippine Council for Industry, Energy and Emerging Technology Research and Development. (2024). *List of PCIEERD-funded projects for 2024* [Project listing]. https://pcieerd.dost.gov.ph/images/pdf/Transparency_Seal/2024/IV/2024_List_of_Projects.pdf
 
-Durante, A. A. A., et al. (2023). *Optimizing fuel efficiency: A comparative study of waste cooking oil and traditional fuels in household stoves* [Research and development report, Diploma in Agricultural Technology, Quezon National Agricultural School]. https://qnas.edu.ph/wp-content/uploads/2024/12/Durante-A.A.A.-et-al.-Optimizing-Fuel-Efficiency-A-Comparative-Study-of-Waste-Cooking-Oil-and-Traditional-Fuels-in-Household-Stoves.pdf
-
 Feri, F., Yahaya, H. B. I., Aleihydro, A. A., & Prakoso, B. (2025). Design and build boilers for modernization in the tofu industry using Autodesk Inventor. *JIM: Jurnal Inovasi Mesin, 7*(1), 33–39. https://doi.org/10.15294/jim.v7i1.12472
-
-Fernanda, A. S., Mulyadi, Widodo, E., & Akbar, A. (2026). Steam assisted waste oil stove produces high velocity flow. *Indonesian Journal of Innovation Studies, 26*(4). https://doi.org/10.21070/ijins.v26i4.2128
 
 Gad, M. S., Mahfouz, A., & Emara, A. (2021). Spray and combustion characteristics for light diesel/waste cooking oils blended with fuel additives inside an industrial boiler. *Fuel, 286*, 119247. https://doi.org/10.1016/j.fuel.2020.119247
 
@@ -625,8 +617,6 @@ Hikmah, N. (2022). Pengolahan minyak jelantah sebagai pengganti bahan bakar miny
 Ho, C. K., Ghurri, A., & Parwata, I. M. (2024). Pengaruh penggunaan cerobong pemanas fuel spray terhadap atomisasi minyak jelantah sebagai bahan bakar dengan atomizer berbasis air-assist [Effect of using a fuel-spray heating funnel on waste cooking oil atomization as fuel with an air-assist atomizer]. *Teknik Desain Mekanika, 13*(3). https://ojs.unud.ac.id/index.php/mekanika/article/view/118504
 
 International Association for the Properties of Water and Steam. (2007). *Revised release on the IAPWS industrial formulation 1997 for the thermodynamic properties of water and steam*. https://www.iapws.org/relguide/IF97-Rev.html
-
-Javier, M. E., Quito, J. P., & Tan, D. A. (2024). *Modification design of used cooking oil biodiesel conversion machine* [Completed institutional research project]. Manuel S. Enverga University Foundation. https://cpcontacts.mseuf.edu.ph/research/read/2339
 
 Kaushik, L. K., & Muthukumar, P. (2020). Thermal and economic performance assessments of waste cooking oil/kerosene blend operated pressure cook-stove with porous radiant burner. *Energy, 206*, 118102. https://doi.org/10.1016/j.energy.2020.118102
 
@@ -642,15 +632,11 @@ Magnaye, R. C., Briones, C. F. B., Fillartos, W. R. L., Otsuki, M. E., & Rada, F
 
 Namoco, C. S., Jr., Comaling, V. C., & Buna, C. C., Jr. (2017). Utilization of used cooking oil as an alternative cooking fuel resource. *ARPN Journal of Engineering and Applied Sciences, 12*(2), 435–442. https://www.arpnjournals.org/jeas/research_papers/rp_2017/jeas_0117_5637.pdf
 
-Nur Ichsan, D. A. (2023). *Analisis alat pembakar sampah berbahan bakar oli bekas minyak jelantah dan uap air* [Analysis of a waste burner fueled by used lubricating oil, used cooking oil, and water vapor] [Undergraduate thesis, Universitas Pancasakti Tegal]. UPS Repository. https://repository.upstegal.ac.id/7487/
-
 Pepito, M. L. M. B., Acierto, J. V., Raiz, K. M. S., Sambaan, L. E. J., & Tabasa, A. M. S. (2026). Performance evaluation of ethanol-derived waste cooking oil biodiesel in a forced-draft commercial burner system. *Innovation in Engineering, 3*(1), 55–68. https://doi.org/10.58712/ie.v3i1.44
 
 Republic Act No. 8495, Philippine Mechanical Engineering Act of 1998, 10th Cong. (1998). Professional Regulation Commission. https://www.prc.gov.ph/sites/default/files/RA%208495%20Phil%20Mechanical%20Eng%20Act%20of%201998.PDF
 
 Rozzia, D., Toti, A., Tarantino, M., Gramiccia, L., Vitale Di Maio, D., & Giannetti, F. (2011, September). *Double-wall bayonet tube steam generator for LFR application: Preliminary characterization* (Report NNFISS-LP3-032; RdS/2011/50). ENEA/CIRTEN. https://iris.enea.it/retrieve/dd11e37c-d7e6-5d97-e053-d805fe0a6f04/NNFISS-LP3-032.pdf
-
-Sabeniano, H. L., Rodriguez, S. M. G., Tayas, J. M. V., Rodriguez, R. T., Rodriguez, M. J., Vargas, R. M., Migan, B. J. O., & Calderon, B. (2018). Design and construction of 3-in-1 stove (combination of diesel/vegetable oil, electric, and charcoal). *Asia Pacific Journal of Island Sustainability, 30*(1). https://ejournals.ph/article.php?id=14817
 
 Simpao, F., Estrera, A., Despares, P., & Deluao, J. V. (2026). Experimental study on the use of blended waste oils as TOYA stove fuel: Emission and efficiency analysis. *E3S Web of Conferences, 691*, 02005. https://doi.org/10.1051/e3sconf/202669102005
 
