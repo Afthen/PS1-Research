@@ -11,6 +11,7 @@
   footer: context align(center)[#text(size: 12pt)[#counter(page).display("1")]],
 )
 #set text(font: "Libertinus Serif", size: 12pt, lang: "en", hyphenate: false, spacing: 200%, top-edge: "ascender", bottom-edge: "descender")
+#show math.frac: it => math.display(it)
 #set par(justify: true, leading: 0em, spacing: 0.65em, first-line-indent: 1.15em)
 #set heading(numbering: none)
 #show heading.where(level: 1): set text(size: 12pt, weight: "bold")
