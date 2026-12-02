@@ -71,7 +71,7 @@ See the [gap-validation audit](quality/gap-validation-audit.md), [RRL balance au
 1. **Phase 04 — evidence integrity:** finish claim-by-claim verification of the 33 retained references and finalize the narrow research gap.
 2. **Facility/budget gate — issue [#15](https://github.com/Afthen/PS1-Research/issues/15):** verify EARIST inventory/access and whether ITDI CED can support a safe, affordable test. No inquiry has been sent.
 3. **Phase 03 — engineering feasibility:** verify expander, brake/torque/speed measurement, fuel mass-flow control, steam state/flow, uncertainty, and the PME/DOLE route.
-4. **Phase 05/06:** revise the manuscript as one coherent scope change only after the evidence and feasibility gates; then complete adversarial and visual review.
+4. **Phase 05/06:** revise the manuscript as one coherent scope change only after the evidence and feasibility gates; complete the substantive adversarial review before final lock. Per issue #22, perform no visual checks or layout fixes until the manuscript is final and explicitly locked; then run the single Phase 07 visual-verification pass.
 
 The maximum-power objective and 2× budget interpretation are recorded in [issue #16](https://github.com/Afthen/PS1-Research/issues/16) (closed). The computation-first response to the statistics question is in [issue #19](https://github.com/Afthen/PS1-Research/issues/19) (answered and closed). Dashboard readability was improved in response to [issue #20](https://github.com/Afthen/PS1-Research/issues/20) (closed).
 
