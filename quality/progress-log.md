@@ -1957,3 +1957,10 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 
 - Confirmed the general metric is system-input-to-shaft efficiency, with conditional labels tied to the actual energy boundary: WCO-to-shaft for WCO-only firing when external thermal input is zero; mixed-fuel fuel-to-shaft when co-fuel continues and external thermal input is zero; total-input-to-shaft whenever external thermal input is present.
 - The manuscript already carries this distinction through the research questions, objectives, operational definition, gap statement, system boundary, formula, and data analysis. Added the formal audit/plan/checklist record and clarified that this terminology decision does not resolve the separate inferential-framing decision in issue #28.
+
+
+## 2026-12-02 — M-134 external thermal-input measurement basis
+
+- The proposal required externally supplied heat to be measured and included in the system-input denominator, but did not specify a defensible method for obtaining the net rate. Supply temperature or heater rating alone is insufficient, and counting both process-side heat gain and utility-side heat drop for the same transfer would double-count energy.
+- The manuscript now requires a calibrated heat meter or measured flow/enthalpy balance: receiving-stream enthalpy rise for externally preheated feedwater, or utility-side enthalpy drop including return/condensate state for indirect heating; one side only. Directly injected auxiliary steam requires measured mass flow/state and a declared reference state in the same mass/energy balance. The engineering plan, methodology recommendations, dashboard, master plan, audit, and researcher checklist are aligned. The cost register already includes conditional heat-meter or calibrated flow/temperature measurement if external thermal input is actually used.
+- Manuscript source commit: `52ec0adbae7361bb53cab6bc48b482468f074ae3`. No successful Typst CI run is yet associated with this source. The published preview remains at the M-124 source until the new source is successfully built; no PDF page/layout review is performed under issue #22.
