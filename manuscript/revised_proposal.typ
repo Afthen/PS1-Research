@@ -573,16 +573,15 @@ The final system must include pressure relief and independent pressure indicatio
 
 Abrajano, R. M. C., Gaspar, L. A. G., Fabro, G. S. R., Ramos, J. N., & Rabago, R. M. A. (2023). Waste cooking oil disposal practices of selected restaurants in Subic Bay, Olongapo and Zambales. *International Journal of Multidisciplinary: Applied Business and Education Research, 4*(4), 1173–1181. https://doi.org/10.11594/ijmaber.04.04.15
 
-Asmoro, P. T., Usman, D., Hadisantoso, F. S., Nurcahyo, D., & Sopanji, G. S. (2025). Efficiency and electrical power consumption of Prototype-2 gasification stove fueled by used cooking oil. *R.E.M. (Rekayasa Energi Manufaktur) Jurnal, 10*(2), 187–194. https://doi.org/10.21070/rem.v10i2.1779
-
 Anufriev, I. S., Kopyev, E. P., Sadkin, I. S., & Mukhina, M. A. (2021). Diesel and waste oil combustion in a new steam burner with low NOₓ emission. *Fuel, 290*, 120100. https://doi.org/10.1016/j.fuel.2020.120100
 
 Anufriev, I. S., Kopyev, E. P., Alekseenko, S. V., Sharypov, O. V., & Vigriyanov, M. S. (2022). New ecology safe waste-to-energy technology of liquid fuel combustion with superheated steam. *Energy, 250*, 123849. https://doi.org/10.1016/j.energy.2022.123849
 
+Asmoro, P. T., Usman, D., Hadisantoso, F. S., Nurcahyo, D., & Sopanji, G. S. (2025). Efficiency and electrical power consumption of Prototype-2 gasification stove fueled by used cooking oil. *R.E.M. (Rekayasa Energi Manufaktur) Jurnal, 10*(2), 187–194. https://doi.org/10.21070/rem.v10i2.1779
+
 Çengel, Y. A., Boles, M. A., & Kanoğlu, M. (2019). *Thermodynamics: An engineering approach* (9th ed.). McGraw-Hill Education.
 
 Chamidy, H. N., Keryanti, K., Amalia, D., Kurniasetiawati, A. S., Jayanti, R. D., & Falahuddin, M. A. (2025). Pengaruh komposisi bahan bakar oli bekas dan minyak goreng bekas terhadap suhu pembakaran pada kompor bertekanan [Effect of used-oil and used-cooking-oil fuel composition on combustion temperature in a steam-pressurized stove]. *Jurnal Serambi Engineering, 10*(3), 13759–13765. https://jse.serambimekkah.id/index.php/jse/article/view/928
-
 
 Department of Labor and Employment. (2001, December 18). *DOLE Rule 1160: Boiler* (Occupational Safety and Health Standards). Supreme Court E-Library. https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/10/39869
 
@@ -596,7 +595,6 @@ Gaitan, A. D. J. F., Pardilla, K. S., & Porras, A. M. B. (2024). *Pressurized us
 
 Hernady, D., Septian, L., & Chandra, B. (2019). Perancangan, pembuatan, dan pengujian burner dengan bahan bakar oli bekas dan minyak jelantah [Design, manufacture, and testing of a burner fueled by used oil and used cooking oil]. In *Prosiding Seminar Nasional XVIII Rekayasa dan Aplikasi Teknik Mesin di Industri* (pp. TKE-41–TKE-47). Institut Teknologi Nasional Bandung. https://eprints.itenas.ac.id/595/1/35%20TKE%2005%20Perancangan%2C%20Pembuatan%2C%20dan%20Pengujian%20Burner%20Dengan%20Bahan%20Bakar%20Oli%20%20Bekas%20Dan%20Minyak%20Jelantah.pdf
 
-
 Ho, C. K., Ghurri, A., & Parwata, I. M. (2024). Pengaruh penggunaan cerobong pemanas fuel spray terhadap atomisasi minyak jelantah sebagai bahan bakar dengan atomizer berbasis air-assist [Effect of using a fuel-spray heating funnel on waste cooking oil atomization as fuel with an air-assist atomizer]. *Teknik Desain Mekanika, 13*(3). https://ojs.unud.ac.id/index.php/mekanika/article/view/118504
 
 International Association for the Properties of Water and Steam. (2007). *Revised release on the IAPWS industrial formulation 1997 for the thermodynamic properties of water and steam*. https://www.iapws.org/relguide/IF97-Rev.html
@@ -609,21 +607,17 @@ Joint Committee for Guides in Metrology. (2008). *Evaluation of measurement data
 
 Joint Committee for Guides in Metrology. (2026). *Evaluation of measurement data—Guide to the expression of uncertainty in measurement: Amendment 1, nonlinearity in measurement models* (JCGM 100:2008/Amd.1:2026). Bureau International des Poids et Mesures. https://doi.org/10.59161/PPDI3267
 
-
-
 Lapirattanakun, A., & Charoensuk, J. (2017). Development of porous media burner operating on waste vegetable oil. *Applied Thermal Engineering, 110*, 190–201. https://doi.org/10.1016/j.applthermaleng.2016.08.164
 
-Marwanto. (2025). Pengujian tungku pembakaran berbahan bakar minyak jelantah dengan sistem pemanas awal [Testing of a waste-cooking-oil-fired stove with a preheating system] [Undergraduate thesis, Universitas 17 Agustus 1945 Cirebon]. UNTAG Cirebon Repository. https://eprints.untagcirebon.ac.id/id/eprint/243/
-
-
 Lefebvre, A. H., & McDonell, V. G. (2017). *Atomization and sprays* (2nd ed.). CRC Press.
+
+Marwanto. (2025). Pengujian tungku pembakaran berbahan bakar minyak jelantah dengan sistem pemanas awal [Testing of a waste-cooking-oil-fired stove with a preheating system] [Undergraduate thesis, Universitas 17 Agustus 1945 Cirebon]. UNTAG Cirebon Repository. https://eprints.untagcirebon.ac.id/id/eprint/243/
 
 Namoco, C. S., Jr., Comaling, V. C., & Buna, C. C., Jr. (2017). Utilization of used cooking oil as an alternative cooking fuel resource. *ARPN Journal of Engineering and Applied Sciences, 12*(2), 435–442. https://www.arpnjournals.org/jeas/research_papers/rp_2017/jeas_0117_5637.pdf
 
 Nur Ichsan, D. A. (2023). *Analisis alat pembakar sampah berbahan bakar oli bekas minyak jelantah dan uap air* [Analysis of a waste burner fueled by used lubricating oil, used cooking oil, and water vapor] [Undergraduate thesis, Universitas Pancasakti Tegal]. UPS Repository. https://repository.upstegal.ac.id/7487/
 
 Pratama, R. A., Iswanto, & Mulyadi. (2025). Analisa pengaruh saluran udara masuk (burner) terhadap temperatur pembakaran pada kompor berbahan minyak jelantah dan oli bekas [Analysis of the effect of burner air-inlet channels on combustion temperature in a stove fueled by used cooking oil and used oil]. *Mekanika: Jurnal Teknik Mesin, 11*(1), 59–70. https://doi.org/10.30996/jm.v11i1.11875
-
 
 Pugazhvadivu, M., & Jeyachandran, K. (2005). Investigations on the performance and exhaust emissions of a diesel engine using preheated waste frying oil as fuel. *Renewable Energy, 30*(14), 2189–2202. https://doi.org/10.1016/j.renene.2005.02.001
 
@@ -646,7 +640,6 @@ White, F. M. (2016). *Fluid mechanics* (8th ed.). McGraw-Hill Education.
 Wibowo, H., Mustaqim, M., Hidayat, R., Wibowo, A., Farid, A., Willis, G. R., & Yulianto, A. (2023). Pemanfaatan oli bekas sebagai bahan bakar alternatif dalam perancangan tungku pembakar sampah [Use of used oil as an alternative fuel in the design of a waste-burning furnace]. *Jurnal Engineering, 14*(1), 95–106. https://doi.org/10.24905/jureng.v14i1.39
 
 Wibowo, C. T. (2025). Desain rancang bangun tungku pembakaran berbahan bakar minyak jelantah dengan sistem pemanasan awal [Design and construction of a waste-cooking-oil-fired stove with a preheating system] [Undergraduate thesis, Universitas 17 Agustus 1945 Cirebon]. UNTAG Cirebon Repository. https://eprints.untagcirebon.ac.id/id/eprint/280/
-
 
 Wirawan, I. K. G., Ghurri, A., & Septiadi, W. N. (2017). Effect of pressure and preheating temperature on droplet measure of waste cooking oil. *International Journal of Engineering and Technology, 9*(4), 3253–3258. https://doi.org/10.21817/ijet/2017/v9i4/170904250
 
