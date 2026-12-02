@@ -3,7 +3,7 @@
 **Proposal reference date:** 2 December 2026  
 **Ten-year cutoff:** 2 December 2016 inclusive  
 **Year-only rule:** Include 2017 onward; exclude 2016 and earlier.  
-**Current Chapter II:** 15 Philippine/local literature records (including one funded R&D project listing); 10 international research studies.  
+**Current Chapter II:** 15 Philippine/local literature records (including one funded R&D project listing); 11 international research studies.  
 **Status:** Meets the user's requested balance and recency rule at this revision.
 
 ## Counting rules
@@ -36,7 +36,7 @@
 | 14 | Durante et al. (2023) | Quezon National Agricultural School, Pagbilao, Quezon | Grey-literature modified household WCO stove vs LPG report; abstract only, methods/data unavailable. |
 | 15 | DOST-PCIEERD (2024) project listing | Xavier University–Ateneo de Cagayan project for Crystal Lake Food Industries | Funded 2023–2025 waste-oil-fired porous-media burner project; public listing states objectives only, not results. |
 
-## International works (10)
+## International works (11)
 
 | # | Work | Relevance / evidence limitation |
 |---:|---|---|
@@ -46,10 +46,11 @@
 | 4 | Anufriev et al. (2022) | Waste-liquid-fuel combustion with superheated-steam injection; fuel not established as restaurant WCO. |
 | 5 | Ho et al. (2024) | Air-assisted WCO atomization with a heating funnel. |
 | 6 | Sudarno et al. (2025) | Preheated WCO stove and WBT steam production; open vessel, fuel type as factor, not pressurized useful steam. |
-| 7 | Irawan et al. (2025) | WCO/used-oil steam-assisted incinerator; major flow and efficiency-equation inconsistencies. |
-| 8 | Irawan et al. (2026) | Steam-pressurized WCO incinerator burner; major fuel-volume and efficiency-reporting inconsistencies. |
-| 9 | Asmoro et al. (2025) | WCO gasification stove with separately measured 430.1 W auxiliary electricity; fuel-volume/FCR table inconsistency. |
-| 10 | Fernanda et al. (2025 preprint/2026 article) | Integrated waste-oil boiler design/CFD; one lineage, not physical validation; calculation/design inconsistencies. |
+| 7 | Nur Ichsan (2023) | Indonesian Mechanical Engineering thesis on WCO/used-oil jet stove with water-vapor injection; detailed results restricted and abstract reports one efficiency above 100%. |
+| 8 | Irawan et al. (2025) | WCO/used-oil steam-assisted incinerator; major flow and efficiency-equation inconsistencies. |
+| 9 | Irawan et al. (2026) | Steam-pressurized WCO incinerator burner; major fuel-volume and efficiency-reporting inconsistencies. |
+| 10 | Asmoro et al. (2025) | WCO gasification stove with separately measured 430.1 W auxiliary electricity; fuel-volume/FCR table inconsistency. |
+| 11 | Fernanda et al. (2025 preprint/2026 article) | Integrated waste-oil boiler design/CFD; one lineage, not physical validation; calculation/design inconsistencies. |
 
 ## Recency audit
 
