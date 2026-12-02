@@ -38,7 +38,7 @@ The current research direction uses one traceable, characterized WCO feedstock a
 
 ## Branch inactivity notifications
 
-The [branch inactivity workflow](.github/workflows/branch-inactivity.yml) posts a GitHub-native `@Afthen` mention when a branch head remains unchanged beyond an adaptive quiet period. Researcher feedback is collected from 👍/👎 reactions on bot alert comments: 👍 reduces the delay by 10 seconds, 👎 increases it by 30 seconds, using the latest 10 ratings, a 120-second baseline, and 60–600 second bounds. The latest observed bot alert reported 130 seconds from seven owner reactions (5 👍, 2 👎). The threshold is recalculated from the latest 10 reactions on every push or scheduled trigger.
+The [branch inactivity workflow](.github/workflows/branch-inactivity.yml) posts a GitHub-native `@Afthen` mention when a branch head remains unchanged beyond an adaptive quiet period. Researcher feedback is collected from 👍/👎 reactions on bot alert comments: 👍 reduces the delay by 10 seconds, 👎 increases it by 30 seconds, using the latest 10 ratings, a 120-second baseline, and 60–600 second bounds. The latest observed bot alert reported 160 seconds from eight owner feedback reactions. The threshold is recalculated from the latest 10 reactions on every push or scheduled trigger.
 
 A five-minute scheduled scan checks every repository branch and is activated when this workflow is merged into the default branch. Push-triggered checks operate on branches that contain the workflow file. Alerts are deduplicated by branch and commit SHA; branches are never modified or deleted. See [issue #23](https://github.com/Afthen/PS1-Research/issues/23).
 
@@ -71,4 +71,4 @@ The proposal is not yet approved by the adviser, the test facility and WCO suppl
 
 ## Timing limitation
 
-GitHub Actions documents a five-minute minimum schedule interval; scheduled runs can also be delayed or dropped under load. Push-triggered checks only run on branches containing this workflow. Therefore the 130-second threshold is a detection threshold, not a guaranteed two-minute notification SLA for every branch. See https://docs.github.com/en/actions/reference/workflows-and-actions/workflow-syntax#onschedule and https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows#schedule.
+GitHub Actions documents a five-minute minimum schedule interval; scheduled runs can also be delayed or dropped under load. Push-triggered checks only run on branches containing this workflow. Therefore the 160-second threshold is a detection threshold, not a guaranteed two-minute notification SLA for every branch. See https://docs.github.com/en/actions/reference/workflows-and-actions/workflow-syntax#onschedule and https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows#schedule.
