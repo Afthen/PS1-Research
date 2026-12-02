@@ -375,3 +375,5 @@ Maintain three distinct layers:
 - **Superseded:** replaced by a later explicit researcher decision; retain the history of the change.
 
 A task may be marked **Verified** only when its stated exit criteria—not merely its implementation—have been satisfied.
+
+- **04.6.3i M-108 primary-source reconciliation (3 December 2026):** **Manuscript edit complete; build verification pending.** The 2001 Supreme Court E-Library Rule 1160 text points to RA 8495 Section 34; the OSHC-hosted consolidated OSH Standards PDF prints Section 36; RA 8495 identifies those sections as *Personnel Required in Mechanical Plant* and *Practice Not Allowed for Firms and Corporations*, respectively. The manuscript now discloses the discrepancy and does not infer a staffing rule. The issue remains open for written DOLE clarification after rated capacity/classification are known. The manuscript source commit is `c1d90d88ae19cc3a36efbfe2bd6d63722819b1e6`. No Typst CI run is recorded for this commit; see issue #29 for manual dispatch. No visual inspection under issue #22.
