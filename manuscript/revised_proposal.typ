@@ -305,7 +305,7 @@ International studies provide additional detail on atomization, burner design, s
 #set text(size: 12pt)
 
 #pagebreak()
-=== WCO Steam Production and Steam-Assisted Combustion
+=== WCO Steam Production and Boiler Performance
 
 #{
   set text(size: 12pt)
@@ -323,7 +323,6 @@ International studies provide additional detail on atomization, burner design, s
 }
 #set text(size: 12pt)
 
-#pagebreak()
 == Comparative Synthesis
 
 The literature can be compared across four distinct functions:
@@ -335,9 +334,9 @@ The literature can be compared across four distinct functions:
 
 **Provisional research gap.** Under a fixed and characterized WCO feedstock, burner configuration, fuel mass-flow target, combustion-air condition, and boiler operating condition, determine how measured WCO temperature immediately upstream of the atomizer affects the rate and energy efficiency of pressurized steam delivered as the useful product, with all external auxiliary electrical inputs included. This is a bounded configuration-specific question, not a claim of first-ever WCO steam generation. The ISAT U thesis remains catalogue-only; the USM lead could not be authenticated and is excluded from the verified source set. These uncertainties prevent a claim that no similar Philippine work exists. Adviser approval of the final apparatus remains necessary.
 
-**Additional prior-art records disclosed for transparency, not counted as core RRL studies.** The partial Universitas Lampung thesis by Ali (2024) describes a pressurized WCO stove and open-vessel water-boiling test, but its Chapter IV is unavailable. The publisher abstract for Kaushik and Muthukumar (2020) identifies a WCO/kerosene pressure cook-stove study, but the full paper was not accessible for this review. Feri et al. (2025) presents a 2 bar boiler design that lists WCO as an option, although its abstract and conclusion specify firewood and no WCO-fired test is reported. The ISAT U catalogue records Gaitan et al. (2024), *Pressurized Used Cooking Oil Stove*, but provides no abstract or full text; a DOST-PCIEERD project listing also identifies a waste-oil porous-media burner project without public results. These records are acknowledged to avoid overstating novelty; no technical findings are inferred beyond the accessible material. Their full dispositions are retained in the internal gap-validation audit.
+**Additional prior-art records disclosed for transparency, not counted as core RRL.** Ali (2024) is a partial thesis on a pressurized WCO stove; Kaushik and Muthukumar (2020) is publisher-abstract-only pressure-stove research; Feri et al. (2025) designs a 2 bar boiler listing WCO but reports firewood in its abstract/conclusion; Gaitan et al. (2024) is catalogue-only; and a DOST-PCIEERD listing records a waste-oil porous-media burner project without public results. These records are disclosed only to avoid overstating novelty; no findings are inferred beyond accessible records (see internal gap-validation audit).
 
-**Literature balance.** Chapter II contains 8 Philippine/local studies or reports and 7 international studies. The counts include only sources whose full text or sufficiently detailed technical content was inspected and which materially support the feedstock context, design, variables, methods, measurements, performance comparison, or gap. Abstract-only, catalogue-only, unverified, and non-tested design leads are acknowledged separately or retained only in internal audits. Counts are by distinct works, not citations.
+**Literature balance.** The core RRL contains 8 Philippine/local and 7 international pursued studies. Only sources with sufficiently inspected technical content and a material role in the argument are counted; incomplete records remain in this transparency note or internal audits.
 #pagebreak()
 #align(center)[#heading(level: 1, numbering: none)[CHAPTER III: METHODOLOGY]]
 
@@ -590,8 +589,6 @@ Abrajano, R. M. C., Gaspar, L. A. G., Fabro, G. S. R., Ramos, J. N., & Rabago, R
 
 Ali, I. F. (2024). *Pengaruh penggunaan filter zeolit pada minyak jelantah terhadap hasil pembakaran* [Undergraduate thesis, Universitas Lampung]. Digital Library Universitas Lampung. https://digilib.unila.ac.id/83292/3/digilib%20ali%20imrhan%20tanpa%20pembahasan%20-%20Ali%20Imrhan.pdf
 
-Wirawan, I. K. G., Ghurri, A., & Septiadi, W. N. (2017). Effect of pressure and preheating temperature on droplet measure of waste cooking oil. *International Journal of Engineering and Technology, 9*(4), 3253–3258. https://doi.org/10.21817/ijet/2017/v9i4/170904250
-
 Asmoro, P. T., Usman, D., Hadisantoso, F. S., Nurcahyo, D., & Sopanji, G. S. (2025). Efficiency and electrical power consumption of Prototype-2 gasification stove fueled by used cooking oil. *R.E.M. (Rekayasa Energi Manufaktur) Jurnal, 10*(2), 187–194. https://doi.org/10.21070/rem.v10i2.1779
 
 Balaria, F. E., Pascual, M. P., Crisostomo, V. S., Reyes, C. J., & Cawagas, G. D. (2021). Disposal of waste cooking oil of restaurants and eateries: A potential hazard to the environment. *International Journal of Advanced Engineering, Management and Science, 7*(1), 16–18. https://doi.org/10.22161/ijaems.71.3
@@ -618,17 +615,17 @@ Ho, C. K., Ghurri, A., & Parwata, I. M. (2024). Pengaruh penggunaan cerobong pem
 
 International Association for the Properties of Water and Steam. (2007). *Revised release on the IAPWS industrial formulation 1997 for the thermodynamic properties of water and steam*. https://www.iapws.org/relguide/IF97-Rev.html
 
-Kaushik, L. K., & Muthukumar, P. (2020). Thermal and economic performance assessments of waste cooking oil/kerosene blend operated pressure cook-stove with porous radiant burner. *Energy, 206*, 118102. https://doi.org/10.1016/j.energy.2020.118102
-
 Joint Committee for Guides in Metrology. (2008). *Evaluation of measurement data—Guide to the expression of uncertainty in measurement* (JCGM 100:2008). Bureau International des Poids et Mesures. https://doi.org/10.59161/JCGM100-2008E
 
 Joint Committee for Guides in Metrology. (2026). *Evaluation of measurement data—Guide to the expression of uncertainty in measurement: Amendment 1, nonlinearity in measurement models* (JCGM 100:2008/Amd.1:2026). Bureau International des Poids et Mesures. https://doi.org/10.59161/PPDI3267
 
+Kaushik, L. K., & Muthukumar, P. (2020). Thermal and economic performance assessments of waste cooking oil/kerosene blend operated pressure cook-stove with porous radiant burner. *Energy, 206*, 118102. https://doi.org/10.1016/j.energy.2020.118102
+
 Lefebvre, A. H., & McDonell, V. G. (2017). *Atomization and sprays* (2nd ed.). CRC Press.
 
-Magnaye, R. C., Repollo, N. A. M., Manarin, S. M. P., Mendoza, D. M. Z., & Regondola, E. D. (2023). Design and development of a portable biodiesel reactor using aeration-assisted alkali catalyzed transesterification of waste cooking oil. *International Research Journal on Innovations in Engineering, Science and Technology, 9*, 6–12. https://ojs.batstate-u.edu.ph/index.php/IRJIEST/article/view/91
-
 Magnaye, R. C., Briones, C. F. B., Fillartos, W. R. L., Otsuki, M. E., & Rada, F. A. (2024). Optimization of aerated biodiesel production from selected waste cooking oils using a CuO/CaO catalyst derived from kuhol (Sulcospira) shells. *International Research Journal on Innovations in Engineering, Science and Technology, 10*(2), 45–55. https://ojs.batstate-u.edu.ph/index.php/IRJIEST/article/view/115
+
+Magnaye, R. C., Repollo, N. A. M., Manarin, S. M. P., Mendoza, D. M. Z., & Regondola, E. D. (2023). Design and development of a portable biodiesel reactor using aeration-assisted alkali catalyzed transesterification of waste cooking oil. *International Research Journal on Innovations in Engineering, Science and Technology, 9*, 6–12. https://ojs.batstate-u.edu.ph/index.php/IRJIEST/article/view/91
 
 Namoco, C. S., Jr., Comaling, V. C., & Buna, C. C., Jr. (2017). Utilization of used cooking oil as an alternative cooking fuel resource. *ARPN Journal of Engineering and Applied Sciences, 12*(2), 435–442. https://www.arpnjournals.org/jeas/research_papers/rp_2017/jeas_0117_5637.pdf
 
@@ -647,3 +644,5 @@ Sudarno, S., Wahyuni, N. S., & Rahmatulloh, A. E. (2025). Optimizing used oil st
 Turns, S. R. (2012). *An introduction to combustion: Concepts and applications* (3rd ed.). McGraw-Hill.
 
 White, F. M. (2016). *Fluid mechanics* (8th ed.). McGraw-Hill Education.
+
+Wirawan, I. K. G., Ghurri, A., & Septiadi, W. N. (2017). Effect of pressure and preheating temperature on droplet measure of waste cooking oil. *International Journal of Engineering and Technology, 9*(4), 3253–3258. https://doi.org/10.21817/ijet/2017/v9i4/170904250
