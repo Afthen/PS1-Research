@@ -54,7 +54,7 @@ Choose the calorimeter only after the target pressure and expected steam conditi
 The primary system boundary is now fuel-to-shaft:
 
 ```
-η_fuel-to-shaft = P_brake / (ṁ_f LHV_WCO + ΣP_aux)
+η_ss,fuel-to-shaft = P_brake / [Σ_j(ṁ_f,j LHV_j) + Σ_k P_aux,k] × 100%
 ```
 
 where brake power is measured from shaft torque and speed. Steam-energy rate may be reported as a supporting boiler/expander input only when steam flow and thermodynamic state are measured defensibly. Do not call the steam enthalpy rate the final useful output.
