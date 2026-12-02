@@ -91,7 +91,7 @@ Each phase is recursively decomposable. A child task may be decomposed further w
 
 **Exit criteria:** The complete apparatus and test method are specified with validated measurement capability and uncertainty; statistical choices are justified; all legal/professional safety hold points are cleared before fabrication or operation.
 
-**Current status:** Detailed methodology recommendations exist. Fuel mass-flow control, steam-state measurement, uncertainty, sample size, component selection, facility access, and statutory clearance remain unresolved. These are not to be converted into assumed capabilities.
+**Current status:** Detailed methodology recommendations exist. Fuel mass-flow control and steam-quality apparatus validation remain unresolved. A conditional combined separating-and-throttling calorimeter method is specified, but the actual pressure/quality range, sample-line design, instruments, uncertainty, and PME/DOLE approval are still required. Sample-size sensitivity is documented, but the actual n remains blocked on pilot variance and practical effect. These are not to be converted into assumed capabilities.
 
 ### Phase 04 — Literature review and evidence integrity
 
