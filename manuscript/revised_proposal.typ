@@ -146,7 +146,7 @@ The primary response at each WCO temperature will be the maximum sustained brake
 Fuel-to-shaft efficiency is the ratio of measured brake power to the total energy-input rate crossing the declared system boundary:
 
 #align(center)[$dot(E)_("fuel") = sum_j dot(m)_(f,j) upright("LHV")_j$]
-#align(center)[$eta_("fuel-to-shaft") = (P_b / (dot(E)_("fuel") + dot(E)_("aux"))) times 100%$]
+#align(center)[$eta_("input-to-shaft") = (P_b / (dot(E)_("fuel") + dot(E)_("aux") + dot(Q)_("ext"))) times 100%$]
 
 Here $j$ indexes every fuel consumed during the steady-state interval, including WCO and any pilot/co-fuel, and $dot(E)_("aux")$ is the measured real electrical power supplied to all included auxiliaries. Use a laboratory-reported as-fired NCV/LHV determined by a validated method, or calculate it from measured GCV/HHV, hydrogen, moisture, and ash on consistent bases; any cited co-fuel value must be traceable and appropriate to the fuel's as-fired basis. Startup-only pilot fuel will be quantified and reported separately from the steady-state metric. If pilot or co-fuel continues during steady-state operation, its chemical-energy rate must be included and its rate/composition held fixed across treatments. The result will be called WCO-to-shaft efficiency only when WCO is the sole steady-state fuel; otherwise it will be called mixed-fuel fuel-to-shaft efficiency.
 
@@ -606,7 +606,7 @@ Fuel-to-shaft efficiency will be calculated as the ratio of brake power to all s
 
 #align(center)[$eta_("fuel-to-shaft") = (P_b / (dot(E)_("fuel") + dot(E)_("aux"))) times 100%$]
 
-If WCO is the sole steady-state fuel, the result may be named WCO-to-shaft efficiency. If another fuel continues during steady-state operation, the result must be named mixed-fuel fuel-to-shaft efficiency and include the additional fuel-energy rate. Efficiency will be calculated at the maximum-power operating point for each temperature treatment; values across other load points may also be reported as supporting operating maps. All terms must be expressed in consistent power units. If external thermal input is used, quantify it over the same interval and add it to the denominator; the result must then be labelled total-input-to-shaft efficiency rather than fuel-to-shaft efficiency. An unmeasured external thermal input invalidates the efficiency calculation.
+If WCO is the sole steady-state fuel, the result may be named WCO-to-shaft efficiency. If another fuel continues during steady-state operation, the result must be named mixed-fuel fuel-to-shaft efficiency and include the additional fuel-energy rate. Efficiency will be calculated at the maximum-power operating point for each temperature treatment; values across other load points may also be reported as supporting operating maps. All terms must be expressed in consistent power units. Here $dot(Q)_('ext')$ is the measured rate of external thermal energy crossing the system boundary and is zero when no external thermal input is used. When $dot(Q)_('ext')=0$, the result is the defined steady-state fuel-to-shaft efficiency; when external heat is supplied, include it in the denominator and label the result total-input-to-shaft efficiency. An unmeasured external thermal input invalidates the efficiency calculation.
 
 === Steam Mass Flow and Supporting Steam-Side Energy Rate
 
