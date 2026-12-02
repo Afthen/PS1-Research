@@ -2130,3 +2130,10 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - The cost register now includes three additional atomizer-inlet moisture checks (one at each T1–T3 pilot level) at the published ₱450/sample rate: ₱1,350 before reserve, subject to ITDI confirming per-sample pricing, sample volume, cooling/sealing procedure, and method suitability for thermally exposed raw WCO.
 - Updated the three-point partial service subtotal to ₱13,770 and the 15%-reserved allowance to ₱15,835.50. The base-case remainder is ₱4,164.50 before all apparatus, fabrication, inspection, transport, and other costs. The trimmed partial package with the same paired-moisture checks is ₱14,800.50, still incomplete.
 - Updated the facility inquiry and researcher verification checklist. If an in-house validated moisture method is available, compare its scope/uncertainty and cost before using the external-service allowance; do not assume the extra checks are free.
+
+
+## 2026-12-03 — USM-KCC used-oil micro-steam-generator lead escalated
+
+- Screened a two-page third-party preview of Churchill C. Lacumbo's *Design and Development of Used Oil-Powered Stove with Built in Off-Grid Micro Steam Generator*; the embedded title page identifies USM-KCC, while platform metadata conflicts. The preview describes used engine oil and cooking oil, a boiler, micro-steam motor, and generator, but provides no accessible methods/results.
+- The official USM library page lists an OPAC, but the OPAC was inaccessible and no official catalog record was found in public search. The document may be a research outline, not a completed thesis.
+- Updated the gap audit and source-search log. Created issue #31 to request the full text or official catalog record from USM-KCC library. Do not cite or use performance claims until authenticated; keep the national gap provisional.
