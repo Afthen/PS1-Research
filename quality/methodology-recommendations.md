@@ -191,6 +191,15 @@ The proposed system's intended closed-vessel generation of steam above atmospher
 - Pressure and temperature at saturation do not determine wet-steam quality. The protocol must use a suitable calorimeter or validated mass/energy method if wet steam is possible; do not assume dryness fraction $x=1$.
 - If the facility cannot determine steam quality, the researchers must revise the measurement/energy-balance method or explicitly limit the efficiency claim.
 - Deriving LHV from HHV requires measured elemental hydrogen content and moisture on a consistent basis. Add CHNS/O analysis (or another validated hydrogen-content method) to feedstock characterization; do not calculate LHV from an assumed literature hydrogen fraction.
+- **Candidate transparent conversion (not a raw-WCO test standard):** UK CHPQA Guidance Note 29 v3 (2026), GN29.12, gives the following gross-to-net conversion for alternative solid and liquid fuels, with all heating values in MJ/kg and hydrogen/moisture in mass percent:
+
+  ```text
+  NCV_dry = GCV_dry - (2.442 × 8.936 × H_dry) / 100
+  NCV_ar  = NCV_dry × (100 - m_ar) / 100 - 2.442 × m_ar / 100
+  GCV_dry = GCV_ar × 100 / (100 - m_ar)   [only if the laboratory reports GCV as-received]
+  ```
+
+  Here `H_dry` is measured hydrogen mass percent on a dry basis, `m_ar` is measured moisture mass percent as received, 2.442 MJ/kg is water's latent heat of vaporization at 25 °C, and 8.936 kg water/kg hydrogen is the stoichiometric water formed from hydrogen combustion. Use the equation only after the laboratory confirms the calorimetry result's basis and that the sampling/conditioning and hydrogen/moisture methods are suitable for the actual conditioned WCO. Do not apply the as-received correction twice. The target result for the efficiency denominator is `NCV_ar` for the conditioned WCO as fired. Propagate uncertainty from GCV, hydrogen, and moisture. Source: https://assets.publishing.service.gov.uk/media/699f53dd6457311dafbbcd17/chpqa-guidance-note-29-alternative-fuels-energy-inputs.pdf (GN29.1–GN29.2, GN29.7–GN29.12, pp. 1–4).
 
 
 ## Flash-point interpretation and preheat limit
