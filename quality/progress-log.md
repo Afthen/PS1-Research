@@ -1269,3 +1269,10 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - **Decision:** provisionally retain the narrow, configuration-specific question: measured burner-inlet WCO temperature versus direct brake/shaft power and fuel-to-shaft efficiency in an external-combustion boiler/steam-expander system, with one characterized WCO source, controlled mass flow, defined brake load, and all external auxiliary electrical input included.
 - This is not a final novelty claim. Saputro et al. (2026), Siricharoenpanich et al. (2026), Saputra (2015), patents, and incomplete local records establish substantial partial overlap. No “first-ever” or national-absence claim is permitted. Reopen if an authenticated full text reveals an exact comparator or if facility/safety/budget feasibility fails; adviser approval remains mandatory.
 - Updated `quality/gap-validation-audit.md`, `quality/master-execution-plan.md`, `README.md`, and `PROJECT_CONTEXT.md`. No manuscript content was changed.
+
+
+## 2026-12-02 — Phase 04.5/04.8 status reconciliation
+
+- Marked the current public-only retrieval pass for the UNTAG Cirebon 2025 WCO-preheater/mini-PLTU cluster as exhausted: publisher/institutional records remain abstract/index-only, and the Wiguna file surfaced is abstract pages rather than a full thesis. Reopen only if an authenticated lawful full text appears.
+- Reconciled the Phase 04.5.5 prior-art gate with the 04.8 provisional retention decision: no exact match was found in verified accessible sources, but inaccessible UNTAG/ISAT U/USM records and unresolved facility/expander feasibility prevent a final novelty or national-absence claim.
+- Updated `quality/master-execution-plan.md`. No manuscript changes were made.
