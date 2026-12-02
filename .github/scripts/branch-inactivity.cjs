@@ -189,7 +189,7 @@ function renderCommentBody({ owner, repo, state, cadences, notify }) {
 
   lines.push(
     '',
-    'The quiet timer starts when a new head is first observed (push event where available; otherwise the next scan). A fresh @' + owner + ' mention is added only when a branch/head newly crosses its threshold. Resolved branches are removed silently.',
+    'The quiet timer starts when a new head is first observed (push event where available; otherwise the next scan). A fresh owner mention is added only when a branch/head newly crosses its threshold. Resolved branches are removed silently.',
     '',
     ROLLING_MARKER,
   );
