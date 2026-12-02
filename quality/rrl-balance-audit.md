@@ -66,3 +66,12 @@ These records are retained only in the manuscript's brief transparency note or i
 2. Finish claim-to-source verification for all eight local and seven international core studies.
 3. Keep catalogue-only, patent-only, and inaccessible prior-art leads in the internal gap audit; do not attribute technical findings to them.
 4. Reassess the provisional gap after the final full-text and patent search; pivot if exact integrated experimental prior art is found.
+
+
+## Candidate local addition for the revised shaft-output scope — not yet counted
+
+**Alit, M., Rahman, H., and Ibrahim, M. S. (2022), *Pengaruh Nilai Bukaan Valve Terhadap Daya Yang Dihasilkan Oleh Turbin Uap Dalam Waste to Heat Energy System*, Prosiding Seminar Nasional Teknik Mesin, 12(1), 1223–1232.** Official proceedings page: https://prosiding.pnj.ac.id/index.php/sntm/article/view/174. Full proceedings paper inspected. The associated official PNJ thesis record is https://repository.pnj.ac.id/id/eprint/9228/; its abstract and front matter are public, but the main thesis chapter PDF is restricted to PNJ academics.
+
+The study uses a paper-waste incinerator/waste burner, boiler/superheater, and turbocharger as a steam turbine. It measures steam pressure/temperature before/after the turbine and steam mass flow, then calculates turbine power using ṁ(h₁−h₂). The reported optimum is 421.011 W at 10 barg, 0.886 g/s, and 481 °C. The associated thesis abstract separately reports 37 W actual power; the accessible proceedings paper does not explain a direct shaft-torque/speed or brake-dynamometer measurement, so the 421 W calculated value and 37 W actual value must not be conflated. The fuel is paper waste with biodiesel auxiliary fuel, not WCO; valve opening is varied, not WCO temperature.
+
+**Disposition:** Strong local mechanical-engineering comparator for waste-burner → pressurized boiler/superheater → steam-turbine shaft-power conversion. Recommend inclusion in the revised Chapter II because the new project contract now uses shaft power as the useful output. It is not yet counted in the current manuscript's 8-local/7-international RRL or 31-entry bibliography because the manuscript has not yet been revised to the new contract. Count the proceedings article and associated thesis as one project lineage.
