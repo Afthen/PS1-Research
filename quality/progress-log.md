@@ -112,3 +112,10 @@ This file is the durable, chronological record of meaningful repository work. Ke
 - Identified a pressure-boundary calculation limitation: a cylindrical thin-wall formula using a 20 cm radius is applied to a 40 × 40 × 40 cm cubic vessel. This does not establish the strength of the flat panels. The 0.0170 kg/s and 531 m/s nozzle values are CFD outputs, not validated measurements.
 - Expanded M-19 to S1 and added M-43. Updated the citation audit and claim-evidence matrix. The article and preprint are treated as one research lineage; do not count them as independent studies or use their numerical values/design claims as benchmarks.
 - This is an adversarial reading of the source, not an assessment of its authors or an alternative certified design. The proposed project must independently satisfy the applicable code and PME/DOLE review.
+
+
+## 2026-12-02 — Corrected bibliography rebuild verified
+
+- Typst CI run 46787271841 completed successfully for manuscript commit f03102aed7e8f9c5e2126c5b23a49f724f121580 after correcting the Sudarno coauthor spelling.
+- Verified the generated preview branch README points to that exact commit: https://github.com/Afthen/PS1-Research/blob/typst-preview/revised_proposal.pdf.
+- This confirms compilation and preview publication, not full visual review or typography compliance. Arial Narrow 12 pt and capital-I-height word spacing remain unresolved.
