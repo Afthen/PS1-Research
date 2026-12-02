@@ -181,3 +181,10 @@ This file is the durable, chronological record of meaningful repository work. Ke
 - Confirmed no RRL source dated 2016 or earlier remains in Chapter II. The Pugazhvadivu and Jeyachandran (2005) study was also removed from the Chapter I background and bibliography. Older sources retained in the bibliography are legal, standards, metrology, or foundational theory authorities outside the RRL.
 - Removed obsolete citation-audit wording that claimed 39 bibliography entries; the revised bibliography now contains 44 entries. Re-alphabetized all 44 entries.
 - Updated the source matrix to reflect full-text findings for Irawan et al. (2025) and (2026), replacing outdated statements that their full texts were unavailable or their numerical results could be used as comparators.
+
+
+## 2026-12-02 — RRL manuscript build and PDF preview verified
+
+- Typst CI run 46789321179 completed successfully for manuscript commit 7c1b75c260f54899c831550279bb067e714ebaf7.
+- Verified the `typst-preview` branch README points to that exact source commit and the generated PDF preview is published: https://github.com/Afthen/PS1-Research/blob/typst-preview/revised_proposal.pdf.
+- The build validates compilation only; the PDF still needs visual inspection, and the existing Arial Narrow 12 pt/capital-I-height word-spacing issue remains open.
