@@ -2082,3 +2082,12 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - Rechecked the M-133 finding in `quality/manuscript-audit.md`: a calorimeter sample branch upstream of the main steam-flow meter diverts steam that does not reach the expander, so an upstream meter would overstate expander-inlet flow.
 - The manuscript, engineering measurement plan, methodology recommendations, and researcher checklist already require the main-flow meter downstream of the sample takeoff or quantified subtraction of the diverted sample over the same interval. Added M-133 explicitly to the Phase 04 plan and canonical context; no new manuscript edit was required.
 - Verification: source documents fetched from `research-hardening`; no Typst build or visual inspection was needed because manuscript source did not change.
+
+
+## 2026-12-03 — M-143 Sulistyo et al. (2025) full-text prior-art audit
+
+- A focused search for WCO preheating/atomization surfaced Sulistyo et al. (2025), *Journal of Sustainable Development of Energy, Water and Environment Systems*, 13(1), 1120533, DOI 10.13044/j.sdewes.d12.0533. Retrieved the official journal page and full 14-page publisher PDF.
+- The study describes raw WCO in a pressurized vessel, a 0.5 mm nozzle, coiled copper preheater, 3–5 bar injection pressure, 350–390 °C heater setpoints, multiple thermocouple locations, and spray-angle measurements. It reports oil temperatures of 160–240 °C and viscosity reduction from 6.2 to 2.1 cP.
+- Logged it as internal prior art only. It confirms WCO heating/pressure effects on spray behaviour are not unexplored, but does not test combustion, a boiler, useful steam, a steam expander, direct shaft power, fuel mass-flow control, or auxiliary-inclusive efficiency. Its viscosity values conflict elsewhere in the paper (35.55–52.81 cP), its liquid density is printed as 0.78 kg/m³, and raw-WCO/biodiesel terminology is mixed. No numerical results or temperature setpoints are adopted.
+- Updated the gap-validation audit, claim–evidence matrix, citation audit, source-search log, RRL-balance audit, manuscript audit (M-143), project context, and Phase 04 plan. No manuscript source or bibliography change; the 8-local/7-international core and 45-entry bibliography remain unchanged.
+- No Typst build or visual inspection was required because the submission manuscript was not edited. Open gates #15 and #28 remain unchanged.
