@@ -1028,3 +1028,12 @@ Commits: README `b3d95967055d4b034574dc1243bc68c1bcb8eb0f`; cost register `ebb86
 - Recorded missing heat-flux/fuel-surface/transient measurements, unclear pressure reference/instrument calibration, and n=3 without uncertainty. Publisher HTML has unrelated injected spam links; metadata cross-checked with official SINTA/GARUDA records.
 - Added M-89 as internal S2 prior art only; no core RRL or manuscript change.
 - Source: https://doi.org/10.29165/ajarcde.v11i1.1479.
+
+ 
+## 2026-12-02 — Firiski et al. (2024) built steam-pressure stove audited (M-90)
+
+- Inspected the full UNESA *Jurnal Rekayasa Mesin* article and the repository thesis record. The article and 2025 D4 thesis are one project lineage.
+- Confirmed a built/tested used-motor-oil burner with sealed water/steam tube, pressure gauge, 2.5 bar stated pressure, 8/9/10-hole nozzles, and a 1 L WBT.
+- Found severe dimensional, mass-flow, boiler-volume, wall-thickness, and raw-trial-average inconsistencies. The paper also incorrectly says steam increases oxygen.
+- Added M-90 to manuscript audit, gap audit, citation audit, claim-evidence matrix, and source-search log. Treat as steam-pressure-assisted used-motor-oil burner prior art, but not a valid WCO/pressure-vessel/shaft-power benchmark.
+- Source: https://doi.org/10.26740/jrm.v9i03.65130.
