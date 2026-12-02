@@ -338,3 +338,12 @@ The three records are likely related design/materials/fabrication/testing stages
 - Table 6 reports 417.5/2,674 kJ/kg saturated liquid/vapor enthalpies (100 °C values) while reporting 112–115 °C boiling/steam temperatures; no corresponding pressure is reported.
 - The 6.0–6.1 m³/min stated steam flow has no described measurement method and cannot be reconciled with evaporated-water masses from the reported details. Blower electricity appears in economic cost but not the efficiency denominator.
 - Added M-85 S1. Retain the source as direct used-oil steam-generation prior art; do not use its numerical steam state/flow/efficiency as a validated benchmark or imply a pressure-verified system.
+
+ 
+### 2026-12-02 — Simpao et al. (2026) full-text instrumentation audit
+
+- Retrieved/inspected the full E3S Web of Conferences article: https://doi.org/10.1051/e3sconf/202669102005.
+- Confirmed local USeP study of household-collected raw WCO, waste engine oil, and a 50:50 blend in a TOYA burner with a 1 L WBT.
+- CO sensor accuracy is ±5% of 2,000 ppm full scale (= ±100 ppm), but reported values are 8.4–16.2 ppm. Do not accept the reported CO reduction or WHO 9 ppm threshold comparison as resolved by this sensor.
+- PM measurements are sampled over 15 minutes but compared with WHO 24-hour averages. Its 19.8% efficiency is misclassified against its own GACC table (Tier 2 begins at 20%; Tier 3 at 25%), and blend HHV is estimated by averaging component values.
+- Disposition: retain as local raw-WCO burner/WBT context; do not rely on its emission, tier, or efficiency claims as validated benchmarks. Added M-86.
