@@ -2137,3 +2137,10 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - Screened a two-page third-party preview of Churchill C. Lacumbo's *Design and Development of Used Oil-Powered Stove with Built in Off-Grid Micro Steam Generator*; the embedded title page identifies USM-KCC, while platform metadata conflicts. The preview describes used engine oil and cooking oil, a boiler, micro-steam motor, and generator, but provides no accessible methods/results.
 - The official USM library page lists an OPAC, but the OPAC was inaccessible and no official catalog record was found in public search. The document may be a research outline, not a completed thesis.
 - Updated the gap audit and source-search log. Created issue #31 to request the full text or official catalog record from USM-KCC library. Do not cite or use performance claims until authenticated; keep the national gap provisional.
+
+
+## 2026-12-03 — Correction: USM-KCC outreach request withdrawn
+
+- The new two-page preview is the same unauthenticated 23-page Lacumbo file already handled under issue #9. The embedded title page adds the author/title and a brief description of used engine oil/cooking oil feeding a boiler and micro-steam motor/generator, but no methods/results are accessible.
+- Issue #9 records the researcher's explicit instruction: they cannot contact USM, and no researcher outreach is requested. The new issue #31 asking for library contact was therefore created in error, has been withdrawn and closed, and must not be acted on.
+- Updated the lead register, gap audit, source-search log, README, master plan, project context, and researcher checklist to restore the existing no-contact disposition. Retain the lead as internal-only unresolved prior art; reopen only if authenticated public evidence appears.
