@@ -1937,3 +1937,10 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - The T1–T3 separation rule previously included repeatability in the expanded uncertainty of the difference while empirical within-level bands also captured observed repeatability and within-window control variation. This could double-count the same contribution.
 - Updated the manuscript to include only uncertainty components not already represented in the empirical bands, excluding repeatability/control variation from U(ΔT,95) when already captured by C95. Updated methodology recommendations, researcher verification checklist, audit, Phase 04 tracker, README, and canonical project context. The numerical treatment levels remain pending feedstock characterization and pilot data.
 - Current manuscript source is `15889882708d9a028b9c71700bbef8549b37edd8`; no Typst CI run is recorded for the M-125–M-129 source. The published preview remains at M-124 source commit `6f53be72f017030c5f5e16139bee5b987fe4ffd2` and is pending refresh.
+
+
+## 2026-12-02 — M-130 steam-quality sampling plane
+
+- The separator-plus-throttling calorimeter method was described as representative but did not specify that the sample must represent the steam entering the expander. A sample taken upstream of a state-changing pressure-reducing/control component or a heat-loss segment may not represent expander-inlet conditions.
+- The manuscript now requires sampling at or immediately upstream of the expander inlet, downstream of state-changing components, and documenting the sampling plane and any intervening heat/pressure loss. Updated the instrument table, Phase 03 measurement gate, engineering plan, methodology recommendations, audit, Phase 04 tracker, README, canonical project context, and researcher verification checklist. Final probe design remains subject to facility/PME review.
+- Current manuscript source is `842bec2482a6cda94e1d552f708ce881342c3193`. No Typst CI run is recorded for the M-125–M-130 source; the published preview remains at M-124 source commit `6f53be72f017030c5f5e16139bee5b987fe4ffd2` and is pending refresh.
