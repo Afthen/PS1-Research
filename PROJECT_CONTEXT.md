@@ -70,7 +70,7 @@ The machine may incorporate adjustable fuel preheating, replaceable filtration s
 
 **Design, Fabrication, and Experimental Evaluation of an Integrated Waste Cooking Oil-Fired Steam-to-Shaft Power System: Effect of Fuel Preheating Temperature**
 
-This is the title currently used in `manuscript/revised_proposal.typ`. It remains subject to adviser approval.
+This is the proposed working title for the revised scope; the manuscript has not yet been edited to reflect the approved shaft-output direction. It remains subject to adviser approval.
 
 ### Central research question
 
