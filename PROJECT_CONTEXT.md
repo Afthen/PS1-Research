@@ -218,13 +218,13 @@ Justification may expand spaces to fill a line. Any implementation must distingu
 
 ### Current implementation status
 
-The current manuscript source has A4 paper, 20 mm margins, and justified paragraphs. However, at the last source inspection it still contained:
+The current manuscript source has A4 paper, 20 mm margins, and justified paragraphs. Body text, headings, tables, captions, references, running headers, and footers now use 12 pt Libertinus Serif. Heading hierarchy is expressed through bold/italic weight and paragraph structure rather than larger point sizes.
 
-- `Libertinus Serif`, 11 pt as the global text style.
-- `spacing: 200%` for word spacing.
-- `leading: 0em` for paragraph leading.
+The main equation font is explicitly set to New Computer Modern Math at 12.056 pt to match the visible lowercase x-height of 12 pt Libertinus Serif. The measured glyph bounds are 433/1000 em for Libertinus Serif and 431/1000 em for New Computer Modern Math; the scale is therefore 12 × 433/431 = 12.0557 pt. This is a visual-height match, not a claim that the math font's nominal point size is exactly 12.000 pt. Subscripts and nested subscripts retain normal mathematical script sizing.
 
-Therefore the exact Arial Narrow/12 pt/capital-I-height specification is **not yet implemented**. Do not describe the PDF as meeting all user formatting requirements until the source and rendered PDF confirm it.
+Fractions are forced to display style with math.display; the two calorimeter quality fractions that were embedded in prose have been moved into centered display equations so their full height does not disrupt paragraph line spacing. The current build and representative equation pages have been visually checked; see the 2026-12-02 typography update below.
+
+The exact Arial Narrow/capital-I-height specification is **still not implemented**. The source still uses spacing: 200%, which doubles normal word-space width rather than setting it to capital-I height. Do not describe the PDF as meeting all institutional typography requirements until the licensed Arial Narrow route and word-spacing requirement are resolved.
 
 ### Uploaded Arial Narrow archive assessment (2026-12-02)
 
@@ -379,3 +379,8 @@ WCO flash point is a hazard-assessment input, not a standalone safe maximum preh
 ### RRL readability decision (2026-12-02)
 
 The researcher requires an at-a-glance RRL rather than long prose blocks. Chapter II now uses four compact comparative tables with columns for study/setting, actual method or reported evidence, and relevance/limitation, followed by a short synthesis and a bounded gap statement. Figures are to be included only when an original, verified visual materially improves the comparison; no decorative or copied figures are needed. Current count is 15 Philippine/local records (14 studies/reports plus one DOST-PCIEERD funded project listing) and 11 international studies. Typst CI passed for manuscript commit `1f76139007e0dc5a7e772afc15776605a1cfd7de` (run `46798715624`). Pages 11–15 of the 31-page PDF have been visually inspected: all four RRL tables are readable, repeat headers, and keep rows intact across page breaks. The full 31-page PDF has received a contact-sheet review; representative RRL pages, TOC, and references were inspected. The internal verification checklist is now separate at `quality/researcher-verification-notes.md` and excluded from the submission manuscript. The final post-cleanup PDF build and review are pending. The common `fr` ratio is now being selected with the reproducible PDF-based grid search in `scripts/optimize-rrl-columns.py`; the refined candidate `(1.22fr, 2.565fr, 2.215fr)` is applied in manuscript commit `d63bd631b57fa3ebd26f6ff728fe16761209d368` and awaits its matching build/visual check.
+
+
+### 2026-12-02 — Uniform 12 pt visual-equivalence typography
+
+Issue #3 is implemented for the current fallback font: all ordinary manuscript text is 12 pt, with headings differentiated by weight/style. Main equation glyphs use 12.056 pt New Computer Modern Math to match the actual x-height of 12 pt Libertinus Serif (433/431 glyph-height ratio). Fractions use full display style; fractional calorimeter equations are separate centered display blocks. Typst CI run 46803350850 passed for commit 66ef0fe303b21ba60d04a39b161a00a4c85bfbcb and generated a 32-page A4 PDF. Pages 5–7 and 24–25 were visually inspected. Arial Narrow licensing and capital-I-height word spacing remain separate open requirements.
