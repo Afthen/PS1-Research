@@ -792,3 +792,16 @@ This file is the durable, chronological record of meaningful repository work. Ke
 - Treat ₱40,000 as an all-in ceiling, including testing, calibration, transport, fabrication, consumables, inspection, and safety services unless explicitly clarified otherwise.
 - The earlier ₱25,000–₱45,000 best-case scenario is only partly compatible; actual dated quotes must prove a complete all-in total ≤₱40,000. The ₱40,000–₱80,000 under-instrumented scenario has no headroom and is not accepted as-is. A new pressure-system build is infeasible under the cap.
 - The 50 W minimum / 50–90 W target remains conditional on in-kind access to a permitted rig and measurement chain. If the safe integrated test cannot be achieved under the cap, return a feasibility/pivot decision instead of exceeding the budget or compromising safety.
+
+## 2026-12-02 — Replace fixed shaft-power target with 2× budget-constrained maximization (issue #16)
+
+- Researcher instruction: target the highest possible sustained shaft power allowed by the budget, with a budget safety factor of 2.
+- Pending clarification, interpreted the rule conservatively as a **₱20,000 maximum base-case all-in estimate**, multiplied by 2 to remain within the **₱40,000 absolute all-in ceiling**. Applied the factor to the complete project cost, including testing, calibration, transport, fabrication, consumables, inspection, and safety services.
+- Superseded the prior 50 W minimum / 50–90 W envelope. It remains historical screening work only and is no longer a target or minimum.
+- The provisional three-point characterization + one temperature-channel allowance is ₱14,283 including its 15% reserve, leaving ₱5,717 within the base-case ceiling for all other costs. The expanded calibration scenario of ₱22,994.25 already exceeds the base-case ceiling; it cannot be used without in-kind calibration or a reduced, validated service package.
+- Updated README dashboard, cost register, engineering shaft-power plan, PROJECT_CONTEXT, master execution plan, and researcher verification notes. No manuscript/Typst source changed.
+- The new output target must be derived from a verified in-kind expander/boiler/brake/instrument chain, its actual steam-consumption map or qualified pilot data, safe continuous operation, direct torque/speed measurement, and a complete risk-adjusted bill of materials. No linear scaling from miniature trainer ratings and no assumed free EARIST equipment.
+- Remaining blockers: issue #15 facility/inventory verification; confirmation that the intended safety-factor interpretation is correct; actual quotations and the PME/DOLE pressure-equipment route. If no safe configuration fits the ≤₱20,000 base estimate, return an explicit infeasibility/pivot recommendation rather than compromising safety or measurement validity.
+
+Commits: README `b3d95967055d4b034574dc1243bc68c1bcb8eb0f`; cost register `ebb869d437ebba8e6a9770f9f2df4d460f265958`; engineering plan `4087824b25b0af1262834627bc1576d8e97d62e1`; project context `632ff9d8351d6daf1b5b530bba9c2c15047325be`; master plan `47d30c9e2ffa0326b6d4fa57acbbe96435bdb2f5`; researcher verification notes `7b3e44b7b6acc426874271d14e683bcb30ce1898`.
+
