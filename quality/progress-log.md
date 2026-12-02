@@ -982,3 +982,13 @@ Commits: README `b3d95967055d4b034574dc1243bc68c1bcb8eb0f`; cost register `ebb86
 - Qualified the article's zero-HC/complete-combustion statement because CO is 22.3 ppm and NOx/SOx were not measured. The reported crude biodiesel mass exceeds the oil input due to residual ethanol; density exceeds the cited ASTM D6751 range.
 - Updated the citation audit, claim-evidence matrix, RRL balance audit, manuscript audit, gap audit, and source-search log. The source remains in the 8-local core RRL as local burner/WBT context. The manuscript RRL row now labels 19.46% as fuel-only efficiency and notes that blower electricity is excluded. Typst CI run 46860261455 compiled all .typ sources and published the refreshed PDF preview successfully.
 - Source: https://ie.rlsociety.org/index.php/ie/article/download/44/24.
+
+ 
+## 2026-12-02 — Siricharoenpanich et al. (2026) full-text consistency audit (M-85)
+
+- Rechecked the peer-reviewed article and accessible preprint as a direct used-vegetable-oil/crude-glycerol steam-generation comparator.
+- Identified a 2× WBT mass discrepancy: method states 3 kg initial water; Table 6 totals 6 kg remaining plus evaporated water in each test.
+- Identified a steam-state inconsistency: Table 6 uses saturated enthalpies corresponding to about 100 °C while reporting 112–115 °C, without reporting pressure.
+- The stated 6.0–6.1 m³/min steam flow has no described measurement method or enough information for mass-flow reconciliation. Blower electricity is included in cost, not thermal efficiency.
+- Added M-85 to manuscript audit, gap audit, citation audit, claim-evidence matrix, and source-search log. The study remains acknowledged as direct used-oil steam-generation prior art, but its quantitative values are not adopted as validated benchmarks.
+- Sources: https://doi.org/10.3390/eng7020056 ; https://www.preprints.org/manuscript/202512.0307.
