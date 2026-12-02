@@ -250,9 +250,9 @@ The Philippine studies below are grouped by their contribution to the proposed w
 )
 #set text(size: 11pt)
 
+#pagebreak()
 === Philippine Stove, Burner, and Industrial R&D
 
-#pagebreak()
 #set text(size: 8.5pt)
 #table(
   columns: (1.15fr, 2.65fr, 2.2fr),
@@ -286,9 +286,9 @@ International studies provide additional detail on atomization, burner design, s
 )
 #set text(size: 11pt)
 
+#pagebreak()
 === WCO Steam Production and Steam-Assisted Combustion
 
-#pagebreak()
 #set text(size: 8.5pt)
 #table(
   columns: (1.15fr, 2.65fr, 2.2fr),
