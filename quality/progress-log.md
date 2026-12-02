@@ -1986,3 +1986,11 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - Re-read the branch-inactivity workflow, implementation, tests, and PR discussion after polling issues #23/#27. Verified [run 46909726502](https://github.com/Afthen/PS1-Research/actions/runs/46909726502): Node tests, branch-specific wait, and rolling-comment update all passed. The remove-then-re-add owner-mention path executed successfully.
 - No blocking correctness finding was identified in the reviewed implementation. Posted a PR review comment recording the verification. GitHub rejected an `APPROVE` review because the connected account is the PR author; the comment review was accepted instead. No merge was attempted.
 - Repository-wide scheduled coverage remains inactive until the researcher authorizes and merges PR #24 to `main`; the five-minute schedule is best-effort, while push-triggered waits apply only to branches containing the workflow.
+
+
+### 2026-12-03 — M-137: qualify external feedwater-heating measurement language
+
+- A repository-wide follow-up scan found residual broad wording in the manuscript's heat-measurement sentence, the engineering plan, methodology recommendation, and canonical project context. Although each document contained the electric-heater exception elsewhere, the generic “externally/thermally preheated feedwater” wording could still imply that an electrically powered heater creates `Q̇_ext`.
+- Restricted the feedwater heat-meter/enthalpy-rise procedure to feedwater heated by an external thermal utility. Reiterated that an electrically powered heater inside the boundary is counted once through measured real power in `ΣP_aux`; its delivered heat duty is not added to `Q̇_ext`. Defined zero `Q̇_ext` by absence of an external thermal utility or directly injected thermal stream crossing the boundary.
+- Updated manuscript, engineering measurement plan, methodology recommendation, and `PROJECT_CONTEXT.md`. Source commit: `ea4c59615c932dd8b3d94b55752b648f3282fb11`.
+- Typst CI run [46931851637](https://github.com/Afthen/PS1-Research/actions/runs/46931851637) succeeded: all Typst sources compiled, artifact `typst-pdfs` ID `15633288718` uploaded, and the preview branch was updated. Its README identifies the same source SHA. No visual inspection performed under issue #22.
