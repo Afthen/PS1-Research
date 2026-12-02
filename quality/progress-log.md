@@ -1674,3 +1674,12 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - Added conditional coverage for any cooling-water pump or condenser fan used by the selected arrangement to the manuscript's theoretical energy boundary, system description, auxiliary-power definition, and true-power instrument requirement. Updated M-109 in the manuscript audit, Phase 04.6.3, the methodology recommendations, README dashboard, and canonical project context.
 - No condenser arrangement or cooling device is assumed to exist. The final process-auxiliary inventory remains facility/expander-dependent; every included device must be measured over the synchronized steady-state window. Instrumentation/DAQ power must be classified consistently with the final boundary.
 - Typst CI verification is pending. No visual/layout inspection was performed under issue #22.
+
+
+## 2026-12-02 — M-110 Philippine torque/speed standard source correction
+
+- Rechecked the official full text of PNS/BAFS PABES 302:2020 and PNS/BAFS 397:2024 after tracing an accuracy claim across the methods recommendations, engineering plan, and source-search log.
+- PABES 302:2020 Table 1 gives a 1% minimum scale of accuracy for torque and rotational speed and Annex A lists a Prony brake; it is a four-wheel tractor/PTO test standard, not a steam-expander requirement.
+- PNS/BAFS 397:2024 requires regular instrument calibration/physical checks and describes stabilized dynamometer testing, but contains no torque/speed accuracy values. The earlier attribution of ±1% torque and ±0.5% speed to it was incorrect and has been withdrawn.
+- Corrected the manuscript, methodology recommendations, engineering plan, source-search log, citation audit, evidence matrix, manuscript audit, and researcher verification notes. The manuscript uses 1% of measured value or better as a provisional instrument-performance target informed by PABES 302:2020 only, and distinguishes this from the separately calculated complete-chain measurement uncertainty.
+- Added two standards references to the manuscript bibliography; current bibliography count is now 40. The 8-local/7-international core RRL is unchanged. Typst CI/preview verification is pending; no visual inspection was performed.
