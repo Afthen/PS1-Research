@@ -1806,3 +1806,10 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 
 - Typst CI run [46918169643](https://github.com/Afthen/PS1-Research/actions/runs/46918169643) passed compilation and published the proposal preview after the M-118 expander exhaust/backpressure and conditional condenser-control correction.
 - The `typst-preview` branch README identifies source commit `18eab63132343c8fa68f8a48decfa13e831314ad`, matching the current manuscript source. No visual/layout inspection was performed under issue #22.
+
+
+## 2026-12-02 — M-119 furnace-draft/combustion-chamber pressure control
+
+- Identified that the safety section required combustion-product capture but did not specify verification of furnace draft/combustion-chamber pressure where the selected burner/boiler relies on controlled or negative draft.
+- Added a conditional control and safety gate: maintain and record the manufacturer/PME-approved pressure band with a suitable low-range differential-pressure instrument; stop on loss/reversal of required draft. If the design is not draft-controlled, document the chamber/exhaust arrangement. No universal setpoint is invented.
+- Updated the manuscript, M-119 audit, Phase 04 tracker, engineering measurement plan, methodology recommendations, cost estimate, README, project context, and researcher verification checklist. Typst CI verification is pending; no visual inspection was performed under issue #22.
