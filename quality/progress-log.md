@@ -1139,3 +1139,11 @@ Commits: README `b3d95967055d4b034574dc1243bc68c1bcb8eb0f`; cost register `ebb86
 - Corrected the citation-audit scope statement from 31 to 33 references; the manuscript's 33-entry bibliography and 8/7 core RRL balance remain unchanged.
 - No manuscript source or PDF was changed, and no visual inspection was performed.
 - Commits: README dashboard `e249e21fc288940eeafe6c0ed4a6c4827a3f739c`; master plan `75c75f856145d53d5c989165d60b2913d458e2ed`; citation audit and traceability update recorded in subsequent commits.
+
+
+## 2026-12-02 — Branch inactivity notifier implemented (issue #23)
+
+- Added `.github/workflows/branch-inactivity.yml` (commit `d858071e61100f8699a8e92995f8183c027cd4c5`). Every branch push starts a 120-second quiet-period check; a notification is posted to issue #23 only if the pushed SHA is still the branch head after the delay.
+- Added a scheduled all-branch fallback every five minutes and a manual bootstrap trigger. Alerts are deduplicated by branch name + head SHA; a later commit starts a new inactivity window. The workflow only comments on issue #23; it does not modify or delete branches.
+- GitHub scheduled workflows execute only from the default branch. Because the workflow is currently on the unmerged `research-hardening` branch, repository-wide scheduled coverage will activate only after it is merged to `main`. The push-triggered job is present in the development branch but no merge was performed.
+- The README dashboard links to the workflow, and Phase 00.10 is marked complete in the master plan. Runtime notification verification remains pending the first eligible push/workflow run after the workflow is active.
