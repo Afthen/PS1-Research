@@ -11,6 +11,7 @@ on:
   push:
     branches:
       - '**'
+    # Explicit manuscript path keeps proposal edits in the Typst build trigger.
     paths:
       - '**.typ'
       - 'manuscript/**'
