@@ -227,3 +227,9 @@ The official catalogue confirms a local engineering thesis about a used-oil burn
 - It is pre-cutoff, not a boiler or steam-engine study. Retain as internal local pressure-stove/blend prior art only.
 
 These records reinforce that WCO/kerosene pressure-stove blends and their combustion/thermal-performance characterization predate the current proposal. They are not included in the ten-year RRL and do not establish the proposed controlled WCO-temperature-to-shaft-power relationship.
+
+
+**Yudi Saputra (2014), *Campuran Minyak Jelantah Industri dan Kerosin sebagai Energi Alternatif pada Kompor Minyak***
+- Official repository: https://eprints.polsri.ac.id/886/
+- Abstract describes industrial WCO mixed with kerosene for an oil stove and compares blend ratios of 100%, 90:10, and 80:20. It notes WCO viscosity around 30 times kerosene and discusses boiling-water application/fuel consumption. The abstract wording does not fully clarify the exact ratio basis or the 100% result.
+- Pre-cutoff local WCO/kerosene stove and fuel-consumption prior art. It does not describe a steam boiler/expander or shaft-power output. Retain internally, not in the current RRL/bibliography.
