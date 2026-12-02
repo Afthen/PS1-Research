@@ -283,3 +283,12 @@ The manuscript previously said only “a suitable calorimetric method,” withou
 - PDF text extraction reports 12.0 pt for ordinary text and 12.056 pt for main math glyphs. The 8.439 pt and 6.028 pt spans are ordinary subscript/nested-subscript math styles, not reduced body text.
 - Commit 66ef0fe303b21ba60d04a39b161a00a4c85bfbcb; Typst CI run 46803350850 passed. The 32-page A4 PDF was visually inspected on pages 5–7 and 24–25; displayed fractions are full-height and no clipping was observed on those pages.
 - **Still open:** Arial Narrow regular/bold/italic licensing and embedding; replacing spacing: 200% with the required measured capital-I-height base word spacing; full-PDF visual inspection. Do not claim complete institutional-format compliance.
+
+## H. Full-PDF visual review and methodology-table pagination — 2026-12-02
+
+- Reviewed the complete 32-page PDF as a contact sheet and inspected representative full-resolution pages covering front matter, theoretical equations, RRL tables, methodology tables, data-reduction equations, safety considerations, and references.
+- The initial pass found that methodology tables on pages 18–22 lacked repeated headers at page breaks; one instrument row was also split across pages, leaving continuation text in otherwise blank cells.
+- Added repeated table headers to all 10 manuscript tables and set table cells to non-breakable so rows remain intact. The RRL tables retain their existing repeated headers and row-integrity behavior.
+- Typst CI passed on commit b5a0db049d9dbfaba5d2dc716b741507334b4c04 (run 46804327670). The 32-page PDF was recompiled; pages 18–22 confirm repeated headers and intact rows.
+- A bibliography entry for Durante et al. (2023) still splits across pages 30–31, leaving a URL continuation at the top of page 31. This is a known Phase 07 pagination item, not a substantive research blocker.
+- In response to researcher issue #8, broad Phase 07 formatting is parked until Phase 06 passes. The substantive paper is not finished; Phase 06 remains active with unresolved S1 findings and source/engineering validation tasks.
