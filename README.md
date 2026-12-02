@@ -25,7 +25,7 @@ A mechanical-engineering research proposal for a controlled experiment using one
 
 ## Current technical decisions and unresolved checks
 
-- **M-98 — LHV:** a basis-explicit candidate HHV-to-LHV/NCV conversion is documented from UK CHPQA Guidance Note 29 v3 (2026). Laboratory confirmation of raw-WCO method suitability and exact reporting basis remains required.
+- **M-98 — LHV:** a basis-explicit candidate HHV-to-LHV/NCV conversion is documented from UK CHPQA Guidance Note 29 v3 (2026). The unsent ITDI inquiry now asks for raw-WCO method suitability, exact HHV/hydrogen/moisture basis, direct LHV capability, and ash reporting if results are dry-ash-free. No institution has been contacted.
 - **M-99 — startup fuel:** the recommended primary metric is steady-state net WCO-to-shaft efficiency, with startup/pilot fuel recorded separately and included if it continues during the measurement window. Researcher/adviser confirmation of the actual startup procedure remains pending.
 - **M-83 — closest boiler/brake-power lead:** public full-text retrieval is exhausted; the abstract does not identify the prime mover or brake-power measurement point. It remains internal-only and is not counted in the core RRL.
 - **Regulatory source check:** Rule 1160, D.O. 74-05, and RA 8495 source text have been verified. Apparatus classification, any exemption, jurisdiction, and facility-specific permit/inspection requirements still require DOLE and PME confirmation.
