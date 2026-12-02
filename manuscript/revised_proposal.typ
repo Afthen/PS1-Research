@@ -237,9 +237,11 @@ The Philippine studies below are grouped by their contribution to the proposed w
 
 === WCO Supply, Feedstock, and Conversion Context
 
-#set text(size: 12pt)
-#table(
-  columns: (1.35fr, 2.35fr, 2.3fr),
+#{
+  set text(size: 12pt)
+  set table.cell(breakable: false)
+  table(
+    columns: (1.35fr, 2.35fr, 2.3fr),
   table.header(repeat: true, [*Study / setting*], [*Method or reported evidence*], [*Relevance and limitation*]),
   [Abrajano et al. (2023), Subic Bay, Olongapo, and Zambales], [Surveyed WCO disposal practices among 78 restaurants; reported collection routes and disposal behaviour.], [Supports Philippine commercial-WCO supply context; does not characterize fuel or test combustion.],
   [Balaria et al. (2021), Cabanatuan City], [Used interviews and observations to examine restaurant and eatery cooking-oil/grease disposal.], [Shows local disposal-practice variation; does not establish a specific supplier's volume or fuel quality.],
@@ -250,14 +252,17 @@ The Philippine studies below are grouped by their contribution to the proposed w
   [Magnaye et al. (2024), Batangas State University], [Studied selected WCOs and a kuhol-shell-derived CuO/CaO catalyst; raw oil was filtered/preheated at 55–60 °C before biodiesel conversion.], [Full publisher PDF inspected; 55–60 °C is a biodiesel-preparation condition, not a burner setpoint.],
   [Beron et al. (2024), Mindoro State University MIMAROPA], [Used vacuum-fryer WCO from the Food Innovation Center; applied activated-charcoal filtration and biodiesel processing/characterization.], [Defined local food-processing feedstock; biodiesel pathway, not direct WCO combustion.],
   [Pepito et al. (2026), University of Science and Technology of Southern Philippines], [Evaluated ethanol-derived WCO biodiesel in a forced-draft commercial burner against LPG; reported 19.46% thermal efficiency.], [Recent local ME burner study; fuel is biodiesel, not raw WCO, and no pressurized steam was measured.],
-)
+  )
+}
 #set text(size: 12pt)
 
 === Philippine Stove, Burner, and Industrial R&D
 
-#set text(size: 12pt)
-#table(
-  columns: (1.35fr, 2.35fr, 2.3fr),
+#{
+  set text(size: 12pt)
+  set table.cell(breakable: false)
+  table(
+    columns: (1.35fr, 2.35fr, 2.3fr),
   table.header(repeat: true, [*Study / setting*], [*Method or reported evidence*], [*Relevance and limitation*]),
   [Namoco et al. (2017), Cagayan de Oro], [Modified a commercial pressurized kerosene stove for restaurant-derived WCO; tested kerosene/WCO blends at a stated 30 psi fuel-tank pressure.], [Direct local WCO-stove precedent; 30 psi is fuel pressure, not boiler pressure; no useful-steam measurement.],
   [Sabeniano et al. (2018), Philippines], [Designed a three-in-one stove combining electric heating, diesel/vegetable-oil operation, and charcoal.], [Adjacent multi-fuel stove design; use of characterized WCO and steam generation are not established.],
@@ -265,41 +270,47 @@ The Philippine studies below are grouped by their contribution to the proposed w
   [Gaitan et al. (2024), Iloilo Science and Technology University], [Library catalogue verifies the BSME thesis *Pressurized Used Cooking Oil Stove*.], [Important local thesis lead; abstract/full text unavailable, so no technical finding is attributed.],
   [DOST-PCIEERD / Xavier University project (2024 listing), Cagayan de Oro], [Official project list records design, fabrication, and testing of a waste-oil porous-media burner for noodle production; project ran 2023–2025.], [Direct local industrial burner R&D; public listing gives objectives, not completed technical results.],
   [Simpao et al. (2026), University of Southeastern Philippines], [Compared WCO, waste engine oil, and a 50:50 blend in a commercial TOYA stove; assessed WBT performance, combustion, and emissions.], [Recent local waste-oil stove study; no WCO temperature factor or steam output; household-collected WCO.],
-)
+  )
+}
 #set text(size: 12pt)
 
-#pagebreak()
 == International Literature and Studies
 
 International studies provide additional detail on atomization, burner design, steam production, and system energy boundaries.
 
 === Fuel Conditioning, Atomization, and Burner Design
 
-#set text(size: 12pt)
-#table(
-  columns: (1.35fr, 2.35fr, 2.3fr),
+#{
+  set text(size: 12pt)
+  set table.cell(breakable: false)
+  table(
+    columns: (1.35fr, 2.35fr, 2.3fr),
   table.header(repeat: true, [*Study*], [*Method or reported evidence*], [*Relevance and limitation*]),
   [Lapirattanakun and Charoensuk (2017)], [Developed a porous-media burner operating on waste vegetable oil.], [Burner/flame-stabilization precedent; no controlled burner-inlet temperature or useful-steam output.],
   [Zhao et al. (2020)], [Investigated direct waste-oil combustion in a domestic stove using internal heat recirculation and self-atomization; considered emissions and thermal performance.], [Shows burner architecture affects waste-oil combustion; domestic stove differs from the proposed pressure-steam system.],
   [Gad et al. (2021)], [Examined spray and combustion of light diesel/WCO blends with additives in an industrial boiler combustor.], [Boiler-combustor precedent; blended/additized fuel differs from single-source raw WCO.],
   [Anufriev et al. (2022)], [Described liquid waste-fuel combustion with superheated-steam injection in a low-power boiler arrangement.], [Steam-assisted atomization precedent; feedstock is not established as restaurant WCO and steam is not the final product.],
   [Ho et al. (2024)], [Compared air-assisted WCO atomization with and without a heating funnel; atomization percentage increased from 71.2% to 82.9%.], [Supports heating/atomization relevance; does not establish an optimum or safe burner setpoint.],
-)
+  )
+}
 #set text(size: 12pt)
 
 === WCO Steam Production and Steam-Assisted Combustion
 
-#set text(size: 12pt)
-#table(
-  columns: (1.35fr, 2.35fr, 2.3fr),
+#{
+  set text(size: 12pt)
+  set table.cell(breakable: false)
+  table(
+    columns: (1.35fr, 2.35fr, 2.3fr),
   table.header(repeat: true, [*Study*], [*Method or reported evidence*], [*Relevance and limitation*]),
   [Nur Ichsan (2023), Universitas Pancasakti Tegal], [Tested a jet stove using used oil, WCO, and blends with water vapor injected into the flame; abstract reports WCO water evaporation and fuel-use values.], [Steam is combustion assistance, not final useful output; detailed results are restricted and reported efficiency for used oil exceeds 100%.],
-  table.cell(breakable: false)[Sudarno et al. (2025)], table.cell(breakable: false)[Tested a preheated WCO stove; reported 1.697 g/s steam production, 0.213 g/s fuel use, and 54.51% thermal efficiency using an open-vessel water-boiling test.], table.cell(breakable: false)[Closest WCO/steam-output comparator; compares fuel types, not inlet temperature, and does not establish pressurized delivery or auxiliary-power-inclusive efficiency.],
+  [Sudarno et al. (2025)], [Tested a preheated WCO stove; reported 1.697 g/s steam production, 0.213 g/s fuel use, and 54.51% thermal efficiency using an open-vessel water-boiling test.], [Closest WCO/steam-output comparator; compares fuel types, not inlet temperature, and does not establish pressurized delivery or auxiliary-power-inclusive efficiency.],
   [Asmoro et al. (2025)], [Evaluated a WCO gasification stove; reported 54.4% WBT efficiency and measured 430.1 W electrical consumption separately.], [Relevant to auxiliary-power accounting; electricity excluded from the reported efficiency denominator and fuel-consumption table is internally inconsistent.],
   [Irawan et al. (2025)], [Evaluated a steam-assisted WCO/used-oil incinerator; abstract reports 0.75 kg/h steam flow but methods state 75 kg/h.], [Steam assists incineration, not useful output; printed efficiency denominator is dimensionally unresolved, so reported efficiencies/flow are not quantitative benchmarks.],
   [Irawan et al. (2026)], [Evaluated a steam-pressurized WCO/used-oil incinerator while varying air-inlet velocity.], [Configuration precedent only; 300 mL charge conflicts with 0.9–2.0 L tabulated consumption, and abstract/results disagree on fuel efficiency ranking.],
   [Fernanda et al. (2026)], [Calculation/CFD design of a waste-oil stove with an integrated boiler producing steam for combustion airflow; preprint and article are one lineage.], [Steam assists combustion; unresolved fuel, steam-property, and vessel-geometry calculations prevent quantitative or safety claims.],
-)
+  )
+}
 #set text(size: 12pt)
 
 == Comparative Synthesis
@@ -555,7 +566,8 @@ The final system must include pressure relief and independent pressure indicatio
 
 #pagebreak()
 #align(center)[#heading(level: 1, numbering: none)[REFERENCES]]
-#v(8pt)
+#v(8pt  )
+}
 #set text(size: 12pt)
 
 Abrajano, R. M. C., Gaspar, L. A. G., Fabro, G. S. R., Ramos, J. N., & Rabago, R. M. A. (2023). Waste cooking oil disposal practices of selected restaurants in Subic Bay, Olongapo and Zambales. *International Journal of Multidisciplinary: Applied Business and Education Research, 4*(4), 1173–1181. https://doi.org/10.11594/ijmaber.04.04.15
