@@ -1,0 +1,61 @@
+# RRL balance and recency audit
+
+**Proposal reference date:** 2 December 2026  
+**Ten-year cutoff:** 2 December 2016 inclusive  
+**Year-only rule:** Include 2017 onward; exclude 2016 and earlier.  
+**Current Chapter II:** 11 Philippine/local works; 9 international works.  
+**Status:** Meets the user's requested balance and recency rule at this revision.
+
+## Counting rules
+
+- Count distinct studies, not the number of times cited.
+- Count one underlying research lineage once when a thesis and its later article report the same study (Sudarno et al. 2024/2025 lineage where supported; Fernanda et al. 2025 preprint/2026 article).
+- The two Magnaye et al. papers (2023 and 2024) are separate papers and are counted separately.
+- The two Irawan et al. papers (2025 and 2026) are separate studies and are counted separately.
+- Philippine/local classification is based on research setting, institutional provenance, or local study context—not author nationality or names.
+- A catalogue-only thesis can be counted as a local research record, but no technical findings may be attributed until the thesis is obtained.
+- Local studies on WCO collection, feedstock processing, and biodiesel are contextual/adjacent literature; they do not count as direct raw-WCO burner or steam-system evidence.
+
+## Philippine/local works (11)
+
+| # | Work | Local basis | Relevance / evidence limitation |
+|---:|---|---|---|
+| 1 | Namoco et al. (2017) | USTP, Cagayan de Oro; restaurant survey and WCO stove tests | Direct WCO pressurized cooking-stove precedent; 30 psi is fuel-tank pressure, not boiler pressure. |
+| 2 | Sabeniano et al. (2018) | Philippine stove-design study | Adjacent multi-fuel stove design; not established as WCO/steam study. |
+| 3 | Balaria et al. (2021) | Restaurants/eateries in Cabanatuan City | Local WCO disposal context; no burner testing. |
+| 4 | Bitang et al. (2021) | WCO collected from a chicken store in Tagum City | Local WCO-to-biodiesel thesis; BSEd discipline, not burner research. |
+| 5 | Abrajano et al. (2023) | Restaurants in Subic Bay, Olongapo, and Zambales | Local WCO disposal/collection context; no burner testing. |
+| 6 | Magnaye et al. (2023) | Batangas State University engineering project | Portable WCO biodiesel reactor; processing rather than direct combustion. |
+| 7 | Gaitan et al. (2024) | ISAT U BSME thesis catalogue | Local pressurized-WCO-stove thesis; catalogue-only, no technical findings attributed. |
+| 8 | Magnaye et al. (2024) | Batangas State University engineering project | WCO biodiesel optimization; full-text retrieval still pending. |
+| 9 | Beron et al. (2024) | Mindoro State University MIMAROPA Food Innovation Center WCO | Vacuum-fryer WCO filtration/characterization and biodiesel study. |
+| 10 | Simpao et al. (2026) | University of Southeastern Philippines study | WCO/WEO stove performance and emissions; household WCO, no steam/preheat factor. |
+| 11 | Pepito et al. (2026) | USTP Mechanical Engineering authors and forced-draft burner study | Ethanol-derived WCO biodiesel burner; not raw-WCO or steam-generation study. |
+
+## International works (9)
+
+| # | Work | Relevance / evidence limitation |
+|---:|---|---|
+| 1 | Lapirattanakun and Charoensuk (2017) | Waste-vegetable-oil porous-media burner; no proposed temperature/steam factor. |
+| 2 | Zhao et al. (2020) | Waste-oil domestic stove with heat recirculation/self-atomization. |
+| 3 | Gad et al. (2021) | WCO-containing spray combustion in an industrial boiler combustor. |
+| 4 | Anufriev et al. (2022) | Waste-liquid-fuel combustion with superheated-steam injection; fuel not established as restaurant WCO. |
+| 5 | Ho et al. (2024) | Air-assisted WCO atomization with a heating funnel. |
+| 6 | Sudarno et al. (2025) | Preheated WCO stove and WBT steam production; open vessel, fuel type as factor, not pressurized useful steam. |
+| 7 | Irawan et al. (2025) | WCO/used-oil steam-assisted incinerator; major flow and efficiency-equation inconsistencies. |
+| 8 | Irawan et al. (2026) | Steam-pressurized WCO incinerator burner; major fuel-volume and efficiency-reporting inconsistencies. |
+| 9 | Fernanda et al. (2025 preprint/2026 article) | Integrated waste-oil boiler design/CFD; one lineage, not physical validation; calculation/design inconsistencies. |
+
+## Recency audit
+
+- Chapter II has no cited RRL work dated 2016 or earlier.
+- Pugazhvadivu and Jeyachandran (2005) was removed from Chapter I background and the bibliography because it was being used as prior empirical literature.
+- Older references retained elsewhere in the manuscript are foundational textbooks, legal authorities, standards, or measurement guidance (e.g., DOLE Rule 1160, RA 8495, IAPWS IF97, JCGM GUM, and foundational fluid mechanics/combustion texts). They are not counted as RRL studies.
+- The bibliography may contain other recent sources not discussed in Chapter II; their presence does not increase the RRL count unless they are actually reviewed in Chapter II.
+
+## Remaining verification
+
+1. Obtain the full Gaitan et al. (2024) ISAT U thesis; catalogue title alone does not establish the technical contents.
+2. Retrieve the full Magnaye et al. (2024) paper and verify its bibliographic details and claims.
+3. Continue searching Philippine institutional repositories for additional direct WCO burner/steam studies, especially the potential USM thesis lead.
+4. Recalculate the local/international count whenever Chapter II is revised. Maintain a local majority after deduplicating research lineages.
