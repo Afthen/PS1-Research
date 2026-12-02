@@ -75,3 +75,17 @@ These titles may be related components of one stove-development project. Do not 
 - **Accessible material:** Official repository metadata, abstract, title/front matter, and Chapter I. Chapters II–V and the full thesis are restricted to registered users.
 
 The thesis uses a spiral-preheated stove and compares household WCO, used motor oil, and new oil. Its abstract reports WCO thermal efficiency of 54.51%. The 2025 Sudarno et al. journal article reports the same WCO/fuel-comparison configuration and matching performance values; treat the thesis and article as one research lineage, not two independent studies. This official thesis front matter resolves the third author's spelling in the 2025 article as **Rahmatulloh**, despite the publisher HTML/Crossref metadata spelling **Ramatulloh**. Do not claim that restricted chapters have been inspected. Obtain Chapters II–V if detailed thesis-level method comparison is necessary.
+
+
+## Iloilo Science and Technology University (ISAT U) 2023 BSEE thesis: used-oil burner with automatic ignition
+
+**Status: OFFICIAL CATALOGUE RECORD VERIFIED — FUEL TYPE AND FULL TEXT UNKNOWN**
+
+- **Title:** *Used oil Burner with automatic ignition*
+- **Authors listed:** Mar Anthony C. Balandra, Mary Glaiza T. Calabit, and Cheryl G. Fernandez
+- **Year/program:** 2023, BSEE undergraduate thesis
+- **Call number:** 0909 B171 2023
+- **Institutional record:** ISAT U Library, Undergraduate Theses catalogue
+- **Catalogue:** https://library.isatu.edu.ph/undergraduate-theses/
+
+The official catalogue confirms a local engineering thesis about a used-oil burner with automatic ignition. The catalogue does not identify whether “used oil” means waste cooking oil, used lubricating oil, or another oil, and it provides no abstract or full text in the indexed record. Do not classify it as a WCO study or include it in the RRL count until the fuel and apparatus are verified. Request the thesis and compare its fuel conditioning, metering, atomizer, ignition controls, combustion chamber, instrumentation, and safety provisions. It may provide a useful local burner/automatic-ignition precedent even if the fuel is not WCO.
