@@ -1,0 +1,123 @@
+# Preliminary research-cost estimate
+
+**Currency:** Philippine peso (PHP)  
+**Price-check date:** 2 December 2026  
+**Status:** Living planning estimate — not a supplier quotation, approved budget, or complete prototype cost.
+
+## Executive estimate
+
+The currently identifiable external-service floor is **₱10,740**:
+
+- **₱7,490** for one indicative WCO characterization bundle using published DOST-ITDI fee entries.
+- **₱3,250** as a provisional temperature-measurement calibration allowance: one 0–200 °C thermocouple probe/wire service and one temperature-indicator service using published DOST-MIRDC rates.
+
+A 15% planning reserve on this limited subtotal is ₱1,611, giving **₱12,351**. This is only a partially costed research-services allowance. It is **not** the total project budget and excludes the boiler, burner, expander, pressure-rated piping/valves/safety devices, fuel-delivery hardware, brake/dynamometer, electrical instrumentation, fabrication, inspection, transport, consumables, and any equipment EARIST cannot lend.
+
+Do not present ₱12,351 as the total cost of the machine. A defensible all-in estimate is blocked until the EARIST inventory is checked, the expander and load are selected, the pressure-equipment design is reviewed by a licensed PME, and supplier quotations are obtained.
+
+## 1. Publicly priced external services
+
+| Item | Published fee | Budget quantity | Planning amount | Evidence / qualification |
+|---|---:|---:|---:|---|
+| Specific gravity of fats/oils | ₱500 | 1 sample | ₱500 | DOST-ITDI lists AOAC 985.19. |
+| Brookfield viscosity | ₱840 | 1 sample | ₱840 | DOST-ITDI lists this fee; confirm range, spindle, temperature control, and suitability for the actual WCO. |
+| Moisture/volatile matter | ₱450 | 1 sample | ₱450 | DOST-ITDI fats-and-oils listing; confirm whether this method is adequate for the study's dehydration acceptance criterion. |
+| Free fatty acid/acid number | ₱400 | 1 sample | ₱400 | DOST-ITDI lists AOAC 940.28. |
+| Flash point (Pensky-Martens closed cup) | ₱700 | 1 sample | ₱700 | DOST-ITDI lists ASTM D93; confirm matrix/method applicability with the laboratory. |
+| Heating value | ₱1,500 | 1 sample | ₱1,500 | DOST-ITDI lists ASTM D240. ASTM D240 is scoped to liquid hydrocarbon fuels; the laboratory must confirm a validated method for raw WCO before booking. |
+| CHN elemental analysis | ₱3,100 | 1 sample | ₱3,100 | DOST-ITDI lists CHN combustion analysis; confirm hydrogen reporting basis and whether the result is suitable for the intended LHV calculation. |
+| **Indicative characterization subtotal** |  |  | **₱7,490** | One sample per listed test; repeat tests, extra samples, preparation, and shipping are excluded. |
+
+**Method warning:** Published fee availability does not establish that every listed petroleum/fats-and-oils method is technically valid for this waste-oil matrix. The laboratory must confirm sample quantity, preparation, range, method scope, reporting basis, and whether the results can support the intended calculations. In particular, do not treat an ASTM D240 result as a raw-WCO LHV without a validated basis; it is normally a gross/HHV-type measurement and LHV needs a justified derivation.
+
+## 2. Calibration allowance
+
+| Service | Published fee | Planning amount | Notes |
+|---|---:|---:|---|
+| Thermocouple probe/wire, 0–200 °C, first five calibration points | ₱1,450 | ₱1,450 | DOST-MIRDC published rate. Confirm the exact service scope and whether the probe can be calibrated with its indicator as a complete measurement chain. |
+| Temperature indicator (RTD/T/C) | ₱1,800 | ₱1,800 | DOST-MIRDC published rate. |
+| **Provisional calibration subtotal** |  | **₱3,250** | One probe/wire and one indicator only; additional probes/channels cost extra. |
+
+The actual treatment-temperature range is not yet selected. If the eventual range exceeds 0–200 °C, this calibration line must be replaced with the correct range and quote. Calibration of pressure transducers/gauges, load cells, torque measurement, tachometer/encoder, electrical power analyzer, and flow instruments is not yet priced.
+
+## 3. Partial known-cost baseline
+
+| Component | Amount |
+|---|---:|
+| Indicative WCO characterization bundle | ₱7,490 |
+| One temperature probe/indicator calibration allowance | ₱3,250 |
+| **Identifiable external-service subtotal** | **₱10,740** |
+| 15% planning reserve on the subtotal only | ₱1,611 |
+| **Partial planning allowance** | **₱12,351** |
+
+The reserve is a budgeting allowance, not a supplier quote. It does not cover the unpriced machine or equipment categories below.
+
+## 4. Equipment and fabrication — not yet responsibly priceable
+
+| Work package | Equipment/resources to check at EARIST first | If unavailable, obtain quote for | Current estimate |
+|---|---|---|---|
+| Workshop and fabrication | Machine shop access, lathe, milling, drilling, welding processes, cutting, metrology tools, technician supervision | Shop time, machining, welding/fabrication, NDT, material certificates | **TBD — inventory and drawings required** |
+| Boiler and pressure boundary | Existing approved boiler/steam lab rig, test bay, ventilation, water supply, fire protection | PME-reviewed pressure-rated boiler/steam generator, code-appropriate materials, certified fittings, relief devices, controls, inspection and testing | **TBD — no improvised-vessel allowance** |
+| Burner and WCO delivery | Burner test rig, blower, pump, flow instrumentation, temperature controllers | WCO-compatible pump, atomizer, blower, preheater, hoses/seals/fittings, control hardware | **TBD — design and service ratings required** |
+| Steam expander and shaft load | Steam engine/turbine trainer, brake/dynamometer, torque transducer, tachometer/encoder | Selected expander, guarded coupling/flywheel, calibrated brake/load cell or inline torque transducer, overspeed protection | **TBD — expander and load point unresolved** |
+| Measurement and DAQ | Thermocouples/RTDs, pressure transducers, weighing scales/load cells, data logger, DAQ, true-power analyzer | Only missing instruments, with calibrated ranges/resolution and calibration certificates | **TBD — inventory and uncertainty requirements required** |
+| Feedstock preparation | Settling containers, compatible storage, filtration hardware, drying/dehydration facility, balances | Containers, filter housings/media, controlled dehydration apparatus and safe vapor handling | **TBD — procedure and capacity required** |
+| Consumables and operations | PPE, fire protection, feedwater, electricity, transport, sample containers | WCO collection/transport, filters, seals, wiring, fittings, fuel, utilities, PPE replenishment | **TBD — trial count and site required** |
+
+Low-cost hobby load-cell/HX711 kits and generic thermocouple probes appear in Philippine retail listings, but those listings do **not** establish suitable accuracy, overload rating, temperature/pressure compatibility, calibration traceability, or fitness for safety-critical measurement. They are not accepted as substitutes for calibrated instrumentation or pressure-rated controls.
+
+## 5. EARIST equipment-availability audit
+
+No current public inventory was found that confirms which specific Mechanical Engineering laboratory instruments are available, serviceable, calibrated, bookable, or accessible to this student group. Therefore, every item in the list below remains **availability unknown** until confirmed by the relevant laboratory custodian.
+
+Request a written or photographed inventory/availability response for:
+
+1. **Workshop:** lathe, milling machine, drill press, welding equipment, cutting tools, metrology tools, material testing and fabrication support.
+2. **Thermodynamics/power plant:** boiler/steam generator trainer, steam engine/turbine trainer, condenser, feedwater pump, pressure-rated steam test bay, safety devices, fire protection and ventilation.
+3. **Instrumentation:** thermocouples/RTDs and indicators, temperature controller/recorder, pressure gauges/transducers, tachometer/encoder, torque transducer/dynamometer, load cells and calibrated balances.
+4. **Fluid/flow measurement:** fuel-compatible flow meter, air-flow meter, water-flow meter, weighing platform, data logger/DAQ.
+5. **Electrical:** true-power analyzer/wattmeter, clamp meter, electrical protection and isolation.
+6. **Chemical/material characterization:** viscometer, density meter, moisture analyzer/Karl Fischer titrator, flash-point tester, bomb calorimeter, CHN elemental analyzer, fume hood and safe dehydration facility.
+7. **Support:** calibration certificates and dates, operating condition, booking rules, technician availability, consumables, permitted temperature/pressure ranges, and whether external students may use the equipment.
+
+A tool being present on campus does not automatically mean it is calibrated, operational, rated for the intended service, or authorized for this project.
+
+### What public EARIST documents establish — and do not establish
+
+- EARIST's 2026 Indicative Annual Procurement Plan lists an HVAC 3-in-1 refrigeration/freezer/air-conditioning trainer and an augmented-reality welding simulator. This confirms planned procurement entries, not that either item is already delivered or that the ME department has the instruments needed for this project.
+- An EARIST annual report documents rehabilitation of an Institute Science Laboratory room in 2020. It does not identify the current inventory of the Mechanical Engineering laboratories.
+- The CHED BSME program standards identify expected laboratory areas such as machine shop, ME laboratories, control engineering, machine design, and power plant design. Program requirements are not evidence that a specific item is currently available at EARIST.
+
+**Result:** The inventory audit is open. Do not deduct presumed EARIST equipment from the budget until availability, calibration, permitted use, and operating limits are confirmed.
+
+## 6. Budget update rules
+
+Update this register whenever any of the following becomes known:
+
+- EARIST confirms an available, serviceable, calibrated instrument or facility.
+- A laboratory confirms the applicable test method, fee, sample requirement, and turnaround.
+- A supplier provides a dated quotation for a specified model/range.
+- The design fixes the expander, brake/load, boiler pressure/temperature envelope, burner, pump, or instrumentation.
+- The adviser/PME changes the scope or safety requirements.
+
+For each new amount, record source URL, quote date, quantity, specification, shipping/tax status, and whether it is a purchase, rental, service fee, or in-kind institutional resource. Replace planning allowances with actual quotations; do not silently mix one-time capital purchases with per-sample/per-trial expenses.
+
+## 7. Public price and facility references
+
+- DOST-ITDI, *Testing and Analysis / Standard Test Fees*: https://itdi.dost.gov.ph/technical-services-fees/testing-and-analysis/ — published liquid-fuel and fats/oils analysis fees used above. Method suitability for raw WCO still requires laboratory confirmation.
+- DOST-MIRDC, *In-house Calibration Services*: https://mirdc.dost.gov.ph/in-house-testing-services-2/ — published thermocouple probe/wire and temperature-indicator calibration fees.
+- EARIST, *Indicative Annual Procurement Plan FY 2026*: https://earist.edu.ph/wp-content/uploads/Indicative-Annual-Procurement-Plan-2026.pdf — planned equipment entries, not a current lab inventory.
+- EARIST, *Annual Report 2020*: https://earist.edu.ph/wp-content/uploads/annual_final2020.pdf — Institute Science Laboratory rehabilitation record.
+- CHED BSME program standards (laboratory facilities/equipment section): https://www.cmu.edu.ph/wp-content/uploads/2023/07/CMO-PSG.-COE-Bachelor-of-Science-in-Mechanical-Engineering.pdf — program-level facility requirements, not proof of current EARIST stock.
+- Philippine retail reference for a 5 kg load-cell/HX711 kit: https://www.plusivo.ph/others/963-5-kg-load-cell-with-hx711-amplifier-module.html — low-cost electronics reference only, not an approved torque/force measurement system.
+- Philippine industrial Type-K temperature-probe listing: https://industrialelectricalwarehouse.com/fil-ph/collections/temperature-probe — indicative retail prices vary by probe construction and range; final selection requires a technical specification and quote.
+
+## 8. Immediate next actions
+
+1. Complete the EARIST laboratory inventory check before purchasing instruments.
+2. Ask ITDI to confirm which WCO characterization methods are suitable and obtain a formal quotation for the exact selected tests.
+3. Confirm calibration range and cost for each actual temperature, pressure, force/torque, speed, mass, flow, and power channel.
+4. Complete the PME-reviewed system concept and select the expander/load before pricing pressure equipment and fabrication.
+5. Recalculate the full project budget using actual equipment gaps and dated supplier quotations.
+
+**Current conclusion:** ₱12,351 is a transparent partial allowance for one indicative characterization bundle plus one temperature measurement calibration allowance and a 15% reserve. The all-in prototype/research cost remains **undetermined**, primarily because the EARIST inventory and the pressure/expander design are not yet established.
