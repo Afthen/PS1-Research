@@ -660,4 +660,4 @@ The full 2021 JMIO article (DOI 10.46365/jmio.v2i02.435) and the near-identical 
 
 **Evidence limitations:** No numerical fuel preheat temperature, fuel or steam mass flow, steam-pressure history, no-steam control, thermal efficiency, or emissions measurement is reported. The paper incorrectly claims steam adds oxygen.
 
-**Disposition:** Strong candidate to replace a less relevant international core RRL row because it directly combines raw WCO, preheating, and steam-assisted burner operation. Compare it against the current 7 international rows before changing the 8/7 balance; do not add as an eighth international source. If selected, cite the 2021 JMIO version only and qualify the contradictory WBT times.
+**Disposition:** Selected to replace Asmoro et al. (2025) in the 7-source international core because it directly combines raw WCO, preheating, and steam-assisted burner operation. Cite the 2021 JMIO version only and qualify the contradictory WBT times. Asmoro is demoted to internal-only auxiliary-energy context and removed from the manuscript bibliography. The 8/7 balance and 31-entry bibliography are preserved.
