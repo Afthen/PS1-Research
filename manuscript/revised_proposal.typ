@@ -629,7 +629,7 @@ Simpao, F., Estrera, A., Despares, P., & Deluao, J. V. (2026). Experimental stud
 
 Sudarno, S., Fadelan, F., Setyatinika, W. A., & Winardi, Y. (2024). The effect of fuel preheating on the performance of used oil fuel stoves. *Journal of Applied Engineering Science, 22*(3), 564–572. https://doi.org/10.5937/jaes0-48185
 
-Sudarno, S., Wahyuni, N. S., & Ramatulloh, A. E. (2025). Optimizing used oil stove performance with various fuel types and preheating systems. *TURBO: Jurnal Program Studi Teknik Mesin, 14*(1), 180–189. https://doi.org/10.24127/trb.v14i1.4106
+Sudarno, S., Wahyuni, N. S., & Rahmatulloh, A. E. (2025). Optimizing used oil stove performance with various fuel types and preheating systems. *TURBO: Jurnal Program Studi Teknik Mesin, 14*(1), 180–189. https://doi.org/10.24127/trb.v14i1.4106
 
 Susilawati, Zamzami, R., & Buchori, A. S. (2020). The utilization of waste cooking oil (WCO) in a simple stove as an alternative fuel for household scale. *Journal of Physics: Conference Series, 1700*, 012052. https://doi.org/10.1088/1742-6596/1700/1/012052
 
