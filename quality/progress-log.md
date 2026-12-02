@@ -751,3 +751,10 @@ This file is the durable, chronological record of meaningful repository work. Ke
 - Saputra's abstract tests kerosene/WCO ratios 60:40, 70:30, and 80:20 and reports 80:20 optimum, 40.55% efficiency, and 7.692 J/s power. Yudda reports max generated power 1.321/1.031/0.767 kW at 90/60/30% valve opening; whether this is shaft or generator/electrical output is unclear. Other theses use diesel and examine subsystems of the same plant.
 - This is a pre-cutoff Indonesian project lineage, not six independent prototypes. It defeats broad claims of first WCO-blend mini steam plant or first boiler–turbine integration, but does not establish raw-WCO-only firing, controlled burner-inlet temperature, direct brake/shaft measurement, or auxiliary-inclusive efficiency. Full texts are partly restricted.
 - Added to unverified-literature-leads, gap-validation, claim-evidence, citation, source-search, and manuscript audits; not included in current RRL/bibliography.
+
+
+## 2026-12-02 — ISAT U local measurement-apparatus catalogue cluster identified
+
+- The official ISAT U undergraduate-thesis catalogue lists 2017 diesel/gasoline engine test beds, 2019 diesel/gasoline engine-generator performance test apparatus, 2018 dead-weight tester, 2018 Saybolt T-second viscometer, 2018 flash/fire-point apparatus, and 2019 vacuum-gauge calibration apparatus.
+- These are strong Philippine-local candidates for Chapter III measurement and apparatus context, but only catalogue records were found; no public abstracts/full texts were located. No technical claims are attributed and they are not counted in the core RRL.
+- Added to unverified-literature-leads, claim-evidence matrix, RRL balance audit, source-search log, PROJECT_CONTEXT, and researcher verification checklist. Issue #17 tracks optional retrieval if the researcher has access.
