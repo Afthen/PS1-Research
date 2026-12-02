@@ -894,3 +894,12 @@ Commits: README `b3d95967055d4b034574dc1243bc68c1bcb8eb0f`; cost register `ebb86
 - Cross-check exposed a material miscitation in Panadare & Rathod (2015): the review cites EP2159212A1 (Rohm and Haas, 2010) for the external-combustion WCO generator, but that patent is for glycerol purification. The review's descriptive passage appears to correspond to WO2012178081A1; the primary patent is used for the audit.
 - The integrated WCO-capable external-combustion steam-engine architecture is not novel. The remaining candidate contribution is a narrow empirical experiment on controlled measured WCO inlet temperature versus direct brake/shaft power and fuel-to-shaft performance with auxiliary energy accounted for. No first-system claim is permissible.
 - Added the patent and review miscitation to gap-validation, claim-evidence, citation, source-search, and manuscript audits; updated PROJECT_CONTEXT, master execution plan, and README dashboard. Manuscript remains unchanged because its steam-as-final-output scope is still inconsistent and facility feasibility remains open.
+
+
+## 2026-12-02 — Earlier waste-oil Rankine patent cross-check
+
+- Followed patent citations and located Bassett, *Waste oil electrical generation systems*, US8344528B2 (priority 2009-07-01; published 2013-01-01), with PCT family WO2011003032A2 (published 2011-01-06).
+- Its specification defines environmentally hazardous waste oils to include vegetable oils and similar oils used in the food industry. It discloses atomization/preheating, working-fluid vaporization, Rankine/external-combustion heat engine, mechanical work output, condenser/condensate recirculation, and generator coupling; dependent claims include steam turbine and piston/crankshaft prime movers.
+- No WCO-specific controlled trial, direct torque/dynamometer data, measured shaft-power curve, uncertainty, or auxiliary-inclusive fuel-to-shaft balance is reported.
+- Together with WO2012178081A1, this makes the integrated waste/food-oil-fired steam-to-mechanical-power architecture unequivocally pre-disclosed. The candidate research gap is only empirical controlled WCO inlet-temperature effects on direct brake/shaft power and fuel-to-shaft performance. Both patents remain internal prior art, not core RRL/bibliography.
+- Updated gap, claim-evidence, citation, source-search, manuscript, project-context, master-plan, and README audits. The manuscript remains unchanged pending facility and Phase 04 gates.
