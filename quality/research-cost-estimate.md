@@ -45,6 +45,13 @@ Do not present ₱12,351 as the total cost of the machine. A conditional project
 
 The actual treatment-temperature range is not yet selected. If the eventual range exceeds 0–200 °C, the 0–200 °C calibration line must be replaced with the correct range and quote. The ITDI NMD fees shown for pressure gauge, load cell, and tachometer are published reference fees but are **not included** in the ₱3,250 baseline subtotal. Calibration of the selected torque transducer, electrical power analyzer, and flow instruments remains unpriced.
 
+### Expanded measurement-channel calibration scenario (conditional)
+
+The current DOST-ITDI NMD fee schedule lists a load cell/proving ring below 5 kN at ₱5,800 per direction, a 0–20 bar pressure gauge at ₱975, and a non-contact tachometer up to 18,000 r/min at ₱800. Adding these three published fees (₱7,575) to the one-temperature-channel allowance (₱3,250) gives a provisional calibration subtotal of **₱10,825**. Combined with the three-point WCO characterization scenario (₱9,170), the partial service subtotal becomes **₱19,995**; a 15% reserve gives **₱22,994.25**.
+
+This is a conditional fee-table calculation, not a quotation. Confirm that the actual load-cell type/range, pressure gauge, and tachometer are accepted under these exact service categories. It excludes true-power-analyzer calibration, flowmeter calibration, additional thermocouples, and any custom DAQ-chain calibration. If a wattmeter falls within MIRDC's published AC wattmeter scope, its ₱1,800 fee may be added; do not assume this covers a true-power analyzer.
+
+
 ## 3. Partial known-cost baseline
 
 | Component | Amount |
@@ -68,6 +75,21 @@ The reserve is a budgeting allowance, not a supplier quote. The base bundle cont
 | **Partial three-point planning allowance** | **₱14,283** |
 
 This scenario is more appropriate for preliminary viscosity-versus-temperature screening across three candidate treatment levels, but it is not a confirmed ITDI quotation. Ask ITDI whether multiple temperature readings are charged as separate tests, whether a single sample volume is sufficient, and whether a different method/instrument is recommended for WCO. Do not mistake three characterization points for the final experimental replicate count.
+
+### Expanded three-point characterization + calibration subtotal
+
+| Component | Amount |
+|---|---:|
+| Three-point WCO characterization allowance | ₱9,170 |
+| Temperature probe/indicator calibration | ₱3,250 |
+| Load cell/proving ring below 5 kN (ITDI NMD) | ₱5,800 |
+| Pressure gauge 0–20 bar (ITDI NMD) | ₱975 |
+| Non-contact tachometer (ITDI NMD) | ₱800 |
+| **Partial external-service subtotal** | **₱19,995** |
+| 15% reserve | ₱2,999.25 |
+| **Expanded partial service allowance** | **₱22,994.25** |
+
+This expanded service allowance remains separate from the whole-project scenarios. It should be reduced if EARIST instruments have current traceable calibration certificates, and increased only when actual device types/ranges and additional quotations are known.
 
 ## 3A. Conditional whole-project cost scenarios
 
@@ -213,4 +235,4 @@ For each new amount, record source URL, quote date, quantity, specification, shi
 4. Complete the PME-reviewed system concept and select the expander/load before pricing pressure equipment and fabrication.
 5. Recalculate the full project budget using actual equipment gaps and dated supplier quotations.
 
-**Current conclusion:** ₱12,351 is a transparent partial allowance for one indicative characterization bundle plus one temperature measurement calibration allowance and a 15% reserve. The all-in prototype/research cost remains **undetermined**, primarily because the EARIST inventory and the pressure/expander design are not yet established.
+**Current conclusion:** The partial external-service scenarios range from ₱14,283 for three-point WCO characterization plus one temperature channel, to ₱22,994.25 if one load-cell/proving-ring, pressure-gauge, and tachometer calibration is also required. The conditional whole-project planning figure is ₱60,000–₱90,000 pending EARIST inventory verification; this is not a quotation. The all-in prototype/research cost remains **undetermined**, primarily because the EARIST trainer delivery/access, shaft-power target, and PME-reviewed pressure/expander design are not yet established.
