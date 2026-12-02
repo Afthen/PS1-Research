@@ -48,3 +48,17 @@ A third-party mirror exposes an excerpt of a document titled *Design and Develop
 2. Verify the full method and instrument details in Wirawan et al. (2017), especially the provenance and test method for the cited 309 °C flash point.
 3. Inspect the full text of all sources where only abstracts or bibliographic records were available before making detailed numerical comparisons.
 4. Continue the Philippine thesis/repository search before making a national novelty claim.
+
+
+## Additional Philippine literature included in the balanced RRL
+
+| Source | Local contribution | Evidence boundary |
+|---|---|---|
+| Balaria et al. (2021) | Restaurant/eatery WCO disposal practices in Cabanatuan City. | Waste-management context; not fuel or burner performance. |
+| Bitang et al. (2021) | WCO collected from a Tagum City chicken store and converted to biodiesel. | Undergraduate Biological Science thesis; feedstock valorization only. |
+| Magnaye et al. (2023) | Batangas State University portable WCO biodiesel reactor with preheating and aeration. | Biodiesel processing, not raw-WCO combustion. |
+| Magnaye et al. (2024) | Selected local WCOs, filtration/preheating, and shell-derived catalyst for biodiesel. | Publisher abstract/metadata only in this pass; full text still required. |
+| Beron et al. (2024) | Vacuum-fryer WCO from Mindoro State University MIMAROPA Food Innovation Center; filtration and characterization. | Biodiesel pathway; product-property tests reported out-of-limit results. |
+| Pepito et al. (2026) | USTP Mechanical Engineering study of ethanol-derived WCO biodiesel in a forced-draft commercial burner. | Biodiesel rather than raw WCO; no steam output. |
+
+The updated Chapter II contains **11 Philippine/local works and 9 international works**. The count includes the catalogue-verified Gaitan et al. (2024) thesis record as a local research lead, but its technical content is not accessible and no technical findings are attributed to it. The count treats the Sudarno thesis/article and Fernanda preprint/article as one lineage each. The six additional Philippine sources above are distinct research records; their verification levels are stated individually.
