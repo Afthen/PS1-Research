@@ -734,3 +734,12 @@ This file is the durable, chronological record of meaningful repository work. Ke
 - Reviewed PNS/BAFS PABES 302:2020 (four-wheel tractor methods of test) and PNS/BAFS 397:2024 (internal-combustion engine methods of test) as local measurement-quality benchmarks.
 - PABES 302:2020 lists Prony brake as a dynamometer option, requires calibration by the official testing agency, and gives 1% measured-value accuracy for torque/speed and 1 °C for temperature. PNS/BAFS 397:2024 gives torque ±1% and speed ±0.5% accuracy. Neither standard applies directly to a steam expander.
 - Added to shaft-power measurement plan, methodology recommendations, and source-search log. Adopt only as a target benchmark if feasible; do not claim formal compliance.
+
+
+## 2026-12-02 — DOST testing/calibration route and EARIST trainer procurement lead
+
+- Confirmed DOST-ITDI's Organic Chemistry Section tests fuels/petroleum products and its Physical and Performance Testing Laboratory performs product performance/load testing. A custom WCO-fired steam-expander performance test is not explicitly listed; capability must be confirmed in writing.
+- Confirmed ITDI National Metrology Division published calibration fees for load cells/proving rings below 5 kN (₱5,800/direction), 0–20 bar pressure gauges (₱975), non-contact tachometers (₱800), and temperature devices. DOST-MIRDC's accredited scope includes torque transducers/meters, speed, pressure, force, weight, thermometry, and electrical instruments; it also offers in-plant calibration. DOST calibration/testing does not replace DOLE boiler permit/inspection or PME review.
+- Found EARIST FY2023 APP p. 54: Thermal Power Plant Trainer for Engineering Laboratories, ₱12M ABC including ₱10M CHED grant, with Q2/Q3 2023 procurement/delivery milestones. No award/acceptance/commissioning evidence or technical specification was found in the public disclosures reviewed. It is a high-priority potential asset, not confirmed inventory. Researcher checking via issue #15.
+- Updated cost register with conditional whole-project scenarios: ₱25–45k if trainer/instruments are usable; ₱40–80k if the steam rig exists but measurement package is incomplete; ₱150–300k+ if no permitted steam rig exists; working figure ₱60–90k pending inventory. Partial external-service estimates range ₱14,283–₱22,994.25 depending on required calibration. All are planning scenarios, not quotations.
+- Responded to the researcher's question in issue #15 with the DOST capability split and the EARIST asset lead.
