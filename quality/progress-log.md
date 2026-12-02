@@ -302,3 +302,10 @@ This file is the durable, chronological record of meaningful repository work. Ke
 - Typst CI run 46791850552 succeeded for manuscript commit 0c60a6f111c1aa43d13db4d791bdea2b9fd2b921.
 - Verified the `typst-preview` branch README points to that exact source commit and the PDF has been regenerated.
 - Added M-54 (S2): flash point informs the hazard assessment but is not itself a safe maximum WCO preheat temperature. The operating envelope must be established through qualified PME/process-safety review.
+
+
+## 2026-12-02 — Completed full-text verification of Magnaye et al. (2024)
+
+- Retrieved and inspected the publisher PDF for Magnaye et al. (2024), pp. 45–55: https://ojs.batstate-u.edu.ph/index.php/IRJIEST/article/download/115/97/472.
+- Confirmed selected palm, vegetable, and coconut WCOs were preheated at 55–60 °C and filtered before aeration-assisted transesterification. The experiment varied catalyst concentration and reaction time; the reported preheat is for biodiesel processing, not a raw-WCO burner.
+- Updated Chapter II, citation audit, RRL balance audit, and M-55. This closes the Magnaye 2024 full-text retrieval item, but the Gaitan et al. (2024) thesis remains catalogue-only.
