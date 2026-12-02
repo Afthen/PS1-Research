@@ -2,7 +2,9 @@
 
 This directory contains review records, not substitutes for the manuscript or source evidence.
 
-- `citation-audit.md`: bibliographic existence and metadata verification.
+- `citation-audit.md`: bibliographic existence, metadata, and source-verification register.
+- `rrl-balance-audit.md`: Philippine/international source count, ten-year recency cutoff, source classifications, and evidence-tier limits.
+- `issue-inbox-protocol.md`: GitHub Issues message queue and active-session polling rules.
 - `manuscript-audit.md`: current prose, formatting, methodological, and adversarial review findings.
 
 Findings should be updated in place when corrected. Every material finding should identify the affected manuscript location, severity, evidence, corrective action, and verification status.
@@ -15,3 +17,4 @@ Findings should be updated in place when corrected. Every material finding shoul
 - `authorship-audit.md`: text-only prose-quality review and authorship-provenance requirements; it is not an AI-detector score.
 
 - `progress-log.md`: chronological record of repository changes, verification, and next work.
+- `methodology-recommendations.md`: proposed measurement/control methods and implementation gates.
