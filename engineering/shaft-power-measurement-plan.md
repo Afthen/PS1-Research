@@ -149,6 +149,32 @@ The earlier 50 W minimum / 50–90 W envelope was a preliminary recommendation b
 - Maximize power only among configurations that meet pressure-equipment/legal safety, burner/combustion safety, shaft guarding, overspeed protection, brake heat rejection, calibrated measurement, and institutional permission constraints.
 - No unverified EARIST asset, unapproved burner retrofit, or unpriced pressure component may be treated as free.
 
+### Formal constrained power objective
+
+The researcher's instruction is an optimization objective, not a predetermined wattage:
+
+\[
+\max_{e,\,u\in\mathcal{U}_e}\; \overline{P_b}(e,u)
+\qquad
+P_b(t)=\frac{2\pi N(t)T(t)}{60}
+\]
+
+where \(e\) is a verified expander candidate, \(u\) is its controlled operating/load condition, and \(\mathcal{U}_e\) is the candidate's safe continuous operating envelope. The selected point is the highest defensible **sustained** measured shaft power, not a transient peak or nameplate maximum.
+
+The optimization is subject to all of the following hard constraints:
+
+1. **Cost:** complete base-case all-in cost \(C_{base}\leq ₱20{,}000\), with risk-adjusted cost \(2C_{base}\leq ₱40{,}000\). Count facility/service fees, characterization, calibration, transport, fabrication, consumables, inspection, safety services, and all other project costs. A resource is zero-cost only after written/recorded in-kind access is confirmed.
+2. **Expander envelope:** speed, torque, inlet pressure/temperature, exhaust condition, steam demand, lubrication, and duty duration remain within verified continuous ratings or a qualified approved pilot envelope. Vendor educational ratings are not substituted for a map of the actual unit.
+3. **Boiler/steam supply:** the boiler's verified capacity and approved operating envelope must sustain the selected expander point without unmeasured or uncontrolled pressure/level excursions. The required steam-consumption map must come from manufacturer data or qualified measurement.
+4. **Brake/load:** the brake can continuously absorb the selected power with engineered heat rejection, guarding, coupling/shaft containment, and overspeed protection. A nominal brake rating alone is insufficient.
+5. **Measurement:** torque and speed ranges, calibration, resolution, sampling/synchronization, and combined uncertainty must support the intended treatment comparison. The minimum resolvable treatment effect must be considered before choosing the operating point.
+6. **Experiment control:** the same declared brake-control rule is applied across WCO-temperature treatments; WCO mass flow and other controlled conditions remain within predeclared tolerances. Auxiliary electrical loads inside the boundary are measured.
+7. **Permission and safety:** institutional authorization, licensed PME design responsibility, and applicable DOLE/code/inspection/permit requirements are satisfied before fabrication or operation.
+
+For synchronized time-series data, calculate instantaneous brake power \(P_b(t_i)=2\pi N(t_i)T(t_i)/60\) at each matched sample and then calculate the steady-state run mean. Do not automatically multiply separately averaged torque and speed when both fluctuate, because \(\overline{NT}\) need not equal \(\overline{N}\,\overline{T}\). If the acquisition system cannot synchronize the channels, document the resulting approximation and its effect on uncertainty.
+
+**Current result:** No numerical maximum can be stated until issue #15 verifies an accessible expander/boiler/brake chain and its continuous torque-speed/steam-consumption envelope. The current cost evidence also does not demonstrate that any purchased-apparatus configuration fits the ≤₱20,000 base-case limit. If the feasible set is empty, the correct optimization result is **infeasible under current constraints**, followed by a documented facility/scope pivot—not a relaxed safety or measurement constraint.
+
 ### Required derivation sequence
 
 1. Obtain the actual EARIST facility inventory/access response (issue #15) and verify any trainer's model, operating condition, permitted fuels/retrofits, pressure/temperature envelope, expander type, steam-flow/consumption data, brake/load system, instruments, calibration status, and booking conditions.
