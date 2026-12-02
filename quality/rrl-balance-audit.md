@@ -29,7 +29,7 @@
 | 7 | Javier et al. (2024) | Manuel S. Enverga University Foundation completed institutional engineering project | 30 L WCO biodiesel conversion-machine prototype and engine combustibility test; abstract only. |
 | 8 | Magnaye et al. (2023) | Batangas State University engineering project | Portable WCO biodiesel reactor; processing rather than direct combustion. |
 | 9 | Gaitan et al. (2024) | ISAT U BSME thesis catalogue | Local pressurized-WCO-stove thesis; catalogue-only, no technical findings attributed. |
-| 10 | Magnaye et al. (2024) | Batangas State University engineering project | WCO biodiesel optimization; full-text retrieval still pending. |
+| 10 | Magnaye et al. (2024) | Batangas State University engineering project | Full PDF inspected; selected WCOs preheated at 55–60 °C and filtered for biodiesel transesterification; not burner preheating. |
 | 11 | Beron et al. (2024) | Mindoro State University MIMAROPA Food Innovation Center WCO | Vacuum-fryer WCO filtration/characterization and biodiesel study. |
 | 12 | Simpao et al. (2026) | University of Southeastern Philippines study | WCO/WEO stove performance and emissions; household WCO, no steam/preheat factor. |
 | 13 | Pepito et al. (2026) | USTP Mechanical Engineering authors and forced-draft burner study | Ethanol-derived WCO biodiesel burner; not raw-WCO or steam-generation study. |
