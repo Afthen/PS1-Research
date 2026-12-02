@@ -1230,3 +1230,12 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - The current adaptive threshold is therefore 90 seconds (120-second baseline minus 30 seconds), within the 60–600 second bounds.
 - Updated the working README dashboard, the isolated activation-PR README, the master-plan status, and the project context. Earlier progress entries remain historical snapshots of the threshold at the time they were written.
 - No workflow code changed. The next eligible push/scheduled run will recompute the threshold from the current reactions.
+
+
+## 2026-12-02 — M-83 public full-text retrieval exhausted
+
+- Rechecked the IndianJournals.com publisher record for Hussain and Singh (2022), DOI 10.5958/0976-4763.2022.00004.6. The public page exposes metadata and abstract only; no lawful full-text PDF was found.
+- NIT Srinagar's official faculty profile confirms a matching M.Tech dissertation supervision record for Nasir Hussain (joining November 2020; awarded December 2022), but no thesis file is exposed. Exact-title/DOI, institutional-domain, author, and PDF searches did not locate an authenticated public full text.
+- The abstract's mention of load-versus-brake-power plots remains ambiguous: no prime mover, load definition, dynamometer, or torque × speed measurement point is identified. Do not infer a steam expander or boiler-to-shaft configuration. A similar Scribd thesis was rejected as a different title/apparatus.
+- Updated `quality/gap-validation-audit.md`, `quality/source-search-log.md`, and `quality/master-execution-plan.md`. M-83 remains internal-only and outside the core RRL/bibliography; public retrieval is closed unless a new authenticated source appears.
+- No manuscript or bibliography edit was made; no build or visual/layout review was performed.
