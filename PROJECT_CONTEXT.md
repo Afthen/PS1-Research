@@ -384,3 +384,9 @@ The researcher requires an at-a-glance RRL rather than long prose blocks. Chapte
 ### 2026-12-02 — Uniform 12 pt visual-equivalence typography
 
 Issue #3 is implemented for the current fallback font: all ordinary manuscript text is 12 pt, with headings differentiated by weight/style. Main equation glyphs use 12.056 pt New Computer Modern Math to match the actual x-height of 12 pt Libertinus Serif (433/431 glyph-height ratio). Fractions use full display style; fractional calorimeter equations are separate centered display blocks. Typst CI run 46803350850 passed for commit 66ef0fe303b21ba60d04a39b161a00a4c85bfbcb and generated a 32-page A4 PDF. Pages 5–7 and 24–25 were visually inspected. Arial Narrow licensing and capital-I-height word spacing remain separate open requirements.
+
+### 2026-12-02 — Research-content priority and formatting pause
+
+The substantive paper is **not finished** and is not defense-ready. Phase 06 (adversarial thesis-panel examination) remains active and has not passed; unresolved S1 findings, full-text source retrieval, source-to-claim verification, research-gap validation, and engineering/methodology/safety determinations remain. The bounded 12 pt/equation task in issue #3 was completed because it was explicitly requested, but it does not mean the research content is complete. Phase 07 broad formatting and layout optimization are now parked until Phase 06 passes. Only narrow researcher-directed fixes or corrections needed to make substantive review legible may be made before then.
+
+During the limited 32-page visual pass, missing repeated headers and split rows were found in methodology tables. All 10 tables now have repeated headers and table cells are non-breakable; CI passed on commit b5a0db049d9dbfaba5d2dc716b741507334b4c04 (run 46804327670). A reference entry split across pages 30–31 remains queued for Phase 07. No claim of complete institutional typography compliance is made.
