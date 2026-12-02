@@ -278,6 +278,8 @@ Anufriev et al. (2022) described liquid waste-fuel combustion using superheated-
 
 Sudarno et al. (2025) evaluated a preheated stove using household-derived WCO, used motor oil, and new oil. For the WCO condition, they reported a steam-production rate of 1.697 g/s, fuel-consumption rate of 0.213 g/s, and thermal efficiency of 54.51% using a water-boiling-test arrangement. This is the closest quantitative comparator because it combines WCO combustion, preheating, steam production, and an efficiency calculation. Its independent factor was fuel type rather than burner-inlet WCO temperature, and the open-vessel water-boiling test did not establish pressurized steam delivery as the useful product. Its reported efficiency calculation also does not show external blower electricity in the denominator. The 2024 thesis and 2025 article from this research lineage are not counted as separate studies.
 
+Asmoro et al. (2025) evaluated a WCO-fueled gasification stove using a water-boiling test and reported 54.4% thermal efficiency and 430.1 W electrical consumption. The electrical load was measured separately and excluded from the reported fuel-based thermal-efficiency denominator, making the study relevant to the proposed full-system energy boundary. However, its Table 1 fuel-volume change (1.0 to 0.7 L over 1.95–2.32 minutes) conflicts with the reported 0.40–0.47 L/h fuel-consumption rate; the timed solenoid delivery description implies approximately 0.39 L/h. The table's volume change is therefore not used as a reliable consumption measurement. The study is an international WCO-stove comparator for auxiliary-power accounting, not a pressurized steam-generation study.
+
 Irawan et al. (2025) investigated a steam-assisted incinerator using WCO and used motor oil for diaper-waste treatment. Steam supported the incineration process rather than being delivered as the final useful product. The paper reports inconsistent steam-flow values (0.75 kg/h in the abstract and 75 kg/h in the methods) and a printed thermal-efficiency denominator that is not dimensionally established. Its reported efficiency values are therefore not used as quantitative benchmarks.
 
 Irawan et al. (2026) evaluated a steam-pressurized burner using WCO and used motor oil in an incinerator while varying air-inlet velocity. The paper contains a conflict between its specified 300 mL fuel charge and larger tabulated fuel-consumption values, and its abstract and detailed results disagree about which fuel achieved the highest efficiency. It is acknowledged as a configuration precedent for steam-assisted WCO combustion, but its numerical fuel-consumption and efficiency results are not treated as reliable benchmarks.
@@ -292,7 +294,7 @@ International studies provide more detailed burner and steam-system precedents. 
 
 The remaining research question is narrower: under a fixed and characterized WCO feedstock, burner configuration, fuel mass-flow target, combustion-air condition, and boiler operating condition, how does measured WCO temperature immediately upstream of the atomizer affect the rate and energy efficiency of pressurized steam delivered as the useful product when all external auxiliary electrical inputs are included? The closest direct WCO steam-production study compares fuel types in an open-vessel water-boiling test, while other integrated systems use steam as a combustion aid. The proposed study will investigate this bounded combination without claiming to be the first WCO burner, the first WCO stove to boil water, or the first waste-oil system to integrate steam.
 
-The literature balance for this chapter is 11 Philippine/local research works and 9 international research works, counting distinct works rather than duplicate publications from the same research lineage. The Gaitan et al. (2024) item is a catalogue-verified thesis record whose technical contents remain inaccessible; it is retained as a local research lead and must not be used to assert a technical finding. The final gap remains provisional until the full ISAT U thesis and potentially overlapping USM thesis lead are authenticated and compared, and the adviser approves the final apparatus configuration.
+The literature balance for this chapter is 11 Philippine/local research works and 10 international research works, counting distinct works rather than duplicate publications from the same research lineage. The Gaitan et al. (2024) item is a catalogue-verified thesis record whose technical contents remain inaccessible; it is retained as a local research lead and must not be used to assert a technical finding. The final gap remains provisional until the full ISAT U thesis and potentially overlapping USM thesis lead are authenticated and compared, and the adviser approves the final apparatus configuration.
 
 #pagebreak()
 #align(center)[#heading(level: 1, numbering: none)[CHAPTER III: METHODOLOGY]]
@@ -539,8 +541,6 @@ The final system must include pressure relief and independent pressure indicatio
 
 Abrajano, R. M. C., Gaspar, L. A. G., Fabro, G. S. R., Ramos, J. N., & Rabago, R. M. A. (2023). Waste cooking oil disposal practices of selected restaurants in Subic Bay, Olongapo and Zambales. *International Journal of Multidisciplinary: Applied Business and Education Research, 4*(4), 1173–1181. https://doi.org/10.11594/ijmaber.04.04.15
 
-Anufriev, I. S., Kopyev, E. P., Sadkin, I. S., & Mukhina, M. A. (2021). Diesel and waste oil combustion in a new steam burner with low NOₓ emission. *Fuel, 290*, 120100. https://doi.org/10.1016/j.fuel.2020.120100
-
 Anufriev, I. S., Kopyev, E. P., Alekseenko, S. V., Sharypov, O. V., & Vigriyanov, M. S. (2022). New ecology safe waste-to-energy technology of liquid fuel combustion with superheated steam. *Energy, 250*, 123849. https://doi.org/10.1016/j.energy.2022.123849
 
 Asmoro, P. T., Usman, D., Hadisantoso, F. S., Nurcahyo, D., & Sopanji, G. S. (2025). Efficiency and electrical power consumption of Prototype-2 gasification stove fueled by used cooking oil. *R.E.M. (Rekayasa Energi Manufaktur) Jurnal, 10*(2), 187–194. https://doi.org/10.21070/rem.v10i2.1779
@@ -553,8 +553,6 @@ Bitang, J. F. H., Cabeza, J. M. B., & Pacot, E. R. S. (2021). *Waste cooking oil
 
 Çengel, Y. A., Boles, M. A., & Kanoğlu, M. (2019). *Thermodynamics: An engineering approach* (9th ed.). McGraw-Hill Education.
 
-Chamidy, H. N., Keryanti, K., Amalia, D., Kurniasetiawati, A. S., Jayanti, R. D., & Falahuddin, M. A. (2025). Pengaruh komposisi bahan bakar oli bekas dan minyak goreng bekas terhadap suhu pembakaran pada kompor bertekanan [Effect of used-oil and used-cooking-oil fuel composition on combustion temperature in a steam-pressurized stove]. *Jurnal Serambi Engineering, 10*(3), 13759–13765. https://jse.serambimekkah.id/index.php/jse/article/view/928
-
 Department of Labor and Employment. (2001, December 18). *DOLE Rule 1160: Boiler* (Occupational Safety and Health Standards). Supreme Court E-Library. https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/10/39869
 
 Department of Labor and Employment. (2005, November 18). *Department Order No. 74-05: Amended Rule 1162.02 of Rule 1160 on Boiler of the Occupational Safety and Health Standards*. Supreme Court E-Library. https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/11/52457
@@ -564,8 +562,6 @@ Fernanda, A. S., Mulyadi, Widodo, E., & Akbar, A. (2026). Steam assisted waste o
 Gad, M. S., Mahfouz, A., & Emara, A. (2021). Spray and combustion characteristics for light diesel/waste cooking oils blended with fuel additives inside an industrial boiler. *Fuel, 286*, 119247. https://doi.org/10.1016/j.fuel.2020.119247
 
 Gaitan, A. D. J. F., Pardilla, K. S., & Porras, A. M. B. (2024). *Pressurized used cooking oil stove* [Undergraduate thesis, Iloilo Science and Technology University]. ISAT U Library Catalogue. https://library.isatu.edu.ph/undergraduate-theses/
-
-Hernady, D., Septian, L., & Chandra, B. (2019). Perancangan, pembuatan, dan pengujian burner dengan bahan bakar oli bekas dan minyak jelantah [Design, manufacture, and testing of a burner fueled by used oil and used cooking oil]. In *Prosiding Seminar Nasional XVIII Rekayasa dan Aplikasi Teknik Mesin di Industri* (pp. TKE-41–TKE-47). Institut Teknologi Nasional Bandung. https://eprints.itenas.ac.id/595/1/35%20TKE%2005%20Perancangan%2C%20Pembuatan%2C%20dan%20Pengujian%20Burner%20Dengan%20Bahan%20Bakar%20Oli%20%20Bekas%20Dan%20Minyak%20Jelantah.pdf
 
 Ho, C. K., Ghurri, A., & Parwata, I. M. (2024). Pengaruh penggunaan cerobong pemanas fuel spray terhadap atomisasi minyak jelantah sebagai bahan bakar dengan atomizer berbasis air-assist [Effect of using a fuel-spray heating funnel on waste cooking oil atomization as fuel with an air-assist atomizer]. *Teknik Desain Mekanika, 13*(3). https://ojs.unud.ac.id/index.php/mekanika/article/view/118504
 
@@ -587,15 +583,11 @@ Magnaye, R. C., Repollo, N. A. M., Manarin, S. M. P., Mendoza, D. M. Z., & Regon
 
 Magnaye, R. C., Briones, C. F. B., Fillartos, W. R. L., Otsuki, M. E., & Rada, F. A. (2024). Optimization of aerated biodiesel production from selected waste cooking oils using a CuO/CaO catalyst derived from kuhol (Sulcospira) shells. *International Research Journal on Innovations in Engineering, Science and Technology, 10*(2), 45–55. https://ojs.batstate-u.edu.ph/index.php/IRJIEST/article/view/115
 
-Marwanto. (2025). Pengujian tungku pembakaran berbahan bakar minyak jelantah dengan sistem pemanas awal [Testing of a waste-cooking-oil-fired stove with a preheating system] [Undergraduate thesis, Universitas 17 Agustus 1945 Cirebon]. UNTAG Cirebon Repository. https://eprints.untagcirebon.ac.id/id/eprint/243/
-
 Namoco, C. S., Jr., Comaling, V. C., & Buna, C. C., Jr. (2017). Utilization of used cooking oil as an alternative cooking fuel resource. *ARPN Journal of Engineering and Applied Sciences, 12*(2), 435–442. https://www.arpnjournals.org/jeas/research_papers/rp_2017/jeas_0117_5637.pdf
 
 Nur Ichsan, D. A. (2023). *Analisis alat pembakar sampah berbahan bakar oli bekas minyak jelantah dan uap air* [Analysis of a waste burner fueled by used lubricating oil, used cooking oil, and water vapor] [Undergraduate thesis, Universitas Pancasakti Tegal]. UPS Repository. https://repository.upstegal.ac.id/7487/
 
 Pepito, M. L. M. B., Acierto, J. V., Raiz, K. M. S., Sambaan, L. E. J., & Tabasa, A. M. S. (2026). Performance evaluation of ethanol-derived waste cooking oil biodiesel in a forced-draft commercial burner system. *Innovation in Engineering, 3*(1), 55–68. https://doi.org/10.58712/ie.v3i1.44
-
-Pratama, R. A., Iswanto, & Mulyadi. (2025). Analisa pengaruh saluran udara masuk (burner) terhadap temperatur pembakaran pada kompor berbahan minyak jelantah dan oli bekas [Analysis of the effect of burner air-inlet channels on combustion temperature in a stove fueled by used cooking oil and used oil]. *Mekanika: Jurnal Teknik Mesin, 11*(1), 59–70. https://doi.org/10.30996/jm.v11i1.11875
 
 Republic Act No. 8495, Philippine Mechanical Engineering Act of 1998, 10th Cong. (1998). Professional Regulation Commission. https://www.prc.gov.ph/sites/default/files/RA%208495%20Phil%20Mechanical%20Eng%20Act%20of%201998.PDF
 
@@ -603,27 +595,13 @@ Sabeniano, H. L., Rodriguez, S. M. G., Tayas, J. M. V., Rodriguez, R. T., Rodrig
 
 Simpao, F., Estrera, A., Despares, P., & Deluao, J. V. (2026). Experimental study on the use of blended waste oils as TOYA stove fuel: Emission and efficiency analysis. *E3S Web of Conferences, 691*, 02005. https://doi.org/10.1051/e3sconf/202669102005
 
-Sudarno, S., Fadelan, F., Setyatinika, W. A., & Winardi, Y. (2024). The effect of fuel preheating on the performance of used oil fuel stoves. *Journal of Applied Engineering Science, 22*(3), 564–572. https://doi.org/10.5937/jaes0-48185
-
 Sudarno, S., Wahyuni, N. S., & Rahmatulloh, A. E. (2025). Optimizing used oil stove performance with various fuel types and preheating systems. *TURBO: Jurnal Program Studi Teknik Mesin, 14*(1), 180–189. https://doi.org/10.24127/trb.v14i1.4106
-
-Susilawati, Zamzami, R., & Buchori, A. S. (2020). The utilization of waste cooking oil (WCO) in a simple stove as an alternative fuel for household scale. *Journal of Physics: Conference Series, 1700*, 012052. https://doi.org/10.1088/1742-6596/1700/1/012052
 
 Turns, S. R. (2012). *An introduction to combustion: Concepts and applications* (3rd ed.). McGraw-Hill.
 
 White, F. M. (2016). *Fluid mechanics* (8th ed.). McGraw-Hill Education.
 
-Wibowo, H., Mustaqim, M., Hidayat, R., Wibowo, A., Farid, A., Willis, G. R., & Yulianto, A. (2023). Pemanfaatan oli bekas sebagai bahan bakar alternatif dalam perancangan tungku pembakar sampah [Use of used oil as an alternative fuel in the design of a waste-burning furnace]. *Jurnal Engineering, 14*(1), 95–106. https://doi.org/10.24905/jureng.v14i1.39
-
-Wibowo, C. T. (2025). Desain rancang bangun tungku pembakaran berbahan bakar minyak jelantah dengan sistem pemanasan awal [Design and construction of a waste-cooking-oil-fired stove with a preheating system] [Undergraduate thesis, Universitas 17 Agustus 1945 Cirebon]. UNTAG Cirebon Repository. https://eprints.untagcirebon.ac.id/id/eprint/280/
-
-Wirawan, I. K. G., Ghurri, A., & Septiadi, W. N. (2017). Effect of pressure and preheating temperature on droplet measure of waste cooking oil. *International Journal of Engineering and Technology, 9*(4), 3253–3258. https://doi.org/10.21817/ijet/2017/v9i4/170904250
-
-Yulianto, A. (2022). *Rancang bangun tungku pembakar sampah dengan bahan bakar oli bekas* [Design and construction of a waste-burning furnace fueled by used oil] [Undergraduate thesis, Universitas Pancasakti Tegal]. UPS Repository. https://repository.upstegal.ac.id/5890/
-
 Zhao, N., Li, B., Chen, D., Ahmad, R., Zhu, Y., Li, G., Yu, Z., Li, J., Wang, E., Yun, S., Yoon, H., Yoon, I., Zhou, Y., Dong, R., Wang, H., Cao, J., & He, J. (2020). Direct combustion of waste oil in domestic stove by an internal heat re-circulation atomization technology: Emission and performance analysis. *Waste Management, 104*, 20–32. https://doi.org/10.1016/j.wasman.2020.01.007
-
-Zuber, M. A., Yahya, W. J., Muthuswamy, S., Abd Razak, I. F., Mohamed Ismail, M. S., & Noge, H. (2026). Experimental investigation of flame stability and the effect of air intake pressure for utilizing sludge palm oil (SPO) in the waste oil burner. *Journal of Renewable and Sustainable Energy, 18*(4), 043104. https://doi.org/10.1063/5.0313229
 
 #pagebreak()
 #align(center)[#heading(level: 1, numbering: none)[RESEARCHER VERIFICATION NOTES — NOT PART OF THE SUBMISSION COPY]]
