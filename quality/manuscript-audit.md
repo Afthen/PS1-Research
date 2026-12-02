@@ -216,3 +216,16 @@ The official UPS Tegal repository identifies Deny Aditya Nur Ichsan's 2023 Mecha
 **Disposition:** Added to the international RRL as a close configuration precedent. Do not adopt its efficiency values as quantitative benchmarks. The source further confirms that WCO/steam-assisted burner systems exist; the proposal's gap must remain bounded to measured inlet-temperature effects on pressurized useful-steam production with a complete auxiliary-energy boundary.
 
 Primary source: https://repository.upstegal.ac.id/7487/.
+
+
+### M-52 — S1: pressure and temperature alone cannot determine wet-steam quality
+
+The draft listed pressure-temperature instrumentation as part of steam-state measurement and mentioned a calorimeter only as a possible addition. That wording could be misread as allowing dryness fraction to be inferred from saturated pressure and temperature. In the two-phase region, saturation pressure and saturation temperature are dependent; neither identifies the quality $x$. A suitable throttling/separating calorimeter or another validated mass/energy method is required when wet steam is possible.
+
+**Disposition:** Corrected the instrument specification and steam-enthalpy calculation text. The protocol now requires an explicit quality measurement method or a documented alternative energy-balance method; it prohibits assuming $x=1$. This remains an implementation gate until the facility and actual steam measurement equipment are selected.
+
+### M-53 — S1: LHV calculation requires measured hydrogen content, which was not explicit in the feedstock property list
+
+The methodology proposed deriving LHV from HHV using hydrogen content and moisture, but the feedstock-characterization table did not list elemental hydrogen analysis. Without that measurement, the proposed calculation could not be reproduced or assigned a defensible uncertainty.
+
+**Disposition:** Added elemental hydrogen content (preferably CHNS/O analysis) to the required feedstock characterization table, with a validated laboratory method and reporting basis. This remains open until the lab confirms the analytical method and availability.
