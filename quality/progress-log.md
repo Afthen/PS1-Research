@@ -1555,3 +1555,9 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 
 - Added current M-02 steam-quality and M-106 nonlinear-uncertainty method states to the README technical-decision dashboard, including the distinction between published reference criteria and project-specific acceptance/validation.
 - The dashboard continues to show facility, instrument selection, uncertainty quantification, and professional safety approvals as unresolved.
+
+
+## 2026-12-02 — Manuscript audit summary synchronization for M-106
+
+- Added M-106 to the top-level adversarial-finding table and aligned M-08's summary disposition with the manuscript's conditional nonlinearity-aware propagation rule.
+- The detailed M-106 finding remains at the end of the audit; instrument-specific uncertainty quantification is still open.
