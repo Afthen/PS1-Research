@@ -939,3 +939,11 @@ Commits: README `b3d95967055d4b034574dc1243bc68c1bcb8eb0f`; cost register `ebb86
 - Formal inference (regression/group comparison) is conditional only if the final question requires population-level generalization and independent-run replication/design supports it. Removed default ANOVA, Bonferroni/Holm, and generic power-analysis/sample-size requirements from the planning recommendation. Repeated sensor readings within one run remain non-independent.
 - Recorded M-81: the existing manuscript still contains outdated steam-generation-rate hypotheses and an overprescriptive statistical section tied to the former scope. It will be revised as one coherent scope/method change after Phase 04 and facility gates, not patched in isolation.
 - Updated quality/methodology-recommendations.md, PROJECT_CONTEXT.md, quality/master-execution-plan.md, quality/manuscript-audit.md, and the README dashboard. The current Typst manuscript was not edited.
+
+
+## 2026-12-02 — Shukla et al. (2022) WCO preheat/engine-output prior-art review
+
+- Located and inspected the publisher record and author-uploaded full text for Shukla, Dutta, Bardalai, and Dutta (2022), DOI 10.4273/ijvss.14.2.04. The study uses Tezpur University canteen WCO, overnight settling/filtration, 10/20/30% diesel blends, and an exhaust-gas shell-and-tube heat exchanger designed for ~90 °C preheating. It reports brake-power and torque curves versus engine speed.
+- The preheat temperature is not varied as an experimental factor; comparisons are by blend percentage and engine speed. No measured injector-inlet WCO temperature or torque/dynamometer calibration chain is specified. A 0.14 kg/s WCO flow in one table conflicts with later 0.1–0.5 kg/s and is implausible for the stated 6.5 kW engine. Numerical flow/heat values are not adopted.
+- Added M-82 (S2) as internal adjacent prior art. It defeats generic claims that preheated WCO-containing blends have never been assessed alongside brake output, but does not close the raw-WCO external-combustion/steam-expander gap. It is not counted in the core 8-local/7-international RRL.
+- Updated the claim/evidence matrix, gap-validation audit, manuscript audit, RRL balance audit, source-search log, master execution plan, and README dashboard. The manuscript and core RRL were not changed.
