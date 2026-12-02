@@ -69,7 +69,7 @@ These records are retained only in the manuscript's brief transparency note or i
 1. Complete the citation-to-bibliography reconciliation after pruning; remove any orphaned entries and add no source unless it materially improves the argument.
 2. Finish claim-to-source verification for all eight local and seven international core studies.
 3. Keep catalogue-only, patent-only, and inaccessible prior-art leads in the internal gap audit; do not attribute technical findings to them.
-4. Reassess the provisional gap after the final full-text and patent search; pivot if exact integrated experimental prior art is found.
+4. Patent searching has now identified two direct pre-cutoff architectural disclosures (Bassett, US8344528B2/WO2011003032A2; Thillen, WO2012178081A1/US20130001957A1/US9488367B2). System-architecture novelty is withdrawn. Continue searching specifically for empirical controlled WCO-inlet-temperature experiments with direct shaft torque/speed or brake-power measurement in a steam/Rankine system; pivot if such experimental prior art is authenticated. Do not add either patent to the 8/7 core RRL or 31-entry bibliography.
 
 
 ## Candidate international addition for the revised shaft-output scope — not yet counted
