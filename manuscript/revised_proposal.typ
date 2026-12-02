@@ -212,6 +212,7 @@ The study will not compare different types of WCO, optimize fuel-air ratio, inve
 
 *The wider community.* The work may contribute to discussion of responsible WCO management and secondary energy use. Direct community benefits, environmental improvements, or economic advantages will not be claimed from a laboratory-scale performance test alone.
 
+#pagebreak()
 == Definition of Terms
 
 #table(
