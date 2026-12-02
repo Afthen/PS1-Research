@@ -14,7 +14,7 @@ A mechanical-engineering research proposal for a controlled experiment using one
 | **Baseline** | `main`, PR [#1](https://github.com/Afthen/PS1-Research/pull/1) merged |
 | **Manuscript** | [`manuscript/revised_proposal.typ`](manuscript/revised_proposal.typ) — working Chapters I–III proposal |
 | **Latest PDF** | [Open compiled preview](https://github.com/Afthen/PS1-Research/blob/typst-preview/revised_proposal.pdf) |
-| **Preview provenance** | Source commit `c09d5a4d0a8a37c985ff8eac2db347d44f74d6bc`; Typst CI run [46889864338](https://github.com/Afthen/PS1-Research/actions/runs/46889864338) compiled and published the current 39-page A4 manuscript. The repo has one `.typ` source, compiled by `scripts/check-typst.sh`; audit/plan documents are not part of the submission PDF. Rebuilds automatically when `.typ` or `manuscript/**` files change. |
+| **Preview provenance** | Source commit `c3e7f6de173cddea12c18e25e39283d168a34092`; Typst CI run [46890993117](https://github.com/Afthen/PS1-Research/actions/runs/46890993117) compiled and published the current 39-page A4 manuscript. The workflow uses Node 24-compatible `actions/checkout@v5` and `actions/upload-artifact@v6`. The repo has one `.typ` source, compiled by `scripts/check-typst.sh`; audit/plan documents are not part of the submission PDF. Rebuilds automatically when `.typ` or `manuscript/**` files change. |
 | **Research output** | Measured mechanical shaft power under a brake/dynamometer load; **no generator** |
 | **Independent variable** | Measured WCO temperature immediately upstream of the atomizer |
 | **Primary outcomes** | Brake/shaft power and steady-state system fuel-to-shaft efficiency; label WCO-to-shaft only if WCO is the sole steady-state fuel |
@@ -56,7 +56,7 @@ Completed subitems are struck through in the [master execution plan](quality/mas
 - **Research approach:** one traceable, characterized WCO batch; controlled experiment; machine design may be adaptable, but untested capability must not be claimed.
 - **System boundary:** WCO conditioning and metered delivery → atomization/combustion → pressure-rated boiler → steam expander → measured brake load. Steam is the working fluid, not the final useful output.
 - **Sole experimental factor:** actual WCO temperature at the atomizer inlet. Control WCO mass flow and other operating conditions.
-- **Energy accounting:** calculate shaft power from synchronized torque × speed; calculate steady-state system fuel-to-shaft efficiency from all fuel chemical-energy rates plus active external auxiliary electrical power over the same window..
+- **Energy accounting:** calculate shaft power from synchronized torque × speed; calculate steady-state system fuel-to-shaft efficiency from all fuel chemical-energy rates plus active external auxiliary electrical power over the same window.
 - **Optimization:** maximize sustained shaft power only within a verified safe continuous operating envelope and the budget rule. The former 50 W / 50–90 W recommendation is superseded; no wattage target is frozen.
 - **Safety:** no pressure-vessel fabrication, pressure testing, or firing before the applicable DOLE route and qualified PME review are established. Safety, inspection, calibration, and measurement validity are hard constraints.
 
