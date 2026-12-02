@@ -343,3 +343,26 @@ The official ISAT U Iloilo City Campus Library undergraduate-thesis catalogue li
 Exact-title/author searches did not locate public abstracts or full texts. The official catalogue page is accessible via indexed search but direct retrieval is blocked in the current web session.
 
 **Disposition:** These are valuable Philippine-local measurement-apparatus leads, especially the diesel/gasoline engine test beds, dead-weight tester, viscometer, flash/fire-point apparatus, and gauge calibration apparatus. They are catalogue-only and support no technical findings until the theses are obtained and inspected. Do not count them in the current 8-local/7-international core RRL yet. If an authorized full text becomes available, verify the test-bed load/torque measurement, dynamometer type, calibration, uncertainty, repeatability, and actual cost before considering RRL inclusion.
+
+ 
+## Technological University of the Philippines–Visayas 2026 steam-driven Tesla turbine thesis — unverified public-copy lead
+
+**Status: THIRD-PARTY FULL-TEXT COPY LOCATED; OFFICIAL INSTITUTIONAL RECORD NOT LOCATED**
+
+- **Title:** *Development of a Steam Driven Tesla Turbine for Mechanical Engineering Laboratory*
+- **Authors shown in the third-party copy:** Jerome Oene C. Agio, Jeandro A. Aragon, Alan Zaki M. Aranico, Aben Edrei O. Ballados/Balldaos (spelling varies within the copy), Isaiah Robert M. Estrabon, and Lorenze Robby P. Lorico.
+- **Institution/program stated in the document:** Technological University of the Philippines–Visayas, Talisay City, Negros Occidental; the approval/letter pages identify the researchers as BSE Electrical Engineering students, despite the project title's intended Mechanical Engineering laboratory use.
+- **Date shown:** March 2026.
+- **Only located copy:** https://www.scribd.com/document/1025574240/Development-of-a-Steam-Driven-Tesla-Turbine
+- **Public institutional retrieval:** Exact-title and TUPV-domain searches did not locate an official repository/library record or institutional full-text copy. Treat all details as third-party-copy claims until authenticated.
+
+**What the copy reports:** A rice-husk-fueled Biolexis rocket stove heats a 5 m copper-coil flash boiler; inlet/outlet accumulators feed a small Tesla turbine. It reports measurement of stove/steam-line wall temperatures, steam pressure near the turbine inlet, and rotor RPM. Three runs are described. Typical reported conditions are 5–40 psi and 1,000–12,000 rpm; transient peaks include 60 psi and approximately 17,854 rpm. It describes the prototype as an instructional demonstration device.
+
+**Critical evidence limits:**
+- The fuel is rice husk, not WCO.
+- The turbine is evaluated primarily by RPM and transient pressure/temperature; no shaft torque, brake/dynamometer load, or measured mechanical power is reported.
+- No steam mass-flow, steam quality, calibrated torque/speed chain, or fuel-to-shaft energy balance is reported in the accessible copy.
+- The document describes a copper-coil flash boiler and accumulators but does not establish a code-compliant pressure vessel, certified pressure boundary, permit, or safe operating envelope. Do not treat its reported 60 psi peak as a safe design benchmark.
+- The document has internal identity inconsistencies: its title/abstract says “Mechanical Engineering Laboratory,” while title/approval/request letters identify a BSE Electrical Engineering project; the Ballados/Balldaos spelling also varies.
+
+**Disposition:** Retain as a high-priority Philippine adjacent prior-art lead because it appears to be a recent local steam-to-mechanical-rotation prototype. Do not cite it in the manuscript, count it in the 8-local/7-international core RRL, or attribute verified technical results until an official institutional record/full text is located. It defeats any broad claim that no recent Philippine student prototype has coupled a biomass heat source, flash steam generation, and a small steam turbine. It does **not** establish WCO firing or measured shaft power under a brake load. The proposed contribution must remain narrower: characterized raw WCO, controlled burner-inlet temperature, WCO mass-flow control, and directly measured brake/shaft output with auxiliary-energy-inclusive efficiency.
