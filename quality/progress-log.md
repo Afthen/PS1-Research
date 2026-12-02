@@ -1786,4 +1786,10 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 
 - Cross-checked the controlled-variable list, instrument table, experimental procedure, and system boundary against the literature's air-assisted WCO atomization precedents. The manuscript controlled combustion air but did not explicitly distinguish a separate atomizing-air stream.
 - Made atomizing-air controls conditional on the selected atomizer: if air-assisted, hold and record atomizing-air pressure/flow separately from combustion air; include compressor/booster power or allocated facility compressed-air energy. If not air-assisted, document atomizer type and fuel/nozzle pressure. If facility compressed air cannot be metered/allocated, disclose the exclusion and do not call the metric complete system fuel-to-shaft efficiency.
-- Updated the manuscript, M-117 audit, Phase 04 tracker, engineering measurement plan, methodology recommendations, cost estimate, README, project context, and researcher verification checklist. The atomizer type remains unselected; no atomizing-air source is assumed. Typst CI verification is pending.
+- Updated the manuscript, M-117 audit, Phase 04 tracker, engineering measurement plan, methodology recommendations, cost estimate, README, project context, and researcher verification checklist. The atomizer type remains unselected; no atomizing-air source is assumed. Typst CI verification completed successfully in run [46917651273](https://github.com/Afthen/PS1-Research/actions/runs/46917651273), source commit `4bccd9303ac025c714eb8a6ef90350efd7dfae96`.
+
+
+## 2026-12-02 — M-117 Typst preview verification
+
+- Typst CI run [46917651273](https://github.com/Afthen/PS1-Research/actions/runs/46917651273) passed compilation and published the proposal preview after the M-117 atomizing-air control and energy-boundary correction.
+- The `typst-preview` branch README identifies source commit `4bccd9303ac025c714eb8a6ef90350efd7dfae96`, matching the current manuscript source. No visual/layout inspection was performed under issue #22.
