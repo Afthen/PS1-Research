@@ -1010,3 +1010,12 @@ Commits: README `b3d95967055d4b034574dc1243bc68c1bcb8eb0f`; cost register `ebb86
 - Reported efficiency improvement of 9.76 is a percentage-point difference (55.52% − 45.76%), not a relative 9.76% increase.
 - Recorded M-87 in manuscript audit, gap audit, citation audit, claim-evidence matrix, and source-search log. Kept internal-only; no core RRL or manuscript change.
 - Source: https://doi.org/10.5937/jaes0-48185.
+
+ 
+## 2026-12-02 — Fernanda et al. (2026) steam-jet waste-oil design screened (M-88)
+
+- Inspected the full 14-page issue PDF for the design of a used-motor-oil-fired steam-jet burner intended to induce combustion airflow.
+- Classified it as design/calculation work, not experimental validation; fuel is used motor oil, not WCO, and the steam jet does not drive a shaft.
+- Found major inconsistencies in saturation pressure/temperature, heat-transfer ΔT, fuel-rate/heat-duty balance, and rectangular-vessel wall-thickness method/specification. The 531 m/s nozzle velocity is simulation-only.
+- Added M-88 S1 to manuscript audit, gap audit, citation audit, claim-evidence matrix, and source-search log. Retain as adjacent prior art; do not use its design calculations or safety claims as validated evidence.
+- Source: https://doi.org/10.21070/ijins.v26i4.2128.
