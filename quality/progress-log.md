@@ -1739,3 +1739,10 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - Typst CI run [46914061779](https://github.com/Afthen/PS1-Research/actions/runs/46914061779) passed compilation, artifact upload, and preview publication after the M-113 energy-boundary clarification.
 - The `typst-preview` branch README identifies manuscript source commit `86c197b96481d373bcf5968110889cd8aaf7ec50`, which includes the rule for mechanically shaft-driven process auxiliaries and the brake measurement plane.
 - Updated the root README, canonical project context, and Phase 07 preview record. No visual inspection was performed under issue #22.
+
+
+## 2026-12-02 — M-115 temperature-treatment resolvability
+
+- Rechecked the treatment-level selection procedure against the measurement-uncertainty requirements. The manuscript used viscosity, flash point, equipment limits, and preliminary trials to choose T1–T3, but did not explicitly require adjacent levels to be resolvable relative to atomizer-inlet temperature uncertainty and achieved control variation.
+- Added a rule to widen treatment spacing or improve the sensor/control chain before definitive trials if combined measurement uncertainty or control variation is comparable to the level spacing. Sensor range, resolution, calibration, and response must be suitable for the selected levels.
+- Numerical T1–T3 remain blocked on feedstock characterization, equipment capability, and PME/process-safety approval. Typst CI/preview verification is pending; no visual inspection was performed under issue #22.
