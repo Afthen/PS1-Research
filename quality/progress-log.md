@@ -2091,3 +2091,11 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - Logged it as internal prior art only. It confirms WCO heating/pressure effects on spray behaviour are not unexplored, but does not test combustion, a boiler, useful steam, a steam expander, direct shaft power, fuel mass-flow control, or auxiliary-inclusive efficiency. Its viscosity values conflict elsewhere in the paper (35.55–52.81 cP), its liquid density is printed as 0.78 kg/m³, and raw-WCO/biodiesel terminology is mixed. No numerical results or temperature setpoints are adopted.
 - Updated the gap-validation audit, claim–evidence matrix, citation audit, source-search log, RRL-balance audit, manuscript audit (M-143), project context, and Phase 04 plan. No manuscript source or bibliography change; the 8-local/7-international core and 45-entry bibliography remain unchanged.
 - No Typst build or visual inspection was required because the submission manuscript was not edited. Open gates #15 and #28 remain unchanged.
+
+
+## 2026-12-03 — M-144 Zima et al. (2026) wet-steam expander comparator
+
+- Retrieved and inspected the full open-access *Energies* article by Zima, Cebula, Morański, and Cisek (2026), 19(20), 4799, DOI 10.3390/en19204799.
+- The article documents a wet-steam test stand using a 700 kg/h oil-fired boiler and reverse-operated Roots blower. It measures generator-terminal output and speed, calculates shaft power using generator efficiency and an assumed 80% mechanical efficiency, and explicitly lists installation of a torque measurement system as future work. It estimates approximately 19 W auxiliary demand from pumps rather than directly metering it.
+- Added as a recent internal methods/feasibility comparator in the engineering plan, methodology recommendations, claim–evidence matrix, citation audit, source-search log, RRL-balance audit, project context, and Phase 04 plan. The key implication is to measure torque × speed directly at the expander shaft and meter auxiliary power over the same steady-state window. The paper's pressure, steam flow, quality, and power figures are not transferred as project targets.
+- No manuscript or bibliography change. The 8-local/7-international core and 45-entry bibliography remain unchanged; no Typst build or visual inspection was required.
