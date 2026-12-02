@@ -518,3 +518,11 @@ The Transparency Seal's accessible FY2023 Award Notice Abstract list contains se
 - The final PDF's note to 4.1.4 states that significant nonlinearity requires higher-order Taylor terms or permits Monte Carlo propagation as described in JCGM 101:2008; H.1.7 explains the incompleteness of an uncertainty evaluation that omits material higher-order terms.
 - Distinguished the final 2026 edition from an earlier 2025 committee draft surfaced by search. The manuscript citation and audit rely on the final BIPM 2026 edition.
 - Source: https://www.bipm.org/en/committees/jc/jcgm/publications ; final PDF: https://www.bipm.org/documents/20126/2071204/JCGM_100_Amd1_2026.pdf/18b8a72a-6caf-69e8-8bbd-dd13056a4a84
+
+
+## 2026-12-02 — Boiler-operating personnel cross-reference discrepancy (M-108)
+
+- Rechecked Rule 1162(7) against the Supreme Court E-Library's 2001 Rule 1160 text, the OSHC-hosted consolidated OSH Standards PDF, and RA 8495 itself.
+- The 2001 Rule text points to RA 8495 Section 34; the OSHC-hosted 2020 PDF prints Section 36. RA 8495 identifies Section 34 as *Personnel Required in Mechanical Plant* and Section 36 as *Practice Not Allowed for Firms and Corporations*. Do not silently resolve this apparent cross-reference error.
+- The prototype's rated capacity and boiler classification are not yet known. The manuscript now flags that any applicable operator/personnel requirement must be confirmed with DOLE after those values are established. No staffing requirement or exemption is assumed.
+- Sources: https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/10/39869 ; https://oshc.dole.gov.ph/wp-content/uploads/2020/12/OSH-Standard-2020.pdf ; https://lawphil.net/statutes/repacts/ra1998/ra_8495_1998.html .
