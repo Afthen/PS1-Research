@@ -543,3 +543,6 @@ The manuscript now requires any mechanically shaft-driven process auxiliary to b
 ### M-115 — Temperature-treatment resolvability (2 December 2026)
 
 The manuscript now requires adjacent WCO atomizer-inlet temperature treatments to be separated sufficiently relative to the combined measurement uncertainty and achievable control variation. If these are comparable to the level spacing, widen the treatments or improve the sensor/control chain before definitive trials. Sensor range, resolution, calibration, and response must suit the selected levels. Numerical T1–T3 remain pending feedstock characterization, equipment limits, and PME/process-safety approval.
+
+
+M-134 specifies how to quantify any external thermal input: use a calibrated heat meter or measured mass flow and enthalpy change across the external heater/utility, including return/condensate state where applicable. Use only one side of a heat transfer to avoid double-counting; direct auxiliary-steam injection requires a consistent mass/enthalpy balance against a declared reference state. If the input cannot be quantified, do not use that configuration when reporting total-input-to-shaft efficiency. The cost register already treats a heat meter or calibrated flow/temperature measurement as conditional on external thermal input being used.
