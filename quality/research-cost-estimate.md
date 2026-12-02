@@ -43,7 +43,7 @@ Do not present ₱12,351 as the total cost of the machine. A conditional project
 | Thermocouple with indicator (300–1000 °C) | ₱2,150 per point | quote | DOST-ITDI NMD published fee; only relevant if the flue-gas/metal temperature range requires it. |
 | **Provisional calibration subtotal** |  | **₱3,250** | One probe/wire and one indicator only; additional probes/channels cost extra. |
 
-The actual treatment-temperature range is not yet selected. If the eventual range exceeds 0–200 °C, this calibration line must be replaced with the correct range and quote. Calibration of pressure transducers/gauges, load cells, torque measurement, tachometer/encoder, electrical power analyzer, and flow instruments is not yet priced.
+The actual treatment-temperature range is not yet selected. If the eventual range exceeds 0–200 °C, the 0–200 °C calibration line must be replaced with the correct range and quote. The ITDI NMD fees shown for pressure gauge, load cell, and tachometer are published reference fees but are **not included** in the ₱3,250 baseline subtotal. Calibration of the selected torque transducer, electrical power analyzer, and flow instruments remains unpriced.
 
 ## 3. Partial known-cost baseline
 
