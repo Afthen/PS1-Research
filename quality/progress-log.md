@@ -768,3 +768,11 @@ This file is the durable, chronological record of meaningful repository work. Ke
 - Explicitly rejected linear steam-consumption extrapolation as a boiler design basis: TH23's 1 kg/h at 5 W gives only a rough 10–18 kg/h screening extrapolation, while TH120's 7 kg/h is boiler equivalent evaporation/capacity, not a stated engine consumption rate. Actual expander steam map or qualified pilot measurement is required before boiler-duty/fuel-rate selection.
 - No component or operating pressure selected. Vendor pressures are reference conditions only. The DOST/PME/DOLE and EARIST inventory dependencies remain.
 - Sources: Kinetics TH23 specification; ESSOM TH120 official page; PhilGEPS ASCOT Ref. 8555570. No manuscript source was changed; Typst CI was not required for this engineering-plan update.
+
+
+## 2026-12-02 — TUP–Visayas Tesla-turbine adjacent prior-art lead
+
+- Exact-title and TUPV-domain searches located only a third-party Scribd copy of a March 2026 thesis titled *Development of a Steam Driven Tesla Turbine for Mechanical Engineering Laboratory*; no official institutional repository record/full text was located.
+- The copy describes a rice-husk rocket stove, copper-coil flash boiler, accumulators, and Tesla turbine; reports pressure, temperature, and RPM over three runs, but no shaft torque, brake/dynamometer load, measured mechanical power, steam mass flow/quality, or fuel-to-shaft efficiency. The copy contains program/author-name inconsistencies.
+- Recorded as an unverified Philippine adjacent prior-art lead in the unverified-literature register, gap audit, source-search log, claim-evidence matrix, and manuscript audit M-74. Excluded from RRL and bibliography; no technical claim treated as authenticated. Do not use the reported transient 60 psi as a pressure-design benchmark.
+- Gap implication: do not claim no local student biomass-fired steam-turbine prototype exists; the remaining proposed contribution is WCO-specific and depends on controlled inlet temperature, mass flow, and directly measured brake/shaft output.
