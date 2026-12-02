@@ -594,3 +594,16 @@ The full open-access article by Pepito et al. (2026), *Innovation in Engineering
 The full peer-reviewed *Eng* article and accessible preprint were rechecked. The method states that 3,000 g of water is added to the WBT container. Table 6 reports remaining plus evaporated water as 2.7 + 3.3 kg, 2.4 + 3.6 kg, and 3.6 + 2.4 kg, respectively—6.0 kg in every test, twice the stated initial mass. The same table reports saturated-liquid and saturated-vapor enthalpies of 417.5 and 2,674 kJ/kg, corresponding to approximately 100 °C saturation values, while reporting boiling/steam temperatures of 112, 115, and 114 °C. No corresponding boiler/steam pressure is reported. The table's “boiling steam flow rate” of 6.0–6.1 m³/min has no described measurement method and cannot be reconciled with the reported evaporated-water masses without test duration and flow-instrument details. The paper also includes blower electricity in its economic table but not in the thermal-efficiency denominator.
 
 **Disposition:** This remains important direct used-vegetable-oil/crude-glycerol boiler steam-generation prior art; do not dismiss its existence. However, do not treat the reported 72.2–73.1% efficiency, steam flow, or 112–115 °C steam state as validated performance or a pressure-vessel design benchmark. The source does not establish pressure, steam quality, or an auxiliary-inclusive energy balance. Keep its use in Chapter II strictly descriptive and explicitly qualify the reported data.
+
+ 
+### M-86 — S1: Simpao et al. (2026) CO readings are below stated sensor accuracy; PM averaging and cookstove-tier claims are inconsistent
+
+The full *E3S Web of Conferences* article by Simpao et al. (2026), DOI 10.1051/e3sconf/202669102005, was inspected. It compares household-collected raw WCO, waste engine oil, and a 50:50 blend in a TOYA burner using a 1 L WBT and gas/particulate sensors.
+
+**Critical evidence limitations:**
+- The stated CO sensor range is 0–2,000 ppm with ±5% full-scale accuracy, or ±100 ppm. The reported average CO values (8.4–16.2 ppm) are far below this stated accuracy. The sensor specification cannot resolve those readings, so the claimed blend-related CO reduction and claim that 8.4 ppm meets an indoor-air threshold are unsupported.
+- PM samples are collected every 90 s for 15 min, but the paper compares these results with WHO 24-hour average guideline values. The averaging periods are not comparable; no 24-hour exposure conclusion follows.
+- The paper says 19.8% efficiency reaches a Tier 3/≥20% range, but its own Table 6 gives Tier 1 ≥15%, Tier 2 ≥20%, Tier 3 ≥25%, Tier 4 ≥30%. Thus 19.8% does not reach Tier 2.
+- The 50:50 blend HHV of 40 MJ/kg is estimated by averaging 38 and 42 MJ/kg values for the individual fuels; it is not reported as a measured blend calorific value.
+
+**Disposition:** Retain as a local raw-WCO burner/WBT comparator. Do not repeat its CO reduction, WHO-threshold, or cookstove-tier claims as validated results. Treat its thermal-efficiency values as indicative only because the blend HHV is estimated. It does not measure steam or shaft output and does not vary measured burner-inlet WCO temperature.
