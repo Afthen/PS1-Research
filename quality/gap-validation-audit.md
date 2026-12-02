@@ -407,3 +407,10 @@ The full 2021 JMIO article and near-identical 2022 JUSTEK version describe a pre
 The 2021 article's abstract/conclusion report 3.27 min (WCO) and 3.21 min (used motor oil) at 7 mm, but the discussion contradicts this with 5.4/5.35 min. The 2022 version repeats the 3.27/3.21 values but has a placeholder DOI and appears to be the same project lineage. Neither version reports numerical fuel preheat temperature, fuel/steam mass flow, steam pressure history, a no-steam control, efficiency, or emissions; both claim incorrectly that steam adds oxygen.
 
 **Gap disposition:** This prior art confirms that raw WCO has already been burned in a steam-assisted pressure stove with preheated fuel. It prevents any broad novelty claim around WCO + preheating + steam-assisted burner construction. It does not establish controlled measured WCO-inlet-temperature effects, pressurized boiler/steam-expander operation, direct shaft torque/speed, or auxiliary-inclusive fuel-to-shaft efficiency. Selected to replace Asmoro et al. (2025) in the 7-source international core; Asmoro is demoted to internal-only context. This preserves the 8-local/7-international balance and 31-entry bibliography.
+
+ 
+## 2026-12-02 — M-92 (S2): Hikmah (2022) measures burner temperatures, but its factor is AFR
+
+The full article measures Tsp at the spuyer/nozzle, Tb at the burner, Tub at the burner tip, and Tuj at the flame tip. WCO is preheated through a kerosene-heated coil/stabilization chamber, and the independent variable is primary air–fuel ratio. Its reported nozzle-region temperature is not a controlled WCO inlet-temperature treatment immediately upstream of the atomizer.
+
+**Gap disposition:** The research gap must not claim that prior WCO burners have never measured temperature. The narrower distinction is a controlled set of measured WCO inlet-temperature levels at a defined point upstream of the atomizer, with controlled fuel mass flow and direct useful-output/overall-efficiency measurement. Hikmah's AFR study does not establish that response or a steam/shaft output.
