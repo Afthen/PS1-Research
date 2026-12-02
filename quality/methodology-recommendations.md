@@ -146,3 +146,10 @@ m_feedwater = m_condensate/steam + m_blowdown + m_vented/leaked + Δm_boiler_inv
 ```
 
 This is a measurement check, not a claim that every term is useful output. Blowdown, venting, leakage, and inventory changes must be measured or bounded. Condensate mass equals generated steam mass only when capture and condensation are demonstrably complete and other water exits are accounted for.
+
+
+## Regulatory clearance gate — pressurized steam vessel
+
+The proposed system's intended closed-vessel generation of steam above atmospheric pressure by combustion appears to meet the definition of a steam boiler in DOLE Rule 1161(1). Rule 1162(1) states that no boiler may be installed or operated without a permit; Rule 1162(3) sets an application route for locally fabricated boilers, and Rule 1162.01 adopts the latest revision of the listed construction/inspection standards, including ASME BPVC. Rule 1162.02 inspection/testing provisions were amended by DOLE Department Order No. 74-05. The exact category and approval route for the student prototype remain for DOLE and a licensed PME to determine.
+
+**Mandatory hold point:** Before fabricating or operating any pressure-containing steam vessel, obtain written guidance from the DOLE Regional Office and professional determination of the applicable code, design category, permit, inspection, and test requirements. Do not presume an exemption based on small scale, low pressure, or academic use. A homemade pressure vessel or a successful informal leak test is not an acceptable substitute for regulatory clearance and code-compliant engineering review.
