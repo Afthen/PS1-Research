@@ -288,7 +288,7 @@ The working manuscript now contains 37 bibliography entries. Four entries were a
 
 ## 2026-12-02 — Current bibliography reconciliation after manuscript content sync
 
-- Current manuscript bibliography: **41 entries**. A manual author/year and corporate-abbreviation check found an in-text use for all 41 distinct reference entries; no uncited bibliography entry was detected.
+- Current manuscript bibliography: **42 entries**. The Weerasinghe and Hounsham (2017) methods source is now cited in the Chapter II comparative synthesis and Chapter III method description. A manual author/year and corporate-abbreviation check found an in-text use for all 42 distinct reference entries; no uncited bibliography entry was detected.
 - The 15 core RRL works remain 8 Philippine/local and 7 international. The remaining entries are separately classified background, methods, patent, regulatory, and standards sources; they are not counted as additional core RRL studies.
 - Added the Department for Energy Security and Net Zero (2026) CHPQA Guidance Note 29 v3 as a basis-conversion reference for as-fired NCV/LHV calculations. It is not presented as a WCO-specific test standard. Restored the IAPWS-IF97 in-text citation for supporting steam-property calculations.
 - Citation presence is verified; claim-level support and technical applicability remain subject to the separate evidence audit.
