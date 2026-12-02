@@ -6,6 +6,22 @@
 **Baseline:** `main`, PR #1 merged  
 **Last reconciled:** 2026-12-02
 
+## Current phase status — 2 December 2026
+
+| Phase | Status | Current position |
+|---|---|---|
+| 00 — Repository baseline | In progress | PR #1 baseline merged; development branch remains unmerged; rolling inventory/cost gate open. |
+| 01 — Research specification | In progress | Shaft-output contract and 2× budget objective recorded; facility, expander, operating envelope, and adviser approval unresolved. |
+| 02 — Manuscript forensic audit | In progress | Initial audit exists; major scope/method and evidence defects remain. |
+| 03 — Engineering defensibility | Blocked / in progress | Safe apparatus, facility access, mass-flow control, expander, torque/speed chain, uncertainty, and PME/DOLE route are unverified. Issue #15 is the researcher-side facility blocker. |
+| 04 — Literature/evidence integrity | In progress — active | 8 local / 7 international core RRL and 33 bibliography entries retained; source-to-claim verification and final gap decision remain open. |
+| 05 — Prose/authorship | In progress | Initial audit and targeted Chapter II revision exist; post-revision review and author confirmation remain. |
+| 06 — Adversarial examination | In progress | S0/S1 findings remain; exit criteria not passed. |
+| 07 — Final document production | Deferred | No further visual checks or layout fixes until the manuscript is final and explicitly locked (issue #22). |
+| 08 — Integrated acceptance | Not started / blocked by prior gates | Final acceptance and defense readiness cannot pass before Phases 03–07. |
+
+**Completed subitems** are shown with strikethrough in the phase task lists below. A phase is not complete merely because some subitems are complete; its exit criteria must pass. The active work sequence is Phase 04 evidence/gap verification alongside non-visual Phase 03 feasibility work, then the coherent manuscript rewrite and Phases 05–06. Phase 07 visual production is held until final lock.
+
 ## Mission
 
 Produce a technically defensible, properly cited, internally consistent, academically credible mechanical-engineering research manuscript, together with an organized and reproducible research repository and a defensible thesis presentation.
@@ -182,9 +198,9 @@ Each phase is recursively decomposable. A child task may be decomposed further w
 
 **Exit criteria:** Source and rendered PDF both satisfy the agreed specification; no clipping, overflow, broken references, missing assets, font substitution, or unreviewed page-layout defects remain.
 
-**Sequencing gate:** Phase 07 is parked while Phase 06 remains active and has not passed its exit criteria. Do not continue broad formatting, typography optimization, or page-layout polishing until Phase 06 passes. Only narrow researcher-directed fixes or corrections required to make substantive review legible may be made in the meantime.
+**Sequencing gate — researcher instruction, issue #22:** Phase 07 remains parked while the research contract, evidence, engineering method, and manuscript content are still changing. **Do not perform further visual checks, PDF contact-sheet reviews, page-layout inspection, or visual/layout fixes until the manuscript is substantively final and the researcher explicitly locks it.** Once locked, perform one complete visual-verification pass and make any resulting corrections as a bounded final-production task. This instruction supersedes the earlier allowance for narrow visual fixes during substantive review. Non-visual source/build diagnostics may still be used when needed to verify source correctness, but a successful compile is not a visual acceptance check.
 
-**Current status:** The bounded issue #3 typography request is complete for the current fallback font: ordinary text is 12 pt, main equation glyphs are visually calibrated to the 12 pt body x-height, and fractions use full display style. The full-PDF contact-sheet review exposed missing repeated headers and split rows in methodology tables. All 10 manuscript tables now use repeated headers; table cells are non-breakable so rows stay intact. Typst CI passed on commit b5a0db049d9dbfaba5d2dc716b741507334b4c04 (run 46804327670), and the 32-page PDF confirms the methodology table rows and repeated headers are correct on pages 18–22. The full contact sheet has been reviewed. The 33-entry bibliography has been rebuilt and visually checked on pages 30–32; the Hikmah (2022) reference that initially split across pages 30–31 was moved intact to page 31, and no split reference entries remain. Arial Narrow licensing/embedding and capital-I-height word spacing remain unresolved. Resume broad Phase 07 only after Phase 06 passes.
+**Current status:** The bounded issue #3 typography request is complete for the current fallback font: ordinary text is 12 pt, main equation glyphs are visually calibrated to the 12 pt body x-height, and fractions use full display style. The full-PDF contact-sheet review exposed missing repeated headers and split rows in methodology tables. All 10 manuscript tables now use repeated headers; table cells are non-breakable so rows stay intact. Typst CI passed on commit b5a0db049d9dbfaba5d2dc716b741507334b4c04 (run 46804327670), and the 32-page PDF confirms the methodology table rows and repeated headers are correct on pages 18–22. The full contact sheet has been reviewed. The 33-entry bibliography has been rebuilt and visually checked on pages 30–32; the Hikmah (2022) reference that initially split across pages 30–31 was moved intact to page 31, and no split reference entries remain. Arial Narrow licensing/embedding and capital-I-height word spacing remain unresolved. These are deferred with all other visual/layout work until the manuscript is final and explicitly locked; Phase 07 then resumes for the complete final-production pass.
 
 ### Phase 08 — Integrated validation and defense readiness
 
