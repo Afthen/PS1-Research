@@ -1332,3 +1332,10 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - Reconciled the primary response-variable list and efficiency equations with the startup decision: the steady-state denominator now sums the chemical-energy rates of **all** fuels consumed during the measurement window plus all active external auxiliary electrical power.
 - The metric is labelled WCO-to-shaft only when WCO is the sole steady-state fuel. If pilot/co-fuel continues, include its energy rate, hold its rate/composition fixed across trials, and label the result mixed-fuel fuel-to-shaft efficiency. The preferred WCO-only window begins after startup/pilot fuel is shut off.
 - Updated the engineering plan, methodology recommendation, M-99 audit context, and earlier M-99 summaries. Startup-only energy remains separately recorded; whole-cycle efficiency still requires full start-to-stop accounting.
+
+
+## 2026-12-02 — Steady-state efficiency equation fully specified
+
+- Added the explicit primary equation `η_ss = P_brake / [Σ_j(ṁ_f,j LHV_j) + Σ_k P_aux,k] × 100%` to the engineering plan and methodology register.
+- Defined `j` as every fuel consumed during the steady-state window and `k` as every active external electrical auxiliary. All terms must use the same synchronized interval and consistent units (kW numerator/auxiliaries; kg/s × kJ/kg for fuel-energy rates). The result is called WCO-to-shaft only when WCO is the sole steady-state fuel; otherwise all co-fuels are included and the metric is labelled mixed-fuel fuel-to-shaft efficiency.
+- This resolves the formula/text inconsistency where continuing pilot fuel was required to be included but the simplified equation showed only WCO. No manuscript edit was made; startup procedure confirmation remains pending.
