@@ -2108,3 +2108,10 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - Updated M-108 in the manuscript audit, the Phase 04 claim-audit record, and canonical project context. No legal staffing requirement or exemption is inferred; written DOLE clarification remains required after rated capacity/classification are known.
 - Primary sources: https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/10/39869 ; https://oshc.dole.gov.ph/wp-content/uploads/2020/12/OSH-Standard-2020.pdf ; https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/2/4670 .
 - Verification: exact source text checked against the three primary records; source files re-fetched before edits. Typst CI is expected to run from the manuscript push. No PDF visual/layout inspection was performed under issue #22. The issue inbox remains unchanged: #15 facility access and #28 statistical framing are open researcher-side gates.
+
+
+## 2026-12-03 — Typst preview refresh queued for M-108 manuscript update
+
+- The manuscript source was updated in commit `c1d90d88ae19cc3a36efbfe2bd6d63722819b1e6`; no GitHub Actions run is recorded for that exact source commit, and the last published preview remains source `9d91f2f5834cc01d22e9219fe3cc979e4a5f9581` (run [46940625338](https://github.com/Afthen/PS1-Research/actions/runs/46940625338)).
+- Reopened issue #29 for manual Typst CI dispatch on `research-hardening`. The available GitHub connection exposes run inspection but no workflow-dispatch action. Updated the root README dashboard and project context to mark the preview stale and identify the exact source commit requiring compilation.
+- This is a build-verification blocker only; no visual review is requested. Issue #22's lock remains in force.
