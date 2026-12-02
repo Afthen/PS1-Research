@@ -1628,3 +1628,9 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - Issue #27 asks whether the inactivity notifier should edit one rolling alert comment rather than post a separate comment for each stale branch head.
 - Verified GitHub's current documentation: editing a comment to newly mention a user triggers a notification. The workflow would need to re-add the mention on each update. Reusing one comment changes the existing adaptive feedback model because its 👍/👎 reactions are no longer a per-alert history.
 - Posted the trade-off and one decision question in issue #27. No workflow/PR implementation change was made pending the researcher's choice.
+
+
+## 2026-12-02 — Canonical context notifier-state correction
+
+- Found and corrected a stale 140-second/six-reaction notifier summary in `PROJECT_CONTEXT.md`; the latest observed issue #23 alert is 160 seconds from eight owner feedback reactions.
+- Added the issue #27 rolling-comment decision to the canonical context so future sessions do not miss the new researcher question. PR #24 remains open and unmerged.
