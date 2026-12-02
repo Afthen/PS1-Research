@@ -211,7 +211,7 @@ T = F r_perp
 P_brake = 2*pi*N*T/60
 ```
 
-where (F) is reaction force, (r_perp) is the effective moment arm, (N) is shaft speed in rpm, and (T) is torque in N·m. The load-setting/control rule must be the same across WCO-temperature treatments. Select a single feasible load point during pilot testing; a full load-speed map would introduce another experimental dimension and is not part of the current one-factor design.
+where (F) is reaction force, (r_perp) is the effective moment arm, (N) is shaft speed in rpm, and (T) is torque in N·m. The load-setting/control rule must be the same across WCO-temperature treatments. Select a single feasible load point during pilot testing; a full load-speed map would introduce another experimental dimension and is not part of the current one-factor design. Size the torque transducer or reaction-arm load cell from the expected torque range, not from generic laboratory availability. Commercial teaching engines are only about 5–7 W at roughly 1200–2000 rpm (approximately 0.03–0.04 N·m); at a 50 mm reaction arm this produces only about 0.5–0.8 N. A standard 50–100 N load cell may therefore be too coarse. Verify range, resolution, accuracy, creep, temperature sensitivity, calibration, and overload margin against the actual expander output.
 
 Overall fuel-to-shaft efficiency is:
 
