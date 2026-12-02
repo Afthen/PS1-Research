@@ -329,3 +329,12 @@ The three records are likely related design/materials/fabrication/testing stages
 - The paper reports 19.46% thermal efficiency, 0.401 L/h fuel consumption, 22.3 ppm CO, and 0 ppm HC. Its burner blower is specified as 12 V/2.94 A (nominal 35.3 W); actual electrical power is not measured and is excluded from the reported fuel-only efficiency denominator.
 - Its 1.48 MJ/L “SFC” is defined as total energy input per volume of water boiled, not conventional fuel-specific consumption. Zero HC does not prove complete combustion when CO remains measurable and NOx/SOx were not measured. Crude product mass exceeds WCO feed due to residual ethanol; density is outside the cited ASTM D6751 range.
 - Added M-84 and qualified the local core-RRL row. Retain the source for local burner/WBT context, but do not use its 19.46% efficiency as a validated benchmark or claim complete combustion.
+
+ 
+### 2026-12-02 — Siricharoenpanich et al. (2026) full-text consistency follow-up
+
+- Reopened the peer-reviewed MDPI article and the accessible 25-page preprint: https://doi.org/10.3390/eng7020056 ; https://www.preprints.org/manuscript/202512.0307.
+- Confirmed direct used-vegetable-oil/crude-glycerol burner–boiler steam-generation prior art. The method states 3,000 g initial WBT water, but Table 6's remaining plus evaporated masses total 6.0 kg in every test.
+- Table 6 reports 417.5/2,674 kJ/kg saturated liquid/vapor enthalpies (100 °C values) while reporting 112–115 °C boiling/steam temperatures; no corresponding pressure is reported.
+- The 6.0–6.1 m³/min stated steam flow has no described measurement method and cannot be reconciled with evaporated-water masses from the reported details. Blower electricity appears in economic cost but not the efficiency denominator.
+- Added M-85 S1. Retain the source as direct used-oil steam-generation prior art; do not use its numerical steam state/flow/efficiency as a validated benchmark or imply a pressure-verified system.
