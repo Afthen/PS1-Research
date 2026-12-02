@@ -1276,3 +1276,11 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - Marked the current public-only retrieval pass for the UNTAG Cirebon 2025 WCO-preheater/mini-PLTU cluster as exhausted: publisher/institutional records remain abstract/index-only, and the Wiguna file surfaced is abstract pages rather than a full thesis. Reopen only if an authenticated lawful full text appears.
 - Reconciled the Phase 04.5.5 prior-art gate with the 04.8 provisional retention decision: no exact match was found in verified accessible sources, but inaccessible UNTAG/ISAT U/USM records and unresolved facility/expander feasibility prevent a final novelty or national-absence claim.
 - Updated `quality/master-execution-plan.md`. No manuscript changes were made.
+
+
+## 2026-12-02 — Chapter I formula-level audit
+
+- Checked the current manuscript's kinematic-viscosity relation, Hagen–Poiseuille equation, Reynolds/Weber/Ohnesorge definitions, idealized C/H/O complete-oxidation balance, and first-law steam enthalpy-rate equation. All are algebraically correct under the stated assumptions.
+- Confirmed the steam-energy efficiency and kg-WCO/kg-steam SFC are dimensionally interpretable but are tied to the superseded steam-as-final-output contract; the approved end-use requires measured brake power, fuel-to-shaft efficiency, and kg WCO/kWh shaft output in the single post-gate rewrite.
+- Confirmed torque-arm and shaft-power equations in the internal engineering plan are dimensionally consistent. The formula check does not validate atomizer sizing, pressure-vessel design, or apparatus safety.
+- Added the audit to `quality/manuscript-audit.md` and updated `quality/master-execution-plan.md`. No manuscript edit was made.
