@@ -510,3 +510,11 @@ The Transparency Seal's accessible FY2023 Award Notice Abstract list contains se
 **Evidence:** LPG-fired 7.5 L vertical fire-tube boiler; Yoshitake GD-45P pressure regulator; two-stroke Micro Wobbler reciprocating steam engine; leather rope-brake dynamometer with two weighing scales; tachometer; pressure/load variation; torque from differential force × effective radius; brake power from torque × rpm. Reported maximum brake power is 4.35 W at 4.5 bar and 0.2942 N; steam flow is estimated from boiler water-level change and reported at approximately 6 kg/h maximum.
 
 **Limits:** No WCO fuel, WCO preheat-temperature factor, atomizer-inlet measurement, auxiliary-inclusive fuel-to-shaft boundary, traceable calibration, or uncertainty budget. Do not use reported efficiencies, power, or pressure rating as project targets. The source is a methodology precedent only, not a core RRL study. Distinguish it from the separate unauthenticated University of Southern Mindanao–KCC Churchill C. Lacumbo outline.
+
+
+## 2026-12-02 — JCGM Amendment 1 final-text verification (M-106)
+
+- Checked the official BIPM JCGM publications index and the final first-edition PDF for JCGM 100:2008/Amd.1:2026 (DOI 10.59161/PPDI3267).
+- The final PDF's note to 4.1.4 states that significant nonlinearity requires higher-order Taylor terms or permits Monte Carlo propagation as described in JCGM 101:2008; H.1.7 explains the incompleteness of an uncertainty evaluation that omits material higher-order terms.
+- Distinguished the final 2026 edition from an earlier 2025 committee draft surfaced by search. The manuscript citation and audit rely on the final BIPM 2026 edition.
+- Source: https://www.bipm.org/en/committees/jc/jcgm/publications ; final PDF: https://www.bipm.org/documents/20126/2071204/JCGM_100_Amd1_2026.pdf/18b8a72a-6caf-69e8-8bbd-dd13056a4a84
