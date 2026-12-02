@@ -28,6 +28,8 @@
   inset: 5pt,
   align: left,
 )
+// Keep each table row intact across page breaks; repeated headers identify continuations.
+#set table.cell(breakable: false)
 #set list(marker: "–", indent: 1.2em, body-indent: 0.45em)
 #set enum(numbering: "1.")
 
