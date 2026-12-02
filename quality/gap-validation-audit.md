@@ -416,7 +416,7 @@ The full article measures Tsp at the spuyer/nozzle, Tb at the burner, Tub at the
 **Gap disposition:** The research gap must not claim that prior WCO burners have never measured temperature. The narrower distinction is a controlled set of measured WCO inlet-temperature levels at a defined point upstream of the atomizer, with controlled fuel mass flow and direct useful-output/overall-efficiency measurement. Hikmah's AFR study does not establish that response or a steam/shaft output.
 
 
-## 2026-12-02 — M-93 (S2): UNTAG Cirebon WCO-preheater stove theses are official local prior art, but only abstracts are accessible
+## 2026-12-02 — M-93 (S2): UNTAG Cirebon WCO-preheater stove theses are official Indonesian prior art, but only abstracts are accessible
 
 The official UNTAG Cirebon repository now exposes two directly relevant 2025 BSME records:
 
@@ -424,9 +424,9 @@ The official UNTAG Cirebon repository now exposes two directly relevant 2025 BSM
 - Wibowo, *Desain Rancang Bangun Tungku Pembakaran Berbahan Bakar Minyak Jelantah Dengan Sistem Pemanasan Awal* (eprint 280): the abstract describes CAD design/fabrication/testing and says preheating accelerates combustion by about 6 minutes to a stated “flash point” of 315–330 °C, with combustion temperature around 450 °C. The abstract does not establish whether 315–330 °C is measured fuel temperature, a claimed flash point, or a mislabelled preheater/combustion temperature. Do not treat it as a measured WCO-inlet setpoint or safe operating range.
 - The repository year index also lists Purnomo (2025), a WCO preheated-furnace material/fabrication thesis, but no individual record/abstract was retrieved. Its relation to the Marwanto/Wibowo records is unconfirmed.
 
-**Gap disposition:** These official local abstracts defeat any claim that a Philippine WCO stove with a preheating system has never been designed/tested. They do not establish a controlled measured WCO-inlet-temperature factor, fuel mass-flow control, pressurized useful-steam measurement, direct shaft torque/speed, or auxiliary-inclusive fuel-to-shaft efficiency. Keep all three records internal-only until full text and project-lineage overlap are checked; do not count them as independent core RRL studies or infer performance from abstracts.
+**Gap disposition:** These official Indonesian abstracts defeat any claim that a WCO stove with a preheating system has never been designed/tested; they are not Philippine-local studies. They do not establish a controlled measured WCO-inlet-temperature factor, fuel mass-flow control, pressurized useful-steam measurement, direct shaft torque/speed, or auxiliary-inclusive fuel-to-shaft efficiency. Keep all three records internal-only until full text and project-lineage overlap are checked; do not count them as independent core RRL studies or infer performance from abstracts.
 
-## 2026-12-02 — M-94 (S2): UNTAG Cirebon gravity-assisted mini-PLTU prototypes are local steam-system prior art, not WCO-fired experiments
+## 2026-12-02 — M-94 (S2): UNTAG Cirebon gravity-assisted mini-PLTU prototypes are Indonesian steam-system prior art, not WCO-fired experiments
 
 Official UNTAG Cirebon repository abstracts identify Subagja (2025), *Pembuatan Prototipe Pembangkit Listrik Tenaga Uap Dengan Memanfaatkan Gravitasi Air* (eprint 281), and Wiguna (2025), *Rancang Bangun Prototype Pembangkit Listrik Tenaga Uap Dengan Memanfaatkan Gravitasi Air* (eprint 157). Subagja's abstract describes water gravity as initial boiler-pressure assistance, a boiler/turbine/condenser/heater/instrument arrangement, and a stated ~250 W target; Wiguna describes a gravity-circulation mini-PLTU with boiler, impulse turbine, and permanent-magnet alternator and claims electrical generation without a quantified output in the abstract. Komaruddin (2025), eprint 232, is an additional UNTAG prototype performance-analysis thesis whose abstract says it measures electrical power, voltage, and current, but the measurement point and relationship among these records are unresolved.
 
