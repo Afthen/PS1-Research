@@ -69,6 +69,8 @@ Draw a system-boundary diagram and identify all energy inputs, useful outputs, l
 
 Asmoro et al. (2025) is a useful comparator: it reports WCO-stove electrical consumption separately from its fuel-only thermal-efficiency calculation. The proposed study's distinction must be a clearly defined net system boundary, not merely collecting an electrical-power reading.
 
+**M-145 fuel-state and measurement-plane control:** The WCO mass-flow rate and as-fired NCV/LHV multiplied in the fuel-energy rate must represent the same fuel stream and measurement plane. During pilot operation, compare moisture in conditioned-reservoir WCO with a safely collected, cooled/sealed atomizer-inlet sample at each proposed temperature treatment. Pair reservoir mass loss with conditioned-batch NCV/LHV only if moisture is unchanged within measurement uncertainty and downstream gravimetric verification confirms delivery equivalence. Otherwise use matched post-preheater mass flow and an atomizer-inlet sample to calculate the corresponding as-fired NCV/LHV, or use a reconciled mass balance. Do not pair reservoir flow with a different downstream fuel basis without correction. Count electrical preheater input once in the auxiliary-power sum. This is a quality-control check, not a second independent variable; no moisture loss is assumed.
+
 ## 4. WCO characterization: candidate tests and applicability
 
 Use one traceable WCO source and characterize the actual batch used. Candidate tests:
