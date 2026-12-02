@@ -101,3 +101,14 @@ This file is the durable, chronological record of meaningful repository work. Ke
 - The thesis abstract and 2025 journal article describe the same spiral-preheated stove and three-fuel comparison with matching WCO efficiency result (54.51%). Treat them as one study lineage, not two independent experiments. Thesis Chapters II–V remain restricted; only metadata, abstract, front matter, and Chapter I are accessible.
 - Corrected the manuscript reference to “Rahmatulloh, A. E.” and updated the citation audit, manuscript audit, and literature leads.
 - Remaining: obtain restricted chapters if detailed methodology comparison is required; continue claim-to-source verification.
+
+
+## 2026-12-02 — Full-text adversarial review of Fernanda et al. (2026) design lineage
+
+- Retrieved the full 13-page 2025 UMSIDA preprint linked to Fernanda et al. (2026): https://archive.umsida.ac.id/index.php/archive/preprint/view/8151.
+- Confirmed it is a design/calculation/CFD study that recommends future physical testing, not a physical performance test. It describes a 2-bar planned steam boiler used to inject steam into a waste-oil combustion system; it does not establish restaurant-derived WCO or steam as final useful output.
+- Identified a material fuel-energy inconsistency: 38.382 kW divided by 50,445 kJ/kg and 60% efficiency gives approximately 4.56 kg/h, not the reported 1.2 kg/h. The text also states a separate assumed heating value of 38 MJ/kg, which would imply approximately 6.06 kg/h.
+- Identified a steam-rate state mismatch: the reported 0.0170 kg/s is calculated using 2257 kJ/kg latent heat at 100 °C/1 atm despite the planned 2-bar operating pressure; gauge/absolute basis is not clear.
+- Identified a pressure-boundary calculation limitation: a cylindrical thin-wall formula using a 20 cm radius is applied to a 40 × 40 × 40 cm cubic vessel. This does not establish the strength of the flat panels. The 0.0170 kg/s and 531 m/s nozzle values are CFD outputs, not validated measurements.
+- Expanded M-19 to S1 and added M-43. Updated the citation audit and claim-evidence matrix. The article and preprint are treated as one research lineage; do not count them as independent studies or use their numerical values/design claims as benchmarks.
+- This is an adversarial reading of the source, not an assessment of its authors or an alternative certified design. The proposed project must independently satisfy the applicable code and PME/DOLE review.
