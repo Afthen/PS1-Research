@@ -609,6 +609,8 @@ Gad, M. S., Mahfouz, A., & Emara, A. (2021). Spray and combustion characteristic
 
 Gaitan, A. D. J. F., Pardilla, K. S., & Porras, A. M. B. (2024). *Pressurized used cooking oil stove* [Undergraduate thesis, Iloilo Science and Technology University]. ISAT U Library Catalogue. https://library.isatu.edu.ph/undergraduate-theses/
 
+#pagebreak()
+
 Hikmah, N. (2022). Pengolahan minyak jelantah sebagai pengganti bahan bakar minyak pada kompor minyak bertekanan [Processing used cooking oil as a substitute fuel in a pressurized oil stove]. *EduMatSains: Jurnal Pendidikan, Matematika, dan Sains, 7*(1), 65–76. https://doi.org/10.33541/edumatsains.v7i1.3869
 
 Ho, C. K., Ghurri, A., & Parwata, I. M. (2024). Pengaruh penggunaan cerobong pemanas fuel spray terhadap atomisasi minyak jelantah sebagai bahan bakar dengan atomizer berbasis air-assist [Effect of using a fuel-spray heating funnel on waste cooking oil atomization as fuel with an air-assist atomizer]. *Teknik Desain Mekanika, 13*(3). https://ojs.unud.ac.id/index.php/mekanika/article/view/118504
