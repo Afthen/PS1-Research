@@ -1580,3 +1580,9 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 
 - Added M-97 to the manuscript-audit summary table and README dashboard. The two Chapter I WCO-property claims have verified supporting sources in the internal evidence matrix but remain uncited in the manuscript; citations/bibliography entries are deferred until the post-Phase 03/04 substantive rewrite as previously directed.
 - No manuscript change was made and the 8-local/7-international core RRL remains unchanged.
+
+
+## 2026-12-02 — Adaptive notifier dashboard reconciliation
+
+- Re-read the complete open issue #23 thread. Its latest bot alert on `research-hardening` reports a 160-second quiet period based on eight owner feedback reactions; the earlier seven-reaction/130-second value is historical.
+- Updated the README dashboard and Phase 00 notifier record to show the latest observed 160-second threshold. The native five-minute all-branch fallback remains pending PR #24 merge and is not a guaranteed two-minute SLA; no external service or merge was authorized.
