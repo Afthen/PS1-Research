@@ -1382,3 +1382,12 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - Verified the two-stroke Micro Wobbler engine, LPG-fired 7.5 L boiler, leather rope-brake dynamometer, dual weighing scales, tachometer, force-difference × radius torque calculation, and torque × rpm brake-power calculation. The report states 4.35 W maximum brake power at 4.5 bar and 0.2942 N load; this is not a project target.
 - Classified it as a methods precedent only. It is not WCO prior art and does not support the controlled WCO-inlet-temperature question, auxiliary-inclusive boundary, or calibration/uncertainty claims. Do not use its pressure rating or efficiency results as design benchmarks.
 - Added it to the engineering plan, methodology recommendations, internal literature/source records, claim-evidence matrix, and audit. No manuscript or bibliography changes.
+
+
+## 2026-12-02 — Manuscript scope synchronization and preview publication (M-102)
+
+- Updated the working proposal from steam-generation output to the approved direct steam-expander shaft-output contract: maximum sustained brake/shaft power is primary; fuel-to-shaft efficiency at the corresponding maximum-power point is secondary; no generator is included.
+- Aligned the title, Chapters I–III scope/problem/objectives, theoretical and conceptual frameworks, system boundary, variables, instruments, procedures, equations, statistical treatment, and quality-control statements.
+- Added four cited non-core sources: Bassett (2013) and Thillen (2012) patent prior art; Louis (2017) rope-brake method precedent; Saputro et al. (2026) limited-access diesel/WCO engine comparator. Core RRL remains 8 local/7 international; bibliography now 37 entries.
+- First Typst run failed because of math-subscript identifiers and Markdown-style double emphasis; corrected the syntax in commit 9c0f0712. Final Typst CI run 46887538153 passed with zero compiler warnings/errors and published the 36-page A4 PDF to the preview branch. Preview source commit is 9c0f0712af110201547982ae34af4bd85639455a.
+- Verified PDF text extraction and reference presence only; no visual/layout check was performed. Facility, equipment, budget, safety, calibration, LHV basis, and adviser/PME details remain provisional. Continue content and evidence updates; visual review remains locked until final explicit approval.
