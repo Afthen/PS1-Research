@@ -1634,3 +1634,11 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 
 - Found and corrected a stale 140-second/six-reaction notifier summary in `PROJECT_CONTEXT.md`; the latest observed issue #23 alert is 160 seconds from eight owner feedback reactions.
 - Added the issue #27 rolling-comment decision to the canonical context so future sessions do not miss the new researcher question. PR #24 remains open and unmerged.
+
+
+## 2026-12-02 — M-108 boiler-operating personnel requirement
+
+- A regulatory-source cross-check found that DOLE Rule 1162(7) refers minimum boiler-operating personnel to RA 8495, but the 2001 Supreme Court E-Library text points to Section 34 while the OSHC-hosted 2020 consolidated OSH Standards PDF prints Section 36. RA 8495 itself labels Section 34 as Personnel Required in Mechanical Plant and Section 36 as Practice Not Allowed for Firms and Corporations.
+- Added a cautious manuscript sentence requiring DOLE confirmation of any applicable personnel/qualification requirement after final rated capacity and boiler classification are known. No section number, staffing threshold, or exemption is asserted in the manuscript.
+- Added M-108 to the manuscript audit, reconciled the internal citation/evidence records, and added the requirement to Phase 03 and the researcher verification checklist. No bibliography entry was added because the 2020 PDF is retained as an internal discrepancy source, not cited in the manuscript.
+- Typst CI verification is pending.
