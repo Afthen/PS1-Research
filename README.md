@@ -42,6 +42,12 @@ The current research direction uses one traceable, characterized WCO feedstock a
     └── authorship-audit.md
 ```
 
+## Message the active agent through GitHub Issues
+
+Use the [Agent inbox message issue template](.github/ISSUE_TEMPLATE/agent-inbox.md). Start the title with the exact prefix **`[AGENT INBOX]`**, followed by a short instruction or decision. Example: **`[AGENT INBOX] Make Philippine RRL sources outnumber international sources`**. Put one coherent request per issue; include links, constraints, and acceptance criteria where useful.
+
+The active agent's polling/response procedure and its limits are documented in [`quality/issue-inbox-protocol.md`](quality/issue-inbox-protocol.md). While a session is actively running, the agent checks the inbox before work and after every completed micro-step, handles new inbox messages at the next safe boundary, and records acknowledgement/results in the issue. **An issue does not wake a dormant ChatGPT session or provide guaranteed background monitoring**; it is a durable queue for an active or subsequent session to poll.
+
 ## Build
 
 The repository pins Typst **0.15.1** in GitHub Actions.
