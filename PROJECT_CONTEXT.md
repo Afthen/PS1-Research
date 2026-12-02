@@ -528,3 +528,8 @@ Hikmah/Wahab (2022) measures temperatures at the spuyer/nozzle, burner, burner t
 ### M-111 — Rotating-machinery safety requirements (2 December 2026)
 
 The manuscript safety section now explicitly covers guarding of the expander shaft, coupling, brake, and exposed rotating parts; independent overspeed protection; secure mounting; conditional containment if a flywheel/high-energy rotating mass is used; brake thermal capacity and heat rejection; and stop/trip criteria for overspeed, abnormal vibration, guard failure, loss of required cooling, and uncontrolled load/shaft behavior. The actual expander/brake/flywheel/cooling configuration and trip thresholds remain unselected and require qualified PME review before fabrication or operation. No apparatus safety approval is implied. Typst CI run 46913205780 compiled and published the revised proposal preview at source commit 319e558163a109fcf4ddf30fadb5a56bdd42222a; no visual review was performed under issue #22.
+
+
+### M-112 — Independent preheater overtemperature protection (2 December 2026)
+
+The manuscript now requires an independent preheater overtemperature cutout separate from the normal controller, a fail-safe fuel shutoff, and stop/trip criteria for sensor failure and loss of fuel flow while heating. This does not set a safe operating temperature. Actual cutout sensor, setpoint, reset logic, interlocks, heater/fuel-delivery architecture, and qualified PME/process-safety review remain open.
