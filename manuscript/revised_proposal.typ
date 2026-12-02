@@ -353,6 +353,7 @@ Oil from households, unrelated restaurants, engine-oil sources, mineral-oil sour
   [Gross heating value (HHV)], [Provides the measured gross chemical-energy content of the selected WCO.], [Use oxygen-bomb calorimetry with a method validated by the laboratory for raw WCO; state the reporting basis.],
   [Lower heating value (LHV)], [Provides the fuel chemical-energy input used in the overall efficiency calculation.], [Calculate from HHV using measured hydrogen content and moisture, or use another justified validated method; document the equation, basis, and uncertainty. Do not label HHV as LHV.],
   [Flash point], [Supports safe fuel storage, handling, and the permissible preheating range.], [Use a closed-cup method accepted by a qualified laboratory for fats/oils; document its range and applicability.],
+  [Elemental hydrogen content], [Required with HHV and moisture to calculate LHV on a consistent basis.], [Use CHNS/O elemental analysis or another validated method appropriate to WCO; record basis and uncertainty.],
 )
 
 The actual laboratory methods, applicable standards, test temperatures, and instrument models will be entered in the final protocol after consultation with laboratory personnel. A literature value for a different WCO sample will not be substituted for a measurement of the study feedstock.
@@ -404,7 +405,7 @@ The energy boundary will include the WCO fuel and the external electrical inputs
   [Air-flow measurement device], [Combustion-air supply.], [Calibrated and suitable for the selected flow range.],
   [Feedwater measurement device], [Feedwater mass supplied and inlet condition.], [Calibrated flow measurement or gravimetric measurement.],
   [Steam mass-flow meter or condenser and condensate collection balance], [Steam mass rate.], [Device rated for pressure and temperature; condensate method must demonstrate complete capture for the measurement interval.],
-  [Steam-quality / condition measurement equipment], [Determines whether steam is wet, dry saturated, or superheated.], [Appropriate pressure-temperature instrumentation and, where necessary, a suitable calorimeter.],
+  [Steam-quality / condition measurement equipment], [Determines steam state and, where applicable, wet-steam dryness fraction.], [Pressure-temperature sensors identify saturation/superheat condition; if saturated wet steam is possible, use a suitable calorimeter or validated mass/energy method to determine quality. Do not infer dryness fraction from saturated pressure and temperature alone.],
   [True-power analyzer], [Real electrical power and energy consumed by the preheater, blower, pumps, ignition, and controls.], [Measure real power/energy over the same interval as thermal performance; account for power factor and non-sinusoidal loads rather than using nameplate ratings.],
   [Stopwatch or synchronized data logger], [Trial timing and sensor recording.], [Consistent time base and stored records for every independent run.],
   [Exhaust temperature sensor], [Supporting exhaust temperature.], [Fixed and documented measurement location.],
@@ -488,7 +489,7 @@ The rate of useful energy transferred to the steam will be calculated from the e
 
 #align(center)[$dot(Q)_s = dot(m)_s (h_s - h_("fw"))$]
 
-where $h_s$ is steam specific enthalpy (kJ/kg) at the measured pressure, temperature, and quality or superheat condition, and $h_("fw")$ is feedwater specific enthalpy (kJ/kg) at the measured inlet state. If wet steam is present, the quality $x$ must be determined by a suitable method and the steam enthalpy evaluated accordingly; the study will not assume $x = 1$ without evidence. Steam properties will be obtained from an accepted steam table or formulation.
+where $h_s$ is steam specific enthalpy (kJ/kg) at the measured pressure, temperature, and quality or superheat condition, and $h_("fw")$ is feedwater specific enthalpy (kJ/kg) at the measured inlet state. If wet steam is present, the quality $x$ must be determined by a suitable calorimeter or validated mass/energy method and the steam enthalpy evaluated accordingly. Pressure and temperature at saturation do not determine the dryness fraction because they are not independent state variables in the two-phase region. The study will not assume $x = 1$ without evidence. If the facility cannot measure steam quality, the protocol must either adopt a validated alternative energy-balance method or explicitly limit the efficiency claim rather than silently treating wet steam as dry saturated steam. Steam properties will be obtained from an accepted steam table or formulation.
 
 === Overall System Energy Efficiency
 
