@@ -82,21 +82,25 @@ Flash point alone is not a complete safety limit. Assess hot surfaces, vapor spa
 - Pre-specify the two primary outcomes, statistical model, assumption checks, multiple-comparison correction, and treatment of failed runs.
 - Report effect sizes and confidence intervals alongside p-values, plus individual trial data.
 
-## 6A. Sample-size sensitivity (illustrative only)
+## 6A. Sample-size sensitivity for two primary outcomes (illustrative only)
 
-For a balanced one-way ANOVA with three groups, a standard noncentral-F sensitivity calculation at α = 0.05 gives the following approximate independent replicates per group for 80% power:
+The study has two primary outcomes. For conservative planning, use a Bonferroni per-outcome significance level of $\\alpha=0.025$ to keep the family-wise Type I error at or below 0.05 across the two primary hypotheses. The final analysis may apply the less-conservative Holm step-down adjustment, but the power calculation should not assume that both outcomes will be powered at the unadjusted 0.05 level.
 
-| Cohen's f | Approximate n per group for 80% power |
-|---:|---:|
-| 0.25 (medium) | 53 |
-| 0.40 | 22 |
-| 0.50 | 14 |
-| 0.60 | 10 |
-| 0.80 (large) | 7 |
+For a balanced one-way fixed-effects ANOVA with three independent groups, the following approximate per-group sample sizes achieve at least 80% power at $\\alpha=0.025$ for the stated Cohen's $f$ values:
 
-At n = 3 per group, approximate power is only 0.08 for f = 0.25, 0.17 for f = 0.50, and 0.37 for f = 0.80. At n = 5, the corresponding values are approximately 0.11, 0.31, and 0.68. These are illustrative calculations, not a sample-size prescription; they use α = 0.05 for one outcome and do not yet account for the planned adjustment across two primary outcomes. The final required sample may therefore be larger.
+| Cohen's $f$ | Independent runs per group for 80% power | Power at 3 runs/group | Power at 5 runs/group |
+|---:|---:|---:|---:|
+| 0.25 (medium) | 63 | 0.041 | 0.062 |
+| 0.40 | 26 | 0.068 | 0.133 |
+| 0.50 | 17 | 0.097 | 0.209 |
+| 0.60 | 12 | 0.134 | 0.307 |
+| 0.80 (large) | 8 | 0.238 | 0.548 |
 
-Use pilot data to estimate within-group variance and define the smallest practically important difference. If resources cannot support the powered sample, explicitly classify the work as exploratory and emphasize estimates, confidence intervals, and limitations rather than treating a nonsignificant result as evidence of no effect.
+These values use the noncentral-$F$ distribution with numerator degrees of freedom 2, denominator degrees of freedom $3(n-1)$, and noncentrality parameter $3nf^2$. They assume independent observations, balanced group sizes, approximately normal residuals, and a common within-group variance. They are planning sensitivities, not a sample-size prescription.
+
+Use pilot data to estimate the variance of each primary outcome and define a practically meaningful difference before selecting the final replicate count. Calculate the required sample size separately for steam-generation rate and system efficiency; the final per-group count must satisfy the more demanding of the two calculations. If blocking, unequal variance, repeated measures, or a different statistical model is required, recalculate power for that design rather than reusing this table.
+
+Three to five runs per temperature are suitable for apparatus shakedown, not as a default confirmatory sample. If resources cannot support the powered sample, explicitly classify the work as exploratory and emphasize estimates, confidence intervals, and limitations rather than treating a nonsignificant result as evidence of no effect. The adviser/statistician must approve the final sample-size and multiplicity plan before definitive data collection.
 
 ## 7. Measurement uncertainty
 
