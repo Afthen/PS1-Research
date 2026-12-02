@@ -397,3 +397,13 @@ This file is the durable, chronological record of meaningful repository work. Ke
 - Verified the method against the ENEA/CIRTEN technical report NNFISS-LP3-032 (Rozzia et al., 2011, pp. 89–93). The report recommends at least 5 °C downstream superheat for confidence; the project's final acceptance margin must be based on actual sensor uncertainty and operating range.
 - Added the ENEA report to the manuscript references and citation audit, and to the claim–evidence matrix with its scope limitations. This is a methodology reference, not an RRL study and not part of the local/international RRL count.
 - Manuscript commit: `631a66982401e2b85317c2c1590a3f0ab2205e70`; method recommendations commit: `3256c3e1cac0e752137eae1b0261c8859bdbd663`; citation audit commit: `2453a9759bd7d38a6280d441f0157b298ed225b4`. The preceding Typst build passed; the latest instrumentation-table refinement needs its own build.
+
+
+## 2026-12-02 — Uniform 12 pt visual-equivalence equations and full-height fractions
+
+- Implemented issue #3's typography requirement for the current fallback font: ordinary text, headings, tables, captions, references, headers, and footers are all 12 pt; headings use bold/italic weight and hierarchy rather than larger point sizes.
+- Set New Computer Modern Math to 12.056 pt to match the measured lowercase x-height of 12 pt Libertinus Serif: 433/1000 em versus 431/1000 em for the math face, giving 12 × 433/431 = 12.0557 pt. This is a visual-height match, not nominal 12.000 pt math.
+- Preserved full display-style fractions. Moved the two calorimeter quality fractions out of inline prose into centered display equations to keep the full numerator/denominator height without irregular paragraph line boxes.
+- PDF text extraction reports 12.0 pt for ordinary text and 12.056 pt for main math glyphs; 8.439 pt and 6.028 pt are standard subscript/nested-subscript styles.
+- Manuscript commit 66ef0fe303b21ba60d04a39b161a00a4c85bfbcb; Typst CI run 46803350850 passed and generated a 32-page A4 PDF. Visually inspected pages 5–7 and 24–25; full-height fractions are legible and no clipping was observed on the inspected pages.
+- Arial Narrow licensing/embedding, capital-I-height base word spacing, and full-document visual inspection remain open. No complete institutional-typography compliance claim is made.
