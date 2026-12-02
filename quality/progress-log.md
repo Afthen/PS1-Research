@@ -241,3 +241,11 @@ This file is the durable, chronological record of meaningful repository work. Ke
 - Located a completed 2024 MSEUF institutional engineering project, *Modification Design of Used Cooking Oil Biodiesel Conversion Machine*, by Mark Edgar Javier, Jay Prince Quito, and Deo Angelo Tan.
 - The public institutional abstract describes used coconut cooking oil converted to biodiesel, a prototype stated to have 30 L capacity, and an engine combustibility test. The full report is available only by request; no detailed performance or emissions claim is adopted.
 - Added the source to Chapter II and the bibliography as local WCO-processing equipment context. The revised balance is 15 Philippine/local literature records (14 studies/reports plus one funded project listing) versus 10 international studies. Manuscript commit: 3a4efe04f2e8f4862e116d0e3eb8ff79546a9306.
+
+
+## 2026-12-02 — MSEUF local RRL build and preview verified
+
+- Typst CI run 46790595249 succeeded for manuscript commit 3a4efe04f2e8f4862e116d0e3eb8ff79546a9306 after adding the MSEUF WCO biodiesel conversion-machine project.
+- Verified the `typst-preview` branch README points to the exact source commit and the latest PDF has been published: https://github.com/Afthen/PS1-Research/blob/typst-preview/revised_proposal.pdf.
+- Chapter II currently contains 15 Philippine/local literature records (14 studies/reports plus one DOST-PCIEERD project listing) and 10 international studies. The local majority is five records.
+- The MSEUF report is abstract-only and its full text remains request-restricted; no detailed design or emissions claims are made from it.
