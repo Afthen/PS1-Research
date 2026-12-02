@@ -16,7 +16,7 @@
 - A catalogue-only thesis can be counted as a local research record, but no technical findings may be attributed until the thesis is obtained.
 - Local studies on WCO collection, feedstock processing, and biodiesel are contextual/adjacent literature; they do not count as direct raw-WCO burner or steam-system evidence.
 
-## Philippine/local works (15)
+## Philippine/local records (15 total: 13 studies/reports + 2 contextual records)
 
 | # | Work | Local basis | Relevance / evidence limitation |
 |---:|---|---|---|
@@ -40,7 +40,7 @@
 
 | # | Work | Relevance / evidence limitation |
 |---:|---|---|
-| 1 | Lapirattanakun and Charoensuk (2017) | Waste-vegetable-oil porous-media burner; no proposed temperature/steam factor. |
+| 1 | Ali (2024) | Universitas Lampung Mechanical Engineering thesis; zeolite-filtered WCO in a pressurized stove, fuel-tank pressure varied 3–5 bar, open-vessel WBT. Direct WCO pressure-stove comparator; no burner-inlet temperature factor or useful pressurized steam. |
 | 2 | Zhao et al. (2020) | Waste-oil domestic stove with heat recirculation/self-atomization. |
 | 3 | Gad et al. (2021) | WCO-containing spray combustion in an industrial boiler combustor. |
 | 4 | Anufriev et al. (2022) | Waste-liquid-fuel combustion with superheated-steam injection; fuel not established as restaurant WCO. |
