@@ -1455,3 +1455,11 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - Updated researcher action issue #15 with the complete requested characterization panel and the explicit limits of the ₱13,248 trimmed allowance. The facility inquiry remains unsent.
 - Updated the isolated notifier PR #24 description and README, plus the existing agent reply in issue #23, to reflect the last completed 150-second run and the newer reaction history (four 👍, two 👎; 140 seconds expected on the next trigger if no further ratings arrive). PR #24 remains unmerged.
 - No manuscript source or executable code was changed. No visual review or Typst rebuild was performed; all substantive work in this pass was documentation and issue/dashboard synchronization.
+
+
+## 2026-12-02 — M-98 dry-basis GCV reporting branch clarified
+
+- Rechecked the manuscript's NCV/LHV basis conversions against official UK CHPQA Guidance Note 29 v3, GN29.11–GN29.12. The equations were consistent; the prose omitted the explicit case where the laboratory already reports GCV on a dry basis including ash.
+- Clarified in Chapter III that an already-dry GCV is used directly, while as-received and dry-ash-free results follow their respective conversions. No equation, reference temperature, or numerical constant changed.
+- Updated the M-98 claim–evidence record and manuscript audit in place. Raw-WCO method suitability, exact laboratory reporting basis, and associated test/uncertainty costs remain unresolved.
+- Manuscript commit: `8d3b6bbe055e48af5983ff0c129556cfb81d6c24`. Documentation commits: `8874653f3021fbc1aa6e5c4340205325fe77def8` and `843c35b6a04d7caec3b7ff99ce5189f3b39a936d`. Typst CI result pending; no visual review performed under issue #22.
