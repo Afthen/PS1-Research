@@ -805,3 +805,12 @@ This file is the durable, chronological record of meaningful repository work. Ke
 
 Commits: README `b3d95967055d4b034574dc1243bc68c1bcb8eb0f`; cost register `ebb869d437ebba8e6a9770f9f2df4d460f265958`; engineering plan `4087824b25b0af1262834627bc1576d8e97d62e1`; project context `632ff9d8351d6daf1b5b530bba9c2c15047325be`; master plan `47d30c9e2ffa0326b6d4fa57acbbe96435bdb2f5`; researcher verification notes `7b3e44b7b6acc426874271d14e683bcb30ce1898`.
 
+## 2026-12-02 — DOST calibration alternatives checked under the 2× budget rule
+
+- Checked the current official ITDI NMD and MIRDC calibration/service pages.
+- ITDI NMD lists ₱1,300 comparative calibration for push-pull gauges/dynamometers/low-accuracy force transducers below 0.2 kN, compared with ₱5,800 per direction for an ISO 376 load cell/proving ring below 5 kN. The low-cost category is explicitly low-accuracy and is not assumed adequate for the expected low brake-reaction forces; exact sensor/range/uncertainty acceptance must be confirmed.
+- MIRDC lists ₱1,950 for a single-direction torque meter, ₱700 for a tachometer, ₱1,450 for a 0–200 °C thermocouple probe/wire, and ₱1,800 for a temperature indicator. These are alternative fee references, not proof that every torque transducer/load cell is covered.
+- MIRDC in-plant calibration requires customer-provided air-conditioned transport for staff and standards plus a competent operator; published in-plant fees include ₱2,000 within Metro Manila and ₱3,000 outside Metro Manila. For removable instruments, compare lab drop-off with on-site service.
+- Updated cost register and source-search log; added the findings to issue #15. No calibration category was selected without the actual sensor specification and uncertainty requirement.
+- Sources: ITDI NMD fees https://itdi.dost.gov.ph/technical-services-fees/nmd-calibration-fees/ ; MIRDC in-house https://mirdc.dost.gov.ph/in-house-testing-services-2/ ; MIRDC in-plant https://mirdc.dost.gov.ph/in-plant-services/.
+
