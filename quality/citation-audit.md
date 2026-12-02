@@ -239,3 +239,11 @@ Abdul Aziz, A. A. A., Abdullah, A. A., Mohamad Jusoh, M. Z., & Ahmad Jalaludin, 
 ### Hikmah/Wahab (2022) — temperature measurement location clarified
 
 The full publisher PDF was rechecked. The method explicitly measures temperature at four burner positions: spuyer/nozzle (Tsp), burner (Tb), burner tip (Tub), and flame tip (Tuj). The study preheats WCO using a kerosene-heated coil and stabilization chamber, and varies primary air–fuel ratio by changing measured air/fuel flow settings. The reported Tspuyer maximum is 224 °C under one AFR condition. This is a nozzle-region mixture/burner temperature, not a controlled WCO inlet-temperature treatment upstream of the atomizer. The study does not compare multiple measured WCO inlet-temperature levels, nor does it measure useful steam or shaft output. Keep the existing author-name metadata discrepancy (publisher metadata vs PDF title page) documented.
+
+
+## Manuscript citation/reference consistency check — 2026-12-02
+
+- Parsed the current manuscript source after the Asmoro/Nugroho source-set correction. The reference section contains **31 entries**.
+- Manually reconciled the in-text author–year citations with the reference list, including institutional-name/abbreviation pairs (DOLE, DOST-PCIEERD, IAPWS, and JCGM), multi-author citations (Lefebvre & McDonell), and the grouped Magnaye et al. (2023, 2024) citation.
+- All 31 reference entries have corresponding in-text use; no missing bibliography entry or uncited reference was identified in this pass. This is a citation-presence check, not a claim that every associated technical claim has passed full-text verification; the claim-to-source audit remains in progress.
+- The final 7-source international core includes Asmoro et al. (2025), not Nugroho et al. (2021). Nugroho remains internal-only and is not in the manuscript bibliography.
