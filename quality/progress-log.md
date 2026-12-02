@@ -1820,3 +1820,16 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - Typst CI run [46918971560](https://github.com/Afthen/PS1-Research/actions/runs/46918971560) passed compilation, artifact upload, and preview publication.
 - The `typst-preview` branch README identifies source commit `8f6045db315419bd192f2e9aeb3a554d696de432`; the current manuscript blob matches that source. No visual/layout inspection was performed under issue #22.
 - Updated the README dashboard, canonical project context, and Phase 07 preview record. No numeric draft setpoint or unverified apparatus requirement was introduced.
+
+
+## 2026-12-02 — M-120 absolute pressure reference for steam properties
+
+- The manuscript used IAPWS-IF97/steam tables but did not explicitly state that steam-property pressure inputs must be absolute, and the pressure-instrument row did not cover subatmospheric condenser exhaust. Gauge pressure cannot be inserted directly into the steam-property calculation; a condenser may operate below ambient pressure.
+- Added the rule to use absolute pressure for steam-property calculations. If gauge pressure is measured, record simultaneous local atmospheric pressure and convert using `p_abs = p_g + p_atm`. If condenser exhaust is subatmospheric, use an absolute-pressure or suitably ranged vacuum transducer. Updated the instrument table, trial procedure, engineering plan, methodology recommendations, cost estimate, audit, and researcher verification checklist.
+- The existing ₱975 calibration fee is for a 0–20 bar gauge and does not establish calibration coverage for a vacuum/absolute-pressure transducer or barometer. Actual condenser selection, pressure range, and calibration remain open.
+
+## 2026-12-02 — M-120 Typst preview verification
+
+- Typst CI run [46919334109](https://github.com/Afthen/PS1-Research/actions/runs/46919334109) passed compilation, artifact upload, and preview publication.
+- The `typst-preview` branch README identifies source commit `c338e6bb210d8849069e896cedb9073b7417d8f0`; the current manuscript blob matches that source. No visual/layout inspection was performed under issue #22.
+- Updated the README dashboard, canonical project context, and Phase 07 preview record. No condenser arrangement or pressure range was assumed.
