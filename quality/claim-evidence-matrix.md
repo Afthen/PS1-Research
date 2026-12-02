@@ -204,4 +204,11 @@ The current core Chapter II contains **8 Philippine/local studies or reports and
 
 | Source | Supported claim | Does not establish | Disposition |
 |---|---|---|---|
-| Louis (2017), *Performance of Micro Steam Engine*, Universiti Sains Malaysia | A small reciprocating steam engine can be tested with a leather rope-brake dynamometer; force readings and effective radius can be used to calculate torque, then torque and rpm to calculate brake power. | WCO combustion, WCO preheating, controlled atomizer-inlet temperature, auxiliary-inclusive system efficiency, traceable calibration, or uncertainty. | Authenticated method precedent only; not core RRL, no result/pressure target adopted. |
+| Louis (2017), *Performance of Micro Steam Engine*, Universiti Sains Malaysia | A small reciprocating steam engine can be tested with a leather rope-brake dynamometer; force readings and effective radius can be used to calculate torque, then torque and rpm to calculate brake power. | WCO combustion, WCO preheating, controlled atomizer-inlet temperature, auxiliary-inclusive system efficiency, traceable calibration, or uncertainty. | Cited in Chapter III as an authenticated method precedent only; not core RRL, no result/pressure target adopted. |
+
+
+## Patent prior-art evidence record — waste-oil/WCO external-combustion steam power
+
+| Source | Supported claim | Does not establish | Disposition |
+|---|---|---|---|
+| Bassett (2013), U.S. Patent 8,344,528 B2; Thillen (2012), WO2012178081A1 | Patent disclosures predate this proposal and describe waste-oil-capable external-combustion/steam-power architectures; Thillen expressly identifies WCO among possible fuels. They defeat claims that the broad architecture itself is novel. | Experimental validation of the proposed raw-WCO burner/boiler/steam-expander apparatus; a controlled WCO temperature measured immediately upstream of the atomizer; direct brake-shaft response; or the proposed all-fuel/auxiliary fuel-to-shaft energy boundary. | Cited as patent prior art in Chapter II; not core RRL studies and not evidence of technical feasibility or operating performance. |
