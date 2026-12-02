@@ -17,7 +17,6 @@ Project Study 1 research repository for the design, fabrication, and experimenta
 
 ## Research budget dashboard
 
-<text></text>
 **Last price check:** 2 December 2026 · **Currency:** PHP
 
 | Budget status | Amount |
@@ -28,7 +27,7 @@ Project Study 1 research repository for the design, fabrication, and experimenta
 | 15% reserve on that subtotal only | ₱1,611 |
 | **Partial planning allowance** | **₱12,351** |
 
-<badge color="warning">Partial estimate — not the total prototype budget</badge>
+**Important:** This is a partial estimate, not the total prototype budget.
 
 The ₱12,351 figure excludes the boiler/pressure boundary, burner, pump, steam expander, brake/dynamometer, pressure and flow instruments, power analyzer, fabrication, safety inspection/testing, transport, consumables, and equipment not available through EARIST. The all-in cost is **not yet determinable**.
 
