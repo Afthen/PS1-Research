@@ -840,3 +840,11 @@ Commits: README `b3d95967055d4b034574dc1243bc68c1bcb8eb0f`; cost register `ebb86
 - Added the route and formal inquiry questions to issue #15; updated cost register, source-search log, README dashboard, PROJECT_CONTEXT, and researcher verification notes. No outreach was made and no ITDI asset is treated as free/in-kind.
 - Official sources: FY2025 PMR https://itdi.dost.gov.ph/images/BidsandAwards/ProcurementMonitoringReport/2025/ITDI-Submission_of_FY_2025_1st_Sem_PMR.pdf ; NTP https://itdi.dost.gov.ph/work-with-us/bids-and-awards/notice-to-proceed/ ; Citizen's Charter 2025 https://itdi.dost.gov.ph/images/CitizenCharter/ITDICC03262025.pdf ; CED contact https://itdi.dost.gov.ph/what-we-do/research-and-development-2/chemicals-and-energy-2/cae-contact-us/.
 
+## 2026-12-02 — ITDI CED MOA timeline/scope risk verified
+
+- Read the CED external-services workflow in ITDI Citizen's Charter 2025, pp. 302–307.
+- CED MOA services are available to individuals, academe, NGOs, and other customers. The process requires a letter of intent and six original MOA copies, a scope meeting, proposal/MOA preparation and review, signing, payment, notarization, and service execution.
+- The published total processing time is 152 days (e-payment/manual), including 132 days for service conduct; the service activity can be modified by agreed scope/client request. This is a substantial schedule risk and requires a scope-specific timeline from CED.
+- The standardized-fee CED route is open to academe/all customers but does not list a boiler/steam-expander performance test. A custom integrated test likely requires an MOA. The fee formula includes staff hours, equipment depreciation/maintenance, utilities, supplies, a 15% direct charge on client direct cost, and 12.5% ITDI remittances; a 20% student discount is listed.
+- Updated issue #15 and the cost/source-search records. ITDI remains a potential high-value facility partner, not a confirmed or free resource. The base-case ≤₱20,000 / risk-adjusted ≤₱40,000 budget and schedule feasibility remain unresolved.
+
