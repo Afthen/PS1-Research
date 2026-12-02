@@ -911,3 +911,12 @@ Commits: README `b3d95967055d4b034574dc1243bc68c1bcb8eb0f`; cost register `ebb86
 - Full text was not accessible. The abstract contains apparent inconsistencies (1.07 °C optimum despite 50–80 °C treatments; 4489.51 kW / 1612 Nm at 2779.57 rpm). No numerical results are repeated.
 - It is an adjacent internal-combustion/blended-fuel methodology comparator, not raw-WCO external combustion/steam-expander prior art. Retained outside the core RRL pending full-text inspection and comparison; it does not close the narrowed gap.
 - Added to source-search, claim-evidence, and gap audits.
+
+
+## 2026-12-02 — WCO-to-shaft prior-art and dynamometer-method follow-up
+
+- Inspected the full open-access article by Cho, Fukushima, Kim, Wang, and Sato (2018), *Environmental Systems Research*, 7, Article 1, DOI 10.1186/s40068-017-0104-7. It tests diesel with 15% waste rapeseed cooking oil/additive on a Yanmar L40ASS engine with a Toyodenki MB302/5-BD dynamometer; speed is held near 3600 rpm, load is manually controlled, torque and speed are measured, and one-minute samples are recorded over 90-minute runs.
+- Recomputed the paper's reported mean torque and brake-power values. The printed 48.5 N·m and 31.8 N·m at 3600 rpm imply 18.28 kW and 11.99 kW, respectively, not the reported 0.93 kW and 0.61 kW. The torque unit/scale or reporting basis is unresolved; numerical results are not adopted. Added M-78 (S2) and recorded it only as an internal qualitative dynamometer-method comparator, not a core RRL study.
+- Rechecked the *Fuel* publisher page for Saputro et al. (2026). Search-indexed publisher excerpts add that B25 at 50 °C reportedly matched diesel torque/power, preheating above 80 °C reportedly reduced performance due to early ignition, and torque error bars reflect three repeated measurements. The full article PDF/figures/tables remain inaccessible; the 1.07 °C optimum and 4489.51 kW / 1612 N·m values remain unusable pending full-table verification.
+- Updated quality/claim-evidence-matrix.md, quality/citation-audit.md, quality/gap-validation-audit.md, quality/manuscript-audit.md, quality/rrl-balance-audit.md, quality/source-search-log.md, quality/master-execution-plan.md, and the README dashboard. The 8-local/7-international core RRL count and manuscript were not changed.
+- Sources: Cho et al. (2018), https://link.springer.com/article/10.1186/s40068-017-0104-7 ; Saputro et al. (2026), https://doi.org/10.1016/j.fuel.2026.138536.
