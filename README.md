@@ -71,7 +71,8 @@ The current research direction uses one traceable, characterized WCO feedstock a
     ├── manuscript-audit.md
     ├── claim-evidence-matrix.md
     ├── unverified-literature-leads.md
-    └── authorship-audit.md
+    ├── authorship-audit.md
+    └── research-cost-estimate.md
 ```
 
 ## Message the active agent through GitHub Issues
