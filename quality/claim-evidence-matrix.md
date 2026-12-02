@@ -63,7 +63,7 @@ A third-party mirror exposes an excerpt of a document titled *Design and Develop
 | Balaria et al. (2021) | Restaurant/eatery WCO disposal practices in Cabanatuan City. | Waste-management context; not fuel or burner performance. |
 | Bitang et al. (2021) | WCO collected from a Tagum City chicken store and converted to biodiesel. | Undergraduate Biological Science thesis; feedstock valorization only. |
 | Magnaye et al. (2023) | Batangas State University portable WCO biodiesel reactor with preheating and aeration. | Biodiesel processing, not raw-WCO combustion. |
-| Magnaye et al. (2024) | Selected local WCOs, filtration/preheating, and shell-derived catalyst for biodiesel. | Publisher abstract/metadata only in this pass; full text still required. |
+| Magnaye et al. (2024) | Full publisher PDF inspected. Characterized waste palm, vegetable, and coconut oils for density, viscosity (25 °C), FFA, acid/saponification values, and moisture; filtered and preheated samples to 55–60 °C before aeration-assisted transesterification at 105 °C using CuO/CaO catalyst derived from kuhol shells. | Preheating is a biodiesel-process preparation step, not a combustion/burner inlet setpoint; does not test raw-WCO combustion or steam generation. |
 | Beron et al. (2024) | Vacuum-fryer WCO from Mindoro State University MIMAROPA Food Innovation Center; filtration and characterization. | Biodiesel pathway; product-property tests reported out-of-limit results. |
 | Pepito et al. (2026) | USTP Mechanical Engineering study of ethanol-derived WCO biodiesel in a forced-draft commercial burner. | Biodiesel rather than raw WCO; no steam output. |
 
