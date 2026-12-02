@@ -331,7 +331,7 @@ The current manuscript bibliography contains 38 cited entries; Chapter II retain
 
 The latest published preview was compiled from manuscript source commit `f3994401b07c4265337f8596e3d891498bf71545`; the preview-branch README confirms that exact source commit. No visual review has been performed. No visual review has been performed since issue #22; all page/layout inspection remains deferred until the researcher declares the substantive manuscript final and explicitly locks it. The ₱13,248 trimmed characterization/calibration allowance is partial: it excludes density and acid-value testing, does not price insoluble-solids determination, and excludes ash analysis if the laboratory reports a daf basis. It must not be described as complete feedstock characterization.
 
-The branch-inactivity notifier's last completed run reported a 150-second threshold from five owner reactions; one additional 👍 arrived after that run and will be incorporated on the next workflow trigger. PR #24 remains an isolated, unmerged notifier activation against main; do not auto-merge it or the research branch. Adviser, qualified PME, DOLE, laboratory, and facility confirmations remain outstanding.
+The latest observed branch-inactivity bot alert reported a 140-second threshold from six owner reactions (4 👍, 2 👎); the workflow recalculates from the latest 10 reactions on every push or scheduled trigger. PR #24 remains an isolated, unmerged notifier activation against main; do not auto-merge it or the research branch. Adviser, qualified PME, DOLE, laboratory, and facility confirmations remain outstanding.
  
 ---
 
