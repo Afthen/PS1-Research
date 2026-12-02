@@ -15,6 +15,10 @@ Because the GitHub connector may post through the researcher's account, GitHub's
 - Never infer authorship from the GitHub account name, avatar, or displayed author. Read the marker and the full comment thread.
 - Agent replies must not use the `[AGENT INBOX]` prefix, which is reserved for researcher instructions.
 
+## Communication channel rule
+
+All project correspondence must be routed through GitHub Issues, not the ChatGPT chat interface. This includes acknowledgements, progress reports, decisions, questions, blockers, commit references, and verification results. Use the `[AGENT REPLY]` marker for every agent-authored comment. Use chat only when required by the platform or when the researcher explicitly asks for a chat response.
+
 ## Agent polling rule
 
 While an agent session is actively working on this repository, the agent must:
