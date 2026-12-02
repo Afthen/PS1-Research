@@ -46,3 +46,6 @@ These items remain unresolved because they require researcher/adviser decisions,
 
 
 25. **Expander exhaust/backpressure condition (M-118).** Confirm whether the selected expander exhausts to atmosphere or through a condenser. If a condenser is used, hold and record exhaust/condensing pressure and cooling-water inlet temperature/flow (plus outlet temperature for heat-rejection context) consistently across treatments. If atmospheric exhaust is used, document the fixed unobstructed discharge and ambient pressure. Include cooling-water auxiliary power as required by M-109.
+
+
+26. **Furnace draft/combustion-chamber pressure (M-119).** Confirm whether the selected burner/boiler requires controlled or negative draft. If so, identify the manufacturer/PME-approved pressure band, measure it with a suitable low-range differential-pressure instrument, and define stop/shutdown action for loss or reversal of draft. If not draft-controlled, document the chamber and exhaust arrangement. Do not invent a universal draft setpoint.
