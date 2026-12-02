@@ -249,3 +249,10 @@ This file is the durable, chronological record of meaningful repository work. Ke
 - Verified the `typst-preview` branch README points to the exact source commit and the latest PDF has been published: https://github.com/Afthen/PS1-Research/blob/typst-preview/revised_proposal.pdf.
 - Chapter II currently contains 15 Philippine/local literature records (14 studies/reports plus one DOST-PCIEERD project listing) and 10 international studies. The local majority is five records.
 - The MSEUF report is abstract-only and its full text remains request-restricted; no detailed design or emissions claims are made from it.
+
+
+## 2026-12-02 — Current bibliography and RRL baseline
+
+- Current manuscript bibliography: 35 cited entries, alphabetized.
+- Current Chapter II: 15 Philippine/local literature records (14 studies/reports plus one funded project listing) and 10 international studies. No RRL source dated 2016 or earlier remains.
+- This supersedes earlier interim progress-log counts of 31 or 34 references and 11/9, 11/10, or 14/10 local/international RRL records.
