@@ -1615,3 +1615,9 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - Rechecked the manuscript's Chapter I scope and objectives against the dashboard, canonical context, governing research contract, and engineering/methodology plans. The manuscript already defines maximum sustained brake/shaft power as the **primary response** and fuel-to-shaft efficiency at the corresponding maximum-power point as the **secondary response**.
 - Corrected the active dashboard, project context, master-plan contract, engineering measurement plan, methodology recommendations, and M-81 audit summary so efficiency is no longer listed as a co-equal primary outcome. It remains the primary system-efficiency metric, but secondary in the overall research-response hierarchy.
 - No manuscript edit was needed. Historical progress-log entries retain the terminology used at the time they were written.
+
+
+## 2026-12-02 — Efficiency-metric wording disambiguated
+
+- Follow-up scan found several older audit/context phrases still called fuel-to-shaft efficiency the “primary outcome/metric.” Updated active text to distinguish the hierarchy: maximum sustained shaft power is the primary research response; fuel-to-shaft efficiency at that point is the secondary research response and the primary system-efficiency measure.
+- Fixed the README table row break introduced during the hierarchy update. Historical dated log entries remain unchanged.
