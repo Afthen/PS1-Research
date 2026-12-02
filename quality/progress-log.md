@@ -273,3 +273,10 @@ This file is the durable, chronological record of meaningful repository work. Ke
 - Chapter II now contains 15 Philippine/local literature records (14 studies/reports plus one DOST-funded project listing) and 11 international studies. Local literature remains ahead by four records. No RRL source dated 2016 or earlier remains.
 - The 2023 thesis is included with caution: its steam is injected into the flame, not delivered as final useful output; its abstract reports used-oil efficiency of 1.01 (>100%), and the detailed results/calculations chapters are restricted. Do not use its efficiency figures as quantitative benchmarks.
 - Current manuscript bibliography: 36 cited entries. CI success does not replace full PDF visual inspection.
+
+
+## 2026-12-02 — Closed two thermodynamic measurement gaps in Chapter III
+
+- M-52 (S1): Clarified that pressure and temperature at saturation cannot determine wet-steam quality. Added requirement for a suitable calorimeter or validated mass/energy method if wet steam is possible; prohibited assuming $x=1$. If unavailable, the energy-efficiency claim must be explicitly limited or the measurement method redesigned.
+- M-53 (S1): Added elemental hydrogen content (CHNS/O analysis or validated equivalent) to the WCO characterization plan because the proposed LHV calculation from HHV requires hydrogen content and moisture. No assumed literature hydrogen value may substitute for feedstock measurement.
+- Updated `quality/methodology-recommendations.md` and Chapter III. Both findings remain implementation gates pending facility/laboratory confirmation.
