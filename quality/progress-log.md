@@ -964,3 +964,11 @@ Commits: README `b3d95967055d4b034574dc1243bc68c1bcb8eb0f`; cost register `ebb86
 - The complete article was not accessible. The abstract does not identify the prime mover, applied load, power-measurement location, or whether any steam expander/dynamometer was used. Do not infer a boiler-to-shaft system; fuel is biodiesel/diesel blend, not raw WCO.
 - Added M-83 to the manuscript audit, gap validation, claim-evidence matrix, citation audit, and source-search log. Kept it out of the core RRL and bibliography pending full-text retrieval. No manuscript source changed.
 - Publisher record: https://indianjournals.com/article/jbf-13-1-004.
+
+
+## 2026-12-02 — README dashboard condensed (issue #20)
+
+- Replaced the long narrative dashboard with a compact status table, concise research-contract and safety bullets, a short PHP budget snapshot, a bounded research-gap summary, current priorities, and links to the authoritative evidence/cost registers.
+- Preserved the key current decisions: shaft output/no generator, measured WCO atomizer-inlet temperature, 8-local/7-international core RRL, 31 bibliography entries, ₱40,000 ceiling with the conservative ≤₱20,000 base-case rule, facility blocker, and manuscript scope mismatch.
+- Moved detailed source-by-source prior-art discussion out of the README; the evidence remains in the gap, citation, claim-evidence, and source-search registers.
+- Verified the updated README links and dashboard content. No manuscript source changed; no Typst build was required.
