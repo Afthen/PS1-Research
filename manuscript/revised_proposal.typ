@@ -632,8 +632,6 @@ Joint Committee for Guides in Metrology. (2008). *Evaluation of measurement data
 
 Joint Committee for Guides in Metrology. (2026). *Evaluation of measurement data—Guide to the expression of uncertainty in measurement: Amendment 1, nonlinearity in measurement models* (JCGM 100:2008/Amd.1:2026). Bureau International des Poids et Mesures. https://doi.org/10.59161/PPDI3267
 
-Lapirattanakun, A., & Charoensuk, J. (2017). Development of porous media burner operating on waste vegetable oil. *Applied Thermal Engineering, 110*, 190–201. https://doi.org/10.1016/j.applthermaleng.2016.08.164
-
 Lefebvre, A. H., & McDonell, V. G. (2017). *Atomization and sprays* (2nd ed.). CRC Press.
 
 Magnaye, R. C., Repollo, N. A. M., Manarin, S. M. P., Mendoza, D. M. Z., & Regondola, E. D. (2023). Design and development of a portable biodiesel reactor using aeration-assisted alkali catalyzed transesterification of waste cooking oil. *International Research Journal on Innovations in Engineering, Science and Technology, 9*, 6–12. https://ojs.batstate-u.edu.ph/index.php/IRJIEST/article/view/91
