@@ -564,12 +564,13 @@ When mass flow is expressed in kg/h and brake power in kW, the unit is kg/kWh. I
 
 The bomb-calorimeter result will be reported as gross calorific value (GCV/HHV) with its stated moisture and reporting basis. Lower calorific value (NCV/LHV) will be determined using a laboratory-validated method appropriate for the tested WCO. Where the laboratory confirms that the basis conversion in CHPQA Guidance Note 29, Version 3, is applicable and the required measured inputs are available, the candidate conversion is (Department for Energy Security and Net Zero, 2026):
 
+#align(center)[$upright("GCV")_("dry") = upright("GCV")_("ar") times 100 / (100 - m_("ar"))$]
 #align(center)[$upright("GCV")_("dry") = upright("GCV")_("daf") times (100 - A_("dry")) / 100$]
-#align(center)[$upright("GCV")_("ar") = upright("GCV")_("dry") times (100 - m_("ar")) / 100$]
+#align(center)[$H_("dry") = H_("daf") times (100 - A_("dry")) / 100$]
 #align(center)[$upright("NCV")_("dry") = upright("GCV")_("dry") - (2.442 times 8.936 times H_("dry")) / 100$]
 #align(center)[$upright("NCV")_("ar") = upright("NCV")_("dry") times (100 - m_("ar")) / 100 - 2.442 times m_("ar") / 100$]
 
-where $A_("dry")$ is dry-basis ash in mass percent, $m_("ar")$ is as-received moisture in mass percent, and $H_("dry")$ is dry-basis hydrogen in mass percent. The 2.442 term is the latent-heat correction in MJ/kg water; GCV and NCV must use consistent energy units. The laboratory must confirm the exact basis of each reported value before conversion. This guidance is a calculation reference, not a WCO-specific fuel-testing standard. If the method is not applicable or the hydrogen/moisture data are unavailable, use a laboratory-reported LHV or another justified WCO-appropriate method. Do not substitute HHV for LHV, mix dry and as-received bases, or use an assumed hydrogen content. Report the method, basis, inputs, and uncertainty with every LHV value.
+where $A_("dry")$ is dry-basis ash in mass percent, $m_("ar")$ is as-received moisture in mass percent, $H_("dry")$ is dry-basis hydrogen in mass percent, and $H_("daf")$ is dry-ash-free hydrogen in mass percent. Use the first conversion when GCV is reported as received; use the second when GCV is reported dry-ash-free. Apply the hydrogen conversion only when hydrogen is reported on a dry-ash-free basis. The 2.442 term is the latent-heat correction in MJ/kg water; GCV and NCV must use consistent energy units. The laboratory must confirm the exact basis of each reported value before conversion. This guidance is a calculation reference, not a WCO-specific fuel-testing standard. If the method is not applicable or the hydrogen/moisture data are unavailable, use a laboratory-reported LHV or another justified WCO-appropriate method. Do not substitute HHV for LHV, mix dry and as-received bases, or use an assumed hydrogen content. Report the method, basis, inputs, and uncertainty with every LHV value.
 
 === Fuel-Energy Input Rate and Auxiliary Power
 
