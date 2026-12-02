@@ -96,6 +96,28 @@ Do not add every maximum in the line-item tables: several items are alternatives
 
 These are catalogue observations, not binding quotations. The final selection must be based on the actual expander torque, speed, process pressure/temperature, calibration range, and manufacturer datasheets.
 
+
+## 4. Steam-expander scale and procurement benchmarks — specification only
+
+No current price quotation was located for the candidate miniature steam engines. The following published specifications are useful for defining the scale, but they are not purchase prices, not confirmed EARIST assets, and not approved design targets.
+
+| Reference unit | Published mechanical output / scale | Published steam/boiler information | Budget treatment |
+|---|---:|---|---|
+| Kinetics TH23 miniature steam plant | 5 W maximum, 1200 rpm maximum | Approximately 1 kg/h saturated steam at 4 bar; gas-heated boiler; condenser and instrumentation | No public price located; request quotation only if a 5 W demonstrator is accepted. |
+| ESSOM TH120 miniature steam plant | Approximately 7 W mechanical output; reciprocating engine with mechanical brake dynamometer | Maximum boiler working pressure 5 kg/cm²; gas-fired boiler; condenser | No public price located; candidate measurement architecture only. |
+| ESSOM TH130 miniature steam turbine plant | Approximately 10 W mechanical output; impulse turbine and mechanical brake dynamometer | Maximum boiler working pressure 5 kg/cm²; published turbine speed around 26,000 rpm | No public price located; high-speed rotor containment and torque measurement must be considered. |
+| ESSOM TH135 / TH136 compact turbine plants | Approximately 0.5 kW / 1.0 kW mechanical scale | Published equivalent evaporation around 100 / 200 kg/h and maximum working pressure around 10 kg/cm² | Much larger turnkey trainer scale; not comparable to a student-built prototype. No supplier quote obtained. |
+| Aurora State College of Technology, 2022 PhilGEPS procurement | Complete thermal power plant with steam-engine trainer | Procurement description includes frame-mounted trainer and data acquisition | Approved budget for contract: **₱9,523,809.52**. This is a government procurement ceiling for a complete laboratory trainer, not an awarded purchase price, component quote, or cost target for this project. |
+
+**Engineering implication:** The commercially documented 5–10 W trainers are very small demonstrators. The 0.5–1.0 kW systems require much larger boiler steam capacities and are industrial-training packages. The project's minimum useful shaft-power target is not yet set; issue #16 asks the researcher to accept a 5–10 W scale, specify a practical load/target, or authorize the agent to derive a feasible target. Until that decision is recorded, do not price or select the expander, boiler, brake, or torque sensor.
+
+Sources:
+- Kinetics TH23 specification: https://kinetics.co.th/home/assets/upload/file/5b602b6ba6e55.pdf
+- ESSOM TH120/TH130 mini steam plants: https://essom.com/product/thermodynamics/mini-steam-power-plants/
+- ESSOM TH135/TH136 compact steam plants: https://essom.com/product/thermodynamics/compact-steam-power-plants/
+- PhilGEPS Bid Notice 8555570, Aurora State College of Technology, 2022: https://notices.philgeps.gov.ph/GEPSNONPILOT/Tender/PrintableBidNoticeAbstractUI.aspx?refid=8555570
+
+
 ## 4. Equipment and fabrication — not yet responsibly priceable
 
 | Work package | Equipment/resources to check at EARIST first | If unavailable, obtain quote for | Current estimate |
