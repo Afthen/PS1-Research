@@ -12,7 +12,7 @@ Project Study 1 research repository for the design, fabrication, and experimenta
 - **Project continuity:** [`PROJECT_CONTEXT.md`](PROJECT_CONTEXT.md)
 - **Progress log:** [`quality/progress-log.md`](quality/progress-log.md)
 - **Baseline consolidation:** [PR #1 — merged](https://github.com/Afthen/PS1-Research/pull/1)
-- **Status:** Working Chapters I–III proposal; not a report of completed fabrication or experiments. The current hardening branch has a 31-page successful Typst build; full citation-to-claim and adversarial review remain open. The Typst workflow now also publishes the latest compiled proposal PDF to the dedicated `typst-preview` branch for in-GitHub viewing.
+- **Status:** Working Chapters I–III proposal; not a report of completed fabrication or experiments. The latest Typst build succeeds and the PDF preview is published to the dedicated `typst-preview` branch. The current Chapter II RRL contains 15 Philippine/local literature records (14 studies/reports plus one DOST-funded project listing) and 11 international studies, with no RRL source dated 2016 or earlier. The manuscript bibliography contains 36 cited entries. Full claim-to-source verification, adversarial review, and visual/typography validation remain open.
 
 The current research direction uses one traceable, characterized WCO feedstock and studies burner-inlet fuel preheating temperature as the sole experimental factor. Steam is the useful output. See `PROJECT_CONTEXT.md` for the full research contract, constraints, and unresolved decisions.
 
@@ -22,7 +22,7 @@ The current research direction uses one traceable, characterized WCO feedstock a
 .
 ├── README.md
 ├── PROJECT_CONTEXT.md
-├── .github/workflows/typst.yml
+├── .github/\n│   ├── ISSUE_TEMPLATE/agent-inbox.md\n│   └── workflows/typst.yml
 ├── manuscript/
 │   └── revised_proposal.typ
 ├── scripts/
@@ -35,6 +35,10 @@ The current research direction uses one traceable, characterized WCO feedstock a
 │       └── model-turn-01.md … model-turn-08.md
 └── quality/
     ├── citation-audit.md
+    ├── rrl-balance-audit.md
+    ├── issue-inbox-protocol.md
+    ├── methodology-recommendations.md
+    ├── progress-log.md
     ├── manuscript-audit.md
     ├── claim-evidence-matrix.md
     ├── unverified-literature-leads.md
@@ -58,7 +62,7 @@ With Typst 0.15.1 installed locally:
 bash scripts/check-typst.sh
 ```
 
-The script compiles every `.typ` source to a temporary output directory. CI uploads the compiled PDF as the `typst-pdfs` workflow artifact. Generated PDFs are not committed; source files remain authoritative.
+The script compiles every `.typ` source to a temporary output directory. CI uploads the compiled PDF as the `typst-pdfs` workflow artifact and publishes the latest `revised_proposal.pdf` to the orphan `typst-preview` branch. Generated PDFs are not committed to the source branch; source files remain authoritative.
 
 ## Working rules
 
