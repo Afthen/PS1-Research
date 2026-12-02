@@ -149,3 +149,50 @@ The official catalogue confirms a local engineering thesis about a used-oil burn
 - **Critical ambiguity:** The abstract does not explain the relationship between “internal pressure 100 psi” and “operating pressure 17 psi”, the pressure-test procedure, design-pressure basis, code section/edition, boundary conditions, material certification, joint examination, relief-device sizing, or regulatory inspection. The reported stress/strain units and results also require full-method review. Do not accept the abstract's ASME-compliance or safety-factor statements as proof of a code-compliant pressure vessel.
 - **Relevance:** Local mechanical-engineering boiler/steam-generator design precedent. It is not WCO-fired and does not test the proposed fuel-temperature factor. It may be useful for mapping the local boiler-design landscape, but it is not a direct comparator for the WCO combustion question.
 - **Disposition:** Keep in the internal prior-art register, not the WCO RRL and not the submission bibliography. Attribute only the abstract-reported design claims with explicit qualification. Do not use its dimensions, thickness, pressure values, or safety factor as design benchmarks. A full review would require access to the document files and qualified independent code review.
+
+
+## Local mini-steam-power and steam-engine prototypes — conditional end-use prior art
+
+**Purpose:** These records become directly relevant if the researcher selects a steam engine/turbine or mechanical shaft-load as the prototype's final steam use. They are not WCO-fired and do not establish the proposed WCO-temperature effect. Keep them in the internal prior-art register unless the research scope is explicitly revised.
+
+### Arwizet et al. (2024) — mini single-turbine PLTU teaching demonstrator
+
+- **Official journal page:** https://jurnallama.uinfasbengkulu.ac.id/index.php/ijisedu/article/view/2386/0
+- **Title:** *Design and Construction of Mini Single Turbine PLTU Demonstration Equipment: As a Thermodynamics Learning Media*
+- **Authors/venue:** Arwizet K, Desmarita Leni, Remon Lapisa, Yuda Perdana Kusuma, and Pinto Anugrah; IJIS Edu, 6(1) (2024); DOI 10.29300/ijisedu.v6i1.2386.
+- **Abstract-reported system:** 15 L boiler, automatic sensor stove with a 4 bar cut-off/restart setpoint, single turbine, 12 V generator, and vertical condenser. The abstract reports 146 °C and 58 psi after 31 minutes, 375 W turbine power, 2.94 W maximum electrical output, and four minutes of generator operation until pressure falls to 20 psi.
+- **Limitations:** Educational demonstration, not WCO-fired. The abstract's reported turbine power and electrical output differ by two orders of magnitude; the full paper and its power/efficiency definitions must be inspected before using numerical values. The 4 bar/58 psi values also require clarification of gauge versus absolute pressure and pressure-control settings.
+- **Disposition:** Strong local mechanical-engineering precedent for a mini boiler–turbine–generator demonstrator, but no evidence for WCO combustion or fuel-temperature effects. Do not use its abstract values as performance benchmarks.
+
+### Resky and Wachyudi (2024) — PNUP mini-PLTU impulse-turbine thesis
+
+- **Official repository:** https://repository.poliupg.ac.id/id/eprint/10666/
+- **Title:** *Rancang Bangun Miniatur Pembangkit Listrik Tenaga Uap Mini Dengan Menggunakan Turbin Impuls*
+- **Authors/program:** Muh Aswar Resky and Dicky Wachyudi.Hs; Diploma thesis, Politeknik Negeri Ujung Pandang, D4 Teknik Pembangkit Energi.
+- **Abstract-reported system:** LPG-fired boiler, impulse turbine, and generator; reports boiler efficiency 19.75%, overall system efficiency 40.1%, and generator output 0.541 kW. The abstract says the project was designed, fabricated, and tested over approximately six months.
+- **Access:** Full thesis PDF is restricted to registered users; the official abstract is public.
+- **Disposition:** Local mini-PLTU design/build/test precedent, not WCO-fired. Abstract-only; do not adopt its efficiency or output as a validated benchmark without full methods and energy-boundary review.
+
+### Syaputra (2025) — Politeknik Negeri Sriwijaya 12 V mini-PLTU thesis
+
+- **Official repository:** https://eprints.polsri.ac.id/20717/
+- **Title:** *Rancang Bangun Pembangkit Listrik Tenaga Uap (PLTU) Mini 12V DC Dengan Turbin Impuls*
+- **Author/program:** Muhammad Rahman Syaputra; Diploma thesis, Politeknik Negeri Sriwijaya, Electrical Engineering.
+- **Abstract-reported system:** LPG-fired pressure boiler, impulse turbine, 12 V DC generator. Reports pressure rising to 2 bar in 21 minutes, 991.5 rpm, maximum 12.2 V DC, and a stated 6.9 W steam input. A 2025 journal article with the same title and closely matching output is a likely derivative publication; treat them as one project lineage unless full records establish otherwise.
+- **Disposition:** Local mini-PLTU precedent; not WCO-fired and not a mechanical-engineering thesis program. Abstract-only evidence; do not use its performance claims without checking the full report and energy definitions.
+
+### Dini Oktarina (2017) — Politeknik Negeri Sriwijaya steam-power-generation thesis
+
+- **Official repository:** https://eprints.polsri.ac.id/5146/
+- **Title:** *Efisiensi Steam Power Generation Ditinjau Dari Pengaruh Rasio Udara Bahan Bakar Solar Pada Box Longitudinal Coil Steam Water Tube Boiler*
+- **Abstract-reported system:** Mini steam-power-generation plant with boiler, furnace, compressor, pumps, fuel tank, steam turbine, and condenser; diesel fuel; independent variable is air–fuel ratio. Abstract reports a maximum system efficiency of 4.469%.
+- **Disposition:** Local steam-power-generation/boiler instrumentation context; fuel is diesel, not WCO, and the study does not investigate WCO preheating. It is not a direct comparator and its efficiency definition requires full-text review before quantitative use.
+
+### Naqiya Rahmatul Laili (2018) — ITS mini-steam-engine boiler-temperature control thesis
+
+- **Official repository:** https://repository.its.ac.id/58824/
+- **Title:** *Rancang Bangun Sistem Pengendalian Temperatur Boiler pada Mini Plant Steam Engine*
+- **Abstract-reported system:** Thermocouple/MAX6675 measurement, ATmega32 fuzzy-logic control, LCD display, and motorized valve; reports a 115 °C setpoint, 600 s rise time, 6.09% maximum overshoot at 122 °C, 1.7% steady-state error, and 740 s settling time.
+- **Disposition:** Local boiler-control precedent for a mini steam-engine plant; no WCO combustion or fuel-temperature experiment. Abstract-level evidence only.
+
+**Synthesis if the project pivots to mechanical output:** A mini steam turbine/engine-generator demonstrator is already a well-established local educational/prototype format. The potential contribution cannot be “building a mini PLTU” or “using steam to generate electricity.” It would need to lie in the WCO-fired heat-source integration and a defensible controlled experiment with a clear system boundary, measured fuel temperature/mass flow, steam state/flow, shaft/electrical output, and all auxiliary energy included. The existing 2026 used-vegetable-oil boiler/steaming system and older WCO boiler/power-generation patents remain important prior art. Do not revise the approved contract until the researcher explicitly decides the end-use and the gap is revalidated.
