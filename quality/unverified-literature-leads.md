@@ -80,6 +80,18 @@ These titles may be related components of one stove-development project. The Wib
 
 **Disposition:** Include as an abstract-only local steam-generation prototype comparator, not as a WCO burner study. It shows that a small-scale boiler/turbine/alternator prototype is already a local project; the proposed contribution must be specific to WCO-fired heat input, controlled fuel conditioning, and measured useful steam output/energy balance.
 
+## UNTAG Cirebon 2025 adjacent mini-PLTU thesis records
+
+**Status: THREE OFFICIAL REPOSITORY RECORDS AND ABSTRACTS IDENTIFIED; FULL REPORTS NOT REVIEWED; POSSIBLE PROJECT OVERLAP UNRESOLVED**
+
+- **Wiguna, Adi (2025):** *Rancang Bangun Prototype Pembangkit Listrik Tenaga Uap Dengan Memanfaatkan Gravitasi Air*. Official record: https://eprints.untagcirebon.ac.id/id/eprint/157/. The abstract describes a small PLTU using gravity circulation in place of a circulation pump, with a boiler, impulse steam turbine, and permanent-magnet alternator. It says the prototype generated electrical energy; a condenser is described as a possible future addition.
+- **Komaruddin, Muhammad Aziz (2025):** *Analisa Kinerja Pada Alat Prototype Pembangkit Listrik Tenaga Uap*. Official record: https://eprints.untagcirebon.ac.id/id/eprint/232/. The abstract describes a quantitative performance analysis using electrical output power, voltage, and current, with a proposed comparison against steam input energy. The abstract, Chapter I, and bibliography are accessible; the 856 kB complete report is restricted to registered users.
+- **Subagja, Dimas (2025):** *Pembuatan Prototipe Pembangkit Listrik Tenaga Uap Dengan Memanfaatkan Gravitasi Air*. Official record: https://eprints.untagcirebon.ac.id/id/eprint/281/. The abstract describes a mini-PLTU with gravity-assisted initial boiler pressure, boiler, turbine, condenser, heater, instruments, and an approximately 250 W target. It gives no measured pressure, steam state/flow, electrical output, efficiency, or uncertainty.
+
+All three are S1 Mechanical Engineering records at Universitas 17 Agustus 1945 Cirebon. Their titles and abstracts suggest related local steam-prototype work, but the available records do not establish whether they use the same hardware, represent successive project stages, or are independent prototypes. Do not count them as three independent studies or merge them into one lineage until full-text comparison establishes the relationship.
+
+**Relevance and limitation:** These are adjacent local boiler/steam-system precedents, not WCO-fired systems. Steam is directed to a turbine/alternator rather than treated as the final useful thermal output. They may inform the local engineering context, but do not challenge or validate the WCO burner-inlet-temperature experiment directly. Keep them in the internal evidence register until their project relationship and technical content are resolved.
+
 ## University of Muhammadiyah Ponorogo 2024 thesis underlying Sudarno et al. (2025)
 
 **Status: OFFICIAL REPOSITORY RECORD VERIFIED; FULL THESIS CHAPTERS II–V RESTRICTED**
