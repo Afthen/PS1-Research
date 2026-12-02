@@ -12,7 +12,7 @@
 | Execution plan | [Master plan](quality/master-execution-plan.md) |
 | Manuscript | [Revised Chapters I–III](manuscript/revised_proposal.typ) |
 | Core RRL | 8 Philippine/local + 7 international; 45 bibliography entries |
-| Costed partial | ₱14,800.50 including M-145 paired moisture checks; partial, not all-in |
+| Costed partial | ₱14,800.50 trimmed / ₱15,835.50 three-point, incl. M-145 moisture checks; neither all-in |
 | Latest preview | [Compiled PDF](https://github.com/Afthen/PS1-Research/blob/typst-preview/revised_proposal.pdf) |
 | Preview build | **Stale** — last successful run [46940625338](https://github.com/Afthen/PS1-Research/actions/runs/46940625338); manuscript source `6ff05302d8c74d039860b7849502700300eaef08` is not in the PDF. Dispatch current branch head; see [issue #29](https://github.com/Afthen/PS1-Research/issues/29). |
 | Submission status | **Not ready** — facility, safe apparatus, budget, regulatory route, and adviser approval remain open |
