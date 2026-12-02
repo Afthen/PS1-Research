@@ -310,3 +310,13 @@ The three records are likely related design/materials/fabrication/testing stages
 - Verified WCO from a Tezpur University canteen, overnight settling and filtration, 10/20/30% blends with diesel, exhaust-gas shell-and-tube preheater, nominal ~90 °C preheat, viscosity data from 40–100 °C, and brake-power/torque curves versus engine speed.
 - The preheat temperature is not varied; the independent comparisons are WCO blend percentage and engine speed. The paper does not specify measured injector-inlet WCO temperature or the torque/dynamometer measurement/calibration chain. It also reports inconsistent WCO flow rates (0.14 kg/s in one table versus 0.1–0.5 kg/s later), implausible for a 6.5 kW engine. Numerical flow/heat values are not adopted.
 - Disposition: internal-only adjacent prior art (M-82), not a core RRL row. It reinforces that preheated WCO-containing blends have been evaluated with engine brake output, but it does not close the raw-WCO external-combustion/steam-expander gap.
+
+ 
+### 2026-12-02 — Abstract-only boiler/brake-power lead
+
+- Query: exact title, authors, and DOI for “Performance and emission analysis of diesel-fired boiler using biodiesel made from waste cooking oil”.
+- Publisher record: https://indianjournals.com/article/jbf-13-1-004 ; issue contents: https://indianjournals.com/issue/jbf-13-1.
+- Verified publisher metadata: Hussain, M. N., and Singh, P. H. (2022), *Journal of Biofuels*, 13(1), 28–38, DOI 10.5958/0976-4763.2022.00004.6.
+- Abstract states that WCO-derived biodiesel was blended with petroleum diesel (B10/B20) and used in a boiler; it mentions plant efficiency versus load, load versus brake power, and BSFC plots.
+- Full text was not accessible. The abstract does not identify the prime mover, define the load or brake-power measurement point, or establish steam expansion/dynamometer/torque measurement. Do not infer a boiler-to-shaft plant.
+- Disposition: M-83, S2, internal abstract-only prior-art lead; no core RRL or bibliography change. Full-text retrieval and apparatus clarification remain desirable.
