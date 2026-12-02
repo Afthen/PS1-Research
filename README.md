@@ -30,6 +30,10 @@ A mechanical-engineering research proposal for a controlled experiment using one
 - **M-83 — closest boiler/brake-power lead:** public full-text retrieval is exhausted; the abstract does not identify the prime mover or brake-power measurement point. It remains internal-only and is not counted in the core RRL.
 - **Regulatory source check:** Rule 1160, D.O. 74-05, and RA 8495 source text have been verified. Apparatus classification, any exemption, jurisdiction, and facility-specific permit/inspection requirements still require DOLE and PME confirmation.
 
+## Provisional research gap
+
+Retain provisionally, without a “first-ever” or national-absence claim: under one traceable, characterized WCO feedstock and a controlled external-combustion boiler/steam-expander configuration, determine how measured WCO temperature immediately upstream of the atomizer affects direct brake/shaft power and fuel-to-shaft efficiency at a defined brake load, with WCO mass flow controlled and all external auxiliary electrical input included. The closest verified studies overlap only partially (preheated WCO/diesel engine torque-power; used-vegetable-oil boiler/steam output; WCO/kerosene mini-PLTU and patent disclosures). Inaccessible local/full-text leads prevent a final novelty claim. Reopen if an authenticated full text establishes the exact configuration or if facility/safety/budget feasibility fails; adviser approval remains required.
+
 ## Master-plan progress
 
 | Phase | Status |
@@ -75,7 +79,7 @@ See the [gap-validation audit](quality/gap-validation-audit.md), [RRL balance au
 
 ## Current priorities
 
-1. **Phase 04 — evidence integrity:** continue the remaining sentence-level audit of theoretical, design, energy-boundary, instrumentation, statistical, and safety claims in Chapters I–III, then finalize the narrow shaft-output research gap. The 15 core RRL rows are already traced to the evidence matrix.
+1. **Phase 04 — evidence integrity:** the internal comparative synthesis (04.7) is complete and the narrow gap is provisionally retained (04.8); continue the remaining sentence-level audit of theoretical, design, energy-boundary, instrumentation, statistical, and safety claims in Chapters I–III. The 15 core RRL rows are traced to the evidence matrix.
 2. **Facility/budget gate — issue [#15](https://github.com/Afthen/PS1-Research/issues/15):** verify EARIST inventory/access and whether ITDI CED can support a safe, affordable test. No inquiry has been sent.
 3. **Phase 03 — engineering feasibility:** verify expander, brake/torque/speed measurement, fuel mass-flow control, steam state/flow, uncertainty, and the PME/DOLE route.
 4. **Phase 05/06:** revise the manuscript as one coherent scope change only after the evidence and feasibility gates; complete the substantive adversarial review before final lock. Per issue #22, perform no visual checks or layout fixes until the manuscript is final and explicitly locked; then run the single Phase 07 visual-verification pass.
