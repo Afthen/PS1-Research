@@ -546,3 +546,8 @@ The Transparency Seal's accessible FY2023 Award Notice Abstract list contains se
 **Limits:** The engines are below 20 cc, supplied from an industrial steam source, and tested at 10–15 bar in the reported steam tests. The paper is not WCO-fired, does not study burner-inlet WCO temperature, and does not establish the present prototype's pressure, power, endurance, efficiency, or safety envelope. No reported performance value is adopted as a target.
 
 **Disposition:** Added as a methods-only citation in the Chapter II comparative synthesis and Chapter III instrumentation/method discussion, and added to the 42-entry bibliography. The 8-local/7-international core RRL remains unchanged.
+
+
+### 2026-12-03 — M-141 Chapter I WCO-property variability citation
+
+The M-97 source check is now implemented in Chapter I. Awogbemi and Von Kallon (2024), *International Journal of Ambient Energy*, 45(1), Article 2345253, DOI 10.1080/01430750.2024.2345253, is cited after the sentence on repeated heating, food contamination, oxidation, water contamination, and storage-related changes in WCO properties. The full open-access publisher text directly discusses frying-related oxidation, hydrolysis, thermal degradation, polymerization, food contamination, moisture/material contamination, and source/usage/storage variability. It is background support only, not a burner-performance study or core RRL row. Khalighi et al. (2025) is also now cited for the viscosity-temperature trend. The 8-local/7-international core remains unchanged; the bibliography now contains 44 entries.
