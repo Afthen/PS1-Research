@@ -602,11 +602,11 @@ The devices included in the boundary will be identified before testing. Real pow
 
 === Fuel-to-Shaft Efficiency
 
-Fuel-to-shaft efficiency will be calculated as the ratio of brake power to all steady-state fuel-energy input and included external auxiliary electrical input. This expression assumes that no external thermal energy is supplied to feedwater or another process stream:
+The general system-input-to-shaft efficiency expression includes all steady-state fuel-energy input, external auxiliary electrical input, and any external thermal-energy input crossing the boundary. When no external thermal input is used, the final term is zero and the expression reduces to fuel-to-shaft efficiency:
 
-#align(center)[$eta_("fuel-to-shaft") = (P_b / (dot(E)_("fuel") + dot(E)_("aux"))) times 100%$]
+#align(center)[$eta_("input-to-shaft") = (P_b / (dot(E)_("fuel") + dot(E)_("aux") + dot(Q)_("ext"))) times 100%$]
 
-If WCO is the sole steady-state fuel, the result may be named WCO-to-shaft efficiency. If another fuel continues during steady-state operation, the result must be named mixed-fuel fuel-to-shaft efficiency and include the additional fuel-energy rate. Efficiency will be calculated at the maximum-power operating point for each temperature treatment; values across other load points may also be reported as supporting operating maps. All terms must be expressed in consistent power units. Here $dot(Q)_('ext')$ is the measured rate of external thermal energy crossing the system boundary and is zero when no external thermal input is used. When $dot(Q)_('ext')=0$, the result is the defined steady-state fuel-to-shaft efficiency; when external heat is supplied, include it in the denominator and label the result total-input-to-shaft efficiency. An unmeasured external thermal input invalidates the efficiency calculation.
+If WCO is the sole steady-state fuel, the result may be named WCO-to-shaft efficiency. If another fuel continues during steady-state operation, the result must be named mixed-fuel fuel-to-shaft efficiency and include the additional fuel-energy rate. Efficiency will be calculated at the maximum-power operating point for each temperature treatment; values across other load points may also be reported as supporting operating maps. All terms must be expressed in consistent power units. Here $dot(Q)_("ext")$ is the measured rate of external thermal energy crossing the system boundary and is zero when no external thermal input is used. When $dot(Q)_("ext")=0$, the result is the defined steady-state fuel-to-shaft efficiency; when external heat is supplied, include it in the denominator and label the result total-input-to-shaft efficiency. An unmeasured external thermal input invalidates the efficiency calculation.
 
 === Steam Mass Flow and Supporting Steam-Side Energy Rate
 
