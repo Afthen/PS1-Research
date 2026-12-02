@@ -125,6 +125,12 @@ This expression requires the correct exhaust state/enthalpy and a complete mass/
 
 The final type must be selected from actual component availability, achievable shaft output, pressure/temperature rating, manufacturability, and qualified safety review—not from novelty preference.
 
+### Commercial reciprocating-engine feasibility reference (not selected)
+
+A Kinetics TH23 miniature steam-power-plant specification describes a single-cylinder, double-acting reciprocating steam engine rated at **5 W maximum**, **1200 rpm maximum**, and **1 kg/h saturated-steam consumption at 4 bar**, with a gas-heated 4 bar boiler, atmospheric condenser, and 100 L/h cooling-water consumption. It demonstrates that a small reciprocating engine can be instrumented as a teaching plant, but it is an educational-scale reference rather than a practical power target. Its original configuration couples the engine to a 2.5 W DC generator; this project would replace that generator with a calibrated mechanical load if a comparable engine were used. The 5 W rating is very small and may be insufficient for the researcher's intended notion of a useful machine; do not adopt it without a defined load requirement.
+
+Source: Kinetics, *TH23 Miniature Steam Power Plant*, technical specification PDF: https://kinetics.co.th/home/assets/upload/file/5b602b6ba6e55.pdf (specification lines list engine output/speed/steam consumption, boiler pressure, condenser, cooling-water flow, and instrumentation).
+
 ## 8. Safety and regulatory hold points
 
 - The boiler/steam vessel and all pressurized lines, valves, fittings, and instruments require a qualified design/code determination and the applicable DOLE/PME review before fabrication or operation.
