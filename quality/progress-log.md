@@ -1311,3 +1311,10 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 
 - Updated item 7 in `quality/researcher-verification-notes.md` to include raw-WCO HHV/GCV and hydrogen/moisture/ash basis confirmation, the actual ignition/startup sequence, startup-only pilot fuel/electrical energy, and the distinction between steady-state and start-to-stop efficiency.
 - The primary shaft-output contract and calibrated torque/speed requirement remain unchanged. No inquiry was sent and no manuscript source was edited.
+
+
+## 2026-12-02 — Steam-quality calorimeter criterion verified
+
+- Rechecked the ENEA report NNFISS–LP3–032 (Rozzia et al., 2011), pp. 89–93. It confirms the combined separating/throttling calorimeter for wet steam, approximately isenthalpic throttling, and a minimum 5 °C downstream superheat margin to establish that the throttled sample is in the superheated region.
+- Clarified in `quality/manuscript-audit.md` that the 5 °C margin is a calorimeter-outlet measurement criterion, not a boiler/expander operating-temperature requirement. The project's actual acceptance margin remains tied to sensor uncertainty and operating conditions.
+- No manuscript edit or visual inspection was performed.
