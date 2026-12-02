@@ -390,3 +390,10 @@ This file is the durable, chronological record of meaningful repository work. Ke
 - Latest manuscript commit: `4cb3330af2ae9d7390a059ccd93eda68fd89cae0`; Typst CI run `46800548535` passed and produced the 30-page submission-only PDF.
 - Visually inspected page 25; the power-planning and multiplicity paragraph fits at 12 pt without clipping or overflow. The PDF-based RRL optimizer still reports the selected ratio as the best candidate in the configured search bounds, with 0 line-wrap mismatches across 96 cells.
 - The actual replicate count remains unresolved until pilot variance and practically meaningful differences are available; the 3–5 run range remains shakedown-only.
+
+## 2026-12-02 — Steam-quality measurement method specified
+
+- Replaced the generic “suitable calorimetric method” wording with a conditional combined separating-and-throttling calorimeter candidate, including representative sampling, separator/condensate mass measurements, absolute upstream/downstream pressure, downstream temperature, isenthalpic quality equation, and a requirement for a demonstrably superheated throttle outlet.
+- Verified the method against the ENEA/CIRTEN technical report NNFISS-LP3-032 (Rozzia et al., 2011, pp. 89–93). The report recommends at least 5 °C downstream superheat for confidence; the project's final acceptance margin must be based on actual sensor uncertainty and operating range.
+- Added the ENEA report to the manuscript references and citation audit, and to the claim–evidence matrix with its scope limitations. This is a methodology reference, not an RRL study and not part of the local/international RRL count.
+- Manuscript commit: `631a66982401e2b85317c2c1590a3f0ab2205e70`; method recommendations commit: `3256c3e1cac0e752137eae1b0261c8859bdbd663`; citation audit commit: `2453a9759bd7d38a6280d441f0157b298ed225b4`. The preceding Typst build passed; the latest instrumentation-table refinement needs its own build.
