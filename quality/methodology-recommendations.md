@@ -238,7 +238,7 @@ PNS/BAFS PABES 302:2020 (four-wheel tractor methods of test) lists Prony brake a
 For the prototype, target torque uncertainty ≤±1% and speed uncertainty ≤±1% only if the chosen low-range brake/load cell and speed sensor can achieve it. Calibrate the complete measurement chain, report resolution and traceability, and calculate combined uncertainty. If the target cannot be achieved at the selected expander's low torque/speed, report the actual uncertainty and redesign the measurement range rather than claiming compliance.
 
 
-## 11. Additional small steam-expander measurement precedent — USM 2017 project report
+## 11A. Additional small steam-expander measurement precedent — USM 2017 project report
 
 The official Universiti Sains Malaysia repository provides the complete 27-page BEng Mechanical Engineering project report by Mark Selvan A/L Anthony Rogers Louis (2017), *Performance of Micro Steam Engine*. The apparatus is a two-stroke Micro Wobbler reciprocating engine supplied by an LPG-fired 7.5 L vertical fire-tube boiler and loaded by a leather rope-brake dynamometer. The author varies engine inlet pressure and load, uses a tachometer to maintain approximately 1000 rpm, calculates torque from the difference between two scale forces multiplied by the effective radius, and calculates brake power from torque and rpm. The report states 4.35 W maximum brake power at 4.5 bar and 0.2942 N load, and approximately 6 kg/h maximum steam flow.
 
