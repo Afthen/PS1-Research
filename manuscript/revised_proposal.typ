@@ -73,23 +73,23 @@ The researchers gratefully acknowledge the guidance of their project adviser and
 
 == Introduction
 
-Waste cooking oil (WCO) is a residual liquid produced when edible oils are used repeatedly in household and commercial food preparation. Once discarded, it becomes a waste-management concern; when collected and managed appropriately, however, it may also serve as a secondary liquid fuel. Its use as a direct-combustion fuel is not automatic. Repeated heating, exposure to food residues, oxidation, water contamination, and storage conditions can change its physical and chemical properties. Of particular importance to a liquid-fuel burner are viscosity, density, moisture, suspended solids, heating value, and flash point. These properties influence pumping, metering, atomization, ignition, combustion stability, and safe operation.
+Waste cooking oil (WCO) is a residual liquid produced when edible oils are used repeatedly in household and commercial food preparation. Once discarded, it becomes a waste-management concern; when collected and managed appropriately, it may also serve as a secondary liquid fuel. Its use as a direct-combustion fuel is not automatic. Repeated heating, exposure to food residues, oxidation, water contamination, and storage conditions can change its physical and chemical properties. Of particular importance to a liquid-fuel burner are viscosity, density, moisture, suspended solids, heating value, and flash point. These properties influence pumping, metering, atomization, ignition, combustion stability, and safe operation.
 
-The engineering problem is therefore not simply whether WCO can burn. It is how a variable waste-derived liquid fuel can be conditioned and delivered to a combustion system in a controlled manner so that the released heat can generate steam and drive a mechanical expander. The system considered in this study consists of a fuel-conditioning stage, a controlled fuel-delivery and atomization stage, a combustion chamber, a boiler/steam generator, and a steam-expansion stage coupled to a mechanical brake or dynamometer. Steam is the intermediate working fluid; the final useful output is measured mechanical shaft power. The study does not include an electrical generator or grid connection. The expander type, rating, and facility-specific operating envelope remain subject to engineering and safety review.
+The engineering problem is not simply whether WCO can burn. It is whether a characterized WCO feedstock can be conditioned and delivered at controlled mass flow to a burner and boiler, with the resulting steam expanded through a mechanical prime mover to produce directly measured shaft power. The proposed chain comprises feedstock conditioning, controlled preheating and fuel delivery, atomization and combustion, steam generation, steam expansion, and a brake or dynamometer. The useful output is mechanical power at the expander shaft. The study excludes an electrical generator and does not use generated electricity as its performance output.
 
-Fuel preheating is one potential means of managing WCO viscosity. Increasing the temperature of many vegetable-oil-based fuels reduces viscosity and can improve their flow and spray formation. However, preheating is not a universal solution and does not guarantee complete combustion or stable operation. The appropriate temperature depends on the selected feedstock, its measured viscosity-temperature relationship, the fuel-delivery equipment, atomizer design, air supply, and safety limits. Preheating can also change fuel mass delivery if the metering system is not controlled, because a fixed volumetric setting does not necessarily produce a fixed mass flow when temperature-dependent density and flow behaviour are present.
+Fuel preheating is one potential means of managing WCO viscosity. Increasing temperature can reduce viscosity and may improve flow and spray formation, but it does not guarantee complete combustion, stable operation, or increased shaft output. The net effect depends on the characterized feedstock, metering system, atomizer, combustion-air supply, boiler, steam expander, applied load, and safe operating limits. Preheating can also change fuel mass delivery if the metering system is not controlled; a fixed volumetric setting does not necessarily produce a fixed mass flow as temperature and density change. The independent variable will therefore be the measured WCO temperature immediately upstream of the atomizer, while fuel mass flow and the other relevant operating conditions are controlled or monitored.
 
-Recent studies have examined WCO atomization, stove operation, and fuel-derived heat for water heating. Hikmah (2022) tested WCO combustion in a pressurized stove with kerosene-assisted burner preheating and varied primary air–fuel ratio. Ali (2024) examined zeolite-filtered WCO in a pressurized stove while varying fuel-tank pressure and applying a water-boiling test. Ho et al. (2024) reported improved atomization when a heating funnel was used with an air-assisted WCO atomizer, while Namoco et al. (2017) demonstrated restaurant-derived WCO in a modified pressurized cooking stove. More recent studies have evaluated WCO stove performance and steam production (Sudarno et al., 2025), blended waste-oil stove performance in the Philippines (Simpao et al., 2026), and ethanol-derived WCO biodiesel in a forced-draft burner (Pepito et al., 2026). These investigations establish relevant precedents, but their fuel forms, burner configurations, measured factors, and useful outputs differ from the proposed system. The operating temperature for the present apparatus must therefore be established from the characterized feedstock and validated equipment rather than copied from another application.
+Prior research has already examined WCO preheating, atomization, pressurized combustion, stove performance, and steam production. A 2026 diesel-engine study also examines preheated diesel/WCO blends and reports torque, power, and brake-specific fuel consumption, so the general relationship between preheating and engine performance is not claimed as unexplored (Saputro et al., 2026). Patent disclosures describe waste-oil-capable external-combustion steam power systems, including systems that identify WCO as a possible fuel (Bassett, 2013; Thillen, 2012). These sources defeat claims that the integrated architecture itself is novel. Their fuel pathways and measurement boundaries differ from the proposed raw-WCO burner/boiler experiment, and the full methods and results of the 2026 diesel-engine article remain inaccessible. The specific experimental question must consequently be bounded by the measured fuel-temperature location, direct shaft measurement, and declared energy boundary rather than by a broad claim of first use.
 
-This study will therefore design, fabricate, and experimentally evaluate an integrated small-scale WCO-fired boiler–steam-expander system using one traceable commercial source of WCO. The sole independent variable will be the WCO temperature measured immediately upstream of the burner atomizer. Three feasible temperature levels will be selected only after the chosen oil has been characterized and preliminary operating tests have established a safe and practical range. WCO mass-flow rate, any co-fuel rate if one is required, combustion-air supply, feedwater inlet condition, burner configuration, mechanical load setting, boiler operating condition, and measurement duration will be controlled or monitored as consistently as the approved apparatus allows.
+This study will design, fabricate, and experimentally evaluate an integrated small-scale WCO combustion–steam-expansion system using one traceable commercial source of WCO, subject to facility access, budget, professional design review, and regulatory approval. The sole independent variable will be the WCO temperature measured immediately upstream of the burner atomizer. Three feasible temperature levels will be selected only after the oil has been characterized and preliminary operation has established a safe and practical range. At each temperature, the same predeclared sequence of brake-load conditions will be applied within the verified safe continuous operating envelope. Fuel mass-flow rate, combustion-air condition, burner and atomizer configuration, steam-expander inlet condition, and measurement procedure will be held consistent as far as the approved apparatus allows.
 
-The primary performance outcomes will be brake/shaft power and steady-state system fuel-to-shaft efficiency. Steam-generation rate, steam pressure/temperature/quality, and steam-side energy rate will be supporting measurements used to characterize the boiler/expander process. WCO mass-consumption rate, any co-fuel consumption, specific fuel consumption per unit shaft output, objective indicators of combustion stability, and exhaust-gas temperature will also be recorded. The efficiency boundary will include the chemical-energy rate of every fuel consumed during the same steady-state window and all active external auxiliary electrical loads, including the WCO preheater, combustion-air blower, fuel pump, feedwater pump, ignition system, controls, and other included equipment. Startup-only fuel and electrical energy will be recorded separately; any input continuing during the steady-state window will be included in the primary denominator.
+The primary outcome will be maximum sustained brake/shaft power measured from torque and rotational speed over the prescribed load sweep. The secondary performance outcome will be fuel-to-shaft efficiency at the operating point corresponding to that maximum power. Supporting measurements will include WCO mass-consumption rate, steam mass flow and state, specific WCO consumption, auxiliary electrical power, combustion-stability indicators, and exhaust-gas temperature. All steady-state fuel-energy inputs and external auxiliary electrical inputs within the declared system boundary will be included. Startup-only pilot fuel will be reported separately; any co-fuel that continues during steady-state measurement will be included in the fuel-energy input. The term WCO-to-shaft efficiency will be used only if WCO is the sole steady-state fuel; otherwise, the result will be identified as mixed-fuel fuel-to-shaft efficiency.
 
-The expected contribution is a controlled experimental dataset showing how measured burner-inlet WCO temperature affects direct brake/shaft power and steady-state system fuel-to-shaft efficiency for one characterized WCO feedstock under a defined mechanical load. The findings will apply to the tested feedstock and apparatus. The integrated waste-oil-to-steam-to-mechanical-power architecture itself is not claimed as novel; the proposed contribution is the bounded empirical relationship under controlled fuel-flow and auxiliary-energy conditions. The study will not demonstrate that all types of WCO can be used successfully, that emissions have been reduced, or that the system is suitable for industrial or community deployment.
+The expected contribution is a controlled, configuration-specific dataset relating measured WCO temperature immediately upstream of the atomizer to maximum sustained brake/shaft power and fuel-to-shaft performance for the characterized feedstock and tested apparatus. The study will not claim that all WCO streams behave alike, that the system is suitable for industrial or community deployment, or that emissions have been reduced unless separate validated measurements support those claims.
 
 == Theoretical Framework
 
-The study is founded on fluid mechanics, liquid-fuel atomization, combustion stoichiometry, and the First Law of Thermodynamics. These principles describe the mechanisms by which fuel temperature may influence fuel delivery and spray formation, how fuel and air react, and how the released chemical energy is transferred to water to produce steam (Çengel et al., 2019; Lefebvre & McDonell, 2017; Turns, 2012; White, 2016).
+The study is founded on fluid mechanics, liquid-fuel atomization, combustion stoichiometry, thermodynamics, and rotating machinery. These principles describe how fuel temperature may influence delivery and spray formation, how fuel and air react, how heat is transferred to steam, and how the expander converts steam energy into mechanical shaft work (Çengel et al., 2019; Lefebvre & McDonell, 2017; Turns, 2012; White, 2016).
 
 === Temperature-Dependent Viscosity and Fuel Delivery
 
@@ -109,7 +109,7 @@ where $Q$ is volumetric flow rate, $D$ is tube inside diameter, $Delta P$ is pre
 
 Atomization is the breakup of a continuous liquid stream into droplets. Smaller droplets generally provide greater surface area per unit fuel mass and can improve evaporation and mixing with combustion air. Atomization depends on liquid properties, including density, viscosity, and surface tension, as well as nozzle geometry and the relative motion of the liquid and assisting gas. Dimensionless parameters commonly used to describe these effects include the Reynolds number ($upright("Re")$), Weber number ($upright("We")$), and Ohnesorge number ($upright("Oh")$):
 
-#align(center,)[
+#align(center)[
   $upright("Re") = (rho u D) / mu$
   $upright("We") = (rho u^2 D) / sigma$
   $upright("Oh") = mu / sqrt(rho sigma D)$
@@ -125,99 +125,111 @@ The chemical energy stored in WCO is released through oxidation during combustio
 
 Actual WCO is a mixture of compounds rather than a single pure substance. A theoretical air requirement can be estimated only when a suitable elemental or empirical fuel composition is available. The actual air supplied relative to theoretical air is often expressed by the excess-air ratio, $lambda$. In this experiment, the combustion-air setting will be held constant across temperature treatments. No claim of complete combustion, reduced toxic emissions, or regulatory emissions compliance will be made unless appropriate gas-analysis measurements are performed.
 
-=== Steam-Side Energy Balance and Mechanical Output
+=== Steam Expansion and Brake-Shaft Power
 
-The enthalpy rise of feedwater across the boiler/steam generator is a supporting steam-side energy quantity. It characterizes heat transferred to the working fluid but is not the final useful output of this study. For a steady measurement interval, the steam-side energy rate is:
+Steam is the working fluid that transfers energy from the boiler to the mechanical expander. Its pressure, temperature, mass flow, and, where applicable, quality describe the state and available energy supplied to the expander. These quantities are required to characterize the operating condition and support a thermal balance, but steam enthalpy rise is not the final useful output of this study. The final useful output is mechanical power measured at the expander shaft before any generator.
 
-#align(center)[$dot(Q)_s = dot(m)_s (h_s - h_("fw"))$]
+For a rotating shaft, brake power is the product of measured torque and angular speed:
 
-where $dot(m)_s$ is the steam mass-flow rate, $h_s$ is the specific enthalpy of steam at its measured thermodynamic state, and $h_("fw")$ is the specific enthalpy of feedwater at its measured inlet state. The value of $h_s$ depends on pressure, temperature, and, where the steam is wet, quality. Pressure alone does not prove that the steam is dry saturated. Steam condition must therefore be checked using suitable temperature and pressure measurements and, where wet steam is possible, a representative calorimeter sample. The candidate arrangement is a separating calorimeter followed by an insulated throttling calorimeter: the separated liquid and condensed vapor are weighed, while the downstream pressure and temperature are used to determine the remaining stream quality only when the throttled state is demonstrably superheated. A throttling-only result is invalid if the downstream sample remains in the two-phase region. The combined method and its operating limits are described by Rozzia et al. (2011, pp. 89–93). Water and steam properties will be obtained from an accepted steam-property formulation or table, such as the IAPWS industrial formulation (International Association for the Properties of Water and Steam [IAPWS], 2007). This steam-side energy rate is retained for supporting analysis and energy-balance checks; it is not substituted for measured shaft output.
+#align(center)[$P_b = tau omega = tau (2 pi N / 60)$]
 
-The final useful output is measured mechanical brake/shaft power. The primary steady-state system fuel-to-shaft efficiency is:
+where $P_b$ is brake/shaft power (W), $tau$ is measured shaft torque (N m), $omega$ is angular speed (rad/s), and $N$ is rotational speed (rev/min). If torque is obtained from a reaction-arm force measurement, the torque is:
 
-#align(center)[$eta_("ss") = P_("brake") / (sum_j dot(m)_(f,j) upright("LHV")_j + sum_k P_("aux",k)) times 100%$]
+#align(center)[$tau = F r_(perp)$]
 
-Here $j$ indexes every fuel consumed during the steady-state window, including WCO and any pilot/co-fuel, while $k$ indexes every active external electrical auxiliary. Use $P_("brake")$ and each $P_("aux",k)$ in kW, fuel mass rates in kg/s, and as-fired LHV/NCV values in kJ/kg so every denominator term is kW. All terms must use the same synchronized measurement window. Label the result WCO-to-shaft only if WCO is the sole steady-state fuel. If a pilot/co-fuel continues, include its measured energy rate, hold its rate/composition fixed across treatments, and label the result mixed-fuel fuel-to-shaft efficiency. Startup-only fuel and electrical energy are recorded separately and excluded from the steady-state denominator only when they end before the window. The steam-side energy rate remains a supporting quantity, not the useful-output numerator. If recovered heat rather than external electricity is used for preheating, define the boundary so that the same energy is not counted twice.
+where $F$ is the calibrated force component perpendicular to the arm and $r_(perp)$ is the measured perpendicular distance from the shaft axis to the force line of action. If a rope-brake arrangement is selected, torque may instead be calculated from the difference between the two measured rope-side forces multiplied by the effective radius, provided the geometry and force units are defined. Louis (2017) documents this force-difference/effective-radius method on a small reciprocating steam engine. The final transducer or brake arrangement will be selected only after the facility, shaft geometry, load range, calibration route, and heat-rejection requirements are verified.
+
+The primary response at each WCO temperature will be the maximum sustained brake power observed across the same prescribed load sweep, considering only operating points that remain within the approved safe continuous envelope. A transient peak, an unstable run, or a point that violates a pressure, temperature, speed, or equipment limit will not be treated as a valid maximum.
+
+=== Fuel-to-Shaft Energy Boundary
+
+Fuel-to-shaft efficiency is the ratio of measured brake power to the total energy-input rate crossing the declared system boundary:
+
+#align(center)[$dot(E)_(fuel) = dot(m)_(WCO) LHV_(WCO) + sum_j dot(m)_j LHV_j$]
+#align(center)[$eta_(fuel-to-shaft) = (P_b / (dot(E)_(fuel) + dot(E)_(aux))) times 100%$]
+
+where $dot(m)_(WCO)$ and $LHV_(WCO)$ are the WCO mass-flow rate and lower heating value, $dot(m)_j LHV_j$ represents any additional fuel that continues during the steady-state interval, and $dot(E)_(aux)$ is the measured real electrical power supplied to included auxiliaries. Startup-only pilot fuel will be quantified and reported separately from the steady-state metric. If pilot or co-fuel continues during steady-state operation, its chemical-energy rate must be included; it must not be omitted from the denominator. The result will be called WCO-to-shaft efficiency only when WCO is the sole steady-state fuel. If another fuel remains in use, the result will be called mixed-fuel fuel-to-shaft efficiency.
+
+The auxiliary boundary will include the external electrical input to the WCO preheater, combustion-air blower, fuel pump, feedwater pump, ignition system, controls, and other included equipment. Real power will be measured over the same time interval as fuel consumption and shaft output rather than inferred from nameplate ratings. If recovered combustion heat supplies the preheater, the arrangement will be documented and the energy boundary defined to avoid double counting. Steam-side energy rate, calculated from steam mass flow and the feedwater-to-steam enthalpy rise, may be reported as a supporting thermal-balance quantity; it will not replace direct shaft-power measurement as the useful output.
 
 == Conceptual Framework
 
-The conceptual framework treats fuel preheating temperature at the burner inlet as the independent variable and the system’s measured mechanical and operational responses as dependent variables. The feedstock source and preparation, burner and atomizer configuration, fuel mass-flow rate, combustion-air setting, feedwater inlet condition, boiler operating pressure, and measurement interval are controlled conditions. The framework represents the causal sequence to be tested, not a claim that the apparatus has already been fabricated or that results have already been obtained.
+The conceptual framework treats measured WCO temperature immediately upstream of the atomizer as the independent variable. The system response is the mechanical output of a steam expander measured directly at its shaft. The feedstock source and preparation, fuel mass-flow target, combustion-air condition, burner/atomizer, steam-expander inlet condition, applied load sequence, and measurement interval are controlled or monitored conditions. The framework represents the proposed causal sequence; it does not claim that the apparatus has already been fabricated or that results have already been obtained.
 
 #table(
   columns: (1.15fr, 1fr, 1.25fr),
   table.header(repeat: true, [*Controlled feedstock and operating conditions*], [*Independent variable*], [*System response / dependent variables*]),
-  [One traceable WCO source; standardized settling, filtration, and dehydration; fixed burner and atomizer; controlled fuel mass flow and combustion-air setting; fixed feedwater inlet condition and boiler operating condition.],
+  [One traceable WCO source and standardized preparation; fixed burner/atomizer; controlled WCO mass flow and combustion-air setting; consistent boiler/expander inlet condition; identical brake-load sequence and measurement interval.],
   [WCO temperature measured immediately upstream of the burner atomizer at three empirically selected levels: $T_1$, $T_2$, and $T_3$.],
-  [*Primary:* brake/shaft power and steady-state system fuel-to-shaft efficiency. *Supporting:* steam-generation rate and steam condition, fuel consumption, specific fuel consumption per unit shaft output, uninterrupted operating duration, flameout count, fuel-feed interruptions, nozzle-clogging events, and exhaust-gas temperature.],
+  [*Primary:* maximum sustained brake/shaft power over the safe load sweep. *Secondary:* fuel-to-shaft efficiency at the corresponding maximum-power operating point. *Supporting:* steam mass flow/state, WCO consumption, specific WCO consumption, auxiliary electrical power, uninterrupted operating duration, flameouts, fuel-feed interruptions, nozzle-clogging events, and exhaust-gas temperature.],
 )
 #align(center)[#text(size: 12pt, style: "italic")[Table 1. Relationship among controlled conditions, the independent variable, and measured responses.]]
 
-The expected mechanism is that changing the burner-inlet fuel temperature changes WCO viscosity and may alter fuel delivery and atomization. These changes can influence combustion stability, boiler heat transfer, steam-expander inlet conditions, and ultimately brake/shaft power and system fuel-to-shaft efficiency. Steam production and state remain supporting responses. The direction and magnitude of the net effect remain empirical questions.
+The expected mechanism is that changing burner-inlet WCO temperature changes viscosity and may alter fuel delivery and atomization. These changes can influence combustion, heat transfer to the boiler, steam conditions supplied to the expander, and the torque and speed available at the shaft under an applied load. The net effect on maximum sustained shaft power and fuel-to-shaft efficiency remains an empirical question. The applied brake load is used to map the operating response at each temperature; the same load sequence will be used for all temperature treatments.
 
 == Statement of the Problem
 
-Waste cooking oil has been investigated as a liquid fuel in engines, stoves, and burner systems. These applications show that direct use depends on fuel conditioning, atomization, combustion-air supply, and equipment configuration. However, the effect of preheating temperature is specific to the fuel and system being tested. For an integrated small-scale system intended to convert one characterized WCO feedstock into mechanical shaft power through a boiler and steam expander, the relationship between the temperature of the oil immediately before the burner and direct brake/shaft power, steady-state system fuel-to-shaft efficiency, and operational stability must be evaluated under controlled conditions.
+WCO has been investigated in direct-combustion stoves, burners, boilers, and fuel-conversion systems. Prior studies have measured WCO spray and atomization, varied fuel preheating, and examined thermal performance. Saputro et al. (2026) further report preheated diesel/WCO blends tested in a four-stroke internal-combustion engine, with torque, power, and brake-specific fuel consumption as responses. Patent disclosures by Bassett (2013) and Thillen (2012) describe waste-oil-capable external-combustion steam-power architectures, with Thillen expressly identifying WCO among possible fuels. Accordingly, neither WCO preheating, engine-performance response, nor the general external-combustion steam-power architecture is claimed as new.
 
-Prior research has already examined several parts of this problem, but the findings are not interchangeable. Philippine studies have documented restaurant WCO disposal (Abrajano et al., 2023; Balaria et al., 2021), local WCO processing and burner-related equipment (Magnaye et al., 2023, 2024; Beron et al., 2024; Pepito et al., 2026), and WCO use in a modified pressurized stove (Namoco et al., 2017). Separately, the ISAT U library catalogue records a 2024 BSME thesis titled *Pressurized Used Cooking Oil Stove*; because its abstract and full text are unavailable, the catalogue title is treated only as evidence that a related local thesis record exists, not as verification of its apparatus or findings. International studies have examined WCO preheating and atomization (Wirawan et al., 2017; Ho et al., 2024), pressurized WCO combustion and industrial-boiler spray behavior (Hikmah, 2022; Gad et al., 2021), WCO-stove performance with separately reported auxiliary electrical consumption (Asmoro et al., 2025), preheated-WCO stove steam production (Sudarno et al., 2025), and used-vegetable-oil-fired boiler steam generation (Siricharoenpanich et al., 2026).  Some comparator papers contain unresolved internal calculation or data inconsistencies, so their numerical performance values are not adopted as design benchmarks. Chapter II distinguishes direct technical comparators from local feedstock and resource-recovery context and records the limits of each source.
+The remaining candidate research question is narrower and experimental: for one characterized raw-WCO feedstock used as the burner fuel, how does measured WCO temperature immediately upstream of the atomizer affect maximum sustained brake/shaft power from a steam expander and the corresponding fuel-to-shaft efficiency when fuel mass flow, combustion-air condition, burner configuration, and the brake-load sequence are controlled? The measurement boundary must include every fuel that continues during steady-state operation and all external auxiliary electrical inputs. The study will measure torque and rotational speed directly; it will not infer shaft output from steam enthalpy, generator ratings, or electrical output.
 
-The remaining question is whether measured burner-inlet WCO temperature, as the sole varied factor, affects direct brake/shaft power and steady-state system fuel-to-shaft efficiency under a defined mechanical load when the feedstock, WCO mass-flow target, combustion-air condition, burner configuration, and boiler/expander operating conditions are controlled and every fuel/active auxiliary input is included in the synchronized measurement boundary. This is a provisional, configuration-specific empirical gap, not a claim that the integrated architecture is novel or that this is the first WCO-fired steam-to-shaft system. The ISAT U thesis remains catalogue-only, and a separate USM micro-steam-generator lead could not be authenticated through public sources and is excluded from the verified evidence set. These unresolved local leads mean the study must not claim that no similar Philippine work exists. Adviser and facility/PME review of the final apparatus remain necessary.
+The exact integrated raw-WCO external-combustion configuration and controlled atomizer-inlet-temperature/direct-brake-shaft experiment have not been established by the verified accessible source set. However, the patent disclosures mean that the architecture itself cannot be presented as novel, and the 2026 diesel/WCO engine study means that generic preheating-to-torque/power effects cannot be presented as unexplored. The defensible contribution is limited to the controlled empirical relationship and energy boundary in the specified external-combustion system. This gap remains provisional pending full-text comparison, verified expander/facility feasibility, and adviser review. The separate University of Southern Mindanao–Kidapawan City Campus thesis lead remains unauthenticated and cannot support a claim that no similar Philippine work exists. An unrelated 2017 Universiti Sains Malaysia project report documents an LPG-fired micro steam engine and rope-brake method; it is a measurement-method precedent, not WCO prior art (Louis, 2017).
 
 == Research Questions
 
 Specifically, the study will seek to answer the following questions:
 
-1. What are the measured physical and thermal properties of the selected single-source WCO after the standardized preparation procedure, particularly its density, kinematic viscosity at selected temperatures, moisture content, insoluble-solids content, acid value, gross calorific value (GCV/HHV), hydrogen content, and flash point, and what basis-explicit net calorific value (NCV/LHV) can be determined for the as-fired fuel?
-2. How do the three empirically selected WCO burner-inlet preheating temperatures affect measured brake/shaft power at the defined mechanical load?
-3. How do the three burner-inlet preheating temperatures affect steady-state system fuel-to-shaft efficiency when every fuel chemical-energy rate and active external auxiliary electrical input are included in the same synchronized measurement window?
-4. How do the tested temperatures affect supporting indicators, including WCO mass-consumption rate, any co-fuel consumption, specific fuel consumption per unit shaft output, steam-generation rate and condition, uninterrupted operating duration, flameout frequency, fuel-feed interruptions, nozzle-clogging events, and exhaust-gas temperature?
-5. Which tested burner-inlet temperature provides the most favorable measured combination of brake/shaft power, steady-state system fuel-to-shaft efficiency, fuel consumption, and operational stability under the defined test conditions?
+1. What are the measured physical and thermal properties of the selected single-source WCO after the standardized preparation procedure, particularly its density, kinematic viscosity at selected temperatures, moisture content, insoluble-solids content, acid value, gross heating value (HHV), lower heating value (LHV), and flash point?
+2. How do the three measured WCO burner-inlet preheating-temperature levels affect the maximum sustained brake/shaft power obtained over the same prescribed load sweep within the verified safe continuous operating envelope?
+3. How does fuel-to-shaft efficiency at the corresponding maximum-power operating point vary among the three WCO temperature levels when all steady-state fuel-energy inputs and external auxiliary electrical inputs are included?
+4. How do the tested temperatures affect supporting indicators, including WCO mass-consumption rate, specific WCO consumption per unit shaft energy, steam mass flow and state, auxiliary electrical power, uninterrupted operating duration, flameout frequency, fuel-feed interruptions, nozzle-clogging events, and exhaust-gas temperature?
+5. Which tested WCO temperature produces the greatest sustained measured shaft power without violating the approved operating limits, and what fuel-to-shaft efficiency is measured at that operating point?
 
 == Research Hypotheses
 
-The following hypotheses describe the two primary response variables. Per-run engineering calculations, individual results, repeatability, propagated uncertainty, and response plots are primary. A formal inferential test and significance level will be specified only if the final independent-run design and research question justify population-level inference and the adviser approves the analysis plan.
+The hypotheses concern the two principal performance responses. Any inferential test will be conditional on the number of independent runs, the quality of the measurement system, the observed run-to-run variability, and adviser approval. Differences will be interpreted alongside measurement uncertainty and practical effect size, not by a p-value alone.
 
-*Null hypothesis for brake/shaft power ($H_(01)$):* The mean brake/shaft power does not differ among the three tested WCO burner-inlet temperature levels under the defined mechanical load and controlled operating conditions.
+*Null hypothesis for maximum sustained brake/shaft power ($H_(01)$):* There is no difference in the maximum sustained brake/shaft power among the three tested WCO burner-inlet temperature levels under the prescribed load sweep and operating conditions.
 
-*Alternative hypothesis for brake/shaft power ($H_(11)$):* At least one tested burner-inlet temperature level produces a different mean brake/shaft power under the defined conditions.
+*Alternative hypothesis for maximum sustained brake/shaft power ($H_(11)$):* At least one tested WCO temperature level produces a different maximum sustained brake/shaft power.
 
-*Null hypothesis for steady-state system fuel-to-shaft efficiency ($H_(02)$):* The mean steady-state system fuel-to-shaft efficiency does not differ among the three tested WCO burner-inlet temperature levels.
+*Null hypothesis for fuel-to-shaft efficiency ($H_(02)$):* There is no difference in fuel-to-shaft efficiency at the corresponding maximum-power operating point among the three tested WCO temperature levels.
 
-*Alternative hypothesis for steady-state system fuel-to-shaft efficiency ($H_(12)$):* At least one tested burner-inlet temperature level produces a different mean steady-state system fuel-to-shaft efficiency.
-
-These hypotheses do not preselect ANOVA, a multiple-comparison correction, or a fixed sample size. Any inferential procedure will depend on independent-run structure, observed data, assumptions, and adviser/statistician review.
+*Alternative hypothesis for fuel-to-shaft efficiency ($H_(12)$):* At least one tested WCO temperature level produces a different fuel-to-shaft efficiency at its corresponding maximum-power operating point.
 
 == Objectives of the Study
 
-The general objective of this study is to design, fabricate, and experimentally evaluate an integrated small-scale WCO-fired boiler–steam-expander system by determining how burner-inlet WCO temperature affects measured brake/shaft power and steady-state system fuel-to-shaft efficiency under controlled operating conditions.
+The general objective of this study is to design, fabricate, and experimentally evaluate a small-scale WCO-fired steam-to-shaft power system by determining how measured WCO preheating temperature immediately upstream of the atomizer affects maximum sustained brake/shaft power and fuel-to-shaft performance.
 
 Specifically, the study aims to:
 
 1. Characterize the relevant physical and thermal properties of one traceable commercial WCO feedstock after standardized settling, filtration, and dehydration.
-2. Design and fabricate an integrated system incorporating WCO conditioning, controlled fuel delivery and atomization, combustion, heat transfer, and steam generation.
-3. Test the system at three feasible burner-inlet WCO temperatures selected from the measured viscosity-temperature behaviour and preliminary operating tests.
-4. Determine the effects of the selected temperatures on measured brake/shaft power, supporting steam-generation rate and condition, WCO mass-consumption rate, specific fuel consumption per unit shaft output, and objective combustion-stability indicators.
-5. Evaluate steady-state system fuel-to-shaft efficiency using the chemical-energy rate of every fuel consumed and all active external auxiliary electrical power over the same synchronized measurement window. Record startup-only fuel and electrical energy separately; include any input that continues during steady state.
-6. Identify the most favorable preheating-temperature level among those tested based on the measured performance indicators and the defined operating limits.
+2. Design and, subject to verified facility access, budget, PME responsibility, and regulatory approval, fabricate an integrated WCO conditioning, controlled fuel-delivery, atomization, combustion, boiler, steam-expander, and brake/dynamometer system.
+3. Test the system at three feasible measured burner-inlet WCO temperatures selected from the characterized viscosity-temperature behaviour and qualified preliminary operating tests.
+4. Apply the same prescribed brake-load sequence at each temperature and determine torque, rotational speed, and maximum sustained brake/shaft power within the approved continuous operating envelope.
+5. Determine WCO mass-consumption rate, steam mass flow and state, specific WCO consumption, auxiliary electrical power, and objective combustion-stability indicators.
+6. Evaluate fuel-to-shaft efficiency at the corresponding maximum-power operating point, including every fuel that continues during steady-state operation and all included external auxiliary electrical inputs.
+7. Identify the tested temperature that provides the greatest sustained measured shaft power without violating the approved operating limits, and report the associated fuel-to-shaft efficiency and measurement uncertainty.
 
 == Scope and Delimitations
 
-The study will focus on the design, fabrication, and experimental evaluation of one integrated small-scale WCO-fired boiler–steam-expander system that delivers mechanical shaft power to a brake/dynamometer. No electrical generator or grid connection is included. The experimental fuel will be waste cooking oil obtained from one selected commercial food establishment. The source, collection date, and preparation history will be documented. Household oil and oil from unrelated establishments will not be mixed into the test feedstock. Repeated collections from the same establishment may be combined only under a documented procedure and after the resulting feedstock has been homogenized and characterized.
+The study will focus on the design, fabrication, and experimental evaluation of one integrated small-scale WCO combustion–steam-expansion system. The experimental fuel will be waste cooking oil obtained from one selected commercial food establishment. The source, collection date, and preparation history will be documented. Household oil and oil from unrelated establishments will not be mixed into the test feedstock. Repeated collections from the same establishment may be combined only under a documented procedure and after the resulting feedstock has been homogenized and characterized.
 
-The sole independent variable will be the WCO temperature measured immediately upstream of the burner atomizer. Three temperature levels, $T_1$, $T_2$, and $T_3$, will be selected after characterization and preliminary tests; fixed numerical values are intentionally not assigned in this proposal. The upper level will be limited by the measured fuel properties and by the safe operating envelope established for the fuel system and equipment. Fuel mass-flow rate, combustion-air setting, burner and atomizer configuration, feedwater inlet temperature, boiler operating condition, water level, and measurement interval will be controlled or monitored as specified in Chapter III.
+The sole independent variable will be WCO temperature measured immediately upstream of the burner atomizer. Three temperature levels, $T_1$, $T_2$, and $T_3$, will be selected after feedstock characterization and qualified preliminary operation; fixed numerical values are intentionally not assigned in this proposal. At each temperature, the same prescribed sequence of brake-load conditions will be applied within the verified safe continuous operating envelope. The final steam-expander type, pressure and temperature limits, load range, and test facility will be selected only after equipment inventory, access, budget, professional design review, and regulatory requirements are confirmed.
 
-The primary outcomes are brake/shaft power and steady-state system fuel-to-shaft efficiency. Supporting outcomes include steam-generation rate, steam pressure/temperature/quality, steam-side energy rate, WCO mass-consumption rate, any co-fuel consumption, specific fuel consumption per unit shaft output, objective combustion-stability indicators, and exhaust-gas temperature. WCO density, viscosity, moisture, insoluble solids, acid value, GCV/HHV, hydrogen content, basis-explicit NCV/LHV, and flash point will be characterized to describe the selected fuel and support interpretation of the results.
+The primary outcome is maximum sustained mechanical power measured directly at the steam-expander shaft from torque and rotational speed. The secondary outcome is fuel-to-shaft efficiency at the corresponding maximum-power operating point. Supporting outcomes include steam mass flow and state, WCO mass-consumption rate, specific WCO consumption per unit shaft energy, auxiliary electrical power, combustion-stability indicators, and exhaust-gas temperature. The energy boundary will include WCO chemical-energy input, any co-fuel that continues during the steady-state interval, and external auxiliary electrical input. Startup-only pilot fuel will be quantified and reported separately. If WCO is the sole steady-state fuel, the metric may be called WCO-to-shaft efficiency; if another fuel continues, it will be called mixed-fuel fuel-to-shaft efficiency.
 
-The study will not compare different types of WCO, optimize fuel-air ratio, investigate additives or emulsions, or establish performance for all possible WCO feedstocks. It will not include an electrical generator, grid connection, or claim commercial-boiler superiority, community-scale deployment, or long-term industrial durability. The intended mechanical output is measured at a brake/dynamometer; the expander type, rating, and load setting remain subject to facility availability and qualified engineering review. The study will not claim reductions in toxic emissions or compliance with emissions regulations unless a suitable gas analyzer and a separate measurement protocol are included. The machine may incorporate adjustable preheating, replaceable filtration, controllable fuel delivery, and adjustable air supply as design features, but adaptability to other WCO types will not be claimed as experimentally demonstrated unless those fuels are separately tested.
+The study will not include an electrical generator, grid connection, or electrical-generation output as the useful performance measure. It will not compare different types of WCO, optimize fuel-air ratio, investigate additives or emulsions, or establish performance for all possible WCO feedstocks. It will not assess commercial-boiler superiority, community-scale deployment, or long-term industrial durability. It will not claim reductions in toxic emissions or compliance with emissions regulations unless a suitable gas analyzer and separate approved measurement protocol are included. The machine may incorporate adjustable preheating, replaceable filtration, controlled fuel delivery, and adjustable air supply as design features, but adaptability to other WCO types will not be claimed as experimentally demonstrated unless those fuels are separately tested. If no safe configuration fits the verified facility and all-in budget, the study will document the feasibility limit rather than compromise pressure-equipment safety, calibration, or measurement validity.
 
 == Significance of the Study
 
-*Mechanical engineering students and researchers.* The study will provide a documented design-and-test approach for a small-scale liquid-fuel combustion, boiler, and steam-to-shaft system. It will demonstrate how fuel conditioning, fluid delivery, atomization, combustion, heat transfer, mechanical expansion, brake-power measurement, instrumentation, and system energy accounting must be treated as one engineering chain.
+*Mechanical engineering students and researchers.* The study will provide a documented design-and-test approach for a small-scale liquid-fuel combustion, steam-expansion, and direct shaft-power measurement system. It will demonstrate how fuel conditioning, fluid delivery, atomization, combustion, heat transfer, steam expansion, brake loading, instrumentation, and fuel-to-shaft energy accounting must be treated as one engineering chain.
 
-*Faculty and the College of Engineering.* The proposed work may provide a basis for instruction and further laboratory research in thermodynamics, fluid mechanics, combustion, heat transfer, instrumentation, and experimental methods. Its value will depend on the quality of the final design review, safety approval, and measured results.
+*Faculty and the College of Engineering.* The proposed work may provide a basis for instruction and further laboratory research in thermodynamics, fluid mechanics, combustion, machine design, instrumentation, and experimental methods. Its value will depend on the quality of the final design review, facility confirmation, safety approval, and measured results.
 
-*Prospective WCO source establishment.* The study may provide technical information about the properties and potential direct-combustion use of the particular WCO stream supplied for the experiment. It will not presume that the establishment should change its existing waste-oil collection or disposal arrangements.
+*Prospective WCO source establishment.* The study may provide technical information about the properties and direct-combustion use of the particular WCO stream supplied for the experiment. It will not presume that the establishment should change its existing waste-oil collection or disposal arrangements.
 
-*Future researchers.* The documented operating conditions, characterization data, and experimental limitations may support later studies on other WCO sources, burner configurations, atomization methods, or fuel-conditioning strategies.
+*Future researchers.* The documented operating conditions, fuel characterization, shaft-power measurement chain, energy boundary, and experimental limitations may support later studies on other WCO sources, burner configurations, atomization methods, steam expanders, or fuel-conditioning strategies.
 
 *The wider community.* The work may contribute to discussion of responsible WCO management and secondary energy use. Direct community benefits, environmental improvements, or economic advantages will not be claimed from a laboratory-scale performance test alone.
 
@@ -227,17 +239,19 @@ The study will not compare different types of WCO, optimize fuel-air ratio, inve
 #table(
   columns: (1.1fr, 2.7fr),
   table.header(repeat: true, [*Term*], [*Operational definition in this study*]),
-  [Auxiliary power input], [External electrical power consumed by every supporting load active during the steady-state measurement window, including preheater, blower, fuel/feedwater pumps, ignition, and controls. Startup-only electrical energy is recorded separately.],
-  [Burner-inlet preheating temperature], [The temperature of the conditioned WCO measured immediately upstream of the burner atomizer; this is the independent variable.],
+  [Auxiliary power input], [Measured real electrical power consumed by supporting equipment included within the declared system boundary, such as the preheater, blower, pumps, ignition, and controls.],
+  [Brake/shaft power], [Mechanical power available at the steam-expander shaft before any electrical generator, calculated from measured torque and rotational speed.],
+  [Burner-inlet preheating temperature], [The actual temperature of conditioned WCO measured immediately upstream of the burner atomizer; this is the independent variable.],
   [Combustion stability], [Operational continuity assessed using recorded uninterrupted run duration, flameout events, fuel-feed interruptions, and nozzle-clogging events.],
-  [Lower heating value (LHV/NCV)], [The as-fired net calorific value used for fuel-energy input. It will be determined from laboratory-reported GCV/HHV using measured hydrogen and moisture on consistent bases, with ash correction if the laboratory reports dry-ash-free values, unless the laboratory provides a validated direct-NCV method. The exact method and basis require laboratory confirmation.],
-  [Brake/shaft power], [Mechanical power measured at the brake/dynamometer from synchronized shaft torque and rotational speed; it is the final useful output and excludes any electrical generator.],
-  [Co-fuel], [Any fuel other than WCO consumed during the steady-state measurement window; its mass/energy input must be included and held controlled if present.],
-  [Steady-state system fuel-to-shaft efficiency], [Brake/shaft power divided by the sum of every fuel chemical-energy rate and all active external auxiliary electrical power over the same synchronized steady-state window, multiplied by 100%. Label it WCO-to-shaft only if WCO is the sole steady-state fuel.],
-  [Specific fuel consumption (SFC)], [Fuel mass consumed per unit brake/shaft energy output, reported as kg WCO/kWh when WCO is the sole steady-state fuel; report co-fuel separately if present.],
-  [Steam-generation rate], [The mass of steam generated per unit time, retained as a supporting boiler/steam-side measurement, expressed in kg/h or another clearly stated mass-flow unit.],
+  [Fuel-to-shaft efficiency], [The ratio of directly measured brake/shaft power to the sum of all steady-state fuel-energy input rates and included external auxiliary electrical power, expressed as a percentage.],
+  [Maximum sustained shaft power], [The highest valid brake/shaft power maintained during the prescribed load sweep within the approved safe continuous operating envelope; transient peaks and unstable points are excluded.],
+  [Lower heating value (LHV)], [The heat released by complete combustion of a unit mass of fuel when product water remains in the vapor state, as determined by an appropriate measurement or justified calculation method.],
+  [Specific WCO consumption], [The mass of WCO consumed per unit of measured shaft energy, expressed in kg/kWh when WCO mass flow is in kg/h and shaft power is in kW.],
+  [Steam expander], [A reciprocating steam engine or turbine that converts the energy of generated steam into mechanical shaft work; the final type is subject to facility and engineering review.],
+  [Steam-generation rate], [The mass of steam generated per unit time, recorded as a supporting thermal-system measurement rather than the final useful output.],
   [Waste cooking oil (WCO)], [Used edible vegetable oil collected after food preparation and selected as the experimental fuel; it excludes engine oil, mineral oil, and unrelated industrial waste oils.],
 )
+
 
 #pagebreak()
 #align(center)[#heading(level: 1, numbering: none)[CHAPTER II: REVIEW OF RELATED LITERATURE AND STUDIES]]
@@ -330,18 +344,20 @@ International studies provide additional detail on atomization, burner design, s
 
 == Comparative Synthesis
 
-The literature can be compared across four distinct functions:
+The literature and prior-art records can be compared across five distinct functions:
 
 - **Feedstock and local context:** Philippine surveys and conversion studies establish WCO availability, collection issues, and local valorization pathways. They do not establish the supply quality or properties of the specific commercial source selected for this experiment.
-- **Fuel conditioning and combustion:** The full-text studies establish prior art for WCO preheating, atomization, pressurized combustion, and steam assistance. Wirawan et al. (2017) varied WCO preheater setpoints and fuel pressure and measured spray-droplet size; Hikmah (2022) tested a pressurized WCO stove with kerosene-assisted coil/stabilization-chamber preheating, measured nozzle/burner/flame temperatures, and varied primary air–fuel ratio; Ho et al. (2024) measured the effect of a heating funnel on air-assisted WCO atomization; Gad et al. (2021) characterized WCO/diesel spray and combustion in an industrial boiler combustor; and Asmoro et al. (2025) measured 430.1 W electrical consumption separately from its fuel-only WBT efficiency. That study demonstrates why external auxiliary electricity must be reported within the system boundary, although its gasification stove is not a steam/shaft system and its FCR data are internally inconsistent. These studies do not establish a measured burner-inlet temperature effect on pressurized useful-steam output with auxiliary electricity included.
-- **Steam as useful output:** Sudarno et al. (2025) reports WCO-stove steam production using an open-vessel water-boiling test. Siricharoenpanich et al. (2026) tests a 100 L used-vegetable-oil boiler/steaming system and reports steam-outlet temperature and flow, but does not report boiler pressure or fuel-inlet temperature; its WBT mass accounting is inconsistent. Neither study establishes a verified pressure-rated WCO-fired steam-performance envelope.
-- **System energy boundary:** The core RRL studies do not demonstrate an auxiliary-inclusive efficiency boundary for a WCO-fired steam system. The proposed study will include all external auxiliary electricity in its overall system energy balance rather than treating it as an uncounted operating cost.
+- **Fuel conditioning and combustion:** Full-text studies establish prior art for WCO preheating, atomization, pressurized combustion, and burner performance. Wirawan et al. (2017) varied WCO preheater setpoints and fuel pressure and measured spray-droplet size; Hikmah (2022) measured nozzle/burner/flame temperatures while varying primary air–fuel ratio; Ho et al. (2024) measured the effect of a heating funnel on air-assisted WCO atomization; and Gad et al. (2021) characterized WCO/diesel spray and combustion in an industrial boiler combustor. Saputro et al. (2026) is a close additional comparator: its publisher-indexed abstract and introduction describe D100/B25/B50 tests at 50–80 °C, engine-speed variation, and response-surface optimization of torque, power, and brake-specific fuel consumption. It is an internal-combustion diesel/WCO-blend study, not a raw-WCO external-combustion boiler/steam-expander system; the full methods, tables, and figures remain inaccessible, and its printed optimum and power/torque values are unreconciled. It nevertheless defeats generic claims that preheating WCO-containing fuels has not been linked to torque or power.
+- **WCO boiler and steam production:** Sudarno et al. (2025) reports WCO-stove steam production using an open-vessel water-boiling test. Siricharoenpanich et al. (2026) tests a used-vegetable-oil boiler/steaming system and reports steam outlet conditions, but does not establish the proposed direct shaft measurement. Other WCO/used-oil steam-assisted burners are recorded in the internal gap audit with their measurement and calculation limitations. These sources establish that WCO-related steam production and steam-assisted combustion are prior art; steam generation alone is not the proposed contribution.
+- **Steam-to-mechanical power architecture and shaft measurement:** Bassett (2013) discloses a waste-oil electrical-generation system using an external-combustion/steam-power pathway and includes vegetable oils within its waste-oil scope. Thillen (2012) describes an external-combustion steam engine electrical generator and expressly identifies WCO among possible fuels. These patent disclosures defeat novelty claims for the general waste-oil/WCO-to-steam-to-mechanical-power architecture; they are not experimental validation of the proposed temperature-response test. Louis (2017) documents an LPG-fired micro reciprocating steam engine tested with a rope-brake dynamometer, force-difference/effective-radius torque calculation, and torque-times-speed brake-power calculation. It is a method precedent only, not a WCO-fuel study. Asmoro et al. (2025) separately measures auxiliary electrical consumption in a WCO-related burner system, demonstrating why auxiliary input must be reported rather than ignored.
+- **System energy boundary:** The core WCO studies do not demonstrate the exact combination of raw-WCO burner fuel, steam-expander shaft measurement, controlled measured atomizer-inlet temperature, and an energy boundary that includes all steady-state fuels and external auxiliary electricity. The proposed study will calculate fuel-to-shaft efficiency from measured brake power, fuel-energy input, and auxiliary electrical input; it will not use steam enthalpy or generator output as a substitute for shaft measurement.
 
-**Provisional research gap.** Prior art already includes raw-WCO preheating and atomization, pressurized WCO combustion, preheated-WCO stove steam production (Sudarno et al., 2025), and a used-vegetable-oil boiler/steaming system (Siricharoenpanich et al., 2026). The remaining candidate is narrower: under one characterized WCO feedstock, burner configuration, controlled fuel mass-flow target, combustion-air condition, and verified boiler/expander operating condition, determine how measured WCO temperature immediately upstream of the atomizer affects the selected useful output and overall energy efficiency, with all external auxiliary electrical inputs included. This is not a claim of first WCO burner, preheating, steam-assisted combustion, or steam generation. The final useful-output contract and pressure requirement remain subject to researcher/adviser confirmation; the gap must be finalized against the shaft-output decision and closest-source audit.
+**Provisional research gap.** Prior art already includes WCO preheating and atomization, pressurized WCO combustion, WCO-related steam production, preheated diesel/WCO blends linked to engine torque and power, and patent disclosures of waste-oil/WCO-capable external-combustion steam-power architectures. The architecture itself and the generic preheating-to-engine-performance relationship are not novel. The remaining candidate contribution is the controlled empirical relationship between measured raw-WCO temperature immediately upstream of the atomizer and maximum sustained brake/shaft power from the proposed external-combustion boiler/steam-expander system, together with fuel-to-shaft efficiency under a synchronized and explicitly bounded fuel/auxiliary energy accounting method. This remains provisional until full-text comparison, expander/facility feasibility, safety and budget gates, and adviser review are complete. No "first" or national-absence claim is made.
 
-**Additional prior-art records disclosed for transparency, not counted as core RRL.** Ali (2024) is a partial thesis on a pressurized WCO stove; Kaushik and Muthukumar (2020) is publisher-abstract-only pressure-stove research; Feri et al. (2025) designs a 2 bar boiler listing WCO but reports firewood in its abstract/conclusion; Gaitan et al. (2024) is catalogue-only; and the Department of Science and Technology–Philippine Council for Industry, Energy and Emerging Technology Research and Development (DOST-PCIEERD, 2024) project listing records a waste-oil porous-media burner project without public results. The official UNTAG Cirebon abstracts by Marwanto (2025) and Wibowo (2025) also describe WCO-preheated stove theses, but do not establish measured atomizer-inlet WCO temperature, fuel mass flow, steam/shaft output, or a complete energy boundary; their full texts and possible project-lineage overlap remain unresolved. These records are disclosed only to avoid overstating novelty; no findings are inferred beyond accessible records (see internal gap-validation audit).
+**Additional prior-art and methods records disclosed for transparency, not counted as core RRL.** Ali (2024), Kaushik and Muthukumar (2020), Feri et al. (2025), Gaitan et al. (2024), and the DOST-PCIEERD (2024) project listing provide adjacent WCO-stove, boiler, or burner context with the access limitations recorded in the internal audits. The official UNTAG Cirebon abstracts by Marwanto (2025) and Wibowo (2025) describe WCO-preheated stove theses, but do not establish the proposed shaft-power measurement chain. The separate University of Southern Mindanao–Kidapawan City Campus Churchill C. Lacumbo outline remains unauthenticated and is not cited. The core RRL remains 8 Philippine/local and 7 international pursued studies; the Saputro article is an abstract/introduction-level prior-art comparator, the patents are patent disclosures, and Louis (2017) is a method source, so none is counted as an additional core RRL study.
 
-**Literature balance.** The core RRL contains 8 Philippine/local and 7 international pursued studies. Only sources with sufficiently inspected technical content and a material role in the argument are counted; incomplete records remain in this transparency note or internal audits.
+**Literature balance.** The core RRL contains 8 Philippine/local and 7 international pursued studies. Only sources with sufficiently inspected technical content and a material role in the core argument are counted; incomplete records, patents, and method-only sources remain separately identified.
+
 #pagebreak()
 #align(center)[#heading(level: 1, numbering: none)[CHAPTER III: METHODOLOGY]]
 
@@ -349,11 +365,13 @@ This chapter presents the proposed experimental design, feedstock preparation, i
 
 == Research Design
 
-The study will use a quantitative, single-factor experimental design. The independent variable will be WCO temperature immediately upstream of the burner atomizer, evaluated at three levels designated $T_1$, $T_2$, and $T_3$. The numerical values will be selected after the chosen WCO is characterized and preliminary tests establish a safe and stable operating range. The primary dependent variables will be steam-generation rate and overall system energy efficiency. Supporting dependent variables will include WCO mass-consumption rate, specific fuel consumption, combustion-stability indicators, and exhaust-gas temperature.
+The study will use a quantitative, single-factor experimental design. The independent variable will be measured WCO temperature immediately upstream of the burner atomizer, evaluated at three empirically selected levels designated $T_1$, $T_2$, and $T_3$. At each temperature, the same prescribed sequence of brake-load conditions will be applied to the steam expander within the approved safe continuous operating envelope. The load sweep is an operating procedure used to map the power response; WCO temperature remains the sole research factor.
 
-The number of independent trials per temperature level will be established through an a priori power analysis using pilot estimates of within-group variance, a pre-specified practically meaningful treatment effect, three treatment groups, and the planned adjustment for the two primary outcomes. No fixed minimum of three or preferred target of five definitive trials is assumed. If time or equipment constraints prevent the powered sample size from being reached, the final study will be identified as exploratory and its inferential limitations will be stated; a nonsignificant result will not be interpreted as evidence that temperature has no effect. A definitive trial will be a separate startup–steady-state–shutdown cycle after the apparatus has returned to documented starting conditions. Repeated readings within one run are not independent experimental replicates.
+The primary response for each temperature will be the maximum sustained brake/shaft power observed across valid load points. Fuel-to-shaft efficiency at the corresponding maximum-power operating point will be the secondary performance response. Supporting responses will include WCO mass-consumption rate, specific WCO consumption, steam mass flow and state, auxiliary electrical power, combustion-stability indicators, and exhaust-gas temperature. All primary calculations will be performed for each independent run from synchronized measurements of torque, rotational speed, fuel mass, and auxiliary real power.
 
-The order of temperature treatments will be randomized where practical to reduce systematic effects associated with warm-up, operator learning, ambient conditions, or progressive equipment fouling. If testing must be distributed across different days, the test day may be recorded as a blocking factor. The same feedstock batch and preparation procedure will be used across all temperature treatments as far as practicable.
+A definitive trial will be a separate startup–steady-state–shutdown cycle after the apparatus has returned to documented starting conditions. Repeated readings within one run are not independent experimental replicates. The number of independent runs will be set after pilot operation establishes measurement repeatability, practical constraints, and the uncertainty of the primary measurement chain. No fixed minimum of three or preferred target of five definitive runs is assumed. Inferential sample-size planning will be added only if a population-level hypothesis test is justified and approved; if resources do not support that design, the study will be framed as an exploratory engineering experiment and will report individual runs, repeatability, measurement uncertainty, and practical effect sizes.
+
+The order of temperature treatments will be randomized where practical to reduce systematic effects associated with warm-up, operator learning, ambient conditions, or progressive equipment fouling. The same characterized WCO batch, preparation procedure, fuel mass-flow target, burner/atomizer configuration, combustion-air setting, steam-expander inlet condition, and brake-load sequence will be used across treatments as far as practicable. Test day may be recorded as a block if testing spans multiple days.
 
 == Research Locale and Facilities
 
@@ -396,37 +414,41 @@ The actual laboratory methods, applicable standards, test temperatures, and inst
 
 == System Description and Experimental Boundary
 
-The integrated system will comprise the following functional stages: (1) a WCO storage and conditioning stage for settling, filtration, and dehydration; (2) a controlled preheating and fuel-delivery stage; (3) a burner and atomizer with controlled combustion-air supply and ignition; (4) a heat-transfer and steam-generation stage; and (5) a steam measurement arrangement. Auxiliary equipment may include a blower, pump, electric preheater, instrumentation, and a condenser or steam-flow measurement device.
+The proposed system will comprise the following functional stages: (1) WCO storage and conditioning for settling, filtration, and dehydration; (2) controlled preheating and fuel delivery; (3) a burner and atomizer with controlled combustion-air supply and ignition; (4) a boiler/steam generator that transfers combustion heat to water; (5) a steam expander, either a reciprocating engine or a turbine selected after facility and engineering review; and (6) a brake or dynamometer that applies load and measures shaft torque and speed. The final useful output is mechanical power at the expander shaft. No electrical generator is included.
 
 #table(
   columns: (1fr, 1.35fr, 1.55fr),
   table.header(repeat: true, [*Stage*], [*Function*], [*Key measurements or controls*]),
   [Fuel conditioning], [Prepare one traceable WCO batch using standardized settling, filtration, and dehydration.], [Batch ID, density, viscosity, moisture, solids, acid value, HHV/LHV, flash point.],
-  [Preheating and delivery], [Bring WCO to the treatment temperature and deliver it to the atomizer.], [Burner-inlet temperature, WCO mass-flow rate, auxiliary electrical input.],
+  [Preheating and delivery], [Bring WCO to the treatment temperature and deliver it to the atomizer at controlled mass flow.], [Measured atomizer-inlet temperature, WCO mass-flow rate, auxiliary electrical input.],
   [Combustion], [Atomize and burn WCO with controlled air supply.], [Air-flow setting, flameout and interruption events, exhaust-gas temperature.],
-  [Heat transfer and steam generation], [Transfer combustion heat to feedwater and produce steam.], [Feedwater inlet condition, boiler pressure and temperature, steam mass rate and quality/condition.],
-  [Measurement and data system], [Record operating variables and calculate performance indicators.], [Time, calibrated sensor readings, condensate/steam mass, electrical energy use.],
+  [Boiler/steam generation], [Transfer combustion heat to feedwater and supply steam to the expander.], [Feedwater condition, boiler pressure/temperature, steam mass flow and state.],
+  [Steam expansion], [Convert steam energy into mechanical work at the output shaft.], [Expander inlet condition, rotational speed, shaft torque, applied brake load.],
+  [Brake and data system], [Apply repeatable load and record operating variables for performance calculation.], [Calibrated torque/force and speed measurements, time base, fuel mass, auxiliary real power.],
 )
 
-The energy boundary will include the WCO fuel and the external electrical inputs to the preheater, blower, and fuel pump, as applicable. The useful output will be the enthalpy rise of the generated steam relative to the entering feedwater. If recovered heat is used to preheat the fuel, the researchers will document that arrangement and define the energy boundary to avoid counting the same thermal energy twice.
+The fuel-energy boundary will include the measured WCO chemical-energy input and any other fuel that continues during the steady-state interval. Startup-only pilot fuel will be quantified separately; if pilot or co-fuel continues during the measurement interval, its energy rate will be included. The electrical boundary will include the measured real power consumed by the preheater, blower, fuel pump, feedwater pump, ignition, controls, and any other included external auxiliary. The useful output is measured brake/shaft power before a generator. Steam mass flow and thermodynamic state will be measured as supporting variables for system characterization and energy-balance checks. If recovered heat is used to preheat the fuel, the arrangement will be documented and the energy boundary defined to avoid double counting.
 
 == Variables and Operational Measurements
 
 #table(
   columns: (0.85fr, 1.1fr, 2.05fr),
   table.header(repeat: true, [*Variable role*], [*Variable*], [*Operational definition / treatment*]),
-  [Independent], [WCO burner-inlet preheating temperature], [Three measured levels ($T_1$, $T_2$, $T_3$) at a sensor immediately upstream of the atomizer. Setpoints will be selected from feedstock characterization and safe preliminary trials.],
-  [Primary dependent], [Steam-generation rate], [Mass of generated steam per unit time, measured directly with a calibrated mass-flow device or by a validated full-condensation and condensate-weighing method.],
-  [Primary dependent], [Overall system energy efficiency], [Useful steam energy rate divided by WCO chemical-energy rate plus external auxiliary power input, multiplied by 100%.],
-  [Supporting dependent], [WCO mass-consumption rate], [Decrease in fuel mass in the supply reservoir over the defined measurement interval, corrected for any return flow or losses.],
-  [Supporting dependent], [Specific fuel consumption], [WCO mass-consumption rate divided by steam mass-generation rate.],
+  [Independent], [WCO burner-inlet preheating temperature], [Three measured levels ($T_1$, $T_2$, $T_3$) at a sensor immediately upstream of the atomizer; selected from feedstock characterization and safe preliminary operation.],
+  [Primary dependent], [Maximum sustained brake/shaft power], [Highest valid torque-times-speed power maintained over the prescribed brake-load sweep within the approved safe continuous operating envelope.],
+  [Secondary dependent], [Fuel-to-shaft efficiency], [Measured brake/shaft power divided by all steady-state fuel-energy input rates plus included external auxiliary real power, evaluated at the corresponding maximum-power operating point.],
+  [Supporting dependent], [WCO mass-consumption rate], [Decrease in fuel mass in the supply reservoir over the defined interval, corrected for return flow or other losses.],
+  [Supporting dependent], [Specific WCO consumption], [WCO mass-consumption rate divided by brake/shaft power, reported in kg/kWh when units are consistent.],
+  [Supporting dependent], [Steam mass flow and state], [Measured steam mass rate and the pressure, temperature, and quality/superheat condition needed to characterize the expander inlet.],
+  [Supporting dependent], [Auxiliary electrical power], [Measured real electrical power of each included auxiliary during the same steady-state interval as fuel consumption and shaft output.],
   [Supporting dependent], [Combustion stability], [Uninterrupted operating duration, number of flameouts, number and duration of fuel-feed interruptions, and number of nozzle-clogging events per trial.],
-  [Supporting dependent], [Exhaust-gas temperature], [Measured at a fixed, documented location in the exhaust path using a suitable temperature sensor.],
+  [Supporting dependent], [Exhaust-gas temperature], [Measured at a fixed, documented location in the exhaust path.],
   [Controlled], [Fuel source and preparation], [Same selected establishment, homogenized batch, and standardized preparation process for all treatments.],
-  [Controlled], [Fuel mass-flow rate], [Same predeclared target mass-flow rate for all treatments, within an allowable deviation established from controller repeatability and measurement uncertainty; independently verified gravimetrically rather than inferred from constant volumetric settings.],
+  [Controlled], [Fuel mass-flow rate], [Same predeclared WCO mass-flow target at all temperatures, within an allowable deviation established from controller repeatability and measurement uncertainty; independently verified gravimetrically.],
   [Controlled], [Combustion-air supply], [Same prescribed air-flow setting or verified air-to-fuel operating condition for all treatments.],
   [Controlled], [Burner and atomizer], [Same physical configuration, nozzle, orientation, and control settings.],
-  [Controlled], [Feedwater and boiler conditions], [Same feedwater inlet temperature and target boiler operating pressure/water-level condition, within the approved operating range.],
+  [Controlled], [Steam-expander inlet condition], [Same target pressure/temperature operating condition within the approved equipment envelope, with deviations recorded.],
+  [Controlled], [Brake-load sequence], [Same predeclared sequence of load points and stabilization criteria at each temperature.],
   [Controlled], [Measurement interval], [Same steady-state measurement duration and trial procedure for all treatments.],
 )
 
@@ -435,29 +457,31 @@ The energy boundary will include the WCO fuel and the external electrical inputs
 #table(
   columns: (1.25fr, 1.35fr, 1.4fr),
   table.header(repeat: true, [*Instrument / equipment*], [*Measurement or function*], [*Minimum requirement*]),
-  [Calibrated temperature sensors (e.g., thermocouples or RTDs)], [WCO at heater outlet and burner inlet, combustion chamber where required, exhaust gas, feedwater, and steam.], [Range and accuracy suitable for the selected application; sensor placement documented.],
-  [Pressure gauge and pressure transducer], [Boiler operating pressure and relevant fuel/air pressures.], [Suitable pressure rating, calibration, and independent overpressure protection.],
-  [WCO reservoir on load cell with variable-speed positive-displacement metering pump (candidate)], [Continuous fuel delivery with gravimetric mass-loss feedback and independent verification.], [Pump compatible with WCO viscosity, temperature, and pressure; calibrate across all treatment conditions and isolate the load cell from vibration.],
+  [Calibrated temperature sensors (e.g., thermocouples or RTDs)], [WCO immediately upstream of the atomizer, heater outlet, exhaust gas, feedwater, and steam as required.], [Range and accuracy suitable for the application; sensor location and response time documented.],
+  [Pressure gauge and pressure transducer], [Boiler and steam-expander inlet pressure, plus relevant fuel/air pressures.], [Suitable pressure rating, calibration, and independent overpressure protection.],
+  [WCO reservoir on load cell with variable-speed positive-displacement metering pump (candidate)], [Continuous fuel delivery with gravimetric mass-loss feedback and independent verification.], [Pump compatible with WCO viscosity, temperature, and pressure; calibrate across treatment conditions and isolate the load cell from vibration.],
+  [Brake/dynamometer with calibrated torque transducer or reaction-arm force sensor], [Apply controlled load and measure shaft torque.], [Suitable torque/load range, calibration traceability, known perpendicular arm geometry if force-based, secure mounting, and adequate brake heat rejection. Final arrangement is subject to facility and design review.],
+  [Tachometer or rotary encoder], [Measure expander shaft speed synchronously with torque.], [Calibrated/verified speed range and a common time base with torque and other channels.],
   [Air-flow measurement device], [Combustion-air supply.], [Calibrated and suitable for the selected flow range.],
   [Feedwater measurement device], [Feedwater mass supplied and inlet condition.], [Calibrated flow measurement or gravimetric measurement.],
   [Steam mass-flow meter or condenser and condensate collection balance], [Steam mass rate.], [Device rated for pressure and temperature; condensate method must demonstrate complete capture for the measurement interval.],
-  [Steam-quality / condition measurement equipment], [Steam state and, where applicable, wet-steam dryness fraction.], [Candidate: representative sampling probe, separator, insulated throttle, downstream absolute pressure/temperature sensors, and mass balances for separated liquid and condensate. Accept throttling data only when the outlet is measurably superheated; otherwise use a validated alternative. Never infer quality from saturation pressure and temperature alone.],
-  [True-power analyzer], [Real electrical power and energy consumed by the preheater, blower, pumps, ignition, and controls.], [Measure real power/energy over the same interval as thermal performance; account for power factor and non-sinusoidal loads rather than using nameplate ratings.],
-  [Stopwatch or synchronized data logger], [Trial timing and sensor recording.], [Consistent time base and stored records for every independent run.],
+  [Steam-quality / condition measurement equipment], [Steam state and, where applicable, wet-steam dryness fraction.], [Representative sampling and a validated calorimeter or alternative; accept throttling data only when the outlet is measurably superheated.],
+  [True-power analyzer], [Real electrical power and energy consumed by the preheater, blower, pumps, ignition, and controls.], [Measure real power/energy over the same interval as shaft output; account for power factor and non-sinusoidal loads rather than using nameplate ratings.],
+  [Calibrated mass balance and synchronized data logger], [Fuel mass, auxiliary energy, timing, and sensor recording.], [Consistent time base and stored raw records for every independent run.],
   [Exhaust temperature sensor], [Supporting exhaust temperature.], [Fixed and documented measurement location.],
   [Gas analyzer (only if emissions are added as an approved outcome)], [Concentrations of specified exhaust species.], [Calibrated analyzer and sampling protocol; not assumed available or included in the core study.],
 )
 
-Instrument models, ranges, serial numbers, calibration dates, and stated accuracies will be recorded in the final laboratory protocol. The presence of an instrument on this proposed list does not mean it has already been acquired or calibrated.
+Louis (2017) documents a small reciprocating steam engine tested with a rope-brake dynamometer, using measured force difference and effective radius to calculate torque and then torque and rotational speed to calculate brake power. This is a method precedent, not a specification for the present apparatus. The final measurement chain may use an inline torque transducer or a calibrated reaction-arm force sensor, depending on verified equipment access and the approved mechanical design. Instrument models, ranges, serial numbers, calibration dates, stated accuracies, and mounting geometry will be recorded in the final laboratory protocol. The presence of an instrument on this proposed list does not mean it has already been acquired or calibrated.
 
 == Experimental Procedure
 
 === Phase 1. Design Review and Safety Approval
 
-1. Prepare the system diagram, preliminary heat balance, fuel-delivery concept, instrumentation plan, and proposed operating envelope.
+1. Prepare the system diagram, preliminary heat balance, fuel-delivery concept, steam-expander/brake measurement plan, instrumentation plan, and proposed operating envelope.
 2. Obtain adviser review and engage a licensed Professional Mechanical Engineer (PME) to take the responsible charge required for mechanical designs and plans under Republic Act No. 8495, Sections 33(a) and 35. Confirm the prototype's classification, permit pathway, and inspection/testing requirements with the DOLE Regional Office under Rule 1160 before finalizing the design or beginning fabrication.
 3. Confirm the fabrication and test location, available utilities, ventilation, fire protection, emergency shutdown arrangements, and access controls.
-4. Finalize the equipment design, materials, pressure ratings, controls, and test procedure only after the safety review. No improvised welded tank will be treated as an acceptable pressure vessel.
+4. Finalize the boiler, expander, brake, materials, pressure ratings, controls, and test procedure only after the safety review. No improvised welded tank will be treated as an acceptable pressure vessel. Do not assume that an existing trainer may be retrofitted without manufacturer, PME, and institutional approval.
 
 === Phase 2. Feedstock Collection and Characterization
 
@@ -469,114 +493,136 @@ Instrument models, ranges, serial numbers, calibration dates, and stated accurac
 
 === Phase 3. Instrument Calibration and Preliminary Operation
 
-1. Check the calibration status and operating range of the temperature, pressure, mass, flow, timing, and electrical energy instruments.
-2. Select and calibrate a continuous fuel-mass-flow control arrangement. The candidate arrangement is a WCO-compatible variable-speed positive-displacement pump with feedback from a load-cell-mounted fuel reservoir. Establish the target mass-flow rate before the definitive trials. Use the load-cell mass-loss signal over a validated averaging interval to adjust pump speed, then independently verify the delivered mass over timed steady-state intervals at each treatment temperature and operating pressure. Set the allowable deviation from the target before testing, based on the controller's demonstrated repeatability, measurement uncertainty, and the smallest practically meaningful treatment effect; record the basis and every out-of-tolerance interval. Confirm that the pump, seals, lines, fittings, and pressure-relief/bypass arrangement are suitable for the actual hot-WCO service and maximum downstream pressure. Do not treat intermittent timed solenoid dosing as constant flow unless its delivery and stability have been validated.
-3. Confirm that combustion-air supply, feedwater inlet temperature, water level, and boiler operating condition can be held at the prescribed settings.
-4. Conduct preliminary operation under qualified supervision to confirm stable operation and establish the measurement window. Use these trials to refine the three temperature levels; do not include preliminary commissioning runs as experimental replicates unless the protocol explicitly defines them as such.
-5. Confirm the steam measurement arrangement and the method for determining steam state or quality before using steam enthalpy in the efficiency calculation.
+1. Check the calibration status and operating range of the temperature, pressure, mass, flow, timing, electrical, torque/force, and rotational-speed instruments.
+2. Calibrate or verify the torque/force measurement chain over the intended load range. For a reaction arm, measure the perpendicular distance from the shaft axis to the force line of action; for a rope brake, document the effective radius and both force channels. Verify zero, tare, alignment, mounting stiffness, and repeatability. Calibrate or verify the tachometer/encoder and synchronize its time base with torque, fuel mass, and auxiliary power.
+3. Select and calibrate a continuous fuel-mass-flow control arrangement. The candidate arrangement is a WCO-compatible variable-speed positive-displacement pump with feedback from a load-cell-mounted fuel reservoir. Establish the target mass-flow rate before the definitive trials. Use the load-cell mass-loss signal over a validated averaging interval to adjust pump speed, then independently verify delivered mass over timed steady-state intervals at each treatment temperature and operating pressure. Set the allowable deviation from the target before testing, based on demonstrated controller repeatability, measurement uncertainty, and the smallest practically meaningful treatment effect; record the basis and every out-of-tolerance interval.
+4. Confirm that the combustion-air supply, feedwater inlet condition, boiler water level, steam-expander inlet condition, and brake/dynamometer load can be held at the prescribed settings. Confirm that the brake can safely reject the absorbed mechanical energy over the intended load sweep.
+5. Conduct preliminary operation under qualified supervision to confirm stable operation, measurement synchronization, and a safe continuous operating envelope. Use these trials to refine the three temperature levels and the common load sequence; do not include commissioning runs as independent experimental replicates unless the approved protocol explicitly defines them as such.
+6. Confirm the steam measurement arrangement and the method for determining steam state or quality before using steam properties in any supporting energy-balance calculation.
 
 === Phase 4. Controlled Experimental Trials
 
-1. Prepare the system for a trial and verify that safety interlocks, water-level controls, pressure relief devices, and emergency shutdown functions are operational.
-2. Set the WCO preheater to the assigned treatment level. Measure the actual WCO temperature immediately upstream of the atomizer.
-3. Use the validated fuel-delivery controller to maintain the prescribed WCO mass-flow target; independently verify and record the actual gravimetric mass-flow rate, combustion-air supply, and feedwater conditions. Record deviations from every controlled setting.
-4. Ignite and operate the burner according to the approved standard operating procedure. Do not bypass flame-safeguard or pressure-protection devices.
+1. Prepare the system for a trial and verify that safety interlocks, water-level controls, pressure-relief devices, overspeed protection where required, brake cooling, and emergency shutdown functions are operational.
+2. Set the WCO preheater to the assigned treatment level. Measure actual WCO temperature immediately upstream of the atomizer.
+3. Use the validated fuel-delivery controller to maintain the prescribed WCO mass-flow target; independently verify and record actual gravimetric mass flow, combustion-air supply, and feedwater/steam-expander inlet conditions. Record deviations from every controlled setting.
+4. Ignite and operate the burner according to the approved standard operating procedure. Startup-only pilot fuel, if used, will be measured and reported separately. If any pilot or co-fuel continues during the steady-state interval, its mass flow and heating value will be measured and included in the fuel-energy input.
 5. Allow the system to reach the predetermined steady-state condition. Record the start and end of the steady-state measurement interval.
-6. During the measurement interval, record burner-inlet fuel temperature, WCO mass consumed, air-flow condition, feedwater mass and temperature, boiler pressure and temperature, steam mass or condensate mass, auxiliary electrical energy, exhaust-gas temperature, and stability events. Also record any blowdown, venting, pressure-relief discharge, leakage, or condensate not recovered.
-7. End the test using the approved shutdown and depressurization procedure. Allow the apparatus to return to the defined starting condition, including boiler water inventory and thermal condition, before the next independent trial. Record the reset procedure and any carryover that cannot be eliminated.
-8. Repeat the procedure for all three temperature levels using the replicate count established by the approved a priori power analysis. Randomize treatment order where practical. Any three-to-five-run-per-level shakedown is preliminary and must not be counted as the definitive experimental sample unless the approved protocol explicitly includes it.
+6. Apply the same predeclared brake-load sequence at each WCO temperature. At each valid load point, record shaft torque, rotational speed, WCO mass consumed, auxiliary real power, steam mass flow and inlet state, exhaust temperature, and stability events. Maintain each point long enough to meet the predeclared steady-state criterion; do not treat a transient peak as sustained shaft power.
+7. Record blowdown, venting, pressure-relief discharge, leakage, condensate not recovered, fuel-feed interruptions, flameouts, nozzle-clogging events, brake temperature, and any departure from the approved operating envelope.
+8. Determine the maximum sustained brake/shaft power for the temperature treatment from the valid load points. Calculate fuel-to-shaft efficiency at the corresponding maximum-power point using the synchronized fuel and auxiliary energy inputs.
+9. End the test using the approved shutdown and depressurization procedure. Allow the apparatus to return to the defined starting condition, including boiler water inventory and thermal condition, before the next independent trial. Randomize temperature order where practical and repeat the full independent cycle for the approved number of runs.
 
 === Phase 5. Data Screening and Analysis
 
-1. Check recorded data for missing values, sensor faults, timing inconsistencies, leaks, interruptions, deviations from controlled conditions, and unmeasured blowdown or venting.
-2. Calculate mass-flow rates, steam-generation rate, specific fuel consumption, useful steam-energy rate, and overall system efficiency for each independent trial.
-3. Summarize each response by treatment using the mean and sample standard deviation, with individual trial values displayed where practical.
-4. Compare the three temperature treatments using an appropriate statistical procedure only when the independent-trial data and its assumptions support that procedure.
+1. Check recorded data for missing values, sensor faults, timing inconsistencies, leaks, interruptions, deviations from controlled conditions, brake overheating, and unmeasured fuel or auxiliary inputs.
+2. Calculate torque, shaft power, maximum sustained shaft power, fuel-energy input rate, auxiliary power, fuel-to-shaft efficiency, specific WCO consumption, steam mass flow, and supporting steam-side energy rate for each independent run.
+3. Summarize the individual run values and measurement uncertainty by temperature and load point. Plot shaft power against brake load and fuel-to-shaft efficiency against load; identify the maximum valid sustained power for each temperature.
+4. Compare the temperature treatments using inferential statistics only if the approved independent-run design and data support the required assumptions and generalization. Otherwise, present the study as an exploratory engineering experiment and emphasize measured differences, repeatability, uncertainty, and practical effect sizes.
 
 == Data Reduction and Calculations
 
-=== Steam-Generation Rate
+=== Shaft Torque and Rotational Speed
 
-The steam-generation rate will be calculated from the measured steam mass over the steady-state measurement interval:
+For a calibrated torque transducer, use its corrected torque reading after applying the documented zero and calibration corrections. For a reaction-arm arrangement:
+
+#align(center)[$tau = F r_(perp)$]
+
+where $F$ is the calibrated force component perpendicular to the arm (N) and $r_(perp)$ is the measured perpendicular distance from the shaft axis to the force line of action (m). For a rope-brake arrangement with two measured rope-side forces:
+
+#align(center)[$tau = (F_1 - F_2) r$]
+
+where $F_1$ and $F_2$ are the calibrated force readings (N) and $r$ is the effective brake radius (m). Use only the equation that matches the final brake geometry. The force and radius measurement uncertainties will be included in the torque uncertainty.
+
+=== Brake/Shaft Power
+
+Brake/shaft power will be calculated for each synchronized torque and speed observation:
+
+#align(center)[$P_b = tau omega = tau (2 pi N / 60)$]
+
+where $P_b$ is brake/shaft power (W), $tau$ is torque (N m), and $N$ is rotational speed (rev/min). Power in kW is obtained by dividing watts by 1000. The measurement refers to mechanical power at the expander shaft before any generator; generator electrical output is outside the study boundary.
+
+=== Maximum Sustained Shaft Power
+
+For each temperature treatment, maximum sustained shaft power is the highest valid steady-state brake-power value observed across the prescribed load sequence within the approved safe continuous operating envelope. Points affected by instability, protection-device activation, equipment-limit exceedance, sensor fault, or unmeasured interruption will be excluded with a documented reason. A transient peak will not be treated as sustained output. The steady-state duration and acceptance criteria will be fixed during qualified preliminary operation before definitive trials.
+
+=== WCO Mass-Consumption Rate and Specific Consumption
+
+WCO mass-consumption rate will be determined gravimetrically:
+
+#align(center)[$dot(m)_(WCO) = (m_(initial) - m_(final)) / t$]
+
+where the masses are the measured fuel-supply masses before and after the interval and $t$ is the measurement time. Any return flow, leakage, or fuel remaining in a non-weighed part of the system must be considered.
+
+Specific WCO consumption will be calculated as:
+
+#align(center)[$SFC_(WCO) = dot(m)_(WCO) / P_b$]
+
+When mass flow is expressed in kg/h and brake power in kW, the unit is kg/kWh. If additional fuel continues during steady-state operation, its consumption and energy rate will also be reported; WCO-specific consumption will not be misrepresented as total fuel consumption.
+
+=== Fuel-Energy Input Rate and Auxiliary Power
+
+The steady-state fuel-energy input rate will be calculated as:
+
+#align(center)[$dot(E)_(fuel) = dot(m)_(WCO) LHV_(WCO) + sum_j dot(m)_j LHV_j$]
+
+where the summation represents any additional fuel that continues during the steady-state interval. Startup-only pilot fuel will be reported separately and excluded from the steady-state denominator; a pilot or co-fuel that continues during the measurement interval must be included.
+
+External auxiliary electrical input will be the sum of measured real power for each included device:
+
+#align(center)[$dot(E)_(aux) = sum_i P_(aux,i)$]
+
+The devices included in the boundary will be identified before testing. Real power will be measured with a suitable true-power analyzer during the same interval as torque, speed, and fuel mass measurements. Nameplate ratings will not be substituted for measured electrical input.
+
+=== Fuel-to-Shaft Efficiency
+
+Fuel-to-shaft efficiency will be calculated as:
+
+#align(center)[$eta_(fuel-to-shaft) = (P_b / (dot(E)_(fuel) + dot(E)_(aux))) times 100%$]
+
+If WCO is the sole steady-state fuel, the result may be named WCO-to-shaft efficiency. If another fuel continues during steady-state operation, the result must be named mixed-fuel fuel-to-shaft efficiency and include the additional fuel-energy rate. Efficiency will be calculated at the maximum-power operating point for each temperature treatment; values across other load points may also be reported as supporting operating maps. All terms must be expressed in consistent power units.
+
+=== Steam Mass Flow and Supporting Steam-Side Energy Rate
+
+Steam mass-flow rate will be calculated from the measured steam mass over the steady-state interval:
 
 #align(center)[$dot(m)_s = m_s / t$]
 
-where $dot(m)_s$ is steam mass-flow rate (kg/s or kg/h), $m_s$ is the mass of steam generated during the interval (kg), and $t$ is the measurement time (s or h). If steam is fully condensed and weighed, the mass of collected condensate will be used as the steam mass only after the collection arrangement has been checked for capture losses and the same method is applied to all trials. Feedwater, condensate, blowdown, venting, leakage, and changes in boiler water inventory will be recorded so that the steam mass result can be checked against a water mass balance.
+If steam is fully condensed and weighed, collected condensate may represent steam mass only after capture losses are checked and the same method is applied to all trials. Feedwater, condensate, blowdown, venting, leakage, and changes in boiler water inventory will be recorded for a water mass balance.
 
-=== WCO Mass-Consumption Rate
-
-Fuel consumption will be determined gravimetrically:
-
-#align(center)[$dot(m)_f = (m_(f, "initial") - m_(f, "final")) / t$]
-
-where $dot(m)_f$ is WCO mass-consumption rate and $m_(f, "initial")$ and $m_(f, "final")$ are the measured fuel-supply masses before and after the interval. Any return flow, leakage, or fuel remaining in a non-weighed part of the system must be considered in the measurement procedure. A volumetric flow reading alone will not be treated as the primary fuel-consumption measurement.
-
-=== Specific Fuel Consumption
-
-Specific fuel consumption will be calculated as:
-
-#align(center)[$upright("SFC") = dot(m)_f / dot(m)_s$]
-
-The resulting unit will be kg WCO per kg steam when both mass-flow rates are expressed using the same time unit.
-
-=== Useful Steam-Energy Rate
-
-The rate of useful energy transferred to the steam will be calculated from the enthalpy rise of the feedwater:
+For supporting thermal characterization, the steam-side energy rate may be calculated from the enthalpy rise of the feedwater:
 
 #align(center)[$dot(Q)_s = dot(m)_s (h_s - h_("fw"))$]
 
-where $h_s$ is steam specific enthalpy (kJ/kg) at the measured pressure, temperature, and quality or superheat condition, and $h_("fw")$ is feedwater specific enthalpy (kJ/kg) at the measured inlet state. If wet steam is present, the quality $x$ must be determined by a suitable calorimeter or validated mass/energy method and the steam enthalpy evaluated accordingly. The candidate is a combined separating-and-throttling calorimeter: measure the separated liquid mass $m_l$, the condensed mass $m_v$ of the remaining sample, and the downstream pressure and temperature after throttling. When the downstream state is measurably superheated, determine the partially dried sample quality from isenthalpic throttling:
-#align(center)[$x_t = (h(p_t,T_t) - h_f(p_s)) / h_("fg")(p_s)$]
-Then recover the original sample quality:
-#align(center)[$x = (m_v / (m_v + m_l)) x_t$]
-(Rozzia et al., 2011). The ENEA report recommends at least 5 °C of downstream superheat for confidence; the project's final acceptance margin must be set from the selected sensor uncertainty and operating range. Pressure and temperature at saturation do not determine the dryness fraction because they are not independent state variables in the two-phase region. The study will not assume $x = 1$ without evidence. If the facility cannot measure steam quality, the protocol must either adopt a validated alternative energy-balance method or explicitly limit the efficiency claim rather than silently treating wet steam as dry saturated steam. Steam properties will be obtained from an accepted steam table or formulation.
-
-=== Overall System Energy Efficiency
-
-Overall system energy efficiency will be calculated using a consistent energy-rate basis:
-
-#align(center)[$eta_("system") = (dot(Q)_s / (dot(m)_f times upright("LHV")_("WCO") + dot(E)_("aux"))) times 100%$]
-
-where $dot(m)_f times upright("LHV")_("WCO")$ is the WCO chemical-energy input rate and $dot(E)_("aux")$ is the external auxiliary electrical power input rate. The numerator and denominator must use compatible units. For example, if mass-flow rates are in kg/s and LHV is in kJ/kg, the fuel-energy rate is in kW; auxiliary electrical power must also be expressed in kW. If mass-flow rates are in kg/h, the energy rates may be kept in kJ/h and electrical power must be converted using 1 kW = 3,600 kJ/h.
-
-The auxiliary-energy term will include the electrical power consumed by the WCO preheater, combustion-air blower, fuel pump, feedwater pump, ignition system, controls, and any other equipment explicitly included within the chosen system boundary. Real power will be measured during each trial with a suitable true-power analyzer rather than inferred from nameplate ratings. Where the preheater is supplied by recovered combustion heat rather than external electricity, the researchers will state this arrangement and adjust the energy boundary so that recovered heat is not counted twice.
+where $h_s$ is steam specific enthalpy at the measured pressure, temperature, and quality or superheat condition, and $h_("fw")$ is feedwater specific enthalpy. If wet steam is present, quality must be determined by a suitable calorimeter or validated method. The candidate separating-and-throttling calorimeter and its acceptance limitations are described by Rozzia et al. (2011). Steam properties will be obtained from an accepted steam table or formulation. This steam-side quantity is a supporting energy-balance measure and is not substituted for directly measured shaft power in the useful-output calculation.
 
 === Combustion-Stability Indicators
 
-Combustion stability will be described using recorded events rather than subjective visual labels alone. For each trial, the researchers will record total operating time, uninterrupted operating duration, number of flameouts, number and total duration of fuel-feed interruptions, and number of nozzle-clogging events. The observation method and event definitions will be fixed before trials. Exhaust-gas temperature will be measured at the same location for all treatments. These measurements do not replace exhaust-gas composition analysis and will not be used to claim pollutant reduction.
+For each trial, record total operating time, uninterrupted operating duration, number of flameouts, number and total duration of fuel-feed interruptions, and number of nozzle-clogging events. Define the observation method and event criteria before trials. Exhaust-gas temperature will be measured at the same location for all treatments. These measurements do not replace exhaust-gas composition analysis and will not be used to claim pollutant reduction.
 
 == Statistical Treatment
 
-For each independent trial, the primary and supporting response variables will be calculated using the same definitions and measurement intervals. The arithmetic mean and sample standard deviation will summarize each response for $T_1$, $T_2$, and $T_3$:
+For each independent run, calculate torque, rotational speed, brake power, maximum sustained brake power, fuel-energy input rate, auxiliary power, fuel-to-shaft efficiency, specific WCO consumption, and supporting steam variables from the synchronized raw measurements. Preserve the individual run values and the complete shaft-power-versus-load response; do not report only a treatment average or a single selected operating point.
 
-#align(center)[
-  $bar(X) = (sum_i X_i) / n$
-  $s = sqrt((sum_i (X_i - bar(X))^2) / (n - 1))$
-]
+For each temperature and load point, report the individual observations, arithmetic mean, sample standard deviation, and measurement uncertainty where the number and quality of independent runs permit. For the primary response, compare the maximum sustained shaft power identified from the same prescribed load sequence at each temperature. For the secondary response, compare fuel-to-shaft efficiency at the corresponding maximum-power point. Plot shaft power against brake load and fuel-to-shaft efficiency against load, and identify the maximum valid continuous operating point.
 
-where $X_i$ is the measured response from independent trial $i$ and $n$ is the number of trials in the treatment group.
-
-For each primary response variable, a one-way analysis of variance (ANOVA) will be considered to test whether mean outcomes differ among the three preheating-temperature levels. The treatment factor will be temperature, with three groups ($T_1$, $T_2$, $T_3$). The replicate count will be determined through an a priori power analysis using pilot estimates of within-group variance and a pre-specified minimum practically important difference for each primary outcome. The calculation will account for three temperature groups and both primary outcomes; for conservative planning, the per-outcome significance level will be $alpha=0.025$ using a Bonferroni allocation, while the final two primary-outcome p-values will be adjusted using the Holm step-down procedure. A preliminary planning range of three to five independent runs per temperature may be used for apparatus shakedown, but it is not assumed to provide adequate statistical power. If the final resource-constrained design remains at three to five runs per level, the study will be explicitly framed as exploratory, report effect sizes and confidence intervals, and avoid claiming that a nonsignificant result proves no effect. The final sample size and analysis plan will be approved with the research adviser/statistician before definitive data collection. Repeated readings within one run will not increase the number of independent observations.
-
-Before using conventional one-way ANOVA, the researchers will inspect residual plots and assess the approximate normality of residuals and homogeneity of variance. Given the small planned sample size, such checks will be interpreted cautiously and not treated as definitive proof of assumptions. If variance homogeneity is not supported, Welch’s ANOVA may be considered. If the data are strongly non-normal or the assumptions cannot reasonably be defended, a suitable non-parametric comparison such as Kruskal–Wallis may be considered, with appropriate pairwise procedures if an overall difference is found. If a parametric overall test is significant and its assumptions are satisfied, a suitable post-hoc multiple-comparison procedure such as Tukey’s HSD will identify which temperature pairs differ.
-
-The two primary outcomes will be analyzed separately. An independent trial will be a separate startup–steady-state–shutdown cycle after the apparatus has returned to its defined starting condition. Treatment order will be randomized where practical; if test day or WCO batch creates a material block effect, the statistical model will account for it rather than assuming all observations are exchangeable. The researchers will state the significance level and account for the fact that two primary hypotheses are being tested, for example through a Holm adjustment. Supporting outcomes will primarily be summarized descriptively; inferential analysis of event counts will be used only if the number of independent trials and event frequencies support it. If only three trials per temperature can be completed, statistical power will be limited and conclusions will be framed as preliminary. A final sample-size justification should be made using pilot variability and adviser/statistical consultation before the definitive experiment.
+Engineering calculations and uncertainty propagation are primary. Inferential testing is not used to calculate torque, shaft power, fuel-to-shaft efficiency, or any other quantity that is directly determined from measured variables. A regression or group-comparison procedure will be selected only if a predeclared research question requires population-level generalization and the independent-run design, sample size, and residual behaviour support that procedure. No default one-way ANOVA, Bonferroni adjustment, or generic a priori power-analysis requirement is imposed. If the resource-constrained design cannot support reliable inference, conclusions will be framed as an exploratory engineering evaluation and will emphasize measured response, repeatability, uncertainty, and practical effect size.
 
 == Reliability, Validity, and Quality Control
 
-- Use the same characterized WCO batch, preparation procedure, burner configuration, and measurement definitions across all temperature treatments.
-- Locate the burner-inlet temperature sensor close to the atomizer and record actual temperature throughout the steady-state interval.
-- Calibrate or verify mass, flow, temperature, pressure, timing, and electrical instruments before testing; retain calibration records.
-- Maintain WCO mass-flow using the validated continuous control arrangement, verify it independently by gravimetric measurement, and document deviations from the target setting.
-- Use a consistent start-up, stabilization, measurement, and shutdown procedure for every trial.
-- Record raw observations, not only calculated averages. Preserve trial-level data and note any excluded trial with a documented reason.
+- Use the same characterized WCO batch, preparation procedure, burner/atomizer configuration, fuel mass-flow target, combustion-air setting, steam-expander inlet condition, brake-load sequence, and measurement definitions across all temperature treatments.
+- Locate the WCO temperature sensor immediately upstream of the atomizer and record actual temperature throughout each steady-state load point.
+- Calibrate or verify torque/force, lever-arm geometry, rotational speed, mass, flow, temperature, pressure, timing, and electrical instruments before testing; retain calibration records.
+- Verify the complete torque-speed chain over the intended load and speed ranges. Synchronize torque, speed, WCO mass, auxiliary real power, and steam-condition measurements to a common time base.
+- Maintain WCO mass flow using the validated continuous control arrangement, verify it independently by gravimetric measurement, and document deviations from the target.
+- Use the same load sequence and stabilization criteria at each temperature. Record brake temperature and ensure the brake can reject the absorbed energy without thermal drift or unsafe operation.
+- Use a consistent startup, stabilization, measurement, load-change, shutdown, and reset procedure for every independent run.
+- Record raw observations, not only calculated averages. Preserve trial-level data and note any excluded operating point or trial with a documented reason.
 - Use independent experimental runs as replicates and do not treat repeated sensor readings from one run as separate experiments.
-- Measurement uncertainty will be evaluated following JCGM 100:2008 and its 2026 amendment on nonlinearity in measurement models (Joint Committee for Guides in Metrology [JCGM], 2008, 2026). The uncertainty budget will include calibration, resolution, repeatability, drift, and uncertainty in fuel properties. Combined uncertainty will be propagated through the steam-energy rate and overall-efficiency equations, including covariance where material. The final model and coverage factor will be stated after instrument models and ranges are selected.
-- Validate the steam collection or flow measurement method and confirm the steam thermodynamic state before calculating efficiency.
+- Evaluate measurement uncertainty following JCGM 100:2008 and its 2026 amendment on nonlinearity in measurement models (Joint Committee for Guides in Metrology [JCGM], 2008, 2026). The uncertainty budget will include torque or force calibration, effective arm radius, speed measurement, repeatability, drift, WCO mass, fuel heating value, auxiliary power, and relevant temperature/pressure measurements. Propagate uncertainty through brake power and fuel-to-shaft efficiency, including covariance where material.
+- Validate the steam mass-flow and state-measurement arrangement before using steam properties in supporting energy-balance calculations.
 - Close a water/steam mass balance for each trial, accounting for feedwater, recovered condensate/steam, blowdown, venting, leakage, and change in boiler inventory; flag trials with unquantified losses.
 - Define an independent run as a separate startup–steady-state–shutdown cycle after the apparatus returns to specified starting conditions. Randomize treatment order and block by day or WCO batch where material variation is present.
 
-#pagebreak()
 == Safety Considerations
 
 Pressurized steam-generation equipment presents risks of rupture, scalding, fire, and stored-energy release. DOLE Rule 1160 defines a steam boiler as a closed vessel in which steam or other vapor is intended to be generated above atmospheric pressure by fire, combustion products, electricity, or another heat source (Department of Labor and Employment [DOLE], 2001). Because the proposed system is intended to generate steam in a closed vessel, it appears likely to fall within this definition; the researchers must obtain confirmation of its classification and the applicable permit pathway from the DOLE Regional Office before design finalization or fabrication. Rule 1162 requires a permit before a boiler is installed or operated and requires applications for locally fabricated boilers to include design drawings, computations, and specifications. Rule 1162.01 adopts the latest revisions of the ASME Boiler and Pressure Vessel Code, ASME Code for Pressure Piping, API Code for Petroleum Gases and Liquids, ISO Code, and PSME Code for relevant fabrication, inspection, and testing. The inspection and test provisions in Rule 1162.02 were amended by DOLE Department Order No. 74-05; the applicable current inspection, testing, and permit requirements must be confirmed with the DOLE Regional Office before proceeding (DOLE, 2005).
@@ -597,6 +643,8 @@ Ali, I. F. (2024). *Pengaruh penggunaan filter zeolit pada minyak jelantah terha
 Asmoro, P. T., Usman, D., Hadisantoso, F. S., Nurcahyo, D., & Sopanji, G. S. (2025). Efficiency and electrical power consumption of Prototype-2 gasification stove fueled by used cooking oil. *R.E.M. (Rekayasa Energi Manufaktur) Jurnal, 10*(2), 187–194. https://doi.org/10.21070/rem.v10i2.1779
 
 Balaria, F. E., Pascual, M. P., Crisostomo, V. S., Reyes, C. J., & Cawagas, G. D. (2021). Disposal of waste cooking oil of restaurants and eateries: A potential hazard to the environment. *International Journal of Advanced Engineering, Management and Science, 7*(1), 16–18. https://doi.org/10.22161/ijaems.71.3
+
+Bassett, T. E. (2013). *Waste oil electrical generation systems* (U.S. Patent No. 8,344,528 B2). United States Patent and Trademark Office. https://patents.google.com/patent/US8344528B2/en
 
 Beron, G. C., Faina, A. J. M., Onal, M. K. S., Joco, R. A., & Paralejas, F. A., Jr. (2024). Potentials of waste cooking oil from vacuum fryer as biodiesel. *Agricultural Engineering International: CIGR Journal, 26*(4), 105–116. https://cigrjournal.org/index.php/Ejounral/article/view/9299
 
@@ -630,6 +678,8 @@ Kaushik, L. K., & Muthukumar, P. (2020). Thermal and economic performance assess
 
 Lefebvre, A. H., & McDonell, V. G. (2017). *Atomization and sprays* (2nd ed.). CRC Press.
 
+Louis, M. S. A. R. (2017). *Performance of micro steam engine* [Bachelor of Engineering project report, Universiti Sains Malaysia]. USM Institutional Repository. https://eprints.usm.my/53848/
+
 Magnaye, R. C., Briones, C. F. B., Fillartos, W. R. L., Otsuki, M. E., & Rada, F. A. (2024). Optimization of aerated biodiesel production from selected waste cooking oils using a CuO/CaO catalyst derived from kuhol (Sulcospira) shells. *International Research Journal on Innovations in Engineering, Science and Technology, 10*(2), 45–55. https://ojs.batstate-u.edu.ph/index.php/IRJIEST/article/view/115
 
 Magnaye, R. C., Repollo, N. A. M., Manarin, S. M. P., Mendoza, D. M. Z., & Regondola, E. D. (2023). Design and development of a portable biodiesel reactor using aeration-assisted alkali catalyzed transesterification of waste cooking oil. *International Research Journal on Innovations in Engineering, Science and Technology, 9*, 6–12. https://ojs.batstate-u.edu.ph/index.php/IRJIEST/article/view/91
@@ -645,11 +695,15 @@ Republic Act No. 8495, Philippine Mechanical Engineering Act of 1998, 10th Cong.
 
 Rozzia, D., Toti, A., Tarantino, M., Gramiccia, L., Vitale Di Maio, D., & Giannetti, F. (2011, September). *Double-wall bayonet tube steam generator for LFR application: Preliminary characterization* (Report NNFISS-LP3-032; RdS/2011/50). ENEA/CIRTEN. https://iris.enea.it/retrieve/dd11e37c-d7e6-5d97-e053-d805fe0a6f04/NNFISS-LP3-032.pdf
 
+Saputro, B. A., Khoirina, N., Aji Nugroho, R. A., Richard, R., Wang, W.-C., & Surjosatyo, A. (2026). Optimization of preheated diesel–waste cooking oil blend on performance and fuel consumption in 4-stroke diesel engines using response surface methodology. *Fuel, 416*, Article 138536. https://doi.org/10.1016/j.fuel.2026.138536
+
 Simpao, F., Estrera, A., Despares, P., & Deluao, J. V. (2026). Experimental study on the use of blended waste oils as TOYA stove fuel: Emission and efficiency analysis. *E3S Web of Conferences, 691*, 02005. https://doi.org/10.1051/e3sconf/202669102005
 
 Siricharoenpanich, A., Juntarakod, P., & Naphon, P. (2026). The model and burner development for crude glycerol and used vegetable mixing: Cube mushroom steaming oven. *Eng, 7*(2), 56. https://doi.org/10.3390/eng7020056
 
 Sudarno, S., Wahyuni, N. S., & Rahmatulloh, A. E. (2025). Optimizing used oil stove performance with various fuel types and preheating systems. *TURBO: Jurnal Program Studi Teknik Mesin, 14*(1), 180–189. https://doi.org/10.24127/trb.v14i1.4106
+
+Thillen, T. V. (2012). *External combustion steam engine electrical generator* (International patent publication No. WO2012178081A1). World Intellectual Property Organization. https://patents.google.com/patent/WO2012178081A1/en
 
 Turns, S. R. (2012). *An introduction to combustion: Concepts and applications* (3rd ed.). McGraw-Hill.
 
