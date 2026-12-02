@@ -1,7 +1,7 @@
 ---
 name: Agent inbox message
 about: Send a direction, correction, constraint, or task to the active research agent
-title: "[AGENT INBOX] "
+title: "[AGENT INBOX] - <short topic>"
 labels: []
 assignees: []
 ---
