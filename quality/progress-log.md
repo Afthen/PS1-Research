@@ -1529,3 +1529,10 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 
 - Updated the root README and canonical project context to point to the current Typst preview source commit `b5ebb13e584cf625730cb24052c6ce415e049cec`, which contains the M-106 manuscript correction.
 - Verified against the `typst-preview` branch README and successful Typst CI run 46899929349. Earlier preview SHAs remain in dated history as historical build records.
+
+
+## 2026-12-02 — M-02 calorimeter acceptance wording clarified
+
+- Rechecked the steam-quality measurement recommendation against Rozzia et al. (2011), ENEA/CIRTEN report NNFISS-LP3-032, pp. 89–93.
+- Clarified the manuscript's wet-steam method: separator followed by throttling; the throttled sample must be demonstrably superheated; the report's ≥5 °C downstream-superheat value is a confidence reference, not a fixed boiler/expander setpoint; the project's actual acceptance margin must be set from sensor uncertainty and operating range. If superheat cannot be demonstrated, the throttling result is invalid and quality remains undetermined unless another validated method is used.
+- Updated M-02, the canonical project context, and the Phase 03 execution status. This is a method-text clarification only; pressure range, representative sampling, rated components, instrument ranges, uncertainty, and PME/DOLE approval remain unresolved. Typst CI is triggered by the manuscript source update; no visual review or layout work was performed under issue #22.
