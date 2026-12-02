@@ -1,6 +1,6 @@
 # Methodology hardening recommendations
 
-**Status:** Candidate methods only. These recommendations are not approved design specifications. Confirm feasibility, standards applicability, and safety with the adviser, laboratory, DOLE Regional Office, and a licensed Professional Mechanical Engineer (PME) before incorporating them into the formal methodology.
+**Status:** Candidate methods only. These recommendations are not approved design specifications. The researcher has selected measured mechanical shaft power as the useful output and excluded an electrical generator; see `engineering/shaft-power-measurement-plan.md`. Confirm feasibility, standards applicability, and safety with the adviser, laboratory, DOLE Regional Office, and a licensed Professional Mechanical Engineer (PME) before incorporating them into the formal methodology.
 
 ## 1. Fuel mass-flow control
 
@@ -51,11 +51,13 @@ Choose the calorimeter only after the target pressure and expected steam conditi
 
 ## 3. Overall system energy boundary
 
-A candidate definition is:
+The primary system boundary is now fuel-to-shaft:
 
 ```
-η_sys = Q̇_s / (ṁ_f LHV + ΣP_aux)
+η_fuel-to-shaft = P_brake / (ṁ_f LHV_WCO + ΣP_aux)
 ```
+
+where brake power is measured from shaft torque and speed. Steam-energy rate may be reported as a supporting boiler/expander input only when steam flow and thermodynamic state are measured defensibly. Do not call the steam enthalpy rate the final useful output.
 
 Include all external electrical loads inside the declared boundary: WCO preheater (if electrically heated), fuel pump, combustion-air blower, feedwater pump, ignition, PLC, and material control electronics. Use a true-power analyzer during each steady-state trial; do not substitute nameplate ratings or infer AC power from current alone without accounting for power factor and waveform.
 
@@ -92,7 +94,7 @@ Flash point alone is not a complete safety limit. Assess hot surfaces, vapor spa
 
 ## 6. Experimental design and statistical plan
 
-- Use pilot data to estimate variance for steam-generation rate and system efficiency.
+- Use pilot data to estimate variance for brake/shaft power and fuel-to-shaft efficiency.
 - Define the smallest practically meaningful treatment difference before calculating sample size.
 - Select replicate count using power analysis; do not assume three runs are sufficient.
 - Randomize treatment order. If test day, WCO batch, or apparatus startup varies materially, consider blocking and include the block in the analysis.
@@ -103,7 +105,7 @@ Flash point alone is not a complete safety limit. Assess hot surfaces, vapor spa
 
 ## 6A. Sample-size sensitivity for two primary outcomes (illustrative only)
 
-The study has two primary outcomes. For conservative planning, use a Bonferroni per-outcome significance level of $\\alpha=0.025$ to keep the family-wise Type I error at or below 0.05 across the two primary hypotheses. The final analysis may apply the less-conservative Holm step-down adjustment, but the power calculation should not assume that both outcomes will be powered at the unadjusted 0.05 level.
+The revised study has two primary outcomes: brake/shaft power and overall fuel-to-shaft efficiency. For conservative planning, use a Bonferroni per-outcome significance level of $\\alpha=0.025$ to keep the family-wise Type I error at or below 0.05 across the two primary hypotheses. The final analysis may apply the less-conservative Holm step-down adjustment, but the power calculation should not assume that both outcomes will be powered at the unadjusted 0.05 level.
 
 For a balanced one-way fixed-effects ANOVA with three independent groups, the following approximate per-group sample sizes achieve at least 80% power at $\\alpha=0.025$ for the stated Cohen's $f$ values:
 
@@ -188,3 +190,27 @@ The proposed system's intended closed-vessel generation of steam above atmospher
 ## Flash-point interpretation and preheat limit
 
 Flash point is a flammability indicator under a specified test method; it is not by itself a safe maximum WCO operating temperature. Set the three burner-inlet treatment temperatures only after the feedstock's closed-cup flash point, vapor-generation risk, hot-surface/ignition exposure, oxygen ingress, pressure, pump/seal/line material compatibility, and the qualified PME/process-safety review have been considered. Do not define the maximum setpoint as simply “below flash point.”
+
+
+## 11. Shaft-power measurement for the revised mechanical end-use
+
+The researcher has selected mechanical shaft output under an applied load as the useful end-use and excluded a generator. The candidate architecture and measurement equations are maintained in `engineering/shaft-power-measurement-plan.md`.
+
+Measure torque directly with a calibrated in-line torque transducer, or measure the reaction force of a brake/dynamometer using a calibrated load cell and a known perpendicular arm length:
+
+```
+T = F r_perp
+P_brake = 2*pi*N*T/60
+```
+
+where (F) is reaction force, (r_perp) is the effective moment arm, (N) is shaft speed in rpm, and (T) is torque in N·m. The load-setting/control rule must be the same across WCO-temperature treatments. Select a single feasible load point during pilot testing; a full load-speed map would introduce another experimental dimension and is not part of the current one-factor design.
+
+Overall fuel-to-shaft efficiency is:
+
+```
+eta_fuel-to-shaft = P_brake / (m_dot_f * LHV_WCO + sum(P_aux)) * 100%
+```
+
+The external auxiliary boundary must include the preheater, blower, fuel/feedwater pumps, ignition, controls, cooling-water pump, and any other included load. Steam enthalpy flow is a supporting intermediate-energy measurement, not the final useful output. A separate expander efficiency must not be claimed unless steam mass flow, inlet/exhaust state, and mass/energy boundary are all measured defensibly.
+
+The engine type, brake/dynamometer type, rated pressure, speed, and torque range remain open. Do not select pressure from the research gap; derive it from the chosen expander and a qualified design/code review. Shaft guarding, brake heat rejection, overspeed protection, and condensate/live-steam hazards are mandatory design considerations.
