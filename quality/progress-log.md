@@ -1561,3 +1561,9 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 
 - Added M-106 to the top-level adversarial-finding table and aligned M-08's summary disposition with the manuscript's conditional nonlinearity-aware propagation rule.
 - The detailed M-106 finding remains at the end of the audit; instrument-specific uncertainty quantification is still open.
+
+
+## 2026-12-02 — M-02 Phase 04 tracker synchronization
+
+- Added a discrete Phase 04.6.3c record for the M-02 calorimeter acceptance wording so the sentence-level audit, Phase 03 method gate, and Phase 07 preview record stay linked.
+- Text correction is complete and compiled; physical sampling, pressure-rated hardware, uncertainty-based acceptance, and professional review remain open.
