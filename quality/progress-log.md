@@ -362,3 +362,10 @@ This file is the durable, chronological record of meaningful repository work. Ke
 - The utility detects table grids from the compiled PDF, derives line height and vertical cell padding from row geometry, calibrates natural word spacing by matching current line wraps (0 mismatches across 96 cells), and grid-searches the shared three-column allocation within explicit width bounds.
 - Search from the visually inspected `(1.35fr, 2.35fr, 2.3fr)` layout found `(1.22fr, 2.565fr, 2.215fr)` as the best candidate in the configured search space. On the prior candidate `(1.22fr, 2.56fr, 2.22fr)`, the refined allocation predicts 13.68 pt (0.66%) lower aggregate table-row height. This remains a text-wrap model and requires compile/visual confirmation.
 - Applied the refined common ratio to all four RRL tables in manuscript commit `d63bd631b57fa3ebd26f6ff728fe16761209d368`; Typst CI is being checked before visual acceptance.
+
+
+## 2026-12-02 — Submission artifact cleanup
+
+- Full-document contact-sheet review identified that the internal “Researcher Verification Notes — Not Part of the Submission Copy” page was still appended to the submission PDF and listed in the TOC. Preserved all 13 items in `quality/researcher-verification-notes.md` and removed the section from `manuscript/revised_proposal.typ` so the main PDF is a submission-only artifact.
+- The same full-page review found a standalone closing brace before the references. Traced it to an overly broad previous wrapper replacement and removed it in manuscript commit `c60531d02484c0e741e08d7d29dcc58c3c5e4711`.
+- Notes file commit: `f813c39b8e78928410eee8ec13017e3fa86379ce`; manuscript cleanup commit: `6ed665f7912bcafce07383f14952863973748a84`. Build and final PDF check pending.
