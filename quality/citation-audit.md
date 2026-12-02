@@ -301,3 +301,8 @@ The working manuscript now contains 37 bibliography entries. Four entries were a
 - **Claim support:** The inspected paper describes small reciprocating and Wankel engines tested as steam expanders on a table-top dynamometer; an inline torque transducer measures shaft torque, an optical pulse encoder provides speed/crank-angle signals, pressure/temperature are synchronously acquired, condensate is weighed for mass-flow determination, and a reheater-based analyzer is used because exhaust steam is wet.
 - **Limits:** This is a methods precedent only. It is not WCO-fired, does not investigate atomizer-inlet WCO temperature, and does not establish this project's pressure, power, efficiency, endurance, or safety limits. No numerical result is adopted as a design target.
 - **Manuscript use:** Cited in the Chapter II comparative synthesis and Chapter III measurement-method discussion. It is excluded from the 8-local/7-international core RRL; the bibliography now contains 42 entries.
+
+
+## 2026-12-03 — Chapter I theoretical-framework citation placement (M-139)
+
+A sentence-level check localized citations to the claims they support: Pugazhvadivu and Jeyachandran (2005) for the temperature-dependent viscosity trend; White (2016) for the idealized Hagen–Poiseuille relation; Lefebvre and McDonell (2017) for atomization and dimensionless spray parameters; Turns (2012) for complete-combustion stoichiometry and excess-air ratio; IAPWS (2007) for steam-state properties; and Çengel et al. (2019) for the torque–angular-speed brake-power relation. All six works were already present in the 42-entry bibliography; this change adds no source and does not change the 8-local/7-international core RRL.
