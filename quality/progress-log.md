@@ -1469,7 +1469,7 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 
 - Added explicit unit handling for the supporting steam-side enthalpy-rate equation: kg/s × kJ/kg yields kW; kg/h requires division by 3600 to convert kJ/h to kW.
 - Applied the same note in the methodology recommendations and recorded M-105 as a minor clarity finding. The equation remains a supporting thermal-balance measure, not a substitute for direct shaft power.
-- No visual review performed; manuscript source change will be validated by the existing Typst CI workflow only.
+- No visual review performed. Typst CI subsequently compiled and published the preview for manuscript source commit f3994401b07c4265337f8596e3d891498bf71545, confirmed by the typst-preview branch README.
 
 
 ## 2026-12-02 — Adaptive branch notifier threshold refresh
