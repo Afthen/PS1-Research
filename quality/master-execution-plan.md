@@ -34,7 +34,7 @@ The repository, research contract, source evidence, calculations, experimental m
 - **Paper scope — Approach A:** One traceable, characterized commercial WCO source/batch; a controlled experiment.
 - **Machine scope — Approach B:** The prototype may be designed with adaptable fuel-conditioning and delivery provisions, but capability must not be represented as experimentally validated unless tested.
 - **Sole experimental factor:** WCO temperature immediately upstream of the burner atomizer.
-- **Primary outcomes:** Brake/shaft power and overall fuel-to-shaft system efficiency.
+- **Primary outcomes:** Brake/shaft power and steady-state system fuel-to-shaft efficiency. Label it WCO-to-shaft only if WCO is the sole steady-state fuel; otherwise include all co-fuel energy and label it mixed-fuel fuel-to-shaft efficiency.
 - **Energy boundary:** Include external auxiliary electrical energy for all equipment inside the declared boundary.
 - **Useful output:** Mechanical shaft power from a small steam expander/engine under an applied load. A generator is excluded. Expander type and load point remain to be selected.
 - **Exclusions:** No unsupported emissions claims, no multi-feedstock experimental comparison, no arbitrary treatment temperatures, and no claims of fabrication, testing, certification, or regulatory compliance before evidence exists.
