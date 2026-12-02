@@ -38,7 +38,7 @@ The current research direction uses one traceable, characterized WCO feedstock a
 
 ## Branch inactivity notifications
 
-The [branch inactivity workflow](.github/workflows/branch-inactivity.yml) posts a GitHub-native `@Afthen` mention when a branch head remains unchanged beyond an adaptive quiet period. Researcher feedback is collected from 👍/👎 reactions on bot alert comments: 👍 reduces the delay by 10 seconds, 👎 increases it by 30 seconds, using the latest 10 ratings, a 120-second baseline, and 60–600 second bounds. The latest observed bot alert reported 140 seconds from six owner reactions (4 👍, 2 👎). The threshold is recalculated from the latest 10 reactions on every push or scheduled trigger.
+The [branch inactivity workflow](.github/workflows/branch-inactivity.yml) posts a GitHub-native `@Afthen` mention when a branch head remains unchanged beyond an adaptive quiet period. Researcher feedback is collected from 👍/👎 reactions on bot alert comments: 👍 reduces the delay by 10 seconds, 👎 increases it by 30 seconds, using the latest 10 ratings, a 120-second baseline, and 60–600 second bounds. The latest observed bot alert reported 130 seconds from seven owner reactions (5 👍, 2 👎). The threshold is recalculated from the latest 10 reactions on every push or scheduled trigger.
 
 A five-minute scheduled scan checks every repository branch and is activated when this workflow is merged into the default branch. Push-triggered checks operate on branches that contain the workflow file. Alerts are deduplicated by branch and commit SHA; branches are never modified or deleted. See [issue #23](https://github.com/Afthen/PS1-Research/issues/23).
 
