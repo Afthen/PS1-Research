@@ -831,3 +831,12 @@ Commits: README `b3d95967055d4b034574dc1243bc68c1bcb8eb0f`; cost register `ebb86
 - All three are full-text internal adjacent prior art, not WCO studies and not steam-to-shaft systems. They are excluded from the lean core RRL/bibliography. Their relevance is limited to steam-assisted combustion, fuel-flow control, and over-fueling hazards.
 - Added to claim-evidence matrix, gap-validation audit, source-search log, and citation audit. No manuscript source changed.
 
+## 2026-12-02 — ITDI CED boiler and external MOA route verified
+
+- Found ITDI's FY2025 1st-semester Procurement Monitoring Report entry for a horizontal fire-tube steam boiler: ₱1,500,000 ABC and ₱1,075,000 contract cost. The official ITDI Notice to Proceed page lists the supply, delivery, installation, and commissioning of the boiler by System Processor and Construction Corporation. Its exact pressure/capacity specification, current commissioning/serviceability, and outside-student access remain unverified.
+- ITDI Citizen's Charter 2025 confirms that CED offers external R&D technical services through MOA and standardized fees; standardized services include academe and all customer types. MOA fees depend on personnel hours, equipment depreciation/maintenance, utilities, supplies, and remittances; the schedule lists a 20% student discount.
+- CED's official expertise includes alternative/renewable fuels, energy systems, and equipment prototypes for scale-up. CED contact: local 2216, ced@itdi.dost.gov.ph.
+- This makes ITDI CED a high-priority alternative to EARIST for boiler/combustion-side collaboration, but it does not establish a steam expander, brake/dynamometer, torque-speed instrumentation, or permission for the integrated test.
+- Added the route and formal inquiry questions to issue #15; updated cost register, source-search log, README dashboard, PROJECT_CONTEXT, and researcher verification notes. No outreach was made and no ITDI asset is treated as free/in-kind.
+- Official sources: FY2025 PMR https://itdi.dost.gov.ph/images/BidsandAwards/ProcurementMonitoringReport/2025/ITDI-Submission_of_FY_2025_1st_Sem_PMR.pdf ; NTP https://itdi.dost.gov.ph/work-with-us/bids-and-awards/notice-to-proceed/ ; Citizen's Charter 2025 https://itdi.dost.gov.ph/images/CitizenCharter/ITDICC03262025.pdf ; CED contact https://itdi.dost.gov.ph/what-we-do/research-and-development-2/chemicals-and-energy-2/cae-contact-us/.
+
