@@ -145,3 +145,12 @@ This file is the durable, chronological record of meaningful repository work. Ke
 - Confirmed it uses used motor oil and WCO in a steam-pressurized incinerator burner; steam is used as a combustion aid, and the independent factor is two-stage air velocity, not WCO preheating temperature or steam output.
 - Found three material internal inconsistencies: methods specify a 300 mL fuel charge per test but Table 6 reports 0.9–2.0 L consumption; abstract assigns 70% thermal efficiency to WCO while detailed results/conclusion assign 70% to used oil and 42% to WCO; the printed efficiency equation contains an undefined time factor in its denominator and does not establish a dimensionless energy ratio.
 - Added M-46 (S1), updated the citation audit and claim-evidence matrix, and qualified the manuscript synthesis. Do not use the paper's numerical efficiency or fuel-consumption values as benchmarks.
+
+
+## 2026-12-02 — Full-text audit of Irawan et al. (2025)
+
+- Inspected the full publisher PDF for the natural-convection steam-assisted incinerator study (Jurnal Polimesin 23(3), pp. 258–261): https://e-jurnal.pnl.ac.id/polimesin/article/download/P6932-25/4978.
+- Confirmed the apparatus uses used motor oil and WCO, with generated steam assisting incinerator combustion rather than being delivered as useful steam. The independent factors are natural-convection air-hole configurations and fuel type.
+- Found a 100-fold flow inconsistency: abstract reports 0.75 kg/h water-vapor flow; methods state 75 kg/h.
+- Found a dimensional issue in the printed efficiency equation: fuel volume (m³) × HHV (J/kg) × time is used as denominator without density or a clear volumetric-flow definition, despite nomenclature defining volume rather than flow rate. The reported 87% and 35% efficiencies cannot be accepted as validated system-efficiency figures.
+- Added M-47 (S1), updated citation audit, claim-evidence matrix, and manuscript synthesis. Do not use the paper's steam flow or efficiency values quantitatively until corrected.
