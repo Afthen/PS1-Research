@@ -1,71 +1,68 @@
-# RRL balance and recency audit
+# RRL balance and source-pursuit audit
 
 **Proposal reference date:** 2 December 2026  
 **Ten-year cutoff:** 2 December 2016 inclusive  
 **Year-only rule:** Include 2017 onward; exclude 2016 and earlier.  
-**Current Chapter II:** 13 Philippine/local studies or reports versus 12 international studies. Two additional local contextual records are shown separately but not counted as completed studies: one DOST-PCIEERD funded R&D project listing and one catalogue-only ISAT U thesis record.  
-**Status:** Meets the user's requested balance and recency rule at this revision.
+**Current Chapter II:** 8 Philippine/local studies or reports and 7 international studies.  
+**Current manuscript bibliography:** 31 entries.  
+**Status:** Lean-source gate applied. Only sources whose full text or sufficiently detailed technical content was inspected and which materially support the problem, feedstock, design, variables, methods, measurements, performance comparison, or gap remain in the core RRL.
 
-## Counting rules
+## Counting and inclusion rules
 
-- Count distinct studies, not the number of times cited.
-- Count one underlying research lineage once when a thesis and its later article report the same study (the 2024 UMPO thesis and Sudarno et al. 2025 article; Fernanda et al. 2025 preprint/2026 article).
-- The two Magnaye et al. papers (2023 and 2024) are separate papers and are counted separately.
-- The two Irawan et al. papers (2025 and 2026) are separate studies and are counted separately.
-- Philippine/local classification is based on research setting, institutional provenance, or local study context—not author nationality or names.
-- A catalogue-only thesis can be counted as a local research record, but no technical findings may be attributed until the thesis is obtained.
-- Local studies on WCO collection, feedstock processing, and biodiesel are contextual/adjacent literature; they do not count as direct raw-WCO burner or steam-system evidence.
+- Count distinct studies, not the number of citations.
+- Count one underlying research lineage once when a thesis and later article report the same study.
+- A source must have been pursued sufficiently to support the claim made about it. Prefer full-text inspection; an abstract alone is not enough for a full comparative RRL row.
+- A source belongs in Chapter II only when it materially supports a design decision, variable, method, measurement, safety constraint, performance comparison, local feedstock context, or gap boundary.
+- Catalogue-only, abstract-only, inaccessible, unverified, and non-tested design leads may be acknowledged briefly for transparency when they materially challenge novelty, but they are not counted as core RRL studies and no technical findings are inferred beyond the accessible record.
+- The local-majority preference is not a reason to pad the review. If pruning changes the balance, report the actual evidence base instead of retaining weak sources.
 
-## Philippine/local records (15 total: 13 studies/reports + 2 contextual records)
+## Philippine/local core studies (8)
 
-| # | Work | Local basis | Relevance / evidence limitation |
+| # | Work | Pursued evidence | Why it remains |
 |---:|---|---|---|
-| 1 | Namoco et al. (2017) | USTP, Cagayan de Oro; restaurant survey and WCO stove tests | Direct WCO pressurized cooking-stove precedent; 30 psi is fuel-tank pressure, not boiler pressure. |
-| 2 | Sabeniano et al. (2018) | Philippine stove-design study | Adjacent multi-fuel stove design; not established as WCO/steam study. |
-| 3 | Balaria et al. (2021) | Restaurants/eateries in Cabanatuan City | Local WCO disposal context; no burner testing. |
-| 4 | Bitang et al. (2021) | WCO collected from a chicken store in Tagum City | Local WCO-to-biodiesel thesis; BSEd discipline, not burner research. |
-| 5 | Abrajano et al. (2023) | Restaurants in Subic Bay, Olongapo, and Zambales | Local WCO disposal/collection context; no burner testing. |
-| 6 | Catao et al. (2023) | University of Mindanao Chemical Engineering thesis | WCO biodiesel synthesis with durian-peel biochar catalyst; abstract only/full text restricted. |
-| 7 | Javier et al. (2024) | Manuel S. Enverga University Foundation completed institutional engineering project | 30 L WCO biodiesel conversion-machine prototype and engine combustibility test; abstract only. |
-| 8 | Magnaye et al. (2023) | Batangas State University engineering project | Portable WCO biodiesel reactor; processing rather than direct combustion. |
-| 9 | Gaitan et al. (2024) | ISAT U BSME thesis catalogue | Local pressurized-WCO-stove thesis; catalogue-only, no technical findings attributed. |
-| 10 | Magnaye et al. (2024) | Batangas State University engineering project | Full PDF inspected; selected WCOs preheated at 55–60 °C and filtered for biodiesel transesterification; not burner preheating. |
-| 11 | Beron et al. (2024) | Mindoro State University MIMAROPA Food Innovation Center WCO | Vacuum-fryer WCO filtration/characterization and biodiesel study. |
-| 12 | Simpao et al. (2026) | University of Southeastern Philippines study | WCO/WEO stove performance and emissions; household WCO, no steam/preheat factor. |
-| 13 | Pepito et al. (2026) | USTP Mechanical Engineering authors and forced-draft burner study | Ethanol-derived WCO biodiesel burner; not raw-WCO or steam-generation study. |
-| 14 | Durante et al. (2023) | Quezon National Agricultural School, Pagbilao, Quezon | Grey-literature modified household WCO stove vs LPG report; abstract only, methods/data unavailable. |
-| 15 | DOST-PCIEERD (2024) project listing | Xavier University–Ateneo de Cagayan project for Crystal Lake Food Industries | Funded 2023–2025 waste-oil-fired porous-media burner project; public listing states objectives only, not results. |
+| 1 | Namoco et al. (2017) | Full paper inspected; modified a commercial pressurized kerosene stove for restaurant-derived WCO, tested kerosene/WCO blends at 30 psi fuel-tank pressure, and reported cooking performance. | Direct local WCO pressurized-stove precedent; distinguishes fuel-tank pressure from boiler pressure. |
+| 2 | Simpao et al. (2026) | Full conference paper inspected; WCO, waste engine oil, and 50:50 blend in a TOYA stove; WBT, flame-temperature, fuel-consumption, and emissions measurements. | Direct local WCO stove comparator; no steam output or controlled preheat-temperature factor. |
+| 3 | Pepito et al. (2026) | Full article inspected; ethanol-derived WCO biodiesel in a forced-draft commercial burner, with water-heating, fuel, and emissions measurements. | Local burner/measurement comparator; fuel is biodiesel rather than raw WCO. |
+| 4 | Abrajano et al. (2023) | Full article inspected; survey of 78 restaurants in Subic Bay/Olongapo/Zambales and reported WCO disposal volumes/practices. | Local WCO supply and collection context; not combustion evidence. |
+| 5 | Balaria et al. (2021) | Full article inspected; interviews/observations on restaurant and eatery cooking-oil/grease disposal in Cabanatuan City. | Local WCO management context; not fuel or burner performance. |
+| 6 | Magnaye et al. (2023) | Full article inspected; designed a portable aeration-assisted alkali-transesterification reactor with heating and process stages. | Local WCO equipment/conditioning context; produces biodiesel, not raw-WCO burner fuel. |
+| 7 | Magnaye et al. (2024) | Full publisher PDF inspected; selected WCOs, filtration/preheating at 55–60 °C, and shell-derived catalyst for biodiesel conversion. | Local WCO feedstock-conditioning context; 55–60 °C is not a burner setpoint. |
+| 8 | Beron et al. (2024) | Full article inspected; vacuum-fryer WCO from Mindoro State University FIC, activated-charcoal filtration, transesterification, and chemical-property testing. | Local WCO source/filtration context; biodiesel pathway rather than direct combustion. |
 
-## International works (12)
+## International core studies (7)
 
-| # | Work | Relevance / evidence limitation |
-|---:|---|---|
-| 1 | Ali (2024) | Universitas Lampung Mechanical Engineering thesis; zeolite-filtered WCO in a pressurized stove, fuel-tank pressure varied 3–5 bar, open-vessel WBT. Direct WCO pressure-stove comparator; no burner-inlet temperature factor or useful pressurized steam. |
-| 2 | Kaushik and Muthukumar (2020) | WCO/kerosene blends in a porous-radiant pressure cook-stove; thermal efficiency, emissions, cooking performance, and techno-economics. |
-| 3 | Gad et al. (2021) | WCO-containing spray combustion in an industrial boiler combustor. |
-| 4 | Wirawan et al. (2017) | Direct WCO preheater-temperature (350–390 °C) and fuel-pressure (3–5 bar) variation with spray-droplet-size measurement; no WBT or steam output. |
-| 5 | Hikmah (2022) | Pressurized WCO stove with kerosene-assisted coil/stabilization-chamber preheating and primary-air/fuel-flow variation; no useful steam output or controlled WCO inlet-temperature factor. Publisher PDF author line conflicts with OJS citation metadata. |
-| 6 | Ho et al. (2024) | Air-assisted WCO atomization with a heating funnel. |
-| 7 | Sudarno et al. (2025) | Preheated WCO stove and WBT steam production; open vessel, fuel type as factor, not pressurized useful steam. |
-| 8 | Nur Ichsan (2023) | Indonesian Mechanical Engineering thesis on WCO/used-oil jet stove with water-vapor injection; detailed results restricted and abstract reports one efficiency above 100%. |
-| 9 | Siricharoenpanich et al. (2026) | Experimental 100 L boiler/burner system using 100% used vegetable oil and glycerol blends; reports steam outlet temperature, flow, WBT, and boiler efficiency. Pressure and fuel-inlet temperature not reported; data inconsistencies noted. |
-| 10 | Feri et al. (2025) | Theoretical design of a 2 bar operating/4 bar design-pressure horizontal boiler; used cooking oil listed as alternative fuel, but no WCO-fired prototype test. |
-| 11 | Asmoro et al. (2025) | WCO gasification stove with separately measured 430.1 W auxiliary electricity; fuel-volume/FCR table inconsistency. |
-| 12 | Fernanda et al. (2025 preprint/2026 article) | Integrated waste-oil boiler design/CFD; one lineage, not physical validation; calculation/design inconsistencies. |
+| # | Work | Pursued evidence | Why it remains |
+|---:|---|---|---|
+| 1 | Wirawan et al. (2017) | Full paper inspected; varied WCO preheater setpoints (350–390 °C) and fuel pressure (3–5 bar), measured spray-droplet size by image processing. | Direct WCO preheating/pressure/atomization precedent; no WBT or steam output. |
+| 2 | Gad et al. (2021) | Full article inspected; WCO/light-diesel blends and additives in a 500 kW industrial boiler combustor; measured spray, combustion, and emissions. | Industrial boiler atomization/combustion precedent; blended/additized fuel differs from single-source raw WCO. |
+| 3 | Hikmah (2022) | Full publisher PDF inspected; pressurized WCO stove, compressor receiver, kerosene-heated coil/stabilization chamber, primary air–fuel variation, thermocouples, and exhaust-gas analysis. | Direct pressurized-WCO/preheating precedent; no useful steam output or controlled measured WCO-inlet-temperature factor. Author-name metadata discrepancy remains documented. |
+| 4 | Ho et al. (2024) | Full article inspected; air-assisted WCO atomization with/without heating funnel; atomization percentage increased from 71.2% to 82.9%. | Direct WCO heating/atomization evidence; no optimum or safe burner setpoint established. |
+| 5 | Sudarno et al. (2025) | Full article inspected; preheated WCO stove and open-vessel water-boiling/steam-production test. | Closest WCO stove steam-output comparator; no pressurized delivery or auxiliary-energy-inclusive efficiency. |
+| 6 | Asmoro et al. (2025) | Full article inspected; used-cooking-oil gasification stove, WBT, fuel consumption, input power, and 430.1 W measured electrical demand. | Direct auxiliary-energy accounting comparator; reported WBT efficiency excludes electrical input. |
+| 7 | Siricharoenpanich et al. (2026) | Full peer-reviewed article/preprint text inspected; 100 L boiler/steaming system using 100% used vegetable oil and glycerol/oil blends; steam-outlet temperature, flow, and efficiency reported. | Direct used-vegetable-oil boiler/steam-output precedent; pressure and fuel-inlet temperature not reported, and WBT mass accounting is inconsistent. |
 
-## Recency audit
+## Demoted or excluded from the core RRL
 
-- Chapter II has no cited RRL work dated 2016 or earlier.
-- Pugazhvadivu and Jeyachandran (2005) was removed from Chapter I background and the bibliography because it was being used as prior empirical literature.
-- Older references retained elsewhere in the manuscript are foundational textbooks, legal authorities, standards, or measurement guidance (e.g., DOLE Rule 1160, RA 8495, IAPWS IF97, JCGM GUM, and foundational fluid mechanics/combustion texts). They are not counted as RRL studies.
-- The bibliography may contain other recent sources not discussed in Chapter II; their presence does not increase the RRL count unless they are actually reviewed in Chapter II.
+These records are retained only in the manuscript's brief transparency note or internal audits where necessary to prevent overclaiming novelty. They do not count toward the 8/7 balance:
+
+- **Ali (2024):** Partial Universitas Lampung thesis PDF includes abstract and Chapters I–III but omits Chapter IV results/discussion. A pressurized WCO stove and open-vessel WBT are described; technical results are not used beyond the accessible abstract/conclusion.
+- **Kaushik and Muthukumar (2020):** Publisher abstract identifies a WCO/kerosene pressure cook-stove study, but the full publisher paper was not accessible in this audit.
+- **Feri et al. (2025):** Full design paper describes a 2 bar operating/4 bar design-pressure boiler and lists WCO as an option, but abstract/conclusion specify firewood and no WCO-fired prototype is tested. Acknowledged as design-only prior art, not counted as an experimental study.
+- **Gaitan et al. (2024):** Official ISAT U catalogue record for *Pressurized Used Cooking Oil Stove*; no abstract/full text. Acknowledged only as a local unresolved prior-art lead.
+- **DOST-PCIEERD/Xavier University project listing:** Official listing describes a 2023–2025 waste-oil porous-media burner project but gives no completed technical results. Not counted as a completed study.
+- **Removed from the manuscript and bibliography:** Bitang et al. (2021) (restricted BSEd thesis), Catao et al. (2023) (full text restricted), Javier et al. (2024) (abstract-only institutional project record), Durante et al. (2023) (abstract-only grey literature), Sabeniano et al. (2018) (adjacent multi-fuel stove without established WCO/steam use), Nur Ichsan (2023) (restricted detailed results), and Fernanda et al. (2026) (adjacent waste-oil steam-assist design with unresolved fuel/geometry calculations).
+- **Internal prior-art audit only:** Sjaffriadi and Sasongko (2011) (pre-cutoff WCO pressure stove), Katekar et al. (2018) patent application, PT Kilang Pertamina International (2025) WCO-vaporization patent application, USM-KCC unverified micro-steam-generator lead, and UNTAG Cirebon thesis/patent cluster. These are not counted as core RRL studies.
+
+## Recency and bibliography audit
+
+- No core RRL source is dated 2016 or earlier.
+- Older sources retained elsewhere in the manuscript are foundational textbooks, laws, codes, standards, or measurement guidance, not RRL studies.
+- The current manuscript bibliography contains 31 entries; every retained entry must have an in-text use. No screened/excluded source remains in the submission bibliography unless it is explicitly cited in the transparency note.
+- The RRL balance is 8 Philippine/local studies/reports to 7 international studies. This is the actual pursued evidence base, not a target achieved by padding.
 
 ## Remaining verification
 
-1. Obtain the full Gaitan et al. (2024) ISAT U thesis; catalogue title alone does not establish the technical contents.
-2. Magnaye et al. (2024) full text has been inspected; preserve the distinction between biodiesel-process feedstock preparation and burner preheating.
-3. USM-KCC micro-steam-generator lead: public-source search exhausted; no authenticated record/full text found. It is excluded from the RRL and bibliography and retained only as an internal unresolved prior-art risk (issue #9 closed; no researcher contact requested).
-4. Gaitan et al. (2024) remains catalogue-only; Balandra et al. (2023) remains an unclassified used-oil burner record with unknown fuel type. Public retrieval is exhausted; no researcher contact requested (issue #10 closed).
-5. Compare the UNTAG Cirebon WCO-preheater records (Wibowo, Marwanto, Purnomo) and adjacent mini-PLTU records (Wiguna, Komaruddin, Subagja). Full reports are not publicly available or are access-restricted; resolve possible project lineages before counting any as independent studies.
-6. Reconcile the Hikmah (2022) author-name discrepancy against publisher DOI metadata or author confirmation.
-7. Recalculate the local/international count whenever Chapter II is revised. Maintain a local majority after deduplicating research lineages.
+1. Complete the citation-to-bibliography reconciliation after pruning; remove any orphaned entries and add no source unless it materially improves the argument.
+2. Finish claim-to-source verification for all eight local and seven international core studies.
+3. Keep catalogue-only, patent-only, and inaccessible prior-art leads in the internal gap audit; do not attribute technical findings to them.
+4. Reassess the provisional gap after the final full-text and patent search; pivot if exact integrated experimental prior art is found.
