@@ -19,3 +19,4 @@ Findings should be updated in place when corrected. Every material finding shoul
 - `authorship-audit.md`: text-only prose-quality review and authorship-provenance requirements; it is not an AI-detector score.
 
 - `progress-log.md`: chronological record of repository changes, verification, and next work.
+- `../scripts/optimize-rrl-columns.py`: PDF-based three-column RRL optimizer; install `../scripts/requirements-layout.txt`, then run it against the latest compiled PDF. Its output is a candidate and must be validated by a fresh Typst build and visual inspection.
