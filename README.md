@@ -31,7 +31,7 @@
 
 - [ ] **Facility and cost feasibility:** [issue #15](https://github.com/Afthen/PS1-Research/issues/15) — EARIST inventory/access and qualified test route remain unverified.
 - [ ] **Statistical framing:** [issue #28](https://github.com/Afthen/PS1-Research/issues/28) — H0/H1 inferential design or descriptive exploratory evaluation.
-- [ ] **Research gap:** provisional after M-143 and the 3 Dec adjacent comparator screen; the USM-KCC Lacumbo used-oil micro-steam-generator lead needs full-text verification ([issue #31](https://github.com/Afthen/PS1-Research/issues/31)) before final acceptance or pivot. See [gap-validation audit](quality/gap-validation-audit.md).
+- [ ] **Research gap:** provisional after M-143 and the 3 Dec adjacent comparator screen; the USM-KCC Lacumbo lead remains unauthenticated after public-only search, and no researcher contact is requested ([issue #9](https://github.com/Afthen/PS1-Research/issues/9)). See [gap-validation audit](quality/gap-validation-audit.md).
 - [ ] **Manuscript lock:** visual review is deferred until the researcher declares the manuscript final; [issue #22](https://github.com/Afthen/PS1-Research/issues/22) is closed with that instruction.
 
 ## Key records
