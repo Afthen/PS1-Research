@@ -6,7 +6,7 @@
 
 ## Findings
 
-- The current manuscript bibliography contains 31 cited entries. The source register also retains screened/excluded leads for audit traceability; those are not all in the submission bibliography. Each has a located publisher, official institutional, journal, legal, library, or other primary metadata record, but verification depth differs: some are full-text inspected, some are abstract/catalogue-only, and some still require full-text claim checks. This is an existence/metadata audit, not proof that every manuscript claim is supported.
+- The current manuscript bibliography contains 33 cited entries. The source register also retains screened/excluded leads for audit traceability; those are not all in the submission bibliography. Each has a located publisher, official institutional, journal, legal, library, or other primary metadata record, but verification depth differs: some are full-text inspected, some are abstract/catalogue-only, and some still require full-text claim checks. This is an existence/metadata audit, not proof that every manuscript claim is supported.
 - One material bibliographic error was found: the manuscript attributed the second author of Gad et al. (2021) as Abd-Elgawad. The publisher identifies the authors as M. S. Gad, Ahmed Mahfouz, and Ahmed Emara.
 - The manuscript's in-text citation for that work also named the wrong author. Both have been corrected.
 - In-text citations for works with three or more authors have been normalized to APA 7's `et al.` form.
@@ -107,8 +107,8 @@ The existence and text of Rule 1160 and RA 8495 are verified against the Supreme
 
 ## Final bibliography-to-citation reconciliation — 2026-12-02
 
-- The manuscript contains 31 bibliography entries after lean-source pruning.
-- Each of the 31 retained entries has at least one corresponding in-text citation/use in the manuscript; no screened/excluded source remains in the bibliography unless explicitly cited in the short prior-art transparency note.
+- The manuscript contains 33 bibliography entries after lean-source pruning.
+- Each of the 33 retained entries has at least one corresponding in-text citation/use in the manuscript; no screened/excluded source remains in the bibliography unless explicitly cited in the short prior-art transparency note.
 - All narrative author–date citations resolve to a bibliography entry. The DOST-PCIEERD corporate author is cited by its acronym after the full organization name is written on first use.
 - The references are alphabetized by first author/organization, with repeated authors ordered consistently.
 - The RRL source count is 8 Philippine/local to 7 international core studies; the transparency-note records are not counted.
@@ -148,13 +148,13 @@ This reconciliation is a bibliography/citation presence check, not a substitute 
 - **Primary record verified:** Thillen, T. V. (Phoenix Power Group Inc.), *External combustion steam engine electrical generator*, WO2012178081A1, published 2012-12-27, priority 2011-06-22, PCT/US2012/043842. US family: US20130001957A1 (2013-01-03) and US9488367B2 (2016-11-08). Primary record: https://patents.google.com/patent/WO2012178081A1/en
 - The patent description expressly names waste vegetable/cooking oil as a potential fuel and discloses the integrated preheater/atomizer/compressor, combustion chamber, coiled steam generator, reciprocating steam engine, crankshaft, condenser/working-fluid recirculation, and shaft-coupled electrical generator. Fuel preheat range 120–160 °C is a design disclosure, not a verified optimum or safe setting. Claimed 6 kW output and steam pressure/temperature values are not independent test data.
 - **Review miscitation:** Panadare and Rathod (2015) describe a matching WCO-fired external-combustion steam-generator concept but cite “EP 2159212 A1, Rohm and Haas Company (2010)”. The official patent record for EP2159212A1 is *Method for purification of glycerol from biodiesel production* and is unrelated. The description appears to correspond to WO2012178081A1, but the review's identifier/assignee citation is wrong. Do not reproduce that miscitation.
-- This patent is internal pre-cutoff prior art only; it is not part of the current 31-entry manuscript bibliography or 8-local/7-international core RRL. Its existence materially narrows system-level novelty claims. The remaining candidate contribution is empirical: controlled measured WCO inlet-temperature effects on directly measured brake/shaft power and fuel-to-shaft performance with explicit auxiliary-energy accounting. No first-system claim is permitted.
+- This patent is internal pre-cutoff prior art only; it is not part of the current 33-entry manuscript bibliography or 8-local/7-international core RRL. Its existence materially narrows system-level novelty claims. The remaining candidate contribution is empirical: controlled measured WCO inlet-temperature effects on directly measured brake/shaft power and fuel-to-shaft performance with explicit auxiliary-energy accounting. No first-system claim is permitted.
 
  
 - **Earlier primary patent verified:** Bassett, T. E., *Waste oil electrical generation systems*, US8344528B2, priority 2009-07-01, published 2013-01-01; PCT family WO2011003032A2 (published 2011-01-06). Primary record: https://patents.google.com/patent/US8344528B2/en
 - The specification explicitly defines environmentally hazardous waste oils to include vegetable oils and similar oils used in the food industry, and discloses atomized waste-oil combustion, waste-oil preheating, a Rankine/external-combustion heat engine, mechanical work, condenser/condensate recirculation, and a generator. It includes steam-turbine and piston/crankshaft embodiments.
 - This is patent disclosure, not WCO experimental proof: no WCO-specific test, controlled temperature series, direct torque × speed measurement, brake-load curve, uncertainty, repeatability, or auxiliary-inclusive fuel-to-shaft energy balance is reported.
-- This earlier patent independently defeats system-architecture novelty and must be considered alongside WO2012178081A1. Both are internal prior art only; neither is part of the 31-entry manuscript bibliography or 8/7 core RRL.
+- This earlier patent independently defeats system-architecture novelty and must be considered alongside WO2012178081A1. Both are internal prior art only; neither is part of the 33-entry manuscript bibliography or 8/7 core RRL.
 
  
 ### Abstract-only adjacent lead — not in the manuscript bibliography
@@ -243,7 +243,7 @@ The full publisher PDF was rechecked. The method explicitly measures temperature
 
 ## Manuscript citation/reference consistency check — 2026-12-02
 
-- Parsed the current manuscript source after the Asmoro/Nugroho source-set correction. The reference section contains **31 entries**.
+- Parsed the current manuscript source after the Asmoro/Nugroho source-set correction. The reference section contains **33 entries**.
 - Manually reconciled the in-text author–year citations with the reference list, including institutional-name/abbreviation pairs (DOLE, DOST-PCIEERD, IAPWS, and JCGM), multi-author citations (Lefebvre & McDonell), and the grouped Magnaye et al. (2023, 2024) citation.
-- All 31 reference entries have corresponding in-text use; no missing bibliography entry or uncited reference was identified in this pass. This is a citation-presence check, not a claim that every associated technical claim has passed full-text verification; the claim-to-source audit remains in progress.
+- All 33 reference entries have corresponding in-text use; no missing bibliography entry or uncited reference was identified in this pass. This is a citation-presence check, not a claim that every associated technical claim has passed full-text verification; the claim-to-source audit remains in progress.
 - The final 7-source international core includes Asmoro et al. (2025), not Nugroho et al. (2021). Nugroho remains internal-only and is not in the manuscript bibliography.
