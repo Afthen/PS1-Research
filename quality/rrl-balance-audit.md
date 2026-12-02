@@ -3,7 +3,7 @@
 **Proposal reference date:** 2 December 2026  
 **Ten-year cutoff:** 2 December 2016 inclusive  
 **Year-only rule:** Include 2017 onward; exclude 2016 and earlier.  
-**Current Chapter II:** 14 Philippine/local literature records (including one funded R&D project listing); 10 international research studies.  
+**Current Chapter II:** 15 Philippine/local literature records (including one funded R&D project listing); 10 international research studies.  
 **Status:** Meets the user's requested balance and recency rule at this revision.
 
 ## Counting rules
@@ -16,7 +16,7 @@
 - A catalogue-only thesis can be counted as a local research record, but no technical findings may be attributed until the thesis is obtained.
 - Local studies on WCO collection, feedstock processing, and biodiesel are contextual/adjacent literature; they do not count as direct raw-WCO burner or steam-system evidence.
 
-## Philippine/local works (14)
+## Philippine/local works (15)
 
 | # | Work | Local basis | Relevance / evidence limitation |
 |---:|---|---|---|
@@ -26,14 +26,15 @@
 | 4 | Bitang et al. (2021) | WCO collected from a chicken store in Tagum City | Local WCO-to-biodiesel thesis; BSEd discipline, not burner research. |
 | 5 | Abrajano et al. (2023) | Restaurants in Subic Bay, Olongapo, and Zambales | Local WCO disposal/collection context; no burner testing. |
 | 6 | Catao et al. (2023) | University of Mindanao Chemical Engineering thesis | WCO biodiesel synthesis with durian-peel biochar catalyst; abstract only/full text restricted. |
-| 7 | Magnaye et al. (2023) | Batangas State University engineering project | Portable WCO biodiesel reactor; processing rather than direct combustion. |
-| 8 | Gaitan et al. (2024) | ISAT U BSME thesis catalogue | Local pressurized-WCO-stove thesis; catalogue-only, no technical findings attributed. |
-| 9 | Magnaye et al. (2024) | Batangas State University engineering project | WCO biodiesel optimization; full-text retrieval still pending. |
-| 10 | Beron et al. (2024) | Mindoro State University MIMAROPA Food Innovation Center WCO | Vacuum-fryer WCO filtration/characterization and biodiesel study. |
-| 11 | Simpao et al. (2026) | University of Southeastern Philippines study | WCO/WEO stove performance and emissions; household WCO, no steam/preheat factor. |
-| 12 | Pepito et al. (2026) | USTP Mechanical Engineering authors and forced-draft burner study | Ethanol-derived WCO biodiesel burner; not raw-WCO or steam-generation study. |
-| 13 | Durante et al. (2023) | Quezon National Agricultural School, Pagbilao, Quezon | Grey-literature modified household WCO stove vs LPG report; abstract only, methods/data unavailable. |
-| 14 | DOST-PCIEERD (2024) project listing | Xavier University–Ateneo de Cagayan project for Crystal Lake Food Industries | Funded 2023–2025 waste-oil-fired porous-media burner project; public listing states objectives only, not results. |
+| 7 | Javier et al. (2024) | Manuel S. Enverga University Foundation completed institutional engineering project | 30 L WCO biodiesel conversion-machine prototype and engine combustibility test; abstract only. |
+| 8 | Magnaye et al. (2023) | Batangas State University engineering project | Portable WCO biodiesel reactor; processing rather than direct combustion. |
+| 9 | Gaitan et al. (2024) | ISAT U BSME thesis catalogue | Local pressurized-WCO-stove thesis; catalogue-only, no technical findings attributed. |
+| 10 | Magnaye et al. (2024) | Batangas State University engineering project | WCO biodiesel optimization; full-text retrieval still pending. |
+| 11 | Beron et al. (2024) | Mindoro State University MIMAROPA Food Innovation Center WCO | Vacuum-fryer WCO filtration/characterization and biodiesel study. |
+| 12 | Simpao et al. (2026) | University of Southeastern Philippines study | WCO/WEO stove performance and emissions; household WCO, no steam/preheat factor. |
+| 13 | Pepito et al. (2026) | USTP Mechanical Engineering authors and forced-draft burner study | Ethanol-derived WCO biodiesel burner; not raw-WCO or steam-generation study. |
+| 14 | Durante et al. (2023) | Quezon National Agricultural School, Pagbilao, Quezon | Grey-literature modified household WCO stove vs LPG report; abstract only, methods/data unavailable. |
+| 15 | DOST-PCIEERD (2024) project listing | Xavier University–Ateneo de Cagayan project for Crystal Lake Food Industries | Funded 2023–2025 waste-oil-fired porous-media burner project; public listing states objectives only, not results. |
 
 ## International works (10)
 
