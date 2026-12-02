@@ -6,7 +6,7 @@
 
 ## Findings
 
-- The current manuscript bibliography contains 43 cited entries. The source register also retains screened/excluded leads for audit traceability; those are not all in the submission bibliography. Each has a located publisher, official institutional, journal, legal, library, or other primary metadata record, but verification depth differs: some are full-text inspected, some are abstract/catalogue-only, and some still require full-text claim checks. This is an existence/metadata audit, not proof that every manuscript claim is supported.
+- The current manuscript bibliography contains 44 cited entries. The source register also retains screened/excluded leads for audit traceability; those are not all in the submission bibliography. Each has a located publisher, official institutional, journal, legal, library, or other primary metadata record, but verification depth differs: some are full-text inspected, some are abstract/catalogue-only, and some still require full-text claim checks. This is an existence/metadata audit, not proof that every manuscript claim is supported.
 - One material bibliographic error was found: the manuscript attributed the second author of Gad et al. (2021) as Abd-Elgawad. The publisher identifies the authors as M. S. Gad, Ahmed Mahfouz, and Ahmed Emara.
 - The manuscript's in-text citation for that work also named the wrong author. Both have been corrected.
 - In-text citations for works with three or more authors have been normalized to APA 7's `et al.` form.
@@ -27,6 +27,7 @@
 
 | Feri et al. (2025) | Publisher PDF verified: authors, title, *JIM: Jurnal Inovasi Mesin*, 7(1), 33–39, DOI 10.15294/jim.v7i1.12472. Design paper specifies 2 bar operating/4 bar design pressure and lists firewood/WCO in design section, but abstract and conclusion say firewood; no WCO-fired prototype test. | https://doi.org/10.15294/jim.v7i1.12472 ; PDF: https://journal.unnes.ac.id/journals/jim/article/download/12472/4216/105292 |
 | Ali (2024) | Official Universitas Lampung Digital Library record and institutional thesis PDF verified. Author: Ali Imrhan Febriansyah; S1 Mechanical Engineering; thesis examination date 31 May 2024. The accessible PDF contains abstract, front matter, Chapters I–III, conclusion, and bibliography; Chapter IV results/discussion is omitted. The abstract/conclusion report zeolite-filtered WCO in a pressurized stove, fuel-tank pressure tests at 3/4/5 bar, 2 kg water-boiling test, and 34.2% WBT efficiency at 5 bar. Use as a pressure-stove/WBT comparator only; do not treat 34.2% as pressurized boiler efficiency. | https://digilib.unila.ac.id/83292/ ; PDF: https://digilib.unila.ac.id/83292/3/digilib%20ali%20imrhan%20tanpa%20pembahasan%20-%20Ali%20Imrhan.pdf |
+| Awogbemi & Von Kallon (2024) | Verified against the publisher's open-access full text: authors, title, *International Journal of Ambient Energy*, 45(1), Article 2345253, DOI 10.1080/01430750.2024.2345253. Full text describes frying-related oxidation, hydrolysis, thermal degradation, polymerization, food contamination, moisture/material contamination, and source/usage/storage variability in WCO. Used only to support the general Chapter I property-variability statement; not burner-performance evidence or a core RRL study. | https://www.tandfonline.com/doi/full/10.1080/01430750.2024.2345253 |
 | Abrajano et al. (2023) | Verified: authors, title, journal, volume, issue, pages, DOI | https://www.ijmaberjournal.org/index.php/ijmaber/article/view/953 |
 | Balaria et al. (2021) | Publisher full-text page and PDF metadata verified; study of restaurant/eatery WCO disposal in Cabanatuan City using convenience sampling, interviews, and observation. Local waste-management context only; no fuel characterization or combustion experiment. | https://ijaems.com/detail/disposal-of-waste-cooking-oil-of-restaurants-and-eateries-a-potential-hazard-to-the-environment/ |
 | Beron et al. (2024) | Full publisher PDF inspected; WCO from the Food Innovation Center, MIMAROPA, Mindoro State University; activated-charcoal filtration and biodiesel conversion. Chemical tests reported that the product exceeded limits for several test methods. Local feedstock-processing study, not raw-WCO burner evidence. | https://cigrjournal.org/index.php/Ejounral/article/download/9299/4321/43633 |
@@ -263,11 +264,7 @@ The full publisher PDF was rechecked. The method explicitly measures temperature
 
 ## Candidate supporting references not yet in the manuscript
 
-The following WCO-property review source remains a candidate for a later background discussion but is not currently cited or included in the manuscript bibliography:
-
-- Awogbemi & Von Kallon (2024), DOI 10.1080/01430750.2024.2345253 — review of WCO property variability associated with frying/heating, oxidation, hydrolysis, thermal degradation, polymerization, contamination, and source/usage conditions.
-
-Khalighi et al. (2025) is now cited in Chapter I and included in the bibliography as a non-core background/methods source. The UK Department for Energy Security and Net Zero, CHPQA Guidance Note 29 v3 (2026), is already cited in Chapter III and included as a basis-conversion reference; it is not a WCO-specific test standard. Neither source is counted in the 8-local/7-international core RRL. The current manuscript bibliography contains 43 entries.
+The M-97 WCO-property background sources are now integrated in Chapter I as non-core support: Awogbemi & Von Kallon (2024) supports the property-variability statement, and Khalighi et al. (2025) supports the measured raw-WCO viscosity-temperature trend. Both remain outside the 8-local/7-international core RRL. The UK Department for Energy Security and Net Zero, CHPQA Guidance Note 29 v3 (2026), is cited in Chapter III as a basis-conversion reference, not a WCO-specific test standard. The current manuscript bibliography contains 44 entries.
 
 
 ## 2026-12-02 — Saputro et al. (2026) publisher-indexed retrieval update (M-66)
@@ -287,7 +284,7 @@ The working manuscript now contains 37 bibliography entries. Four entries were a
 
 ## 2026-12-02 — Current bibliography reconciliation after manuscript content sync
 
-- Current manuscript bibliography: **43 entries**. The Weerasinghe and Hounsham (2017) methods source is now cited in the Chapter II comparative synthesis and Chapter III method description. A manual author/year and corporate-abbreviation check found an in-text use for all 42 distinct reference entries; no uncited bibliography entry was detected.
+- Current manuscript bibliography: **44 entries**. The Weerasinghe and Hounsham (2017) methods source is now cited in the Chapter II comparative synthesis and Chapter III method description. A manual author/year and corporate-abbreviation check found an in-text use for all 42 distinct reference entries; no uncited bibliography entry was detected.
 - The 15 core RRL works remain 8 Philippine/local and 7 international. The remaining entries are separately classified background, methods, patent, regulatory, and standards sources; they are not counted as additional core RRL studies.
 - Added the Department for Energy Security and Net Zero (2026) CHPQA Guidance Note 29 v3 as a basis-conversion reference for as-fired NCV/LHV calculations. It is not presented as a WCO-specific test standard. Restored the IAPWS-IF97 in-text citation for supporting steam-property calculations.
 - Citation presence is verified; claim-level support and technical applicability remain subject to the separate evidence audit.
@@ -299,9 +296,13 @@ The working manuscript now contains 37 bibliography entries. Four entries were a
 - **Metadata:** The publisher record and University of the West of England institutional repository confirm authors Rohitha Weerasinghe and Sandra Hounsham, publication date 31 May 2017, peer-reviewed article status, journal/year/article ID, DOI, and an open-access full-text PDF.
 - **Claim support:** The inspected paper describes small reciprocating and Wankel engines tested as steam expanders on a table-top dynamometer; an inline torque transducer measures shaft torque, an optical pulse encoder provides speed/crank-angle signals, pressure/temperature are synchronously acquired, condensate is weighed for mass-flow determination, and a reheater-based analyzer is used because exhaust steam is wet.
 - **Limits:** This is a methods precedent only. It is not WCO-fired, does not investigate atomizer-inlet WCO temperature, and does not establish this project's pressure, power, efficiency, endurance, or safety limits. No numerical result is adopted as a design target.
-- **Manuscript use:** Cited in the Chapter II comparative synthesis and Chapter III measurement-method discussion. It is excluded from the 8-local/7-international core RRL; the bibliography now contains 43 entries.
+- **Manuscript use:** Cited in the Chapter II comparative synthesis and Chapter III measurement-method discussion. It is excluded from the 8-local/7-international core RRL; the bibliography now contains 44 entries.
 
 
 ## 2026-12-03 — Chapter I theoretical-framework citation placement (M-139)
 
 A sentence-level check localized citations to the claims they support: Khalighi et al. (2025) for measured raw-WCO viscosity decreasing over the tested temperature range; White (2016) for the idealized Hagen–Poiseuille relation; Lefebvre and McDonell (2017) for atomization and dimensionless spray parameters; Turns (2012) for complete-combustion stoichiometry and excess-air ratio; IAPWS (2007) for steam-state properties; and Çengel et al. (2019) for the torque–angular-speed brake-power relation. The Khalighi reference was added after a consistency check found that the M-139 Pugazhvadivu citation had no corresponding bibliography entry. The current bibliography now contains 43 entries; the 8-local/7-international core RRL is unchanged.
+
+## 2026-12-03 — Chapter I WCO-property citation completion (M-141)
+
+Awogbemi and Von Kallon (2024) was added as the direct source for the Chapter I statement that repeated heating, food contamination, oxidation, water contamination, and storage conditions can alter WCO properties. The full publisher text confirms the relevant chemical changes and the role of source, usage, collection, and storage variability. The reference is included as non-core background support, not as a Chapter II RRL study. The manuscript bibliography now contains 44 entries; the 8-local/7-international core RRL is unchanged.
