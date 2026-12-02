@@ -875,3 +875,12 @@ Commits: README `b3d95967055d4b034574dc1243bc68c1bcb8eb0f`; cost register `ebb86
 - Prepared ready-to-edit EARIST and ITDI inquiry drafts in `quality/facility-inquiry-drafts.md`; added the file to the README and quality index. No email or formal request was sent, and no facility is treated as available.
 - Updated issue #15 with the selected route and new procurement evidence. Updated issue #16 to make the final optimization objective authoritative: maximize measured sustained shaft power under the ₱40,000 all-in ceiling and conservative 2× rule (base-case ≤₱20,000). The former 50 W/50–90 W target is superseded.
 - Budget feasibility remains unproven: the ₱14,283 partial service allowance leaves ₱5,717 for every other base-case cost; the ₱22,994.25 expanded service scenario exceeds the base-case limit. A numerical maximum shaft power cannot be selected until a safe accessible expander/boiler/brake chain and its continuous torque-speed/steam-consumption envelope are verified.
+
+
+## 2026-12-02 — Shaft-power optimization decision closed
+
+- Formalized the researcher's instruction as a constrained optimization in `engineering/shaft-power-measurement-plan.md`: maximize sustained brake power over the verified continuous expander/load envelope, subject to base-case all-in cost ≤₱20,000 (2× risk-adjusted ≤₱40,000), calibrated torque/speed measurement, brake heat rejection, institutional permission, and PME/DOLE safety constraints.
+- Specified synchronized instantaneous torque × speed calculation before run averaging; multiplying separate mean torque and mean speed can be biased when both channels fluctuate.
+- The numerical maximum remains unidentifiable until issue #15 verifies the actual boiler/expander/brake/instrument chain and its continuous torque-speed/steam-consumption envelope.
+- Cost sensitivity: a trimmed candidate characterization/calibration allowance is ₱13,248 including a 15% reserve, leaving ₱6,752 for all other base-case costs. It remains a partial allowance and does not make a purchased pressure-system configuration feasible.
+- Updated the engineering plan, cost register, README dashboard, and PROJECT_CONTEXT. Issue #16 is closed as the optimization objective and derivation method are now recorded; issue #15 remains the sole open researcher-side facility blocker.
