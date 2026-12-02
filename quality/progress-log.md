@@ -1923,3 +1923,10 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - Added pressure-rated boiler water-level indication and an independent low-water cutoff with fail-safe fuel shutdown to the controlled-variable and instrument tables. The startup procedure requires verification of the indication and cutoff before firing.
 - Updated the engineering plan, methodology recommendations, pressure-system cost scope, audit, Phase 04 tracker, README, project context, and researcher verification checklist. Hardware and trip setpoint remain subject to the selected boiler design and PME/manufacturer review; no setpoint is assumed.
 - Current manuscript source is `780c3ddd52924b6486c6f9dc93155039c60275f3`. No Typst CI run is recorded for the current M-125/M-126/M-127 source; the published PDF remains at M-124 source commit `6f53be72f017030c5f5e16139bee5b987fe4ffd2` and is pending refresh.
+
+
+## 2026-12-02 — M-128 independent boiler high-pressure limit/shutdown
+
+- Clarified that the high-pressure limit/shutdown must use a sensing/control path independent of the normal pressure controller and must fail safe to shut off fuel/heat input. The pre-firing procedure now requires a function test. The relief valve remains a separate mechanical protection device.
+- Updated the instrument table, controlled-variable table, safety section, startup procedure, engineering plan, methodology recommendations, audit, Phase 04 tracker, README, canonical context, and researcher checklist. Setpoint/reset remain subject to code, manufacturer, and licensed PME review.
+- Current manuscript source is `2e65119d29046164e547f1a45c5e7df4ebb53e56`. No Typst CI run is recorded for the M-125–M-128 source; the published PDF remains at M-124 source commit `6f53be72f017030c5f5e16139bee5b987fe4ffd2` and is pending refresh.
