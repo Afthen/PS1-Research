@@ -1711,3 +1711,10 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - The M-109 manuscript source commit `89878abdeeef31a6931d9bb07bb963e665cb57ba` compiled and published successfully in Typst CI run [46912145700](https://github.com/Afthen/PS1-Research/actions/runs/46912145700).
 - The subsequent M-110 manuscript update was compiled in run [46912799946](https://github.com/Afthen/PS1-Research/actions/runs/46912799946), source commit `0beaeba6e94c66f80e5fc71718ed4d823a281933`; this source includes the M-109 cooling/condenser auxiliary wording.
 - Reconciled the README Phase 04 status and Phase 07 preview sequence so M-109 and M-110 each have distinct build records. No visual/layout inspection was performed under issue #22.
+
+
+## 2026-12-02 — M-112 independent preheater overtemperature protection
+
+- Compared the manuscript Safety Considerations against the engineering plan's explicit preheater safety hold points. The manuscript did not explicitly require an independent overtemperature cutout separate from the normal controller, or a fail-safe fuel shutoff if heating continues during loss of fuel flow/sensor failure.
+- Added the independent cutout, fail-safe fuel shutoff, and stop/trip criteria for sensor failure and loss of fuel flow during heating. No numerical setpoint or hardware is assumed; the heater/fuel architecture, reset logic, interlocks, and qualified PME/process-safety review remain open.
+- Typst CI/preview verification is pending. No visual inspection was performed under issue #22.
