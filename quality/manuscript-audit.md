@@ -333,3 +333,14 @@ The USM micro-steam-generator lead remains unauthenticated after public-source s
 - Sources: https://digilib.unila.ac.id/83292/ ; PDF: https://digilib.unila.ac.id/83292/3/digilib%20ali%20imrhan%20tanpa%20pembahasan%20-%20Ali%20Imrhan.pdf.
 
 **Disposition:** Use this thesis as direct prior art for a pressurized WCO stove and open-vessel water-boiling performance. Do not claim first pressurized WCO combustion or first WCO water-boiling test. The remaining gap is narrower: controlled burner-inlet WCO temperature and measured pressurized useful-steam output with a complete auxiliary-energy boundary.
+
+
+## M. Research-gap challenge and preheating prior art — 2026-12-02
+
+- The researcher asked how to handle the possibility that the proposed research gap is not genuine. Issue #11 was answered: treat the gap as a falsifiable hypothesis, document a source universe and search protocol, and pivot if exact/near-exact prior art is found. The formal decision rules are in `quality/gap-validation-audit.md`.
+- Full-text review of Wirawan et al. (2017) confirms direct WCO preheater-setpoint variation (350–390 °C) and fuel-pressure variation (3–5 bar), with spray-droplet-size measurement. This defeats any claim that WCO preheating-temperature/pressure effects on atomization are unexplored. It does not report a WBT, useful steam, or a system energy balance.
+- The 2011 Sjaffriadi and Sasongko APTECS paper describes a BPPT pressurized WCO stove with kerosene-assisted startup/preheating, WCO tank pressure above 2 bar, and 2 kg water-boiling tests over 30 minutes; it reports 55–60% combustion efficiency and 0.8–3.54 kW output. It is pre-cutoff and is not added to the RRL or bibliography, but it is retained as internal prior art. No broad first-WCO-pressure-stove/WBT claim is permitted.
+- Chapter II now uses Wirawan et al. (2017) in place of Anufriev et al. (2022), preserving 12 international works and the 13-to-12 substantive local majority. The reference list remains 38 entries after replacing the removed source.
+- The remaining candidate is only the combined measured burner-inlet WCO temperature / pressurized useful-steam output / controlled fuel mass-flow / auxiliary-energy-inclusive system boundary. It remains provisional pending further thesis/patent/integrated-system search and disposition of inaccessible leads.
+
+**Disposition:** Do not treat the gap as established. No research-question or independent-variable change is authorized without researcher/adviser decision.
