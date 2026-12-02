@@ -373,3 +373,8 @@ Steam quality cannot be inferred from saturated pressure and temperature alone. 
 
 
 WCO flash point is a hazard-assessment input, not a standalone safe maximum preheat temperature. The final treatment range must be approved through qualified PME/process-safety review of vapor generation, hot surfaces, oxygen ingress, ignition sources, pressure, and material compatibility (M-54, S2).
+
+
+### RRL readability decision (2026-12-02)
+
+The researcher requires an at-a-glance RRL rather than long prose blocks. Chapter II now uses four compact comparative tables with columns for study/setting, actual method or reported evidence, and relevance/limitation, followed by a short synthesis and a bounded gap statement. Figures are to be included only when an original, verified visual materially improves the comparison; no decorative or copied figures are needed. Current count is 15 Philippine/local records (14 studies/reports plus one DOST-PCIEERD funded project listing) and 11 international studies. Typst CI passed for manuscript commit `f9bb23fed9097a108b58c6af65ef8eec49e0fd27`; human visual inspection of the rendered PDF remains open.
