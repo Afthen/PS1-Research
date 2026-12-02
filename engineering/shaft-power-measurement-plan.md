@@ -125,6 +125,14 @@ This expression requires the correct exhaust state/enthalpy and a complete mass/
 
 The final type must be selected from actual component availability, achievable shaft output, pressure/temperature rating, manufacturability, and qualified safety review—not from novelty preference.
 
+### Preliminary preferred architecture (not yet frozen)
+
+A **single-cylinder reciprocating steam engine with a mechanical brake dynamometer** is the leading candidate over an impulse turbine for this project. Reasons: the shaft speed is lower than a typical small impulse rotor, the torque is more amenable to direct brake measurement, and commercial educational rigs already demonstrate a spring-balance/weight brake arrangement. The ESSOM TH120 specification reports approximately 7 W mechanical output at about 2000 rpm with a mechanical brake dynamometer; the Kinetics TH23 reports a 5 W double-acting reciprocating engine. These are feasibility references only, not target specifications.
+
+The 7 W / 2000 rpm reference corresponds to only about 0.033 N·m. A reaction-arm brake with a short, accurately measured lever arm and a low-range calibrated load cell may be more practical than a general-purpose in-line torque transducer. Alternatively, a modest belt reduction could increase torque at the brake shaft, but its losses would then be part of the measured system boundary. A pilot sizing calculation must establish whether the chosen output is large enough for reliable measurement and the intended mechanical demonstration.
+
+**Preliminary recommendation:** use a reciprocating engine and a reaction-arm brake/dynamometer as the default design path; retain an impulse turbine only if a verified available unit offers a materially better output/measurement/safety envelope. Do not copy the 4 bar or 5 kg/cm² reference operating pressures. The actual pressure must be derived from the selected engine and a qualified pressure-vessel design review.
+
 ### Commercial reciprocating-engine feasibility reference (not selected)
 
 A Kinetics TH23 miniature steam-power-plant specification describes a single-cylinder, double-acting reciprocating steam engine rated at **5 W maximum**, **1200 rpm maximum**, and **1 kg/h saturated-steam consumption at 4 bar**, with a gas-heated 4 bar boiler, atmospheric condenser, and 100 L/h cooling-water consumption. It demonstrates that a small reciprocating engine can be instrumented as a teaching plant, but it is an educational-scale reference rather than a practical power target. Its original configuration couples the engine to a 2.5 W DC generator; this project would replace that generator with a calibrated mechanical load if a comparable engine were used. The 5 W rating is very small and may be insufficient for the researcher's intended notion of a useful machine; do not adopt it without a defined load requirement.
