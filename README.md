@@ -31,7 +31,7 @@
 
 - [ ] **Facility and cost feasibility:** [issue #15](https://github.com/Afthen/PS1-Research/issues/15) — EARIST inventory/access and qualified test route remain unverified.
 - [ ] **Statistical framing:** [issue #28](https://github.com/Afthen/PS1-Research/issues/28) — H0/H1 inferential design or descriptive exploratory evaluation.
-- [ ] **Research gap:** finish source-to-claim checks and close the bounded gap decision; see [gap-validation audit](quality/gap-validation-audit.md).
+- [ ] **Research gap:** provisional after M-143 and the 3 Dec adjacent engine/boiler comparator screen; finish source-to-claim checks and adviser review before accepting or pivoting. See [gap-validation audit](quality/gap-validation-audit.md).
 - [ ] **Manuscript lock:** visual review is deferred until the researcher declares the manuscript final; [issue #22](https://github.com/Afthen/PS1-Research/issues/22) is closed with that instruction.
 
 ## Key records
