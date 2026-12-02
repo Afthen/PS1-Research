@@ -1462,4 +1462,11 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - Rechecked the manuscript's NCV/LHV basis conversions against official UK CHPQA Guidance Note 29 v3, GN29.11–GN29.12. The equations were consistent; the prose omitted the explicit case where the laboratory already reports GCV on a dry basis including ash.
 - Clarified in Chapter III that an already-dry GCV is used directly, while as-received and dry-ash-free results follow their respective conversions. No equation, reference temperature, or numerical constant changed.
 - Updated the M-98 claim–evidence record and manuscript audit in place. Raw-WCO method suitability, exact laboratory reporting basis, and associated test/uncertainty costs remain unresolved.
-- Manuscript commit: `8d3b6bbe055e48af5983ff0c129556cfb81d6c24`. Documentation commits: `8874653f3021fbc1aa6e5c4340205325fe77def8` and `843c35b6a04d7caec3b7ff99ce5189f3b39a936d`. Typst CI run 46896950464 passed and published the updated proposal PDF from the manuscript commit. No visual review performed under issue #22.
+- Manuscript commit: `8d3b6bbe055e48af5983ff0c129556cfb81d6c24`. Documentation commits: `8874653f3021fbc1aa6e5c4340205325fe77def8` and `843c35b6a04d7caec3b7ff99ce5189f3b39a936d`. Typst CI result pending; no visual review performed under issue #22.
+
+
+## 2026-12-02 — Steam-side unit convention clarified (M-105)
+
+- Added explicit unit handling for the supporting steam-side enthalpy-rate equation: kg/s × kJ/kg yields kW; kg/h requires division by 3600 to convert kJ/h to kW.
+- Applied the same note in the methodology recommendations and recorded M-105 as a minor clarity finding. The equation remains a supporting thermal-balance measure, not a substitute for direct shaft power.
+- No visual review performed; manuscript source change will be validated by the existing Typst CI workflow only.

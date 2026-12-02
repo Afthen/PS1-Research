@@ -41,6 +41,8 @@ The useful steam-energy rate is:
 Q̇_s = ṁ_s (h_s − h_fw)
 ```
 
+Use steam mass flow in kg/s and enthalpy in kJ/kg to obtain kW. If mass flow is in kg/h, divide the resulting kJ/h by 3600 to obtain kW.
+
 The steam enthalpy must correspond to the measured state:
 
 - For verified superheated steam, use measured pressure and temperature with IAPWS-IF97.
