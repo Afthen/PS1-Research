@@ -16,7 +16,7 @@ A mechanical-engineering research proposal for a controlled experiment using one
 | **Latest PDF** | [Open compiled preview](https://github.com/Afthen/PS1-Research/blob/typst-preview/revised_proposal.pdf) |
 | **Research output** | Measured mechanical shaft power under a brake/dynamometer load; **no generator** |
 | **Independent variable** | Measured WCO temperature immediately upstream of the atomizer |
-| **Primary outcomes** | Brake/shaft power and fuel-to-shaft efficiency |
+| **Primary outcomes** | Brake/shaft power and steady-state system fuel-to-shaft efficiency; label WCO-to-shaft only if WCO is the sole steady-state fuel |
 | **Core RRL** | 8 Philippine/local + 7 international studies; 33 bibliography entries |
 | **Hard budget** | ₱40,000 total; conservative 2× rule gives ≤₱20,000 base-case |
 | **Facility status** | Unverified; EARIST inventory/access is the main researcher-side blocker |
