@@ -228,3 +228,13 @@ Publisher PDFs: Yani https://ojs.ummetro.ac.id/index.php/turbo/article/download/
 
 The 15 kg/h paper-waste feed and 1 L/h biodiesel feed suggest a single Badak LNG/PNJ project lineage. Treat the records as one cluster, not three independent studies. This is essential contextual prior art and must prevent broad first-of-kind claims, but the restricted thesis abstracts are not counted as completed full-text RRL studies.
 
+
+
+## 2026-12-02 — ITDI boiler award and external-access route cross-check
+
+- The official ITDI Notice of Award page lists “Supply, Delivery, Installation and Commissioning of One (1) lot Horizontal Fire Tube Steam Boiler” awarded to System Processor and Construction Corporation: https://itdi.dost.gov.ph/work-with-us/bids-and-awards/notice-of-award/
+- The official Notice to Proceed page lists the same boiler procurement: https://itdi.dost.gov.ph/work-with-us/bids-and-awards/notice-to-proceed/
+- This is stronger than the previously recorded PMR/NTP-only evidence: award and NTP records are publicly indexed. It still does not establish present installation, acceptance, commissioning, serviceability, exact rated pressure/capacity, or external-student access.
+- The 2025 ITDI Citizen's Charter distinguishes external CED R&D services (MOA or standardized fees) from the internal “Use of Facility/Equipment” service. The internal service is G2G and limits eligibility to ITDI employees/officials (p. 324); it is not a direct external-student route. The standardized external CED fee list does not list an integrated boiler/steam-expander performance test. A custom academic test likely requires a negotiated external-service scope/MOA.
+- CED contact is officially listed as ced@itdi.dost.gov.ph, local 2216: https://itdi.dost.gov.ph/what-we-do/research-and-development-2/chemicals-and-energy-2/cae-contact-us/
+- Low-friction order selected: ask EARIST internally for the actual trainer/instrument inventory first; prepare an initial CED capability email as a parallel/fallback inquiry before any formal MOA. Ready-to-send drafts are in quality/facility-inquiry-drafts.md. No inquiry has been sent and no access is assumed.
