@@ -25,9 +25,13 @@ The current research direction uses one traceable, characterized WCO feedstock a
 .
 ├── README.md
 ├── PROJECT_CONTEXT.md
-├── .github/\n│   ├── ISSUE_TEMPLATE/agent-inbox.md\n│   └── workflows/typst.yml
+├── .github/
+│   ├── ISSUE_TEMPLATE/agent-inbox.md
+│   └── workflows/typst.yml
 ├── manuscript/
 │   └── revised_proposal.typ
+├── engineering/
+│   └── shaft-power-measurement-plan.md
 ├── scripts/
 │   └── check-typst.sh
 ├── research/
@@ -46,7 +50,6 @@ The current research direction uses one traceable, characterized WCO feedstock a
     ├── manuscript-audit.md
     ├── claim-evidence-matrix.md
     ├── unverified-literature-leads.md
-    ├── methodology-recommendations.md
     └── authorship-audit.md
 ```
 
