@@ -266,7 +266,7 @@ After any manuscript or formatting change:
 4. Do not perform visual/page-layout inspection while the manuscript is still being developed. Under issue #22, visual review is deferred until the researcher declares the substantive manuscript final and explicitly locks it; then perform the single complete Phase 07 production review.
 5. Do not claim visual verification unless the generated pages were actually inspected.
 
-The latest published Typst preview branch README identifies manuscript source commit `319e558163a109fcf4ddf30fadb5a56bdd42222a`; the PDF was compiled and published successfully after the M-111 rotating-machinery safety correction (Typst CI run 46913205780). No visual review has been performed after the researcher's issue #22 lock instruction. Compilation success does not establish formatting compliance or technical correctness.
+The latest published Typst preview branch README identifies manuscript source commit `c28001fececd54fe4102c277dfd42575b2edf8b3`; the PDF was compiled and published successfully after the M-112 independent preheater overtemperature protection (Typst CI run 46913502006). No visual review has been performed after the researcher's issue #22 lock instruction. Compilation success does not establish formatting compliance or technical correctness.
 
 ---
 
