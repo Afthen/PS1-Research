@@ -137,3 +137,11 @@ This file is the durable, chronological record of meaningful repository work. Ke
 - Found a material internal fuel-data inconsistency: Table 1 reports 1.0 L initial and 0.7 L final fuel volume over 1.95–2.32 min. Taken literally, that implies 7.76–9.23 L/h, not the reported 0.40–0.47 L/h FCR. The described solenoid schedule (6.5 mL each minute) implies about 0.39 L/h and is much closer to the reported FCR.
 - Added M-45 (S2), updated the claim-evidence matrix and citation audit, and qualified the corresponding manuscript synthesis. Do not use the paper's table fuel-volume change or FCR as a benchmark until resolved; retain the electrical-consumption finding as a useful energy-boundary precedent.
 - Source: https://rem.umsida.ac.id/index.php/rem/article/view/1779 and full PDF https://rem.umsida.ac.id/index.php/rem/article/download/1779/2057/11192.
+
+
+## 2026-12-02 — Full-text adversarial review of Irawan et al. (2026)
+
+- Inspected the full publisher PDF (Jurnal Polimesin 24(2), pp. 346–353): https://e-journal.pnl.ac.id/polimesin/article/download/8631/5953.
+- Confirmed it uses used motor oil and WCO in a steam-pressurized incinerator burner; steam is used as a combustion aid, and the independent factor is two-stage air velocity, not WCO preheating temperature or steam output.
+- Found three material internal inconsistencies: methods specify a 300 mL fuel charge per test but Table 6 reports 0.9–2.0 L consumption; abstract assigns 70% thermal efficiency to WCO while detailed results/conclusion assign 70% to used oil and 42% to WCO; the printed efficiency equation contains an undefined time factor in its denominator and does not establish a dimensionless energy ratio.
+- Added M-46 (S1), updated the citation audit and claim-evidence matrix, and qualified the manuscript synthesis. Do not use the paper's numerical efficiency or fuel-consumption values as benchmarks.
