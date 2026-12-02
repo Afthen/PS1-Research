@@ -131,6 +131,7 @@ Record source, collection date, original oil type if known, usage/handling histo
 - A three-to-five-run-per-level range is for preliminary shakedown only; it is not presumed statistically powered. If resource limits force a small final sample, classify the study as exploratory and report effect sizes and confidence intervals without treating nonsignificance as proof of no effect.
 - Define an independent trial as a separate startup–steady-state–shutdown cycle after the apparatus returns to documented starting conditions. Randomize treatment order and block by day or WCO batch where material.
 - Repeated sensor readings within one run are not independent experimental replicates.
+- **Hypothesis/inference alignment remains unresolved (M-81):** the working manuscript now states H0/H1 for shaft power and fuel-to-shaft efficiency, while the statistical plan makes inferential testing conditional. After the facility and evidence gates, either approve a defensible independent-run inferential design and retain formal hypotheses, or recast/remove formal H0/H1 and limit conclusions to descriptive, configuration-specific engineering results. Do not claim statistical significance or population-level effects without an approved inferential design.
 
 ### Measurement and data reduction
 
