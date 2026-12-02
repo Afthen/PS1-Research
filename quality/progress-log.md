@@ -226,3 +226,11 @@ This file is the durable, chronological record of meaningful repository work. Ke
 - Counted the Chapter II sources by individual record: 13 Philippine/local studies or reports plus one DOST-PCIEERD funded project listing, versus 10 international studies. The chapter's local side therefore has 14 literature records, but the DOST listing is not a completed experimental paper and is labelled as a project record rather than evidence of measured performance.
 - Confirmed all 14 local entries and all 10 international entries appear in Chapter II; no RRL source is dated 2016 or earlier.
 - The current bibliography contains 34 entries after adding Catao, Durante, and DOST-PCIEERD sources. All three have explicit evidence limitations in the text/audits.
+
+
+## 2026-12-02 — Expanded Philippine RRL build and preview verified
+
+- Typst CI run 46790304377 succeeded for manuscript commit 36c39806352e1b647611f322e5df1d4f4e15c84c after adding the Catao/Durante studies and DOST-PCIEERD funded burner-project record.
+- Verified `typst-preview` points to that exact source commit and the generated PDF has been republished: https://github.com/Afthen/PS1-Research/blob/typst-preview/revised_proposal.pdf.
+- The current Chapter II balance is 14 Philippine/local literature records (13 studies/reports plus one funded R&D project listing) versus 10 international studies. The 10-year cutoff remains satisfied.
+- The manuscript compiles; visual review and typography compliance remain open.
