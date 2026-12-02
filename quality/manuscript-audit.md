@@ -199,14 +199,14 @@ The researcher specified on 2026-12-02 that Chapter II must include both Philipp
 
 The wider Philippine search located (1) Catao et al. (2023), a University of Mindanao Chemical Engineering thesis on WCO biodiesel synthesis using a durian-peel biochar catalyst (repository abstract only; full text restricted); (2) Durante et al. (2023), a Quezon National Agricultural School Diploma in Agricultural Technology report comparing WCO and LPG in a modified household stove (one-page abstract only; no numerical test data); and (3) a DOST-PCIEERD-funded Xavier University–Ateneo de Cagayan project (1 February 2023–31 January 2025) to design, fabricate, and test a waste-oil-fired porous-media burner for food-industry use. The official project list describes objectives and beneficiaries but not final technical results.
 
-**Disposition:** Added the two research records and the funded R&D project listing to Chapter II with explicit evidence-tier limits. The revised count is 14 Philippine/local works/project records versus 10 international works. Do not attribute technical findings to the restricted thesis or claim numerical performance from the QNAS abstract or DOST project listing. Obtain the full reports before final submission and novelty approval.
+**Disposition:** Added the two research records and the funded R&D project listing to Chapter II with explicit evidence-tier limits. The revised count after subsequent additions is 15 Philippine/local records (14 studies/reports plus one funded R&D project listing) versus 11 international studies. Do not attribute technical findings to the restricted thesis or claim numerical performance from the QNAS abstract or DOST project listing. Obtain the full reports before final submission and novelty approval.
 
 
 ### M-50 — S3: MSEUF completed WCO biodiesel conversion-machine project added as local engineering context
 
 The MSEUF institutional research catalogue identifies a completed 2024 project by Mark Edgar Javier, Jay Prince Quito, and Deo Angelo Tan titled *Modification Design of Used Cooking Oil Biodiesel Conversion Machine*. Its abstract describes a prototype with a stated maximum capacity of 30 L, conversion of used coconut cooking oil to biodiesel, and a combustibility test in a diesel engine. The full report is available only by request, so the abstract does not support detailed design or emissions claims.
 
-**Disposition:** Added as a local WCO-processing equipment study, not a raw-WCO burner or steam-generation comparator. The Chapter II balance is now 15 Philippine/local literature records (14 study/report records plus one DOST-funded project listing) to 10 international studies.
+**Disposition:** Added as a local WCO-processing equipment study, not a raw-WCO burner or steam-generation comparator. The Chapter II balance is now 15 Philippine/local literature records (14 study/report records plus one DOST-funded project listing) to 11 international studies.
 
 
 ### M-51 — S1: Nur Ichsan (2023) is a close WCO/steam-assisted jet-stove comparator with an efficiency anomaly
@@ -243,3 +243,10 @@ The feedstock-property table described flash point as supporting the permissible
 The full PDF for Magnaye et al. (2024) confirms a 55–60 °C WCO preheating step, but this is part of feedstock preparation for aeration-assisted transesterification. The study varies catalyst concentration and reaction time, not burner-inlet temperature, and its product is biodiesel. It is a local pretreatment/process-design comparator, not evidence that 55–60 °C is an appropriate or safe burner preheat setpoint.
 
 **Disposition:** Corrected the RRL paragraph and marked the full text inspected. Do not transfer the reported biodiesel-process temperature to the proposed burner; select the burner temperature range from the project's own WCO characterization and safety review.
+
+
+### M-56 — S3: Chapter II presentation revised from prose blocks to comparative evidence tables
+
+The researcher requested that the RRL avoid long prose blocks and support at-a-glance reading through tables, figures, and bullets where appropriate. Chapter II has been restructured into compact evidence tables grouped by Philippine/local feedstock and conversion context, Philippine stove/burner and industrial R&D, international burner/atomization research, and international WCO steam/steam-assistance studies. Each row gives the study/setting, its actual method or reported evidence, and its relevance/limitation. A short synthesis compares the four main evidence functions and states the provisional research gap. No figures were added because no original, verified comparative dataset or diagram was needed to improve this literature comparison; decorative or copied figures would not add evidence.
+
+**Disposition:** Implemented in manuscript commit `f9bb23fed9097a108b58c6af65ef8eec49e0fd27`. Typst CI run `46793334245` completed successfully and the preview branch README confirms that exact source commit. The table layout still requires human visual inspection in the rendered PDF before final approval.
