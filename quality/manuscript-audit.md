@@ -432,7 +432,7 @@ The researcher confirmed that the prototype should deliver useful mechanical sha
 
 **Open engineering decisions:** Expander type (reciprocating engine or impulse turbine), brake/dynamometer architecture, load-setting/control rule, torque/speed instrumentation, operating pressure/temperature, and condensate/exhaust arrangement. Do not revise the manuscript until the prior-art and feasibility gate is complete. See engineering/shaft-power-measurement-plan.md.
 
-**Prior-art consequence:** Saputra (2015), Polsri, reports an Indonesian mini steam-power plant fired with kerosene/WCO blends; Afriyani (2014) and Lia Ningsih (2014) report Indonesian WCO/kerosene pressurized-stove studies. All are pre-cutoff and internal prior art only. The revised gap cannot be generic WCO steam-power integration or a generic mini PLTU.
+**Prior-art consequence:** Saputra (2015), Polsri, reports an Indonesian mini steam-power plant fired with kerosene/WCO blends; Afriyani (2014) and Lia Ningsih (2014) report Indonesian WCO/kerosene pressurized-stove studies. All are pre-cutoff prior art; Saputra (2015) is cited only in the transparency note, not as a core RRL source. The revised gap cannot be generic WCO steam-power integration or a generic mini PLTU.
 
 ### M-62 — S2: WCO pre-processing must be standardized and documented
 
