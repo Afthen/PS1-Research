@@ -35,15 +35,16 @@ If a future discussion contradicts this document, distinguish a clear new user d
 
 ### Research invariant
 
-> Convert locally available waste cooking oil into useful steam through an engineered, experimentally evaluated combustion and boiler system.
+> Convert locally available waste cooking oil into useful mechanical shaft work through an engineered, experimentally evaluated combustion, boiler, and steam-expander system.
 
 The project is a mechanical-engineering investigation of an energy-conversion system. Waste cooking oil provides the alternative-fuel and waste-recovery motivation; fuel conditioning, controlled delivery, atomization, combustion, heat transfer, and steam generation form the engineering chain.
 
 ### What must remain true
 
 - WCO is the primary fuel.
-- The system must produce useful steam.
-- The work must contain substantive mechanical-engineering design.
+- The system must convert WCO heat into measurable mechanical shaft work through a steam expander/engine.
+- Steam is the working fluid/intermediate energy carrier, not the final product; no electrical generator is included.
+- The work must contain substantive mechanical-engineering design of the fuel system, burner/boiler integration, steam expander/load, and measurement arrangement.
 - Performance must be experimentally measurable and reproducible.
 - Pressure-equipment and combustion safety are engineering requirements, not afterthoughts.
 - The study must distinguish demonstrated performance from design intent and future capability.
@@ -73,7 +74,7 @@ This is the title currently used in `manuscript/revised_proposal.typ`. It remain
 
 ### Central research question
 
-How does the temperature of pretreated WCO immediately before entering the burner affect the operational stability and thermal performance of an integrated small-scale combustion and steam-generation system?
+How does the temperature of pretreated WCO immediately upstream of the burner atomizer affect brake shaft power and overall fuel-to-shaft efficiency of an integrated WCO-fired boiler/steam-expander system under a defined mechanical load and controlled fuel mass flow?
 
 ### Experimental factor
 
@@ -85,12 +86,13 @@ How does the temperature of pretreated WCO immediately before entering the burne
 ### Outcomes
 
 **Primary outcomes**
-- Steam-generation rate (mass per unit time).
-- Overall system energy efficiency.
+- Brake/shaft power delivered by the steam expander under a defined mechanical load.
+- Overall fuel-to-shaft system efficiency, including external auxiliary electrical input.
 
 **Supporting outcomes**
-- WCO mass-consumption rate.
-- Specific fuel consumption (kg WCO/kg steam).
+- Steam-generation/consumption rate and measured steam pressure, temperature, and state.
+- Shaft torque and rotational speed (the measured quantities used to calculate brake power).
+- WCO mass-consumption rate and specific fuel consumption (kg WCO/kWh shaft output).
 - Objective combustion-stability indicators.
 - Exhaust-gas temperature, measured at a consistent location.
 
