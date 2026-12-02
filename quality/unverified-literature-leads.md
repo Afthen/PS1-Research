@@ -14,7 +14,7 @@ The excerpt describes a stove using used engine oil and cooking oil with an inte
 
 ### Provenance problem
 
-The third-party listing metadata identifies the school as University of St. Thomas and the course as EDLD 921, while the visible document excerpt identifies the University of Southern Mindanao – Kidapawan City Campus and a BS Electrical Engineering thesis. This mismatch prevents authentication. No official USM repository/catalogue record has yet been located through the current search.
+The third-party listing metadata identifies the school as University of St. Thomas and the course as EDLD 921, while the visible document excerpt identifies the University of Southern Mindanao – Kidapawan City Campus and a BS Electrical Engineering thesis. This mismatch prevents authentication. The official USM library access route has now been identified, but the exact thesis record has not been located in the searchable catalogue and the OPAC timed out during this audit. The third-party excerpt remains unauthenticated.
 
 ### Verification required
 
@@ -89,3 +89,14 @@ The thesis uses a spiral-preheated stove and compares household WCO, used motor 
 - **Catalogue:** https://library.isatu.edu.ph/undergraduate-theses/
 
 The official catalogue confirms a local engineering thesis about a used-oil burner with automatic ignition. The catalogue does not identify whether “used oil” means waste cooking oil, used lubricating oil, or another oil, and it provides no abstract or full text in the indexed record. Do not classify it as a WCO study or include it in the RRL count until the fuel and apparatus are verified. Request the thesis and compare its fuel conditioning, metering, atomizer, ignition controls, combustion chamber, instrumentation, and safety provisions. It may provide a useful local burner/automatic-ignition precedent even if the fuel is not WCO.
+
+
+### Official retrieval route identified — 2026-12-02
+
+- **University library:** Kundo E. Pahm Learning Resource Center (KEPLRC), official page: https://www.usm.edu.ph/student/kundo-e-pahm-learning-resource-center/
+- **OPAC:** https://opac.usm.edu.ph/ (linked by the official library page; connection timed out during this search).
+- **Library contact:** +63 968-197-3294; the official page also exposes an email contact link protected by Cloudflare email obfuscation.
+- **Kidapawan City Campus:** (064) 288-1536; campus page: https://www.usm.edu.ph/about-usm/satellite-campuses/
+- The official library page identifies theses/dissertations in its Filipiniana collection and lists inter-library use and document-delivery services. These facts establish a legitimate retrieval route, not the existence or authenticity of this particular thesis.
+
+**Researcher action:** Ask KEPLRC / USM-KCC to search the exact title and name, confirm whether it is an approved/completed thesis and its submission year, and provide an official catalogue record plus an authorized copy or written access restriction. Do not cite the third-party mirror as evidence.
