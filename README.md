@@ -12,7 +12,7 @@
 | Execution plan | [Master plan](quality/master-execution-plan.md) |
 | Manuscript | [Revised Chapters I–III](manuscript/revised_proposal.typ) |
 | Latest preview | [Compiled PDF](https://github.com/Afthen/PS1-Research/blob/typst-preview/revised_proposal.pdf) |
-| Preview build | [Typst CI run 46932654933](https://github.com/Afthen/PS1-Research/actions/runs/46932654933) — successful; source commit `8f2232bee0363e11c7a1c6f5420f4d659096581f` |
+| Preview build | [Typst CI run 46938397846](https://github.com/Afthen/PS1-Research/actions/runs/46938397846) — successful; source commit `df03363983005abbdd6161215464a7246e7fcbe2` |
 | Submission status | **Not ready** — facility, safe apparatus, budget, regulatory route, and adviser approval remain open |
 
 ## Research contract
