@@ -641,22 +641,3 @@ Turns, S. R. (2012). *An introduction to combustion: Concepts and applications* 
 White, F. M. (2016). *Fluid mechanics* (8th ed.). McGraw-Hill Education.
 
 Zhao, N., Li, B., Chen, D., Ahmad, R., Zhu, Y., Li, G., Yu, Z., Li, J., Wang, E., Yun, S., Yoon, H., Yoon, I., Zhou, Y., Dong, R., Wang, H., Cao, J., & He, J. (2020). Direct combustion of waste oil in domestic stove by an internal heat re-circulation atomization technology: Emission and performance analysis. *Waste Management, 104*, 20–32. https://doi.org/10.1016/j.wasman.2020.01.007
-
-#pagebreak()
-#align(center)[#heading(level: 1, numbering: none)[RESEARCHER VERIFICATION NOTES — NOT PART OF THE SUBMISSION COPY]]
-#v(8pt)
-The following items remain unresolved because they require decisions, measurements, facility access, or confirmation by the researchers and adviser. They are not findings of the study. Remove this section from the submitted manuscript after each item has been resolved and the corresponding manuscript text has been updated.
-
-1. *Adviser and acknowledgment.* The source draft named Engr. Mark Nino Javier on the title page but thanked Professor Marites A. Merges in its acknowledgment. This revision uses a neutral acknowledgment and retains Engr. Mark Nino Javier as the title-page recipient. Confirm the proper adviser and required acknowledgment wording.
-2. *Research-direction approval.* Confirm the revised research title and one-factor experimental hierarchy with the adviser before treating the change as institutionally approved.
-3. *Research locale.* Insert the actual fabrication and testing facility after it has been secured. Do not finalize equipment sizing or sourcing until site and utility constraints are known.
-4. *WCO supplier.* Select one commercial food establishment, obtain permission, and confirm an adequate traceable quantity of WCO. Do not insert a restaurant name until confirmed.
-5. *Treatment temperatures.* Determine $T_1$, $T_2$, and $T_3$ from viscosity-temperature measurements and safe preliminary operation. Do not use the 75/135 °C engine values or 80/90/100 °C sludge-palm-oil values as defaults.
-6. *Mass-flow control.* Confirm that the intended delivery arrangement can hold WCO mass-flow rate constant across temperature treatments. If it cannot, revise the test design or the analysis before claiming an isolated temperature effect.
-7. *Steam condition and efficiency.* Confirm the steam mass measurement method and a suitable way to establish steam quality or superheat. Do not calculate overall energy efficiency using an assumed dry-saturated condition.
-8. *Pressure-equipment safety and statutory review.* Confirm with the DOLE Regional Office whether the proposed closed steam generator is covered by Rule 1160, what permits and inspections are required, and which current code editions apply. A licensed PME must take the responsible charge of mechanical designs and plans and provide the signature/seal required by RA 8495. Establish design pressure, materials, calculations, fabrication controls, inspection, pressure testing, relief devices, and operating procedures before fabrication. No safety-compliance claim should appear before documented approval.
-9. *Emissions.* Do not include toxic-fume reduction, complete-combustion, or regulatory emissions claims unless the project includes a calibrated gas analyzer and a defined emissions protocol.
-10. *Literature search.* The Philippine literature search is not exhaustive. Search university repositories, theses, conference proceedings, and relevant government or institutional databases before finalizing the novelty/gap statement.
-11. *Reference verification.* Verify each reference against the publisher copy and the institution’s required citation style. Bibliographic details and claims attributed to each source should be checked against the actual publication before final submission.
-12. *Statistical plan.* Confirm the feasible number of independent trials, treatment randomization, blocking, and statistical procedure with the adviser or statistics consultant after preliminary variance data are available.
-13. *Institutional format.* Update page numbers after final formatting and apply any prescribed ERTI/College of Engineering manuscript template, logo, margins, and heading conventions.
