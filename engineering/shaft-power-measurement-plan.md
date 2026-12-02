@@ -136,7 +136,35 @@ For a **50 mm effective reaction arm**, the corresponding load-cell force is app
 
 **Preliminary recommendation:** use a reciprocating engine and a reaction-arm brake/dynamometer as the default design path; retain an impulse turbine only if a verified available unit offers a materially better output/measurement/safety envelope. Do not copy the 4 bar or 5 kg/cm² reference operating pressures. The actual pressure must be derived from the selected engine and a qualified pressure-vessel design review.
 
-**Power-scale decision is unresolved (issue #16):** Published educational references span 5 W (Kinetics TH23), about 7 W (ESSOM TH120 reciprocating engine), and about 10 W (ESSOM TH130 impulse turbine) at miniature-trainer scale. Pre-cutoff Polsri 2015 prior art reports 7.692 W generated from an 80:20 kerosene/used-cooking-oil blend in a mini steam plant, although the output measurement point is unclear and it is not a raw-WCO/direct-brake experiment. A Philippine institutional procurement benchmark (ASCOT, PhilGEPS Ref. 8555570, 2022) specifies a complete two-cylinder steam-engine trainer at approximately 90 W/2000 rpm with a band-brake dynamometer, torque/speed/power display, steam-state instrumentation, and DAQ; its boiler test pressure is about 350 kPa with a 400 kPa relief valve. The ₱9.52M ABC is for the complete trainer set, not a component quote or actual award price. ESSOM TH135/TH136 move to roughly 0.5/1.0 kW, but their published boiler evaporation rates are about 100/200 kg/h and they are much larger turnkey trainer packages. None of these ratings is a project target or confirmed EARIST inventory. The researcher must accept a 5–10 W miniature scale, a roughly 90 W trainer-scale reference, specify a practical shaft load/minimum output, or authorize a technically justified target derivation before the expander, boiler duty, brake, torque sensor, and budget are frozen. See issue #16 and the scale benchmark in the cost register.
+**Provisional target recommendation — derived under researcher authorization in issue #16; awaiting researcher approval:**
+
+Recommend a **minimum sustained brake-power target of 50 W**, with a **design/validation envelope of approximately 50–90 W** at a selected, repeatable shaft operating point. Treat 90 W as an upper comparison/aspirational level, not a guaranteed result. Do not use 5–10 W as the project target unless facility or expander constraints force a documented downscale.
+
+Rationale:
+- The Kinetics TH23 vendor specification is a 5 W reciprocating engine at 1200 rpm and 1 kg/h saturated-steam consumption at 4 bar; the generator is rated only 2.5 W. The ESSOM TH120 specification gives approximately 7 W mechanical at 2000 rpm, with a spring-balance mechanical brake. These demonstrate that 5–7 W is an educational miniature scale, not a compelling target for a full student-built WCO-fired boiler/expander.
+- The Philippine ASCOT 2022 procurement specifies a complete steam-engine trainer at approximately 90 W and 2000 rpm with a band-brake dynamometer, torque/speed/power display, steam-state measurement, condensate measurement, and DAQ. This is a relevant local engineering benchmark, not a component quote or an obligation to match its turnkey apparatus.
+- A 50 W minimum is about 56% of that 90 W benchmark and 7–10 times the 5–7 W miniature engines. It is large enough to make the mechanical output materially distinguishable while remaining below the institutional trainer scale. It is a feasibility target, not evidence of novelty.
+
+Measurement sizing illustration:
+- At 2000 rpm, 50 W requires (T=0.239\,\mathrm{N\,m}); 90 W requires (T=0.430\,\mathrm{N\,m}).
+- At 1000 rpm, 50 W requires (T=0.477\,\mathrm{N\,m}); 90 W requires (T=0.859\,\mathrm{N\,m}).
+- With a 100 mm effective reaction arm, these correspond to force readings of about 2.39–8.59 N. A calibrated 0–20 N force transducer/load cell with ≤0.01 N display resolution is a plausible starting specification, subject to its actual accuracy, creep, hysteresis, thermal isolation, overload rating, and calibration certificate. This is not yet a selected instrument.
+- The resulting torque range is roughly 0.24–0.86 N·m over 1000–2000 rpm. A direct inline torque transducer should cover this range with suitable overload margin and resolution if it is more economical/available than the reaction-arm system.
+- A 50–90 W brake dissipates the same 50–90 W as heat continuously. Brake surface temperature, guarding, friction stability, and heat rejection still require design and measurement; the load is modest but not negligible.
+
+Steam/boiler duty remains a major uncertainty:
+- TH23's stated 1 kg/h at 5 W implies 0.20 kg/h per mechanical watt for that particular miniature system. A simple linear scale to 50–90 W would imply 10–18 kg/h. This is only a conservative order-of-magnitude screening extrapolation from one vendor specification; it is not a validated specific-steam-consumption law and must not be used as a boiler design value.
+- The ESSOM TH120's approximately 7 kg/h figure is boiler equivalent evaporation/capacity, not a clearly stated engine steam-consumption rate. Do not treat it as 7 kg/h actual engine demand.
+- Before fixing boiler duty or fuel rate, obtain an actual candidate expander's steam-consumption map or measure steam mass flow during a qualified pilot. Calculate the boiler heat input from measured feedwater/steam enthalpy rise and losses; derive WCO fuel rate from the characterized batch LHV and measured boiler performance.
+- The TH23's 4 bar and TH120's 5 kg/cm² ratings are vendor-specific reference conditions, not proposed operating pressures. The selected engine envelope and PME/DOLE determination control the eventual pressure design.
+
+Decision status: **recommendation only; awaiting researcher approval**. If EARIST confirms an existing trainer or the accessible engine is only 5–10 W, revisit the target against actual facility capability before changing the study contract. Do not procure the engine, boiler, brake, load cell, or pressure components from this screening calculation.
+
+Sources:
+- Kinetics, [TH23 Miniature Steam Power Plant specification](https://kinetics.co.th/home/assets/upload/file/5b602b6ba6e55.pdf), pp. 1–2.
+- ESSOM, [TH120 Mini Steam Power Plant](https://essom.com/author/admin01/page/9/), technical data: 7 W mechanical, 2000 rpm, spring-balance brake.
+- PhilGEPS, [ASCOT Mechanical Engineering Research Laboratory Equipment, Ref. 8555570](https://notices.philgeps.gov.ph/GEPSNONPILOT/Tender/PrintableBidNoticeAbstractUI.aspx?refid=8555570), 90 W at 2000 rpm, band brake and measurement system.
+
 
 ### Commercial reciprocating-engine feasibility reference (not selected)
 
