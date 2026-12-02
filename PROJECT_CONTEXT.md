@@ -169,7 +169,7 @@ eta_ss = P_shaft / (sum_j m_dot_f,j * LHV_j + sum_k P_aux,k) * 100%
 where j includes every fuel consumed and k every active external auxiliary during the same synchronized steady-state window.
 ```
 
-All energy-rate terms must use compatible units. Include measured external auxiliary electricity for all equipment inside the chosen system boundary. If recovered combustion heat is used for preheating, define the boundary so recovered heat is not double-counted.
+All energy-rate terms must use compatible units. Include measured external auxiliary electricity for every included process device, including any cooling-water pump or condenser fan used by the selected arrangement; identify the complete auxiliary inventory before testing and measure real power over the synchronized steady-state window. If recovered combustion heat is used for preheating, define the boundary so recovered heat is not double-counted.
 
 ### Statistical treatment
 
@@ -328,7 +328,7 @@ These remain open until confirmed by the researchers, adviser, qualified enginee
 
 ## 10. Latest reconciliation
 
-As of 2 December 2026, research-hardening is the active, unmerged development branch. The current working manuscript has been incrementally aligned with the shaft-output research contract: measured WCO temperature immediately upstream of the atomizer is the sole experimental factor; the same predeclared brake-load sweep is applied at each temperature to identify the highest valid sustained shaft-power point; the primary outcome is direct brake/shaft power and the secondary outcome is steady-state system fuel-to-shaft efficiency at the corresponding maximum-power point. No generator is included. Every fuel and active external auxiliary during the synchronized steady-state window belongs in the energy boundary; startup-only inputs are recorded separately, and WCO-to-shaft terminology is valid only when WCO is the sole steady-state fuel.
+As of 2 December 2026, research-hardening is the active, unmerged development branch. The current working manuscript has been incrementally aligned with the shaft-output research contract: measured WCO temperature immediately upstream of the atomizer is the sole experimental factor; the same predeclared brake-load sweep is applied at each temperature to identify the highest valid sustained shaft-power point; the primary outcome is direct brake/shaft power and the secondary outcome is steady-state system fuel-to-shaft efficiency at the corresponding maximum-power point. No generator is included. Every fuel and active external auxiliary during the synchronized steady-state window belongs in the energy boundary, including cooling-water/condenser auxiliaries if used; startup-only inputs are recorded separately, and WCO-to-shaft terminology is valid only when WCO is the sole steady-state fuel.
 
 The current manuscript bibliography contains 38 cited entries; Chapter II retains 15 core RRL studies/reports (8 Philippine/local and 7 international). The 04.7 comparative synthesis is complete and the 04.8 gap is provisionally retained without a first-ever or national-absence claim. Phase 04.6.3 sentence-level claim verification remains active. Phase 03 is blocked primarily by the unverified EARIST facility/inventory and access gate in issue #15; expander, brake/load sequence, torque/speed instrumentation, steam-state/flow method, LHV laboratory suitability, regulatory classification, calibration, uncertainty, and the complete all-in budget remain unresolved.
 
