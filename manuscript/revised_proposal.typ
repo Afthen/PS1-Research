@@ -541,7 +541,7 @@ Brake/shaft power will be calculated for each synchronized torque and speed obse
 
 #align(center)[$P_b = tau omega = tau (2 pi N / 60)$]
 
-where $P_b$ is brake/shaft power (W), $tau$ is torque (N m), and $N$ is rotational speed (rev/min). Power in kW is obtained by dividing watts by 1000. The measurement refers to mechanical power at the expander shaft before any generator; generator electrical output is outside the study boundary.
+where $P_b$ is brake/shaft power (W), $tau$ is torque (N m), and $N$ is rotational speed (rev/min). Power in kW is obtained by dividing watts by 1000. For each load point, calculate instantaneous power from matched torque and speed samples, then average those instantaneous values over the predeclared steady-state interval. Do not multiply separately averaged torque and speed when both fluctuate, because the mean of their product need not equal the product of their means. If synchronized samples are unavailable, document the approximation and its effect on uncertainty. The measurement refers to mechanical power at the expander shaft before any generator; generator electrical output is outside the study boundary.
 
 === Maximum Sustained Shaft Power
 
