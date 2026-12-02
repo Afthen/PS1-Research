@@ -814,3 +814,12 @@ Commits: README `b3d95967055d4b034574dc1243bc68c1bcb8eb0f`; cost register `ebb86
 - Updated cost register and source-search log; added the findings to issue #15. No calibration category was selected without the actual sensor specification and uncertainty requirement.
 - Sources: ITDI NMD fees https://itdi.dost.gov.ph/technical-services-fees/nmd-calibration-fees/ ; MIRDC in-house https://mirdc.dost.gov.ph/in-house-testing-services-2/ ; MIRDC in-plant https://mirdc.dost.gov.ph/in-plant-services/.
 
+## 2026-12-02 — Sumarna et al. (2026) closed-steam thermal-core study inspected
+
+- Located and inspected the publisher PDF for Sumarna, Ramadhoni, Ramadhanis, Bramanduta, and Ausnah (2026 online; AJARCDE Vol. 11 No. 1, 2027), DOI 10.29165/ajarcde.v11i1.1479.
+- The paper explicitly identifies its fuel as used lubricating oil, not WCO. It varies pressure in a sealed steam-filled thermal core positioned in a pool-combustion flame (1.0, 1.5, 2.0 bar) and reports flame/core temperature, 120 g fuel burn time, burning rate, and qualitative flame stability.
+- It does not generate/deliver useful steam, drive a steam expander, measure shaft torque/speed/power, or evaluate fuel-to-shaft efficiency. The authors state that heat flux, temperature distribution, and transient thermal behavior were not measured. Table 1 has a blank first pressure cell despite text identifying 1.0 bar; no uncertainty/calibration analysis is provided in the inspected methods/results.
+- Gap effect: this is adjacent prior art for a closed steam thermal core in waste-lubricating-oil combustion, not WCO-fired boiler-to-shaft performance. It does not change the configuration-specific candidate gap. Its pressure/temperature values are not design guidance.
+- Kept out of the lean RRL and manuscript bibliography; added to the claim-evidence matrix, gap-validation audit, citation audit, and source-search log as full-text internal prior art. No manuscript source changed.
+- Official sources: publisher page https://ajarcde-safe-network.org/index.php/index.php/ajarcde/article/view/1479 ; PDF https://ajarcde-safe-network.org/index.php/index.php/ajarcde/article/download/1479/1164/6130 ; SINTA profile https://sinta.kemdiktisaintek.go.id/journals/profile/9181.
+
