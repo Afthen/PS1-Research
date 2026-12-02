@@ -71,3 +71,8 @@ Do not invent laboratory observations, personal writing history, or authorship e
 6. Have each student author independently review and approve the technical content.
 
 **Acceptance criterion:** The prose is clear, specific, source-faithful, and understood/approved by the named authors. No AI-detector percentage is used as proof of human authorship.
+
+
+## 6. Revision update — 2026-12-02
+
+The duplicated synthesis passages in Chapter II were consolidated into a source-specific comparison that separates (a) WCO preheating/atomization, (b) WCO steam production in a water-boiling-test setup, (c) steam-assisted combustion/incineration, and (d) system-efficiency boundaries. The revision avoids restating the same source limitations in two consecutive paragraphs. Re-extract the next successful PDF and reassess sentence length, repeated phrases, and paragraph cadence; this edit has not yet received a post-revision extraction-based audit.

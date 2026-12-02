@@ -48,3 +48,11 @@ This file is the durable, chronological record of meaningful repository work. Ke
 - Defined a definitive independent trial as a separate startup–steady-state–shutdown cycle after return to documented starting conditions.
 - Typst CI passed after this manuscript correction: [run 46784731983](https://github.com/Afthen/PS1-Research/actions/runs/46784731983).
 - The automatic PDF preview refreshed and now points to source commit `fdf85658cbd0000a759c4d3957fe2ccb172fa993`: https://github.com/Afthen/PS1-Research/blob/typst-preview/revised_proposal.pdf
+
+
+## 2026-12-02 — Literature synthesis prose revision
+
+- Rewrote the two consecutive synthesis paragraphs in Chapter II to remove repeated source-by-source descriptions and distinguish the nearest comparators by experimental factor, useful output, and energy boundary.
+- Preserved the key evidence: Sudarno et al. (2025) is the closest WCO/preheating/steam-generation comparator but uses a water-boiling-test vessel and fuel-type comparison; multiple steam-assisted systems use steam for combustion/incineration; Asmoro et al. (2025) reports auxiliary electricity separately from thermal efficiency.
+- The resulting gap is stated as a bounded, provisional question, not a first-ever claim. Full ISAT U/USM thesis comparison and final apparatus approval remain prerequisites.
+- Typst CI is running for manuscript commit `06b538a10328e46d1777e0fa2ecef88d477f9c9f`; recheck compilation and inspect the refreshed PDF preview before treating the edit as verified.
