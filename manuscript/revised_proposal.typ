@@ -468,6 +468,7 @@ The fuel-energy boundary will include the measured WCO chemical-energy input and
   [Steam-quality / condition measurement equipment], [Steam state and, where applicable, wet-steam dryness fraction.], [Representative sampling and a validated calorimeter or alternative; accept throttling data only when the outlet is measurably superheated.],
   [True-power analyzer], [Real electrical power and energy consumed by the preheater, blower, pumps, ignition, and controls.], [Measure real power/energy over the same interval as shaft output; account for power factor and non-sinusoidal loads rather than using nameplate ratings.],
   [Calibrated mass balance and synchronized data logger], [Fuel mass, auxiliary energy, timing, and sensor recording.], [Consistent time base and stored raw records for every independent run.],
+  [Elemental-analysis report or external laboratory service (if required)], [Dry-basis hydrogen and, where needed, dry-basis ash for the selected LHV/NCV basis conversion.], [Use a method and reporting basis suitable for WCO; no assumed hydrogen value. Availability and cost must be confirmed before finalizing the method.],
   [Exhaust temperature sensor], [Supporting exhaust temperature.], [Fixed and documented measurement location.],
   [Gas analyzer (only if emissions are added as an approved outcome)], [Concentrations of specified exhaust species.], [Calibrated analyzer and sampling protocol; not assumed available or included in the core study.],
 )
@@ -558,6 +559,17 @@ Specific WCO consumption will be calculated as:
 #align(center)[$upright("SFC")_("WCO") = dot(m)_("WCO") / P_b$]
 
 When mass flow is expressed in kg/h and brake power in kW, the unit is kg/kWh. If additional fuel continues during steady-state operation, its consumption and energy rate will also be reported; WCO-specific consumption will not be misrepresented as total fuel consumption.
+
+=== Lower Heating Value and Reporting Basis
+
+The bomb-calorimeter result will be reported as gross calorific value (GCV/HHV) with its stated moisture and reporting basis. Lower calorific value (NCV/LHV) will be determined using a laboratory-validated method appropriate for the tested WCO. Where the laboratory confirms that the basis conversion in CHPQA Guidance Note 29, Version 3, is applicable and the required measured inputs are available, the candidate conversion is (Department for Energy Security and Net Zero, 2026):
+
+#align(center)[$upright("GCV")_("dry") = upright("GCV")_("daf") times (100 - A_("dry")) / 100$]
+#align(center)[$upright("GCV")_("ar") = upright("GCV")_("dry") times (100 - m_("ar")) / 100$]
+#align(center)[$upright("NCV")_("dry") = upright("GCV")_("dry") - (2.442 times 8.936 times H_("dry")) / 100$]
+#align(center)[$upright("NCV")_("ar") = upright("NCV")_("dry") times (100 - m_("ar")) / 100 - 2.442 times m_("ar") / 100$]
+
+where $A_("dry")$ is dry-basis ash in mass percent, $m_("ar")$ is as-received moisture in mass percent, and $H_("dry")$ is dry-basis hydrogen in mass percent. The 2.442 term is the latent-heat correction in MJ/kg water; GCV and NCV must use consistent energy units. The laboratory must confirm the exact basis of each reported value before conversion. This guidance is a calculation reference, not a WCO-specific fuel-testing standard. If the method is not applicable or the hydrogen/moisture data are unavailable, use a laboratory-reported LHV or another justified WCO-appropriate method. Do not substitute HHV for LHV, mix dry and as-received bases, or use an assumed hydrogen content. Report the method, basis, inputs, and uncertainty with every LHV value.
 
 === Fuel-Energy Input Rate and Auxiliary Power
 
