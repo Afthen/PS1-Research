@@ -2,11 +2,11 @@
 
 **Audit date:** 2026-12-02  
 **Manuscript:** `manuscript/revised_proposal.typ`  
-**Scope:** Existence and bibliographic metadata of the 36 references currently listed in the manuscript, plus consistency of in-text author citations. The audit register also retains screened/excluded source leads. Selected high-risk/closest-comparator claims have been checked against full text; this is not yet a claim-by-claim full-text audit of every statement.
+**Scope:** Existence and bibliographic metadata of the 37 references currently listed in the manuscript, plus consistency of in-text author citations. The audit register also retains screened/excluded source leads. Selected high-risk/closest-comparator claims have been checked against full text; this is not yet a claim-by-claim full-text audit of every statement.
 
 ## Findings
 
-- The current manuscript bibliography contains 36 cited entries. The source register also retains screened/excluded leads for audit traceability; those are not all in the submission bibliography. Each has a located publisher, official institutional, journal, legal, library, or other primary metadata record, but verification depth differs: some are full-text inspected, some are abstract/catalogue-only, and some still require full-text claim checks. This is an existence/metadata audit, not proof that every manuscript claim is supported.
+- The current manuscript bibliography contains 37 cited entries. The source register also retains screened/excluded leads for audit traceability; those are not all in the submission bibliography. Each has a located publisher, official institutional, journal, legal, library, or other primary metadata record, but verification depth differs: some are full-text inspected, some are abstract/catalogue-only, and some still require full-text claim checks. This is an existence/metadata audit, not proof that every manuscript claim is supported.
 - One material bibliographic error was found: the manuscript attributed the second author of Gad et al. (2021) as Abd-Elgawad. The publisher identifies the authors as M. S. Gad, Ahmed Mahfouz, and Ahmed Emara.
 - The manuscript's in-text citation for that work also named the wrong author. Both have been corrected.
 - In-text citations for works with three or more authors have been normalized to APA 7's `et al.` form.
