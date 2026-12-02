@@ -127,7 +127,7 @@ Record source, collection date, original oil type if known, usage/handling histo
 
 - Conduct preliminary tests to select safe and practical `T1`, `T2`, and `T3`.
 - Verify instrument readings and confirm that fuel mass flow and air supply can be held sufficiently constant.
-- Determine the definitive replicate count through an a priori power analysis using pilot variance, a pre-specified practically important effect, three treatment groups, and a conservative Bonferroni planning level of α=0.025 per outcome for the two primary outcomes; final p-values use Holm adjustment.
+- Compute brake power and fuel-to-shaft efficiency for each independent run from measured quantities; propagate instrument uncertainty and summarize independent-run repeatability. Formal inference/sample-size power analysis is optional only if the final question requires population-level claims and the design supports it; no default ANOVA, Bonferroni, or fixed sample-size prescription.
 - A three-to-five-run-per-level range is for preliminary shakedown only; it is not presumed statistically powered. If resource limits force a small final sample, classify the study as exploratory and report effect sizes and confidence intervals without treating nonsignificance as proof of no effect.
 - Define an independent trial as a separate startup–steady-state–shutdown cycle after the apparatus returns to documented starting conditions. Randomize treatment order and block by day or WCO batch where material.
 - Repeated sensor readings within one run are not independent experimental replicates.
@@ -169,7 +169,7 @@ All energy-rate terms must use compatible units. Include measured external auxil
 
 ### Statistical treatment
 
-Summarize each treatment using mean, sample standard deviation, effect sizes, and confidence intervals. Complete an a priori power analysis using pilot variance and a practically important difference before definitive data collection. A one-way ANOVA may be considered for each primary response only if independent-trial data and assumptions support it; use Welch's ANOVA, a blocked/mixed model, or a justified non-parametric alternative when the design or diagnostics require it. Account for testing two primary outcomes, for example with a Holm adjustment. If resources force a small final sample, classify the work as exploratory and limit inference. Final choices require adviser/statistician approval.
+Calculate the primary outcomes for each independent run, then report individual values, descriptive repeatability (mean, standard deviation/range), and propagated measurement uncertainty. Plot outcomes against actual measured WCO inlet temperature and report absolute/percentage changes with uncertainty. Formal inference (regression or group comparison) is conditional, not mandatory: use it only if the final question requires population-level generalization and the number/design of independent runs support it. Do not prescribe ANOVA, multiplicity correction, or a generic power-analysis sample size before pilot data and the final design exist. If the run count is small, present an engineering characterization with explicit limitations rather than a p-value-driven conclusion.
 
 ---
 
@@ -308,7 +308,7 @@ These remain open until confirmed by the researchers, adviser, qualified enginee
 - [ ] Validated steam mass measurement method and steam-quality/superheat determination.
 - [ ] Qualified-engineer determination of applicable pressure-equipment rules, design, fabrication, inspection, testing, and safety devices.
 - [ ] Final instrument selection, calibration/verification, measurement uncertainty, and data-acquisition plan.
-- [ ] Feasible independent trial count, randomization/blocking, power/sample-size rationale, and final statistical plan.
+- [ ] Feasible independent trial count, randomization/blocking, measurement-uncertainty budget, and computation-first data-reporting plan; formal inference only if justified by the final research question.
 - [ ] Decision on whether emissions measurement is feasible; otherwise retain the current no-emissions-claim boundary.
 - [ ] Exhaustive Philippine and international literature search, novelty validation, and source-by-source reference checking.
 - [ ] Confirmation of institutional manuscript template and final front matter/acknowledgment details.
