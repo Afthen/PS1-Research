@@ -651,3 +651,12 @@ This file is the durable, chronological record of meaningful repository work. Ke
 - The accessible publisher abstract has apparent anomalies: it reports an optimum of 1.07 °C despite the 50–80 °C treatment levels and values of 4489.51 kW/1612 Nm as printed. Full text/tables were not accessible; no numerical results are adopted.
 - Updated the gap-validation audit, claim-evidence matrix, citation audit, source-search log, RRL balance audit, master execution plan, and manuscript audit. It is not counted in the current 8-local/7-international core RRL or 31-entry manuscript bibliography.
 - **Disposition:** Generic novelty around preheating WCO-containing fuels to improve torque/power is defeated. The candidate gap must be restricted to the distinct external-combustion/boiler/steam-expander system, direct brake measurement, single-source raw WCO, and complete auxiliary-energy boundary, subject to full-text review and feasibility.
+
+
+## 2026-12-02 — Refine partial budget for viscosity-temperature screening
+
+- Rechecked the live DOST-ITDI test-fee listing and DOST-MIRDC calibration fee listing / Citizens Charter.
+- Added sample-volume requirements to the cost register. The base ₱10,740 external-service subtotal contains one measurement per test and one temperature probe/indicator calibration allowance; it is not a complete characterization plan.
+- Added a provisional three-point viscosity-screening scenario: two additional Brookfield measurements at ₱840 each (₱1,680 assumed add-on), producing a ₱12,420 service subtotal and ₱14,283 after a 15% reserve. The ₱840 per-temperature-point assumption requires ITDI confirmation; the fee listing specifies 1 L for Brookfield. The Cannon-Fenske alternative is listed at ₱600/200 mL, but raw-WCO method suitability and ASTM D445 scope require confirmation.
+- Updated README dashboard, PROJECT_CONTEXT, and master execution plan; posted the refinement to issue #14. Both partial estimates still exclude all apparatus and unquoted equipment/fabrication/safety costs.
+- **Sources:** https://itdi.dost.gov.ph/technical-services-fees/testing-and-analysis/ ; https://mirdc.dost.gov.ph/in-house-testing-services-2/ ; https://mirdc.dost.gov.ph/wp-content/uploads/2025/06/MIRDC_Citizens_Charter.pdf#page=62.
