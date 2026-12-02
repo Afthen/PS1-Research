@@ -642,3 +642,12 @@ This file is the durable, chronological record of meaningful repository work. Ke
 - Added issue #14 to Phase 00/03 of the master plan as an ongoing cost/inventory task. The estimate must be replaced by dated quotations and updated as actual institutional resources and design specifications are verified.
 - Sources used: DOST-ITDI test fees (https://itdi.dost.gov.ph/technical-services-fees/testing-and-analysis/), DOST-MIRDC calibration fees (https://mirdc.dost.gov.ph/in-house-testing-services-2/), EARIST FY2026 Indicative APP (https://earist.edu.ph/wp-content/uploads/Indicative-Annual-Procurement-Plan-2026.pdf), EARIST 2020 annual report (https://earist.edu.ph/wp-content/uploads/annual_final2020.pdf), and CHED BSME PSG (https://www.cmu.edu.ph/wp-content/uploads/2023/07/CMO-PSG.-COE-Bachelor-of-Science-in-Mechanical-Engineering.pdf).
 - **Verification:** Source links and arithmetic were checked against the published fee tables; no complete apparatus quote or current EARIST inventory was available. Issue #14 remains open pending inventory confirmation and full cost reconciliation.
+
+
+## 2026-12-02 — New 2026 WCO-preheating / shaft-performance prior art
+
+- Identified Saputro et al. (2026), *Fuel* 416, 138536, DOI 10.1016/j.fuel.2026.138536. The peer-reviewed paper tests D100/B25/B50 in a four-stroke diesel engine with preheating levels of 50–80 °C and analyzes torque, power, and BSFC using RSM.
+- This is adjacent prior art for the general effect of preheating WCO-containing fuel on shaft-performance outcomes. It uses diesel/WCO blends and an internal-combustion engine, not raw WCO in an external-combustion boiler/steam-expander chain.
+- The accessible publisher abstract has apparent anomalies: it reports an optimum of 1.07 °C despite the 50–80 °C treatment levels and values of 4489.51 kW/1612 Nm as printed. Full text/tables were not accessible; no numerical results are adopted.
+- Updated the gap-validation audit, claim-evidence matrix, citation audit, source-search log, RRL balance audit, master execution plan, and manuscript audit. It is not counted in the current 8-local/7-international core RRL or 31-entry manuscript bibliography.
+- **Disposition:** Generic novelty around preheating WCO-containing fuels to improve torque/power is defeated. The candidate gap must be restricted to the distinct external-combustion/boiler/steam-expander system, direct brake measurement, single-source raw WCO, and complete auxiliary-energy boundary, subject to full-text review and feasibility.
