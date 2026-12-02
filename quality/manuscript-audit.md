@@ -564,3 +564,12 @@ Shukla et al. (2022), *International Journal of Vehicle Structures & Systems*, 1
 **Limitations:** The experiment does not vary WCO preheat temperature; the blend percentage and engine speed are the comparisons. The paper does not state the measured WCO temperature at the injector or identify the torque/dynamometer instrument and calibration chain. Its reported 0.14 kg/s WCO flow in one table conflicts with later 0.1–0.5 kg/s and is implausibly high for the stated 6.5 kW engine. The abstract's claim of a small torque increment due to preheating is not isolated by an unheated control; plotted outputs mainly decline as WCO blend fraction rises.
 
 **Disposition:** Important adjacent prior art for WCO/diesel preheating and brake-output reporting, but not raw-WCO external combustion, steam expansion, or a controlled preheat-temperature/shaft-power study. Retain internally; do not count in the core RRL or use the flow/measurement figures as validated benchmarks.
+
+ 
+### M-83 — S2: Hussain and Singh (2022) abstract mentions boiler load/brake-power plots, but the measurement apparatus is unknown
+
+The publisher record for Hussain, M. N., and Singh, P. H. (2022), *Performance and emission analysis of diesel-fired boiler using biodiesel made from waste cooking oil*, *Journal of Biofuels*, 13(1), 28–38, DOI 10.5958/0976-4763.2022.00004.6, identifies an experiment that transesterifies WCO, blends the resulting biodiesel with petroleum diesel as B10/B20, and uses the blends in a boiler. The abstract states that plant-efficiency-versus-load, load-versus-brake-power, and BSFC plots were generated.
+
+**Unresolved:** The full article was not accessible. The abstract does not describe the apparatus, define the applied load, identify the prime mover, or specify how/where brake power was measured. It does not establish a steam expander, dynamometer, torque transducer, or direct shaft measurement. Do not infer a boiler-to-shaft system from the title/abstract. The fuel is WCO-derived biodiesel blended with petroleum diesel, not raw WCO.
+
+**Disposition:** Retain as an abstract-only adjacent prior-art lead and pursue full text if accessible. Do not cite/count it in the 8-local/7-international core RRL or bibliography, and do not use its unverified brake-power wording as evidence that the proposed raw-WCO steam-to-shaft experiment has already been performed.
