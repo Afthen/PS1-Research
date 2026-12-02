@@ -1697,3 +1697,10 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - Cross-checked the manuscript Safety Considerations section against the shaft-power measurement plan and researcher-verification checklist. The latter already required shaft/coupling/brake guarding, overspeed protection, secure mounting, conditional rotor/flywheel containment, and brake heat management, but the manuscript safety paragraph focused on pressure/fire/electrical hazards.
 - Added explicit rotating-part guarding, independent overspeed protection, secure mounting, conditional containment for any flywheel/high-energy rotating mass, brake thermal capacity and heat rejection, and stop/trip criteria for overspeed, abnormal vibration, guard failure, loss of required cooling, and uncontrolled load/shaft behavior.
 - This is a requirements-level correction only. No specific expander, flywheel, brake, or cooling arrangement is assumed; final devices, thresholds, and PME review remain open. Typst CI/preview verification is pending; no visual inspection was performed under issue #22.
+
+
+## 2026-12-02 — M-111 Typst preview verification
+
+- Typst CI run [46913205780](https://github.com/Afthen/PS1-Research/actions/runs/46913205780) passed compilation, artifact upload, and preview publication after the M-111 safety-section correction.
+- The `typst-preview` branch README identifies manuscript source commit `319e558163a109fcf4ddf30fadb5a56bdd42222a`, which includes rotating-machinery guarding, overspeed, conditional containment, brake heat-rejection, and stop/trip requirements.
+- Updated the root README, canonical project context, and Phase 07 preview record. No visual inspection was performed under issue #22.
