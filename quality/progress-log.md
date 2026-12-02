@@ -1649,3 +1649,12 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - Typst CI run [46906739896](https://github.com/Afthen/PS1-Research/actions/runs/46906739896) completed successfully. The job compiled every Typst source, uploaded PDFs, and published the proposal preview.
 - The `typst-preview` branch README identifies source commit `a310d568ec389f4ab7e426d096ac588c0f2e4de7`, which contains the M-108 boiler-operating personnel gate sentence.
 - Updated the root README and canonical project context to the verified preview source and marked the M-108 Phase 04/07 records build-verified. No visual/layout inspection was performed under issue #22.
+
+
+## 2026-12-02 — Reaction-free median-cadence rolling notifier
+
+- Implemented the researcher's issue #27 decision: remove 👍/👎 feedback and derive each branch's quiet interval automatically from the median of up to 20 recent positive inter-commit gaps.
+- Added a 120-second floor, five-hour cap, and sparse-history fallback (median of eligible branch medians; 120-second default if no branch has five gaps). Persist branch first-observed times so a pushed old-dated commit does not alert immediately.
+- Replaced per-alert comments with one rolling issue #23 comment. New stale branch/head transitions trigger an edit that removes then re-adds `@Afthen`, producing a fresh mention notification; resolutions update silently.
+- Added `.github/scripts/branch-inactivity.cjs` and 11 Node tests. Local test suite passed. The GitHub Actions test jobs passed on both `research-hardening` and PR #24 branches; push-triggered wait jobs are in progress.
+- Updated PR #24 and the dashboard. PR remains open/unmerged; the scheduled all-branch scan will not activate on `main` until the researcher approves the merge.
