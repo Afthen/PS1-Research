@@ -665,11 +665,11 @@ Bassett, T. E. (2013). *Waste oil electrical generation systems* (U.S. Patent No
 
 Beron, G. C., Faina, A. J. M., Onal, M. K. S., Joco, R. A., & Paralejas, F. A., Jr. (2024). Potentials of waste cooking oil from vacuum fryer as biodiesel. *Agricultural Engineering International: CIGR Journal, 26*(4), 105–116. https://cigrjournal.org/index.php/Ejounral/article/view/9299
 
-Çengel, Y. A., Boles, M. A., & Kanoğlu, M. (2019). *Thermodynamics: An engineering approach* (9th ed.). McGraw-Hill Education.
-
 Bureau of Agriculture and Fisheries Standards. (2020). *Production machinery—Four-wheel tractors—Methods of test* (PNS/BAFS PABES 302:2020). Department of Agriculture. https://amtec.uplb.edu.ph/wp-content/uploads/2021/01/BPS-End_FWT_MoT.pdf
 
 Bureau of Agriculture and Fisheries Standards. (2024). *Internal combustion engine—Methods of test* (PNS/BAFS 397:2024). Department of Agriculture. https://amtec.uplb.edu.ph/wp-content/uploads/2025/01/PNS-BAFS-397-2024-Internal-Combustion-Engine-%E2%80%94-Methods-of-Test.pdf
+
+Çengel, Y. A., Boles, M. A., & Kanoğlu, M. (2019). *Thermodynamics: An engineering approach* (9th ed.). McGraw-Hill Education.
 
 Department for Energy Security and Net Zero. (2026). *CHPQA Guidance Note 29: Alternative Fuels—Energy Inputs* (Version 3). UK Government. https://assets.publishing.service.gov.uk/media/699f53dd6457311dafbbcd17/chpqa-guidance-note-29-alternative-fuels-energy-inputs.pdf
 
