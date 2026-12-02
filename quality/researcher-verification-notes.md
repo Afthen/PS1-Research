@@ -28,3 +28,6 @@ These items remain unresolved because they require researcher/adviser decisions,
 
 
 18. **Torque/speed instrument performance and uncertainty (M-110).** Use 1% of measured value or better as a provisional instrument-performance target for torque and rotational speed, informed by PNS/BAFS PABES 302:2020 only; it is a four-wheel-tractor/PTO benchmark, not a steam-expander requirement. PNS/BAFS 397:2024 contains no torque/speed accuracy values and must not be cited for ±1% torque or ±0.5% speed. Instrument accuracy is not combined measurement uncertainty: calculate the full measurement-chain uncertainty separately after actual instruments/ranges are selected, and confirm that the smallest practically meaningful treatment effect remains resolvable.
+
+
+20. **Mechanical auxiliaries and shaft measurement plane (M-113).** Confirm whether any process auxiliary is mechanically driven by the expander shaft. If so, ensure the brake measures net useful shaft power downstream of that takeoff or quantify and subtract the auxiliary demand from gross shaft power. Do not count mechanical auxiliary demand as useful output or subtract it twice. The final arrangement remains pending expander/facility selection.
