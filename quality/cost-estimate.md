@@ -18,14 +18,14 @@ The estimate excludes tuition, printing/binding, transport, meals, and student l
 
 ## 2. Critical EARIST asset lead — verify before spending
 
-EARIST's FY2023 Annual Procurement Plan lists **“Procurement of Thermal Power Plant Trainer for the Enhancement of Engineering Laboratories of EARIST”** with a total ABC of **₱12,000,000**, including a stated **₱10,000,000 CHED grant**. The plan scheduled procurement activity in Q2 2023 and delivery/acceptance in Q3 2023. EARIST's President's Corner separately reports securing a ₱10 million CHED grant for the thermal power plant trainer.
+EARIST's FY2023 Annual Procurement Plan, page 54, lists **“Procurement of Thermal Power Plant Trainer for the Enhancement of Engineering Laboratories of EARIST”** with a total ABC of **₱12,000,000**, including a stated **₱10,000,000 CHED grant**. The plan schedules the first six procurement milestones in Q2 2023 and the remaining seven, including delivery/completion and acceptance/turn-over, in Q3 2023. EARIST's President's Corner separately reports securing a ₱10 million CHED grant for the thermal power plant trainer.
 
-**Important limitation:** An annual procurement plan and grant announcement do not prove that the trainer was awarded, delivered, commissioned, is still operational, or is accessible to BSME students. Publicly accessible pages reviewed for this estimate did not establish its actual acceptance status or technical specifications. Do not assume the equipment is available.
+**Important limitation:** An annual procurement plan and grant announcement do not prove that the trainer was awarded, delivered, commissioned, is still operational, or is accessible to BSME students. The public transparency/procurement pages reviewed did not establish a notice of award, acceptance/turn-over, commissioning status, or technical specifications for this specific trainer. This does not prove that it was not acquired; it means the asset's current status is unverified. Do not assume the equipment is available.
 
 If it exists and is accessible, it could remove the largest cost drivers: pressure-rated boiler, steam expander, condenser, instrumentation, and test infrastructure. It may still be impossible or unsafe to retrofit its burner without manufacturer/PME approval. Confirm the asset and allowed use with the Mechanical Engineering department/laboratory custodian before designing around it.
 
 Sources:
-- EARIST FY2023 Annual Procurement Plan: https://earist.edu.ph/wp-content/uploads/2023/02/EARIST-APP-FY-2023.pdf (see page 54).
+- EARIST FY2023 Annual Procurement Plan: https://earist.edu.ph/wp-content/uploads/2023/02/EARIST-APP-FY-2023.pdf (see page 54; public PDF text confirms ₱12,000,000 total and Q2/Q3 2023 schedule).
 - EARIST President's Corner: https://www.earist.education/presidents-corner
 - EARIST Transparency Seal / procurement disclosures: https://www.earist.education/transparency
 
@@ -37,12 +37,12 @@ These are incremental estimates for a student-built WCO subsystem and measuremen
 |---|---:|---|
 | WCO collection, settling containers, decanting vessels, sampling bottles, coarse/fine filter housings and media | ₱2,000–₱5,000 | Planning allowance; filter rating must match the selected pump/nozzle. |
 | Fuel pump, atomizer/nozzle, shutoff/check valves, tubing, fittings and return line | ₱4,000–₱10,000 | Planning allowance; pump/nozzle selection depends on measured WCO viscosity and required mass flow. |
-| WCO preheater, PID/SSR control, independent overtemperature cutout, insulation and 2–3 suitable temperature probes | ₱5,000–₱12,000 | Industrial K-type probes found at roughly ₱2,300–₱4,200 each; low-cost controller kits are cheaper but should not be treated as calibrated instrumentation. |
+| WCO preheater, PID/SSR control, independent overtemperature cutout and insulation | ₱2,500–₱5,000 | Planning allowance for heater, control, cutout and insulation; choose only after the actual fuel flow and heater duty are sized. |\n| 2–3 suitable industrial temperature probes | ₱4,600–₱12,600 | Industrial K-type probes found at roughly ₱2,300–₱4,200 each; low-cost controller kits are cheaper but should not be treated as calibrated instrumentation. |
 | Reaction-arm brake/dynamometer, low-range force gauge or load cell, encoder/tachometer, coupling/guard and data logger | ₱10,000–₱25,000 | A 6 N KERN force gauge was listed around ₱8,900; lower-range 2–5 N instruments may require quotation. A low-cost load-cell/HX711 kit is not research-grade without calibration and uncertainty verification. |
 | Pressure measurement (one suitable pressure transmitter plus mechanical gauge, siphon/isolation fittings as required) | ₱3,000–₱15,000 | Public RS Philippines listings ranged from about ₱1,500 for a mechanical gauge to about ₱11,500 for a 0–10 bar transmitter. Verify process-temperature rating; a sensor must not be exposed directly to steam above its rating. |
 | True-power measurement for external auxiliaries | ₱1,500–₱5,000 | Planning allowance; use a true-power meter/analyzer, not nameplate wattage. Remove if EARIST already has suitable instrumentation. |
 | WCO characterization at DOST-ITDI | **₱5,900–₱7,600 per batch/sample set** | Published fee references: gross heating value ₱1,500; kinematic viscosity ₱800; density ₱700; flash point ₱700; water content ₱840; water and sediment ₱840; total acid number ₱520. Repeat water/moisture tests on raw and conditioned samples as needed. Confirm current fee/sample requirements before submission. |
-| Calibration / metrology | ₱3,000–₱10,000 | Depends on which instruments EARIST already has and the required uncertainty. DOST-MIRDC lists indicative fees including pressure gauge ₱900, torque meter ₱1,950, push-pull gauge ₱1,100, and electronic balance ₱1,350–₱1,550. ITDI NMD lists load-cell calibration below 5 kN at ₱5,800, pressure-to-current transducer calibration at ₱1,400, and digital thermometer calibration at ₱2,180 for the first four points plus ₱1,090 per additional probe. Confirm applicability/range with the calibration laboratory. |
+| Calibration / metrology | ₱5,000–₱12,000 | ITDI NMD's published fees include load-cell/proving-ring calibration below 5 kN at ₱5,800 per direction, pressure gauge calibration at ₱975, non-contact tachometer calibration at ₱800, digital thermometer calibration at ₱2,180 for the first four points plus ₱1,090 per additional probe, and thermocouple-with-indicator calibration at ₱2,150 per point (300–1000 °C). Actual service range and uncertainty must be confirmed for the selected sensor. |
 | Frame, mounting, shaft guard, thermal insulation, non-pressure structural fabrication and machining | ₱5,000–₱15,000 | Planning allowance assumes EARIST machine-shop access. Outsourced machining/welding can increase this substantially. |
 | PPE, spill containment, fire protection, ventilation/ducting, emergency fuel shutoff and consumables | ₱3,000–₱8,000 | Planning allowance; final requirements depend on the burner and laboratory risk assessment. |
 | Contingency | 10–15% of subtotal | Covers price movement, replacement probes/fittings, and failed pilot components. |
@@ -61,7 +61,7 @@ The steam expander requires a pressure-rated boiler and steam circuit. The syste
 If EARIST's thermal-power trainer is not available, obtain written quotations for the complete pressure-rated steam subsystem before committing to the thesis scope. The pressure equipment may make a fully new build infeasible under a typical student budget.
 
 Regulatory references:
-- DOLE Occupational Safety and Health Standards / Rule 1160 and related boiler provisions: https://oshc.dole.gov.ph/ (use the current official text and confirm the applicable permit/inspection route with DOLE).
+- DOLE Occupational Safety and Health Standards 2020, Rule 1160 (Boiler), including definitions and permit/design provisions: https://oshc.dole.gov.ph/wp-content/uploads/2020/12/OSH-Standard-2020.pdf#page=74.
 - Philippine government boiler permit/inspection requirements: https://lawphil.net/ and current DOLE implementing rules.
 
 ## 5. What must be checked in EARIST before finalizing the budget
