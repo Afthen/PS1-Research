@@ -11,7 +11,7 @@
 | Research contract | [PROJECT_CONTEXT.md](PROJECT_CONTEXT.md) |
 | Execution plan | [Master plan](quality/master-execution-plan.md) |
 | Manuscript | [Revised Chapters I–III](manuscript/revised_proposal.typ) |
-| Core RRL | 8 Philippine/local + 7 international; 44 bibliography entries |
+| Core RRL | 8 Philippine/local + 7 international; 45 bibliography entries |
 | Costed partial | ₱13,248 characterization/calibration allowance; **not** an all-in project estimate |
 | Latest preview | [Compiled PDF](https://github.com/Afthen/PS1-Research/blob/typst-preview/revised_proposal.pdf) |
 | Preview build | [Typst CI run 46939532449](https://github.com/Afthen/PS1-Research/actions/runs/46939532449) — successful; source commit `eed80869e013961715a33b8e63ca3d00ba9835ad` |
