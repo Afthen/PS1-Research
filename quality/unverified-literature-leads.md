@@ -133,3 +133,19 @@ The thesis uses a spiral-preheated stove and compares household WCO, used motor 
 - **Catalogue:** https://library.isatu.edu.ph/undergraduate-theses/
 
 The official catalogue confirms a local engineering thesis about a used-oil burner with automatic ignition. The catalogue does not identify whether “used oil” means waste cooking oil, used lubricating oil, or another oil, and it provides no abstract or full text in the indexed record. Do not classify it as a WCO study or include it in the RRL count until the fuel and apparatus are verified. Public title/author/call-number searches located only the official catalogue entry, not a full text or abstract. No researcher contact is requested. Keep it as an unclassified local burner lead.
+
+
+## Universitas Pancasakti Tegal 2024 mechanical-engineering boiler thesis — Nur Yasin
+
+**Status: OFFICIAL REPOSITORY RECORD AND ABSTRACT VERIFIED; CHAPTERS I–III PUBLICLY LISTED; RESULTS CHAPTERS RESTRICTED; TECHNICAL VALIDITY NOT AUDITED**
+
+- **Author:** Nur Yasin (repository metadata)
+- **Title:** *Perancangan Tabung Boiler Untuk Pembuatan Mesin Uap*
+- **Program/institution:** Mechanical Engineering, Universitas Pancasakti Tegal
+- **Year:** 2024
+- **Official record:** https://repository.upstegal.ac.id/9642/
+- **Accessible files listed:** “cover sampai bab 3 - Nur Yasin.doc” and references/appendices; “bab 4 dan 5 - Nur Yasin.doc” is restricted to repository staff.
+- **Abstract-reported configuration:** LPG-fired steam-generator/boiler vessel; wet steam; operating-temperature range stated as 81–150 (unit omitted in the abstract); internal pressure stated as 100 psi; operating pressure separately stated as 17 psi; vessel mass 30 kg; diameter 240 mm; height 360 mm; pipe diameter 19 mm; 5 mm alloy-steel shell; 85% joint coefficient. The abstract claims calculations using ASME standards and SolidWorks static analysis, including a safety factor of 22.
+- **Critical ambiguity:** The abstract does not explain the relationship between “internal pressure 100 psi” and “operating pressure 17 psi”, the pressure-test procedure, design-pressure basis, code section/edition, boundary conditions, material certification, joint examination, relief-device sizing, or regulatory inspection. The reported stress/strain units and results also require full-method review. Do not accept the abstract's ASME-compliance or safety-factor statements as proof of a code-compliant pressure vessel.
+- **Relevance:** Local mechanical-engineering boiler/steam-generator design precedent. It is not WCO-fired and does not test the proposed fuel-temperature factor. It may be useful for mapping the local boiler-design landscape, but it is not a direct comparator for the WCO combustion question.
+- **Disposition:** Keep in the internal prior-art register, not the WCO RRL and not the submission bibliography. Attribute only the abstract-reported design claims with explicit qualification. Do not use its dimensions, thickness, pressure values, or safety factor as design benchmarks. A full review would require access to the document files and qualified independent code review.
