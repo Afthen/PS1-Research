@@ -180,3 +180,15 @@ Publisher article page: https://ajarcde-safe-network.org/index.php/index.php/aja
 
 Publisher PDFs: Mafruddin https://ojs.ummetro.ac.id/index.php/turbo/article/download/2336/pdf ; Firiski https://ejournal.unesa.ac.id/index.php/jurnal-rekayasa-mesin/article/download/65130/52397 ; Hafid https://jurnal.sttmcileungsi.ac.id/index.php/jttm/article/download/2094/973/.
 
+### 2026-12-02 — EARIST Thermal Power Plant Trainer procurement-status cross-check
+
+| Official source | What it establishes | What it does not establish |
+|---|---|---|
+| EARIST FY2023 Annual Procurement Plan, p. 54 | Lists “Procurement of Thermal Power Plant Trainer for the Enhancement of Engineering Laboratories of EARIST” with ₱12,000,000 total budget including a ₱10,000,000 CHED grant; planned Q2/Q3 2023 milestones. | An APP is a plan, not proof of award, contract, delivery, commissioning, or current operation. |
+| EARIST President's Corner | States that EARIST secured a ₱10,000,000 CHED grant for the Thermal Power Plant Trainer project. | A grant announcement does not prove the procurement was completed or the trainer is accessible/serviceable. |
+| EARIST Transparency Seal, FY2023 Award Notice Abstract index (last updated 4 Nov 2026) | The currently exposed FY2023 index lists five award-abstract documents (references 01, 03, 04, 05, 06, 07); none is titled for the Thermal Power Plant Trainer. | The missing trainer abstract is not proof procurement failed; the index may be incomplete or award may have occurred in another fiscal year/location. |
+
+No public notice of award, signed contract/PO, notice to proceed, delivery/acceptance certificate, commissioning report, asset-register entry, or operating manual was located in this cross-check. Treat the trainer as a **funded/planned procurement lead only**, not as an existing operational or free in-kind asset.
+
+Official sources: APP https://earist.edu.ph/wp-content/uploads/EARIST-APP-FY-2023.pdf ; President's Corner https://earist.edu.ph/presidents-corner/ ; Transparency Seal https://www.earist.education/transparency ; FY2023 award index https://www.earist.education/transparency/section/2125.
+
