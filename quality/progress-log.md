@@ -264,3 +264,12 @@ This file is the durable, chronological record of meaningful repository work. Ke
 - Confirmed the jet stove uses used lubricating oil, WCO, or a blend; water is boiled in a vessel and steam is routed into the flame to intensify combustion. The abstract reports WCO 1 L water evaporation time 8.75 min, fuel consumption 0.17 mL/s, stove power 248.23 W, and efficiency 0.36. It also reports used-oil efficiency 1.01 (>100%), which makes the efficiency calculation suspect.
 - Chapters IV–V are restricted, so detailed results and equations cannot be independently checked. Added as a close international configuration precedent, not as a validated useful-steam system or quantitative benchmark.
 - Chapter II international count increased to 11; local remains 15 (including one DOST project listing), so local literature still outweighs international literature by four records. Manuscript commit: d296ea1435f3421c3eda4be5e5254924d2ac1e81.
+
+
+## 2026-12-02 — Close Indonesian WCO/steam-assisted thesis build verified
+
+- Typst CI run 46791044242 succeeded for manuscript commit d296ea1435f3421c3eda4be5e5254924d2ac1e81 after adding Nur Ichsan (2023), a close WCO/steam-assisted jet-stove comparator.
+- Verified `typst-preview` points to that exact commit and the latest PDF was regenerated: https://github.com/Afthen/PS1-Research/blob/typst-preview/revised_proposal.pdf.
+- Chapter II now contains 15 Philippine/local literature records (14 studies/reports plus one DOST-funded project listing) and 11 international studies. Local literature remains ahead by four records. No RRL source dated 2016 or earlier remains.
+- The 2023 thesis is included with caution: its steam is injected into the flame, not delivered as final useful output; its abstract reports used-oil efficiency of 1.01 (>100%), and the detailed results/calculations chapters are restricted. Do not use its efficiency figures as quantitative benchmarks.
+- Current manuscript bibliography: 36 cited entries. CI success does not replace full PDF visual inspection.
