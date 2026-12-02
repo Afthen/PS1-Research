@@ -1543,3 +1543,9 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - Typst CI run [46900948899](https://github.com/Afthen/PS1-Research/actions/runs/46900948899) completed successfully. The job compiled every Typst source, uploaded PDFs, and published the proposal preview.
 - The `typst-preview` branch README identifies source commit `6a8da0f930130cd95946fa12a5c3d859ae1bbdb0`, which contains the M-02 calorimeter acceptance-criteria clarification.
 - Updated the root README, canonical project context, and Phase 07 execution record to the verified preview source. No visual/layout inspection was performed under issue #22.
+
+
+## 2026-12-02 — M-02 evidence-matrix synchronization
+
+- Updated the Rozzia et al. (2011) row in the claim–evidence matrix to record the ≥5 °C downstream-superheat confidence guideline and its proper boundary: a calorimeter-outlet reference, not a boiler/expander setpoint.
+- The row now explicitly states that the project's acceptance margin depends on sensor uncertainty and operating range; the source does not validate this project's apparatus or pressure/quality envelope.
