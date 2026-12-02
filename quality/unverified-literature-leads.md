@@ -40,7 +40,7 @@ The official catalogue search result establishes that a local BSME thesis with t
 
 ### Public retrieval outcome — 2026-12-02
 
-The official ISAT U library page is https://library.isatu.edu.ph/ and lists (033) 320-7190 local 218 for the Library Office. No public full text was located. The researcher has not been asked to contact the library. Keep the thesis catalogue-only until an authorized full text becomes publicly available; do not infer its pressure, preheater, steam circuit, or results from the title.
+The official ISAT U library page is https://library.isatu.edu.ph/ and lists (033) 320-7190 local 218 for the Library Office. No public full text was located. Issue #10 records the optional retrieval request if the researcher has access; if not, no further action is required. Keep the thesis catalogue-only until an authorized full text becomes publicly available; do not infer its pressure, preheater, steam circuit, or results from the title.
 
 ## Universitas Pancasakti Tegal 2023 thesis: WCO and water-vapor-assisted jet stove
 
