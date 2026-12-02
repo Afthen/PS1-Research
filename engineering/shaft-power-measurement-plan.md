@@ -107,6 +107,8 @@ eta_{expander} =
 
 This expression requires the correct exhaust state/enthalpy and a complete mass/energy boundary. Do not use it if wet-steam quality, exhaust condition, or mass flow is not known.
 
+**Critical distinction:** Alit, Rahman, and Ibrahim (2022) at PNJ calculate a peak turbine power of 421.011 W from steam mass flow and inlet/outlet enthalpy; the associated thesis abstract separately reports 37 W actual power. The accessible proceedings paper does not explain the direct measurement behind the 37 W. This illustrates why ṁ(h_in−h_out) must be treated as a steam-side thermodynamic power estimate, not measured shaft output. The project's primary result must come from measured shaft torque and speed; report the steam-side estimate separately and compare them only after defining the expander efficiency and measurement boundaries.
+
 ## 6. Experimental control
 
 - Keep WCO source/batch, preparation, burner/atomizer, combustion-air supply, feedwater inlet condition, and selected shaft-load setting consistent across the three fuel-temperature treatments.
