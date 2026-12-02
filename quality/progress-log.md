@@ -119,3 +119,13 @@ This file is the durable, chronological record of meaningful repository work. Ke
 - Typst CI run 46787271841 completed successfully for manuscript commit f03102aed7e8f9c5e2126c5b23a49f724f121580 after correcting the Sudarno coauthor spelling.
 - Verified the generated preview branch README points to that exact commit: https://github.com/Afthen/PS1-Research/blob/typst-preview/revised_proposal.pdf.
 - This confirms compilation and preview publication, not full visual review or typography compliance. Arial Narrow 12 pt and capital-I-height word spacing remain unresolved.
+
+
+## 2026-12-02 — Confirmed Yulianto (2022)/Wibowo et al. (2023) lineage and checked source data
+
+- Inspected the official UPS thesis record and full publisher PDF for Wibowo et al. (2023).
+- Confirmed the 2023 paper lists Aries Yulianto as a coauthor and shares the thesis's 1/2/3 mm nozzle configurations and matching pressure/time results. Treat the thesis and article as one project lineage, not independent studies.
+- Found an internal data discrepancy: the article abstract and thesis abstract state T1=103.5 °C for the 1 mm nozzle, but the article's three table readings (109.7, 109.0, 109.8 °C) average to 109.5 °C, matching the table's mean. Recorded as M-44 (S2).
+- The article method uses one litre of water and one litre of used lubricating oil, with a small amount of gasoline added for ignition; temperatures were measured with an infrared thermometer and pressure with a gauge. It reports no fuel mass-flow rate or complete system-efficiency balance. Steam is used to intensify the flame.
+- Updated citation audit, claim-evidence matrix, M-38/M-44, and manuscript synthesis to avoid double-counting the thesis/article lineage.
+- Sources: https://repository.upstegal.ac.id/5890/ and https://engineering.upstegal.ac.id/index.php/Jureng/article/view/39.
