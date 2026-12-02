@@ -344,7 +344,7 @@ The working manuscript now proposes a WCO-compatible variable-speed positive-dis
 
 ## GitHub issue inbox
 
-Use issue titles beginning with **`[AGENT INBOX]`** for new researcher instructions, corrections, and decisions. The issue template is `.github/ISSUE_TEMPLATE/agent-inbox.md`; the polling, prioritization, acknowledgement, and completion rules are in `quality/issue-inbox-protocol.md`. During an active agent session, check open inbox issues before starting and after every completed micro-step, process new messages at the next safe boundary, and comment with interpretation, affected files, commits, validation, and blockers. GitHub Issues do not wake a dormant session or guarantee background monitoring; a later active session must poll the inbox.
+Use issue titles beginning with **`[AGENT INBOX]`** for new researcher instructions, corrections, and decisions. Route all project correspondence through GitHub Issues rather than the ChatGPT chat interface unless the researcher explicitly requests chat or the platform requires it. The issue template is `.github/ISSUE_TEMPLATE/agent-inbox.md`; the polling, prioritization, acknowledgement, and completion rules are in `quality/issue-inbox-protocol.md`. During an active agent session, check open inbox issues before starting and after every completed micro-step, process new messages at the next safe boundary, and comment with interpretation, affected files, commits, validation, and blockers. GitHub Issues do not wake a dormant session or guarantee background monitoring; a later active session must poll the inbox.
 
 ## Literature review requirements (researcher decision, 2026-12-02)
 
