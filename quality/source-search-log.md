@@ -320,3 +320,12 @@ The three records are likely related design/materials/fabrication/testing stages
 - Abstract states that WCO-derived biodiesel was blended with petroleum diesel (B10/B20) and used in a boiler; it mentions plant efficiency versus load, load versus brake power, and BSFC plots.
 - Full text was not accessible. The abstract does not identify the prime mover, define the load or brake-power measurement point, or establish steam expansion/dynamometer/torque measurement. Do not infer a boiler-to-shaft plant.
 - Disposition: M-83, S2, internal abstract-only prior-art lead; no core RRL or bibliography change. Full-text retrieval and apparatus clarification remain desirable.
+
+ 
+### 2026-12-02 — Pepito et al. (2026) full-text review and auxiliary-boundary check
+
+- Retrieved the full open-access publisher PDF: https://ie.rlsociety.org/index.php/ie/article/download/44/24.
+- Confirmed the USTP study converts WCO to ethanol-derived biodiesel and evaluates a forced-draft commercial burner using a 1 L open-vessel WBT against LPG; it does not use raw WCO as the burner fuel and has no steam or shaft output.
+- The paper reports 19.46% thermal efficiency, 0.401 L/h fuel consumption, 22.3 ppm CO, and 0 ppm HC. Its burner blower is specified as 12 V/2.94 A (nominal 35.3 W); actual electrical power is not measured and is excluded from the reported fuel-only efficiency denominator.
+- Its 1.48 MJ/L “SFC” is defined as total energy input per volume of water boiled, not conventional fuel-specific consumption. Zero HC does not prove complete combustion when CO remains measurable and NOx/SOx were not measured. Crude product mass exceeds WCO feed due to residual ethanol; density is outside the cited ASTM D6751 range.
+- Added M-84 and qualified the local core-RRL row. Retain the source for local burner/WBT context, but do not use its 19.46% efficiency as a validated benchmark or claim complete combustion.
