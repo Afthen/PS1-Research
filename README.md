@@ -80,7 +80,7 @@ See the [gap-validation audit](quality/gap-validation-audit.md), [RRL balance au
 
 ## Current priorities
 
-1. **Phase 04 — evidence integrity:** the internal comparative synthesis (04.7) is complete and the narrow gap is provisionally retained (04.8); continue the remaining sentence-level audit of theoretical, design, energy-boundary, instrumentation, statistical, and safety claims in Chapters I–III. The 15 core RRL rows are traced to the evidence matrix.
+1. **Phase 04 — evidence integrity:** the internal comparative synthesis (04.7) is complete and the narrow gap is provisionally retained (04.8). The Chapter I equation-level and regulatory-source checks are complete; continue the remaining Chapter II/III sentence-level audit, especially design, instrumentation, statistical, energy-boundary, and safety claims. The 15 core RRL rows are traced to the evidence matrix.
 2. **Facility/budget gate — issue [#15](https://github.com/Afthen/PS1-Research/issues/15):** verify EARIST inventory/access and whether ITDI CED can support a safe, affordable test. No inquiry has been sent.
 3. **Phase 03 — engineering feasibility:** verify expander, brake/torque/speed measurement, fuel mass-flow control, steam state/flow, uncertainty, and the PME/DOLE route.
 4. **Phase 05/06:** revise the manuscript as one coherent scope change only after the evidence and feasibility gates; complete the substantive adversarial review before final lock. Per issue #22, perform no visual checks or layout fixes until the manuscript is final and explicitly locked; then run the single Phase 07 visual-verification pass.
