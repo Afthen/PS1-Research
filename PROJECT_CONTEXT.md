@@ -365,3 +365,8 @@ The local RRL base was further expanded on 2026-12-02 with Catao et al. (2023), 
 The MSEUF institutional catalogue also identifies a completed 2024 WCO biodiesel conversion-machine project by Javier, Quito, and Tan. Its public abstract describes a 30 L prototype and engine combustibility test; full report access is restricted. It is counted as local WCO-processing equipment context, not a direct raw-WCO burner or steam study. The Chapter II balance is now 15 local literature records versus 11 international studies.
 
 The 2023 Universitas Pancasakti Tegal Mechanical Engineering thesis by Deny Aditya Nur Ichsan is now included in the international RRL as a close WCO/steam-assisted jet-stove comparator. It uses water vapor to intensify the flame rather than delivering steam as the useful output; the abstract reports a WCO stove efficiency of 0.36 and used-oil efficiency of 1.01 (>100%), while Chapters IV–V are restricted. Do not rely on its efficiency values quantitatively. Current Chapter II count: 15 local literature records versus 11 international studies.
+
+
+### Additional thermodynamic measurement gates (2026-12-02)
+
+Steam quality cannot be inferred from saturated pressure and temperature alone. The facility must provide a suitable calorimeter or validated mass/energy method if wet steam is possible; do not assume dryness fraction $x=1$. Also, deriving LHV from HHV requires measured hydrogen content and moisture, so the WCO feedstock characterization plan now includes elemental hydrogen analysis (CHNS/O or validated equivalent). These are S1 implementation gates pending laboratory and facility confirmation (M-52/M-53).
