@@ -218,3 +218,10 @@ Critical technical/data issues:
 - No no-steam control, calibrated pressure history, measured steam flow, fuel mass flow, efficiency, emissions, or shaft output is reported.
 
 Disposition: Acknowledge as a built steam-pressure-assisted used-motor-oil burner precedent, but keep it internal-only. Do not adopt its 2.5 bar pressure, flow, boiler volume, wall thickness, or boiling-time claims as validated design evidence. It does not establish WCO combustion or steam-to-shaft power.
+
+ 
+### Nugroho, Rahayu, and Rubiandana (2021) — raw-WCO and used-oil steam-assisted burner (candidate international RRL replacement)
+
+Full 2021 JMIO PDF inspected: https://ejournal.polihasnur.ac.id/jmio/id/article/download/20/20 ; DOI 10.46365/jmio.v2i02.435; *Jurnal Mesin Industri & Otomotif*, 2(2), 21–26. A 2022 JUSTEK paper by the same authors with near-identical title, abstract, apparatus, and results was also inspected: https://journal.ummat.ac.id/index.php/justek/article/download/6223/pdf. It appears to be a duplicate/expanded republication of the same project lineage and lists placeholder DOI 10.31764/justek.vXiY.ZZZ; do not count as a second study or cite the placeholder DOI.
+
+The study describes a pressure-type stove with external water heating to generate steam routed through a nozzle. It compares raw used cooking oil (minyak jelantah) and used motor oil, preheats the fuels, varies nozzle diameter (3, 5, 7, 10 mm), and measures flame characteristics and 1 L water-boiling time. The abstract/conclusion report 3.27 min for WCO and 3.21 min for used motor oil at 7 mm. However, the 2021 discussion later states 5.4 and 5.35 min for the same 7 mm condition, contradicting its chart and conclusion; the 2022 version repeats the 3.27/3.21 values. No numerical fuel-preheat temperature, fuel/steam mass flow, pressure history, no-steam control, efficiency, or emissions measurement is provided. The paper incorrectly claims steam adds oxygen. This is a relevant candidate for replacing a less relevant international RRL row, but its numerical performance data must be explicitly qualified.
