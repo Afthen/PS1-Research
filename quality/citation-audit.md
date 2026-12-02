@@ -229,7 +229,7 @@ The study describes a pressure-type stove with external water heating to generat
 
 ### Asmoro et al. (2025) — retained in core RRL after source-set comparison
 
-The full Prototype-2 gasification-stove paper reports WCO-stove WBT efficiency and measured 430.1 W electrical consumption separately. Although its gasification architecture is not the proposed external-combustion boiler/steam-expander system, the measured auxiliary electrical demand is directly useful to the revised study's auxiliary-inclusive fuel-to-shaft energy boundary. It remains in the 7-source international core for this methodological contribution. Nugroho et al. (2021) was not selected because its steam is a combustion aid and its operating data are incomplete/inconsistent. The 8-local/7-international core count and 31-entry bibliography remain unchanged.
+The full Prototype-2 gasification-stove paper reports WCO-stove WBT efficiency and measured 430.1 W electrical consumption separately. Although its gasification architecture is not the proposed external-combustion boiler/steam-expander system, the measured auxiliary electrical demand is directly useful to the revised study's auxiliary-inclusive fuel-to-shaft energy boundary. It remains in the 7-source international core for this methodological contribution. Nugroho et al. (2021) was not selected because its steam is a combustion aid and its operating data are incomplete/inconsistent. The 8-local/7-international core count and 33-entry bibliography remain unchanged.
 
 ### Screened method comparator — Abdul Aziz et al. (2024), steam-engine load test
 
