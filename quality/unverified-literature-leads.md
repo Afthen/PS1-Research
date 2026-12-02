@@ -259,3 +259,25 @@ These records reinforce that WCO/kerosene pressure-stove blends and their combus
 - **Disposition:** Pre-cutoff patent. It is prior art for controlled WCO/fuel-oil blending, cavitation-based dispersion, and temperature-limited fuel conditioning. The tank temperature is not the measured burner-inlet preheat temperature proposed in this study; do not conflate them.
 
 **Synthesis:** These patent disclosures reinforce that WCO fuel conditioning, blending, engine power generation, and steam recovery are established concepts. They do not by themselves establish that the specific controlled WCO burner-inlet temperature versus direct shaft-power relationship has been tested in a WCO-fired boiler/steam-expander arrangement.
+
+
+## Politeknik Negeri Sriwijaya 2026 used-lubricant-oil forging-burner project lineage
+
+**Status: OFFICIAL REPOSITORY ABSTRACTS VERIFIED; FULL TEXTS NOT LOCATED; FUEL IS NOT ESTABLISHED AS WCO**
+
+The Polsri Mechanical Engineering repository lists several 2026 final-project records that appear to be stages of one integrated waste-oil burner project for forging low-carbon steel AISI 1018/ST41:
+
+1. **Riswanto, Adi (2026), design:** *Rancang Bangun Kompor Oli Bekas untuk Proses Penempaan Baja di Bengkel Tempa Jurusan Teknik Mesin (Perancangan)*. Official record: https://eprints.polsri.ac.id/23949/. Abstract describes a forced-draft blower, cylindrical waste-oil tank, refractory-lined combustion chamber, temperature testing, heat-transfer analysis, and production cost Rp2,931,373 (selling price Rp4,067,280).
+2. **Saputra, Rahmadi (2026), fabrication:** *... (Proses Pembuatan)*. Official record: https://eprints.polsri.ac.id/24685/. Abstract describes gravity-fed waste oil from an elevated tank, forced-draft blower, SMAW fabrication, SK34 refractory brick/cement, and 18.23 effective fabrication hours; functional test reports a stable flame.
+3. **Rafif, Alwan Hibrizi (2026), testing:** *... (Pengujian)*. Official record: https://eprints.polsri.ac.id/24684/. Abstract describes three tests, 3 L per test, 30-minute duration, temperature readings every two minutes, and an average peak temperature around 896 °C.
+4. **Pangestu, Pandu (2026), fuel-mix thermal performance:** *Pengaruh Campuran Oli Bekas dan Biosolar terhadap Performa Termal Kompor Oli pada Proses Penempaan Baja ST41*. Official record: https://eprints.polsri.ac.id/27215/. Abstract compares 100% used oil with 70% used oil/30% biosolar, using 3 L for 30 minutes and infrared temperature readings every two minutes. It reports maximum temperature 840.67 °C versus 909.3 °C and average temperature 742.67 °C versus 820 °C.
+
+**Interpretation and limits**
+
+- These are Indonesian, not Philippine-local, sources; they do not change the Philippine/local RRL count.
+- The repository calls the feedstock “oli bekas” (used oil). The forging/workshop context suggests used lubricating oil, but the exact oil grade/source and contamination profile are not confirmed in the accessible abstracts. Do not classify it as WCO or as food-derived waste oil without the full text.
+- The records appear to represent one design–fabrication–testing project lineage, not four independent prototypes. Do not count them as four replications.
+- The project is a burner/furnace for metal forging, not a boiler/steam expander. It does not establish measured steam output, shaft power, or fuel-to-shaft efficiency.
+- The design/fabrication abstracts provide an adjacent mechanical-engineering burner architecture and a cost reference in IDR, but those figures are not a comparable quotation for a WCO-fired pressure-rated boiler/expander system and are excluded from the PHP budget.
+
+**Disposition:** Retain as an internal adjacent prior-art and practical burner-design reference. Exclude from the current core RRL and bibliography unless full texts are obtained and a specific, source-supported design/method comparison materially improves the manuscript. Do not infer technical details beyond the official abstracts.
