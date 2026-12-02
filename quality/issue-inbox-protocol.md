@@ -6,6 +6,15 @@ Example: `[AGENT INBOX] Make Philippine RRL sources outnumber international sour
 
 Use the repository's **Agent inbox message** issue template. One issue should contain one coherent instruction or decision. Include links and acceptance criteria when they matter. Do not put secrets or credentials in issues.
 
+## Authorship / correspondence markers
+
+Because the GitHub connector may post through the researcher's account, GitHub's `user.login` is not a reliable way to distinguish researcher messages from agent messages. Use explicit body markers instead:
+
+- Researcher instructions begin with or use the exact title prefix `[AGENT INBOX]`.
+- Every agent-authored issue comment begins with **`[AGENT REPLY]`** as its first line.
+- Never infer authorship from the GitHub account name, avatar, or displayed author. Read the marker and the full comment thread.
+- Agent replies must not use the `[AGENT INBOX]` prefix, which is reserved for researcher instructions.
+
 ## Agent polling rule
 
 While an agent session is actively working on this repository, the agent must:
