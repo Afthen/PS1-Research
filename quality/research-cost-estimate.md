@@ -37,7 +37,8 @@ Do not present ₱12,351 as the total cost of the machine. Conditional whole-pro
 | Thermocouple probe/wire, 0–200 °C, first five calibration points | ₱1,450 | ₱1,450 | DOST-MIRDC published rate. Confirm the exact service scope and whether the probe can be calibrated with its indicator as a complete measurement chain. |
 | Temperature indicator (RTD/T/C) | ₱1,800 | ₱1,800 | DOST-MIRDC published rate. |
 | Load cell / proving ring below 5 kN (ISO 376) | ₱5,800 per direction | ₱5,800 | DOST-ITDI NMD current published fee; confirm that the selected low-force range and fixture are accepted. | 
-| Pressure gauge (0–20 bar) | ₱975 | ₱975 | DOST-ITDI NMD published fee. | 
+| Pressure gauge (0–20 bar) | ₱975 | ₱975 | DOST-ITDI NMD published fee. |
+| Absolute-pressure/vacuum transducer or local barometer (if required by condenser arrangement) | Unpriced | TBD | Existing ₱975 calibration line applies to a 0–20 bar gauge only; do not assume it covers subatmospheric absolute/vacuum channels or a barometer. Confirm instrument range and calibration scope after condenser selection. | 
 | Non-contact tachometer (up to 18,000 r/min) | ₱800 | ₱800 | DOST-ITDI NMD published fee. | 
 | Digital thermometer (first four calibration points) | ₱2,180 | ₱2,180 | DOST-ITDI NMD; additional calibration point ₱650 and additional probe ₱1,090. | 
 | Thermocouple with indicator (300–1000 °C) | ₱2,150 per point | quote | DOST-ITDI NMD published fee; only relevant if the flue-gas/metal temperature range requires it. |
