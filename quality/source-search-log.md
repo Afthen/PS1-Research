@@ -501,3 +501,12 @@ The official repository item page for Erik Saputra's 2015 *Prototype Steam Power
 The Transparency Seal's accessible FY2023 Award Notice Abstract list contains seven named award notices, none identified as the thermal-power trainer. The BAC public search currently surfaces many awarded projects through 2025–2026, but no matching thermal-power-trainer record appeared in the indexed results. The linked FY2023 procurement monitoring report, goods-contract/NOA/NTP folder, and purchase-order folder are hosted on Google Drive; the web retrieval exposed folder/file shells but not their underlying document contents. Search-indexed evidence therefore still does not establish award, purchase order, delivery, acceptance, commissioning, present operation, or access. The missing listing is not evidence that procurement did not occur.
 
 **Disposition:** No change to the Phase 03 feasibility gate or budget. Keep EARIST trainer status as unverified and retain issue #15 as a researcher-side inventory/access action. A direct ME department/lab custodian response or an authenticated inventory/specification record is still required before treating any equipment as in-kind or deleting cost items. No facility was contacted and no inquiry was sent.
+
+
+## 2026-12-02 — Authenticated USM micro-steam-engine/rope-brake project report
+
+**Record:** Mark Selvan A/L Anthony Rogers Louis (2017), *Performance of Micro Steam Engine*, BEng Mechanical Engineering project report, Universiti Sains Malaysia. Official repository record: https://eprints.usm.my/53848/. The complete 27-page PDF was retrieved from the official repository and inspected.
+
+**Evidence:** LPG-fired 7.5 L vertical fire-tube boiler; Yoshitake GD-45P pressure regulator; two-stroke Micro Wobbler reciprocating steam engine; leather rope-brake dynamometer with two weighing scales; tachometer; pressure/load variation; torque from differential force × effective radius; brake power from torque × rpm. Reported maximum brake power is 4.35 W at 4.5 bar and 0.2942 N; steam flow is estimated from boiler water-level change and reported at approximately 6 kg/h maximum.
+
+**Limits:** No WCO fuel, WCO preheat-temperature factor, atomizer-inlet measurement, auxiliary-inclusive fuel-to-shaft boundary, traceable calibration, or uncertainty budget. Do not use reported efficiencies, power, or pressure rating as project targets. The source is a methodology precedent only, not a core RRL study. Distinguish it from the separate unauthenticated University of Southern Mindanao–KCC Churchill C. Lacumbo outline.
