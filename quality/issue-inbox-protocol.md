@@ -25,8 +25,8 @@ While an agent session is actively working on this repository, the agent must:
 
 1. Check open issues titled with the exact `[AGENT INBOX]` prefix before starting work.
 2. After **each completed micro-step** (a discrete inspection, source verification, coherent edit, commit, or validation), immediately search open issues again before beginning the next micro-step.
-3. If a new inbox issue exists, pause the current task at the next safe boundary, read the full issue and comments, and handle the new instruction before resuming.
-4. If multiple inbox issues are waiting, process them in creation order unless an issue explicitly marks itself `Blocking` or the user explicitly gives a different priority. A blocking instruction takes precedence.
+3. If a new inbox issue exists, pause at the next safe boundary and read the full issue and comments. Acknowledge it, classify priority/dependencies, and add the requested work to the appropriate phase/subphase of quality/master-execution-plan.md with a deliverable and acceptance criterion. Do not immediately switch active work to a newly received low-level issue; resume the current planned task and execute queued work in plan order. Reprioritize only for an explicitly blocking issue, a safety/validity dependency, or an explicit researcher priority change.
+4. If multiple inbox issues are waiting, record all of them in the plan and schedule them in creation order unless an issue explicitly marks itself `Blocking` or the researcher explicitly gives a different priority. A blocking instruction takes precedence.
 5. Acknowledge the issue with an interpretation and planned action. After implementation, comment with exact files/decisions, commit SHA(s), test/build status, and any remaining limitations. Close only when the requested work is complete; otherwise leave open and explain the blocker.
 6. Re-check the inbox after responding to an issue and before returning to the interrupted task.
 
