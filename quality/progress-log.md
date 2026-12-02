@@ -1492,3 +1492,11 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - The old steam-generation hypotheses cited in the historical M-81 finding have been replaced, but a residual ambiguity remains: the manuscript states formal H0/H1 for maximum sustained shaft power and fuel-to-shaft efficiency while inferential testing is optional and the study may be reported as exploratory.
 - Updated M-81, the Phase 04.6.3 execution note, the canonical project context, the researcher verification checklist, and the README dashboard. No manuscript edit was made because the inferential-versus-descriptive decision depends on the final independent-run design and adviser review, and M-81 prohibits an isolated statistics-only patch.
 - Post-gate disposition: either approve a justified independent-run inferential design and retain H0/H1, or recast/remove formal hypotheses and limit conclusions to descriptive, configuration-specific engineering results. No statistical-significance or population-level claim without the approved design.
+
+
+## 2026-12-02 — Adaptive notifier feedback refresh (seven ratings)
+
+- Re-read the complete open issue #23 thread and fetched the researcher's reactions on all bot alert comments.
+- The latest seven ratings are **5 👍 and 2 👎**, producing a **130-second** adaptive quiet-period threshold (120 s baseline − 50 s + 60 s). This supersedes the previous current-state dashboard value of 140 seconds from six ratings; earlier entries remain historical.
+- Updated the current README dashboard, Phase 00.10 in the master plan, the isolated PR #24 description and README, and edited the existing agent reply on issue #23 in place. No new issue comment was added.
+- The five-minute all-branch scan still requires PR #24 to be reviewed and merged to main; no merge was performed. The open decision about whether best-effort five-minute coverage is acceptable remains unanswered.
