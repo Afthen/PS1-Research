@@ -207,3 +207,12 @@ The wider Philippine search located (1) Catao et al. (2023), a University of Min
 The MSEUF institutional research catalogue identifies a completed 2024 project by Mark Edgar Javier, Jay Prince Quito, and Deo Angelo Tan titled *Modification Design of Used Cooking Oil Biodiesel Conversion Machine*. Its abstract describes a prototype with a stated maximum capacity of 30 L, conversion of used coconut cooking oil to biodiesel, and a combustibility test in a diesel engine. The full report is available only by request, so the abstract does not support detailed design or emissions claims.
 
 **Disposition:** Added as a local WCO-processing equipment study, not a raw-WCO burner or steam-generation comparator. The Chapter II balance is now 15 Philippine/local literature records (14 study/report records plus one DOST-funded project listing) to 10 international studies.
+
+
+### M-51 — S1: Nur Ichsan (2023) is a close WCO/steam-assisted jet-stove comparator with an efficiency anomaly
+
+The official UPS Tegal repository identifies Deny Aditya Nur Ichsan's 2023 Mechanical Engineering thesis, *Analisis Alat Pembakar Sampah Berbahan Bakar Oli Bekas Minyak Jelantah dan Uap Air*. The accessible abstract and Chapters I–III describe an experimental jet stove using used lubricating oil, WCO, and a blend, with water boiled in a vessel and vapor routed through a nozzle into the flame to intensify combustion. The abstract reports, for WCO, 1 L water evaporation in 8.75 minutes, fuel consumption of 0.17 mL/s, stove power of 248.23 W, and thermal efficiency of 0.36. It reports 1.01 efficiency for used oil, which exceeds 100% and indicates a calculation or energy-boundary problem. Chapters IV–V containing detailed results and calculations are restricted, so the reported values cannot be independently reproduced from the accessible material. The study does not vary WCO preheat temperature or deliver steam as the final useful product.
+
+**Disposition:** Added to the international RRL as a close configuration precedent. Do not adopt its efficiency values as quantitative benchmarks. The source further confirms that WCO/steam-assisted burner systems exist; the proposal's gap must remain bounded to measured inlet-temperature effects on pressurized useful-steam production with a complete auxiliary-energy boundary.
+
+Primary source: https://repository.upstegal.ac.id/7487/.
