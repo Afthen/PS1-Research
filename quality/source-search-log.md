@@ -192,3 +192,16 @@ No public notice of award, signed contract/PO, notice to proceed, delivery/accep
 
 Official sources: APP https://earist.edu.ph/wp-content/uploads/EARIST-APP-FY-2023.pdf ; President's Corner https://earist.edu.ph/presidents-corner/ ; Transparency Seal https://www.earist.education/transparency ; FY2023 award index https://www.earist.education/transparency/section/2125.
 
+### 2026-12-02 — ITDI CED boiler asset and external R&D/MOA route
+
+| Official source | Verified evidence | Limitation / next check |
+|---|---|---|
+| ITDI FY2025 1st-semester Procurement Monitoring Report | Lists a Horizontal Fire Tube Steam Boiler under competitive bidding, ₱1,500,000 ABC and ₱1,075,000 contract cost; procurement row records progression into 2025. | The public PMR does not provide the boiler's capacity, pressure rating, fuel/burner configuration, operating manual, or proof of current availability for external student projects. |
+| ITDI Notice to Proceed page | Lists “Supply, Delivery, Installation and Commissioning of One (1) Lot Horizontal Fire Tube Steam Boiler” with System Processor and Construction Corporation. | NTP listing confirms the procurement reached a notice-to-proceed stage; it does not by itself prove current serviceability or outside access. |
+| ITDI Citizen's Charter 2025, CED external services | CED offers external R&D technical services through MOA and standardized fees. The standardized route includes academe and says all may avail; MOA fees depend on scope, staff hours, equipment depreciation/maintenance, utilities, supplies, and remittances. A 20% student discount is listed. | A custom WCO-fired boiler/expander test is not a published standard package; request a written scope/quotation and confirm whether the student discount applies to the proposed MOA. |
+| ITDI CED directory/staff pages | CED expertise includes alternative/renewable fuels, energy systems, and equipment prototypes for scale-up. Directory lists local 2216 and ced@itdi.dost.gov.ph. | This is a relevant technical division, not evidence that it has a steam expander, brake/dynamometer, or permission to host this specific project. |
+
+Disposition: elevate ITDI CED to a high-priority alternative to EARIST for boiler/combustion-side collaboration. Do not treat the boiler as an available in-kind asset until CED confirms specifications, commissioning, serviceability, access, safety/permit requirements, and total MOA cost. The 2× budget factor remains: base-case total ≤₱20,000, risk-adjusted total ≤₱40,000.
+
+Official references: FY2025 PMR https://itdi.dost.gov.ph/images/BidsandAwards/ProcurementMonitoringReport/2025/ITDI-Submission_of_FY_2025_1st_Sem_PMR.pdf ; NTP https://itdi.dost.gov.ph/work-with-us/bids-and-awards/notice-to-proceed/ ; Citizen's Charter 2025 https://itdi.dost.gov.ph/images/CitizenCharter/ITDICC03262025.pdf ; CED directory https://itdi.dost.gov.ph/what-we-do/research-and-development-2/chemicals-and-energy-2/cae-contact-us/ ; CED expertise https://itdi.dost.gov.ph/who-we-are/research-development-division/chemicals-and-energy/ced-staff/.
+
