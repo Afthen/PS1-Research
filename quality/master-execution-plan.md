@@ -103,13 +103,16 @@ Each phase is recursively decomposable. A child task may be decomposed further w
 - **04.3 Lineage deduplication:** Count a thesis/article or preprint/article lineage once when it represents the same underlying project.
 - **04.4 Source authentication:** Verify publication existence, authors, title, date, venue, DOI/URL, institutional provenance, and source version.
 - **04.5 Full-text inspection:** For each substantive claim, locate the actual passage, method, table, figure, or result. Clearly label abstract-only, catalogue-only, restricted, and unverified evidence.
+  - **04.5.1 USM-KCC thesis lead (M-21):** Authenticate and retrieve *Design and Development of Used Oil-Powered Stove with Built In Off-Grid Micro Steam Generator* through the official USM library. Researcher action is tracked in issue #9; do not cite the third-party mirror.
+  - **04.5.2 ISAT U local thesis records:** Request the full Gaitan et al. (2024) BSME thesis *Pressurized Used Cooking Oil Stove* and verify the Balandra et al. (2023) used-oil burner fuel type through the official library. Researcher action is tracked in issue #10.
+  - **04.5.3 UNTAG Cirebon 2025 thesis cluster:** Obtain Wibowo and Marwanto full texts and determine whether they are independent studies or one project lineage.
 - **04.6 Claim-to-source audit:** Classify support as verified, partial, misrepresented, unverified, or invalid; correct or remove unsupported claims.
 - **04.7 Comparative synthesis:** Compare studies by fuel, apparatus, independent factor, measured output, energy boundary, method, result, and limitation. Prefer concise tables and synthesis over repetitive source-by-source prose.
 - **04.8 Gap validation:** Compare the closest local and international prior art. State only the narrow contribution that survives the evidence.
 
 **Exit criteria:** Every bibliography entry is real and correctly described; every substantive literature claim is supported by the original source; local records remain a strict majority; the RRL meets the recency rule; no unauthenticated lead is cited as fact.
 
-**Current status:** The branch has a 15-local-record to 11-international-study RRL balance (the local total includes one funded R&D project listing), and a comparative-table format. The balance and recency audit exists. Several local theses/reports and full-text claim checks remain outstanding; the novelty claim remains provisional.
+**Current status:** The branch has a 15-local-record to 12-international-study RRL balance (the local total includes one funded R&D project listing). Hikmah (2022), a peer-reviewed article on WCO combustion in a pressurized stove with kerosene-assisted preheating and primary-air variation, has been added as a direct international comparator. Full-text retrieval and source-to-claim checks remain outstanding, especially the USM-KCC thesis lead (researcher-action issue #9), the ISAT U Gaitan 2024 thesis and Balandra 2023 burner record (issue #10), and the UNTAG Cirebon thesis cluster. The national novelty claim remains provisional.
 
 ### Phase 05 — Prose quality and authorship provenance
 
@@ -226,11 +229,11 @@ Maintain three distinct layers:
 
 ## Current execution priorities
 
-1. **Phase 06 first — substantive research and technical validation.** The paper is not complete or defense-ready. Continue adversarial review; Phase 06 remains active and not passed.
-2. **Source and claim verification.** Retrieve and inspect the outstanding full texts and official records, prioritizing direct Philippine burner/steam comparators and potentially overlapping thesis lineages. Update the claim-evidence matrix, RRL classification, and research-gap statement from verified evidence.
-3. **Resolve S1 experimental-method findings.** Prioritize fuel mass-flow control (M-01), steam-state/quality measurement (M-02/M-52/M-59), sample-size/power justification (M-04), LHV basis (M-24/M-53), uncertainty, and energy-boundary closure. Distinguish agent-resolvable analysis from decisions requiring pilot data, instruments, laboratory access, PME, or DOLE.
-4. **Obtain external engineering and safety determinations.** Confirm the pressure-equipment classification, applicable code/permit route, PME responsible charge, facility, feedstock source, and actual instrument capabilities. Do not infer approvals or apparatus capabilities.
-5. **Complete the Phase 06 adversarial examination and defense simulation.** No unresolved S0/S1 findings may remain at phase exit; otherwise document a defensible limitation or external dependency.
+1. **Phase 04 first — source and claim verification.** The substantive RRL is not complete. Maintain the current 15-local/12-international balance while verifying every claim against full text, resolving author/metadata discrepancies, and completing the outstanding source retrievals.
+2. **Authenticate the highest-impact Philippine prior-art leads.** Obtain the USM-KCC micro-steam-generator thesis (researcher-action issue #9) and the ISAT U Gaitan 2024 pressurized-WCO thesis plus Balandra 2023 burner record (issue #10). Keep both unverified/catalogue-only until official records or full texts are received.
+3. **Complete comparative synthesis and narrow the research gap.** Hikmah (2022) now establishes prior art for pressurized WCO combustion with kerosene-assisted preheating and primary-air variation. Do not claim first pressurized WCO combustion or first WCO preheating; retain only the controlled measured inlet-temperature/useful-steam-output gap that survives full-text review.
+4. **Finish Phase 05 prose and authorship review** after Phase 04's source set and claims stabilize; confirm that each author understands and approves the methods, equations, limitations, and citations.
+5. **Complete Phase 06 adversarial examination** after Phase 04/05 gates: resolve or disposition S1 findings across mechanical design, thermodynamics, methodology, measurement, safety/regulation, evidence, scope, and defense readiness.
 6. **Keep Phase 07 parked until Phase 06 passes.** The bounded issue #3 12 pt/equation request and narrow table-pagination legibility corrections are complete. Remaining formatting work—including the split reference entry, Arial Narrow licensing, capital-I-height spacing, and final layout optimization—stays queued for Phase 07.
 7. **After Phase 06/07 acceptance, reconcile the branch and PR.** Review accumulated branch changes, current CI/artifacts, and unique content before proposing consolidation. Do not merge without researcher authorization.
 
