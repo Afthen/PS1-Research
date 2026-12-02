@@ -992,3 +992,12 @@ Commits: README `b3d95967055d4b034574dc1243bc68c1bcb8eb0f`; cost register `ebb86
 - The stated 6.0–6.1 m³/min steam flow has no described measurement method or enough information for mass-flow reconciliation. Blower electricity is included in cost, not thermal efficiency.
 - Added M-85 to manuscript audit, gap audit, citation audit, claim-evidence matrix, and source-search log. The manuscript's Chapter II comparison row now explicitly qualifies the 3 kg/6 kg WBT discrepancy, 100 °C enthalpy versus 112–115 °C reported steam, missing pressure, unexplained volumetric flow method, and excluded blower input. The study remains acknowledged as direct used-oil steam-generation prior art, but its quantitative values are not adopted as validated benchmarks. Typst CI run 46860696755 compiled all .typ sources and published the refreshed PDF preview successfully.
 - Sources: https://doi.org/10.3390/eng7020056 ; https://www.preprints.org/manuscript/202512.0307.
+
+ 
+## 2026-12-02 — Simpao et al. (2026) full-text instrumentation audit (M-86)
+
+- Inspected the full USeP E3S Web of Conferences article on raw WCO, waste engine oil, and their 50:50 blend in a TOYA burner.
+- Found that CO sensor accuracy is ±100 ppm, while reported values are 8.4–16.2 ppm; the claimed CO reduction/WHO threshold comparison is not instrument-resolved.
+- Found 15-minute PM sampling compared directly with 24-hour WHO guideline values, a GACC tier misclassification (19.8% below the paper's own Tier 2 threshold), and an estimated rather than measured blend HHV.
+- Added M-86 to the manuscript audit, gap audit, citation audit, claim-evidence matrix, and source-search log. Retain the study as local raw-WCO burner/WBT prior art, but do not rely on its emission/tier claims as quantitative benchmarks.
+- Source: https://doi.org/10.1051/e3sconf/202669102005.
