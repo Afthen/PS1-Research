@@ -398,3 +398,12 @@ The full article describes a built/tested used-motor-oil burner with a sealed wa
 The paper is not WCO-specific and does not measure steam mass flow, fuel mass flow, efficiency, emissions, or shaft output. Its design/data contain severe inconsistencies: water density is used in a steam-flow calculation; (Q_{th}=7.54\times10^{-5}\,m^3/s) is restated as 0.00754 m³/s and used as a velocity; flow is 0.0136 kg/s in the body but 5.4 kg/s in the conclusion; boiler volume is 3.14 cm³ in one calculation but 31.4 L elsewhere; wall thickness is calculated as 5.64 µm; and raw WBT trial means do not match the reported values (correct arithmetic means are 378.04, 283.04, and 247.04 s).
 
 **Gap disposition:** This source confirms a built steam-pressure-assisted used-oil burner has prior art. Do not claim first steam-assisted used-oil burner or use its 2.5 bar design, flow, strength, or WBT results as valid benchmarks. It does not close the raw-WCO controlled-inlet-temperature/steam-expander shaft-power gap.
+
+ 
+## 2026-12-02 — M-91 (S2): Nugroho et al. (2021) raw-WCO steam-assisted burner is a close adjacent precedent
+
+The full 2021 JMIO article and near-identical 2022 JUSTEK version describe a pressure-type burner with externally heated water producing steam through a nozzle. The study compares raw used cooking oil and used motor oil, preheats the fuels, varies nozzle diameter (3/5/7/10 mm), and measures flame characteristics and 1 L WBT time. This is a closer WCO/steam-burner comparator than the used-motor-oil-only designs.
+
+The 2021 article's abstract/conclusion report 3.27 min (WCO) and 3.21 min (used motor oil) at 7 mm, but the discussion contradicts this with 5.4/5.35 min. The 2022 version repeats the 3.27/3.21 values but has a placeholder DOI and appears to be the same project lineage. Neither version reports numerical fuel preheat temperature, fuel/steam mass flow, steam pressure history, a no-steam control, efficiency, or emissions; both claim incorrectly that steam adds oxygen.
+
+**Gap disposition:** This prior art confirms that raw WCO has already been burned in a steam-assisted pressure stove with preheated fuel. It prevents any broad novelty claim around WCO + preheating + steam-assisted burner construction. It does not establish controlled measured WCO-inlet-temperature effects, pressurized boiler/steam-expander operation, direct shaft torque/speed, or auxiliary-inclusive fuel-to-shaft efficiency. Consider replacing a less relevant international core row, not adding an eighth international source.
