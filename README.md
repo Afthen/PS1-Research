@@ -123,7 +123,7 @@ The maximum-power objective and 2× budget interpretation are recorded in [issue
 
 ## Message the active agent through GitHub Issues
 
-Create one coherent issue using the [Agent inbox template](.github/ISSUE_TEMPLATE/agent-inbox.md). Start the title with **`[AGENT INBOX]`**. The active agent polls before work and after each completed micro-step; new requests are acknowledged and queued in the master plan unless they are blocking or explicitly reprioritized.
+Create one coherent issue using the [Agent inbox template](.github/ISSUE_TEMPLATE/agent-inbox.md). Use the exact title format **`[AGENT INBOX] - <short topic>`**; the hyphen and topic are mandatory. The active agent polls before work and after each completed micro-step; new requests are acknowledged and queued in the master plan unless they are blocking or explicitly reprioritized.
 
 Issues are a durable queue, **not** a wake-up channel. They cannot wake a dormant ChatGPT session or guarantee background execution. See [the inbox protocol](quality/issue-inbox-protocol.md).
 
