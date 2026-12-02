@@ -556,3 +556,8 @@ The M-97 source check is now implemented in Chapter I. Awogbemi and Von Kallon (
 ### 2026-12-03 — Saputra (2015) transparency disclosure
 
 The previously internal-only Polsri thesis is now cited in the manuscript's prior-research paragraph and transparency note, with a full bibliography entry. The disclosure is limited to the official abstract: a literature-study/design method and kerosene/WCO blend scenarios. Chapters III–IV remain restricted; the reported 40.55% efficiency and 7.692 J/s output are not adopted as experimental benchmarks. The source is pre-cutoff prior art, not a core RRL study; companion theses remain internal-only.
+
+
+### 2026-12-03 — Saputra (2015) prior-art disclosure implemented
+
+The Polsri 2015 thesis is now cited in the Chapter I prior-research paragraph and transparency note, with a bibliography entry. The wording states only what the official abstract supports: a literature-study/design method and kerosene/WCO blend scenarios. The methodology/results chapters remain restricted; the abstract's 40.55% efficiency and 7.692 J/s figures are explicitly not used as measured performance benchmarks. It remains pre-cutoff, non-core prior art; the companion thesis records remain internal-only.
