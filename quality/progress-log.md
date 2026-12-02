@@ -1437,3 +1437,10 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - Reconciled the current manuscript count to 38 bibliography entries while preserving the 8-local/7-international core RRL; updated stale 33-entry statements in the current citation/RRL dashboard sections.
 - Reconciled PROJECT_CONTEXT.md and the master plan with the current shaft-output manuscript, 39-page Typst preview, issue #22 visual-lock rule, and current branch-notifier state. No visual inspection or manuscript edit was performed.
 - Validation: the nine-file documentation reconciliation was committed as `633256edc78b3d8fb82c4e3bcaa8e1c3bbfb69b4`; post-commit fetches confirmed the updated files and the expected 38-entry bibliography, load-sweep protocol, and partial-budget caveat. No manuscript build or visual inspection was needed because the manuscript source was not changed.
+
+
+## 2026-12-02 — Facility inquiry and researcher verification checklist updated
+
+- Expanded the ITDI CED inquiry draft to request an itemized characterization panel (density, temperature-dependent viscosity, moisture, insoluble solids, acid value, flash point, HHV/GCV, CHN hydrogen, and ash if needed), with method, matrix suitability, sample requirements, reporting basis, fee, and turnaround time.
+- Updated researcher verification notes to require the same brake-load sweep at every WCO-temperature treatment and to identify the incomplete ₱13,248 package's missing test coverage.
+- No inquiry was sent and no facility access, laboratory capability, or quotation is implied.
