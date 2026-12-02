@@ -1865,3 +1865,15 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - Typst CI run [46920067103](https://github.com/Afthen/PS1-Research/actions/runs/46920067103) passed compilation, artifact upload, and preview publication.
 - The `typst-preview` branch README identifies source commit `fdae1ac98cc4c495b805c0be2936fa027fe40914`; the current manuscript blob matches that source. No visual/layout inspection was performed under issue #22.
 - Updated the README dashboard, canonical project context, and Phase 07 preview record. Numerical steady-state tolerances remain open until equipment selection and pilot data.
+
+
+## 2026-12-02 — M-123 safe steam and pressure-relief discharge routing
+
+- The safety section required pressure relief and recorded venting but did not specify safe routing of boiler safety-valve discharge, expander atmospheric exhaust, blowdown, and vents. Hot steam/condensate can scald personnel; poorly designed discharge piping can restrict relief flow or impose backpressure.
+- Added safe discharge routing away from personnel/occupied areas, with PME/manufacturer review of line sizing, supports, drainage, termination, and relief-device backpressure. Discharge paths must remain unobstructed and hot condensate/steam must be managed. Updated the engineering plan, methodology recommendations, pressure-system cost scope, audit, README, project context, and researcher verification checklist. Final routing remains equipment/site-dependent.
+
+## 2026-12-02 — M-123 Typst preview verification
+
+- Typst CI run [46920476195](https://github.com/Afthen/PS1-Research/actions/runs/46920476195) passed compilation, artifact upload, and preview publication.
+- The `typst-preview` branch README identifies source commit `7a80667865b3af2e12fab9a25f318b16082c42c6`; the current manuscript blob matches that source. No visual/layout inspection was performed under issue #22.
+- Updated the README dashboard, canonical project context, and Phase 07 preview record. No relief-valve setpoint or discharge geometry was assumed.
