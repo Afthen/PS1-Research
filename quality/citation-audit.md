@@ -2,7 +2,7 @@
 
 **Audit date:** 2026-12-02  
 **Manuscript:** `manuscript/revised_proposal.typ`  
-**Scope:** Existence and bibliographic metadata of the 37 references currently listed in the manuscript, plus consistency of in-text author citations. The audit register also retains screened/excluded source leads. Selected high-risk/closest-comparator claims have been checked against full text; this is not yet a claim-by-claim full-text audit of every statement.
+**Scope:** Existence and bibliographic metadata of the 38 references currently listed in the manuscript, plus consistency of in-text author citations. The audit register also retains screened/excluded source leads. Selected high-risk/closest-comparator claims have been checked against full text; this is not yet a claim-by-claim full-text audit of every statement.
 
 ## Findings
 
@@ -17,6 +17,7 @@
 
 | Reference | Verification result | Primary metadata source |
 |---|---|---|
+| Ali (2024) | Official Universitas Lampung Digital Library record and institutional thesis PDF verified. Author: Ali Imrhan Febriansyah; S1 Mechanical Engineering; thesis examination date 31 May 2024. The accessible PDF contains abstract, front matter, Chapters I–III, conclusion, and bibliography; Chapter IV results/discussion is omitted. The abstract/conclusion report zeolite-filtered WCO in a pressurized stove, fuel-tank pressure tests at 3/4/5 bar, 2 kg water-boiling test, and 34.2% WBT efficiency at 5 bar. Use as a pressure-stove/WBT comparator only; do not treat 34.2% as pressurized boiler efficiency. | https://digilib.unila.ac.id/83292/ ; PDF: https://digilib.unila.ac.id/83292/3/digilib%20ali%20imrhan%20tanpa%20pembahasan%20-%20Ali%20Imrhan.pdf |
 | Abrajano et al. (2023) | Verified: authors, title, journal, volume, issue, pages, DOI | https://www.ijmaberjournal.org/index.php/ijmaber/article/view/953 |
 | Balaria et al. (2021) | Publisher full-text page and PDF metadata verified; study of restaurant/eatery WCO disposal in Cabanatuan City using convenience sampling, interviews, and observation. Local waste-management context only; no fuel characterization or combustion experiment. | https://ijaems.com/detail/disposal-of-waste-cooking-oil-of-restaurants-and-eateries-a-potential-hazard-to-the-environment/ |
 | Beron et al. (2024) | Full publisher PDF inspected; WCO from the Food Innovation Center, MIMAROPA, Mindoro State University; activated-charcoal filtration and biodiesel conversion. Chemical tests reported that the product exceeded limits for several test methods. Local feedstock-processing study, not raw-WCO burner evidence. | https://cigrjournal.org/index.php/Ejounral/article/download/9299/4321/43633 |
