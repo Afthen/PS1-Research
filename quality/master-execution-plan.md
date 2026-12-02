@@ -131,6 +131,8 @@ Each phase is recursively decomposable. A child task may be decomposed further w
 - **05.4 Reassess:** Re-extract the revised PDF and verify that edits did not alter meaning or introduce new claims.
 - **05.5 Provenance:** Preserve drafts, source annotations, adviser comments, calculations, design revisions, instrument records, raw data, and genuine coauthor contributions.
 - **05.6 Author comprehension:** Ensure each named author can explain the methods, equations, limitations, and sources.
+- **05.7 Shaft-output and prior-art reconciliation:** Replace the previous “steam as final useful output” framing with steam as working fluid and measured brake/shaft power as the useful output. Acknowledge the PNJ/Badak LNG 2022 waste-burner/steam-turbine project as essential contextual prior art; distinguish its 421.011 W enthalpy-rate calculation from measured shaft power, and distinguish WCO-derived biodiesel/paper-waste firing from raw WCO direct combustion. Preserve the 8-local/7-international core RRL count unless a source-set change is justified without losing the local majority.
+
 
 **Exit criteria:** The prose is clear and source-faithful, all authors understand and approve the content, and the genuine research trail is preserved. AI-detector percentages are not proof of authorship and are not an optimization target.
 
