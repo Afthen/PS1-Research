@@ -22,7 +22,7 @@ Here `j` indexes every fuel consumed during the steady-state window (WCO and any
 
 ## 1A. WCO feedstock pre-processing (controlled preparation)
 
-Apply one preparation sequence to the entire experimental batch before splitting it among the temperature treatments:
+Apply one preparation sequence to the entire experimental batch before splitting it among the temperature treatments: After homogenization, allocate sealed, labelled aliquots to independent trials where practical. Avoid repeatedly heating and cooling the same oil between treatments; if reuse is unavoidable, record and balance the number of heat/cool cycles and cumulative residence time at each temperature across treatments.
 
 1. Quiescent settling/gravity separation of free water and dense food residues.
 2. Decant the clarified upper oil phase.
