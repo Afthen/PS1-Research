@@ -1360,3 +1360,10 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - Replaced active references to unqualified “overall fuel-to-shaft efficiency” with **steady-state system fuel-to-shaft efficiency** in the current research question, gap statement, primary outcomes, and required manuscript-alignment notes.
 - Clarified that the outcome is labelled WCO-to-shaft only when WCO is the sole steady-state fuel; if pilot/co-fuel continues, include its energy rate and label the result mixed-fuel fuel-to-shaft efficiency. The historical source-disposition notes remain unchanged where they describe what prior studies did or did not report.
 - Updated `quality/gap-validation-audit.md`, `quality/master-execution-plan.md`, `PROJECT_CONTEXT.md`, `README.md`, and the active M-61/M-99 sections of `quality/manuscript-audit.md`. No manuscript source was changed.
+
+
+## 2026-12-02 — EARIST procurement-index refresh (issue #15)
+
+- Rechecked the official FY2023 APP, President's Corner, 2023 Transparency Seal, and current EARIST BAC public search. The ₱12M APP entry and ₱10M CHED grant are confirmed as planned/funded procurement context only.
+- The accessible FY2023 Award Notice Abstract list does not name the trainer; the current BAC index likewise did not surface a matching record. The linked 2023 procurement-monitoring report and goods-contract/NOA/NTP and purchase-order folders are Google Drive-hosted; their contents could not be retrieved through public indexing in this pass.
+- This is not evidence of non-procurement. Delivery, acceptance, commissioning, operation, equipment specification, and student access remain unverified. No institution was contacted and no inquiry was sent. Issue #15 remains the facility/access blocker; no budget item is removed.
