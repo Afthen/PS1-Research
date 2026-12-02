@@ -45,11 +45,11 @@ The steam enthalpy must correspond to the measured state:
 
 - For verified superheated steam, use measured pressure and temperature with IAPWS-IF97.
 - For saturated wet steam, pressure and temperature alone do not determine quality. Use a suitable validated calorimeter (for example, a separating/throttling arrangement where appropriate to expected quality and pressure) or another accepted steam-quality method.
-- If quality or superheat cannot be established, do not calculate a steam-energy numerator or claim boiler/expander subsystem efficiency from pressure and temperature alone. The primary fuel-to-shaft efficiency remains calculable from measured brake power, WCO mass flow, LHV, and auxiliary electrical power; steam-side efficiency is a separate optional secondary result.
+- If quality or superheat cannot be established, do not calculate a steam-energy numerator or claim boiler/expander subsystem efficiency from pressure and temperature alone. The primary steady-state system fuel-to-shaft efficiency remains calculable from measured brake power, the mass-consumption rate and as-fired LHV/NCV of every fuel active during the window, and every active external auxiliary electrical input; steam-side efficiency is a separate optional secondary result.
 
 Choose the calorimeter only after the target pressure and expected steam condition are defined.
 
-## 3. Overall system energy boundary
+## 3. Steady-state system energy boundary
 
 The primary system boundary is now fuel-to-shaft:
 
@@ -105,14 +105,14 @@ Flash point alone is not a complete safety limit. Assess hot surfaces, vapor spa
 The primary outcomes are **computed engineering quantities**, not quantities to be estimated by ANOVA:
 
 1. For every synchronized torque/speed sample, calculate brake power using \(P_b(t)=2\pi N(t)T(t)/60\) when \(N\) is rpm. If speed is recorded in revolutions per second, omit the division by 60. Average the instantaneous power samples over the predeclared steady-state window; do not multiply separately averaged torque and speed when both fluctuate.
-2. For each independent run, calculate fuel-to-shaft efficiency from measured brake power, WCO mass-flow rate, characterized LHV, and measured auxiliary electrical power inside the boundary.
+2. For each independent run, calculate steady-state system fuel-to-shaft efficiency from measured brake power, the measured mass-consumption rate and as-fired LHV/NCV of every fuel active during the window, and measured auxiliary electrical power for every active load inside the boundary.
 3. Propagate calibration, resolution, repeatability, and other instrument uncertainties through the power and efficiency calculations. Keep measurement uncertainty separate from run-to-run repeatability.
 
 **Experimental design controls**
 
 - Use one characterized WCO batch and the same preparation procedure for all treatments.
 - Control or independently measure WCO mass flow; fixed volumetric flow is not sufficient when temperature changes density and viscosity.
-- Hold the expander, brake-control rule, boiler/feedwater conditions, combustion-air supply, and auxiliary equipment consistent across treatments, or measure and account for deviations.
+- Hold the expander, the same predeclared brake-load sequence and control/stabilization rule, boiler/feedwater conditions, combustion-air supply, and auxiliary equipment consistent across treatments, or measure and account for deviations. The repeated load sequence identifies the highest valid sustained power among tested points; it is not a second independent factor or a complete engine map.
 - Randomize treatment order where practical. If day, startup, or batch effects are material, block the sequence and report the block.
 - Define steady-state acceptance criteria, failed-run rules, and the independent-run definition before data collection.
 - An independent run is a separate startup–steady-state–shutdown cycle after the apparatus returns to its documented starting condition. Repeated sensor readings within one run improve the run average but do not increase the independent sample count.
@@ -218,13 +218,15 @@ T = F r_perp
 P_brake = 2*pi*N*T/60
 ```
 
-where (F) is reaction force, (r_perp) is the effective moment arm, (N) is shaft speed in rpm, and (T) is torque in N·m. The load-setting/control rule must be the same across WCO-temperature treatments. Select a single feasible load point during pilot testing; a full load-speed map would introduce another experimental dimension and is not part of the current one-factor design. Size the torque transducer or reaction-arm load cell from the expected torque range, not from generic laboratory availability. Commercial teaching engines are only about 5–7 W at roughly 1200–2000 rpm (approximately 0.03–0.04 N·m); at a 50 mm reaction arm this produces only about 0.5–0.8 N. A standard 50–100 N load cell may therefore be too coarse. Verify range, resolution, accuracy, creep, temperature sensitivity, calibration, and overload margin against the actual expander output.
+where (F) is reaction force, (r_perp) is the effective moment arm, (N) is shaft speed in rpm, and (T) is torque in N·m. Apply the same predeclared sequence of brake-load points at every WCO-temperature treatment, with the same control and stabilization rules. The sequence is used to identify the highest valid sustained brake-power point among those tested; it is not a second independent factor and does not claim a complete engine performance map. Define dwell, acceptance, and stop criteria before testing. Size the torque transducer or reaction-arm load cell from the expected torque range, not from generic laboratory availability. Commercial teaching engines are only about 5–7 W at roughly 1200–2000 rpm (approximately 0.03–0.04 N·m); at a 50 mm reaction arm this produces only about 0.5–0.8 N. A standard 50–100 N load cell may therefore be too coarse. Verify range, resolution, accuracy, creep, temperature sensitivity, calibration, and overload margin against the actual expander output.
 
-Overall fuel-to-shaft efficiency is:
+Steady-state system fuel-to-shaft efficiency is:
 
 ```
-eta_fuel-to-shaft = P_brake / (m_dot_f * LHV_WCO + sum(P_aux)) * 100%
+eta_ss = P_brake / (sum_j(m_dot_f,j * LHV_j) + sum_k(P_aux,k)) * 100%
 ```
+
+Include every fuel consumed and every active external auxiliary electrical load during the same synchronized steady-state window. Label the result WCO-to-shaft only if WCO is the sole steady-state fuel; otherwise include all co-fuel energy and use mixed-fuel fuel-to-shaft terminology.
 
 The external auxiliary boundary must include the preheater, blower, fuel/feedwater pumps, ignition, controls, cooling-water pump, and any other included load. Steam enthalpy flow is a supporting intermediate-energy measurement, not the final useful output. A separate expander efficiency must not be claimed unless steam mass flow, inlet/exhaust state, and mass/energy boundary are all measured defensibly. Weerasinghe and Hounsham (2017, DOI 10.1155/2017/1742138) provide a directly relevant small-steam-expander test-rig precedent using an inline torque transducer, optical encoder, pressure/temperature sensors, and condensate weighing. They also show that wet exhaust requires a steam-quality method beyond pressure/temperature alone. Use this as a method reference, not as a source for WCO fuel or a pressure design target.
 

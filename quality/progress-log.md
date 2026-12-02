@@ -1444,3 +1444,6 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - Expanded the ITDI CED inquiry draft to request an itemized characterization panel (density, temperature-dependent viscosity, moisture, insoluble solids, acid value, flash point, HHV/GCV, CHN hydrogen, and ash if needed), with method, matrix suitability, sample requirements, reporting basis, fee, and turnaround time.
 - Updated researcher verification notes to require the same brake-load sweep at every WCO-temperature treatment and to identify the incomplete ₱13,248 package's missing test coverage.
 - No inquiry was sent and no facility access, laboratory capability, or quotation is implied.
+
+
+- Follow-up consistency sweep: aligned methodology-recommendations.md and the current gap-validation-audit.md statements with the repeated predeclared brake-load sweep and the maximum-power-point efficiency definition. Updated the researcher verification notes and facility inquiry; no stale fixed-single-load instruction remains in the active method documents.
