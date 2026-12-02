@@ -356,3 +356,12 @@ The three records are likely related design/materials/fabrication/testing stages
 - No numerical measured fuel-inlet temperature or temperature-controlled treatment series is reported. The independent variable is preheater geometry.
 - The stated 9.76% improvement is 9.76 percentage points, not a 9.76% relative increase.
 - Disposition: M-87, internal adjacent preheater prior art only; no core RRL/bibliography change.
+
+ 
+### 2026-12-02 — Fernanda et al. (2026) steam-assisted waste-oil stove full-text review
+
+- Retrieved full 14-page issue PDF: https://ijins.umsida.ac.id/index.php/ijins/article/download/2128/2445 ; publisher record https://doi.org/10.21070/ijins.v26i4.2128.
+- Confirms a design-only concept for a 40 cm cubic used-motor-oil-fired boiler with steam jet/nozzle to induce combustion airflow; planned pressure 2 bar, calculated steam rate 0.0170 kg/s, simulated nozzle velocity 531 m/s.
+- Fuel is used motor oil (“oli bekas”), not WCO. No fabricated/tested boiler, pressure test, or shaft expander is reported.
+- Identified critical inconsistencies: 2 bar design pressure vs 100 °C/1 atm vaporization assumption; ΔT stated as 75 °C but 25 °C substituted in heat calculations; 38.382 kW duty vs 1.2 kg/h fuel despite 38 MJ/kg LHV and 60% assumed efficiency (requires ~6.06 kg/h); cylindrical-shell formula applied to cubic vessel; calculated 2.14 mm wall vs specified 2 mm plate.
+- Added M-88 S1 as internal adjacent prior art. Do not use numerical design or safety claims as benchmarks.
