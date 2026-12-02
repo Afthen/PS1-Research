@@ -233,3 +233,29 @@ These records reinforce that WCO/kerosene pressure-stove blends and their combus
 - Official repository: https://eprints.polsri.ac.id/886/
 - Abstract describes industrial WCO mixed with kerosene for an oil stove and compares blend ratios of 100%, 90:10, and 80:20. It notes WCO viscosity around 30 times kerosene and discusses boiling-water application/fuel consumption. The abstract wording does not fully clarify the exact ratio basis or the 100% result.
 - Pre-cutoff local WCO/kerosene stove and fuel-consumption prior art. It does not describe a steam boiler/expander or shaft-power output. Retain internally, not in the current RRL/bibliography.
+
+
+## Additional patent prior art — WCO engine/steam-power integration and fuel conditioning
+
+### US6694928B2 (2004), *Combustion of fats and oils*
+
+- **Patent record:** https://patents.google.com/patent/US6694928B2/en
+- **Priority/publication:** Priority 24 July 1998; US grant published 24 February 2004.
+- **Disclosed system:** Waste cooking oil (including mixed-origin animal/vegetable oil) is filtered and combusted in an oxygen-enriched compression-ignition engine. The engine output drives a generator; hot exhaust can also raise steam in a boiler, with steam driving a turbine and further generator.
+- **WCO evidence:** The patent text reports a comparison using typical filtered WCO collected from a recycling facility at 10.5 kWe and 5% oxygen enrichment, with relative CO/NOx/fuel-consumption/exhaust-temperature values. It does not provide a WCO-fired external-combustion boiler or a standalone WCO steam engine.
+- **Disposition:** Pre-cutoff patent disclosure. It defeats broad claims that WCO has not been used in power-generation systems or in systems that recover engine exhaust heat to make steam. It is not direct prior art for a WCO-fired burner/boiler feeding a steam expander.
+
+### JP2007291248A (2007), *Reformed fuel oil for internal/external combustion engines from waste edible oil and waste lubricant oil*
+
+- **Patent record:** https://patents.google.com/patent/JP2007291248A/en
+- **Disclosed processing:** Waste edible oil is sieved, held near 40 °C, heated to about 90 °C, and separated into a reformed-oil fraction and other constituents. It is then mixed with a separately treated waste-lubricating-oil fraction. The resulting reformed fuel is described for internal engines and external-combustion equipment such as steam boilers, with generator-driven power systems.
+- **Disposition:** Pre-cutoff patent; it uses a waste-edible-oil plus waste-lubricant blend, not raw single-source WCO. It is relevant to the preprocessing/conditioning and steam-boiler prior-art landscape, but not experimental proof of the proposed WCO-temperature-to-shaft-power effect.
+
+### JP2009079082A (2009), *Waste edible oil reforming apparatus, method, and power-generation system*
+
+- **Patent record:** https://patents.google.com/patent/JP2009079082A/en
+- **Disclosed system:** A high-pressure pump and jet nozzle recirculate a blend of waste edible oil and fuel oil to disperse the WCO through cavitation. A thermometer measures tank blend temperature; the controller adjusts injection pressure to keep the blend below a preset upper temperature (described as 50 °C or preferably 40 °C) to limit oxidation during reforming.
+- **Application:** The described power-generation embodiment feeds the reformed oil to a diesel engine and generator; it is not a steam boiler or WCO-fired steam expander.
+- **Disposition:** Pre-cutoff patent. It is prior art for controlled WCO/fuel-oil blending, cavitation-based dispersion, and temperature-limited fuel conditioning. The tank temperature is not the measured burner-inlet preheat temperature proposed in this study; do not conflate them.
+
+**Synthesis:** These patent disclosures reinforce that WCO fuel conditioning, blending, engine power generation, and steam recovery are established concepts. They do not by themselves establish that the specific controlled WCO burner-inlet temperature versus direct shaft-power relationship has been tested in a WCO-fired boiler/steam-expander arrangement.
