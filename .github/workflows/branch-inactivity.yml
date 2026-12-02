@@ -45,7 +45,7 @@ jobs:
           comments=$(gh api --paginate "repos/${REPOSITORY}/issues/23/comments" --jq '.[].body')
           if grep -Fq -- "$marker" <<< "$comments"; then echo "This branch head has already been reported."; exit 0; fi
           idle_minutes=$((idle_seconds / 60))
-          body=$(printf '[BRANCH IDLE ALERT]\n\nBranch: %s\n\nLatest commit: %s — %s UTC\n\nNo newer commit was pushed for at least %s minutes (threshold: 2 minutes). A later commit starts a new inactivity window.\n\n%s' "$BRANCH" "$head_sha" "$commit_date" "$idle_minutes" "$marker")
+          body=$(printf '@Afthen — branch inactivity alert\n\n[BRANCH IDLE ALERT]\n\nBranch: %s\n\nLatest commit: %s — %s UTC\n\nNo newer commit was pushed for at least %s minutes (threshold: 2 minutes). A later commit starts a new inactivity window.\n\n%s' "$BRANCH" "$head_sha" "$commit_date" "$idle_minutes" "$marker")
           gh api "repos/${REPOSITORY}/issues/23/comments" -f body="$body" >/dev/null
           echo "Posted branch inactivity notification to issue #23."
 
@@ -75,7 +75,7 @@ jobs:
             marker="<!-- branch-inactivity:${branch}:${head_sha} -->"
             if grep -Fq -- "$marker" <<< "$comments"; then echo "Already reported: $branch @ $head_sha"; continue; fi
             idle_minutes=$((idle_seconds / 60))
-            body=$(printf '[BRANCH IDLE ALERT]\n\nBranch: %s\n\nLatest commit: %s — %s UTC\n\nNo newer commit has been pushed for approximately %s minutes (threshold: 2 minutes). A later commit starts a new inactivity window.\n\n%s' "$branch" "$head_sha" "$commit_date" "$idle_minutes" "$marker")
+            body=$(printf '@Afthen — branch inactivity alert\n\n[BRANCH IDLE ALERT]\n\nBranch: %s\n\nLatest commit: %s — %s UTC\n\nNo newer commit has been pushed for approximately %s minutes (threshold: 2 minutes). A later commit starts a new inactivity window.\n\n%s' "$branch" "$head_sha" "$commit_date" "$idle_minutes" "$marker")
             gh api "repos/${REPOSITORY}/issues/23/comments" -f body="$body" >/dev/null
             echo "Posted inactivity notification for $branch."
           done
