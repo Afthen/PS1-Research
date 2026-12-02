@@ -1106,7 +1106,7 @@ Commits: README `b3d95967055d4b034574dc1243bc68c1bcb8eb0f`; cost register `ebb86
 - Recorded the check in quality/citation-audit.md.
 
 
-## 2026-12-02 — UNTAG Cirebon local prior-art refresh
+## 2026-12-02 — UNTAG Cirebon Indonesian prior-art refresh
 
 - Retrieved official repository abstracts for Marwanto (2025) and Wibowo (2025), both local WCO-preheated-stove theses. Marwanto reports ~450 °C combustion-chamber temperature after ~9 minutes and 2 L WBT in 21 minutes; Wibowo reports an ambiguous 315–330 °C “flash point” phrase and ~450 °C combustion temperature. Neither abstract establishes measured WCO temperature at the atomizer, fuel mass flow, steam, shaft output, or an auxiliary-inclusive boundary. Do not interpret chamber temperature or the ambiguous “flash point” as fuel-inlet setpoints.
 - Located an additional Purnomo (2025) WCO-preheated-furnace title in the official year index, but no individual record/abstract; project overlap is unresolved.
