@@ -131,6 +131,10 @@ A Kinetics TH23 miniature steam-power-plant specification describes a single-cyl
 
 Source: Kinetics, *TH23 Miniature Steam Power Plant*, technical specification PDF: https://kinetics.co.th/home/assets/upload/file/5b602b6ba6e55.pdf (specification lines list engine output/speed/steam consumption, boiler pressure, condenser, cooling-water flow, and instrumentation).
 
+A second commercial reference, the ESSOM TH120 Mini Steam Power Plant, explicitly includes a **mechanical brake dynamometer with spring balance and weights**. Its published specification reports approximately **7 W mechanical output**, approximately **2 W electrical output**, maximum engine speed around **2000 rpm**, and a maximum boiler working pressure of **5 kg/cm²**; it also lists torque measurement by spring balance/weights and engine-speed measurement. This is a particularly relevant architecture reference because the brake dynamometer can be retained while omitting the generator from the project. However, 7 W at 2000 rpm corresponds to only about **0.033 N·m** shaft torque, so a low-range calibrated torque/load sensor and carefully selected lever arm are essential. A conventional high-range torque sensor may have inadequate resolution. If this output is too small for the researcher's intended machine, the expander power/load requirement must be increased before selecting the boiler.
+
+Source: ESSOM, *TH 120 Mini Steam Power Plant*, https://essom.com/author/admin01/page/9/ (technical data at lines 117–141 of the product page).
+
 ## 8. Safety and regulatory hold points
 
 - The boiler/steam vessel and all pressurized lines, valves, fittings, and instruments require a qualified design/code determination and the applicable DOLE/PME review before fabrication or operation.
