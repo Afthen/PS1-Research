@@ -56,3 +56,14 @@ This file is the durable, chronological record of meaningful repository work. Ke
 - Preserved the key evidence: Sudarno et al. (2025) is the closest WCO/preheating/steam-generation comparator but uses a water-boiling-test vessel and fuel-type comparison; multiple steam-assisted systems use steam for combustion/incineration; Asmoro et al. (2025) reports auxiliary electricity separately from thermal efficiency.
 - The resulting gap is stated as a bounded, provisional question, not a first-ever claim. Full ISAT U/USM thesis comparison and final apparatus approval remain prerequisites.
 - Typst CI passed for manuscript commit `06b538a10328e46d1777e0fa2ecef88d477f9c9f`: [run 46784859254](https://github.com/Afthen/PS1-Research/actions/runs/46784859254). The refreshed preview branch README points to that commit: https://github.com/Afthen/PS1-Research/blob/typst-preview/revised_proposal.pdf.
+
+
+## 2026-12-02 — Full-text recheck of the closest WCO/steam comparator
+
+- Reopened the publisher PDF for Sudarno et al. (2025) and checked the experimental method and results directly (pp. 180–183).
+- Confirmed the WCO condition reports 1.697 g/s steam production, 0.213 g/s fuel consumption, and 54.51% WBT thermal efficiency. The study used household-derived WCO, a ring-plus-spiral preheater, and an open-vessel water-boiling test; its factor was fuel type, not measured burner-inlet WCO temperature.
+- Clarified the key limitation: this is water heating/evaporation in a WBT vessel, not pressurized steam delivery from a boiler. Its efficiency equation uses fuel energy and does not show external blower electricity in the denominator.
+- Recorded an author-name metadata conflict: PDF byline “Rahmatulloh” versus publisher HTML “Ramatulloh.” The manuscript currently follows publisher metadata pending author/ORCID confirmation.
+- Updated the citation audit and claim-evidence matrix, and added finding M-40 to the manuscript audit. No manuscript wording was changed because the existing synthesis already acknowledges WCO steam production and the WBT limitation.
+- Sources inspected: https://ojs.ummetro.ac.id/index.php/turbo/article/download/4106/pdf/10467 and https://ojs.ummetro.ac.id/index.php/turbo/article/view/4106/.
+- Remaining: resolve the byline spelling from an author-controlled record; continue claim-by-claim checks and retrieval of restricted/local theses.
