@@ -229,3 +229,10 @@ The draft listed pressure-temperature instrumentation as part of steam-state mea
 The methodology proposed deriving LHV from HHV using hydrogen content and moisture, but the feedstock-characterization table did not list elemental hydrogen analysis. Without that measurement, the proposed calculation could not be reproduced or assigned a defensible uncertainty.
 
 **Disposition:** Added elemental hydrogen content (preferably CHNS/O analysis) to the required feedstock characterization table, with a validated laboratory method and reporting basis. This remains open until the lab confirms the analytical method and availability.
+
+
+### M-54 — S2: flash point must not be treated as the safe maximum WCO preheat temperature
+
+The feedstock-property table described flash point as supporting the permissible preheating range. That phrasing could be interpreted as treating flash point as the maximum safe operating temperature. Flash point is a test-specific flammability indicator, not a standalone safe operating limit for a heated, pressurized fuel-delivery system.
+
+**Disposition:** Reworded the table and temperature-selection procedure. The final preheat envelope must be established through qualified PME/process-safety review considering vapor generation, hot surfaces, oxygen ingress, ignition sources, pressure, and material compatibility. The flash-point test informs this assessment but does not set the safe maximum by itself.
