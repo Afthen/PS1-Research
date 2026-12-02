@@ -401,3 +401,11 @@ The three records are likely related design/materials/fabrication/testing stages
 - The bulletin describes a propane-fired ~2 bar boiler, steam motor, spring-scale/poly-brake loading, and calculated torque/power at varying steam temperature and load. It is not WCO-related and is not needed in the core RRL.
 - Dimensional audit: 50 g at a 56 mm radius implies 0.4903 N × 0.056 m = 0.02746 N·m, not the reported 27.44 N·m; 20 g implies 0.01099 N·m, not 10.98 N·m. The reported torque is approximately 1000× too high if the stated loads are masses. Do not use the numerical torque/power results without clarification.
 - Disposition: add as internal low-cost steam-engine brake-layout comparator only. Weerasinghe and Hounsham (2017) remains the stronger direct torque/encoder/steam-state methods source. The targeted search found no new authenticated study combining raw-WCO firing, steam expansion, and directly measured brake/shaft power; this is a search outcome, not proof of absence.
+
+ 
+### 2026-12-02 — Hikmah (2022) measurement-position follow-up
+
+- Reopened full publisher PDF: https://ejournal.uki.ac.id/index.php/edumatsains/article/download/3869/2275.
+- Confirmed temperature measurements at spuyer/nozzle (Tsp), burner (Tb), burner tip (Tub), and flame tip (Tuj); the independent variable is primary AFR.
+- WCO is preheated through a kerosene-heated coil/stabilization chamber. The reported Tspuyer maximum of 224 °C is a nozzle-region temperature, not a controlled WCO inlet-temperature treatment upstream of the atomizer.
+- Updated claim-evidence and gap records; no source-set or bibliography change. Added M-92.
