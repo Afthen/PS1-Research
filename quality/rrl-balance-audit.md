@@ -3,7 +3,7 @@
 **Proposal reference date:** 2 December 2026  
 **Ten-year cutoff:** 2 December 2016 inclusive  
 **Year-only rule:** Include 2017 onward; exclude 2016 and earlier.  
-**Current Chapter II:** 14 Philippine/local works; 10 international works.  
+**Current Chapter II:** 14 Philippine/local literature records (including one funded R&D project listing); 10 international research studies.  
 **Status:** Meets the user's requested balance and recency rule at this revision.
 
 ## Counting rules
