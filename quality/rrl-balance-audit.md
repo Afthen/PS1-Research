@@ -4,7 +4,7 @@
 **Ten-year cutoff:** 2 December 2016 inclusive  
 **Year-only rule:** Include 2017 onward; exclude 2016 and earlier.  
 **Current Chapter II:** 8 Philippine/local studies or reports and 7 international studies.  
-**Current manuscript bibliography:** 38 entries.  
+**Current manuscript bibliography:** 40 entries.  
 **Status:** Lean-source gate applied. Only sources whose full text or sufficiently detailed technical content was inspected and which materially support the problem, feedstock, design, variables, methods, measurements, performance comparison, or gap remain in the core RRL.
 
 ## Counting and inclusion rules
@@ -62,7 +62,7 @@ These records are retained only in the manuscript's brief transparency note or i
 
 - No core RRL source is dated 2016 or earlier.
 - Older sources retained elsewhere in the manuscript are foundational textbooks, laws, codes, standards, or measurement guidance, not RRL studies.
-- The current manuscript bibliography contains 38 entries; every retained entry must have an in-text use. No screened/excluded source remains in the submission bibliography unless it is explicitly cited in the transparency note.
+- The current manuscript bibliography contains 40 entries; every retained entry must have an in-text use. No screened/excluded source remains in the submission bibliography unless it is explicitly cited in the transparency note.
 - The RRL balance is 8 Philippine/local studies/reports to 7 international studies. This is the actual pursued evidence base, not a target achieved by padding.
 
 ## Remaining verification
