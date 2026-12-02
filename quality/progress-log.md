@@ -1704,3 +1704,10 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - Typst CI run [46913205780](https://github.com/Afthen/PS1-Research/actions/runs/46913205780) passed compilation, artifact upload, and preview publication after the M-111 safety-section correction.
 - The `typst-preview` branch README identifies manuscript source commit `319e558163a109fcf4ddf30fadb5a56bdd42222a`, which includes rotating-machinery guarding, overspeed, conditional containment, brake heat-rejection, and stop/trip requirements.
 - Updated the root README, canonical project context, and Phase 07 preview record. No visual inspection was performed under issue #22.
+
+
+## 2026-12-02 — M-109 verification reconciled with M-110 preview
+
+- The M-109 manuscript source commit `89878abdeeef31a6931d9bb07bb963e665cb57ba` compiled and published successfully in Typst CI run [46912145700](https://github.com/Afthen/PS1-Research/actions/runs/46912145700).
+- The subsequent M-110 manuscript update was compiled in run [46912799946](https://github.com/Afthen/PS1-Research/actions/runs/46912799946), source commit `0beaeba6e94c66f80e5fc71718ed4d823a281933`; this source includes the M-109 cooling/condenser auxiliary wording.
+- Reconciled the README Phase 04 status and Phase 07 preview sequence so M-109 and M-110 each have distinct build records. No visual/layout inspection was performed under issue #22.
