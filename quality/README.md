@@ -1,5 +1,7 @@
 # Quality assurance
 
+- `master-execution-plan.md`: canonical hierarchical research-development plan, phase status, exit criteria, and execution rules.
+
 This directory contains review records, not substitutes for the manuscript or source evidence.
 
 - `citation-audit.md`: bibliographic existence, metadata, and source-verification register.
@@ -17,4 +19,3 @@ Findings should be updated in place when corrected. Every material finding shoul
 - `authorship-audit.md`: text-only prose-quality review and authorship-provenance requirements; it is not an AI-detector score.
 
 - `progress-log.md`: chronological record of repository changes, verification, and next work.
-- `methodology-recommendations.md`: proposed measurement/control methods and implementation gates.
