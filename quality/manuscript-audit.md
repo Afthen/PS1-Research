@@ -769,3 +769,12 @@ Research Question 1 and the feedstock-preparation/instrumentation sections call 
 The supporting steam-side energy-rate equation is dimensionally correct, but the manuscript did not state the mass-flow and enthalpy units required to interpret the result. With mass flow in kg/s and specific enthalpy in kJ/kg, the product is kW; with mass flow in kg/h, the result is kJ/h and must be divided by 3600 to obtain kW.
 
 **Disposition:** Added the explicit unit convention to the manuscript and methodology recommendations. This is a supporting thermal-balance quantity only; it does not replace measured torque-times-speed shaft power or establish expander efficiency without a defensible inlet/exhaust state and mass/energy boundary.
+
+
+### M-106 — S2: uncertainty propagation must assess model nonlinearity before relying on first-order GUM
+
+The manuscript cited JCGM 100:2008 and Amendment 1:2026 but only instructed the researchers to propagate uncertainty and include covariance where material. It did not state what to do if the fuel-to-shaft efficiency ratio or heating-value basis-conversion models are sufficiently nonlinear that first-order linearization is inadequate.
+
+**Evidence:** The final first-edition JCGM 100:2008/Amd.1:2026 PDF published by BIPM states in its note to 4.1.4 that when model nonlinearity is significant, a Monte Carlo method as described in JCGM 101:2008 can be applied or higher-order Taylor terms must be included. The amendment also explains in H.1.7 that the estimate and combined uncertainty are incomplete when non-negligible higher-order terms are omitted. The final 2026 BIPM PDF was checked; an earlier 2025 committee draft was not used as the final authority.
+
+**Disposition:** Added a conditional nonlinearity check to the manuscript and methodology recommendations: assess whether first-order linearization is adequate, and use Monte Carlo propagation or the required higher-order terms when significant nonlinearity is present. This does not mandate Monte Carlo for every calculation or complete the numerical uncertainty budget. Model-specific adequacy, input distributions, covariance, and instrument uncertainties remain pending actual instrument selection and pilot data.
