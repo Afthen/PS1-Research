@@ -13,3 +13,5 @@ Findings should be updated in place when corrected. Every material finding shoul
 
 - `methodology-recommendations.md`: candidate measurement/control approaches and standards-applicability cautions; proposals only, not approved methods.
 - `authorship-audit.md`: text-only prose-quality review and authorship-provenance requirements; it is not an AI-detector score.
+
+- `progress-log.md`: chronological record of repository changes, verification, and next work.

@@ -1,0 +1,25 @@
+# Research progress log
+
+This file is the durable, chronological record of meaningful repository work. Keep entries concise but reproducible. Each entry should state what changed, where it changed, the verification performed, and what remains open. Do not use this file as a substitute for source evidence or the detailed audit registers.
+
+## 2026-12-02 — Repository baseline and manuscript hardening
+
+- Consolidated the initial project baseline into `main` through merged PR #1.
+- Continued substantive research and manuscript work on `research-hardening`; do not merge this branch until its acceptance gates are met.
+- Expanded the literature register to 39 entries and extended the claim-evidence matrix. Identified likely overlap between Yulianto (2022) and Wibowo et al. (2023); treat them as one project lineage pending full-text comparison.
+- Hardened candidate methodology requirements: a priori sample-size/power analysis, independent trial definition, water/steam mass-balance closure, measured auxiliary electrical loads, fuel mass-flow control, and HHV/LHV separation. These remain proposals pending laboratory/adviser/PME confirmation.
+- Added a text-only authorship/prose audit. No AI-detector score is claimed; authorship must be established through the actual research and drafting trail.
+- Added an automated GitHub PDF preview publisher to `.github/workflows/typst.yml`. On successful pushes to `research-hardening`, the workflow compiles all Typst sources, uploads workflow artifacts, and force-updates the generated `typst-preview` orphan branch with the latest proposal PDF.
+- Verified successful preview publication: [GitHub Actions run 46784227041](https://github.com/Afthen/PS1-Research/actions/runs/46784227041). Preview: https://github.com/Afthen/PS1-Research/blob/typst-preview/revised_proposal.pdf
+- Fixed the preview README metadata after detecting shell command substitution caused by Markdown backticks in the unquoted heredoc. The current preview branch correctly records source commit `de3d069bc52f2636eb9b40e9d4848ff320bc9772`.
+- Added M-39: Typst `text.spacing: 200%` doubles the default word-space width; it does not set the word gap equal to the capital-I height. Resolve after the licensed font and actual body size are available.
+
+## Open work
+
+1. Retrieve and compare the full ISAT U and UNTAG Cirebon theses; determine whether thesis records describe separate projects or overlapping prototypes.
+2. Retrieve the restricted chapters of Nur Ichsan (2023) and authenticate the USM micro-steam-generator thesis lead.
+3. Complete source-by-source claim support checks for all 39 references; distinguish publisher metadata verification from full-text verification.
+4. Resolve S1 methodology, pressure-equipment safety, measurement, and sample-size findings with actual facility/instrument capabilities and qualified adviser/PME review.
+5. Obtain licensed Arial Narrow regular/bold/italic files or an approved alternative; correct body/reference sizes and capital-I-height word spacing, then inspect the full PDF.
+6. Continue the prose revision only where it improves clarity, source fidelity, technical reasoning, and author understanding. Do not optimize for detector percentages.
+7. Re-run Typst CI after every manuscript change and inspect the newly generated GitHub PDF preview.

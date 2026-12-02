@@ -98,3 +98,23 @@ Severity: **S0** fatal; **S1** major; **S2** significant; **S3** minor; **S4** e
 - Experimental design and measurement defensibility: **not yet accepted; S1 findings remain open**.
 - Pressure-equipment compliance: **not established**.
 - AI-detector percentage: **not available and not asserted**.
+
+
+## F. Preview pipeline and typography finding — 2026-12-02
+
+### M-39 — S2: the current word-spacing declaration does not implement the requested capital-I-height spacing
+
+The manuscript currently declares `#set text(..., spacing: 200%, ...)`. In Typst, `text.spacing` controls the amount of space **between words**, and a relative value of 200% doubles the font's normal space-character width. It does not set the gap equal to the height of a capital “I”. This explains the excessive cover and justified-line gaps already observed. The exact requirement must be implemented as a measured absolute word-space length using the selected, licensed font and final body size. Do not guess the measurement while the required Arial Narrow face is unavailable.
+
+Reference: [Typst text reference — spacing](https://typst.app/docs/reference/text/text/).
+
+**Disposition:** Open. Retain as a formatting blocker until the licensed font files and their embedding terms are confirmed. Then measure the capital-I glyph height at the actual body size, set the global word spacing to that length, and visually inspect the cover, justified paragraphs, tables, and references.
+
+### Preview workflow verification
+
+- Added an automated PDF publication step to `.github/workflows/typst.yml`.
+- A successful push-triggered Typst build on `research-hardening` now commits only the latest `manuscript/revised_proposal.pdf` and a source-commit pointer to the orphan `typst-preview` branch.
+- Verified successful build and publication: [run 46784227041](https://github.com/Afthen/PS1-Research/actions/runs/46784227041), source commit `de3d069bc52f2636eb9b40e9d4848ff320bc9772`.
+- Verified preview branch metadata points to that source commit.
+- Preview: https://github.com/Afthen/PS1-Research/blob/typst-preview/revised_proposal.pdf
+- The preview branch is generated output only; never edit it manually or merge it into `main`.

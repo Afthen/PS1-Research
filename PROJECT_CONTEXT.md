@@ -325,4 +325,13 @@ The citation register verifies source existence and basic metadata to varying le
 - GitHub Pages is not a viable default for this private repository on GitHub Free. Do not change repository visibility to public merely to enable Pages.
 - The Typst CI workflow publishes the successful `manuscript/revised_proposal.pdf` output to an orphan `typst-preview` branch. The branch is intentionally disposable/generated and contains only the latest PDF and its source-commit pointer. GitHub's PDF viewer is the intended preview interface.
 - Preview URL: https://github.com/Afthen/PS1-Research/blob/typst-preview/revised_proposal.pdf
-- The first preview deployment is not yet verified. Check the Actions run and open the PDF URL after the workflow completes.
+- Verified first preview deployment: [Typst CI run 46784227041](https://github.com/Afthen/PS1-Research/actions/runs/46784227041) completed successfully. The `typst-preview` branch README records source commit `de3d069bc52f2636eb9b40e9d4848ff320bc9772`.
+
+
+## 2026-12-02 — Preview pipeline verification and next priorities
+
+- The automatic PDF preview pipeline is live and verified. Successful push builds on `research-hardening` publish the latest compiled PDF to `typst-preview`.
+- The first deployment succeeded on run 46784227041. The preview branch README correctly records the source branch and source commit after a follow-up fix to shell-heredoc backtick expansion.
+- The PDF preview is a generated GitHub file-viewer page, not a GitHub Pages website. It remains private with the repository.
+- M-39 records the precise Typst typography defect: `text.spacing: 200%` doubles normal word-space width and does not implement the requested capital-I-height word gap. Fix only after the licensed required font and body size are available.
+- Current build is verified. Research acceptance is not: source-to-claim verification, S1 methodology/safety findings, and full-text retrieval remain open.
