@@ -1167,3 +1167,11 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - The manuscript calls LHV “measured” in its theory/research questions, but Chapter III actually proposes measuring HHV and deriving LHV from measured hydrogen content and moisture. No conversion equation, reference basis, or HHV/H/moisture reporting basis is specified.
 - Added M-98 to the manuscript audit and made explicit in the remaining Phase 04.6.3 task. In the post-gate rewrite, state the validated laboratory method, basis, equation, reference conditions, and uncertainty; do not label HHV as LHV or assume an unmeasured hydrogen fraction.
 - No manuscript edit was made.
+
+
+## 2026-12-02 — Native GitHub notification delivery for branch alerts
+
+- Researcher clarified in issue #23 that alerts should appear in GitHub's own app notification panel, not only as issue activity.
+- Updated both workflow notification paths to include an explicit `@Afthen` mention in every deduplicated alert comment. The GitHub Actions bot posts the comment to issue #23; the mention is intended to trigger GitHub's native mention notification for the repository owner. No external notification service is used.
+- Updated README dashboard and master-plan note. Runtime delivery still requires an eligible workflow run after the workflow is merged/active; this has not yet been verified.
+- Workflow update commit: `1105c26b29fcc164a9f5c0f6a7517b40574e6cda`.
