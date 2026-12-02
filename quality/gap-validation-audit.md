@@ -355,3 +355,12 @@ Its quantitative claims have material internal inconsistencies:
 - Blower electricity is included in economic cost but excluded from the reported thermal-efficiency denominator.
 
 **Gap disposition:** Retain as direct used-vegetable-oil steam-output prior art, but do not use its efficiency, volumetric flow, steam state, or boiler sizing as validated benchmarks. It does not establish a verified pressurized WCO steam-to-shaft system, controlled burner-inlet-temperature response, direct shaft-power measurement, or auxiliary-inclusive fuel-to-shaft efficiency. No broad used-oil-to-steam novelty claim is defensible.
+
+ 
+## 2026-12-02 — M-86 (S1): Simpao et al. (2026) is local raw-WCO burner prior art, but its low-ppm CO results are not resolved by the stated sensor
+
+Simpao et al. (2026) is a useful Philippine-local comparator because it burns household-collected raw WCO in a TOYA burner and performs a 1 L WBT. It also compares waste engine oil and a 50:50 blend. It does not test pressurized steam or shaft output and does not vary measured WCO inlet temperature.
+
+Its emissions conclusions require strict qualification. The CO sensor specification is ±5% of a 2,000 ppm full scale (±100 ppm), while reported CO means are 8.4–16.2 ppm; these values cannot be resolved to the precision claimed. PM data sampled over 15 minutes are compared to 24-hour WHO averages. Its 19.8% thermal-efficiency result is also incorrectly described against the paper's own tier table (19.8% is below the table's Tier 2 threshold of 20%), and blend HHV is estimated rather than measured.
+
+**Gap disposition:** This study strengthens the local raw-WCO burner/WBT prior-art record, so the project must not claim first Philippine raw-WCO burner testing. It does not close the candidate gap in controlled WCO inlet-temperature effects on direct steam-expander shaft power and auxiliary-inclusive fuel-to-shaft efficiency. Do not use its emissions or tier claims as quantitative design targets.
