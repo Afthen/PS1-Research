@@ -1073,3 +1073,11 @@ Commits: README `b3d95967055d4b034574dc1243bc68c1bcb8eb0f`; cost register `ebb86
 - Screened Abdul Aziz et al. (2024), a UNIKL MIMET technical bulletin describing a propane-fired ~2 bar boiler, steam motor, and spring-scale/poly-brake load. It is not WCO-related and is retained only as an internal methods comparator.
 - Audited its load/torque arithmetic: 50 g at 56 mm implies approximately 0.02746 N·m, not the reported 27.44 N·m; the 20 g case similarly differs by approximately 1000×. Do not use its numerical torque/power results.
 - Recorded the source and limitation in the claim-evidence matrix, citation audit, and source-search log. Weerasinghe and Hounsham (2017) remains the stronger steam-expander measurement reference.
+
+ 
+## 2026-12-02 — Hikmah (2022) temperature measurement position clarified (M-92)
+
+- Rechecked the full publisher PDF and confirmed four temperature positions: spuyer/nozzle, burner, burner tip, and flame tip.
+- The study varies primary AFR, not WCO inlet temperature. Its reported 224 °C maximum is nozzle-region temperature, not a controlled WCO inlet treatment upstream of the atomizer.
+- Updated the claim-evidence matrix, citation audit, manuscript audit, gap audit, and source-search log. No RRL count or bibliography change.
+- This prevents overclaiming that no previous WCO burner study measured temperature at any location.
