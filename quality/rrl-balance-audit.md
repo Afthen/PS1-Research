@@ -48,8 +48,8 @@
 | 6 | Ho et al. (2024) | Air-assisted WCO atomization with a heating funnel. |
 | 7 | Sudarno et al. (2025) | Preheated WCO stove and WBT steam production; open vessel, fuel type as factor, not pressurized useful steam. |
 | 8 | Nur Ichsan (2023) | Indonesian Mechanical Engineering thesis on WCO/used-oil jet stove with water-vapor injection; detailed results restricted and abstract reports one efficiency above 100%. |
-| 9 | Irawan et al. (2025) | WCO/used-oil steam-assisted incinerator; major flow and efficiency-equation inconsistencies. |
-| 10 | Irawan et al. (2026) | Steam-pressurized WCO incinerator burner; major fuel-volume and efficiency-reporting inconsistencies. |
+| 9 | Siricharoenpanich et al. (2026) | Experimental 100 L boiler/burner system using 100% used vegetable oil and glycerol blends; reports steam outlet temperature, flow, WBT, and boiler efficiency. Pressure and fuel-inlet temperature not reported; data inconsistencies noted. |
+| 10 | Feri et al. (2025) | Theoretical design of a 2 bar operating/4 bar design-pressure horizontal boiler; used cooking oil listed as alternative fuel, but no WCO-fired prototype test. |
 | 11 | Asmoro et al. (2025) | WCO gasification stove with separately measured 430.1 W auxiliary electricity; fuel-volume/FCR table inconsistency. |
 | 12 | Fernanda et al. (2025 preprint/2026 article) | Integrated waste-oil boiler design/CFD; one lineage, not physical validation; calculation/design inconsistencies. |
 
