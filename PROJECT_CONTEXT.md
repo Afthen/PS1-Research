@@ -67,7 +67,7 @@ The machine may incorporate adjustable fuel preheating, replaceable filtration s
 
 ### Working title
 
-**Design, Fabrication, and Experimental Evaluation of an Integrated Waste Cooking Oil Combustion–Steam Generation System: Effect of Fuel Preheating Temperature**
+**Design, Fabrication, and Experimental Evaluation of an Integrated Waste Cooking Oil-Fired Steam-to-Shaft Power System: Effect of Fuel Preheating Temperature**
 
 This is the title currently used in `manuscript/revised_proposal.typ`. It remains subject to adviser approval.
 
@@ -105,7 +105,8 @@ Hold these as consistently as the apparatus allows, and record deviations:
 - WCO mass-flow rate (not merely volumetric flow).
 - Combustion-air supply.
 - Feedwater inlet temperature and flow/measurement condition.
-- Boiler operating condition and pressure setpoint.
+- Boiler/steam-expander operating condition and pressure setpoint.
+- Mechanical brake/dynamometer load setting, selected during preliminary tests and held consistently across fuel-temperature treatments.
 - Start-up, stabilization, steady-state measurement interval, and shutdown procedure.
 
 Temperature changes can alter density and viscosity. A fixed volumetric delivery setting does not necessarily maintain the same fuel mass-flow rate. Fuel delivery therefore needs gravimetric measurement or another validated mass-flow method.
@@ -138,23 +139,28 @@ Record source, collection date, original oil type if known, usage/handling histo
 - Measure real auxiliary electrical energy using a suitable true-power analyzer, including the WCO preheater, combustion-air blower, fuel pump, feedwater pump, ignition system, controls, and other loads inside the declared boundary. Do not use nameplate ratings as measured energy.
 - Use accepted steam tables or an accepted water/steam formulation for enthalpy values.
 
-Core relationships in the current manuscript:
+Core relationships for the revised candidate system:
 
 ```text
-Steam-generation rate:
+Steam-generation/consumption rate:
 m_dot_s = m_s / t
 
 WCO mass-consumption rate:
 m_dot_f = (m_f,initial - m_f,final) / t
 
-Specific fuel consumption:
-SFC = m_dot_f / m_dot_s
+Brake/shaft power:
+P_shaft = 2*pi*N*T / 60
+where N is shaft speed in rpm and T is measured torque in N·m
 
-Useful steam-energy rate:
+Specific fuel consumption:
+SFC = m_dot_f / P_shaft
+(use a consistent energy or power basis, e.g. kg/kWh)
+
+Steam-energy rate (supporting subsystem measurement):
 Q_dot_s = m_dot_s (h_s - h_fw)
 
-Overall system energy efficiency:
-eta_system = Q_dot_s / (m_dot_f * LHV_WCO + E_dot_aux) * 100%
+Overall fuel-to-shaft system efficiency:
+eta_shaft,system = P_shaft / (m_dot_f * LHV_WCO + E_dot_aux) * 100%
 ```
 
 All energy-rate terms must use compatible units. Include measured external auxiliary electricity for all equipment inside the chosen system boundary. If recovered combustion heat is used for preheating, define the boundary so recovered heat is not double-counted.
@@ -177,13 +183,13 @@ The expanded search confirms that the broad ideas of WCO combustion, WCO preheat
 - **Other WCO/steam comparators:** Sudarno et al. (2025) measured WCO-stove steam production using a water-boiling-test vessel; Irawan et al. (2026) used WCO in a steam-pressurized incinerator burner; Fernanda et al. (2026) integrated a steam boiler with a waste-oil stove to generate combustion airflow; Asmoro et al. (2025) measured WCO-stove electrical consumption separately from thermal efficiency; Simpao et al. (2026) studied WCO/waste-oil blends in a Philippine stove.
 - **Adjacent waste-oil systems:** Sudarno et al. (2024), Anufriev et al. (2021, 2022), Gad et al. (2021), and other cited works provide burner, atomization, steam-burner, or boiler context.
 
-The defensible contribution is therefore not “first WCO burner,” “first preheated WCO stove,” or “first waste-oil steam system.” The provisional contribution is a controlled evaluation of how **measured burner-inlet WCO temperature** affects **pressurized steam delivered as the final useful output** and overall system energy efficiency, while holding WCO mass-flow and combustion-air conditions controlled and including all external auxiliary electricity in the same boundary. This exact combination remains provisional until the full ISAT U and UNTAG theses, the restricted Chapters IV–V of Nur Ichsan (2023), and the potentially overlapping USM micro-steam-generator thesis lead are obtained and compared. Yulianto (2022) and Wibowo et al. (2023) appear to be one project lineage and must not be counted as independent studies without confirmation.
+The defensible contribution is therefore not “first WCO burner,” “first preheated WCO stove,” “first WCO steam generator,” or “first mini steam power plant.” The researcher has now selected a mechanical shaft load as the useful end-use and excluded a generator. The revised provisional contribution is a controlled evaluation of how **measured burner-inlet WCO temperature** affects **brake/shaft power and overall fuel-to-shaft efficiency** at a defined mechanical load, while holding WCO mass flow and combustion-air conditions controlled and including all external auxiliary electricity in the same boundary. A 2015 Polsri thesis already reports a kerosene/WCO-blend mini steam power plant; the candidate gap must therefore be narrower than the general WCO/steam-power concept. This exact combination remains provisional until the full ISAT U and UNTAG theses, the restricted Chapters IV–V of Nur Ichsan (2023), and the potentially overlapping USM micro-steam-generator thesis lead are obtained and compared. Yulianto (2022) and Wibowo et al. (2023) appear to be one project lineage and must not be counted as independent studies without confirmation.
 
 The current manuscript bibliography contains 31 entries; source existence is not the same as full claim verification. Several records are abstracts, catalogue entries, or theses with restricted chapters. The claim-evidence matrix and citation audit identify these limitations; the remaining source-by-source claim audit is still open.
 
 ### Explicit exclusions from the current study
 
-- No steam turbine, steam engine, or mechanical-power-generation stage. Steam is the final useful output.
+- No electrical generator or grid-connected power-generation stage. The useful output is mechanical shaft power from a small steam expander/engine driving a measured brake/dynamometer load. The exact expander type remains to be selected after feasibility and prior-art review.
 - No multi-feedstock comparison as an experimental factor.
 - No fuel-air-ratio study as an independent factor; hold air supply consistently.
 - No unsupported claims of toxic-emission reduction, complete combustion, or regulatory emissions compliance. Such claims require appropriate calibrated gas analysis and a defined protocol.
