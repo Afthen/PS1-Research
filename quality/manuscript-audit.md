@@ -136,3 +136,10 @@ DOLE Rule 1160 (2001), Rule 1161(1), defines a steam boiler as a closed vessel i
 **Disposition:** Treat regulatory applicability and the permit route as a hard pre-fabrication/pre-operation gate, not a paperwork item to settle after the prototype is built. Obtain written classification and procedural guidance from the DOLE Regional Office with the relevant technical safety inspector/available PME, and have a licensed PME determine the applicable design code, category, fabrication/inspection/test route, and required professional responsibility. Do not assume that student-scale, low-capacity, low-pressure, or research-only use is automatically exempt. No vessel construction, pressure test, or firing trial should proceed on the basis of an informal interpretation. This audit records the apparent rule text; it does not substitute for a regulatory determination or professional design approval.
 
 Primary legal texts: https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/10/39869 and https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/11/52457.
+
+
+### M-42 — S3: reference list was not alphabetized
+
+The manuscript uses APA-style author-date citations, but the 39-entry reference list was not alphabetized by first author/organization. The entries were reordered alphabetically, with same-author works ordered chronologically, while preserving the 39 source records.
+
+**Disposition:** Corrected in manuscript commit 63a7ba4f2e7e12e25785f701a3bdff4cb1e9c103. Verify the generated PDF after Typst CI completes. This correction does not close the separate source-to-claim audit or the M-40 author-name metadata conflict.
