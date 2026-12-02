@@ -1890,3 +1890,15 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - Typst CI run [46921000097](https://github.com/Afthen/PS1-Research/actions/runs/46921000097) passed compilation, artifact upload, and preview publication.
 - The `typst-preview` branch README identifies source commit `63429733e11353224390fdcbe08dce569541ac9b`; the current manuscript blob matches that source. No visual/layout inspection was performed under issue #22.
 - Updated the README dashboard, canonical project context, and Phase 07 preview record. No external thermal input or facility arrangement was assumed.
+
+
+## 2026-12-02 — M-124 generalized input-to-shaft equation and Typst correction
+
+- Generalized the efficiency equation to include the measured external thermal-energy rate, Q_ext, in addition to all fuel-energy rates and external auxiliary electrical power. The term is zero when no external heat crosses the boundary. The result remains fuel-to-shaft efficiency when Q_ext = 0; if external thermal input is present, the result is labelled total-input-to-shaft efficiency.
+- Synchronized the manuscript equation with the engineering plan and methodology formula. An initial Typst build [46921350971](https://github.com/Afthen/PS1-Research/actions/runs/46921350971) failed because a single-quoted subscript was parsed as an unknown variable; changed it to the existing quoted-string subscript convention and verified the corrected build.
+
+## 2026-12-02 — M-124 corrected Typst preview verification
+
+- Typst CI run [46921458904](https://github.com/Afthen/PS1-Research/actions/runs/46921458904) passed compilation, artifact upload, and preview publication.
+- The typst-preview branch README identifies source commit 6f53be72f017030c5f5e16139bee5b987fe4ffd2; the current manuscript blob matches that source. No visual/layout inspection was performed under issue #22.
+- Updated the README dashboard, canonical project context, and Phase 07 preview record to the corrected equation build.
