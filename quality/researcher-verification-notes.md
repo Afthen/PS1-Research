@@ -37,3 +37,6 @@ These items remain unresolved because they require researcher/adviser decisions,
 
 
 22. **Temperature treatment resolvability (M-115).** When selecting T1–T3, confirm adjacent levels are separated sufficiently relative to the combined uncertainty of the atomizer-inlet temperature measurement and achievable control variation. If not, widen the spacing or improve measurement/control before definitive trials. Verify sensor range, resolution, calibration, and response after actual temperature levels are chosen.
+
+
+23. **Quantitative temperature-treatment separation (M-116).** For each adjacent T-level pair, verify that the difference between achieved mean atomizer-inlet temperatures exceeds the expanded 95% uncertainty of that difference plus half the sum of the two full 95% within-level control-band widths. Estimate control bands empirically or with a justified distribution; do not infer normality without checking. Calculate from stable windows only. If a pair fails, widen levels or improve the measurement/control chain before definitive trials. This is a physical resolution rule, not a hypothesis test.
