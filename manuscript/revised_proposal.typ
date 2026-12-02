@@ -73,7 +73,7 @@ The researchers gratefully acknowledge the guidance of their project adviser and
 
 == Introduction
 
-Waste cooking oil (WCO) is a residual liquid produced when edible oils are used repeatedly in household and commercial food preparation. Once discarded, it becomes a waste-management concern; when collected and managed appropriately, it may also serve as a secondary liquid fuel. Its use as a direct-combustion fuel is not automatic. Repeated heating, exposure to food residues, oxidation, water contamination, and storage conditions can change its physical and chemical properties. Of particular importance to a liquid-fuel burner are viscosity, density, moisture, suspended solids, heating value, and flash point. These properties influence pumping, metering, atomization, ignition, combustion stability, and safe operation.
+Waste cooking oil (WCO) is a residual liquid produced when edible oils are used repeatedly in household and commercial food preparation. Once discarded, it becomes a waste-management concern; when collected and managed appropriately, it may also serve as a secondary liquid fuel. Its use as a direct-combustion fuel is not automatic. Repeated heating, exposure to food residues, oxidation, water contamination, and storage conditions can change its physical and chemical properties (Awogbemi & Von Kallon, 2024). Of particular importance to a liquid-fuel burner are viscosity, density, moisture, suspended solids, heating value, and flash point. These properties influence pumping, metering, atomization, ignition, combustion stability, and safe operation.
 
 The engineering problem is not simply whether WCO can burn. It is whether a characterized WCO feedstock can be conditioned and delivered at controlled mass flow to a burner and boiler, with the resulting steam expanded through a mechanical prime mover to produce directly measured shaft power. The proposed chain comprises feedstock conditioning, controlled preheating and fuel delivery, atomization and combustion, steam generation, steam expansion, and a brake or dynamometer. The useful output is mechanical power at the expander shaft. The study excludes an electrical generator and does not use generated electricity as its performance output.
 
@@ -671,6 +671,8 @@ The final system must include pressure relief devices with independently verifie
 Abrajano, R. M. C., Gaspar, L. A. G., Fabro, G. S. R., Ramos, J. N., & Rabago, R. M. A. (2023). Waste cooking oil disposal practices of selected restaurants in Subic Bay, Olongapo and Zambales. *International Journal of Multidisciplinary: Applied Business and Education Research, 4*(4), 1173–1181. https://doi.org/10.11594/ijmaber.04.04.15
 
 Ali, I. F. (2024). *Pengaruh penggunaan filter zeolit pada minyak jelantah terhadap hasil pembakaran* [Undergraduate thesis, Universitas Lampung]. Digital Library Universitas Lampung. https://digilib.unila.ac.id/83292/3/digilib%20ali%20imrhan%20tanpa%20pembahasan%20-%20Ali%20Imrhan.pdf
+
+Awogbemi, O., & Von Kallon, D. V. (2024). Conversion of hazardous waste cooking oil into non-fuel value added products. *International Journal of Ambient Energy, 45*(1), Article 2345253. https://doi.org/10.1080/01430750.2024.2345253
 
 Asmoro, P. T., Usman, D., Hadisantoso, F. S., Nurcahyo, D., & Sopanji, G. S. (2025). Efficiency and electrical power consumption of Prototype-2 gasification stove fueled by used cooking oil. *R.E.M. (Rekayasa Energi Manufaktur) Jurnal, 10*(2), 187–194. https://doi.org/10.21070/rem.v10i2.1779
 
