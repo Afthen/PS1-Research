@@ -10,6 +10,7 @@ Project Study 1 research repository for the design, fabrication, and experimenta
 - **Current working manuscript:** [`manuscript/revised_proposal.typ`](manuscript/revised_proposal.typ)
 - **Compiled PDF preview:** [Open the latest PDF in GitHub](https://github.com/Afthen/PS1-Research/blob/typst-preview/revised_proposal.pdf) (refreshed by successful Typst CI runs on `research-hardening`).
 - **Project continuity:** [`PROJECT_CONTEXT.md`](PROJECT_CONTEXT.md)
+- **Master execution plan:** [`quality/master-execution-plan.md`](quality/master-execution-plan.md) — durable phase hierarchy, exit criteria, current status, and execution rules.
 - **Progress log:** [`quality/progress-log.md`](quality/progress-log.md)
 - **Baseline consolidation:** [PR #1 — merged](https://github.com/Afthen/PS1-Research/pull/1)
 - **Status:** Working Chapters I–III proposal; not a report of completed fabrication or experiments. The latest Typst build succeeds and the PDF preview is published to the dedicated `typst-preview` branch. The current Chapter II RRL contains 15 Philippine/local literature records (14 studies/reports plus one DOST-funded project listing) and 11 international studies, with no RRL source dated 2016 or earlier. The manuscript bibliography contains 36 cited entries. Full claim-to-source verification, adversarial review, and visual/typography validation remain open.
@@ -34,6 +35,7 @@ The current research direction uses one traceable, characterized WCO feedstock a
 │   └── history/
 │       └── model-turn-01.md … model-turn-08.md
 └── quality/
+    ├── master-execution-plan.md
     ├── citation-audit.md
     ├── rrl-balance-audit.md
     ├── issue-inbox-protocol.md
