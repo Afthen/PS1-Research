@@ -1766,3 +1766,10 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - Removed a duplicate mention of independent preheater overtemperature protection from the first safety-control list; the detailed requirement remains stated once with its independence from the normal controller and fail-safe fuel-shutoff logic.
 - Typst CI run [46915722542](https://github.com/Afthen/PS1-Research/actions/runs/46915722542) compiled every Typst source, uploaded PDFs, and published the updated preview. The `typst-preview` README identifies source commit `95a4e30a1d3532f376b7fb688588286f79aa8ecc`.
 - No visual inspection was performed under issue #22.
+
+
+## 2026-12-02 — M-116 quantitative temperature-treatment separation rule
+
+- Revisited M-115 after checking whether the qualitative words 'sufficiently separated' and 'comparable' yielded a reproducible pilot-data decision. They did not.
+- Added a predeclared adjacent-level non-overlap criterion: the difference between achieved mean temperatures must exceed the expanded 95% uncertainty of that difference plus half the sum of the full 95% within-level control-band widths. Control bands are empirical or based on a justified distribution; the normal approximation uses 3.92 standard deviations for the full 95% width. This is a physical treatment-resolution check, not a significance test.
+- Added M-116 to the manuscript audit, Phase 04 tracker, README, project context, and researcher verification checklist. Pilot data are still required to evaluate T1–T3. Typst CI verification is pending; no visual inspection was performed under issue #22.
