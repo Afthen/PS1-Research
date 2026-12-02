@@ -210,3 +210,12 @@ This file is the durable, chronological record of meaningful repository work. Ke
 - Verified `typst-preview` points to the exact same source commit and has been regenerated: https://github.com/Afthen/PS1-Research/blob/typst-preview/revised_proposal.pdf.
 - The current Chapter II balance is 11 Philippine/local works to 10 international works; the 10-year cutoff is applied. The current bibliography has 31 cited entries.
 - CI success does not replace visual inspection of the full PDF. Typography compliance remains unresolved pending a licensed font solution and exact word-spacing implementation.
+
+
+## 2026-12-02 — Expanded Philippine RRL with two additional studies and a funded burner project
+
+- Added Catao et al. (2023), a University of Mindanao Chemical Engineering thesis on WCO biodiesel synthesis with durian-peel biochar catalyst. Repository abstract verified; full text is restricted.
+- Added Durante et al. (2023), a Quezon National Agricultural School report comparing WCO and LPG in a modified household stove. Only a one-page abstract is public; no numerical efficiency or method detail is available, so it is explicitly low-evidence grey literature.
+- Added the DOST-PCIEERD-funded Xavier University–Ateneo de Cagayan project to design/fabricate/test a waste-oil-fired porous-media burner for Crystal Lake Food Industries. The official 2024 project list gives the 2023–2025 duration and project objective, but not final results. Treat it as a local R&D precedent, not a completed experimental result.
+- Revised Chapter II local count to 14 Philippine/local works and project records versus 10 international works. The local majority is now four, without counting any inaccessible report as a technical result.
+- Added M-49 (S2), citation-audit entries, and claim-evidence limits. Manuscript commit: 3cd26a25b27ad6260e9f9c52d69de9f43997ca27.
