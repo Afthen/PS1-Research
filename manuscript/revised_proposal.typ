@@ -11,6 +11,12 @@
   footer: context align(center)[#text(size: 12pt)[#counter(page).display("1")]],
 )
 #set text(font: "Libertinus Serif", size: 12pt, lang: "en", hyphenate: false, spacing: 200%, top-edge: "ascender", bottom-edge: "descender")
+// Match the visible equation x-height to 12 pt Libertinus Serif body text.
+// Measured glyph x-heights: Libertinus Serif = 433/1000 em;
+// New Computer Modern Math = 431/1000 em.
+// 12 pt * 433/431 = 12.055684 pt, rounded to 12.056 pt.
+// Fractions are forced to display style so numerator and denominator are not compressed.
+#show math.equation: set text(font: "New Computer Modern Math", size: 12.056pt)
 #show math.frac: it => math.display(it)
 #set par(justify: true, leading: 0em, spacing: 0.65em, first-line-indent: 1.15em)
 #set heading(numbering: none)
