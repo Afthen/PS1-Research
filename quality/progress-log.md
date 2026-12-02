@@ -2115,3 +2115,11 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - The manuscript source was updated in commit `c1d90d88ae19cc3a36efbfe2bd6d63722819b1e6`; no GitHub Actions run is recorded for that exact source commit, and the last published preview remains source `9d91f2f5834cc01d22e9219fe3cc979e4a5f9581` (run [46940625338](https://github.com/Afthen/PS1-Research/actions/runs/46940625338)).
 - Reopened issue #29 for manual Typst CI dispatch on `research-hardening`. The available GitHub connection exposes run inspection but no workflow-dispatch action. Updated the root README dashboard and project context to mark the preview stale and identify the exact source commit requiring compilation.
 - This is a build-verification blocker only; no visual review is requested. Issue #22's lock remains in force.
+
+
+## 2026-12-03 — M-145 matched WCO mass-flow and LHV measurement plane
+
+- During the Chapter III measurement-chain audit, identified a conditional basis mismatch: reservoir mass loss and conditioned-batch NCV/LHV may not represent the same fuel stream if the preheater removes moisture before the atomizer.
+- Updated the manuscript to require paired moisture checks between conditioned reservoir WCO and a safely collected atomizer-inlet sample during pilot operation, plus downstream gravimetric delivery verification.
+- Reservoir mass loss and conditioned-batch NCV/LHV may be paired only when moisture is unchanged within measurement uncertainty and downstream delivery is equivalent. Otherwise use a matched atomizer-inlet sample and post-preheater mass flow or a reconciled mass balance. This is a measurement-quality control, not a new independent variable; no moisture loss is assumed.
+- Aligned the engineering shaft-power plan and methodology recommendations. The electrical preheater input remains counted once in auxiliary power.
