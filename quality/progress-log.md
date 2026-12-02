@@ -1339,3 +1339,9 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - Added the explicit primary equation `η_ss = P_brake / [Σ_j(ṁ_f,j LHV_j) + Σ_k P_aux,k] × 100%` to the engineering plan and methodology register.
 - Defined `j` as every fuel consumed during the steady-state window and `k` as every active external electrical auxiliary. All terms must use the same synchronized interval and consistent units (kW numerator/auxiliaries; kg/s × kJ/kg for fuel-energy rates). The result is called WCO-to-shaft only when WCO is the sole steady-state fuel; otherwise all co-fuels are included and the metric is labelled mixed-fuel fuel-to-shaft efficiency.
 - This resolves the formula/text inconsistency where continuing pilot fuel was required to be included but the simplified equation showed only WCO. No manuscript edit was made; startup procedure confirmation remains pending.
+
+
+## 2026-12-02 — Co-fuel heating-value traceability
+
+- Added a requirement that any pilot/co-fuel continuing during steady state must use a measured or traceably cited as-fired LHV/NCV; no unreferenced assumed heating value may enter the efficiency denominator.
+- Updated the methodology register, engineering measurement plan, and researcher verification checklist. No manuscript edit was made.
