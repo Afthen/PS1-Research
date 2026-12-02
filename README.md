@@ -14,14 +14,14 @@ A mechanical-engineering research proposal for a controlled experiment using one
 | **Baseline** | `main`, PR [#1](https://github.com/Afthen/PS1-Research/pull/1) merged |
 | **Manuscript** | [`manuscript/revised_proposal.typ`](manuscript/revised_proposal.typ) — working Chapters I–III proposal |
 | **Latest PDF** | [Open compiled preview](https://github.com/Afthen/PS1-Research/blob/typst-preview/revised_proposal.pdf) |
-| **Preview provenance** | Source commit `584a8f9`; its manuscript blob matches the current `research-hardening` source. The repo currently has one `.typ` file, compiled by `scripts/check-typst.sh`; audit/plan documents are not part of the submission PDF. Rebuilds automatically when `.typ` or `manuscript/**` files change. |
+| **Preview provenance** | Source commit `9c0f0712af110201547982ae34af4bd85639455a`; Typst CI run [46887538153](https://github.com/Afthen/PS1-Research/actions/runs/46887538153) compiled and published the current manuscript. The repo has one `.typ` source, compiled by `scripts/check-typst.sh`; audit/plan documents are not part of the submission PDF. Rebuilds automatically when `.typ` or `manuscript/**` files change. |
 | **Research output** | Measured mechanical shaft power under a brake/dynamometer load; **no generator** |
 | **Independent variable** | Measured WCO temperature immediately upstream of the atomizer |
 | **Primary outcomes** | Brake/shaft power and steady-state system fuel-to-shaft efficiency; label WCO-to-shaft only if WCO is the sole steady-state fuel |
-| **Core RRL** | 8 Philippine/local + 7 international studies; 33 bibliography entries |
+| **Core RRL** | 8 Philippine/local + 7 international core studies; 37 bibliography entries (including separately classified prior-art/method sources) |
 | **Hard budget** | ₱40,000 total; conservative 2× rule gives ≤₱20,000 base-case |
 | **Facility status** | Unverified; EARIST inventory/access is the main researcher-side blocker |
-| **Submission readiness** | **Not ready** — manuscript still describes steam as the final useful output |
+| **Submission readiness** | **Not ready** — the manuscript now reflects the shaft-output contract, but facility access, apparatus feasibility, budget, regulatory review, and adviser approval remain unresolved |
 
 
 ## Current technical decisions and unresolved checks
@@ -30,8 +30,8 @@ A mechanical-engineering research proposal for a controlled experiment using one
 - **M-98 — LHV:** a basis-explicit candidate HHV-to-LHV/NCV conversion is documented from UK CHPQA Guidance Note 29 v3 (2026). The unsent ITDI inquiry now asks for raw-WCO method suitability, exact HHV/hydrogen/moisture basis, direct LHV capability, and ash reporting if results are dry-ash-free. No institution has been contacted.
 - **M-99 — startup fuel:** the recommended primary metric is steady-state system fuel-to-shaft efficiency. Label it WCO-to-shaft only if WCO is the sole steady-state fuel; if pilot/co-fuel continues, include its energy rate and label the result mixed-fuel fuel-to-shaft efficiency. Record startup/pilot fuel and startup-only electrical energy separately; include any input that continues during the measurement window. Researcher/adviser confirmation of the actual startup procedure remains pending.
 - **M-83 — closest boiler/brake-power lead:** public full-text retrieval is exhausted; the abstract does not identify the prime mover or brake-power measurement point. It remains internal-only and is not counted in the core RRL.
-- **M-101 — USM 2017 steam-engine method precedent:** Full official project report verifies a small reciprocating steam engine tested with a leather rope-brake dynamometer and direct torque/rpm brake-power calculation. It is a methods-only comparator (LPG-fired, not WCO), not core RRL or a pressure/output design target.
-- **M-66 — preheated WCO/diesel engine prior art (publisher-indexed retrieval refreshed):** Saputro et al. (2026) publisher-indexed text confirms 50–80 °C preheating and RSM optimization of torque/power for diesel-WCO blends. It is internal-combustion prior art, not the raw-WCO boiler/steam-expander configuration; its abstract's optimum and output units are inconsistent. Full methods/tables remain inaccessible.
+- **M-101 — USM 2017 steam-engine method precedent:** Full official project report verifies a small reciprocating steam engine tested with a leather rope-brake dynamometer and direct torque/rpm brake-power calculation. It is cited in Chapter III as a methods-only comparator (LPG-fired, not WCO), not core RRL or a pressure/output design target.
+- **M-66 — preheated WCO/diesel engine prior art (publisher-indexed retrieval refreshed):** Saputro et al. (2026) is cited as an abstract/introduction-level comparator; publisher-indexed text confirms 50–80 °C preheating and RSM optimization of torque/power for diesel-WCO blends. It is internal-combustion prior art, not the raw-WCO boiler/steam-expander configuration; its abstract's optimum and output units are inconsistent. Full methods/tables remain inaccessible and it is not counted in the core RRL.
 - **Regulatory source check:** Rule 1160, D.O. 74-05, and RA 8495 source text have been verified. Apparatus classification, any exemption, jurisdiction, and facility-specific permit/inspection requirements still require DOLE and PME confirmation.
 
 ## Provisional research gap
@@ -46,7 +46,7 @@ Retain provisionally, without a “first-ever” or national-absence claim: unde
 | 03 — Engineering feasibility | Blocked by facility/apparatus verification |
 | 04 — Literature and evidence integrity | **Active** — claim checks and gap validation |
 | 05–06 — Authorship and adversarial review | In progress; major findings remain |
-| 07 — Final document production | Deferred until the manuscript is final and locked |
+| 07 — Final document production | Content synchronization active in Phase 04; visual/layout review deferred until the manuscript is final and locked |
 | 08 — Integrated acceptance | Pending earlier gates |
 
 Completed subitems are struck through in the [master execution plan](quality/master-execution-plan.md). No phase is marked complete until its exit criteria pass. Per issue [#22](https://github.com/Afthen/PS1-Research/issues/22), no further visual checks or layout fixes will be performed until the manuscript is final and explicitly locked.
