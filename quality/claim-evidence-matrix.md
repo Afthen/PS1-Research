@@ -88,3 +88,7 @@ The current compact-table Chapter II contains **13 Philippine/local studies or r
 | Source | What the inspected source supports | What it does not establish / limits | Manuscript treatment |
 |---|---|---|---|
 | Sjaffriadi & Sasongko (2011) | 3rd APTECS proceedings paper describes the BPPT biofuel pressure stove; dual fuel tanks; kerosene-assisted startup/preheating; WCO tank pressure above 2 bar; 2 kg water-boiling tests over 30 min; reported 55–60% combustion efficiency and 0.8–3.54 kW output. | Pre-2017, therefore outside the researcher's ten-year RRL window. The paper is a technology-introduction/diffusion account; reported performance is not necessarily comparable or independently validated. It does not establish pressurized steam as a separately delivered useful product. | Internal prior-art warning only. Excluded from Chapter II and submission bibliography. Prevents broad claims of first WCO pressure stove or first WCO water-boiling test. |
+
+
+| Japanese patent JP2004190935A (2004) | Patent disclosure for a combustion device/power-generation system using waste cooking oil as boiler fuel with steam-turbine power generation. | Pre-cutoff patent; not experimental validation. Full claim/specification analysis remains outstanding. | Internal prior art only; no RRL or bibliography inclusion. |
+| Japanese patent JP4148847B2 (2008) | Patent record for a waste-cooking-oil burner connected to a boiler. | Pre-cutoff patent; no verified performance data or pressurized-steam operating envelope. | Internal prior art only; no RRL or bibliography inclusion. |
