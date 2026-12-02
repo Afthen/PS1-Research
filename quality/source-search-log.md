@@ -100,3 +100,11 @@
 | RS Philippines / element14 Philippines catalogues | Price checks for pressure transmitters/gauges, K-type probes, steam safety valves, and a 6 N force gauge. | Market references only, not quotes. Pressure safety valve price examples are high; pressure equipment must be designed/approved before purchase. |
 
 The resulting conditional project budget is recorded in `quality/research-cost-estimate.md`; it is not a firm all-in quote. The dominant cost dependency is access to a permitted, operational EARIST steam trainer and the ability to use/retrofit it safely.
+
+
+### Philippine torque/speed measurement-standard references
+
+| Standard | Relevant requirements | Scope limitation / use |
+|---|---|---|
+| PNS/BAFS PABES 302:2020, four-wheel tractor methods of test | Measuring instruments checked/calibrated by official testing agency; Prony brake is a listed dynamometer option; torque and rotational speed accuracy table gives 1% of measured value; temperature 1 °C; repeated stable readings and deviation reporting. | Tractor PTO test standard, not steam expander. Use only as a local engineering benchmark. Official mirror: https://amtec.uplb.edu.ph/wp-content/uploads/2021/01/BPS-End_FWT_MoT.pdf |
+| PNS/BAFS 397:2024, internal-combustion engine methods of test | Calibrated dynamometer test; torque accuracy ±1%, speed ±0.5% of measured value. | Internal-combustion engine standard, not steam expander. Use as an adapted measurement-quality benchmark only. Official mirror: https://amtec.uplb.edu.ph/wp-content/uploads/2025/01/PNS-BAFS-397-2024-Internal-Combustion-Engine-%E2%80%94-Methods-of-Test.pdf |
