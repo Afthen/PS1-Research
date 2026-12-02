@@ -22,7 +22,13 @@ This file is the durable, chronological record of meaningful repository work. Ke
 - Updated `engineering/shaft-power-measurement-plan.md`, `quality/methodology-recommendations.md`, `quality/manuscript-audit.md`, `quality/master-execution-plan.md`, and `PROJECT_CONTEXT.md`. This is an agent recommendation pending researcher/adviser confirmation, not a frozen decision.
 - No manuscript source was edited, no build was run, and no visual/layout inspection was performed.
 
-## Open work
+## 2026-12-02 — M-98 basis-explicit HHV-to-LHV method
+
+- Retrieved the official UK Government CHP Quality Assurance Programme *Guidance Note 29 v3 — Alternative Fuels: Energy Inputs* (2026), GN29.12. It provides a dry-basis to as-received NCV/LHV conversion using measured hydrogen, moisture, and the 25 °C latent heat of vaporization.
+- Recorded the candidate equations and strict basis requirements in `engineering/shaft-power-measurement-plan.md` and `quality/methodology-recommendations.md`; added the source to `quality/citation-audit.md`, `quality/claim-evidence-matrix.md`, and `quality/source-search-log.md`; updated M-98 and the master plan/project context.
+- The guidance is not a WCO-specific test standard. The testing laboratory must confirm raw-WCO sampling, calorimetry, elemental-hydrogen, and moisture-method suitability and state the exact basis. No literature hydrogen assumption or double moisture correction is permitted.
+- No manuscript or bibliography edit was made, no build was run, and no visual/layout inspection was performed.
+
 
 1. **Phase 04.6 — claim-to-source verification:** Complete the claim-by-claim audit for the 31 retained bibliography entries and the short prior-art transparency note. Verify each substantive statement against the relevant source passage/table/figure; distinguish full text, abstract-only, catalogue-only, restricted, and patent disclosure. Do not treat metadata existence as claim support.
 2. **Closest-source retrieval:** Pursue full text for M-83 (Hussain & Singh, 2022; boiler/brake-power wording), and continue public-only retrieval of the most relevant restricted UNTAG/Polsri/PNJ records where access is realistically available. No researcher travel or contact is assumed. Do not infer apparatus or power-measurement details from abstracts.
