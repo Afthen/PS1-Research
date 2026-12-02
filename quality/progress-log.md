@@ -14,6 +14,14 @@ This file is the durable, chronological record of meaningful repository work. Ke
 - Fixed the preview README metadata after detecting shell command substitution caused by Markdown backticks in the unquoted heredoc. The current preview branch correctly records source commit `de3d069bc52f2636eb9b40e9d4848ff320bc9772`.
 - Added M-39: Typst `text.spacing: 200%` doubles the default word-space width; it does not set the word gap equal to the capital-I height. Resolve after the licensed font and actual body size are available.
 
+## 2026-12-02 — M-99 efficiency-boundary recommendation
+
+- Reviewed the startup/pilot-fuel accounting gap against the one-factor steady-state experiment and the requirement to include auxiliary electrical energy.
+- Recommended **steady-state net WCO-to-shaft system efficiency** as the primary metric, with a predeclared WCO-only steady-state integration window. Brake power, WCO chemical input, and auxiliary electrical input must use the same synchronized interval.
+- Startup/pilot fuel and its chemical energy are to be recorded per independent run and excluded from the primary steady-state denominator only if fully shut off before the window; any pilot fuel continuing during the window must be included. A start-to-stop cycle efficiency is optional only with complete-cycle input accounting.
+- Updated `engineering/shaft-power-measurement-plan.md`, `quality/methodology-recommendations.md`, `quality/manuscript-audit.md`, `quality/master-execution-plan.md`, and `PROJECT_CONTEXT.md`. This is an agent recommendation pending researcher/adviser confirmation, not a frozen decision.
+- No manuscript source was edited, no build was run, and no visual/layout inspection was performed.
+
 ## Open work
 
 1. **Phase 04.6 — claim-to-source verification:** Complete the claim-by-claim audit for the 31 retained bibliography entries and the short prior-art transparency note. Verify each substantive statement against the relevant source passage/table/figure; distinguish full text, abstract-only, catalogue-only, restricted, and patent disclosure. Do not treat metadata existence as claim support.
