@@ -111,7 +111,7 @@ This expression requires the correct exhaust state/enthalpy and a complete mass/
 
 ## 6. Experimental control
 
-- Keep WCO source/batch, preparation, burner/atomizer, combustion-air supply, feedwater inlet condition, and selected shaft-load setting consistent across the three fuel-temperature treatments.
+- Keep WCO source/batch, preparation, burner/atomizer, combustion-air supply, feedwater inlet condition, and selected shaft-load setting consistent across the three fuel-temperature treatments. Select treatment temperatures only after measuring the conditioned WCO's viscosity-temperature curve, moisture, insoluble solids, and flash point, and after checking the pump/nozzle and heater ratings. The measured factor is the actual bulk WCO temperature immediately upstream of the atomizer, not heater-wall or controller setpoint. Place and calibrate the sensor close to the nozzle inlet. Do not copy the 350–390 °C setpoints reported in Wirawan et al. (2017) as safe design values; verify that paper's sensor location and the thermal-stability/flash/coking implications before using it as a comparison.
 - Maintain and independently verify WCO mass flow. Temperature-dependent density/viscosity makes fixed volumetric delivery inadequate as proof of constant mass flow.
 - Select one feasible expander operating point and brake-load control rule during preliminary testing. Do not select treatment temperatures before feedstock characterization and qualified safety review.
 - Define steady-state criteria for boiler pressure, steam state, fuel temperature, fuel mass flow, shaft speed/torque, and auxiliary loads.
@@ -151,7 +151,7 @@ Source: ESSOM, *TH 120 Mini Steam Power Plant*, https://essom.com/author/admin01
 
 - The boiler/steam vessel and all pressurized lines, valves, fittings, and instruments require a qualified design/code determination and the applicable DOLE/PME review before fabrication or operation.
 - Select pressure and temperature from the expander's verified operating envelope and a professionally reviewed boiler design. No numerical operating pressure is assumed in this plan.
-- Provide independent overpressure protection, pressure indication, low-water protection, safe feedwater control, flame supervision, emergency fuel shutoff, and documented shutdown procedure.
+- Provide independent overpressure protection, pressure indication, low-water protection, safe feedwater control, flame supervision, emergency fuel shutoff, and documented shutdown procedure. Provide independent preheater overtemperature protection and a fail-safe fuel shutoff; do not rely on the controller setpoint alone.
 - Guard the shaft, coupling, flywheel, brake, and all rotating parts. Provide overspeed protection and a containment plan for rotor/flywheel failure.
 - Manage brake heat and any cooling-water circuit; protect against hot condensate and live-steam discharge.
 - No pressure-vessel fabrication, pressure test, or firing test before the regulatory and professional hold points are cleared.
