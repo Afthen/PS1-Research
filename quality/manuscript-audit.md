@@ -186,3 +186,10 @@ The full publisher PDF for *Performance evaluation of a steam-assisted incinerat
 **Disposition:** Treat the paper as a WCO/steam-assisted incinerator precedent only. Do not use its reported efficiency values or steam-flow rate quantitatively until the source authors or a corrected full text resolve the contradictions. This 2025 study and the 2026 two-air-intake study are related work from the same author group/platform, though their convection configurations differ.
 
 Primary source: https://e-jurnal.pnl.ac.id/polimesin/article/download/P6932-25/4978.
+
+
+### M-48 — S1: RRL must meet the researcher's local/international balance and ten-year recency rule
+
+The researcher specified on 2026-12-02 that Chapter II must include both Philippine/local and international literature, with the local count strictly greater, and no RRL source older than ten years. The proposal date is 2 December 2026; the exact cutoff is 2 December 2016. For year-only bibliographic records, include 2017 onward. Foundational textbooks, standards, legal authorities, and measurement guidance may remain where needed outside the RRL, but must not be counted as RRL studies. Local classification is based on Philippine research setting/institution/context, not author names. Count distinct works/lineages, not repeated publications.
+
+**Disposition:** Chapter II was reorganized into Philippine and international literature sections and now declares 11 local works versus 9 international works. The 2005 Pugazhvadivu and Jeyachandran study was removed from the RRL and bibliography. Six recent Philippine sources were added. This count is provisional pending full-text review of the Magnaye et al. (2024) paper and retrieval of the Gaitan et al. (2024) thesis; the latter is only a catalogue record and no technical finding is attributed to it. Re-run the balance count whenever the RRL changes. Maintain at least a one-study local majority after lineage deduplication.
