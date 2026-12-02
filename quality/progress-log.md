@@ -513,3 +513,11 @@ This file is the durable, chronological record of meaningful repository work. Ke
 - Removed the page break before Comparative Synthesis so it begins below the final RRL table; renamed the last RRL section to “WCO Steam Production and Boiler Performance”; shortened the transparency note.
 - Visually reviewed compiled PDF pages 12–15 and references pages 29–31. No clipping/overlap observed; the RRL tables and bibliography are legible. Full-document visual review remains open.
 - Typst CI passed on the layout commit. The subsequent corporate-author citation change is pending its own CI run.
+
+
+## 2026-12-02 — Extend patent prior-art search to pre-cutoff boiler disclosures
+
+- Located Japanese patent JP2004190935A (2004), *Combustion device and power generation system*, whose disclosure describes waste cooking oil as boiler fuel in a steam-turbine power-generation arrangement.
+- Located Japanese patent JP4148847B2 (2008), *Burner for waste cooking oil*, with a boiler-connected burner configuration.
+- Both predate the ten-year RRL cutoff and remain internal prior-art disclosures only. They are not peer-reviewed experimental studies, and no measured performance or steam-pressure claim is adopted from the patent records.
+- Added both to the gap-validation audit and claim-evidence matrix. The combined experimental gap remains provisional; broad claims that WCO boiler/steam power concepts are new are not permitted.
