@@ -100,36 +100,34 @@ Select T1–T3 only after measuring viscosity as a function of temperature, char
 
 Flash point alone is not a complete safety limit. Assess hot surfaces, vapor spaces, atomized droplets, leakage, ignition sources, and pressure. Set an engineering safety margin and stop conditions before assigning treatment levels.
 
-## 6. Experimental design and statistical plan
+## 6. Experimental design, engineering calculations, and data analysis
 
-- Use pilot data to estimate variance for brake/shaft power and fuel-to-shaft efficiency.
-- Define the smallest practically meaningful treatment difference before calculating sample size.
-- Select replicate count using power analysis; do not assume three runs are sufficient.
-- Randomize treatment order. If test day, WCO batch, or apparatus startup varies materially, consider blocking and include the block in the analysis.
-- Define steady-state acceptance criteria before each trial.
-- Keep feedwater inlet condition, boiler pressure/setpoint, water level, air supply, and fuel mass-flow target controlled or measured.
-- Pre-specify the two primary outcomes, statistical model, assumption checks, multiple-comparison correction, and treatment of failed runs.
-- Report effect sizes and confidence intervals alongside p-values, plus individual trial data.
+The primary outcomes are **computed engineering quantities**, not quantities to be estimated by ANOVA:
 
-## 6A. Sample-size sensitivity for two primary outcomes (illustrative only)
+1. For every synchronized torque/speed sample, calculate brake power using (P_b(t)=2\pi N(t)T(t)/60) when (N) is rpm. If speed is recorded in revolutions per second, omit the division by 60. Average the instantaneous power samples over the predeclared steady-state window; do not multiply separately averaged torque and speed when both fluctuate.
+2. For each independent run, calculate fuel-to-shaft efficiency from measured brake power, WCO mass-flow rate, characterized LHV, and measured auxiliary electrical power inside the boundary.
+3. Propagate calibration, resolution, repeatability, and other instrument uncertainties through the power and efficiency calculations. Keep measurement uncertainty separate from run-to-run repeatability.
 
-The revised study has two primary outcomes: brake/shaft power and overall fuel-to-shaft efficiency. For conservative planning, use a Bonferroni per-outcome significance level of $\\alpha=0.025$ to keep the family-wise Type I error at or below 0.05 across the two primary hypotheses. The final analysis may apply the less-conservative Holm step-down adjustment, but the power calculation should not assume that both outcomes will be powered at the unadjusted 0.05 level.
+**Experimental design controls**
 
-For a balanced one-way fixed-effects ANOVA with three independent groups, the following approximate per-group sample sizes achieve at least 80% power at $\\alpha=0.025$ for the stated Cohen's $f$ values:
+- Use one characterized WCO batch and the same preparation procedure for all treatments.
+- Control or independently measure WCO mass flow; fixed volumetric flow is not sufficient when temperature changes density and viscosity.
+- Hold the expander, brake-control rule, boiler/feedwater conditions, combustion-air supply, and auxiliary equipment consistent across treatments, or measure and account for deviations.
+- Randomize treatment order where practical. If day, startup, or batch effects are material, block the sequence and report the block.
+- Define steady-state acceptance criteria, failed-run rules, and the independent-run definition before data collection.
+- An independent run is a separate startup–steady-state–shutdown cycle after the apparatus returns to its documented starting condition. Repeated sensor readings within one run improve the run average but do not increase the independent sample count.
 
-| Cohen's $f$ | Independent runs per group for 80% power | Power at 3 runs/group | Power at 5 runs/group |
-|---:|---:|---:|---:|
-| 0.25 (medium) | 63 | 0.041 | 0.062 |
-| 0.40 | 26 | 0.068 | 0.133 |
-| 0.50 | 17 | 0.097 | 0.209 |
-| 0.60 | 12 | 0.134 | 0.307 |
-| 0.80 (large) | 8 | 0.238 | 0.548 |
+**Primary reporting**
 
-These values use the noncentral-$F$ distribution with numerator degrees of freedom 2, denominator degrees of freedom $3(n-1)$, and noncentrality parameter $3nf^2$. They assume independent observations, balanced group sizes, approximately normal residuals, and a common within-group variance. They are planning sensitivities, not a sample-size prescription.
+- Preserve and report each independent run's calculated brake power and fuel-to-shaft efficiency.
+- Summarize repeated runs using transparent descriptive statistics (e.g., mean, standard deviation, range, and confidence interval where justified) alongside the propagated measurement-uncertainty interval.
+- Plot each outcome against the **actual measured WCO temperature immediately upstream of the atomizer**, not only the controller setpoint.
+- Report absolute differences and percentage changes between temperature treatments, with uncertainty. Show individual run points rather than only bars.
+- Keep steam-flow, steam-state, combustion-stability, and auxiliary-power measurements as supporting evidence. Do not use steam enthalpy-drop calculations as a substitute for measured shaft power.
 
-Use pilot data to estimate the variance of each primary outcome and define a practically meaningful difference before selecting the final replicate count. Calculate the required sample size separately for brake/shaft power and overall fuel-to-shaft efficiency; the final per-group count must satisfy the more demanding of the two calculations. If blocking, unequal variance, repeated measures, or a different statistical model is required, recalculate power for that design rather than reusing this table.
+**Inferential statistics are conditional, not mandatory.** A formal test is useful only if the final research question requires a population-level inference (for example, whether treatment means differ beyond observed run-to-run variability), the experiment has enough genuinely independent runs, and the assumptions can be defended. If that need is established after the pilot and design review, select the method to fit the design: a model using actual measured temperature may be more informative than treating ordered temperature levels as unrelated categories; a group-comparison test may be appropriate for a fixed three-level design. Do not select ANOVA, regression, or a non-parametric test by habit.
 
-Three to five runs per temperature are suitable for apparatus shakedown, not as a default confirmatory sample. If resources cannot support the powered sample, explicitly classify the work as exploratory and emphasize estimates, confidence intervals, and limitations rather than treating a nonsignificant result as evidence of no effect. The adviser/statistician must approve the final sample-size and multiplicity plan before definitive data collection.
+Do not prescribe a generic power-analysis table or a fixed replicate count before pilot variance, a practically meaningful difference, the actual treatment levels, and the final resource envelope are known. If inferential analysis is required, justify its model and sample size from the actual design and pilot data, and confirm that the resulting runs fit the budget and facility limits. If the achievable run count is small, frame the work as an engineering characterization/exploratory experiment, emphasize computed values, effect estimates, uncertainty, and limitations, and do not use a nonsignificant p-value as evidence that no effect exists.
 
 ## 7. Measurement uncertainty
 
