@@ -1500,3 +1500,11 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - The latest seven ratings are **5 👍 and 2 👎**, producing a **130-second** adaptive quiet-period threshold (120 s baseline − 50 s + 60 s). This supersedes the previous current-state dashboard value of 140 seconds from six ratings; earlier entries remain historical.
 - Updated the current README dashboard, Phase 00.10 in the master plan, the isolated PR #24 description and README, and edited the existing agent reply on issue #23 in place. No new issue comment was added.
 - The five-minute all-branch scan still requires PR #24 to be reviewed and merged to main; no merge was performed. The open decision about whether best-effort five-minute coverage is acceptable remains unanswered.
+
+
+## 2026-12-02 — M-106 nonlinear uncertainty-propagation instruction
+
+- Independently checked the final first-edition 2026 JCGM 100:2008 Amendment 1 PDF against the official BIPM publications index. The amendment states that significant nonlinearity requires higher-order Taylor terms or permits Monte Carlo propagation as described in JCGM 101:2008.
+- Added an explicit conditional nonlinearity-adequacy check to the manuscript's uncertainty-control procedure and to the methodology recommendations. Updated the claim–evidence matrix, citation audit, source-search log, master plan, README dashboard, and canonical project context.
+- This does not prescribe Monte Carlo unconditionally or complete the numerical uncertainty budget. Instrument-specific input distributions, covariance, and the adequacy of first-order propagation remain pending actual instrument selection and pilot data.
+- Typst CI is triggered by the manuscript source update; no visual inspection or layout adjustment was performed, consistent with issue #22.
