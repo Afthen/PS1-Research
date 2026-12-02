@@ -1447,3 +1447,11 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 
 
 - Follow-up consistency sweep: aligned methodology-recommendations.md and the current gap-validation-audit.md statements with the repeated predeclared brake-load sweep and the maximum-power-point efficiency definition. Updated the researcher verification notes and facility inquiry; no stale fixed-single-load instruction remains in the active method documents.
+
+
+## 2026-12-02 — Dashboard and facility-action synchronization
+
+- Updated the README dashboard with M-103 (load-sweep protocol alignment) and M-104 (incomplete characterization-cost coverage).
+- Updated researcher action issue #15 with the complete requested characterization panel and the explicit limits of the ₱13,248 trimmed allowance. The facility inquiry remains unsent.
+- Updated the isolated notifier PR #24 description and README, plus the existing agent reply in issue #23, to reflect the last completed 150-second run and the newer reaction history (four 👍, two 👎; 140 seconds expected on the next trigger if no further ratings arrive). PR #24 remains unmerged.
+- No manuscript source or executable code was changed. No visual review or Typst rebuild was performed; all substantive work in this pass was documentation and issue/dashboard synchronization.
