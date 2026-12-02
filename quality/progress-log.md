@@ -1666,3 +1666,11 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - Removed that literal handle from the silent body and strengthened tests to assert no occurrence anywhere in the silent comment and in the first edit before the mention is re-added.
 - Upgraded the notifier workflow to Node 24-compatible `actions/checkout@v5` and `actions/github-script@v8`; corrected the PR-branch README's stale fixed-160-second timing sentence to describe the cadence-derived threshold.
 - Latest Node test job passed in run [46909726502](https://github.com/Afthen/PS1-Research/actions/runs/46909726502). The push-triggered wait/rolling-comment runtime check remains pending; PR #24 is open and unmerged. No merge was performed.
+
+
+## 2026-12-02 — M-109 auxiliary-load boundary reconciliation
+
+- Compared the manuscript's explicit auxiliary examples against the engineering and methodology plans. The latter identify a possible cooling-water pump, but the manuscript's example list did not name cooling-water/condenser auxiliaries.
+- Added conditional coverage for any cooling-water pump or condenser fan used by the selected arrangement to the manuscript's theoretical energy boundary, system description, auxiliary-power definition, and true-power instrument requirement. Updated M-109 in the manuscript audit, Phase 04.6.3, the methodology recommendations, README dashboard, and canonical project context.
+- No condenser arrangement or cooling device is assumed to exist. The final process-auxiliary inventory remains facility/expander-dependent; every included device must be measured over the synchronized steady-state window. Instrumentation/DAQ power must be classified consistently with the final boundary.
+- Typst CI verification is pending. No visual/layout inspection was performed under issue #22.
