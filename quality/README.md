@@ -24,3 +24,5 @@ Findings should be updated in place when corrected. Every material finding shoul
 
 - `progress-log.md`: chronological record of repository changes, verification, and next work.
 - `../scripts/optimize-rrl-columns.py`: PDF-based three-column RRL optimizer; install `../scripts/requirements-layout.txt`, then run it against the latest compiled PDF (the current RRL tables occupy pages 12–16; pass `--start-page`/`--end-page` if pagination changes). Its output is a candidate and must be validated by a fresh Typst build and visual inspection.
+
+- `research-cost-estimate.md`: living PHP research budget, public service-fee/price references, EARIST equipment-inventory gaps, and rules for replacing allowances with quotations.
