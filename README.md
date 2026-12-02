@@ -15,6 +15,28 @@ Project Study 1 research repository for the design, fabrication, and experimenta
 - **Baseline consolidation:** [PR #1 — merged](https://github.com/Afthen/PS1-Research/pull/1)
 - **Status:** Working Chapters I–III proposal; not a report of completed fabrication or experiments. The latest Typst build succeeds and the PDF preview is published to the dedicated `typst-preview` branch. The current Chapter II RRL contains 8 Philippine/local studies or reports and 7 international studies in the lean core RRL, with no RRL source dated 2016 or earlier. The manuscript bibliography contains 31 cited entries. **Researcher decision recorded:** issue #13 confirms mechanical shaft power under an applied load as the useful output; a generator is excluded. The contract now uses brake/shaft power and fuel-to-shaft efficiency as primary outcomes. WCO conditioning is standardized as settling, decanting, staged filtration, and verified dehydration; full distillation is not a default step. Expander type, brake/dynamometer, operating point, and qualified pressure design remain open. **The current Typst manuscript still reflects the former steam-as-final-output scope and is not aligned with the revised contract; do not submit it until Phase 04 gap/feasibility gates pass and the manuscript is revised.**
 
+## Research budget dashboard
+
+<text></text>
+**Last price check:** 2 December 2026 · **Currency:** PHP
+
+| Budget status | Amount |
+|---|---:|
+| Indicative WCO characterization tests (one sample bundle) | ₱7,490 |
+| One temperature-probe/indicator calibration allowance | ₱3,250 |
+| **Currently identifiable external-service subtotal** | **₱10,740** |
+| 15% reserve on that subtotal only | ₱1,611 |
+| **Partial planning allowance** | **₱12,351** |
+
+<badge color="warning">Partial estimate — not the total prototype budget</badge>
+
+The ₱12,351 figure excludes the boiler/pressure boundary, burner, pump, steam expander, brake/dynamometer, pressure and flow instruments, power analyzer, fabrication, safety inspection/testing, transport, consumables, and equipment not available through EARIST. The all-in cost is **not yet determinable**.
+
+- **Detailed line items and assumptions:** [quality/research-cost-estimate.md](quality/research-cost-estimate.md)
+- **Inventory status:** EARIST's current ME laboratory inventory, calibration status, serviceability, and student access have not been publicly verified. Do not assume equipment is available until the lab custodian confirms it.
+- **Budget rule:** Treat confirmed EARIST facilities as in-kind resources only after written/recorded confirmation; replace estimates with dated quotations as the design and instrument specifications are fixed.
+
+
 A newly identified 2024 Universitas Pancasakti Tegal Mechanical Engineering thesis describes an LPG-fired boiler/steam-generator design, but its abstract has unresolved 100 psi versus 17 psi pressure descriptions and does not establish code compliance; it is retained as internal local boiler-design context, not WCO prior art. Additional local mini steam-power prototypes (2024–2025) demonstrate that a boiler–turbine–generator trainer is already established; any pivot must be more specific than simply building a mini PLTU. The proposed research gap remains provisional. Important prior art includes WCO preheat-temperature/pressure effects on atomization, pressurized WCO stoves, an electric WCO-vaporization patent, a used-vegetable-oil-fired 100 L boiler reporting steam output, a 2 bar boiler design listing WCO as an alternative fuel, and a 2015 Polsri thesis reporting a kerosene/WCO-blend mini steam power plant, and patent disclosures covering WCO power generation, steam recovery, and fuel conditioning. The candidate distinction is a controlled measured burner-inlet WCO-temperature experiment with direct shaft-load measurement and a fuel-plus-auxiliary-energy boundary—not the generic construction of a WCO mini steam plant; see quality/gap-validation-audit.md and engineering/shaft-power-measurement-plan.md. The lean-source audit is complete: 8 local and 7 international pursued studies form the core RRL; incomplete prior-art records are acknowledged briefly only when needed for transparency, and unverified leads remain internal. No citation padding. Full claim-to-source verification, adversarial review, and visual/typography validation remain open.
 
 The current research direction uses one traceable, characterized WCO feedstock and studies burner-inlet fuel preheating temperature as the sole experimental factor. The entire batch is pre-conditioned using the same settling, decanting, coarse/fine filtration, and verified dehydration protocol; full oil distillation is not a default step. Steam is the working fluid; mechanical shaft power under a brake/dynamometer load is the useful output. See `PROJECT_CONTEXT.md` and `engineering/shaft-power-measurement-plan.md` for the research contract and candidate measurement plan.
