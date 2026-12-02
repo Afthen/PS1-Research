@@ -1658,3 +1658,11 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - Replaced per-alert comments with one rolling issue #23 comment. New stale branch/head transitions trigger an edit that removes then re-adds `@Afthen`, producing a fresh mention notification; resolutions update silently.
 - Added `.github/scripts/branch-inactivity.cjs` and 11 Node tests. Local test suite passed. The GitHub Actions test jobs passed on both `research-hardening` and PR #24 branches; push-triggered wait jobs are in progress.
 - Updated PR #24 and the dashboard. PR remains open/unmerged; the scheduled all-branch scan will not activate on `main` until the researcher approves the merge.
+
+
+## 2026-12-02 — Final rolling-notification mention-removal correction
+
+- Re-reviewed the final PR #24 comment-rendering path after the rolling issue #23 comment was created. The silent body still contained the literal owner handle in explanatory prose, which would prevent a complete remove-then-re-add notification transition.
+- Removed that literal handle from the silent body and strengthened tests to assert no occurrence anywhere in the silent comment and in the first edit before the mention is re-added.
+- Upgraded the notifier workflow to Node 24-compatible `actions/checkout@v5` and `actions/github-script@v8`; corrected the PR-branch README's stale fixed-160-second timing sentence to describe the cadence-derived threshold.
+- Latest Node test job passed in run [46909726502](https://github.com/Afthen/PS1-Research/actions/runs/46909726502). The push-triggered wait/rolling-comment runtime check remains pending; PR #24 is open and unmerged. No merge was performed.
