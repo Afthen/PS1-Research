@@ -506,3 +506,18 @@ A third-party Scribd copy dated March 2026 is titled *Development of a Steam Dri
 Third-party 2024/2025 copies identify a Mariano Marcos State University BSME thesis lineage by Bacunot, Bregana, Dela Cruz, and Galicia on a roller/Prony-brake dynamometer using a load cell/HX711, RPM sensor, Arduino, and spreadsheet logging. The available 2025 copy includes reviewer comments and an unsigned/date-blank approval sheet; the calculation/design material has a 0.20 m versus 1.0 m torque-arm discrepancy and an unverified load-cell calibration factor. No official MMSU repository record or authenticated final PDF was located.
 
 **Disposition:** Retain as an internal Philippine-local measurement-method lead only. Do not cite/count it in the RRL, use its reported torque/power values, or adopt its ₱24,355 appendix as a budget benchmark until an official final record and measurement chain are authenticated. It concerns an internal-combustion motorcycle roller dynamometer, not a steam expander.
+
+
+## 2026-12-02 — New S1 prior-art and manuscript-scope finding
+
+### M-76 — Integrated WCO-capable steam-engine architecture is pre-cutoff patent prior art
+
+<badge> S1 </badge>
+
+**Evidence:** Thillen / Phoenix Power Group, WO2012178081A1 (priority 2011-06-22; publication 2012-12-27), *External combustion steam engine electrical generator*. The patent specification expressly lists waste vegetable/cooking oil as a potential fuel and describes a fuel pump/filter/preheater (120–160 °C), atomizer/compressor, combustion chamber, coiled steam generator, multi-piston steam engine, crankshaft, condenser/working-fluid recirculation, and shaft-coupled generator/tachometer. The patent claims the integrated combustion/steam-engine/condenser/shaft/generator arrangement. This is architectural disclosure, not experimental validation.
+
+**Manuscript impact:** The proposal must not present the integrated WCO-fired external-combustion steam-engine architecture, preheating/atomization, steam piston engine, condenser/recirculation, or shaft-coupled generator as novel. The only defensible candidate contribution is empirical: controlled measured WCO inlet temperature versus directly measured brake/shaft power and fuel-to-shaft performance at a defined load, constant WCO mass flow, and explicit auxiliary-energy boundary. The patent reports no WCO-specific controlled trials, torque transducer/dynamometer, measured shaft-power curve, or auxiliary-inclusive energy balance.
+
+**Additional S1 scope conflict:** The current manuscript still states that steam is the final useful output and explicitly excludes a steam turbine/engine/mechanical-power stage (revised_proposal.typ, lines 77 and 160). This conflicts with the current researcher-approved shaft-power objective. Do not patch isolated paragraphs; revise the complete system boundary, title/aims/objectives, conceptual framework, variables, apparatus, equations, instrumentation, statistical plan, and safety review together after Phase 04 and facility feasibility gates.
+
+**Required disposition:** Narrow all novelty language; remove any “first system” implication; retain WO2012178081A1 as internal prior art and cite it directly only if the final literature discussion needs it. The 2015 review's cited EP2159212A1 is a glycerol-purification patent and is a miscitation, not supporting evidence. Do not revise the manuscript until the scope and facility gate are passed.
