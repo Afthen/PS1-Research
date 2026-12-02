@@ -747,9 +747,9 @@ Thillen, T. V. (2012). *External combustion steam engine electrical generator* (
 
 Turns, S. R. (2012). *An introduction to combustion: Concepts and applications* (3rd ed.). McGraw-Hill.
 
-White, F. M. (2016). *Fluid mechanics* (8th ed.). McGraw-Hill Education.
-
 Weerasinghe, R., & Hounsham, S. (2017). Small engines as bottoming cycle steam expanders for internal combustion engines. *Journal of Combustion, 2017*, Article 1742138. https://doi.org/10.1155/2017/1742138
+
+White, F. M. (2016). *Fluid mechanics* (8th ed.). McGraw-Hill Education.
 
 Wibowo, C. T. (2025). *Desain rancang bangun tungku pembakaran berbahan bakar minyak jelantah dengan sistem pemanasan awal* [Other thesis, Universitas 17 Agustus 1945 Cirebon]. Repository UNTAG Cirebon. https://eprints.untagcirebon.ac.id/id/eprint/280/
 
