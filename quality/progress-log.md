@@ -1079,5 +1079,5 @@ Commits: README `b3d95967055d4b034574dc1243bc68c1bcb8eb0f`; cost register `ebb86
 
 - Rechecked the full publisher PDF and confirmed four temperature positions: spuyer/nozzle, burner, burner tip, and flame tip.
 - The study varies primary AFR, not WCO inlet temperature. Its reported 224 °C maximum is nozzle-region temperature, not a controlled WCO inlet treatment upstream of the atomizer.
-- Updated the claim-evidence matrix, citation audit, manuscript audit, gap audit, and source-search log. The Chapter II Hikmah row now distinguishes nozzle-region temperature from a controlled WCO inlet-temperature factor. No RRL count or bibliography change. Typst CI verification is pending for this manuscript edit.
+- Updated the claim-evidence matrix, citation audit, manuscript audit, gap audit, and source-search log. The Chapter II Hikmah row now distinguishes nozzle-region temperature from a controlled WCO inlet-temperature factor. No RRL count or bibliography change. Typst CI run 46863756828 compiled all .typ sources and published the refreshed proposal PDF preview successfully.
 - This prevents overclaiming that no previous WCO burner study measured temperature at any location.
