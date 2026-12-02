@@ -34,3 +34,6 @@ These items remain unresolved because they require researcher/adviser decisions,
 
 
 21. **Combustion exhaust and workplace atmosphere (M-114).** Capture combustion gases, vapors, and mists at source and discharge them to a safe location away from occupied areas/air intakes. For indoor or near-occupied testing, have qualified OSH personnel approve ventilation and workplace-exposure monitoring; use calibrated ambient CO/other contaminant measurement where warranted, compare against applicable limits, and define stop/evacuation criteria. This is worker-safety monitoring, not an emissions-performance outcome. Do not infer a numeric limit or continuous-monitoring requirement from the proposal.
+
+
+21. **Temperature treatment resolvability (M-115).** When selecting T1–T3, confirm adjacent levels are separated sufficiently relative to the combined uncertainty of the atomizer-inlet temperature measurement and achievable control variation. If not, widen the spacing or improve measurement/control before definitive trials. Verify sensor range, resolution, calibration, and response after actual temperature levels are chosen.
