@@ -614,3 +614,17 @@ The full *E3S Web of Conferences* article by Simpao et al. (2026), DOI 10.1051/e
 The full *Journal of Applied Engineering Science* article (DOI 10.5937/jaes0-48185) was inspected. It explicitly identifies its fuel as used motor-vehicle oil, filtered through three layers of cotton cloth. It compares a conventional stove, a ring preheater, and a ring-plus-spiral preheater, reporting 45.76%, 50.28%, and 55.52% efficiency and steam production of 1.801, 1.859, and 1.921 g/s. The paper does not report a numerical measured fuel-inlet temperature or a temperature-controlled treatment series; its experimental factor is preheater geometry. Its stated 9.76% improvement is the difference in percentage points (55.52 − 45.76), not a 9.76% relative increase.
 
 **Disposition:** Important adjacent prior art for preheater geometry and waste-oil stove performance, but not a WCO study. Keep internal to gap validation; do not count it in the 8-local/7-international core RRL or claim it establishes a WCO preheat setpoint or measured WCO temperature response.
+
+ 
+### M-88 — S1: Fernanda et al. (2026) steam-assisted waste-oil stove is design-only and contains material thermal/fuel/pressure-vessel inconsistencies
+
+The full 14-page issue PDF for Fernanda, Mulyadi, Widodo, and Akbar (2026), *Indonesian Journal of Innovation Studies*, DOI 10.21070/ijins.v26i4.2128, was inspected. It presents a design/calculation concept for a 40 cm cubic boiler fired by used motor oil. Steam is routed through a nozzle to induce combustion airflow, replacing a blower/compressor. The article specifies a planned 2 bar working pressure, calculates 0.0170 kg/s steam generation, and reports a simulation-derived nozzle velocity of 531 m/s. No fabricated/tested boiler or pressure test is reported.
+
+**Critical discrepancies:**
+1. The design states a 2 bar working pressure but calculates steam production at 100 °C and 1 atm, without reconciling the saturation state.
+2. The text states ΔT = 100 − 25 = 75 °C but substitutes 25 °C into the conduction calculations. The resulting 38.382 kW heat duty is therefore inconsistent with its stated temperature difference.
+3. With its stated fuel LHV of 38 MJ/kg and assumed 60% efficiency, a 38.382 kW duty requires about 6.06 kg/h fuel, not the reported 1.2 kg/h.
+4. It applies a cylindrical-shell thickness equation to a cubic/rectangular vessel using R = 20 cm as a pseudo-radius. It calculates 1.14 mm plus 1 mm corrosion allowance = 2.14 mm but specifies 2 mm SS201 plate. The claimed pressure-safety/ASME compliance is not demonstrated.
+5. The 531 m/s nozzle velocity is a simulation result, not a measured flow; pressure, steam state, and validation data are insufficient to accept it as a design target.
+
+**Disposition:** This is important adjacent prior art for a waste-oil-fired steam-jet/air-induction burner concept, but it is not WCO-specific, does not drive a shaft, and is not an experimentally validated pressure system. Acknowledge the concept in the internal gap audit; do not adopt its calculated values, boiler dimensions, wall thickness, fuel rate, or nozzle velocity.
