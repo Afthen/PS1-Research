@@ -85,3 +85,10 @@ This file is the durable, chronological record of meaningful repository work. Ke
 - Reordered all 39 bibliography entries alphabetically by first author/organization, with same-author entries ordered by year. Preserved all entry text and verified the count remained 39.
 - Pushed the manuscript change as commit 63a7ba4f2e7e12e25785f701a3bdff4cb1e9c103. Typst CI run 46787109586 was in progress at the time of this log update; build and preview verification remain pending.
 - This is a formatting consistency correction, not confirmation that every citation has been checked against its source. The author-name discrepancy for Sudarno et al. (2025) remains open as M-40.
+
+
+## 2026-12-02 — Alphabetized bibliography build and preview verified
+
+- Typst CI run 46787109586 completed successfully for manuscript commit 63a7ba4f2e7e12e25785f701a3bdff4cb1e9c103.
+- Verified the generated preview branch README now points to that exact source commit. Preview: https://github.com/Afthen/PS1-Research/blob/typst-preview/revised_proposal.pdf.
+- Build success confirms compilation only; the PDF still requires full visual inspection, and the Arial Narrow 12 pt/capital-I-height typography blocker remains open.
