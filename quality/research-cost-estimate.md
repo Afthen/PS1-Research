@@ -295,3 +295,26 @@ Official references:
 
 **Low-friction route selected (issue #15):** Check EARIST's own ME laboratory inventory first because confirmed in-kind access is the only currently plausible way to avoid a costly external MOA. Ready-to-send requests for EARIST and ITDI CED are in `quality/facility-inquiry-drafts.md`. ITDI's award/NTP records strengthen the boiler procurement evidence, but the CED Charter's internal facility-use route is restricted to ITDI staff; external student access must be negotiated through an eligible external-service arrangement. An initial email is only a capability inquiry, not an MOA or approval.
 
+
+
+## 11. Candidate trimmed characterization package — budget sensitivity, not yet approved
+
+The ₱7,490 characterization bundle includes density and acid value. Those properties may be useful for broader feedstock description, but neither is automatically necessary to calculate fuel-to-shaft efficiency when WCO is measured gravimetrically and the study does not investigate acidity. A narrower candidate package can be costed without silently removing properties needed for the stated method:
+
+| Candidate test/service | Planning amount | Why retained |
+|---|---:|---|
+| Brookfield viscosity at three temperatures (3 × ₱840) | ₱2,520 | Establish the actual viscosity-temperature curve needed to choose safe, pumpable, distinguishable T1–T3 levels. The per-temperature fee and sample reuse must be confirmed with ITDI. |
+| Moisture/volatile matter | ₱450 | Verify dehydration and support the stated moisture basis for fuel characterization/LHV derivation. |
+| Flash point | ₱700 | Relevant to safe WCO handling, storage, preheating, and hazard review; not a safe maximum preheat temperature by itself. |
+| Gross/heating value | ₱1,500 | Establish measured HHV using a method the laboratory confirms is suitable for raw WCO. |
+| CHN elemental analysis | ₱3,100 | Hydrogen content is needed, with moisture and the accepted correction method, to derive LHV from HHV. |
+| Temperature probe/wire + indicator calibration allowance | ₱3,250 | Candidate calibration for the actual WCO inlet-temperature measurement chain; exact range and whether the probe/indicator are calibrated together must be confirmed. |
+| **Candidate subtotal** | **₱11,520** | Excludes density and acid value; no claim that the listed methods have been approved for this sample. |
+| 15% reserve on this partial subtotal | **₱1,728** | Reserve applies only to this service allowance, not to the full project. |
+| **Trimmed partial allowance** | **₱13,248** | Not a quotation and not a complete research/prototype budget. |
+
+This reduces the prior three-point partial allowance of ₱14,283 by only ₱1,035. It leaves **₱6,752** of the ≤₱20,000 base-case limit for every other cost: boiler/pressure boundary, burner, expander, fuel pump/control, brake/dynamometer, force/torque and speed measurement, pressure/steam instrumentation, auxiliary-power measurement, fabrication, inspection, transport, consumables, and any external test/facility fee. Therefore the trimmed laboratory bundle does not make a purchased-apparatus scenario feasible by itself.
+
+**Do not remove HHV/CHN or the calibrated inlet-temperature channel merely to make the estimate fit.** If the laboratory offers a validated direct-LHV method, a combined probe/indicator calibration, in-kind viscosity measurement, or other lower-cost equivalent, compare its scope and uncertainty before replacing this candidate package. Density may be omitted only if gravimetric fuel delivery is used and no other calculation requires it. Acid value may be omitted only if it is not needed for feedstock acceptance, compatibility, or interpretation. Flash-point testing and the actual preheat safety limits require adviser/PME review; flash point is not itself a permissible operating-temperature limit.
+
+The cost optimization remains facility-first: use only confirmed, permitted in-kind equipment; obtain written minimum-scope prices; then maximize power over the verified expander's safe continuous torque-speed envelope. If the complete base-case cannot fit ≤₱20,000, the 2× risk-adjusted design is infeasible under the current ceiling and must pivot rather than compromise safety or data validity.
