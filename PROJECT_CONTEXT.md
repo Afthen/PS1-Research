@@ -453,3 +453,8 @@ The current cost register gives a three-point characterization + temperature cal
 ### Polsri 2015 mini steam-plant lineage
 
 The official Politeknik Negeri Sriwijaya repository identifies one 2015 mini steam-power-plant project lineage: Erik Saputra's kerosene/WCO blend study (60:40, 70:30, 80:20; abstract reports 40.55% efficiency and 7.692 J/s), plus companion theses by Mulyati (boiler air/fuel ratio), Putri Mutiara (condenser exergy/fouling), Daneswari (plant/turbine configuration), Yudda (control-valve opening and generated power), and Maulia (furnace/flame temperature). This is a pre-cutoff Indonesian lineage, not six independent plants. It defeats broad first-WCO-blend mini steam plant/boiler–turbine integration claims, but does not establish raw-WCO-only firing, controlled burner-inlet temperature, direct brake/shaft measurement, or auxiliary-inclusive fuel-to-shaft efficiency. Full texts are partly restricted; no abstract-only power values are adopted as design benchmarks.
+
+
+### Issue #18 — optional ISAT U test-apparatus thesis retrieval (open)
+
+The official ISAT U catalogue lists Philippine-local BSME theses for diesel/gasoline engine-generator performance test apparatus (2019), diesel/gasoline engine test beds (2017), dead-weight tester (2018), Saybolt viscometer (2018), flash/fire-point apparatus (2018), and vacuum-gauge calibration apparatus (2019). Public abstracts/full texts were not located. Issue #18 asks whether the researcher can access the diesel/gasoline test-bed and dead-weight tester theses; if not, no action is required and the records remain catalogue-only. They are not counted in the current 8-local/7-international core RRL until full text is reviewed.
