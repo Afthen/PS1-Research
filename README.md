@@ -1,49 +1,39 @@
 # PS1-Research
 
-**Purpose:** Design and experimentally evaluate a WCO-fired steam-generation system.
+**Project Study 1:** mechanical-engineering research on a WCO-fired boiler and steam-expander system.
 
 ## Dashboard
 
-| Item | Current state |
+| Item | State |
 |---|---|
-| Manuscript | [Revised Chapters I–III proposal](manuscript/revised_proposal.typ) |
+| Branch | `main` — consolidated baseline |
+| Active development | [`research-hardening`](https://github.com/Afthen/PS1-Research/tree/research-hardening) |
+| Current dashboard | [Open development README](https://github.com/Afthen/PS1-Research/blob/research-hardening/README.md) |
 | Research contract | [PROJECT_CONTEXT.md](PROJECT_CONTEXT.md) |
-| Active branch | `main` |
-| Latest baseline | [PR #1](https://github.com/Afthen/PS1-Research/pull/1) |
-| Branch notifier | [PR #24 — merged](https://github.com/Afthen/PS1-Research/pull/24) |
-| Proposal status | Working draft; not approved or experimentally validated |
+| Manuscript baseline | [Revised proposal](manuscript/revised_proposal.typ) |
+| Branch notifier | [PR #24 merged](https://github.com/Afthen/PS1-Research/pull/24) |
+| Status | Development branch remains unmerged; proposal is not ready for submission |
 
-**Research invariant:** one characterized WCO feedstock; burner-inlet preheating temperature as the sole experimental factor; useful steam as the output. The paper uses Approach A; the adaptable prototype uses Approach B.
+## Current research direction
 
-## Open gates
+The active proposal studies one characterized WCO feedstock, with measured burner-inlet WCO temperature as the sole candidate independent variable. Useful output is measured mechanical shaft power under a brake/dynamometer load; no generator is included. The paper follows Approach A, while the prototype follows Approach B.
 
-- [ ] Facility, boiler/pressure-equipment route, and qualified engineering oversight — [#15](https://github.com/Afthen/PS1-Research/issues/15)
-- [ ] Choose the H0/H1 or descriptive-only statistical framing — [#28](https://github.com/Afthen/PS1-Research/issues/28)
-- [ ] Dispatch and verify the current Typst preview — [#29](https://github.com/Afthen/PS1-Research/issues/29)
-- [ ] Researcher visual review of the rendered proposal — [#22](https://github.com/Afthen/PS1-Research/issues/22)
+See the [active branch dashboard](https://github.com/Afthen/PS1-Research/blob/research-hardening/README.md) for current blockers, preview provenance, cost limits, and authoritative working documents.
 
 ## Repository map
 
-- `manuscript/` — authoritative Typst manuscript
-- `research/source-material/` — original draft and transcription
-- `research/history/` — preserved historical discussion
-- `quality/` — citation, claim-evidence, manuscript, and literature audits
+- `manuscript/` — Typst manuscript source
+- `engineering/` — apparatus and measurement plans (expanded on the active branch)
+- `quality/` — research contract, execution plan, audits, evidence, and cost records
+- `research/` — original source material and preserved historical discussion
 - `.github/workflows/` — build and repository automation
-- `scripts/` — local build checks
-
-## Build
-
-Requires Typst **0.15.1**: `bash scripts/check-typst.sh`. CI uploads PDFs as artifacts; generated PDFs are not committed.
+- `scripts/` — local checks
 
 ## Working rules
 
 1. Read [PROJECT_CONTEXT.md](PROJECT_CONTEXT.md) before changing research direction or manuscript.
-2. Preserve provenance; keep unresolved decisions unresolved.
-3. Verify sources against the claims they support.
+2. Preserve provenance and keep unresolved decisions unresolved.
+3. Verify cited sources against the claims they support.
 4. Never present design intent as completed fabrication, testing, certification, or compliance.
-5. Update audit records when evidence or findings change.
-6. **Keep dashboards short.** Show status, blockers, and links; put explanations in the relevant document or issue. Never turn a dashboard into a wall of text.
+5. Keep dashboards short: status, blockers, and links only. Put detailed explanations in the relevant document or issue.
 
-## Known limits
-
-The proposal is not adviser-approved. Facility and WCO supplier are unconfirmed; treatment temperatures and pressure-equipment requirements remain subject to testing and qualified review. Arial Narrow 12 pt formatting remains blocked by a properly licensed, embeddable font.
