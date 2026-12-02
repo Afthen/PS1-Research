@@ -380,3 +380,12 @@ The full 14-page issue PDF (DOI 10.21070/ijins.v26i4.2128) describes a 40 cm cub
 The paper is important adjacent prior art but its numerical design is not reliable as a benchmark: it assumes 100 °C/1 atm vaporization while specifying 2 bar working pressure; states ΔT = 75 °C but uses 25 °C in the heat-duty calculations; reports 38.382 kW duty and 1.2 kg/h fuel consumption despite its own 38 MJ/kg LHV and 60% assumed efficiency requiring about 6.06 kg/h; and applies a cylindrical-shell equation to a cubic vessel, calculating 2.14 mm wall thickness including corrosion allowance but specifying 2 mm plate. No pressure test or code compliance evidence is provided. The 531 m/s nozzle velocity is simulated, not measured.
 
 **Gap disposition:** This source prevents any claim that steam-jet assistance of waste-oil combustion is unprecedented. It does not close the candidate gap for a WCO-fired steam expander with direct shaft measurement, controlled inlet-temperature effects, or auxiliary-inclusive fuel-to-shaft efficiency. Do not use its design calculations or claimed safety as validated evidence.
+
+ 
+## 2026-12-02 — M-89 (S2): Sumarna et al. (2026 online) varies sealed steam-core pressure during used-oil pool combustion
+
+The full PDF (DOI 10.29165/ajarcde.v11i1.1479) reports triplicate tests at 1.0, 1.5, and 2.0 bar using used lubricating oil and a sealed steam-filled thermal core. Flame temperature increases from 395.67 to 502.67 °C and burning rate from 7.38 to 9.02 g/min. This is a relevant adjacent study because steam-core pressure is varied during waste-oil combustion.
+
+It does not use WCO, does not measure fuel-inlet temperature, and does not produce/expand steam through a prime mover. No steam mass flow, heat flux, fuel-surface temperature, or transient thermal response is reported. The pressure reference, gauge accuracy/calibration, and sensor placement are unclear; only three replicates are reported without uncertainty. Publisher HTML showed unrelated injected spam links, although article metadata is corroborated by SINTA/GARUDA and the PDF itself was inspected.
+
+**Gap disposition:** Acknowledge steam-pressure/thermal-core effects on used-oil combustion as prior art. It does not close the proposed raw-WCO controlled-inlet-temperature/steam-expander shaft-output gap. Do not adopt its 2.0 bar setting as a safe or optimal design point.
