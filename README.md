@@ -14,7 +14,7 @@
 | Core RRL | 8 Philippine/local + 7 international; 45 bibliography entries |
 | Costed partial | ₱13,248 trimmed package; omits density, acid value, insoluble solids, and ash-if-needed; **not** all-in |
 | Latest preview | [Compiled PDF](https://github.com/Afthen/PS1-Research/blob/typst-preview/revised_proposal.pdf) |
-| Preview build | **Stale / dispatch pending** — last successful run [46940625338](https://github.com/Afthen/PS1-Research/actions/runs/46940625338) covers source `9d91f2f5834cc01d22e9219fe3cc979e4a5f9581`; current manuscript source `c1d90d88ae19cc3a36efbfe2bd6d63722819b1e6` is not yet in the PDF. See [issue #29](https://github.com/Afthen/PS1-Research/issues/29). |
+| Preview build | **Stale / dispatch pending** — last successful run [46940625338](https://github.com/Afthen/PS1-Research/actions/runs/46940625338) covers source `9d91f2f5834cc01d22e9219fe3cc979e4a5f9581`; current manuscript source `6ff05302d8c74d039860b7849502700300eaef08` is not yet in the PDF. See [issue #29](https://github.com/Afthen/PS1-Research/issues/29). |
 | Submission status | **Not ready** — facility, safe apparatus, budget, regulatory route, and adviser approval remain open |
 
 ## Research contract
