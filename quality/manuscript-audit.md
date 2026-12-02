@@ -321,3 +321,15 @@ The Gaitan, Pardilla, and Porras (2024) ISAT U catalogue record was previously g
 **Disposition:** Chapter I wording now distinguishes Namoco et al. (2017), whose pressurized-stove experiment is documented, from the catalogue-only ISAT U thesis record. Chapter II retains the Gaitan row with an explicit no-findings-attributed limitation. The local RRL count is now reported conservatively as 13 studies/reports versus 12 international studies. The DOST-PCIEERD funded project listing and Gaitan catalogue-only thesis are displayed as two additional local context records, not counted as completed studies. The local substantive-study majority remains one.
 
 The USM micro-steam-generator lead remains unauthenticated after public-source search exhaustion and is excluded from the RRL, bibliography, and technical claims. Do not claim that no similar Philippine work exists.
+
+
+## L. Direct international WCO pressure-stove thesis — Ali (2024)
+
+- Verified the official Universitas Lampung Digital Library record and institutional PDF for Ali Imrhan Febriansyah's 2024 S1 Mechanical Engineering thesis, *Pengaruh Penggunaan Filter Zeolit pada Minyak Jelantah terhadap Hasil Pembakaran*.
+- The accessible institutional PDF contains abstract/front matter, Chapters I–III, conclusion, and references, but omits Chapter IV results/discussion. The inspected method uses 200 g activated zeolite to filter 1,000 g WCO, a 5 L fuel tank, 500 mL kerosene for startup/preheating, 1,000 mL WCO, manual fuel-tank pressure variation at 3/4/5 bar, and a 2 kg open-pot WBT. The abstract/conclusion report a 10-minute boil and 34.2% WBT efficiency at 5 bar.
+- The 3–5 bar factor is fuel-tank pressure, not boiler pressure. The study does not deliver pressurized useful steam, control burner-inlet WCO temperature, report controlled fuel mass flow, or include auxiliary electrical input in its efficiency calculation. The 34.2% result is an open-vessel stove WBT result and is not a boiler/system-efficiency benchmark.
+- Replaced the less-direct Lapirattanakun and Charoensuk (2017) waste-vegetable-oil porous-media burner row in Chapter II with Ali (2024). This keeps the international RRL count at 12 while improving the direct WCO/pressurized-stove comparison; the substantive balance remains 13 Philippine/local studies/reports to 12 international studies, with two local context records shown separately.
+- Added Ali (2024) to the manuscript bibliography, bringing the cited-entry count to 38. Updated the claim-evidence matrix, citation audit, RRL balance audit, unverified-lead register, master execution plan, README dashboard, and PROJECT_CONTEXT.
+- Sources: https://digilib.unila.ac.id/83292/ ; PDF: https://digilib.unila.ac.id/83292/3/digilib%20ali%20imrhan%20tanpa%20pembahasan%20-%20Ali%20Imrhan.pdf.
+
+**Disposition:** Use this thesis as direct prior art for a pressurized WCO stove and open-vessel water-boiling performance. Do not claim first pressurized WCO combustion or first WCO water-boiling test. The remaining gap is narrower: controlled burner-inlet WCO temperature and measured pressurized useful-steam output with a complete auxiliary-energy boundary.
