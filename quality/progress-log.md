@@ -77,3 +77,11 @@ This file is the durable, chronological record of meaningful repository work. Ke
 - Added M-41 (S1) and a mandatory regulatory hold point to the methodology recommendations. This is a documentary interpretation, not a binding DOLE determination or PME approval.
 - No fabrication, pressure test, or firing trial should proceed until the DOLE Regional Office and a licensed PME establish the classification, permit, code, inspection, and testing route. Do not assume a small-scale or academic exemption.
 - Official texts: https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/10/39869 and https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/11/52457.
+
+
+## 2026-12-02 — Reference-list ordering correction
+
+- Audited the manuscript reference section against its 39-entry citation register. The entries were not in alphabetical order despite the manuscript using APA-style author-date citations.
+- Reordered all 39 bibliography entries alphabetically by first author/organization, with same-author entries ordered by year. Preserved all entry text and verified the count remained 39.
+- Pushed the manuscript change as commit 63a7ba4f2e7e12e25785f701a3bdff4cb1e9c103. Typst CI run 46787109586 was in progress at the time of this log update; build and preview verification remain pending.
+- This is a formatting consistency correction, not confirmation that every citation has been checked against its source. The author-name discrepancy for Sudarno et al. (2025) remains open as M-40.
