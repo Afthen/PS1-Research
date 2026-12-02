@@ -1916,3 +1916,10 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - Added sealed, labelled aliquots for independent runs where practical, avoiding repeated heat/cool cycling between temperature treatments. If reuse is unavoidable, the protocol must record and balance heat/cool cycle count and cumulative residence time at each treatment temperature, with aliquot ID retained in the raw data.
 - Updated the controlled-variable table, feedstock preparation, trial procedure, engineering measurement plan, methodology recommendations, researcher verification checklist, audit, Phase 04 tracker, README, and canonical project context. No fixed hot-hold duration was invented before equipment/pilot definition.
 - The current manuscript source is `bba64900e503cbbe2204a2369cb1d310309ec4bc`. The latest published preview remains at M-124 source commit `6f53be72f017030c5f5e16139bee5b987fe4ffd2`; no Typst run is recorded for the current M-125/M-126 source, so preview verification remains pending.
+
+
+## 2026-12-02 — M-127 boiler water-level indication and low-water cutoff
+
+- Added pressure-rated boiler water-level indication and an independent low-water cutoff with fail-safe fuel shutdown to the controlled-variable and instrument tables. The startup procedure requires verification of the indication and cutoff before firing.
+- Updated the engineering plan, methodology recommendations, pressure-system cost scope, audit, Phase 04 tracker, README, project context, and researcher verification checklist. Hardware and trip setpoint remain subject to the selected boiler design and PME/manufacturer review; no setpoint is assumed.
+- Current manuscript source is `780c3ddd52924b6486c6f9dc93155039c60275f3`. No Typst CI run is recorded for the current M-125/M-126/M-127 source; the published PDF remains at M-124 source commit `6f53be72f017030c5f5e16139bee5b987fe4ffd2` and is pending refresh.
