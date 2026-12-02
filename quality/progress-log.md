@@ -202,3 +202,11 @@ This file is the durable, chronological record of meaningful repository work. Ke
 
 - Rechecked the manuscript reference list against in-text citations after the RRL restructuring. Removed the remaining uncited Nur Ichsan (2023) reference from the submission bibliography; its source evaluation remains in the claim-evidence audit as a screened comparator, but it is not discussed/cited in the revised manuscript.
 - The current bibliography now contains 31 entries. The source audit retains records of excluded candidates separately from the manuscript's cited reference list.
+
+
+## 2026-12-02 — Latest bibliography/Chapter II build verified
+
+- Typst CI run 46789749551 succeeded for manuscript commit 727bdfb772c221d74bc2ec6dcd763618a6f6d394 after removing the last uncited reference.
+- Verified `typst-preview` points to the exact same source commit and has been regenerated: https://github.com/Afthen/PS1-Research/blob/typst-preview/revised_proposal.pdf.
+- The current Chapter II balance is 11 Philippine/local works to 10 international works; the 10-year cutoff is applied. The current bibliography has 31 cited entries.
+- CI success does not replace visual inspection of the full PDF. Typography compliance remains unresolved pending a licensed font solution and exact word-spacing implementation.
