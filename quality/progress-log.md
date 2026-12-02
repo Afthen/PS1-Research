@@ -2007,4 +2007,4 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 
 - Added targeted citations to the Chapter I claims on temperature-dependent viscosity (Pugazhvadivu & Jeyachandran, 2005), Hagen–Poiseuille flow (White, 2016), atomization/dimensionless groups (Lefebvre & McDonell, 2017), combustion stoichiometry/excess air (Turns, 2012), steam-state properties (IAPWS, 2007), and torque–angular-speed brake power (Çengel et al., 2019).
 - All six references were already present in the bibliography. No new source was added; the 42-entry bibliography and 8-local/7-international core RRL are unchanged.
-- Manuscript source commit: `8f2232bee0363e11c7a1c6f5420f4d659096581f`. Typst CI/provenance verification pending at log entry. No visual inspection performed under issue #22.
+- Manuscript source commit: `8f2232bee0363e11c7a1c6f5420f4d659096581f`. Typst CI run [46932654933](https://github.com/Afthen/PS1-Research/actions/runs/46932654933) passed compilation, artifact upload (`typst-pdfs`, ID `15633964339`), and preview publication; the preview README matches the source SHA. No visual inspection performed under issue #22.
