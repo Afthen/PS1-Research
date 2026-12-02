@@ -743,3 +743,11 @@ This file is the durable, chronological record of meaningful repository work. Ke
 - Found EARIST FY2023 APP p. 54: Thermal Power Plant Trainer for Engineering Laboratories, ₱12M ABC including ₱10M CHED grant, with Q2/Q3 2023 procurement/delivery milestones. No award/acceptance/commissioning evidence or technical specification was found in the public disclosures reviewed. It is a high-priority potential asset, not confirmed inventory. Researcher checking via issue #15.
 - Updated cost register with conditional whole-project scenarios: ₱25–45k if trainer/instruments are usable; ₱40–80k if the steam rig exists but measurement package is incomplete; ₱150–300k+ if no permitted steam rig exists; working figure ₱60–90k pending inventory. Partial external-service estimates range ₱14,283–₱22,994.25 depending on required calibration. All are planning scenarios, not quotations.
 - Responded to the researcher's question in issue #15 with the DOST capability split and the EARIST asset lead.
+
+
+## 2026-12-02 — Expanded Polsri 2015 WCO mini steam-plant prior-art lineage
+
+- Identified six official Politeknik Negeri Sriwijaya repository theses from one integrated 2015 mini steam-power-plant project: Erik Saputra (kerosene/WCO fuel blend), Mulyati (boiler air/fuel ratio), Putri Mutiara (condenser exergy/fouling), Daneswari (plant/turbine configuration), Yudda (turbine control-valve opening), and Maulia (furnace/flame temperature).
+- Saputra's abstract tests kerosene/WCO ratios 60:40, 70:30, and 80:20 and reports 80:20 optimum, 40.55% efficiency, and 7.692 J/s power. Yudda reports max generated power 1.321/1.031/0.767 kW at 90/60/30% valve opening; whether this is shaft or generator/electrical output is unclear. Other theses use diesel and examine subsystems of the same plant.
+- This is a pre-cutoff Indonesian project lineage, not six independent prototypes. It defeats broad claims of first WCO-blend mini steam plant or first boiler–turbine integration, but does not establish raw-WCO-only firing, controlled burner-inlet temperature, direct brake/shaft measurement, or auxiliary-inclusive efficiency. Full texts are partly restricted.
+- Added to unverified-literature-leads, gap-validation, claim-evidence, citation, source-search, and manuscript audits; not included in current RRL/bibliography.
