@@ -727,3 +727,10 @@ This file is the durable, chronological record of meaningful repository work. Ke
 - The copy lists ₱24,355 in materials/equipment cost, including a ₱1,200 load cell, ₱550 Arduino, ₱150 RPM sensor, and ₱100 HX711. This is not a quote or verified final expenditure and is not included in the project budget.
 - The official MMSU OPAC record was not located. The third-party copy contains reviewer comments and unsigned approval dates; the Arduino code uses a 0.20 m torque arm while the results text describes a 1.0 m arm, an unresolved fivefold geometry discrepancy. The load-cell calibration factor is a placeholder.
 - Added to unverified-literature-leads.md and research-cost-estimate.md as an internal Philippine-local design/cost lead only. Do not cite it in the RRL or adopt its cost until the final approved thesis and measurement geometry/calibration are authenticated.
+
+
+## 2026-12-02 — Philippine torque/speed standards reviewed
+
+- Reviewed PNS/BAFS PABES 302:2020 (four-wheel tractor methods of test) and PNS/BAFS 397:2024 (internal-combustion engine methods of test) as local measurement-quality benchmarks.
+- PABES 302:2020 lists Prony brake as a dynamometer option, requires calibration by the official testing agency, and gives 1% measured-value accuracy for torque/speed and 1 °C for temperature. PNS/BAFS 397:2024 gives torque ±1% and speed ±0.5% accuracy. Neither standard applies directly to a steam expander.
+- Added to shaft-power measurement plan, methodology recommendations, and source-search log. Adopt only as a target benchmark if feasible; do not claim formal compliance.
