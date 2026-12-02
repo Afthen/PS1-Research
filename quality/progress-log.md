@@ -1877,3 +1877,16 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - Typst CI run [46920476195](https://github.com/Afthen/PS1-Research/actions/runs/46920476195) passed compilation, artifact upload, and preview publication.
 - The `typst-preview` branch README identifies source commit `7a80667865b3af2e12fab9a25f318b16082c42c6`; the current manuscript blob matches that source. No visual/layout inspection was performed under issue #22.
 - Updated the README dashboard, canonical project context, and Phase 07 preview record. No relief-valve setpoint or discharge geometry was assumed.
+
+
+## 2026-12-02 — M-124 external thermal input in the system boundary
+
+- The steady-state denominator covered fuel chemical energy and external auxiliary electricity but did not explicitly address external heat supplied to feedwater or another process stream. If externally preheated feedwater, auxiliary steam, or another external heat source crosses the boundary, omitting it would overstate fuel-to-shaft efficiency.
+- The manuscript now requires external thermal input to be absent or measured over the same steady-state interval and included in the denominator. If present, the outcome must be labelled total-input-to-shaft efficiency; if absent, document that no external thermal input is used. Internal recovered heat remains an internal transfer and must not be double-counted.
+- Updated the instrument table with conditional thermal measurement, engineering plan, methodology recommendations, cost register, audit, README, project context, and researcher verification checklist. No external heat source is assumed.
+
+## 2026-12-02 — M-124 Typst preview verification
+
+- Typst CI run [46921000097](https://github.com/Afthen/PS1-Research/actions/runs/46921000097) passed compilation, artifact upload, and preview publication.
+- The `typst-preview` branch README identifies source commit `63429733e11353224390fdcbe08dce569541ac9b`; the current manuscript blob matches that source. No visual/layout inspection was performed under issue #22.
+- Updated the README dashboard, canonical project context, and Phase 07 preview record. No external thermal input or facility arrangement was assumed.
