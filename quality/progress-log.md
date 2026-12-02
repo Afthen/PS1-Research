@@ -1046,3 +1046,13 @@ Commits: README `b3d95967055d4b034574dc1243bc68c1bcb8eb0f`; cost register `ebb86
 - Found conflicting reported WBT times for the 7 mm nozzle (abstract/conclusion 3.27/3.21 min versus discussion 5.4/5.35 min), and no numerical preheat temperature, fuel/steam flow, pressure history, no-steam control, efficiency, or emissions.
 - Added M-91 as a candidate international RRL replacement; no core count or manuscript change yet.
 - Sources: https://doi.org/10.46365/jmio.v2i02.435 ; 2022 duplicate version https://journal.ummat.ac.id/index.php/justek/article/download/6223/pdf.
+
+
+## 2026-12-02 — Issue #19: engineering outputs are computed; inference is conditional
+
+- Researcher challenged the default statistical treatment, correctly noting that the primary engineering outputs are directly computable.
+- Clarified that brake power is calculated from synchronized torque and speed, and fuel-to-shaft efficiency from measured brake power, WCO mass flow, characterized LHV, and measured auxiliary electrical input. ANOVA does not calculate either quantity.
+- Primary analysis is now per-run calculated outputs, individual run values, descriptive repeatability, propagated measurement uncertainty, response plots against actual measured WCO inlet temperature, and absolute/percentage changes with uncertainty.
+- Inferential analysis is optional only if the final question requires population-level generalization and the independent-run design supports it. Removed default ANOVA, Bonferroni/Holm, generic power-analysis table, and fixed sample-size requirements from active planning recommendations. Repeated sensor samples within one run are not independent replicates.
+- Updated the methodology recommendations, master execution plan, manuscript audit, project context, and README status. The manuscript itself remains untouched pending the complete shaft-output scope/method rewrite gate.
+- Issue #19 closed as answered; closure does not mean the manuscript rewrite or Phase 04/03 gates have passed.
