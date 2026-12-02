@@ -219,3 +219,10 @@ This file is the durable, chronological record of meaningful repository work. Ke
 - Added the DOST-PCIEERD-funded Xavier University–Ateneo de Cagayan project to design/fabricate/test a waste-oil-fired porous-media burner for Crystal Lake Food Industries. The official 2024 project list gives the 2023–2025 duration and project objective, but not final results. Treat it as a local R&D precedent, not a completed experimental result.
 - Revised Chapter II local count to 14 Philippine/local works and project records versus 10 international works. The local majority is now four, without counting any inaccessible report as a technical result.
 - Added M-49 (S2), citation-audit entries, and claim-evidence limits. Manuscript commit: 3cd26a25b27ad6260e9f9c52d69de9f43997ca27.
+
+
+## 2026-12-02 — Local-majority RRL evidence count reconciled
+
+- Counted the Chapter II sources by individual record: 13 Philippine/local studies or reports plus one DOST-PCIEERD funded project listing, versus 10 international studies. The chapter's local side therefore has 14 literature records, but the DOST listing is not a completed experimental paper and is labelled as a project record rather than evidence of measured performance.
+- Confirmed all 14 local entries and all 10 international entries appear in Chapter II; no RRL source is dated 2016 or earlier.
+- The current bibliography contains 34 entries after adding Catao, Durante, and DOST-PCIEERD sources. All three have explicit evidence limitations in the text/audits.
