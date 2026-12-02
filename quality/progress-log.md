@@ -1353,3 +1353,10 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - This is direct prior art for WCO-containing-fuel preheating linked to engine performance/optimization, but it remains an internal-combustion diesel/WCO-blend study rather than raw-WCO external combustion with a boiler/steam expander and auxiliary-inclusive fuel-to-shaft measurement.
 - The abstract's 1.07 °C optimum conflicts with the stated 50–80 °C treatments; 4,489.51 kW and 1,612 N·m at 2,779.57 rpm are unreconciled. No numerical performance value is used. Full methods/tables remain inaccessible.
 - Updated the gap audit, source-search log, manuscript audit (M-66), claim–evidence matrix, citation audit, and project context. No manuscript source changed; no core RRL count change.
+
+
+## 2026-12-02 — M99 terminology reconciled across gap and contract records
+
+- Replaced active references to unqualified “overall fuel-to-shaft efficiency” with **steady-state system fuel-to-shaft efficiency** in the current research question, gap statement, primary outcomes, and required manuscript-alignment notes.
+- Clarified that the outcome is labelled WCO-to-shaft only when WCO is the sole steady-state fuel; if pilot/co-fuel continues, include its energy rate and label the result mixed-fuel fuel-to-shaft efficiency. The historical source-disposition notes remain unchanged where they describe what prior studies did or did not report.
+- Updated `quality/gap-validation-audit.md`, `quality/master-execution-plan.md`, `PROJECT_CONTEXT.md`, `README.md`, and the active M-61/M-99 sections of `quality/manuscript-audit.md`. No manuscript source was changed.
