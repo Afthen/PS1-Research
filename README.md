@@ -33,7 +33,7 @@ Project Study 1 research repository for the design, fabrication, and experimenta
 
 **Important:** This is a partial estimate, not the total prototype budget.
 
-The ₱14,283 figure provisionally includes a three-point WCO-viscosity screening allowance; ITDI must confirm whether the ₱840 Brookfield fee is charged per temperature point. A broader one-each calibration scenario for torque, speed, pressure, temperature, electrical power, and weighing raises the partial external-service allowance to approximately **₱22,218–₱23,828**, depending on the pressure-gauge category and actual device acceptance. These figures exclude the apparatus itself.
+The ₱14,283 figure provisionally includes a three-point WCO-viscosity screening allowance; ITDI must confirm whether the ₱840 Brookfield fee is charged per temperature point. A conditional expanded calibration scenario adds ITDI NMD fees for one load cell/proving ring, pressure gauge, and tachometer to the temperature-channel allowance. Combined with the three-point characterization scenario, this gives a **₱22,994.25 partial service allowance** including a 15% reserve. The selected instrument types/ranges must be accepted by DOST before treating this as a quote; power-analyzer and flowmeter calibration remain unpriced. These figures exclude the apparatus itself.
 
 **Conditional whole-project planning scenarios (not quotations):**
 
