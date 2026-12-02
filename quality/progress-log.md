@@ -16,13 +16,14 @@ This file is the durable, chronological record of meaningful repository work. Ke
 
 ## Open work
 
-1. Retrieve and compare the full ISAT U and UNTAG Cirebon theses; determine whether thesis records describe separate projects or overlapping prototypes.
-2. Retrieve the restricted chapters of Nur Ichsan (2023) and authenticate the USM micro-steam-generator thesis lead.
-3. Complete source-by-source claim support checks for all 39 references; distinguish publisher metadata verification from full-text verification.
-4. Resolve S1 methodology, pressure-equipment safety, measurement, and sample-size findings with actual facility/instrument capabilities and qualified adviser/PME review.
-5. Obtain licensed Arial Narrow regular/bold/italic files or an approved alternative; correct body/reference sizes and capital-I-height word spacing, then inspect the full PDF.
-6. Continue the prose revision only where it improves clarity, source fidelity, technical reasoning, and author understanding. Do not optimize for detector percentages.
-7. Re-run Typst CI after every manuscript change and inspect the newly generated GitHub PDF preview.
+1. **Phase 04.6 — claim-to-source verification:** Complete the claim-by-claim audit for the 31 retained bibliography entries and the short prior-art transparency note. Verify each substantive statement against the relevant source passage/table/figure; distinguish full text, abstract-only, catalogue-only, restricted, and patent disclosure. Do not treat metadata existence as claim support.
+2. **Closest-source retrieval:** Pursue full text for M-83 (Hussain & Singh, 2022; boiler/brake-power wording), and continue public-only retrieval of the most relevant restricted UNTAG/Polsri/PNJ records where access is realistically available. No researcher travel or contact is assumed. Do not infer apparatus or power-measurement details from abstracts.
+3. **Phase 04.8 — final gap decision:** Reassess the narrow candidate against raw-WCO direct firing, controlled measured burner-inlet temperature, a steam expander, direct torque × speed/brake measurement, controlled WCO mass flow, and auxiliary-inclusive fuel-to-shaft efficiency. Broad system-architecture novelty is already defeated by pre-cutoff patent disclosures; no “first system” claim is permitted.
+4. **Phase 03 facility/budget gate — issue #15:** Obtain an EARIST inventory/access response and determine whether ITDI CED can provide a technically suitable, safe, affordable integrated test route. No inquiry has been sent yet. Apply the ≤₱20,000 base-case / ≤₱40,000 risk-adjusted rule and do not assume in-kind equipment.
+5. **Phase 03 engineering validation:** Verify the pump/mass-flow-control chain, expander operating map, brake/torque/speed instrumentation, steam mass/state measurement, auxiliary-power boundary, uncertainty budget, and the PME/DOLE pressure-equipment route. Candidate methods are not approved apparatus specifications.
+6. **Phase 05/06 manuscript revision and adversarial review:** Only after the Phase 04 gap/source and Phase 03 facility/feasibility gates, reconcile the manuscript from steam-as-final-output to measured shaft output as one coherent change. Then resolve S1 findings, rebuild, and inspect the complete PDF. The manuscript is not submission-ready.
+7. **Typography and visual validation:** Obtain licensed Arial Narrow regular/bold/italic or an approved alternative, implement the agreed typography, inspect the complete current PDF and all RRL table pagination, and verify the generated preview after each source change.
+8. **Repository dashboard readability — issue #20:** Replace the README's long narrative blocks with a compact dashboard while preserving the detailed evidence in linked registers. Queued after the active Phase 04 source-verification microtask; see quality/master-execution-plan.md 00.9.
 
 
 ## 2026-12-02 — Fuel mass-flow control specification
