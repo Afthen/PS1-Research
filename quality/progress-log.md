@@ -2144,3 +2144,10 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - The new two-page preview is the same unauthenticated 23-page Lacumbo file already handled under issue #9. The embedded title page adds the author/title and a brief description of used engine oil/cooking oil feeding a boiler and micro-steam motor/generator, but no methods/results are accessible.
 - Issue #9 records the researcher's explicit instruction: they cannot contact USM, and no researcher outreach is requested. The new issue #31 asking for library contact was therefore created in error, has been withdrawn and closed, and must not be acted on.
 - Updated the lead register, gap audit, source-search log, README, master plan, project context, and researcher checklist to restore the existing no-contact disposition. Retain the lead as internal-only unresolved prior art; reopen only if authenticated public evidence appears.
+
+
+## 2026-12-03 — M-146 Thillen patent preheat range clarified in manuscript
+
+- Added the patent's disclosed 120–160 °C liquid-fuel preheater to the Chapter I/II prior-art discussion.
+- Explicitly labelled this a patent design disclosure, not an experimentally validated WCO optimum or controlled temperature-response dataset.
+- Kept the architecture/preheating novelty disclaimer and the bounded empirical gap (measured atomizer-inlet temperature, direct sustained shaft power, matched fuel and auxiliary energy boundary). Thillen (2012) was already cited; no bibliography count change.
