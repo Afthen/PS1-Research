@@ -1391,3 +1391,10 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - Added four cited non-core sources: Bassett (2013) and Thillen (2012) patent prior art; Louis (2017) rope-brake method precedent; Saputro et al. (2026) limited-access diesel/WCO engine comparator. Core RRL remains 8 local/7 international; bibliography now 37 entries.
 - First Typst run failed because of math-subscript identifiers and Markdown-style double emphasis; corrected the syntax in commit 9c0f0712. Final Typst CI run 46887538153 passed with zero compiler warnings/errors and published the 36-page A4 PDF to the preview branch. Preview source commit is 9c0f0712af110201547982ae34af4bd85639455a.
 - Verified PDF text extraction and reference presence only; no visual/layout check was performed. Facility, equipment, budget, safety, calibration, LHV basis, and adviser/PME details remain provisional. Continue content and evidence updates; visual review remains locked until final explicit approval.
+
+
+## 2026-12-02 — Saputro M-66 indexed-results refinement and preview provenance
+
+- Added the indexed torque-results details to the prior-art comparison: seven engine speeds (1600–4000 rpm), three repeated measurements with standard error 0.01–1.3 N·m, and the B25-at-50 °C torque/power highlight. Clarified that the reported RSM optimum is D100 (pure diesel) at 1.07 °C, not a WCO-containing blend, and conflicts with the stated 50–80 °C treatment levels. The printed 4,489.51 kW / 1,612 N·m remain unreconciled and are not used.
+- Updated the root README and Phase 04 plan; the Saputro paper remains a separately classified bibliography comparator, not a core RRL row.
+- Current Typst preview source is commit 59f61284210b2cd5179d3959cc396e86757bb855; CI run 46888121483 succeeded and the preview branch README identifies the same source commit. No visual review was performed.
