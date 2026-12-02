@@ -159,3 +159,21 @@ Lapirattanakun and Charoensuk (2017), *Development of porous media burner operat
 Third-party copies identify a 2024/2025 Mariano Marcos State University BSME thesis lineage by Bacunot, Bregana, Dela Cruz, and Galicia on a roller/Prony-brake dynamometer using a load cell/HX711, RPM sensor, Arduino, and spreadsheet logging. The 2025 copy includes torque/brake-power tables and a ₱24,355 appendix cost. Exact-title/author/MMSU-domain searches did not locate an official institutional repository record or authenticated final PDF. The available 2025 copy contains reviewer comments and an unsigned/date-blank approval sheet; the calculation/design material has a 0.20 m versus 1.0 m torque-arm discrepancy, and its load-cell calibration factor is not independently traceable. The 2024/2025 versions are one likely project lineage, not independent studies.
 
 **Disposition:** Important local dynamometer-design lead, but internal-only and not counted in the 8-local/7-international core RRL. Do not use its calibration/results or ₱24,355 cost as a benchmark. It is a roller dynamometer for an internal-combustion motorcycle, not a steam expander. It does not establish validated low-torque steam-engine measurement; its design concepts may inform candidate instrumentation only after independent verification.
+
+## 2026-12-02 — Sumarna et al. (2026) closed-steam thermal-core comparator
+
+**Source:** Sumarna, H., Ramadhoni, T. S., Ramadhanis, M., Bramanduta, A., & Ausnah, M. S. (2026 online). *An Experimental Study on the Effect of Closed-Steam Pressure as a Thermal Core on the Combustion Characteristics of Used Oil in a Pool Combustion System*. AJARCDE, 11(1), 192–197 (journal PDF pagination also labels pp. 192–197; publisher citation lists pp. 192–197). DOI: https://doi.org/10.29165/ajarcde.v11i1.1479. Full publisher PDF: https://ajarcde-safe-network.org/index.php/index.php/ajarcde/article/download/1479/1164/6130.
+
+**Full-text findings:**
+- The paper explicitly identifies the fuel as **used lubricating oil**, not waste cooking oil (Introduction §1.1; apparatus/method §2.2).
+- It places a sealed steam-containing thermal core in a pool-combustion flame and varies its steam pressure at 1.0, 1.5, and 2.0 bar.
+- It reports flame temperature, thermal-core temperature, 120 g oil consumption time, calculated burning rate, and qualitative flame stability. At 2.0 bar it reports 502.67 °C mean flame temperature, 129.03 °C mean core temperature, and 9.02 g/min burning rate.
+- The authors themselves caution that heat flux, temperature distribution, and transient thermal behavior were not measured, so the mechanism by which the core affects flame behavior remains hypothetical (Introduction §1.2.3).
+- The first pressure entry in Table 1 is blank even though the abstract/text identifies the first treatment as 1.0 bar. The paper reports triplicate temperature readings but does not provide a measurement-uncertainty/calibration analysis in the inspected methods/results. The closed steam core is not a boiler supplying an expander; there is no steam output/flow/quality, shaft torque/speed/power, or fuel-to-shaft efficiency.
+
+**Gap effect:** This is full-text adjacent prior art for a sealed steam thermal core within waste-lubricating-oil combustion. It defeats an unqualified claim that steam-filled/closed thermal elements have never been placed in a waste-oil flame. It does **not** establish a WCO-fired boiler → steam expander → measured shaft-load system, nor does it address controlled burner-inlet WCO temperature. It does not change the current configuration-specific candidate gap.
+
+**Disposition:** Internal gap-validation comparator only. Exclude from the lean core RRL and manuscript bibliography because the feedstock is lubricating oil and the system/output differ. Do not transfer its 1–2 bar values, temperatures, or performance trends as safe operating/design values for the proposed apparatus.
+
+Journal context: the journal's official SINTA profile currently lists SINTA 2 and its announcement states the upgraded accreditation is effective from Vol. 9 No. 1 (2025). This is metadata context only; it does not validate the article's methods or results.
+
