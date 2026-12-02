@@ -1,0 +1,81 @@
+# Facility inquiry drafts — EARIST first, ITDI CED parallel/fallback
+
+**Purpose:** Reduce researcher effort at the facility/budget gate (issues #15 and #16). These are ready-to-edit inquiry drafts, not sent correspondence, approvals, quotations, or evidence of facility access. Do not represent that the project has institutional approval.
+
+## Recommended order
+
+1. **EARIST internal inventory check first.** This is the lowest-friction route because it may identify existing in-kind equipment and avoid an external service/MOA cost. Ask the ME laboratory custodian or department contact for a short inventory/access response. The FY2023 APP is only a procurement plan; the trainer is not assumed to exist or be operational.
+2. **Send the short ITDI CED capability inquiry in parallel or if EARIST cannot support the experiment.** An initial email is simpler than immediately preparing a formal MOA. Request a scoping response and indicative minimum-pilot fee/timeline first. The official ITDI pages list CED at `ced@itdi.dost.gov.ph`, local 2216.
+3. Do not sign an MOA, commit funds, buy equipment, or schedule a pressure test until the scope, safety responsibilities, access, and complete cost are confirmed. The hard budget is ₱40,000 all-in; apply the 2× safety factor to the complete base-case cost (≤₱20,000) unless the researcher explicitly revises that interpretation.
+
+## A. EARIST ME laboratory inventory/access request
+
+**Suggested subject:** BSME thesis inquiry — availability of thermal power trainer and steam/measurement equipment
+
+Dear Mechanical Engineering Laboratory Custodian,
+
+We are a four-member BSME thesis group assessing the feasibility of an experimental study on a waste-cooking-oil-fired boiler and steam expander. The intended useful output is measured mechanical shaft power under a brake/dynamometer load; the project does not include an electrical generator.
+
+May we ask whether the department or institute currently has an operational thermal power plant trainer or another permitted steam-engine/steam-turbine test rig that student thesis groups may access?
+
+If available, could you kindly confirm or share an equipment inventory/specification sheet covering:
+
+1. Boiler/steam-generator make and model, rated capacity, design/working pressure and temperature, current inspection/permit status, and safety devices.
+2. Steam expander type/model, rated speed/power, and steam-consumption or operating data.
+3. Whether the shaft is accessible and whether a brake/dynamometer, torque sensor, and tachometer/encoder are included.
+4. Available pressure, temperature, steam-flow/condensate, fuel-flow, and electrical-power instruments, including calibration status if known.
+5. Whether external WCO-burner integration is permitted, and which approvals or manufacturer/PME reviews would be required.
+6. Booking conditions, technician supervision, allowable student access, and any use or service fees.
+
+We are only conducting a feasibility and cost assessment at this stage. We will not modify, connect, or operate equipment without the required institutional and professional approvals.
+
+Thank you for your time.
+
+Respectfully,  
+[Names of group members]  
+BS Mechanical Engineering  
+[Section / adviser, if appropriate]  
+[Institutional contact details]
+
+## B. ITDI Chemicals and Energy Division (CED) initial capability inquiry
+
+**To:** ced@itdi.dost.gov.ph  
+**Suggested subject:** BSME thesis feasibility inquiry — WCO-fired boiler and measured steam-expander shaft-power test
+
+Dear Chemicals and Energy Division,
+
+We are a four-member Bachelor of Science in Mechanical Engineering thesis group evaluating a proposed controlled experiment using one characterized batch of waste cooking oil (WCO). The intended system is WCO preparation and metered delivery, atomization/combustion, a steam boiler, and a steam expander delivering measured mechanical shaft power to a brake/dynamometer. A generator is excluded.
+
+We found ITDI's official procurement/award/notice-to-proceed records for a horizontal fire-tube steam boiler and understand that CED provides external R&D technical services. We are not assuming that the boiler is currently commissioned, available to external students, or suitable for this test. We would appreciate guidance on whether ITDI could support a preliminary feasibility assessment and, if suitable, a tightly scoped pilot test.
+
+Could CED please advise:
+
+1. Is the horizontal fire-tube boiler installed, commissioned, operational, and potentially available for an external academic project? If possible, may we receive its rated steam capacity, design/working pressure and temperature, fuel/burner arrangement, and operating/safety limitations?
+2. Can CED host or co-supervise a WCO-fired burner/boiler experiment? What fuel acceptance, sample characterization, ventilation, fire protection, pressure-equipment, and institutional documentation would be required?
+3. Does ITDI have an available steam expander/engine, mechanical brake/dynamometer, calibrated torque and speed measurement, and steam/condensate instrumentation? If not, could a group-provided expander or measurement system be considered, subject to your engineering and safety review?
+4. Is direct measurement of shaft torque and rotational speed within the available test scope? We need measured brake power, not an estimate based only on steam mass flow and enthalpy drop.
+5. Would the work require an MOA, or is there a simpler external technical-service route for an initial scoping assessment? What is the minimum likely fee, student discount, documentation, and realistic timeline for a bounded pilot?
+6. Could you identify the appropriate technical contact or arrange a short preliminary discussion before we prepare a formal letter of intent/MOA?
+
+Our total project budget is capped at **₱40,000 for all four members**, and we are applying a conservative **2× budget safety factor**, so the complete base-case estimate must be no more than **₱20,000**. This includes facility/service fees, fuel testing, calibration, transport, fabrication, consumables, inspection, and safety-related costs. We cannot proceed with a service scope that exceeds this limit or requires compromising safety, inspection, or measurement validity.
+
+This is an initial feasibility inquiry only. We are not requesting permission to modify equipment or conduct a test before ITDI's requirements and the applicable PME/DOLE safety route are established.
+
+Thank you for your guidance.
+
+Respectfully,  
+[Names of group members]  
+BS Mechanical Engineering  
+[Institution / department]  
+[Adviser and institutional contact, if appropriate]
+
+## Evidence and limitations to preserve
+
+- EARIST FY2023 APP, p. 54: https://earist.edu.ph/wp-content/uploads/2023/02/EARIST-APP-FY-2023.pdf — planned ₱12M trainer procurement with ₱10M CHED grant; not proof of delivery or access.
+- EARIST President's Corner: https://www.earist.edu.ph/presidents-corner/ — confirms the grant, not trainer commissioning.
+- ITDI Notice of Award: https://itdi.dost.gov.ph/work-with-us/bids-and-awards/notice-of-award/
+- ITDI Notice to Proceed: https://itdi.dost.gov.ph/work-with-us/bids-and-awards/notice-to-proceed/
+- ITDI CED contact: https://itdi.dost.gov.ph/what-we-do/research-and-development-2/chemicals-and-energy-2/cae-contact-us/
+- ITDI Citizen's Charter 2025: https://itdi.dost.gov.ph/images/CitizenCharter/ITDICC03262025.pdf — MOA workflow and fees; published 152-day workflow is a schedule risk, and standardized fees do not list an integrated steam-expander test.
+
+The ITDI award/NTP records establish procurement progress, not current commissioning, serviceability, external-student access, the boiler's exact pressure/capacity, or availability of a steam expander and brake/dynamometer. A positive response must still be reviewed against the complete budget and safety hold points.
