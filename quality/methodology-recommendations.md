@@ -108,6 +108,8 @@ Flash point alone is not a complete safety limit. Assess hot surfaces, vapor spa
 
 Both research responses are **computed engineering quantities**, not quantities to be estimated by ANOVA:
 
+Before calculating specific WCO consumption, express fuel mass rate in kg/h and brake power in kW to obtain kg/kWh; if the measured mass rate is kg/s, multiply by 3600 before dividing by kW.
+
 1. For every synchronized torque/speed sample, calculate brake power using \(P_b(t)=2\pi N(t)T(t)/60\) when \(N\) is rpm. If speed is recorded in revolutions per second, omit the division by 60. Average the instantaneous power samples over the predeclared steady-state window; do not multiply separately averaged torque and speed when both fluctuate.
 2. For each independent run, calculate steady-state system fuel-to-shaft efficiency from measured brake power, the measured mass-consumption rate and as-fired LHV/NCV of every fuel active during the window, and measured auxiliary electrical power for every active load inside the boundary.
 3. Propagate calibration, resolution, repeatability, and other instrument uncertainties through the power and efficiency calculations. Keep measurement uncertainty separate from run-to-run repeatability.
