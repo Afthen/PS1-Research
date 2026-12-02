@@ -248,3 +248,12 @@ The 15 kg/h paper-waste feed and 1 L/h biodiesel feed suggest a single Badak LNG
 - Cross-checked Panadare & Rathod (2015), *Applications of Waste Cooking Oil Other Than Biodiesel: A Review*. Its description of the patented external-combustion steam generator appears to match WO2012178081A1, but the review cites “EP2159212A1, Rohm and Haas (2010)”. That identifier resolves to an unrelated glycerol-purification patent. Treat the review citation as a miscitation and cite the primary WO/US patent family.
 - Gap effect: integrated WCO-capable external-combustion steam-engine architecture is pre-cutoff prior art. The defensible candidate contribution is restricted to controlled, measured WCO inlet-temperature effects on direct brake/shaft power and fuel-to-shaft performance with auxiliary energy accounted for. This remains provisional; no first-system claim is allowed.
 - Disposition: internal patent/gap audit only, not core RRL or current manuscript bibliography. See quality/gap-validation-audit.md and quality/claim-evidence-matrix.md.
+
+ 
+## 2026-12-02 — Earlier waste-oil Rankine / mechanical-power patent
+
+- Followed the patent family citations from WO2012178081A1 to US8344528B2, *Waste oil electrical generation systems* (Terry Edgar Bassett; priority 2009-07-01; US publication 2013-01-01), and its PCT family WO2011003032A2 (publication 2011-01-06).
+- The primary patent specification explicitly defines environmentally hazardous waste oils to include vegetable oils and similar oils used in the food industry. It discloses atomized waste-oil combustion, a waste-oil preheater, working-fluid vaporization, Rankine/external-combustion conversion to mechanical work, condenser and condensate recirculation, and generator coupling. Dependent claims include steam turbine and piston/crankshaft prime movers.
+- This is strong pre-cutoff architecture prior art but not experimental evidence: no WCO-specific test, measured torque × speed, brake/dynamometer curve, controlled inlet-temperature trial, uncertainty, repeatability, or auxiliary-inclusive fuel-to-shaft balance.
+- Combined with WO2012178081A1, the patent record makes system-architecture novelty untenable. The only candidate gap remains controlled measured WCO inlet temperature versus direct brake/shaft power and fuel-to-shaft performance with explicit auxiliary-energy accounting.
+- Added to gap-validation and claim-evidence audits as internal prior art; not added to core RRL or bibliography.
