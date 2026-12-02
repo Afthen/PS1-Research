@@ -33,10 +33,23 @@ Project Study 1 research repository for the design, fabrication, and experimenta
 
 **Important:** This is a partial estimate, not the total prototype budget.
 
-The ₱14,283 figure provisionally includes a three-point WCO-viscosity screening allowance; ITDI must confirm whether the ₱840 Brookfield fee is charged per temperature point. The one-point baseline is ₱12,351 including the 15% reserve. Both figures exclude the boiler/pressure boundary, burner, pump, steam expander, brake/dynamometer, pressure and flow instruments, power analyzer, fabrication, safety inspection/testing, transport, consumables, and equipment not available through EARIST. The all-in cost is **not yet determinable**.
+The ₱14,283 figure provisionally includes a three-point WCO-viscosity screening allowance; ITDI must confirm whether the ₱840 Brookfield fee is charged per temperature point. A broader one-each calibration scenario for torque, speed, pressure, temperature, electrical power, and weighing raises the partial external-service allowance to approximately **₱22,218–₱23,828**, depending on the pressure-gauge category and actual device acceptance. These figures exclude the apparatus itself.
+
+**Conditional whole-project planning scenarios (not quotations):**
+
+| Scenario | Estimated cost |
+|---|---:|
+| EARIST trainer and major instruments confirmed usable | ₱25,000–₱45,000 |
+| Certified steam rig exists, but measurement/control package is incomplete | ₱40,000–₱80,000 |
+| No usable permitted steam rig; pressure system must be sourced/commissioned | ₱150,000–₱300,000+ |
+| **Current working planning figure pending inventory** | **₱60,000–₱90,000** |
+
+A high-priority EARIST asset lead exists: its FY2023 Annual Procurement Plan lists a **Thermal Power Plant Trainer** with ₱12,000,000 ABC (including a ₱10,000,000 CHED grant), scheduled for procurement/delivery milestones in Q2–Q3 2023. This is not proof of delivery, commissioning, present serviceability, or BSME access. Issue [#15](https://github.com/Afthen/PS1-Research/issues/15) tracks the researcher's check. The full conditional assumptions are in the cost register.
+
+The all-in cost remains conditional on the actual inventory, the shaft-power target, and PME-approved pressure-system design.
 
 - **Detailed line items and assumptions:** [quality/research-cost-estimate.md](quality/research-cost-estimate.md)
-- **Inventory status:** EARIST's current ME laboratory inventory, calibration status, serviceability, and student access have not been publicly verified. Do not assume equipment is available until the lab custodian confirms it.
+- **Inventory status:** EARIST's current ME laboratory inventory, calibration status, serviceability, and student access have not been publicly verified. The FY2023 Thermal Power Plant Trainer procurement is a high-priority asset lead, not proof of current availability; do not deduct it from the budget until the lab custodian confirms delivery, commissioning, and access.
 - **Budget rule:** Treat confirmed EARIST facilities as in-kind resources only after written/recorded confirmation; replace estimates with dated quotations as the design and instrument specifications are fixed.
 - **Expander sizing blocker:** The minimum useful shaft-power target is not yet set. Issue [#16](https://github.com/Afthen/PS1-Research/issues/16) asks whether a 5–10 W educational-scale engine is acceptable, whether a practical mechanical load/target is intended, or whether the agent should derive a feasible target range.
 
