@@ -1793,3 +1793,10 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 
 - Typst CI run [46917651273](https://github.com/Afthen/PS1-Research/actions/runs/46917651273) passed compilation and published the proposal preview after the M-117 atomizing-air control and energy-boundary correction.
 - The `typst-preview` branch README identifies source commit `4bccd9303ac025c714eb8a6ef90350efd7dfae96`, matching the current manuscript source. No visual/layout inspection was performed under issue #22.
+
+
+## 2026-12-02 — M-118 expander exhaust/backpressure control
+
+- Cross-checked the controlled-variable list and measurement plan against the steam-expander performance boundary. The manuscript controlled inlet pressure/temperature but did not explicitly define the exhaust/backpressure condition.
+- Added a conditional control: if a condenser is used, hold and record exhaust/condensing pressure and cooling-water inlet temperature/flow (plus outlet temperature for heat-rejection context); if atmospheric exhaust is used, document the fixed unobstructed discharge and ambient pressure. Added corresponding pressure/temperature/flow measurement needs, procedure records, engineering/methodology guidance, cost allowance, and researcher checklist item.
+- No condenser or exhaust configuration is assumed. The actual arrangement remains dependent on the selected expander and facility. Typst CI verification is pending; no visual inspection was performed under issue #22.
