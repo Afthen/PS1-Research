@@ -13,146 +13,84 @@ permissions:
   issues: write
 
 jobs:
-  notify-after-push:
-    if: github.event_name == 'push' && github.ref_type == 'branch'
+  test:
     runs-on: ubuntu-latest
-    concurrency:
-      group: branch-inactivity-${{ github.ref }}
-      cancel-in-progress: true
     steps:
-      - name: Derive the quiet period from researcher feedback
-        id: feedback
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Test cadence and rolling-comment logic
+        run: node --test .github/scripts/branch-inactivity.test.cjs
+
+  wait-for-push:
+    if: ${{ github.event_name == 'push' && github.ref_type == 'branch' }}
+    needs: test
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    concurrency:
+      group: branch-inactivity-wait-${{ github.ref }}
+      cancel-in-progress: true
+    outputs:
+      threshold_seconds: ${{ steps.cadence.outputs.threshold_seconds }}
+      push_started_at: ${{ steps.cadence.outputs.push_started_at }}
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Derive branch-specific median commit interval
+        id: cadence
         uses: actions/github-script@v7
         with:
           script: |
-            const owner = context.repo.owner;
-            const repo = context.repo.repo;
-            const comments = await github.paginate(github.rest.issues.listComments, {
-              owner, repo, issue_number: 23, per_page: 100
-            });
-            const alerts = comments
-              .filter(c => c.user?.login === "github-actions[bot]" && c.body?.includes("[BRANCH IDLE ALERT]"))
-              .slice(-20);
-            const feedback = [];
-            for (const comment of alerts) {
-              const reactions = await github.paginate(github.rest.reactions.listForIssueComment, {
-                owner, repo, comment_id: comment.id, per_page: 100
-              });
-              for (const reaction of reactions) {
-                if (reaction.user?.login === owner && (reaction.content === "+1" || reaction.content === "-1")) {
-                  feedback.push({ at: reaction.created_at, value: reaction.content });
-                }
-              }
-            }
-            feedback.sort((a, b) => Date.parse(a.at) - Date.parse(b.at));
-            const recent = feedback.slice(-10);
-            let threshold = 120;
-            for (const item of recent) {
-              threshold += item.value === "+1" ? -10 : 30;
-            }
-            threshold = Math.max(60, Math.min(600, threshold));
-            core.setOutput("threshold_seconds", String(threshold));
-            core.setOutput("feedback_count", String(recent.length));
-            core.setOutput("feedback_summary", recent.map(x => x.value).join(",") || "none");
-            core.info(`Adaptive quiet period: ${threshold}s; feedback: ${recent.length} (${recent.map(x => x.value).join(",") || "none"})`);
-
-      - name: Wait for the adaptive quiet period
+            const { getThresholdForBranch } = require('./.github/scripts/branch-inactivity.cjs');
+            const pushStartedAt = new Date().toISOString();
+            const cadence = await getThresholdForBranch({ github, context });
+            core.setOutput('threshold_seconds', String(cadence.thresholdSeconds));
+            core.setOutput('push_started_at', pushStartedAt);
+            core.info('Branch ' + cadence.branch + ': median=' + (cadence.medianSeconds ?? 'n/a') + 's; sample=' + cadence.sampleSize + '; source=' + cadence.source + '; wait=' + cadence.thresholdSeconds + 's');
+      - name: Wait for the branch-specific cadence interval
         env:
-          THRESHOLD_SECONDS: ${{ steps.feedback.outputs.threshold_seconds }}
+          THRESHOLD_SECONDS: ${{ steps.cadence.outputs.threshold_seconds }}
         run: sleep "$THRESHOLD_SECONDS"
 
-      - name: Notify if this commit is still the branch head
+  notify-after-push:
+    if: ${{ github.event_name == 'push' && github.ref_type == 'branch' }}
+    needs: [test, wait-for-push]
+    runs-on: ubuntu-latest
+    concurrency:
+      group: branch-inactivity-comment
+      cancel-in-progress: false
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Update the single rolling inactivity comment
+        uses: actions/github-script@v7
         env:
-          GH_TOKEN: ${{ github.token }}
-          REPOSITORY: ${{ github.repository }}
-          BRANCH: ${{ github.ref_name }}
+          PUSH_STARTED_AT: ${{ needs.wait-for-push.outputs.push_started_at }}
+          PUSHED_REF: ${{ github.ref }}
           PUSHED_SHA: ${{ github.sha }}
-          THRESHOLD_SECONDS: ${{ steps.feedback.outputs.threshold_seconds }}
-          FEEDBACK_COUNT: ${{ steps.feedback.outputs.feedback_count }}
-        shell: bash
-        run: |
-          set -euo pipefail
-          encoded_branch=$(jq -rn --arg value "$BRANCH" '$value | @uri')
-          branch_data=$(gh api "repos/${REPOSITORY}/branches/${encoded_branch}" 2>/dev/null || true)
-          if [[ -z "$branch_data" ]]; then echo "Branch no longer exists; no alert."; exit 0; fi
-          head_sha=$(jq -r '.commit.sha' <<< "$branch_data")
-          if [[ "$head_sha" != "$PUSHED_SHA" ]]; then echo "A newer commit superseded this inactivity window."; exit 0; fi
-          commit_date=$(gh api "repos/${REPOSITORY}/commits/${head_sha}" --jq '.commit.committer.date')
-          now=$(date -u +%s)
-          commit_epoch=$(date -u -d "$commit_date" +%s)
-          idle_seconds=$((now - commit_epoch))
-          if (( idle_seconds < THRESHOLD_SECONDS )); then echo "Commit timestamp has not reached the adaptive quiet period."; exit 0; fi
-          marker="<!-- branch-inactivity:${BRANCH}:${head_sha} -->"
-          comments=$(gh api --paginate "repos/${REPOSITORY}/issues/23/comments" --jq '.[].body')
-          if grep -Fq -- "$marker" <<< "$comments"; then echo "This branch head has already been reported."; exit 0; fi
-          idle_minutes=$((idle_seconds / 60))
-          body=$(printf '@Afthen — branch inactivity alert\n\n[BRANCH IDLE ALERT]\n\nBranch: %s\n\nLatest commit: %s — %s UTC\n\nNo newer commit was pushed for at least %s seconds (adaptive threshold: %s seconds; based on %s recent feedback reactions). A later commit starts a new inactivity window.\n\n%s' "$BRANCH" "$head_sha" "$commit_date" "$THRESHOLD_SECONDS" "$THRESHOLD_SECONDS" "$FEEDBACK_COUNT" "$marker")
-          gh api "repos/${REPOSITORY}/issues/23/comments" -f body="$body" >/dev/null
-          echo "Posted branch inactivity notification to issue #23."
+        with:
+          script: |
+            const { scanAndUpdate } = require('./.github/scripts/branch-inactivity.cjs');
+            await scanAndUpdate({
+              github,
+              context,
+              pushStartedAt: process.env.PUSH_STARTED_AT,
+              pushedRef: process.env.PUSHED_REF,
+              pushedSha: process.env.PUSHED_SHA,
+            });
 
   scan-all-branches:
-    if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+    if: ${{ github.event_name == 'schedule' || github.event_name == 'workflow_dispatch' }}
+    needs: test
     runs-on: ubuntu-latest
+    concurrency:
+      group: branch-inactivity-comment
+      cancel-in-progress: false
     steps:
-      - name: Derive the quiet period from researcher feedback
-        id: feedback
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Scan all branches and update the rolling inactivity comment
         uses: actions/github-script@v7
         with:
           script: |
-            const owner = context.repo.owner;
-            const repo = context.repo.repo;
-            const comments = await github.paginate(github.rest.issues.listComments, {
-              owner, repo, issue_number: 23, per_page: 100
-            });
-            const alerts = comments
-              .filter(c => c.user?.login === "github-actions[bot]" && c.body?.includes("[BRANCH IDLE ALERT]"))
-              .slice(-20);
-            const feedback = [];
-            for (const comment of alerts) {
-              const reactions = await github.paginate(github.rest.reactions.listForIssueComment, {
-                owner, repo, comment_id: comment.id, per_page: 100
-              });
-              for (const reaction of reactions) {
-                if (reaction.user?.login === owner && (reaction.content === "+1" || reaction.content === "-1")) {
-                  feedback.push({ at: reaction.created_at, value: reaction.content });
-                }
-              }
-            }
-            feedback.sort((a, b) => Date.parse(a.at) - Date.parse(b.at));
-            const recent = feedback.slice(-10);
-            let threshold = 120;
-            for (const item of recent) {
-              threshold += item.value === "+1" ? -10 : 30;
-            }
-            threshold = Math.max(60, Math.min(600, threshold));
-            core.setOutput("threshold_seconds", String(threshold));
-            core.setOutput("feedback_count", String(recent.length));
-            core.info(`Adaptive quiet period: ${threshold}s; feedback: ${recent.length} (${recent.map(x => x.value).join(",") || "none"})`);
-
-      - name: Scan all repository branches and notify once per stale head
-        env:
-          GH_TOKEN: ${{ github.token }}
-          REPOSITORY: ${{ github.repository }}
-          THRESHOLD_SECONDS: ${{ steps.feedback.outputs.threshold_seconds }}
-          FEEDBACK_COUNT: ${{ steps.feedback.outputs.feedback_count }}
-        shell: bash
-        run: |
-          set -euo pipefail
-          comments=$(gh api --paginate "repos/${REPOSITORY}/issues/23/comments" --jq '.[].body')
-          mapfile -t branches < <(gh api --paginate "repos/${REPOSITORY}/branches" --jq '.[].name')
-          for branch in "${branches[@]}"; do
-            encoded_branch=$(jq -rn --arg value "$branch" '$value | @uri')
-            branch_data=$(gh api "repos/${REPOSITORY}/branches/${encoded_branch}" 2>/dev/null || true)
-            [[ -z "$branch_data" ]] && continue
-            head_sha=$(jq -r '.commit.sha' <<< "$branch_data")
-            commit_date=$(gh api "repos/${REPOSITORY}/commits/${head_sha}" --jq '.commit.committer.date')
-            now=$(date -u +%s)
-            commit_epoch=$(date -u -d "$commit_date" +%s)
-            idle_seconds=$((now - commit_epoch))
-            (( idle_seconds >= THRESHOLD_SECONDS )) || continue
-            marker="<!-- branch-inactivity:${branch}:${head_sha} -->"
-            if grep -Fq -- "$marker" <<< "$comments"; then echo "Already reported: $branch @ $head_sha"; continue; fi
-            body=$(printf '@Afthen — branch inactivity alert\n\n[BRANCH IDLE ALERT]\n\nBranch: %s\n\nLatest commit: %s — %s UTC\n\nNo newer commit was pushed for at least %s seconds (adaptive threshold: %s seconds; based on %s recent feedback reactions). A later commit starts a new inactivity window.\n\n%s' "$branch" "$head_sha" "$commit_date" "$THRESHOLD_SECONDS" "$THRESHOLD_SECONDS" "$FEEDBACK_COUNT" "$marker")
-            gh api "repos/${REPOSITORY}/issues/23/comments" -f body="$body" >/dev/null
-            echo "Posted inactivity notification for $branch."
-          done
+            const { scanAndUpdate } = require('./.github/scripts/branch-inactivity.cjs');
+            await scanAndUpdate({ github, context });
