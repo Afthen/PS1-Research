@@ -1406,3 +1406,10 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - Added elemental-analysis/external-laboratory reporting as a conditional instrument/service requirement. The cost estimate keeps hydrogen/ash analysis unpriced pending a laboratory quote; raw-WCO method suitability and exact reporting basis remain unconfirmed.
 - Corrected the formula to convert as-received GCV to dry basis, and included hydrogen conversion from as-received or dry-ash-free to dry basis. No assumed hydrogen value is used.
 - Typst CI run 46888877696 passed and published the 38-page A4 PDF at source commit 534f11da3faa30fefc89150fa5b4ad74406b3030. Text extraction confirmed the new LHV subsection and formulas. No visual review was performed.
+
+
+## 2026-12-02 — M-98 wording and current preview refresh
+
+- Refined Research Question 1 to distinguish measured physical properties from determined calorific values. The steady-state fuel-energy method now requires a laboratory-determined or calculated as-fired NCV/LHV rather than implying that LHV must be measured directly.
+- Confirmed the basis-explicit GCV/NCV equations state the 2.442 MJ/kg-water latent-heat correction and require GCV/NCV in MJ/kg. No assumed hydrogen content is used.
+- Typst CI run 46889509817 passed and published the current 39-page A4 PDF at source commit 20b74465a29e6c3e06729727f93bb504631b27ff. Extracted text confirms the revised question, LHV wording, and units. No visual review was performed.
