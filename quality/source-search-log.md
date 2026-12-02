@@ -68,3 +68,17 @@
 - The USM-KCC micro-steam-generator lead is unauthenticated and excluded from technical claims.
 - Next search work should focus on forward/backward citation chasing from Saputra (2015), JP2004190935A, JP2007291248A, US6694928B2, and the closest post-2016 WCO boiler studies; then complete the feasibility comparison of a small reciprocating engine and a reaction-arm brake/dynamometer.
 - Do not claim absence of a Philippine study or “first-ever” novelty. The current candidate remains a controlled measured WCO burner-inlet temperature versus brake/shaft power and fuel-to-shaft efficiency at a defined load, with constant WCO mass flow and all auxiliary energy included.
+
+
+## 7. EARIST equipment and budget searches
+
+| Query / record | Finding | Disposition |
+|---|---|---|
+| EARIST FY2023 Annual Procurement Plan, page 54: https://earist.edu.ph/wp-content/uploads/2023/02/EARIST-APP-FY-2023.pdf | Lists a Thermal Power Plant Trainer for Engineering Laboratories with ₱12,000,000 ABC, including a stated ₱10,000,000 CHED grant; Q2 2023 first six milestones and Q3 2023 remaining milestones including delivery/acceptance. | High-priority potential existing asset; APP is a plan, not proof of award/delivery/acceptance/commissioning or BSME access. Researcher verification is tracked in issue #15. |
+| EARIST President's Corner: https://www.earist.education/presidents-corner | Reports securing a ₱10 million CHED grant for the thermal-power trainer. | Confirms grant announcement only; does not prove equipment status or specifications. |
+| EARIST Transparency Seal / procurement disclosures: https://www.earist.education/transparency | Public pages reviewed did not establish the trainer's award, acceptance, commissioning, current operation, or technical specification. | Do not assume availability; ask ME laboratory custodian. |
+| DOST-ITDI Testing and Analysis fees: https://itdi.dost.gov.ph/technical-services-fees/testing-and-analysis/ | Public fees for WCO/fuel characterization tests, including viscosity, density, water/moisture, flash point, acid number, heating value, and CHN. | Indicative fee baseline only; ITDI must confirm method suitability for raw WCO, sample requirements, and LHV derivation. |
+| DOST-ITDI NMD calibration fees: https://itdi.dost.gov.ph/technical-services-fees/nmd-calibration-fees/ | Published calibration fees include load-cell/proving-ring, pressure gauge, non-contact tachometer, digital thermometer, and thermocouple-with-indicator services. | Use only if the selected range/uncertainty is accepted by the lab; published fee does not guarantee suitable low-force calibration. |
+| RS Philippines / element14 Philippines catalogues | Price checks for pressure transmitters/gauges, K-type probes, steam safety valves, and a 6 N force gauge. | Market references only, not quotes. Pressure safety valve price examples are high; pressure equipment must be designed/approved before purchase. |
+
+The resulting conditional project budget is recorded in `quality/research-cost-estimate.md`; it is not a firm all-in quote. The dominant cost dependency is access to a permitted, operational EARIST steam trainer and the ability to use/retrofit it safely.
