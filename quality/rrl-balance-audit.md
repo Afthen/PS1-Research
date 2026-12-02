@@ -64,4 +64,4 @@
 1. Obtain the full Gaitan et al. (2024) ISAT U thesis; catalogue title alone does not establish the technical contents.
 2. Retrieve the full Magnaye et al. (2024) paper and verify its bibliographic details and claims.
 3. Continue searching Philippine institutional repositories for additional direct WCO burner/steam studies, especially the potential USM thesis lead.
-4. Recalculate the local/international count whenever Chapter II is revised. Maintain a local majority after deduplicating research lineages.
+4. Obtain the full ISAT U 2023 BSEE thesis *Used oil Burner with automatic ignition* (Balandra, Calabit, and Fernandez; call no. 0909 B171 2023) and confirm the fuel type. It is not counted as WCO literature until verified.\n5. Recalculate the local/international count whenever Chapter II is revised. Maintain a local majority after deduplicating research lineages.
