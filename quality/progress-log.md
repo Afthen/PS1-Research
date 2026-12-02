@@ -288,3 +288,10 @@ This file is the durable, chronological record of meaningful repository work. Ke
 - Verified `typst-preview` points to the same source commit and the PDF was regenerated: https://github.com/Afthen/PS1-Research/blob/typst-preview/revised_proposal.pdf.
 - Corrected two S1 measurement gaps in Chapter III: wet-steam quality cannot be inferred from saturated pressure/temperature alone, and LHV calculation from HHV requires measured hydrogen content and moisture. Added calorimeter/validated quality measurement and CHNS/O elemental analysis requirements.
 - M-52 and M-53 remain implementation gates pending confirmation of laboratory/facility capabilities; compilation does not establish instrument availability or method validation.
+
+
+## 2026-12-02 — Clarified flash point is not the safe maximum preheat limit
+
+- Added M-54 (S2): flash point is a test-specific flammability indicator and cannot alone establish the safe maximum WCO preheat temperature.
+- Updated the feedstock-property table and temperature-selection procedure to require qualified PME/process-safety review of vapor generation, hot surfaces, oxygen ingress, ignition sources, pressure, and material compatibility.
+- Added the explicit prohibition against setting the maximum preheat temperature solely by choosing a value below the measured flash point.
