@@ -1374,3 +1374,11 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - Expanded the candidate WCO flow-control architecture: variable-speed positive-displacement pump; weigh tank on an isolated frame with thermal standoff and flexible low-force hose connections; no unaccounted return/bypass flow; filtered mass-versus-time slope for PID feedback; raw mass/time, filtered flow, setpoint, and pump command logged.
 - Required independent timed gravimetric verification at or near the burner inlet, at each treatment temperature and operating pressure. Reservoir mass loss alone is not accepted as proof of controlled burner delivery.
 - Updated `quality/methodology-recommendations.md`, the M-01 row in `quality/manuscript-audit.md`, and Phase 03 fuel-delivery, energy-boundary, and uncertainty tasks in `quality/master-execution-plan.md`. M-01 remains open until hardware is selected, calibrated, and demonstrated under actual hot-WCO/downstream-pressure conditions.
+
+
+## 2026-12-02 — USM 2017 micro steam engine method precedent (M-101)
+
+- Retrieved and read the full 27-page project report from the official Universiti Sains Malaysia repository: Mark Selvan A/L Anthony Rogers Louis, *Performance of Micro Steam Engine* (2017).
+- Verified the two-stroke Micro Wobbler engine, LPG-fired 7.5 L boiler, leather rope-brake dynamometer, dual weighing scales, tachometer, force-difference × radius torque calculation, and torque × rpm brake-power calculation. The report states 4.35 W maximum brake power at 4.5 bar and 0.2942 N load; this is not a project target.
+- Classified it as a methods precedent only. It is not WCO prior art and does not support the controlled WCO-inlet-temperature question, auxiliary-inclusive boundary, or calibration/uncertainty claims. Do not use its pressure rating or efficiency results as design benchmarks.
+- Added it to the engineering plan, methodology recommendations, internal literature/source records, claim-evidence matrix, and audit. No manuscript or bibliography changes.
