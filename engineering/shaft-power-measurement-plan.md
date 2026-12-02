@@ -81,6 +81,8 @@ Overall fuel-to-shaft efficiency:
 
 \(\eta_{f\to s} = \frac{P_b}{\dot m_f\,LHV_{WCO}+\sum P_{aux}}\times100\%\)
 
+Use consistent power units in the numerator and denominator: if WCO LHV is in kJ/kg and mass flow is in kg/s, the fuel chemical-energy rate is in kW, so express measured brake power and auxiliary electrical power in kW (or convert all terms to W). The same consistency applies to the steam-side equation when enthalpy is in kJ/kg and steam flow is in kg/s.
+
 where:
 
 - (P_b) is measured brake/shaft power;
