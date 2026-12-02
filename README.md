@@ -1,3 +1,12 @@
+
+
+## Current gates requiring researcher action
+
+- **Issue #15 — facility feasibility:** confirm the EARIST ME laboratory inventory/availability first; ITDI CED capability, fees, and timeline remain an alternative inquiry. No institution has been contacted and no facility has been confirmed.
+- **Issue #22 — manuscript lock:** PDF page/layout review remains prohibited until the manuscript is declared final and explicitly locked. No visual review has been performed.
+- **Issues #23/#24 — branch-inactivity notifier:** implementation PR #24 remains open and unmerged. Its recorded test workflow passed; merge/release is still pending review.
+- **Issue #28 — statistical framing:** researcher decision between a defensible inferential H0/H1 design and exploratory/descriptive framing remains open. No statistical test or sample-size approach has been imposed.
+- **Issue #29 — Typst preview:** manually dispatch Typst CI on `research-hardening` for manuscript source `de281fc230e8dc661086b1981a7368394c620277`. Until a successful run verifies that exact SHA, the published PDF remains at M-124 source `6f53be72f017030c5f5e16139bee5b987fe4ffd2`; M-125–M-134 are not reflected in the PDF. M-135 changes supporting records only.
 # PS1-Research
 
 **Project Study 1 — WCO-fired steam-to-shaft power system**
