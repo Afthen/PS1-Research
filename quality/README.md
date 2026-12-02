@@ -2,6 +2,7 @@
 
 - `master-execution-plan.md`: canonical hierarchical research-development plan, phase status, exit criteria, and execution rules.
 - `researcher-verification-notes.md`: internal researcher/adviser decisions and verification checklist; deliberately excluded from the submission PDF.
+- `facility-inquiry-drafts.md`: ready-to-edit EARIST inventory and ITDI CED capability/fee/timeline inquiry drafts for the open facility/budget gate; drafts are not sent correspondence or evidence of access.
 
 This directory contains review records, not substitutes for the manuscript or source evidence.
 
