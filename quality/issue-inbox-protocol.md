@@ -25,6 +25,10 @@ When a researcher adds a message to an issue that already has an `[AGENT REPLY]`
 
 All project correspondence must be routed through GitHub Issues, not the ChatGPT chat interface. This includes acknowledgements, progress reports, decisions, questions, blockers, commit references, and verification results. Use the `[AGENT REPLY]` marker for every agent-authored comment. Use chat only when required by the platform or when the researcher explicitly asks for a chat response.
 
+## Dashboard rule
+
+Keep `README.md` as a compact dashboard, not a narrative report. Show only current status, active blockers/next actions, key project metrics, and links to the authoritative records. Move technical explanations, evidence summaries, decision history, and detailed progress into their dedicated documents or issues. Do not duplicate long sections from `PROJECT_CONTEXT.md`, the execution plan, or audit files in the README. A dashboard should remain scannable at a glance.
+
 ## Agent polling rule
 
 While an agent session is actively working on this repository, the agent must:
