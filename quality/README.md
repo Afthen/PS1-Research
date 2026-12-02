@@ -4,7 +4,7 @@
 - `researcher-verification-notes.md`: internal researcher/adviser decisions and verification checklist; deliberately excluded from the submission PDF.
 - `facility-inquiry-drafts.md`: ready-to-edit EARIST inventory and ITDI CED capability/fee/timeline inquiry drafts for the open facility/budget gate; drafts are not sent correspondence or evidence of access.
 
-This directory contains review records, not substitutes for the manuscript or source evidence.
+The manuscript source is now aligned with the approved shaft-output contract. This directory contains review records, not substitutes for the manuscript or source evidence.
 
 - `citation-audit.md`: bibliographic existence, metadata, and source-verification register.
 - `rrl-balance-audit.md`: Philippine/international source count, ten-year recency cutoff, source classifications, and evidence-tier limits.
@@ -25,5 +25,5 @@ Findings should be updated in place when corrected. Every material finding shoul
 - `authorship-audit.md`: text-only prose-quality review and authorship-provenance requirements; it is not an AI-detector score.
 
 - `progress-log.md`: chronological record of repository changes, verification, and next work.
-- `../scripts/optimize-rrl-columns.py`: PDF-based three-column RRL optimizer; install `../scripts/requirements-layout.txt`, then run it against the latest compiled PDF (the current RRL tables occupy pages 12–16; pass `--start-page`/`--end-page` if pagination changes). Its output is a candidate; do not run visual/layout validation until the researcher declares the manuscript final and locked (issue #22), then include it in the single final-production visual pass.
+- `../scripts/optimize-rrl-columns.py`: PDF-based three-column RRL optimizer; install `../scripts/requirements-layout.txt`, then run it against the latest compiled PDF (RRL page ranges are build-dependent; determine them from the current PDF before using `--start-page`/`--end-page`). Its output is a candidate; do not run visual/layout validation until the researcher declares the manuscript final and locked (issue #22), then include it in the single final-production visual pass.
 
