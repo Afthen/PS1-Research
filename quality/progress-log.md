@@ -2075,3 +2075,10 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - Rechecked the open issue inbox. Only issue #15 (researcher-side facility/inventory action) and issue #28 (H0/H1 decision) remain open. No new researcher instruction was present.
 - Verification: fetched the updated files after each write; no manuscript source changed, so no new Typst build or visual inspection was claimed. The latest preview remains run [46940625338](https://github.com/Afthen/PS1-Research/actions/runs/46940625338), source commit `9d91f2f5834cc01d22e9219fe3cc979e4a5f9581`.
 - Remaining: continue Phase 04.6.3 sentence-level claim verification; do not close #15 or #28 without the required external confirmation/researcher decision.
+
+
+## 2026-12-03 — M-133 calorimeter sample-branch flow accounting reconciled
+
+- Rechecked the M-133 finding in `quality/manuscript-audit.md`: a calorimeter sample branch upstream of the main steam-flow meter diverts steam that does not reach the expander, so an upstream meter would overstate expander-inlet flow.
+- The manuscript, engineering measurement plan, methodology recommendations, and researcher checklist already require the main-flow meter downstream of the sample takeoff or quantified subtraction of the diverted sample over the same interval. Added M-133 explicitly to the Phase 04 plan and canonical context; no new manuscript edit was required.
+- Verification: source documents fetched from `research-hardening`; no Typst build or visual inspection was needed because manuscript source did not change.
