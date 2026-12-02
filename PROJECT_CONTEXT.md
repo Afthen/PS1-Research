@@ -317,3 +317,12 @@ The latest successful Typst build is run 46722204542 at commit `4f80ad5507668f44
 Methodology hardening has replaced the arbitrary three-to-five final replicate target with an a priori power-analysis requirement; added candidate continuous fuel-mass-flow control, true-power measurement of auxiliary loads, HHV/LHV separation, water/steam mass-balance closure, independent-run definitions, and a JCGM-based uncertainty framework. These are manuscript requirements and candidate methods, not yet confirmed apparatus capabilities or adviser-approved final procedures.
 
 The citation register verifies source existence and basic metadata to varying levels, but claim-by-claim support is not complete. Abstract-only sources, catalogue records, and restricted thesis chapters are explicitly marked. The adversarial audit currently tracks 38 findings, including unresolved major engineering, safety, methodology, source-access, and novelty issues. The next work must prioritize full-text retrieval, final research-scope validation, and resolution of S1 findings before merging `research-hardening` into `main`.
+
+## 2026-12-02 — Persistent workflow and preview requirements
+
+- Work is committed directly to `research-hardening` as each coherent change is completed; do not rely on a local working directory as the only copy.
+- Keep this continuity file, audit records, and the progress log in GitHub. Chat status updates should remain brief; record technical detail in the repository.
+- GitHub Pages is not a viable default for this private repository on GitHub Free. Do not change repository visibility to public merely to enable Pages.
+- The Typst CI workflow publishes the successful `manuscript/revised_proposal.pdf` output to an orphan `typst-preview` branch. The branch is intentionally disposable/generated and contains only the latest PDF and its source-commit pointer. GitHub's PDF viewer is the intended preview interface.
+- Preview URL: https://github.com/Afthen/PS1-Research/blob/typst-preview/revised_proposal.pdf
+- The first preview deployment is not yet verified. Check the Actions run and open the PDF URL after the workflow completes.
