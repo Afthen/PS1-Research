@@ -75,7 +75,7 @@ Search both exact phrases and functional synonyms across:
 - Boiler / steam generator / steam production / steam engine / steam turbine / shaft power / brake dynamometer / torque / speed / water-boiling test / steam quality.
 - Fuel mass-flow / atomization / combustion stability / thermal efficiency / auxiliary power / system energy balance.
 
-For every close source, inspect backward references and forward citations. Record search date, query, repository/index, result, access level, and why it is or is not a direct comparator. Do not interpret a failed search or restricted record as evidence that a study does not exist.
+For every close source, inspect backward references and forward citations. Record search date, query, repository/index, result, access level, and why it is or is not a direct comparator. The representative query/outcome record is maintained in `quality/source-search-log.md`; it must be expanded as searches continue. Do not interpret a failed search or restricted record as evidence that a study does not exist.
 
 **Stop rule:** Once the defined source universe, query log, institutional-repository coverage, backward/forward citation chasing, and disposition of the highest-impact inaccessible leads are documented, decide whether to retain the bounded gap provisionally or pivot. Do not keep searching indefinitely for reassurance.
 
