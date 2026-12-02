@@ -551,3 +551,8 @@ The Transparency Seal's accessible FY2023 Award Notice Abstract list contains se
 ### 2026-12-03 — M-141 Chapter I WCO-property variability citation
 
 The M-97 source check is now implemented in Chapter I. Awogbemi and Von Kallon (2024), *International Journal of Ambient Energy*, 45(1), Article 2345253, DOI 10.1080/01430750.2024.2345253, is cited after the sentence on repeated heating, food contamination, oxidation, water contamination, and storage-related changes in WCO properties. The full open-access publisher text directly discusses frying-related oxidation, hydrolysis, thermal degradation, polymerization, food contamination, moisture/material contamination, and source/usage/storage variability. It is background support only, not a burner-performance study or core RRL row. Khalighi et al. (2025) is also now cited for the viscosity-temperature trend. The 8-local/7-international core remains unchanged; the bibliography now contains 44 entries.
+
+
+### 2026-12-03 — Saputra (2015) transparency disclosure
+
+The previously internal-only Polsri thesis is now cited in the manuscript's prior-research paragraph and transparency note, with a full bibliography entry. The disclosure is limited to the official abstract: a literature-study/design method and kerosene/WCO blend scenarios. Chapters III–IV remain restricted; the reported 40.55% efficiency and 7.692 J/s output are not adopted as experimental benchmarks. The source is pre-cutoff prior art, not a core RRL study; companion theses remain internal-only.
