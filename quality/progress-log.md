@@ -1120,3 +1120,12 @@ Commits: README `b3d95967055d4b034574dc1243bc68c1bcb8eb0f`; cost register `ebb86
 - It reports 500 mL water heating from 30 °C to 100 °C in 8–9 minutes (~270 W water-heating rate), ~100 mL WCO per hour, and tissue/spiritus startup tests. The blower/controller intermittently stops.
 - It does not measure WCO temperature at an atomizer inlet, controlled fuel-temperature levels, blower electrical power, a complete energy balance, steam pressure/flow, or shaft power. Its 270 W is calculated water-heating rate, not burner/shaft output; the 100 mL/h and thermal-efficiency claims lack a transparent fuel-energy calculation.
 - Logged as internal-only in the claim-evidence matrix, gap audit, and source-search log; no core RRL or bibliography change.
+
+
+## 2026-12-02 — Add two UNTAG abstract-only WCO-preheater records to transparency note
+
+- Added official UNTAG Cirebon records for Marwanto (2025, eprint 243) and Wibowo (2025, eprint 280) to the manuscript's concise prior-art transparency note and bibliography. They remain abstract-only and are not counted in the 8-local/7-international core RRL.
+- Limited the manuscript statements to the abstracts' reported WCO-preheater stove, chamber/tungku temperatures, and water-boiling tests. Explicitly state that they do not establish measured atomizer-inlet WCO temperature, fuel mass flow, steam/shaft output, or auxiliary-inclusive efficiency.
+- Bibliography count increased from 31 to **33**. Rechecked all 33 references against in-text use, including the new records and institutional aliases; all 33 have an in-text use, with no uncited or missing reference found.
+- Core RRL remains 8 Philippine/local + 7 international. Full-text access and possible Marwanto/Wibowo/Purnomo project-lineage overlap remain unresolved; do not count them as independent core studies.
+- A fresh Typst CI run and final reference-page visual review are required because the two references may change pagination.
