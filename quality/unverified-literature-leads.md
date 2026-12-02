@@ -212,3 +212,18 @@ The official catalogue confirms a local engineering thesis about a used-oil burn
 - **Evidence/access:** The official repository record is indexed, but the page returned HTTP 403 in this audit; only the institutional abstract metadata is available. The full thesis has not been retrieved or inspected.
 - **Relevance:** Direct local prior art for a kerosene/WCO-blend-fired mini steam-power plant with a turbine and generated mechanical/electrical power. It is not evidence of a 100% WCO-fired engine, controlled WCO inlet temperature, controlled fuel mass flow, or a shaft brake test.
 - **Disposition:** Retain as pre-cutoff internal prior art only; do not include in the current RRL or submission bibliography. Do not adopt its efficiency or output values as benchmarks. The existence of this thesis means the project cannot claim that WCO/kerosene blends have never been used in a local mini steam-power plant. A narrower candidate may be a controlled single-source WCO temperature experiment with direct shaft-load measurement, but that gap remains unverified pending broader search and any available full-text review.
+
+
+### Additional pre-cutoff Polsri WCO pressure-stove theses (2014)
+
+**Reni Afriyani (2014), *Efisiensi Termal Kompor Tekan Minyak Jelantah (Pengaruh Rasio Optimal Campuran Minyak Jelantah dan Kerosin)***
+- Official repository: https://eprints.polsri.ac.id/94/
+- Abstract describes a pressurized stove and tests WCO/kerosene volume ratios 0:100, 20:80, 40:60, 60:40, 80:20, and 100:0. It reports highest thermal efficiency of 43% at 20:80 WCO/kerosene, then 34%, 32%, and 29% at 40:60, 60:40, and 80:20. The abstract does not state the 100:0 result.
+- It is pre-cutoff and not a steam/shaft-power system. It is local prior art for pressurized WCO/kerosene stove testing; do not use the abstract's efficiency values as comparable boiler/engine efficiency.
+
+**Dwi Lia Ningsih (2014), *Campuran Minyak Jelantah dan Kerosene sebagai Bahan Bakar Alternatif Ditinjau dari Performansi Pembakaran pada Kompor Tekan***
+- Official repository: https://eprints.polsri.ac.id/863/
+- Abstract describes pressurized-stove combustion and tests WCO/kerosene volume ratios from 100:0 through 50:50. It reports that the 50:50 mixture had properties approaching kerosene, including density 0.851 g/mL, viscosity 30.637 (unit as reported), flash point 38 °C, smoke point 51 mm, and heating value 11,568.97 cal/g.
+- It is pre-cutoff, not a boiler or steam-engine study. Retain as internal local pressure-stove/blend prior art only.
+
+These records reinforce that WCO/kerosene pressure-stove blends and their combustion/thermal-performance characterization predate the current proposal. They are not included in the ten-year RRL and do not establish the proposed controlled WCO-temperature-to-shaft-power relationship.
