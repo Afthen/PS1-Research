@@ -15,6 +15,7 @@ Findings should be updated in place when corrected. Every material finding shoul
 - `claim-evidence-matrix.md`: what each source actually supports and what it does not establish.
 - `gap-validation-audit.md`: falsifiable gap hypothesis, closest prior art, search protocol, stop rule, and pivot criteria; includes pre-cutoff prior art excluded from the RRL.
 - `source-search-log.md`: dated exact queries, repositories/patents searched, outcomes, evidence levels, and remaining search limitations.
+- `cost-estimate.md`: conditional PHP research budget, EARIST thermal-power-trainer asset lead, price references, calibration/test fees, and pressure-equipment compliance costs.
 
 - `unverified-literature-leads.md`: potentially relevant grey-literature items that must be authenticated before citation.
 
