@@ -67,3 +67,13 @@ This file is the durable, chronological record of meaningful repository work. Ke
 - Updated the citation audit and claim-evidence matrix, and added finding M-40 to the manuscript audit. No manuscript wording was changed because the existing synthesis already acknowledges WCO steam production and the WBT limitation.
 - Sources inspected: https://ojs.ummetro.ac.id/index.php/turbo/article/download/4106/pdf/10467 and https://ojs.ummetro.ac.id/index.php/turbo/article/view/4106/.
 - Remaining: resolve the byline spelling from an author-controlled record; continue claim-by-claim checks and retrieval of restricted/local theses.
+
+
+## 2026-12-02 — Regulatory applicability review for the pressurized-steam concept
+
+- Rechecked the official Supreme Court E-Library text of DOLE Rule 1160 and Department Order No. 74-05.
+- Rule 1161(1) defines a steam boiler as a closed vessel intended to generate steam/vapor above atmospheric pressure using fire, combustion products, electricity, or another heat source. Rule 1162(1) states that no boiler may be installed or operated without a permit; Rule 1162(3) provides for locally fabricated boiler applications with design drawings, calculations, and specifications; Rule 1162.01 adopts the latest revision of listed standards including ASME BPVC.
+- The proposed combustion-heated closed vessel for pressurized steam appears to fall within the definition on its face. The 2005 Department Order amends the inspection/testing provision, so the 2001 text must be read with that amendment.
+- Added M-41 (S1) and a mandatory regulatory hold point to the methodology recommendations. This is a documentary interpretation, not a binding DOLE determination or PME approval.
+- No fabrication, pressure test, or firing trial should proceed until the DOLE Regional Office and a licensed PME establish the classification, permit, code, inspection, and testing route. Do not assume a small-scale or academic exemption.
+- Official texts: https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/10/39869 and https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/11/52457.
