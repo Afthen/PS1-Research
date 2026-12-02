@@ -153,3 +153,10 @@ This is a measurement check, not a claim that every term is useful output. Blowd
 The proposed system's intended closed-vessel generation of steam above atmospheric pressure by combustion appears to meet the definition of a steam boiler in DOLE Rule 1161(1). Rule 1162(1) states that no boiler may be installed or operated without a permit; Rule 1162(3) sets an application route for locally fabricated boilers, and Rule 1162.01 adopts the latest revision of the listed construction/inspection standards, including ASME BPVC. Rule 1162.02 inspection/testing provisions were amended by DOLE Department Order No. 74-05. The exact category and approval route for the student prototype remain for DOLE and a licensed PME to determine.
 
 **Mandatory hold point:** Before fabricating or operating any pressure-containing steam vessel, obtain written guidance from the DOLE Regional Office and professional determination of the applicable code, design category, permit, inspection, and test requirements. Do not presume an exemption based on small scale, low pressure, or academic use. A homemade pressure vessel or a successful informal leak test is not an acceptable substitute for regulatory clearance and code-compliant engineering review.
+
+
+## Steam quality and LHV measurement requirements
+
+- Pressure and temperature at saturation do not determine wet-steam quality. The protocol must use a suitable calorimeter or validated mass/energy method if wet steam is possible; do not assume dryness fraction $x=1$.
+- If the facility cannot determine steam quality, the researchers must revise the measurement/energy-balance method or explicitly limit the efficiency claim.
+- Deriving LHV from HHV requires measured elemental hydrogen content and moisture on a consistent basis. Add CHNS/O analysis (or another validated hydrogen-content method) to feedstock characterization; do not calculate LHV from an assumed literature hydrogen fraction.
