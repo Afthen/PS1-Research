@@ -12,6 +12,14 @@ The revised candidate energy-conversion chain is:
 
 The shaft is the final useful output. The project does not include an electrical generator or grid connection. The steam expander may be a small reciprocating engine or an impulse turbine; the type is not selected yet.
 
+The primary steady-state system fuel-to-shaft efficiency is:
+
+\[
+\eta_{ss} = \frac{P_{brake}}{\sum_j \dot m_{f,j} LHV_j + \sum_k P_{aux,k}}\times100\%
+\]
+
+Here `j` indexes every fuel consumed during the steady-state window (WCO and any pilot/co-fuel), and `k` indexes every external electrical auxiliary operating during that same window. Use `P_brake` and each `P_aux,k` in kW, fuel mass rates in kg/s, and as-fired LHV/NCV in kJ/kg so all denominator terms are kW. All terms must use the same synchronized integration window. Label the result WCO-to-shaft only if WCO is the sole steady-state fuel; if another fuel continues, include it and label the result mixed-fuel fuel-to-shaft efficiency.
+
 ## 1A. WCO feedstock pre-processing (controlled preparation)
 
 Apply one preparation sequence to the entire experimental batch before splitting it among the temperature treatments:
