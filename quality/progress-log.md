@@ -1813,3 +1813,15 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - Identified that the safety section required combustion-product capture but did not specify verification of furnace draft/combustion-chamber pressure where the selected burner/boiler relies on controlled or negative draft.
 - Added a conditional control and safety gate: maintain and record the manufacturer/PME-approved pressure band with a suitable low-range differential-pressure instrument; stop on loss/reversal of required draft. If the design is not draft-controlled, document the chamber/exhaust arrangement. No universal setpoint is invented.
 - Updated the manuscript, M-119 audit, Phase 04 tracker, engineering measurement plan, methodology recommendations, cost estimate, README, project context, and researcher verification checklist. Typst CI verification is pending; no visual inspection was performed under issue #22.
+
+
+## 2026-12-02 — M-119 furnace-draft/combustion-chamber pressure control
+
+- Added a conditional furnace-draft/combustion-chamber pressure control to the manuscript. If the selected burner/boiler requires controlled or negative draft, maintain and record the manufacturer/PME-approved pressure band with a suitable low-range differential-pressure instrument; stop operation on loss or reversal of required draft according to the approved safety procedure. If the design is not draft-controlled, document the chamber/exhaust arrangement. No universal draft setpoint is assumed.
+- Reconciled the controlled-variable table, instrument table, trial procedure, safety section, engineering measurement plan, methodology recommendations, cost register, and researcher verification checklist. The differential-pressure channel remains conditional and unpriced pending the selected burner/boiler and manufacturer/PME review.
+
+## 2026-12-02 — M-119 Typst preview verification
+
+- Typst CI run [46918971560](https://github.com/Afthen/PS1-Research/actions/runs/46918971560) passed compilation, artifact upload, and preview publication.
+- The `typst-preview` branch README identifies source commit `8f6045db315419bd192f2e9aeb3a554d696de432`; the current manuscript blob matches that source. No visual/layout inspection was performed under issue #22.
+- Updated the README dashboard, canonical project context, and Phase 07 preview record. No numeric draft setpoint or unverified apparatus requirement was introduced.
