@@ -329,6 +329,14 @@ The three records are likely related design/materials/fabrication/testing stages
 - Disposition: M-83, S2, internal abstract-only prior-art lead; no core RRL or bibliography change. Full-text retrieval and apparatus clarification remain desirable.
 
  
+### 2026-12-02 — M-83 public full-text retrieval refresh
+
+- Rechecked the publisher's IndianJournals.com article page for Hussain and Singh (2022), DOI 10.5958/0976-4763.2022.00004.6. It exposes the bibliographic record and abstract (11-page article metadata) but no downloadable full text in the public page/session: https://indianjournals.com/article/jbf-13-1-004.
+- The abstract confirms WCO-derived biodiesel blended as B10/B20 with petroleum diesel and says the blends were used in a boiler; it mentions plant-efficiency-versus-load, load-versus-brake-power, and BSFC plots. It does not define the apparatus, “load,” brake-power measurement point, or whether the power is from a steam expander, an engine, or another prime mover.
+- NIT Srinagar's official faculty profile lists Nasir Hussain's matching M.Tech dissertation title under supervision, joining November 2020 and awarded December 2022, but provides no dissertation file: https://nitsri.ac.in/Pages/FacultyProfile.aspx?nDeptID=e&nEmpID=eks.
+- Exact-title/DOI, institutional-domain, author, and PDF searches did not surface a lawful public full text. An unrelated Scribd thesis with a similar author/institution context was rejected because its title and apparatus do not match this paper; do not conflate the records.
+- Disposition: public-only retrieval is exhausted for now. Keep M-83 abstract-only/internal, outside the 8/7 core RRL and bibliography. No prime mover, steam expansion, dynamometer, or direct torque × speed measurement may be inferred. Reopen only if an authenticated full text becomes publicly available.
+
 ### 2026-12-02 — Pepito et al. (2026) full-text review and auxiliary-boundary check
 
 - Retrieved the full open-access publisher PDF: https://ie.rlsociety.org/index.php/ie/article/download/44/24.
