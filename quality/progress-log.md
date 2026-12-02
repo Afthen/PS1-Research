@@ -2058,7 +2058,7 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 
 ## 2026-12-03 — M-142 prior-art disposition reconciliation
 
-- Reconciled the manuscript audit (M-71/M-435), source-search log, and citation-audit cluster record after Saputra (2015) was added to the manuscript. Only Saputra is cited in the transparency note; the five companion Polsri theses remain internal-only. The source is abstract-level, pre-cutoff prior art and is not a core RRL study or a performance benchmark.
+- Reconciled the manuscript audit (M-71/M-142), source-search log, and citation-audit cluster record after Saputra (2015) was added to the manuscript. Only Saputra is cited in the transparency note; the five companion Polsri theses remain internal-only. The source is abstract-level, pre-cutoff prior art and is not a core RRL study or a performance benchmark.
 - Commits: manuscript audit `da44059310f1b2865185aab95d3974d1bb9d8ccf`; source-search log `d12cf112fe90a53a68988e8fcc5197fc7f261d81`.
 
 
