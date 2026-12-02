@@ -40,6 +40,7 @@ Each phase is recursively decomposable. A child task may be decomposed further w
 - **00.4 Branch reconciliation:** Compare development branches with `main`; identify unique changes, conflicts, and recoverable work.
 - **00.5 Disposition:** Assign each file a reasoned treatment: preserve, organize, archive, replace after verification, or remove only when proven obsolete/reproducible.
 - **00.6 Baseline report:** Record the authoritative manuscript, branch strategy, known defects, and safe consolidation plan.
+- **00.7 Inbox intake and scheduling:** Read every new researcher issue and its full comment thread, acknowledge it, classify its priority/dependencies, and place the requested work into the appropriate existing phase/subphase with a concrete deliverable and acceptance criterion. Do not immediately abandon the active task to execute a newly received low-level issue; queue it in the plan and resume work in phase order. Reprioritize only when the issue is explicitly blocking, creates a safety/validity dependency, or the researcher explicitly directs a priority change.
 
 **Exit criteria:** Every relevant file has a known purpose and provenance; all useful branch work is accounted for; no source material is destroyed or silently discarded.
 
