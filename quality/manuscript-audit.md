@@ -408,3 +408,14 @@ The researcher asked whether WCO pre-processing (e.g. filtration and distillatio
 **Candidate fixed sequence:** quiescent settling/gravity separation → decanting → coarse filtration → fine filtration selected from pump/nozzle requirements → controlled dehydration with safe vapor handling → homogenization and sealed storage. Record mass at each stage, raw/conditioned moisture and insoluble solids, and final fuel yield. Apply the same preparation to the whole batch before splitting it among temperature treatments.
 
 **Distillation decision:** Full oil distillation/refining is not a default requirement for direct combustion. Controlled water removal (including possible vacuum dehydration) is distinct from fractionating/distilling the oil itself. Add more intensive treatment only if a measured contaminant or pilot failure justifies it; do not add biodiesel-refining operations by habit. The preparation protocol is a controlled condition, not another independent variable.
+
+
+### M-63 — S1: additional WCO power-generation and fuel-conditioning patent prior art
+
+The patent search identified three additional disclosures that must be included in the internal prior-art analysis:
+
+- **US6694928B2 (2004), *Combustion of fats and oils*:** describes filtered WCO combustion in an oxygen-enriched compression-ignition engine, with engine shaft power to a generator and hot exhaust raising steam for a steam turbine/generator. The patent reports a WCO trial at 10.5 kWe with relative fuel/emissions/exhaust data. It is not a WCO-fired external-combustion boiler; steam is recovered from the engine exhaust.
+- **JP2007291248A (2007):** describes sieving WCO, holding near 40 °C, heating to about 90 °C and separating reformed-oil fractions, then blending with separately treated waste lubricating oil for internal/external engines including steam boilers. It is not single-source raw WCO.
+- **JP2009079082A (2009):** describes high-pressure pump/jet-nozzle cavitation dispersion of a fuel-oil/WCO blend, with a thermometer and controller limiting blend-tank temperature to 50 °C (preferably 40 °C). The power-generation embodiment uses a diesel engine/generator; tank blend temperature is not burner-inlet preheat temperature.
+
+**Disposition:** These are pre-cutoff patent disclosures and internal prior art, not RRL sources or proof of experimental performance. They defeat broad claims about WCO power generation, steam recovery, WCO fuel conditioning, and temperature-controlled blend processing. They do not establish the specific proposed relationship between measured single-source WCO burner-inlet temperature and brake/shaft output from a WCO-fired boiler/steam expander. The bounded gap remains provisional and must not be expressed as a first-ever claim.
