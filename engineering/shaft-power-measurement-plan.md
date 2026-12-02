@@ -136,29 +136,29 @@ For a **50 mm effective reaction arm**, the corresponding load-cell force is app
 
 **Preliminary recommendation:** use a reciprocating engine and a reaction-arm brake/dynamometer as the default design path; retain an impulse turbine only if a verified available unit offers a materially better output/measurement/safety envelope. Do not copy the 4 bar or 5 kg/cm² reference operating pressures. The actual pressure must be derived from the selected engine and a qualified pressure-vessel design review.
 
-**Provisional target recommendation — derived under researcher authorization in issue #16; awaiting researcher approval:**
+**Superseded preliminary target recommendation — retained for provenance only:**
 
-Recommend a **minimum sustained brake-power target of 50 W**, with a **design/validation envelope of approximately 50–90 W** at a selected, repeatable shaft operating point. Treat 90 W as an upper comparison/aspirational level, not a guaranteed result. Do not use 5–10 W as the project target unless facility or expander constraints force a documented downscale.
+The earlier 50 W minimum / 50–90 W envelope was a preliminary recommendation based on commercial educational-engine and institutional-trainer comparisons. The researcher has since replaced that fixed target with a different optimization objective: **maximize the highest defensible sustained brake/shaft power permitted by the complete budget, verified equipment, and safe operating envelope**. Do not use 50 W as a minimum, 90 W as a target, or linear steam-consumption extrapolations as a sizing basis.
 
-Rationale:
-- The Kinetics TH23 vendor specification is a 5 W reciprocating engine at 1200 rpm and 1 kg/h saturated-steam consumption at 4 bar; the generator is rated only 2.5 W. The ESSOM TH120 specification gives approximately 7 W mechanical at 2000 rpm, with a spring-balance mechanical brake. These demonstrate that 5–7 W is an educational miniature scale, not a compelling target for a full student-built WCO-fired boiler/expander.
-- The Philippine ASCOT 2022 procurement specifies a complete steam-engine trainer at approximately 90 W and 2000 rpm with a band-brake dynamometer, torque/speed/power display, steam-state measurement, condensate measurement, and DAQ. This is a relevant local engineering benchmark, not a component quote or an obligation to match its turnkey apparatus.
-- A 50 W minimum is about 56% of that 90 W benchmark and 7–10 times the 5–7 W miniature engines. It is large enough to make the mechanical output materially distinguishable while remaining below the institutional trainer scale. It is a feasibility target, not evidence of novelty.
+### Current optimization constraints (issue #16)
 
-Measurement sizing illustration:
-- At 2000 rpm, 50 W requires (T=0.239\,\mathrm{N\,m}); 90 W requires (T=0.430\,\mathrm{N\,m}).
-- At 1000 rpm, 50 W requires (T=0.477\,\mathrm{N\,m}); 90 W requires (T=0.859\,\mathrm{N\,m}).
-- With a 100 mm effective reaction arm, these correspond to force readings of about 2.39–8.59 N. A calibrated 0–20 N force transducer/load cell with ≤0.01 N display resolution is a plausible starting specification, subject to its actual accuracy, creep, hysteresis, thermal isolation, overload rating, and calibration certificate. This is not yet a selected instrument.
-- The resulting torque range is roughly 0.24–0.86 N·m over 1000–2000 rpm. A direct inline torque transducer should cover this range with suitable overload margin and resolution if it is more economical/available than the reaction-arm system.
-- A 50–90 W brake dissipates the same 50–90 W as heat continuously. Brake surface temperature, guarding, friction stability, and heat rejection still require design and measurement; the load is modest but not negligible.
+- Absolute all-in project ceiling: **₱40,000**.
+- Budget safety factor: **2×**.
+- Conservative interpretation pending clarification: complete base-case all-in estimate ≤**₱20,000**, so the 2× risk-adjusted estimate remains ≤₱40,000.
+- Count fuel characterization, calibration, transport, fabrication, consumables, inspection, safety services, and all other project costs inside the base-case estimate before applying the factor.
+- Maximize power only among configurations that meet pressure-equipment/legal safety, burner/combustion safety, shaft guarding, overspeed protection, brake heat rejection, calibrated measurement, and institutional permission constraints.
+- No unverified EARIST asset, unapproved burner retrofit, or unpriced pressure component may be treated as free.
 
-Steam/boiler duty remains a major uncertainty:
-- TH23's stated 1 kg/h at 5 W implies 0.20 kg/h per mechanical watt for that particular miniature system. A simple linear scale to 50–90 W would imply 10–18 kg/h. This is only a conservative order-of-magnitude screening extrapolation from one vendor specification; it is not a validated specific-steam-consumption law and must not be used as a boiler design value.
-- The ESSOM TH120's approximately 7 kg/h figure is boiler equivalent evaporation/capacity, not a clearly stated engine steam-consumption rate. Do not treat it as 7 kg/h actual engine demand.
-- Before fixing boiler duty or fuel rate, obtain an actual candidate expander's steam-consumption map or measure steam mass flow during a qualified pilot. Calculate the boiler heat input from measured feedwater/steam enthalpy rise and losses; derive WCO fuel rate from the characterized batch LHV and measured boiler performance.
-- The TH23's 4 bar and TH120's 5 kg/cm² ratings are vendor-specific reference conditions, not proposed operating pressures. The selected engine envelope and PME/DOLE determination control the eventual pressure design.
+### Required derivation sequence
 
-Decision status: **recommendation only; awaiting researcher approval and budget/facility feasibility**. The researcher has since set a hard total project ceiling of ₱40,000 (₱10,000 per member × four members). The 50 W minimum / 50–90 W envelope is plausible only if an approved institutional steam rig, expander, brake, and most measurement channels are provided in-kind and WCO-burner integration is permitted. If the safe apparatus cannot fit within the cap, do not force the target by omitting pressure-equipment safety, inspection, calibration, or essential measurement; return a feasibility/pivot decision. If EARIST confirms only a 5–10 W accessible engine, revisit the target against the actual facility capability before changing the study contract. Do not procure the engine, boiler, brake, load cell, or pressure components from this screening calculation.
+1. Obtain the actual EARIST facility inventory/access response (issue #15) and verify any trainer's model, operating condition, permitted fuels/retrofits, pressure/temperature envelope, expander type, steam-flow/consumption data, brake/load system, instruments, calibration status, and booking conditions.
+2. Identify which safe, permitted system components are genuinely available in-kind. Do not infer delivery or access from the FY2023 procurement plan.
+3. Build a complete bill of materials and service-cost estimate using dated quotes. Apply the 2× factor to the complete base estimate, not only the purchased hardware.
+4. For each viable expander/load candidate, establish its verified continuous torque-speed envelope and steam-consumption map. If the map is unavailable, use only a qualified, approved pilot measurement; do not scale the 5 W/7 W trainer data linearly.
+5. Calculate brake power from directly measured torque and speed, P = 2πNT/60. Select the highest continuous operating point that retains measurement resolution/uncertainty, safe brake heat rejection, and the complete budget margin.
+6. If no configuration achieves a defensible, safe shaft output under the ≤₱20,000 base-case / ≤₱40,000 risk-adjusted limit, report the concept as infeasible under the current constraints and propose a documented facility/scope pivot. Do not compromise safety or data validity.
+
+The current three-point characterization plus one temperature-channel allowance is ₱14,283 including a 15% reserve, leaving only ₱5,717 within the ₱20,000 base-case target for all remaining costs. The expanded calibration scenario of ₱22,994.25 exceeds the base-case target by itself. These are planning allowances, not mandatory service bundles: determine the minimum valid characterization/calibration package with the laboratory and use verified in-kind calibrated instruments where available. The earlier 50 W / 50–90 W recommendation is therefore **superseded**, not approved.
 
 Sources:
 - Kinetics, [TH23 Miniature Steam Power Plant specification](https://kinetics.co.th/home/assets/upload/file/5b602b6ba6e55.pdf), pp. 1–2.
