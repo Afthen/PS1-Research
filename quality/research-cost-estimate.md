@@ -2,7 +2,7 @@
 
 **Currency:** Philippine peso (PHP)  
 **Price-check date:** 2 December 2026  
-**Status:** Living planning estimate — not a supplier quotation, approved budget, or complete prototype cost.
+**Status:** Living planning estimate — not a supplier quotation or complete prototype cost. **Researcher constraint added 2 December 2026: total project spending must not exceed ₱50,000.** Treat this as a hard ceiling unless the researcher explicitly revises it.
 
 ## Executive estimate
 
@@ -13,7 +13,7 @@ The currently identifiable one-point external-service baseline is **₱10,740**:
 
 For a more realistic three-point viscosity screening profile, provisionally add two further Brookfield-viscosity measurements at ₱840 each (₱1,680), subject to ITDI confirming whether the fee is charged per temperature point and whether one sample can be used. This gives a provisional three-point service subtotal of **₱12,420** and, with a 15% reserve of ₱1,863, a **₱14,283 partial planning allowance**. The ₱12,351 figure remains the one-point baseline only. These are partially costed research-services allowances. It is **not** the total project budget and excludes the boiler, burner, expander, pressure-rated piping/valves/safety devices, fuel-delivery hardware, brake/dynamometer, electrical instrumentation, fabrication, inspection, transport, consumables, and any equipment EARIST cannot lend.
 
-Do not present ₱12,351 as the total cost of the machine. A conditional project-cost envelope is now available: **₱25,000–₱45,000** if an approved EARIST thermal-power trainer and key instruments are available; **₱40,000–₱80,000** if a certified steam rig exists but measurement/control instruments are missing; and **₱150,000–₱300,000+** if the team must obtain a complete permitted pressure-rated steam system. The working planning figure is **₱60,000–₱90,000** until the laboratory inventory is verified. These are scenario estimates, not quotations; the expander, pressure boundary, and actual equipment gaps remain unselected.
+Do not present ₱12,351 as the total cost of the machine. A conditional project-cost envelope is now available: **₱25,000–₱45,000** if an approved EARIST thermal-power trainer and key instruments are available; **₱40,000–₱80,000** if a certified steam rig exists but measurement/control instruments are missing; and **₱150,000–₱300,000+** if the team must obtain a complete permitted pressure-rated steam system. The researcher has set a hard ceiling of **₱50,000** (issue #16). The former ₱60,000–₱90,000 working figure is superseded and is no longer an acceptable budget. Under the cap, only Scenario A1—an approved, operational institutional steam rig and most major instruments provided in-kind—appears plausibly feasible. Scenario A2 is acceptable only if actual quotations keep the total at or below ₱50,000; Scenario B is incompatible with the cap. These are scenario estimates, not quotations; the expander, pressure boundary, and actual equipment gaps remain unselected.
 
 ## 1. Publicly priced external services
 
@@ -101,9 +101,9 @@ The scenarios below are the first practical budget estimate for the revised WCO-
 | **A2 — Steam rig available, measurement package incomplete** | A certified boiler/expander is accessible, but the team must add a brake/load measurement, tachometer/encoder, pressure/temperature channels, DAQ, and some calibration services. | **₱40,000–₱80,000** |
 | **B — No usable permitted steam rig** | The team must source or commission a pressure-rated boiler/steam expander/condenser, steam-rated safety devices, installation, inspection/permit, pressure testing, and the WCO subsystem. | **₱150,000–₱300,000+** planning envelope; the pressure subsystem must be quoted after PME review. |
 
-**Working planning figure:** ₱60,000–₱90,000 until the EARIST inventory is confirmed. This is deliberately above the best-case scenario and below a full new pressure-system build. It must be replaced by a bill of materials and dated quotations after the lab audit.
+**Hard budget ceiling:** ₱50,000 total. There is no longer a ₱60,000–₱90,000 working target. Scenario A1 (₱25,000–₱45,000) is the only currently identified pathway that can fit the cap, and only if the permitted steam rig, expander, brake/dynamometer, and major instruments are genuinely available in-kind. Scenario A2 (₱40,000–₱80,000) must be redesigned/quoted to remain ≤₱50,000 or rejected. Scenario B (₱150,000–₱300,000+) is not feasible under the cap; do not proceed by omitting safety, inspection, or calibration.
 
-Do not add every maximum in the line-item tables: several items are alternatives or may already be available in the trainer. The budget scenarios are conditional and must be recalculated once the actual equipment gaps are known.
+Do not add every maximum in the line-item tables: several items are alternatives or may already be available in the trainer. Count every cost—tests, calibration, transport, fabrication, consumables, guards, inspection, and safety services—against the ₱50,000 ceiling unless the researcher clarifies otherwise. The current model conservatively treats ₱50,000 as all-in. Recalculate only from confirmed equipment gaps and dated quotations.
 
 ### Public catalogue price checks (2 December 2026)
 
@@ -236,4 +236,4 @@ For each new amount, record source URL, quote date, quantity, specification, shi
 4. Complete the PME-reviewed system concept and select the expander/load before pricing pressure equipment and fabrication.
 5. Recalculate the full project budget using actual equipment gaps and dated supplier quotations.
 
-**Current conclusion:** The partial external-service scenarios range from ₱14,283 for three-point WCO characterization plus one temperature channel, to ₱22,994.25 if one load-cell/proving-ring, pressure-gauge, and tachometer calibration is also required. The conditional whole-project planning figure is ₱60,000–₱90,000 pending EARIST inventory verification; this is not a quotation. The all-in prototype/research cost remains **undetermined**, primarily because the EARIST trainer delivery/access, shaft-power target, and PME-reviewed pressure/expander design are not yet established.
+**Current conclusion:** The partial external-service scenarios range from ₱14,283 for three-point WCO characterization plus one temperature channel, to ₱22,994.25 if one load-cell/proving-ring, pressure-gauge, and tachometer calibration is also required. Under the ₱50,000 hard ceiling, these service scenarios would leave only ₱35,717 or ₱27,005.75 respectively for every other cost. Therefore, use existing calibrated instruments in-kind wherever possible and purchase/calibrate only verified gaps. The all-in cost remains **undetermined** until EARIST facility access, the target expander, approved burner integration, and PME/DOLE requirements are confirmed. If the required safe apparatus cannot fit within ₱50,000, stop and return a feasibility decision rather than exceed the cap or reduce safety.
