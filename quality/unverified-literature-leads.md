@@ -25,6 +25,12 @@ The third-party listing metadata identifies the school as University of St. Thom
 
 **Disposition:** Exclude this lead from the RRL, bibliography, and all technical evidence claims. Retain it only as an internal unresolved prior-art lead. Do not cite the third-party mirror, do not describe it as a completed thesis, and do not claim that no similar Philippine work exists. Limit novelty statements to the verified source set and retain the explicit uncertainty.
 
+### Public-preview update — 2026-12-03
+
+A two-page preview of the same 23-page third-party file was inspected at https://www.collegesidekick.com/study-docs/15867107. Its embedded title page identifies **Churchill C. Lacumbo**, BSEE, USM-KCC, and the title *Design and Development of Used Oil-Powered Stove with Built in Off-Grid Micro Steam Generator*. The preview text says used engine oil and cooking oil are fuel sources and that boiler steam drives a micro-steam motor/generator for electricity generation. The listing metadata still conflicts (“University of St Thomas”); the file may be a research outline, not a completed thesis. Only two pages are visible; no methods, results, fuel-temperature measurements, steam conditions, shaft torque/speed, or energy boundary can be authenticated.
+
+The official USM library OPAC remained inaccessible, and exact-title/author searches on USM domains returned no official record. This does not change the prior disposition. **The researcher has stated they cannot contact USM; no researcher outreach is requested.** Retain this only as an internal unresolved prior-art risk. Reopen only if authenticated full text or new official evidence becomes publicly available. See issue #9.
+
 ## Iloilo Science and Technology University (ISAT U) 2024 thesis record
 
 **Status: OFFICIAL CATALOGUE RECORD VERIFIED — PUBLIC FULL-TEXT SEARCH EXHAUSTED**
