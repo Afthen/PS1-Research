@@ -1,0 +1,96 @@
+name: Branch inactivity notifier
+
+on:
+  push:
+    branches:
+      - "**"
+  schedule:
+    - cron: "*/5 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v5
+      - name: Test cadence and rolling-comment logic
+        run: node --test .github/scripts/branch-inactivity.test.cjs
+
+  wait-for-push:
+    if: ${{ github.event_name == 'push' && github.ref_type == 'branch' }}
+    needs: test
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    concurrency:
+      group: branch-inactivity-${{ github.ref }}
+      cancel-in-progress: true
+    outputs:
+      threshold_seconds: ${{ steps.cadence.outputs.threshold_seconds }}
+      push_started_at: ${{ steps.cadence.outputs.push_started_at }}
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v5
+      - name: Derive branch-specific median commit interval
+        id: cadence
+        uses: actions/github-script@v8
+        with:
+          script: |
+            const { getThresholdForBranch } = require('./.github/scripts/branch-inactivity.cjs');
+            const pushStartedAt = new Date().toISOString();
+            const cadence = await getThresholdForBranch({ github, context });
+            core.setOutput('threshold_seconds', String(cadence.thresholdSeconds));
+            core.setOutput('push_started_at', pushStartedAt);
+            core.info('Branch ' + cadence.branch + ': median=' + (cadence.medianSeconds ?? 'n/a') + 's; sample=' + cadence.sampleSize + '; source=' + cadence.source + '; wait=' + cadence.thresholdSeconds + 's');
+      - name: Wait for the branch-specific cadence interval
+        env:
+          THRESHOLD_SECONDS: ${{ steps.cadence.outputs.threshold_seconds }}
+        run: sleep "$THRESHOLD_SECONDS"
+
+  notify-after-push:
+    if: ${{ github.event_name == 'push' && github.ref_type == 'branch' }}
+    needs: [test, wait-for-push]
+    runs-on: ubuntu-latest
+    concurrency:
+      group: branch-inactivity-comment
+      cancel-in-progress: false
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v5
+      - name: Update the single rolling inactivity comment
+        uses: actions/github-script@v8
+        env:
+          PUSH_STARTED_AT: ${{ needs.wait-for-push.outputs.push_started_at }}
+          PUSHED_REF: ${{ github.ref }}
+          PUSHED_SHA: ${{ github.sha }}
+        with:
+          script: |
+            const { scanAndUpdate } = require('./.github/scripts/branch-inactivity.cjs');
+            await scanAndUpdate({
+              github,
+              context,
+              pushStartedAt: process.env.PUSH_STARTED_AT,
+              pushedRef: process.env.PUSHED_REF,
+              pushedSha: process.env.PUSHED_SHA,
+            });
+
+  scan-all-branches:
+    if: ${{ github.event_name == 'schedule' || github.event_name == 'workflow_dispatch' }}
+    needs: test
+    runs-on: ubuntu-latest
+    concurrency:
+      group: branch-inactivity-comment
+      cancel-in-progress: false
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v5
+      - name: Scan all branches and update the rolling inactivity comment
+        uses: actions/github-script@v8
+        with:
+          script: |
+            const { scanAndUpdate } = require('./.github/scripts/branch-inactivity.cjs');
+            await scanAndUpdate({ github, context });

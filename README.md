@@ -36,6 +36,12 @@ The current research direction uses one traceable, characterized WCO feedstock a
     └── unverified-literature-leads.md
 ```
 
+## Branch inactivity notifications
+
+The [branch inactivity workflow](.github/workflows/branch-inactivity.yml) derives a quiet threshold for each branch from the median of up to 20 recent positive inter-commit gaps. It applies a 120-second minimum and a five-hour cap. Branches with fewer than five gaps use the median of eligible branch medians; if no branch has enough history, the fallback is 120 seconds. A branch's quiet timer starts when a new head is first observed, using the push event where available and the next scan otherwise.
+
+The notifier maintains **one rolling comment** on [issue #23](https://github.com/Afthen/PS1-Research/issues/23), editing it in place rather than creating a new comment for every alert. When a branch/head newly crosses its threshold, the workflow removes and re-adds `@Afthen` in the edit to generate a fresh GitHub notification; resolved branches are removed silently. The old 👍/👎 reaction-feedback mechanism is removed. Push-triggered checks wait for the branch-specific cadence on branches containing the workflow. A five-minute scheduled scan checks all repository branches after this workflow is merged into the default branch. GitHub's schedule is best-effort and not an exact delivery SLA. Branches are never modified or deleted.
+
 ## Build
 
 The repository pins Typst **0.15.1** in GitHub Actions.
@@ -61,3 +67,8 @@ The script compiles every `.typ` source to a temporary output directory. CI uplo
 ## Important limitations
 
 The proposal is not yet approved by the adviser, the test facility and WCO supplier are not confirmed, treatment temperatures remain to be established experimentally, and pressure-equipment requirements require qualified engineering determination. The manuscript's exact Arial Narrow formatting is also pending a properly licensed, embeddable font solution.
+
+
+## Timing limitation
+
+GitHub Actions documents a five-minute minimum schedule interval; scheduled runs can also be delayed or dropped under load. Push-triggered checks only run on branches containing this workflow. Therefore the cadence-derived inactivity threshold is a detection threshold, not a guaranteed two-minute notification SLA for every branch. See https://docs.github.com/en/actions/reference/workflows-and-actions/workflow-syntax#onschedule and https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows#schedule.
