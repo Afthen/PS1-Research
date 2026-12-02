@@ -30,6 +30,8 @@ If wet steam is possible, the candidate method is a representative steam sample 
    \\[x_{main}=\\frac{m_v}{m_v+m_l}x_t\\]
 7. Repeat representative samples and include separator carryover, sample representativeness, heat loss, mass measurement, pressure, temperature, and steam-property uncertainty in the quality uncertainty budget.
 
+For all steam-property lookups using IAPWS-IF97, use absolute pressure. If a field instrument reports gauge pressure, record local atmospheric pressure simultaneously and convert with $p_{abs}=p_g+p_{atm}$. A condenser may operate below atmospheric pressure; use an absolute-pressure or suitably ranged vacuum transducer for that condition rather than a positive-only gauge instrument. Keep this thermodynamic measurement channel distinct from independent boiler-safety pressure indication and overpressure protection.
+
 A throttling calorimeter alone is acceptable only if the outlet is demonstrably superheated. A separating calorimeter alone can be biased by incomplete droplet separation. If the combined arrangement is impractical or cannot meet its uncertainty requirement, select another validated calorimetric method or redesign the steam outlet to a verified superheated state. Do not infer quality from boiler pressure alone. This candidate method is based on the ENEA technical report's discussion of separating, throttling, and combined calorimeters (Rozzia et al., 2011, pp. 89–93).
 
 
