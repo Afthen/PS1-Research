@@ -1,0 +1,132 @@
+# Steam-expander shaft-power measurement plan
+
+**Status:** Candidate engineering plan; not yet a final design specification.  
+**Researcher decision:** The prototype's useful output is mechanical shaft power under an applied load. A generator is excluded. Recorded in issue #13 on 2 December 2026.  
+**Research contract:** One traceable WCO batch; sole candidate independent variable is measured WCO temperature immediately upstream of the atomizer.
+
+## 1. System boundary
+
+The revised candidate energy-conversion chain is:
+
+`WCO preparation → metered fuel delivery → atomization → combustion → boiler → steam expander → measured shaft load`
+
+The shaft is the final useful output. The project does not include an electrical generator or grid connection. The steam expander may be a small reciprocating engine or an impulse turbine; the type is not selected yet.
+
+## 2. Primary response variables
+
+1. **Brake/shaft power**, calculated from measured shaft torque and rotational speed.
+2. **Overall fuel-to-shaft efficiency**, using shaft power as the useful output and including all external auxiliary electrical inputs within the declared boundary.
+
+Supporting measurements include WCO mass-consumption rate, steam mass flow/consumption, steam pressure and temperature/state, boiler pressure, shaft torque, shaft speed, exhaust temperature, combustion-stability events, and auxiliary electrical power.
+
+## 3. Shaft torque and speed measurement
+
+### Candidate instrumentation
+
+- A calibrated in-line rotary torque transducer is the preferred direct method if a suitable range, coupling, and data-acquisition channel are available.
+- A lower-cost candidate is a reaction-arm dynamometer/brake with a calibrated load cell at a known effective arm length. The brake reaction force is converted to torque using the measured perpendicular moment arm.
+- Measure shaft speed with an optical encoder or tachometer. Select a range and pulse resolution suitable for the chosen expander speed.
+- Calibrate the torque/load measurement with traceable deadweights or a calibrated reference before and after the test series. Verify the effective arm length and alignment.
+- Do not infer torque from engine pressure, theoretical diagrams, belt tension, or nameplate ratings.
+
+For a reaction-arm arrangement:
+
+[
+T = F r_perp
+]
+
+where (F) is the measured reaction force and (r_perp) is the perpendicular distance from the shaft axis to the force line of action.
+
+Brake power is:
+
+[
+P_b = rac{2pi N T}{60}
+]
+
+where (N) is shaft speed in revolutions per minute and (T) is torque in N·m. The resulting power is in watts.
+
+### Load-control requirement
+
+The brake/dynamometer load is a controlled operating condition, not a second experimental factor. Select a feasible load point during preliminary commissioning and hold the same load-setting/control rule across the WCO-temperature treatments. Record actual torque and speed throughout the steady-state interval. Do not claim a fixed torque if the brake cannot maintain it; document the actual control mode and deviations.
+
+A full load-speed map would introduce another experimental dimension and is not part of the current one-factor paper unless the researcher/adviser explicitly revises the design.
+
+## 4. Candidate brake/dynamometer architectures
+
+| Candidate | Advantages | Limitations / checks |
+|---|---|---|
+| Reaction-arm friction brake (Prony/rope style) | Mechanically simple; low electrical complexity; torque can be measured by a load cell and known arm. | Friction heating, wear, torque ripple, cooling requirement, guarding, and calibration; may be unsuitable at high speed. |
+| Water-cooled brake/dynamometer | Can dissipate continuous mechanical power and provide a controllable load. | Requires cooling-water flow and measurement; leakage, corrosion, and heat rejection must be engineered. |
+| Eddy-current brake | Smooth controllable load with no friction contact at the rotor. | Requires electrical excitation/control, suitable speed range, and calibration; auxiliary electrical input belongs in the system boundary. |
+| In-line torque transducer with a separate load | Direct torque measurement and clearer calibration chain. | Higher cost; alignment, coupling, temperature, vibration, and overload range must be checked. |
+
+Do not select a brake from a nominal power rating alone. First estimate the expander's feasible torque-speed envelope from its design and a controlled commissioning test, then select the instrument and load range with adequate overload margin.
+
+## 5. Energy calculations
+
+Overall fuel-to-shaft efficiency:
+
+[
+eta_{f	o s} =
+rac{P_b}
+{dot m_f,LHV_{WCO}+sum P_{aux}}
+	imes 100%
+]
+
+where:
+
+- (P_b) is measured brake/shaft power;
+- (dot m_f) is measured WCO mass-flow rate;
+- (LHV_{WCO}) is the characterized feedstock lower heating value on a stated basis;
+- (sum P_{aux}) is measured external auxiliary electrical power inside the boundary.
+
+Include the WCO preheater, combustion-air blower, fuel pump, feedwater pump, ignition, control electronics, cooling-water pump, and other equipment inside the declared boundary. Use a true-power analyzer; do not substitute nameplate ratings. If recovered combustion heat is used for preheating, define the boundary to avoid double counting.
+
+A supporting steam-to-shaft expander efficiency may be reported only if steam mass flow and inlet thermodynamic state are measured defensibly:
+
+[
+eta_{expander} =
+rac{P_b}{dot m_s(h_{in}-h_{exhaust})}
+	imes 100%
+]
+
+This expression requires the correct exhaust state/enthalpy and a complete mass/energy boundary. Do not use it if wet-steam quality, exhaust condition, or mass flow is not known.
+
+## 6. Experimental control
+
+- Keep WCO source/batch, preparation, burner/atomizer, combustion-air supply, feedwater inlet condition, and selected shaft-load setting consistent across the three fuel-temperature treatments.
+- Maintain and independently verify WCO mass flow. Temperature-dependent density/viscosity makes fixed volumetric delivery inadequate as proof of constant mass flow.
+- Select one feasible expander operating point and brake-load control rule during preliminary testing. Do not select treatment temperatures before feedstock characterization and qualified safety review.
+- Define steady-state criteria for boiler pressure, steam state, fuel temperature, fuel mass flow, shaft speed/torque, and auxiliary loads.
+- Define an independent run as a full startup–steady-state–shutdown cycle after return to the specified starting state. Randomize treatment order and block by day/batch where needed.
+- Record raw time-series torque, speed, steam conditions, fuel mass, and auxiliary power; calculate run-level averages only after predeclared stability criteria are met.
+
+## 7. Expander-type decision still open
+
+| Type | Potential fit | Main design burden |
+|---|---|---|
+| Small reciprocating steam engine | Lower speed and potentially higher shaft torque; easier to apply a brake load at modest RPM. | Cylinder, piston/seals, valve timing, lubrication, condensate handling, flywheel/overspeed protection, and fabrication tolerances. |
+| Small impulse turbine | Compact rotating expander; aligns with existing local mini-PLTU demonstrators. | High rotational speed, nozzle/rotor design, balancing, bearings, containment, overspeed protection, and low-torque measurement. |
+
+The final type must be selected from actual component availability, achievable shaft output, pressure/temperature rating, manufacturability, and qualified safety review—not from novelty preference.
+
+## 8. Safety and regulatory hold points
+
+- The boiler/steam vessel and all pressurized lines, valves, fittings, and instruments require a qualified design/code determination and the applicable DOLE/PME review before fabrication or operation.
+- Select pressure and temperature from the expander's verified operating envelope and a professionally reviewed boiler design. No numerical operating pressure is assumed in this plan.
+- Provide independent overpressure protection, pressure indication, low-water protection, safe feedwater control, flame supervision, emergency fuel shutoff, and documented shutdown procedure.
+- Guard the shaft, coupling, flywheel, brake, and all rotating parts. Provide overspeed protection and a containment plan for rotor/flywheel failure.
+- Manage brake heat and any cooling-water circuit; protect against hot condensate and live-steam discharge.
+- No pressure-vessel fabrication, pressure test, or firing test before the regulatory and professional hold points are cleared.
+
+## 9. Acceptance criteria before the manuscript is revised
+
+1. Expander type and actual candidate unit are selected and its pressure/temperature/speed envelope is documented.
+2. A mechanically controllable shaft load is selected and its torque/speed measurement ranges are suitable.
+3. Torque and speed instruments have a traceable calibration/verification method and an uncertainty budget.
+4. The same defined shaft-load condition can be reproduced across WCO-temperature treatments.
+5. The system boundary includes every external auxiliary load and the steam/condensate mass balance is defensible.
+6. The revised research gap survives comparison with Saputra (2015), the WCO boiler/power-generation patent records, and local mini-PLTU/steam-engine projects.
+7. PME/DOLE and adviser/statistician review gates are documented.
+
+Until these criteria are met, this file is a candidate plan—not a final apparatus specification or evidence of validated shaft-power capability.
