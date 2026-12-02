@@ -2,7 +2,7 @@
 
 ## Potential University of Southern Mindanao thesis: micro steam generator
 
-**Status: UNVERIFIED — DO NOT CITE YET**
+**Status: UNVERIFIED — PUBLIC SEARCH EXHAUSTED; DO NOT CITE**
 
 - **Title shown in document excerpt:** *Design and Development of Used Oil-Powered Stove with Built In Off-Grid Micro Steam Generator*
 - **Name shown:** Churchill C. Lacumbo
@@ -19,7 +19,7 @@ The third-party listing metadata identifies the school as University of St. Thom
 ### Public-source retrieval outcome — 2026-12-02
 
 - Exact-title and author searches, USM-domain searches, and searches for the official USM OPAC did not locate an authenticated catalogue/repository record or full text.
-- The official Kundo E. Pahm Learning Resource Center page confirms a thesis/dissertation collection and document-delivery/inter-library services, but this only establishes a possible retrieval route, not this thesis's existence or status. The OPAC at https://opac.usm.edu.ph/ timed out during this audit.
+- The official Kundo E. Pahm Learning Resource Center page confirms a thesis/dissertation collection and document-delivery/inter-library services, but this only establishes a possible retrieval route, not this thesis's existence or status. The OPAC at https://opac.usm.edu.ph/ timed out during this audit. The official library page lists +63 968-197-3294; the USM-KCC campus page lists (064) 288-1536. These are recorded for provenance only; no researcher contact is requested.
 - The only located copy is a 23-page College Sidekick upload named “EE326-RESEARCH-OUTLINE-LACUMBO-CHURCHILL-C..pdf”. Its listing metadata says University of St. Thomas / EDLD 921, while the visible title page says USM-KCC / BS Electrical Engineering. The filename labels it a research outline; no completion year, adviser, approval status, or results chapter has been authenticated.
 - The researcher has stated they cannot contact the institution. No further researcher outreach is requested.
 
@@ -40,7 +40,7 @@ The official catalogue search result establishes that a local BSME thesis with t
 
 ### Public retrieval outcome — 2026-12-02
 
-The official library contact route is documented above, but no public full text was located. The researcher has not been asked to contact the library. Keep the thesis catalogue-only until an authorized full text becomes publicly available; do not infer its pressure, preheater, steam circuit, or results from the title.
+The official ISAT U library page is https://library.isatu.edu.ph/ and lists (033) 320-7190 local 218 for the Library Office. No public full text was located. The researcher has not been asked to contact the library. Keep the thesis catalogue-only until an authorized full text becomes publicly available; do not infer its pressure, preheater, steam circuit, or results from the title.
 
 ## Universitas Pancasakti Tegal 2023 thesis: WCO and water-vapor-assisted jet stove
 
