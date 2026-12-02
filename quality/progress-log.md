@@ -1175,3 +1175,11 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - Updated both workflow notification paths to include an explicit `@Afthen` mention in every deduplicated alert comment. The GitHub Actions bot posts the comment to issue #23; the mention is intended to trigger GitHub's native mention notification for the repository owner. No external notification service is used.
 - Updated README dashboard and master-plan note. Runtime delivery still requires an eligible workflow run after the workflow is merged/active; this has not yet been verified.
 - Workflow update commit: `1105c26b29fcc164a9f5c0f6a7517b40574e6cda`.
+
+
+## 2026-12-02 — Branch inactivity alert runtime verification
+
+- GitHub Actions workflow run [46872047673](https://github.com/Afthen/PS1-Research/actions/runs/46872047673) completed successfully on `research-hardening`.
+- The `notify-after-push` job completed both the 120-second wait and head-SHA verification. `github-actions[bot]` then posted a comment on issue #23 containing an explicit `@Afthen` mention and the current branch/head SHA/idle duration. This verifies the push-triggered notification path and the GitHub-native mention mechanism at the repository event/comment level.
+- The user's actual notification-panel display cannot be observed from repository tools. The mention comment is the native GitHub notification trigger; delivery remains subject to the user's GitHub notification settings.
+- The scheduled all-branch fallback is not yet active because the workflow is not on default branch `main`; no merge was performed. Issue #23 remains open for repository-wide activation/acceptance.
