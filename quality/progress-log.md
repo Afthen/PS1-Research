@@ -1421,3 +1421,9 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - Added explicit fuel-energy rate conversions: kg/h × MJ/kg gives MJ/h, divided by 3.6 for kW; kg/s × MJ/kg gives MJ/s (MW), multiplied by 1000 for kW. Shaft, auxiliary, and fuel-input terms must use the same power unit.
 - Clarified that NCV/LHV may be laboratory-reported or calculated from measured GCV/HHV, hydrogen, moisture, and ash on consistent bases; it is not assumed to be directly measured.
 - Typst CI run 46889864338 passed and published the current 39-page A4 PDF at source commit c09d5a4d0a8a37c985ff8eac2db347d44f74d6bc. Text extraction verified the corrected wording and equations. No visual review was performed.
+
+
+## 2026-12-02 — Typst CI Node 24 migration
+
+- Updated the Typst workflow to `actions/checkout@v5` and `actions/upload-artifact@v6`. The official upload-artifact v6 release runs on Node.js 24; v5 still defaulted to Node.js 20. See [upload-artifact v6 release notes](https://github.com/actions/upload-artifact/releases/tag/v6.0.0).
+- Typst CI run 46890993117 succeeded, published the current 39-page A4 PDF at source commit c3e7f6de173cddea12c18e25e39283d168a34092, and no longer emitted Node.js 20, `punycode`, or `url.parse` deprecation warnings. No visual review was performed.
