@@ -999,5 +999,5 @@ Commits: README `b3d95967055d4b034574dc1243bc68c1bcb8eb0f`; cost register `ebb86
 - Inspected the full USeP E3S Web of Conferences article on raw WCO, waste engine oil, and their 50:50 blend in a TOYA burner.
 - Found that CO sensor accuracy is ±100 ppm, while reported values are 8.4–16.2 ppm; the claimed CO reduction/WHO threshold comparison is not instrument-resolved.
 - Found 15-minute PM sampling compared directly with 24-hour WHO guideline values, a GACC tier misclassification (19.8% below the paper's own Tier 2 threshold), and an estimated rather than measured blend HHV.
-- Added M-86 to the manuscript audit, gap audit, citation audit, claim-evidence matrix, and source-search log. Retain the study as local raw-WCO burner/WBT prior art, but do not rely on its emission/tier claims as quantitative benchmarks.
+- Added M-86 to the manuscript audit, gap audit, citation audit, claim-evidence matrix, and source-search log. The Chapter II table now identifies the CO readings as below the stated sensor accuracy and the 15-minute PM samples as incomparable with 24-hour WHO limits. Retain the study as local raw-WCO burner/WBT prior art, but do not rely on its emission/tier claims as quantitative benchmarks. Typst CI verification is pending for this manuscript edit.
 - Source: https://doi.org/10.1051/e3sconf/202669102005.
