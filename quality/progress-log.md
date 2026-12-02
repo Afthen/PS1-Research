@@ -1284,3 +1284,9 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - Confirmed the steam-energy efficiency and kg-WCO/kg-steam SFC are dimensionally interpretable but are tied to the superseded steam-as-final-output contract; the approved end-use requires measured brake power, fuel-to-shaft efficiency, and kg WCO/kWh shaft output in the single post-gate rewrite.
 - Confirmed torque-arm and shaft-power equations in the internal engineering plan are dimensionally consistent. The formula check does not validate atomizer sizing, pressure-vessel design, or apparatus safety.
 - Added the audit to `quality/manuscript-audit.md` and updated `quality/master-execution-plan.md`. No manuscript edit was made.
+
+
+## 2026-12-02 — ITDI inquiry draft aligned with LHV basis requirements
+
+- Updated the unsent ITDI CED capability inquiry to request a raw-WCO-suitable fuel-testing method and exact reporting bases for GCV/HHV, moisture, and CHN hydrogen (dry, as-received, or dry-ash-free).
+- Added questions about direct validated NCV/LHV determination, ash testing if the laboratory reports dry-ash-free results, sample preparation/quantity, fees, and turnaround time. The draft remains unsent; no institution has been contacted.
