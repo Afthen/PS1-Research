@@ -702,3 +702,12 @@ This file is the durable, chronological record of meaningful repository work. Ke
 - The paper reports a 3.5 bar/1127 °C maximum but also says 3.5 bar is noisy and unstable; the aluminium-melting comparison used 1.5 bar, 22 kg aluminium, and 8 L oil in 57 minutes. It calls the test a WBT but substitutes aluminium melting for water boiling. The 2.8 L tank versus 8 L consumed and other pressure/temperature statements require caution.
 - The fuel is used automotive/industrial lubricating oil, not WCO. The article is adjacent burner engineering context, not WCO/steam/shaft evidence. Companion Ramadhan & Basyirun (2020) and Hidayat & Basyirun (2020) papers may overlap in dataset/lineage; do not count as independent studies without verification.
 - Added to gap validation, claim-evidence matrix, source-search log, and manuscript audit; excluded from the core RRL.
+
+
+## 2026-12-02 — Shaft-power scale benchmark and blocking target decision (issue #16)
+
+- Compared published miniature steam-expander specifications: Kinetics TH23 (5 W, 1200 rpm, ~1 kg/h saturated steam at 4 bar); ESSOM TH120 (~7 W reciprocating engine with mechanical brake); ESSOM TH130 (~10 W impulse turbine with mechanical brake); and ESSOM TH135/TH136 (~0.5/1.0 kW turbine trainers with ~100/200 kg/h boiler steam capacity).
+- Found a 2022 PhilGEPS procurement notice for Aurora State College of Technology listing an approved budget of ₱9,523,809.52 for a complete thermal power plant with steam-engine trainer. This is a procurement ceiling for a full laboratory trainer, not an awarded price or comparable component quotation.
+- These sources establish a large scale gap between 5–10 W miniature demonstrators and 0.5–1.0 kW trainer systems. None is a confirmed EARIST asset or current supplier quote.
+- Opened issue #16 to ask whether 5–10 W is acceptable, whether a practical shaft load/minimum target is intended, or whether the agent should derive a technically justified target range. The target blocks expander/boiler/brake/instrument sizing and the full budget.
+- Updated the cost register, README dashboard, PROJECT_CONTEXT, master execution plan, and shaft-power measurement plan. No manuscript/Typst source changed.
