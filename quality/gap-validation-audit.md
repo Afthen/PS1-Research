@@ -364,3 +364,10 @@ Simpao et al. (2026) is a useful Philippine-local comparator because it burns ho
 Its emissions conclusions require strict qualification. The CO sensor specification is ±5% of a 2,000 ppm full scale (±100 ppm), while reported CO means are 8.4–16.2 ppm; these values cannot be resolved to the precision claimed. PM data sampled over 15 minutes are compared to 24-hour WHO averages. Its 19.8% thermal-efficiency result is also incorrectly described against the paper's own tier table (19.8% is below the table's Tier 2 threshold of 20%), and blend HHV is estimated rather than measured.
 
 **Gap disposition:** This study strengthens the local raw-WCO burner/WBT prior-art record, so the project must not claim first Philippine raw-WCO burner testing. It does not close the candidate gap in controlled WCO inlet-temperature effects on direct steam-expander shaft power and auxiliary-inclusive fuel-to-shaft efficiency. Do not use its emissions or tier claims as quantitative design targets.
+
+ 
+## 2026-12-02 — M-87 (S2): Sudarno et al. (2024) preheats used motor oil, not WCO
+
+The full *Journal of Applied Engineering Science* paper (DOI 10.5937/jaes0-48185) reports conventional, ring-preheated, and ring-plus-spiral-preheated stoves using filtered used motor-vehicle oil. Reported efficiencies are 45.76%, 50.28%, and 55.52%; steam production is 1.801, 1.859, and 1.921 g/s. It does not report measured numerical fuel-inlet temperatures or vary temperature independently; the factor is preheater geometry. Its 9.76% improvement statement is a percentage-point difference, not a relative percentage increase.
+
+**Gap disposition:** This source confirms that waste-oil stove preheating hardware and steam output have prior art, but it is not WCO and does not demonstrate controlled WCO inlet-temperature effects. Keep it as internal adjacent prior art, not a core RRL source or a WCO performance benchmark.
