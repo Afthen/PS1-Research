@@ -355,3 +355,10 @@ This file is the durable, chronological record of meaningful repository work. Ke
 - Rebalanced the four RRL tables to a common `(1.35fr, 2.35fr, 2.3fr)` ratio and made each data row unbreakable while preserving table-level pagination and repeated headers. Removed the forced page break between Philippine and international literature so content flows naturally.
 - Verified that the Simpao and Sudarno rows no longer split into blank-cell continuations, table borders remain within the text area, and all table text remains 12 pt. PDF remains 31 A4 pages.
 - Typst CI run `46798715624` passed and published the matching PDF preview. This completes the visual check for issue #2's RRL presentation; the entire PDF still needs inspection. The selected common ratio is empirically measured, not claimed as a mathematical global optimum.
+
+## 2026-12-02 — Reproducible RRL column optimization
+
+- Added `scripts/optimize-rrl-columns.py` and pinned its PyMuPDF dependency in `scripts/requirements-layout.txt`.
+- The utility detects table grids from the compiled PDF, derives line height and vertical cell padding from row geometry, calibrates natural word spacing by matching current line wraps (0 mismatches across 96 cells), and grid-searches the shared three-column allocation within explicit width bounds.
+- Search from the visually inspected `(1.35fr, 2.35fr, 2.3fr)` layout found `(1.22fr, 2.565fr, 2.215fr)` as the best candidate in the configured search space. On the prior candidate `(1.22fr, 2.56fr, 2.22fr)`, the refined allocation predicts 13.68 pt (0.66%) lower aggregate table-row height. This remains a text-wrap model and requires compile/visual confirmation.
+- Applied the refined common ratio to all four RRL tables in manuscript commit `d63bd631b57fa3ebd26f6ff728fe16761209d368`; Typst CI is being checked before visual acceptance.
