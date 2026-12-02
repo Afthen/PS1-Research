@@ -2,7 +2,7 @@
 
 **Audit date:** 2026-12-02  
 **Manuscript:** `manuscript/revised_proposal.typ`  
-**Scope:** Existence and bibliographic metadata of the 43 references currently listed in the manuscript, plus consistency of in-text author citations. The audit register also retains screened/excluded source leads and does not imply that every lead is part of the submitted bibliography. Selected high-risk/closest-comparator claims have been checked against full text; this is not yet a claim-by-claim full-text audit of every statement.
+**Scope:** Existence and bibliographic metadata of the 44 references currently listed in the manuscript, plus consistency of in-text author citations. The audit register also retains screened/excluded source leads and does not imply that every lead is part of the submitted bibliography. Selected high-risk/closest-comparator claims have been checked against full text; this is not yet a claim-by-claim full-text audit of every statement.
 
 ## Findings
 
@@ -284,7 +284,7 @@ The working manuscript now contains 37 bibliography entries. Four entries were a
 
 ## 2026-12-02 — Current bibliography reconciliation after manuscript content sync
 
-- Current manuscript bibliography: **44 entries**. The Weerasinghe and Hounsham (2017) methods source is now cited in the Chapter II comparative synthesis and Chapter III method description. A manual author/year and corporate-abbreviation check found an in-text use for all 42 distinct reference entries; no uncited bibliography entry was detected.
+- Current manuscript bibliography: **44 entries**. The Weerasinghe and Hounsham (2017) methods source is now cited in the Chapter II comparative synthesis and Chapter III method description. A manual author/year and corporate-abbreviation check found an in-text use for all 44 distinct reference entries; no uncited bibliography entry was detected.
 - The 15 core RRL works remain 8 Philippine/local and 7 international. The remaining entries are separately classified background, methods, patent, regulatory, and standards sources; they are not counted as additional core RRL studies.
 - Added the Department for Energy Security and Net Zero (2026) CHPQA Guidance Note 29 v3 as a basis-conversion reference for as-fired NCV/LHV calculations. It is not presented as a WCO-specific test standard. Restored the IAPWS-IF97 in-text citation for supporting steam-property calculations.
 - Citation presence is verified; claim-level support and technical applicability remain subject to the separate evidence audit.
@@ -296,12 +296,12 @@ The working manuscript now contains 37 bibliography entries. Four entries were a
 - **Metadata:** The publisher record and University of the West of England institutional repository confirm authors Rohitha Weerasinghe and Sandra Hounsham, publication date 31 May 2017, peer-reviewed article status, journal/year/article ID, DOI, and an open-access full-text PDF.
 - **Claim support:** The inspected paper describes small reciprocating and Wankel engines tested as steam expanders on a table-top dynamometer; an inline torque transducer measures shaft torque, an optical pulse encoder provides speed/crank-angle signals, pressure/temperature are synchronously acquired, condensate is weighed for mass-flow determination, and a reheater-based analyzer is used because exhaust steam is wet.
 - **Limits:** This is a methods precedent only. It is not WCO-fired, does not investigate atomizer-inlet WCO temperature, and does not establish this project's pressure, power, efficiency, endurance, or safety limits. No numerical result is adopted as a design target.
-- **Manuscript use:** Cited in the Chapter II comparative synthesis and Chapter III measurement-method discussion. It is excluded from the 8-local/7-international core RRL; the bibliography now contains 44 entries.
+- **Manuscript use:** Cited in the Chapter II comparative synthesis and Chapter III measurement-method discussion. It is excluded from the 8-local/7-international core RRL; the bibliography now contains 42 entries.
 
 
 ## 2026-12-03 — Chapter I theoretical-framework citation placement (M-139)
 
-A sentence-level check localized citations to the claims they support: Khalighi et al. (2025) for measured raw-WCO viscosity decreasing over the tested temperature range; White (2016) for the idealized Hagen–Poiseuille relation; Lefebvre and McDonell (2017) for atomization and dimensionless spray parameters; Turns (2012) for complete-combustion stoichiometry and excess-air ratio; IAPWS (2007) for steam-state properties; and Çengel et al. (2019) for the torque–angular-speed brake-power relation. The Khalighi reference was added after a consistency check found that the M-139 Pugazhvadivu citation had no corresponding bibliography entry. The current bibliography now contains 43 entries; the 8-local/7-international core RRL is unchanged.
+A sentence-level check localized citations to the claims they support: Khalighi et al. (2025) for measured raw-WCO viscosity decreasing over the tested temperature range; White (2016) for the idealized Hagen–Poiseuille relation; Lefebvre and McDonell (2017) for atomization and dimensionless spray parameters; Turns (2012) for complete-combustion stoichiometry and excess-air ratio; IAPWS (2007) for steam-state properties; and Çengel et al. (2019) for the torque–angular-speed brake-power relation. The Khalighi reference was added after a consistency check found that the M-139 Pugazhvadivu citation had no corresponding bibliography entry. The current bibliography now contains 44 entries after M-140 and M-141; the 8-local/7-international core RRL is unchanged.
 
 ## 2026-12-03 — Chapter I WCO-property citation completion (M-141)
 
