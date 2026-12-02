@@ -930,3 +930,12 @@ Commits: README `b3d95967055d4b034574dc1243bc68c1bcb8eb0f`; cost register `ebb86
 - Inspected JP2006097671A and JP2007291248A full texts. Both are distinct pre-cutoff applications by Takamine Tsukamoto: one thermally reforms WCO/waste-lubricant blends by pyrolysis/gasification/catalytic reforming; the other sieves/separates WCO near 90 °C and blends it with separately treated waste lubricant. Both propose external steam-boiler/steam-turbine power-generation use; neither reports the proposed raw-WCO inlet-temperature/direct shaft-brake experiment.
 - Updated M-63, M-71, the claim/evidence matrix, gap audit, citation audit, unverified leads, source-search log, master execution plan, and README dashboard. No current RRL rows or manuscript content were changed.
 - Official source records: https://eprints.polsri.ac.id/1990/ ; https://patents.google.com/patent/US6694928B2/en ; https://patents.google.com/patent/JP2006097671A/en ; https://patents.google.com/patent/JP2007291248A/en .
+
+
+## 2026-12-02 — Researcher challenge to default statistics plan (issue #19)
+
+- Researcher asked why statistics were being used to answer the research question when the outcomes are computable. Clarified that brake power and fuel-to-shaft efficiency are computed from measured torque/speed, fuel mass flow, LHV, and auxiliary power; ANOVA does not calculate these quantities.
+- Separated engineering calculations from optional inferential analysis. Primary reporting is now per-run calculated outputs, individual run values, descriptive repeatability, propagated measurement uncertainty, response plots against actual measured WCO inlet temperature, and absolute/percentage changes with uncertainty.
+- Formal inference (regression/group comparison) is conditional only if the final question requires population-level generalization and independent-run replication/design supports it. Removed default ANOVA, Bonferroni/Holm, and generic power-analysis/sample-size requirements from the planning recommendation. Repeated sensor readings within one run remain non-independent.
+- Recorded M-81: the existing manuscript still contains outdated steam-generation-rate hypotheses and an overprescriptive statistical section tied to the former scope. It will be revised as one coherent scope/method change after Phase 04 and facility gates, not patched in isolation.
+- Updated quality/methodology-recommendations.md, PROJECT_CONTEXT.md, quality/master-execution-plan.md, quality/manuscript-audit.md, and the README dashboard. The current Typst manuscript was not edited.
