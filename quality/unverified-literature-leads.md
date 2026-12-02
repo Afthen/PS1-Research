@@ -321,3 +321,25 @@ The Polsri repository exposes several 2015 theses that appear to analyze differe
 - Some full-text chapters are restricted in the repository. Do not fill missing methods/results from the abstracts or infer exact hardware beyond what is stated.
 
 **Disposition:** Treat this as a high-priority pre-cutoff Indonesian integrated-system precedent. It materially narrows the gap: the project must not claim first WCO-blend-fuelled mini steam power generation or first boiler/turbine integration. The defensible distinction, if it survives full-text review, is a controlled raw-WCO burner-inlet-temperature experiment with direct brake/shaft measurement, defined load, and complete auxiliary-energy accounting. Keep the lineage in the internal prior-art register, not the current RRL/bibliography.
+
+
+## ISAT U 2017–2019 mechanical test-apparatus thesis records
+
+**Status: OFFICIAL LIBRARY CATALOGUE RECORDS VERIFIED; ABSTRACTS/FULL TEXT NOT LOCATED**
+
+The official ISAT U Iloilo City Campus Library undergraduate-thesis catalogue lists several Philippine-local BSME apparatus projects directly relevant to shaft-power measurement and fuel-property testing:
+
+1. **Condes, Mark P.; Frias, Japeth G.; Jazmin, Van Exel P. (2019):** *Diesel Engine Generator Performance Test Apparatus*, call no. 0910 C745 2019, BSME.
+2. **Librando, Nichole Ian M.; Mesada, John Stephen P.; Porras, Jr. Roy D. (2019):** *Gasoline Engine Generator Performance Test Apparatus*, call no. 0910 L697 2019, BSME.
+3. **Bejo, Godwil A.; Paredes, Lovely Marie A.; Siatong, Claudine G.; Taladhay, Maxilian T.; Tamisen, Josel T. (2017):** *Design, Construction and Evaluation of Diesel Engine Test Bed*, call no. 0910 B423 2017, BSME.
+4. **Berdejo, Jeff Rey G.; Fallera, Edward Rafael D.; Revicencio, Christian A. (2017):** *Design, Construction and Evaluation of Gasoline Engine Test Bed*, call no. 0910 B485 2017, BSME.
+5. **Elambre, Jessa E.; Molina, Glory Jane C.; Eresuela, Mon Vincent E. (2018):** *Dead Weight Tester*, call no. 0910 E37 2018, BSME.
+6. **Silva, Gabriel L.; Silva, Sean Louise S. (2018):** *Design and Construction of Saybolt T-Second Viscometer Type*, call no. 0910 S586 2018, BSME.
+7. **Capundan, Joellen S.; Casas, Mel Roque M.; Dobleo, Princess Luzeah C. (2018):** *Flash and Fire Point Testing Apparatus*, call no. 0910 C212 2018, BSME.
+8. **Francisco, Jesan D.; Madera, Angelica S.; Paurillo, Riza M. (2019):** *Vacuum Gauge Calibration Apparatus*, call no. 0910 F814 2019, BSME.
+
+**Catalogue source:** https://library.isatu.edu.ph/undergraduate-theses/
+
+Exact-title/author searches did not locate public abstracts or full texts. The official catalogue page is accessible via indexed search but direct retrieval is blocked in the current web session.
+
+**Disposition:** These are valuable Philippine-local measurement-apparatus leads, especially the diesel/gasoline engine test beds, dead-weight tester, viscometer, flash/fire-point apparatus, and gauge calibration apparatus. They are catalogue-only and support no technical findings until the theses are obtained and inspected. Do not count them in the current 8-local/7-international core RRL yet. If an authorized full text becomes available, verify the test-bed load/torque measurement, dynamometer type, calibration, uncertainty, repeatability, and actual cost before considering RRL inclusion.
