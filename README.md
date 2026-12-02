@@ -10,7 +10,7 @@ A mechanical-engineering research proposal for a controlled experiment using one
 |---|---|
 | **Working branch** | `research-hardening` — not merged |
 | **Master execution plan** | [Phase tracker, dependencies, and exit criteria](quality/master-execution-plan.md) |
-| **Branch inactivity alerts** | [GitHub Actions workflow](.github/workflows/branch-inactivity.yml) — adaptive push quiet period (currently **100 seconds** from two 👍 ratings; 60–600 s bounds); 5-minute all-branch fallback activates after merge to `main`; GitHub-native mention verified in run [46872047673](https://github.com/Afthen/PS1-Research/actions/runs/46872047673) |
+| **Branch inactivity alerts** | [GitHub Actions workflow](.github/workflows/branch-inactivity.yml) — adaptive push quiet period (currently **90 seconds** from three 👍 ratings; 60–600 s bounds); 5-minute all-branch fallback activates after merge to `main`; GitHub-native mention verified in run [46872047673](https://github.com/Afthen/PS1-Research/actions/runs/46872047673) |
 | **Baseline** | `main`, PR [#1](https://github.com/Afthen/PS1-Research/pull/1) merged |
 | **Manuscript** | [`manuscript/revised_proposal.typ`](manuscript/revised_proposal.typ) — working Chapters I–III proposal |
 | **Latest PDF** | [Open compiled preview](https://github.com/Afthen/PS1-Research/blob/typst-preview/revised_proposal.pdf) |
