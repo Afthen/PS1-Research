@@ -309,3 +309,10 @@ This file is the durable, chronological record of meaningful repository work. Ke
 - Retrieved and inspected the publisher PDF for Magnaye et al. (2024), pp. 45–55: https://ojs.batstate-u.edu.ph/index.php/IRJIEST/article/download/115/97/472.
 - Confirmed selected palm, vegetable, and coconut WCOs were preheated at 55–60 °C and filtered before aeration-assisted transesterification. The experiment varied catalyst concentration and reaction time; the reported preheat is for biodiesel processing, not a raw-WCO burner.
 - Updated Chapter II, citation audit, RRL balance audit, and M-55. This closes the Magnaye 2024 full-text retrieval item, but the Gaitan et al. (2024) thesis remains catalogue-only.
+
+
+## 2026-12-02 — Magnaye 2024 full-text update build verified
+
+- Typst CI run 46792176723 succeeded for manuscript commit 6aa3f2dbe3b18f13ef9a8f88b9030698f61bbd7e.
+- Verified `typst-preview` points to that exact source commit and the PDF has been regenerated.
+- The Magnaye et al. (2024) publisher PDF is now inspected; its 55–60 °C WCO preheat is for biodiesel-process pretreatment, not burner operation. M-55 records this distinction.
