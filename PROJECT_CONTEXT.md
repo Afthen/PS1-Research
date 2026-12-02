@@ -370,3 +370,6 @@ The 2023 Universitas Pancasakti Tegal Mechanical Engineering thesis by Deny Adit
 ### Additional thermodynamic measurement gates (2026-12-02)
 
 Steam quality cannot be inferred from saturated pressure and temperature alone. The facility must provide a suitable calorimeter or validated mass/energy method if wet steam is possible; do not assume dryness fraction $x=1$. Also, deriving LHV from HHV requires measured hydrogen content and moisture, so the WCO feedstock characterization plan now includes elemental hydrogen analysis (CHNS/O or validated equivalent). These are S1 implementation gates pending laboratory and facility confirmation (M-52/M-53).
+
+
+WCO flash point is a hazard-assessment input, not a standalone safe maximum preheat temperature. The final treatment range must be approved through qualified PME/process-safety review of vapor generation, hot surfaces, oxygen ingress, ignition sources, pressure, and material compatibility (M-54, S2).
