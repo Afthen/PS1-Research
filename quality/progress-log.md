@@ -1318,3 +1318,10 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - Rechecked the ENEA report NNFISS–LP3–032 (Rozzia et al., 2011), pp. 89–93. It confirms the combined separating/throttling calorimeter for wet steam, approximately isenthalpic throttling, and a minimum 5 °C downstream superheat margin to establish that the throttled sample is in the superheated region.
 - Clarified in `quality/manuscript-audit.md` that the 5 °C margin is a calorimeter-outlet measurement criterion, not a boiler/expander operating-temperature requirement. The project's actual acceptance margin remains tied to sensor uncertainty and operating conditions.
 - No manuscript edit or visual inspection was performed.
+
+
+## 2026-12-02 — M-99 WCO-only versus mixed-fuel metric naming
+
+- Generalized the steady-state fuel-to-shaft denominator to include the chemical-energy rate of every fuel consumed during the measurement window plus all active auxiliary electrical power.
+- The preferred window begins after startup/pilot fuel is shut off and WCO-only steady state is reached. The result may be labelled WCO-to-shaft only if WCO is the sole steady-state fuel. If pilot/co-fuel cannot be shut off, its energy rate must be included, its rate/composition held fixed across trials, and the outcome labelled mixed-fuel fuel-to-shaft efficiency.
+- Updated the engineering measurement plan, methodology recommendations, M-99 audit disposition, master plan, researcher verification notes, README, and project context. Startup-only fuel/electrical energy remains separately recorded; a cycle metric requires complete-cycle accounting. This remains an agent recommendation pending confirmation of the actual startup arrangement.
