@@ -4,7 +4,7 @@
 **Ten-year cutoff:** 2 December 2016 inclusive  
 **Year-only rule:** Include 2017 onward; exclude 2016 and earlier.  
 **Current Chapter II:** 8 Philippine/local studies or reports and 7 international studies.  
-**Current manuscript bibliography:** 31 entries.  
+**Current manuscript bibliography:** 33 entries.  
 **Status:** Lean-source gate applied. Only sources whose full text or sufficiently detailed technical content was inspected and which materially support the problem, feedstock, design, variables, methods, measurements, performance comparison, or gap remain in the core RRL.
 
 ## Counting and inclusion rules
@@ -70,7 +70,7 @@ These records are retained only in the manuscript's brief transparency note or i
 1. Complete the citation-to-bibliography reconciliation after pruning; remove any orphaned entries and add no source unless it materially improves the argument.
 2. Finish claim-to-source verification for all eight local and seven international core studies.
 3. Keep catalogue-only, patent-only, and inaccessible prior-art leads in the internal gap audit; do not attribute technical findings to them.
-4. Patent searching has now identified two direct pre-cutoff architectural disclosures (Bassett, US8344528B2/WO2011003032A2; Thillen, WO2012178081A1/US20130001957A1/US9488367B2). System-architecture novelty is withdrawn. Continue searching specifically for empirical controlled WCO-inlet-temperature experiments with direct shaft torque/speed or brake-power measurement in a steam/Rankine system; pivot if such experimental prior art is authenticated. Do not add either patent to the 8/7 core RRL or 31-entry bibliography.
+4. Patent searching has now identified two direct pre-cutoff architectural disclosures (Bassett, US8344528B2/WO2011003032A2; Thillen, WO2012178081A1/US20130001957A1/US9488367B2). System-architecture novelty is withdrawn. Continue searching specifically for empirical controlled WCO-inlet-temperature experiments with direct shaft torque/speed or brake-power measurement in a steam/Rankine system; pivot if such experimental prior art is authenticated. Do not add either patent to the 8/7 core RRL or 33-entry bibliography.
 
 
 ## Candidate international addition for the revised shaft-output scope — not yet counted
