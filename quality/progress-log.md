@@ -1255,3 +1255,9 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - Completed the basis chain for the candidate GN29.12 conversion: dry-basis hydrogen is required. If CHN reports hydrogen as-received, convert using measured moisture; if it reports hydrogen or heating value on a dry-ash-free basis, measure ash and convert to dry basis before applying the NCV equations.
 - Updated the methodology recommendation, engineering measurement plan, cost-register method warning, M-98 audit disposition, claim-evidence matrix, and project context. The preferred laboratory report is dry-basis GCV and dry-basis hydrogen including ash, plus as-received moisture, to avoid an additional ash-analysis cost where possible.
 - Ash testing is not included in the current ₱7,490 characterization bundle and must be quoted separately if a daf-to-dry conversion is required. Raw-WCO method suitability remains unconfirmed; no manuscript or bibliography change was made.
+
+
+## 2026-12-02 — Prior-art table deduplication
+
+- Removed a duplicated JP2009079082A row from the patent prior-art table in `quality/gap-validation-audit.md`; retained one row with the full patent title and the existing technical limitation/disposition.
+- The surrounding narrative and patent-source link remain unchanged. No prior-art conclusion or manuscript content changed.
