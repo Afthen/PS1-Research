@@ -247,3 +247,10 @@ The full publisher PDF was rechecked. The method explicitly measures temperature
 - Manually reconciled the in-text author–year citations with the reference list, including institutional-name/abbreviation pairs (DOLE, DOST-PCIEERD, IAPWS, and JCGM), multi-author citations (Lefebvre & McDonell), and the grouped Magnaye et al. (2023, 2024) citation.
 - All 33 reference entries have corresponding in-text use; no missing bibliography entry or uncited reference was identified in this pass. This is a citation-presence check, not a claim that every associated technical claim has passed full-text verification; the claim-to-source audit remains in progress.
 - The final 7-source international core includes Asmoro et al. (2025), not Nugroho et al. (2021). Nugroho remains internal-only and is not in the manuscript bibliography.
+
+
+## Transparency-source additions — UNTAG Cirebon WCO-preheater theses (2026-12-02)
+
+- Added Marwanto (2025), eprint 243, and Wibowo (2025), eprint 280, to the manuscript's concise prior-art transparency note and bibliography. Both are official repository records with abstracts only; neither is counted in the 8-local/7-international core RRL.
+- The abstract-level claims are limited to the records' stated WCO-preheater stove designs, chamber/tungku temperatures, and water-boiling tests. No measured WCO atomizer-inlet temperature, fuel mass flow, steam/shaft output, or auxiliary-inclusive energy balance is inferred.
+- The manuscript bibliography is now **33 entries**. Rechecked all 33 entries against in-text uses, including the new Marwanto/Wibowo transparency citations and institutional aliases. All 33 have an in-text use; no uncited entry or missing reference was identified. This remains a citation-presence check, not completion of technical claim-to-source verification.
