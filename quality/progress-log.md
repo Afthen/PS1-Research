@@ -2008,3 +2008,14 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - Added targeted citations to the Chapter I claims on temperature-dependent viscosity (Pugazhvadivu & Jeyachandran, 2005), Hagen–Poiseuille flow (White, 2016), atomization/dimensionless groups (Lefebvre & McDonell, 2017), combustion stoichiometry/excess air (Turns, 2012), steam-state properties (IAPWS, 2007), and torque–angular-speed brake power (Çengel et al., 2019).
 - All six references were already present in the bibliography. No new source was added; the 42-entry bibliography and 8-local/7-international core RRL are unchanged.
 - Manuscript source commit: `8f2232bee0363e11c7a1c6f5420f4d659096581f`. Typst CI run [46932654933](https://github.com/Afthen/PS1-Research/actions/runs/46932654933) passed compilation, artifact upload (`typst-pdfs`, ID `15633964339`), and preview publication; the preview README matches the source SHA. No visual inspection performed under issue #22.
+
+
+
+## 2026-12-03 — Branch notifier merged and dashboard rules reconciled
+
+- Merged notifier PR [#24](https://github.com/Afthen/PS1-Research/pull/24) into `main` as `a23e61f65d84e929a89c4d74fe43a161d0d3fe39`. The notifier now uses median commit cadence and one rolling issue comment; reaction-based feedback is removed. Issue #23 is closed with the best-effort five-minute schedule limitation recorded.
+- Kept both READMEs as concise dashboards: `main` identifies the baseline and active development branch; `research-hardening` links to the current shaft-output research contract, open gates, preview, and authoritative records.
+- Added the dashboard rule to `quality/issue-inbox-protocol.md`: README shows status, blockers, metrics, and links only; detailed reasoning stays in the relevant record or issue. Issue #30 is closed.
+- Reconciled `PROJECT_CONTEXT.md` and `quality/master-execution-plan.md` with the PR merge and issue closure. The notifier subtask is complete; the broader research-hardening branch remains unmerged.
+- Verification: Node tests and the PR-branch push-triggered runtime path passed in [run 46909726502](https://github.com/Afthen/PS1-Research/actions/runs/46909726502). The first main-branch push run passed its Node test job; its cadence wait was still running at the time of inspection. No manuscript source or visual layout was changed.
+- Commits: README on `main` `264af92b97f70988fc64f994346df5fdaa8926a7`; dashboard on `research-hardening` `77a49b05891421dd3aafbe851a83e6ec71d29026`; inbox protocol `6f75a7b9e896aadc37010ee13ea8a7d63b685255`; project context `0a1240dda9c29736eab804b2da2f782997e9ad41`; execution plan `1a6c2263c8e01516003a8f2b4e9ca385e8998e29`.
