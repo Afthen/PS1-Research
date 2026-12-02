@@ -1549,3 +1549,9 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 
 - Updated the Rozzia et al. (2011) row in the claim–evidence matrix to record the ≥5 °C downstream-superheat confidence guideline and its proper boundary: a calorimeter-outlet reference, not a boiler/expander setpoint.
 - The row now explicitly states that the project's acceptance margin depends on sensor uncertainty and operating range; the source does not validate this project's apparatus or pressure/quality envelope.
+
+
+## 2026-12-02 — README measurement-status dashboard refresh
+
+- Added current M-02 steam-quality and M-106 nonlinear-uncertainty method states to the README technical-decision dashboard, including the distinction between published reference criteria and project-specific acceptance/validation.
+- The dashboard continues to show facility, instrument selection, uncertainty quantification, and professional safety approvals as unresolved.
