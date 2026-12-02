@@ -366,3 +366,20 @@ Exact-title/author searches did not locate public abstracts or full texts. The o
 - The document has internal identity inconsistencies: its title/abstract says “Mechanical Engineering Laboratory,” while title/approval/request letters identify a BSE Electrical Engineering project; the Ballados/Balldaos spelling also varies.
 
 **Disposition:** Retain as a high-priority Philippine adjacent prior-art lead because it appears to be a recent local steam-to-mechanical-rotation prototype. Do not cite it in the manuscript, count it in the 8-local/7-international core RRL, or attribute verified technical results until an official institutional record/full text is located. It defeats any broad claim that no recent Philippine student prototype has coupled a biomass heat source, flash steam generation, and a small steam turbine. It does **not** establish WCO firing or measured shaft power under a brake load. The proposed contribution must remain narrower: characterized raw WCO, controlled burner-inlet temperature, WCO mass-flow control, and directly measured brake/shaft output with auxiliary-energy-inclusive efficiency.
+
+
+## Mariano Marcos State University 2024/2025 localized dynamometer thesis lineage — Bacunot et al.
+
+**Status: THIRD-PARTY COPIES LOCATED; OFFICIAL MMSU RECORD NOT AUTHENTICATED; TECHNICAL VALIDITY UNRESOLVED**
+
+- **Authors shown:** Gerald Shane A. Bacunot, John Louie E. Bregana, Aries R. Dela Cruz, and Patrick Galicia.
+- **2025 title:** *Development of Localized Dynamo-Meter for ECU Remapping and Engine Performance Testing at Mariano Marcos State University, College of Engineering*. The copy identifies the authors as BSME students and names Engr. Nathaniel Ericson R. Mateo as adviser.
+- **2024 title variant:** *Development of Localize Dynamo-Meter for Remapping Purposes* / *Development of Localize Dynamo-Meter for Remapping Purposes to Optimize Vehicles*. A third-party copy is dated 2024 and has substantially overlapping authors/content.
+- **Only located copies:** 2025 Studocu https://www.studocu.com/ph/document/mariano-marcos-state-university/mechanical-engineering/localized-dynamometer-development-for-ecu-remapping-engine-testing-me-2025/174530400 ; 2025 Scribd https://www.scribd.com/document/976189224/Dynamometer-072825 ; 2024 Scribd https://www.scribd.com/document/976190536/Development-of-Localize-Dynamo-meter-for-Remapping-Purposes
+- **Official retrieval:** Exact-title, author, and MMSU-domain searches did not locate an official institutional repository/library record or authenticated final PDF.
+
+**What the copies report:** A roller/Prony-brake dynamometer for a 155 cc motorcycle, using a load cell/HX711, RPM sensor, Arduino, and spreadsheet/data-logging software. The 2025 copy includes torque and brake-power tables, and the appendix lists a ₱24,355 materials cost. These are third-party-copy statements, not authenticated results.
+
+**Critical limitations:** The 2025 copy contains reviewer comments embedded in the text and an unsigned/date-blank approval sheet. The 2024/2025 title and year variants appear to be one project lineage, not separate studies. The 2025 copy contains a 0.20 m versus 1.0 m torque-arm discrepancy in its calculation/design material; its calibration factor and force/load-cell chain are not independently traceable. It tests an internal-combustion motorcycle engine on a roller/Prony-brake dynamometer, not a steam expander. The ₱24,355 appendix cost is not a quote for this project and excludes a pressure-rated boiler/steam expander.
+
+**Disposition:** Retain as an important Philippine-local dynamometer-design lead, but do not cite/count it in the core RRL or use its calibration/results until an official final record is authenticated and the torque-arm/load-cell chain is independently checked. It indicates that low-cost local Prony-brake/load-cell/Arduino dynamometer construction has been attempted; it does not validate the proposed steam-expander measurement system. No researcher contact is requested.
