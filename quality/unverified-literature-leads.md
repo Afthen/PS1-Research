@@ -16,20 +16,18 @@ The excerpt describes a stove using used engine oil and cooking oil with an inte
 
 The third-party listing metadata identifies the school as University of St. Thomas and the course as EDLD 921, while the visible document excerpt identifies the University of Southern Mindanao – Kidapawan City Campus and a BS Electrical Engineering thesis. This mismatch prevents authentication. The official USM library access route has now been identified, but the exact thesis record has not been located in the searchable catalogue and the OPAC timed out during this audit. The third-party excerpt remains unauthenticated.
 
-### Verification required
+### Public-source retrieval outcome — 2026-12-02
 
-1. Contact the USM library or engineering department and request the official thesis record.
-2. Confirm the author, adviser, year, submission status, and whether the work was approved or only proposed.
-3. Obtain the original institutional PDF, not a third-party mirror.
-4. Compare the actual fuel source, burner, boiler/steam circuit, steam pressure/state, steam use, electrical output, experimental variables, measurements, and energy boundary.
-5. If authentic, cite it as a thesis or proposal according to its verified status and revise the Philippine research-gap statement.
+- Exact-title and author searches, USM-domain searches, and searches for the official USM OPAC did not locate an authenticated catalogue/repository record or full text.
+- The official Kundo E. Pahm Learning Resource Center page confirms a thesis/dissertation collection and document-delivery/inter-library services, but this only establishes a possible retrieval route, not this thesis's existence or status. The OPAC at https://opac.usm.edu.ph/ timed out during this audit.
+- The only located copy is a 23-page College Sidekick upload named “EE326-RESEARCH-OUTLINE-LACUMBO-CHURCHILL-C..pdf”. Its listing metadata says University of St. Thomas / EDLD 921, while the visible title page says USM-KCC / BS Electrical Engineering. The filename labels it a research outline; no completion year, adviser, approval status, or results chapter has been authenticated.
+- The researcher has stated they cannot contact the institution. No further researcher outreach is requested.
 
-Until these checks are complete, do not cite this document in the manuscript or describe it as a completed study.
-
+**Disposition:** Exclude this lead from the RRL, bibliography, and all technical evidence claims. Retain it only as an internal unresolved prior-art lead. Do not cite the third-party mirror, do not describe it as a completed thesis, and do not claim that no similar Philippine work exists. Limit novelty statements to the verified source set and retain the explicit uncertainty.
 
 ## Iloilo Science and Technology University (ISAT U) 2024 thesis record
 
-**Status: CATALOGUE RECORD VERIFIED — FULL TEXT NOT YET REVIEWED**
+**Status: OFFICIAL CATALOGUE RECORD VERIFIED — PUBLIC FULL-TEXT SEARCH EXHAUSTED**
 
 - **Title:** *Pressurized Used Cooking Oil Stove*
 - **Authors listed:** Andrei DJ F. Gaitan, Kent S. Pardilla, and Alyssa Marie B. Porras
@@ -37,18 +35,12 @@ Until these checks are complete, do not cite this document in the manuscript or 
 - **Institutional record:** ISAT U Library, Undergraduate Theses catalogue
 - **Catalogue:** https://library.isatu.edu.ph/undergraduate-theses/
 
-The official catalogue establishes that a local BSME thesis with this title exists. It does not expose an abstract or full text in the search result. Do not infer its design or results from the title alone. Request the thesis from the library and compare the fuel-delivery arrangement, tank pressure, burner/vaporizer design, any water-steam subsystem, independent variables, measurements, and conclusions. This is a verified local prior-project record, but its technical content remains unknown.
+The official catalogue search result establishes that a local BSME thesis with this title exists (call number 0910 G144 2024). Exact-title, author, call-number, and filetype searches did not locate a public full text or abstract; the official page blocks direct retrieval in the current web session. Do not infer its design or results from the title alone. It remains a verified local prior-project record, but its technical content is unknown and it supports no technical claim.
 
 
-### Official ISAT U Library retrieval route identified — 2026-12-02
+### Public retrieval outcome — 2026-12-02
 
-- **Library:** ISAT U Iloilo City Campus Library: https://library.isatu.edu.ph/
-- **Undergraduate-thesis catalogue:** https://library.isatu.edu.ph/undergraduate-theses/
-- **Contact:** (033) 320-7190, local 218 (Library Office), as listed on the official library page.
-- **Primary record:** Gaitan, Pardilla, and Porras (2024), *Pressurized Used Cooking Oil Stove*, call number 0910 G144 2024, BSME.
-- **Secondary local lead:** Balandra, Calabit, and Fernandez (2023), *Used oil Burner with automatic ignition*, call number 0909 B171 2023; the fuel type remains unknown.
-
-**Researcher action:** Request the authorized full text of the 2024 BSME thesis and the 2023 burner thesis, or written confirmation of access restrictions. For the 2024 thesis, confirm adviser, submission/approval status, year, and actual burner/pressure/preheating/steam configuration. For the 2023 thesis, confirm whether “used oil” means WCO, lubricating oil, or another feedstock. Do not infer technical findings from catalogue titles.
+The official library contact route is documented above, but no public full text was located. The researcher has not been asked to contact the library. Keep the thesis catalogue-only until an authorized full text becomes publicly available; do not infer its pressure, preheater, steam circuit, or results from the title.
 
 ## Universitas Pancasakti Tegal 2023 thesis: WCO and water-vapor-assisted jet stove
 
@@ -89,7 +81,7 @@ The thesis uses a spiral-preheated stove and compares household WCO, used motor 
 
 ## Iloilo Science and Technology University (ISAT U) 2023 BSEE thesis: used-oil burner with automatic ignition
 
-**Status: OFFICIAL CATALOGUE RECORD VERIFIED — FUEL TYPE AND FULL TEXT UNKNOWN**
+**Status: OFFICIAL CATALOGUE RECORD VERIFIED — PUBLIC FULL-TEXT SEARCH EXHAUSTED; FUEL TYPE UNKNOWN**
 
 - **Title:** *Used oil Burner with automatic ignition*
 - **Authors listed:** Mar Anthony C. Balandra, Mary Glaiza T. Calabit, and Cheryl G. Fernandez
@@ -98,15 +90,4 @@ The thesis uses a spiral-preheated stove and compares household WCO, used motor 
 - **Institutional record:** ISAT U Library, Undergraduate Theses catalogue
 - **Catalogue:** https://library.isatu.edu.ph/undergraduate-theses/
 
-The official catalogue confirms a local engineering thesis about a used-oil burner with automatic ignition. The catalogue does not identify whether “used oil” means waste cooking oil, used lubricating oil, or another oil, and it provides no abstract or full text in the indexed record. Do not classify it as a WCO study or include it in the RRL count until the fuel and apparatus are verified. Request the thesis and compare its fuel conditioning, metering, atomizer, ignition controls, combustion chamber, instrumentation, and safety provisions. It may provide a useful local burner/automatic-ignition precedent even if the fuel is not WCO.
-
-
-### Official retrieval route identified — 2026-12-02
-
-- **University library:** Kundo E. Pahm Learning Resource Center (KEPLRC), official page: https://www.usm.edu.ph/student/kundo-e-pahm-learning-resource-center/
-- **OPAC:** https://opac.usm.edu.ph/ (linked by the official library page; connection timed out during this search).
-- **Library contact:** +63 968-197-3294; the official page also exposes an email contact link protected by Cloudflare email obfuscation.
-- **Kidapawan City Campus:** (064) 288-1536; campus page: https://www.usm.edu.ph/about-usm/satellite-campuses/
-- The official library page identifies theses/dissertations in its Filipiniana collection and lists inter-library use and document-delivery services. These facts establish a legitimate retrieval route, not the existence or authenticity of this particular thesis.
-
-**Researcher action:** Ask KEPLRC / USM-KCC to search the exact title and name, confirm whether it is an approved/completed thesis and its submission year, and provide an official catalogue record plus an authorized copy or written access restriction. Do not cite the third-party mirror as evidence.
+The official catalogue confirms a local engineering thesis about a used-oil burner with automatic ignition. The catalogue does not identify whether “used oil” means waste cooking oil, used lubricating oil, or another oil, and it provides no abstract or full text in the indexed record. Do not classify it as a WCO study or include it in the RRL count until the fuel and apparatus are verified. Public title/author/call-number searches located only the official catalogue entry, not a full text or abstract. No researcher contact is requested. Keep it as an unclassified local burner lead.
