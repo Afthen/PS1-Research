@@ -1994,3 +1994,10 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - Restricted the feedwater heat-meter/enthalpy-rise procedure to feedwater heated by an external thermal utility. Reiterated that an electrically powered heater inside the boundary is counted once through measured real power in `ΣP_aux`; its delivered heat duty is not added to `Q̇_ext`. Defined zero `Q̇_ext` by absence of an external thermal utility or directly injected thermal stream crossing the boundary.
 - Updated manuscript, engineering measurement plan, methodology recommendation, and `PROJECT_CONTEXT.md`. Source commit: `ea4c59615c932dd8b3d94b55752b648f3282fb11`.
 - Typst CI run [46931851637](https://github.com/Afthen/PS1-Research/actions/runs/46931851637) succeeded: all Typst sources compiled, artifact `typst-pdfs` ID `15633288718` uploaded, and the preview branch was updated. Its README identifies the same source SHA. No visual inspection performed under issue #22.
+
+
+### 2026-12-03 — M-138: cite the small steam-expander measurement method
+
+- Added Weerasinghe and Hounsham (2017) to the Chapter II comparative synthesis and Chapter III method discussion. The full open-access paper supports a small steam-expander measurement rig using an inline torque transducer, optical pulse encoder, synchronized steam pressure/temperature acquisition, condensate mass measurement, and a reheater-based wet-steam quality analyzer.
+- Kept the source method-only: it is not WCO combustion evidence, no performance/pressure values are transferred as design targets, and it is not counted in the 8-local/7-international core RRL. Added the reference to the bibliography (42 entries) and updated the evidence/citation/RRL audits.
+- Manuscript source commit: `d5b58ddaca6503ff2353397e3f928edaed5fd541`. Typst CI run [46932361949](https://github.com/Afthen/PS1-Research/actions/runs/46932361949) passed compilation, artifact upload (`typst-pdfs`, ID `15632704597`), and preview publication; the preview README matches the source SHA. No visual inspection performed under issue #22.
