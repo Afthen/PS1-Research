@@ -334,3 +334,16 @@ This file is the durable, chronological record of meaningful repository work. Ke
 - Standardized the three earlier unmarked agent comments in issues #2 and #3 with the required `[AGENT REPLY]` first-line marker. Issue #4's protocol already requires complete thread reads and explicit authorship markers.
 - Acknowledged issue #5 and committed the plan to `research-hardening`. No source files were deleted and no branch was merged.
 - Next: visually inspect the latest Typst PDF and table pagination; CI compilation passed for the preceding manuscript head, but the documentation-only commits still need their own workflow result.
+
+
+## 2026-12-02 — GitHub-only project correspondence
+
+- Processed issue #6: all project acknowledgements, progress reports, decisions, questions, blockers, commit references, and verification results are to be routed through GitHub Issues rather than the chat interface, unless the researcher explicitly requests chat or the platform requires it.
+- Added this rule to `quality/issue-inbox-protocol.md`, `quality/master-execution-plan.md`, and `PROJECT_CONTEXT.md`.
+- Issue #6 remains open as a standing instruction. Subsequent project communication will use `[AGENT REPLY]` comments.
+
+## 2026-12-02 — RRL table pagination refinement
+
+- Changed the common three-column RRL ratio from `(1.35fr, 2.55fr, 2.1fr)` to `(1.35fr, 2.35fr, 2.3fr)` across all four comparative tables, shifting width toward the relevance/limitation column after visual inspection showed that it carried longer wrapped caveats.
+- Marked the long Sudarno et al. (2025) row's cells unbreakable so the row cannot continue onto the next page with blank leading cells.
+- Manuscript commit: `77ccb8c4aa664401143f5cd289052f416cd4de2f`. Typst CI and visual reinspection are pending.
