@@ -107,7 +107,7 @@ No current price quotation was located for the candidate miniature steam engines
 | ESSOM TH120 miniature steam plant | Approximately 7 W mechanical output; reciprocating engine with mechanical brake dynamometer | Maximum boiler working pressure 5 kg/cm²; gas-fired boiler; condenser | No public price located; candidate measurement architecture only. |
 | ESSOM TH130 miniature steam turbine plant | Approximately 10 W mechanical output; impulse turbine and mechanical brake dynamometer | Maximum boiler working pressure 5 kg/cm²; published turbine speed around 26,000 rpm | No public price located; high-speed rotor containment and torque measurement must be considered. |
 | ESSOM TH135 / TH136 compact turbine plants | Approximately 0.5 kW / 1.0 kW mechanical scale | Published equivalent evaporation around 100 / 200 kg/h and maximum working pressure around 10 kg/cm² | Much larger turnkey trainer scale; not comparable to a student-built prototype. No supplier quote obtained. |
-| Aurora State College of Technology, 2022 PhilGEPS procurement | Complete thermal power plant with steam-engine trainer | Procurement description includes frame-mounted trainer and data acquisition | Approved budget for contract: **₱9,523,809.52**. This is a government procurement ceiling for a complete laboratory trainer, not an awarded purchase price, component quote, or cost target for this project. |
+| Aurora State College of Technology, 2022 PhilGEPS Ref. 8555570 | Complete two-cylinder steam-engine trainer, approximately 90 W at 2000 rpm; band-brake dynamometer with digital torque/speed/power display; thermocouples, pressure gauges/transducers, throttling calorimeter, heater power meter, DAQ, and condensate measurement. Boiler experiment pressure ~350 kPa with a 400 kPa relief valve. | **Approved budget for contract: ₱9,523,809.52** for one complete set. The notice is marked awarded, but the ABC is not the actual awarded price, nor a quote for the prototype or separate components. This is a Philippine institutional scale/specification benchmark only. |
 
 **Engineering implication:** The commercially documented 5–10 W trainers are very small demonstrators. The 0.5–1.0 kW systems require much larger boiler steam capacities and are industrial-training packages. The project's minimum useful shaft-power target is not yet set; issue #16 asks the researcher to accept a 5–10 W scale, specify a practical load/target, or authorize the agent to derive a feasible target. Until that decision is recorded, do not price or select the expander, boiler, brake, or torque sensor.
 
@@ -115,7 +115,7 @@ Sources:
 - Kinetics TH23 specification: https://kinetics.co.th/home/assets/upload/file/5b602b6ba6e55.pdf
 - ESSOM TH120/TH130 mini steam plants: https://essom.com/product/thermodynamics/mini-steam-power-plants/
 - ESSOM TH135/TH136 compact steam plants: https://essom.com/product/thermodynamics/compact-steam-power-plants/
-- PhilGEPS Bid Notice 8555570, Aurora State College of Technology, 2022: https://notices.philgeps.gov.ph/GEPSNONPILOT/Tender/PrintableBidNoticeAbstractUI.aspx?refid=8555570
+- PhilGEPS Bid Notice 8555570, Aurora State College of Technology, 2022: https://notices.philgeps.gov.ph/GEPSNONPILOT/Tender/PrintableBidNoticeAbstractUI.aspx?refid=8555570 — specifies ~90 W at 2000 rpm, 350 kPa experiment pressure, 400 kPa relief, band brake, torque/speed/power display, and DAQ.
 
 
 ## 4. Equipment and fabrication — not yet responsibly priceable
