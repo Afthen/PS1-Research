@@ -257,3 +257,10 @@ The researcher requested that the RRL avoid long prose blocks and support at-a-g
 Full-document inspection found two presentation defects. First, the manuscript appended a page titled “RESEARCHER VERIFICATION NOTES — NOT PART OF THE SUBMISSION COPY” to the main PDF and listed it in the table of contents. The 13 unresolved researcher/adviser checks have been preserved in `quality/researcher-verification-notes.md`, and the section has been removed from the submission manuscript so the generated PDF contains only submission material. Second, a standalone closing brace appeared immediately before the references because a previous table-scope transformation had unintentionally inserted a brace after the references heading. The source correction is in commit `c60531d02484c0e741e08d7d29dcc58c3c5e4711`.
 
 **Disposition:** Internal notes preserved separately in commit `f813c39b8e78928410eee8ec13017e3fa86379ce`; removed from the manuscript in commit `6ed665f7912bcafce07383f14952863973748a84`. The stray brace was removed in `c60531d02484c0e741e08d7d29dcc58c3c5e4711`. Final Typst build and PDF inspection are pending.
+
+
+### M-58 — S2: Additional ISAT U used-oil burner thesis identified; fuel identity unknown
+
+The official ISAT U Library undergraduate-thesis catalogue lists *Used oil Burner with automatic ignition* by Mar Anthony C. Balandra, Mary Glaiza T. Calabit, and Cheryl G. Fernandez (2023), BSEE, call number 0909 B171 2023. The title establishes a local burner/automatic-ignition project but does not establish whether the fuel is waste cooking oil, used lubricating oil, or another oil. No abstract or full text is exposed in the catalogue.
+
+**Disposition:** Added to `quality/unverified-literature-leads.md` as an official catalogue record with fuel type explicitly unknown. It is not added to Chapter II and is not included in the local WCO count until the full thesis is obtained and its fuel is authenticated. Source: https://library.isatu.edu.ph/undergraduate-theses/.
