@@ -2029,3 +2029,10 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - Updated the citation audit, claim–evidence matrix, RRL-balance audit, manuscript audit (M-140), master plan, project context, and README preview pointer. No RRL row or research-gap claim changed.
 - Typst CI run [46938397846](https://github.com/Afthen/PS1-Research/actions/runs/46938397846) succeeded for manuscript source commit `df03363983005abbdd6161215464a7246e7fcbe2`. The `typst-preview` README identifies the same source, and the current manuscript blob matches it. Issue #29 was updated with the latest 43-entry preview provenance. No visual inspection was performed under issue #22.
 - Key commits: manuscript `df03363983005abbdd6161215464a7246e7fcbe2`; citation audit `9a2896447c782ee6439ebc47d905fe7fb0c50a11`; evidence matrix `1ca7d4ab6801cc6acd3d4dde1ad0a18f84d78974`; RRL audit `8e4793ded2cbd7e86fb74c1b155fdb183e8257d1`; manuscript audit `5f0f35f771a794d9bbb38fbed44f3bf496f1e16c`; master plan `f8357e7d3e5d4738a82b40724db9e627afdc8cf6`; project context `d39a10ea6cba2cf1d25f3704359cf75dfdda7125`; README `6d86dd9d819e5c676f7ead73a92970132b7b7466`.
+
+
+## 2026-12-03 — Dashboard metrics refresh
+
+- Added the current 8-local/7-international core RRL balance, 43-entry bibliography count, and ₱13,248 partial characterization/calibration allowance to the compact README dashboard. The amount is explicitly labelled partial, not an all-in project estimate.
+- Updated the latest agent replies in issues #23 and #29 in place and aligned their first-line marker with the repository's exact `[AGENT REPLY]` convention.
+- README commit: `f554960d93cd3cec378a05108ea2b5602339c5bd`.
