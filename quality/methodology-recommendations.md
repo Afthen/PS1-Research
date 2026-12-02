@@ -84,6 +84,14 @@ Codex methods for vegetable oils identify ISO 663 for insoluble impurities and I
 
 Standardize collection, homogenization, storage, filtration, and conditioning. If WCO is filtered before firing, characterize the batch before and after filtration and define the filter specification. Record source, collection date, batch identifier, and handling history.
 
+### Controlled pre-processing train for direct combustion
+
+Use one reproducible preparation sequence for the entire experimental batch: (1) quiescent settling/gravity separation of free water and dense residues; (2) decant the clarified oil phase; (3) coarse filtration to remove food particles; (4) fine filtration with a pore rating selected from the actual pump/nozzle passage and supplier requirements; (5) controlled dehydration with safe vapor handling (vacuum dehydration may be considered if justified); (6) homogenize and store in a sealed, compatible container. Record the mass at each stage and the final conditioned-fuel yield. Measure moisture and insoluble solids before and after preparation to demonstrate what was removed.
+
+Apply this same procedure to the entire batch before dividing it among T1–T3. Do not vary filter grade, settling time, washing, adsorbent, drying temperature, or other conditioning steps between treatments. These are controlled feedstock-preparation conditions, not additional experimental factors.
+
+Full distillation, deacidification, bleaching, solvent extraction, and biodiesel conversion are not default steps for this direct-combustion study. Distillation may be relevant to specific refining/dewatering routes, but its need must be tied to a measured contaminant or a defined process objective; otherwise it adds energy demand, apparatus, hazards, and possible thermal alteration without a demonstrated benefit. Distinguish simple water removal (including controlled vacuum dehydration) from fractionating/distilling the oil itself. Do not wash the oil unless soluble salts/contaminants are identified and the added water can subsequently be removed and verified.
+
 ## 5. Temperature-treatment selection
 
 Do not copy the 350–390 °C settings used in Wirawan et al. (2017). That paper cites a flash-point value below its preheater test range, and that value is not a characterization of the present WCO batch.
