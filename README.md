@@ -14,7 +14,7 @@
 | Core RRL | 8 Philippine/local + 7 international; 45 bibliography entries |
 | Costed partial | ₱13,248 characterization/calibration allowance; **not** an all-in project estimate |
 | Latest preview | [Compiled PDF](https://github.com/Afthen/PS1-Research/blob/typst-preview/revised_proposal.pdf) |
-| Preview build | [Typst CI run 46939532449](https://github.com/Afthen/PS1-Research/actions/runs/46939532449) — successful; source commit `eed80869e013961715a33b8e63ca3d00ba9835ad` |
+| Preview build | [Typst CI run 46940625338](https://github.com/Afthen/PS1-Research/actions/runs/46940625338) — successful; source commit `9d91f2f5834cc01d22e9219fe3cc979e4a5f9581` |
 | Submission status | **Not ready** — facility, safe apparatus, budget, regulatory route, and adviser approval remain open |
 
 ## Research contract
