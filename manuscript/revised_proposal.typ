@@ -585,8 +585,6 @@ Magnaye, R. C., Briones, C. F. B., Fillartos, W. R. L., Otsuki, M. E., & Rada, F
 
 Namoco, C. S., Jr., Comaling, V. C., & Buna, C. C., Jr. (2017). Utilization of used cooking oil as an alternative cooking fuel resource. *ARPN Journal of Engineering and Applied Sciences, 12*(2), 435–442. https://www.arpnjournals.org/jeas/research_papers/rp_2017/jeas_0117_5637.pdf
 
-Nur Ichsan, D. A. (2023). *Analisis alat pembakar sampah berbahan bakar oli bekas minyak jelantah dan uap air* [Analysis of a waste burner fueled by used lubricating oil, used cooking oil, and water vapor] [Undergraduate thesis, Universitas Pancasakti Tegal]. UPS Repository. https://repository.upstegal.ac.id/7487/
-
 Pepito, M. L. M. B., Acierto, J. V., Raiz, K. M. S., Sambaan, L. E. J., & Tabasa, A. M. S. (2026). Performance evaluation of ethanol-derived waste cooking oil biodiesel in a forced-draft commercial burner system. *Innovation in Engineering, 3*(1), 55–68. https://doi.org/10.58712/ie.v3i1.44
 
 Republic Act No. 8495, Philippine Mechanical Engineering Act of 1998, 10th Cong. (1998). Professional Regulation Commission. https://www.prc.gov.ph/sites/default/files/RA%208495%20Phil%20Mechanical%20Eng%20Act%20of%201998.PDF
