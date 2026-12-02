@@ -325,3 +325,12 @@ This file is the durable, chronological record of meaningful repository work. Ke
 - Replaced the long prose synthesis with four comparison bullets and a concise provisional gap statement. No figure was inserted because no verified common dataset or original diagram materially improved the comparison; no decorative or copyrighted figures were used.
 - Recounted the actual table entries: **15 Philippine/local records (14 studies/reports plus one funded DOST-PCIEERD project listing) versus 11 international studies**. Sudarno thesis/article and Fernanda preprint/article are counted once per research lineage. The local majority is four records.
 - Manuscript commit: `f9bb23fed9097a108b58c6af65ef8eec49e0fd27`. Typst CI run `46793334245` completed successfully. The `typst-preview` branch README records this exact source SHA. Visual inspection of the rendered PDF remains required.
+
+
+## 2026-12-02 — Durable master execution plan and inbox correspondence
+
+- Reconciled the researcher's master execution plan (issue #5) into `quality/master-execution-plan.md`, with a recursive phase/task hierarchy, measurable exit criteria, evidence-based status, operating layers, and current priorities.
+- Linked the plan from `README.md`, `quality/README.md`, and `PROJECT_CONTEXT.md`; the project context remains the source of current decisions while the plan governs execution structure.
+- Standardized the three earlier unmarked agent comments in issues #2 and #3 with the required `[AGENT REPLY]` first-line marker. Issue #4's protocol already requires complete thread reads and explicit authorship markers.
+- Acknowledged issue #5 and committed the plan to `research-hardening`. No source files were deleted and no branch was merged.
+- Next: visually inspect the latest Typst PDF and table pagination; CI compilation passed for the preceding manuscript head, but the documentation-only commits still need their own workflow result.
