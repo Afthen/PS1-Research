@@ -23,3 +23,11 @@ This file is the durable, chronological record of meaningful repository work. Ke
 5. Obtain licensed Arial Narrow regular/bold/italic files or an approved alternative; correct body/reference sizes and capital-I-height word spacing, then inspect the full PDF.
 6. Continue the prose revision only where it improves clarity, source fidelity, technical reasoning, and author understanding. Do not optimize for detector percentages.
 7. Re-run Typst CI after every manuscript change and inspect the newly generated GitHub PDF preview.
+
+
+## 2026-12-02 — Fuel mass-flow control specification
+
+- Strengthened the Phase 3 procedure in `manuscript/revised_proposal.typ`: candidate variable-speed positive-displacement pump with load-cell gravimetric feedback; validated averaging interval; independent timed gravimetric verification at each temperature and operating pressure; predeclared allowable deviation based on repeatability, uncertainty, and practically meaningful effect; pump/line/seal/relief compatibility check.
+- Clarified the controlled-variable table to require a predeclared tolerance, not merely a nominally constant volumetric pump setting.
+- Updated M-01 to partially addressed but still S1/open: no pump/controller has yet been selected or validated. The method is a candidate, not a confirmed apparatus capability.
+- Next verification: obtain actual pump curve/material/temperature/pressure ratings, load-cell capacity and resolution, controller response, and bench-test data before claiming fuel mass-flow control is achieved.

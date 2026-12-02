@@ -335,3 +335,7 @@ The citation register verifies source existence and basic metadata to varying le
 - The PDF preview is a generated GitHub file-viewer page, not a GitHub Pages website. It remains private with the repository.
 - M-39 records the precise Typst typography defect: `text.spacing: 200%` doubles normal word-space width and does not implement the requested capital-I-height word gap. Fix only after the licensed required font and body size are available.
 - Current build is verified. Research acceptance is not: source-to-claim verification, S1 methodology/safety findings, and full-text retrieval remain open.
+
+
+### Fuel-flow control refinement (2026-12-02)
+The working manuscript now proposes a WCO-compatible variable-speed positive-displacement pump with load-cell gravimetric feedback, a validated averaging interval, independent timed gravimetric verification at every treatment temperature and operating pressure, and a predeclared allowable deviation tied to repeatability, uncertainty, and practical effect size. Pump, seal, line, fitting, and pressure-relief/bypass suitability must be confirmed for actual hot-WCO service. This partially addresses M-01 conceptually; M-01 remains S1/open until a real pump/controller is selected, rated, calibrated, and experimentally validated.
