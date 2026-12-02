@@ -339,3 +339,17 @@ The citation register verifies source existence and basic metadata to varying le
 
 ### Fuel-flow control refinement (2026-12-02)
 The working manuscript now proposes a WCO-compatible variable-speed positive-displacement pump with load-cell gravimetric feedback, a validated averaging interval, independent timed gravimetric verification at every treatment temperature and operating pressure, and a predeclared allowable deviation tied to repeatability, uncertainty, and practical effect size. Pump, seal, line, fitting, and pressure-relief/bypass suitability must be confirmed for actual hot-WCO service. This partially addresses M-01 conceptually; M-01 remains S1/open until a real pump/controller is selected, rated, calibrated, and experimentally validated.
+
+
+## GitHub issue inbox
+
+Use issue titles beginning with **`[AGENT INBOX]`** for new researcher instructions, corrections, and decisions. The issue template is `.github/ISSUE_TEMPLATE/agent-inbox.md`; the polling, prioritization, acknowledgement, and completion rules are in `quality/issue-inbox-protocol.md`. During an active agent session, check open inbox issues before starting and after every completed micro-step, process new messages at the next safe boundary, and comment with interpretation, affected files, commits, validation, and blockers. GitHub Issues do not wake a dormant session or guarantee background monitoring; a later active session must poll the inbox.
+
+## Literature review requirements (researcher decision, 2026-12-02)
+
+- Chapter II RRL must contain both Philippine/local and international literature.
+- The count of distinct Philippine/local RRL studies must be **strictly greater** than the count of distinct international RRL studies. Report the counts explicitly in the literature audit; count a thesis and its derivative journal article as one research lineage, not two independent studies.
+- No RRL source may be older than ten years relative to the proposal date. For this proposal dated 2 December 2026, use **2 December 2016** as the exact cutoff. Because references generally provide publication years rather than exact publication dates, include only sources dated **2017 or later** in the RRL unless an exact date proves the source was published on/after 2 December 2016. Remove older items from Chapter II's RRL discussion. Foundational textbooks, standards, laws, and measurement guidance may remain elsewhere in the manuscript where necessary, but must be clearly treated as theoretical/methodological/legal authorities and not counted as RRL studies.
+- Local means the research was conducted in the Philippines or the work is a Philippine institutional/local-context study. Author nationality or a Filipino-sounding name alone does not make a study local.
+- RRL count means distinct research works/lineages, not number of citations or bibliography entries. Classify each included study once as local or international and document its relevance and verification level.
+- Keep local context sources distinct from direct technical comparators. Do not inflate the local count with sources that have no defensible connection to WCO feedstock, collection/management, characterization, conversion, burner/thermal systems, or the proposed engineering context.
