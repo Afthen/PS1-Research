@@ -1198,3 +1198,13 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - The proposed fuel-to-shaft efficiency denominator accounts for WCO chemical input and external auxiliary electricity but does not yet define treatment of ignition, startup, warm-up, or pilot fuel.
 - Added M-99. If the experiment uses kerosene/LPG/diesel/biomass for startup, a start-to-stop cycle efficiency must include that fuel's chemical energy. If the primary metric is steady-state WCO-to-shaft efficiency, the integration window must begin after defined WCO-only steady state and startup fuel/energy must be reported separately.
 - Updated the engineering shaft-power plan and methodology recommendations; added the decision to Phase 04.6.3. No manuscript edit was made.
+
+
+## 2026-12-02 — Branch inactivity alerts now adapt to researcher reactions (issue #23)
+
+- Researcher instructed that reactions on bot mentions label alerts as true or false and should adjust the timing. The two existing bot alert comments (IDs 7344091471 and 7344237311) each have an owner 👍 reaction; these are treated as true/acceptable alerts.
+- Implemented an adaptive threshold in both push-triggered and scheduled scan jobs in `.github/workflows/branch-inactivity.yml`: start at 120 seconds, replay the latest 10 owner reactions on the latest 20 bot alert comments, subtract 10 seconds per 👍 and add 30 seconds per 👎, clamp to 60–600 seconds. Current effective threshold is 100 seconds.
+- The larger false-alarm penalty reduces notification noise; the bounded rolling window lets older feedback expire. Removing/changing a reaction changes the next calculation.
+- Reaction feedback is read at the beginning of each push run and scheduled scan. GitHub does not provide a reliable reaction-added workflow trigger, so a reaction change is applied on the next run; the scheduled fallback checks every five minutes.
+- Alerts still deduplicate by branch + head SHA, mention `@Afthen`, and never modify/delete branches. Push-triggered 100-second checks only apply on branches containing the workflow; repository-wide scheduled coverage requires merge to default branch `main`. No merge was performed.
+- The previous 120-second push threshold is now an adaptive baseline, not the current effective delay. A successful post-update workflow run is still required to validate the new GitHub Actions script.
