@@ -129,3 +129,11 @@ This file is the durable, chronological record of meaningful repository work. Ke
 - The article method uses one litre of water and one litre of used lubricating oil, with a small amount of gasoline added for ignition; temperatures were measured with an infrared thermometer and pressure with a gauge. It reports no fuel mass-flow rate or complete system-efficiency balance. Steam is used to intensify the flame.
 - Updated citation audit, claim-evidence matrix, M-38/M-44, and manuscript synthesis to avoid double-counting the thesis/article lineage.
 - Sources: https://repository.upstegal.ac.id/5890/ and https://engineering.upstegal.ac.id/index.php/Jureng/article/view/39.
+
+
+## 2026-12-02 — Asmoro et al. (2025) full-text data consistency check
+
+- Rechecked the publisher PDF for the Prototype-2 WCO gasification stove. Confirmed it reports 54.4% WBT thermal efficiency and 430.1 W electrical consumption; the electrical input is separate from, and not included in, the WBT efficiency denominator.
+- Found a material internal fuel-data inconsistency: Table 1 reports 1.0 L initial and 0.7 L final fuel volume over 1.95–2.32 min. Taken literally, that implies 7.76–9.23 L/h, not the reported 0.40–0.47 L/h FCR. The described solenoid schedule (6.5 mL each minute) implies about 0.39 L/h and is much closer to the reported FCR.
+- Added M-45 (S2), updated the claim-evidence matrix and citation audit, and qualified the corresponding manuscript synthesis. Do not use the paper's table fuel-volume change or FCR as a benchmark until resolved; retain the electrical-consumption finding as a useful energy-boundary precedent.
+- Source: https://rem.umsida.ac.id/index.php/rem/article/view/1779 and full PDF https://rem.umsida.ac.id/index.php/rem/article/download/1779/2057/11192.
