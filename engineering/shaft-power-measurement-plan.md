@@ -47,7 +47,7 @@ Supporting measurements include WCO mass-consumption rate, steam mass flow/consu
 For a reaction-arm arrangement:
 
 [
-T = F r_perp
+\(T = F r_{\perp}\)
 ]
 
 where (F) is the measured reaction force and (r_perp) is the perpendicular distance from the shaft axis to the force line of action.
@@ -123,7 +123,7 @@ This expression requires the correct exhaust state/enthalpy and a complete mass/
 | Type | Potential fit | Main design burden |
 |---|---|---|
 | Small reciprocating steam engine | Lower speed and potentially higher shaft torque; easier to apply a brake load at modest RPM. | Cylinder, piston/seals, valve timing, lubrication, condensate handling, flywheel/overspeed protection, and fabrication tolerances. |
-| Small impulse turbine | Compact rotating expander; aligns with existing local mini-PLTU demonstrators. | High rotational speed, nozzle/rotor design, balancing, bearings, containment, overspeed protection, and low-torque measurement. |
+| Small impulse turbine | Compact rotating expander; aligns with existing Indonesian mini-PLTU demonstrators. | High rotational speed, nozzle/rotor design, balancing, bearings, containment, overspeed protection, and low-torque measurement. |
 
 The final type must be selected from actual component availability, achievable shaft output, pressure/temperature rating, manufacturability, and qualified safety review—not from novelty preference.
 
@@ -171,7 +171,7 @@ Source: ESSOM, *TH 120 Mini Steam Power Plant*, https://essom.com/author/admin01
 3. Torque and speed instruments have a traceable calibration/verification method and an uncertainty budget.
 4. The same defined shaft-load condition can be reproduced across WCO-temperature treatments.
 5. The system boundary includes every external auxiliary load and the steam/condensate mass balance is defensible.
-6. The revised research gap survives comparison with Saputra (2015), the WCO boiler/power-generation patent records, and local mini-PLTU/steam-engine projects.
+6. The revised research gap survives comparison with Saputra (2015), the WCO boiler/power-generation patent records, and Indonesian mini-PLTU/steam-engine projects.
 7. PME/DOLE and adviser/statistician review gates are documented.
 
 Until these criteria are met, this file is a candidate plan—not a final apparatus specification or evidence of validated shaft-power capability.
