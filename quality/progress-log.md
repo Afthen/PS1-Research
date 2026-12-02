@@ -1305,3 +1305,9 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - Verified the current preview pipeline: on `research-hardening`, Typst CI compiles every `.typ` source and publishes the latest proposal PDF to `typst-preview`. Expanded the push path filter to include all of `manuscript/**`, ensuring linked source/assets also trigger a build.
 - Latest run [46884139766](https://github.com/Afthen/PS1-Research/actions/runs/46884139766) succeeded: compile, artifact upload, and preview publication all passed. The `typst-preview` README now identifies source commit `584a8f9ef70c2988971355929154adc34605efad`; the manuscript blob at that commit exactly matches the current `research-hardening` manuscript. The README's Latest PDF link therefore points to the current paper.
 - This automated build/publish is not a visual inspection. No visual checks or layout fixes were performed. Preview publishing is currently configured for `research-hardening`; the `main` workflow currently compiles/uploads artifacts but does not publish the preview.
+
+
+## 2026-12-02 — Researcher verification checklist aligned with M-98/M-99
+
+- Updated item 7 in `quality/researcher-verification-notes.md` to include raw-WCO HHV/GCV and hydrogen/moisture/ash basis confirmation, the actual ignition/startup sequence, startup-only pilot fuel/electrical energy, and the distinction between steady-state and start-to-stop efficiency.
+- The primary shaft-output contract and calibrated torque/speed requirement remain unchanged. No inquiry was sent and no manuscript source was edited.
