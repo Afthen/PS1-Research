@@ -10,7 +10,7 @@ A mechanical-engineering research proposal for a controlled experiment using one
 |---|---|
 | **Working branch** | `research-hardening` — not merged |
 | **Master execution plan** | [Phase tracker, dependencies, and exit criteria](quality/master-execution-plan.md) |
-| **Branch inactivity alerts** | [GitHub Actions workflow](.github/workflows/branch-inactivity.yml) — adaptive push quiet period (currently **90 seconds** from three 👍 ratings; 60–600 s bounds); 5-minute all-branch fallback activates after merge to `main`; GitHub-native mention verified in run [46872047673](https://github.com/Afthen/PS1-Research/actions/runs/46872047673) |
+| **Branch inactivity alerts** | [GitHub Actions workflow](.github/workflows/branch-inactivity.yml) — adaptive push quiet period (currently **90 seconds** from three 👍 ratings; 60–600 s bounds); GitHub-native mention verified in run [46872047673](https://github.com/Afthen/PS1-Research/actions/runs/46872047673). The 5-minute all-branch fallback is in [PR #24](https://github.com/Afthen/PS1-Research/pull/24), awaiting merge to `main`. |
 | **Baseline** | `main`, PR [#1](https://github.com/Afthen/PS1-Research/pull/1) merged |
 | **Manuscript** | [`manuscript/revised_proposal.typ`](manuscript/revised_proposal.typ) — working Chapters I–III proposal |
 | **Latest PDF** | [Open compiled preview](https://github.com/Afthen/PS1-Research/blob/typst-preview/revised_proposal.pdf) |
@@ -22,6 +22,13 @@ A mechanical-engineering research proposal for a controlled experiment using one
 | **Facility status** | Unverified; EARIST inventory/access is the main researcher-side blocker |
 | **Submission readiness** | **Not ready** — manuscript still describes steam as the final useful output |
 
+
+## Current technical decisions and unresolved checks
+
+- **M-98 — LHV:** a basis-explicit candidate HHV-to-LHV/NCV conversion is documented from UK CHPQA Guidance Note 29 v3 (2026). Laboratory confirmation of raw-WCO method suitability and exact reporting basis remains required.
+- **M-99 — startup fuel:** the recommended primary metric is steady-state net WCO-to-shaft efficiency, with startup/pilot fuel recorded separately and included if it continues during the measurement window. Researcher/adviser confirmation of the actual startup procedure remains pending.
+- **M-83 — closest boiler/brake-power lead:** public full-text retrieval is exhausted; the abstract does not identify the prime mover or brake-power measurement point. It remains internal-only and is not counted in the core RRL.
+- **Regulatory source check:** Rule 1160, D.O. 74-05, and RA 8495 source text have been verified. Apparatus classification, any exemption, jurisdiction, and facility-specific permit/inspection requirements still require DOLE and PME confirmation.
 
 ## Master-plan progress
 
@@ -68,10 +75,11 @@ See the [gap-validation audit](quality/gap-validation-audit.md), [RRL balance au
 
 ## Current priorities
 
-1. **Phase 04 — evidence integrity:** finish claim-by-claim verification of the 33 retained references and finalize the narrow research gap.
+1. **Phase 04 — evidence integrity:** continue the remaining sentence-level audit of theoretical, design, energy-boundary, instrumentation, statistical, and safety claims in Chapters I–III, then finalize the narrow shaft-output research gap. The 15 core RRL rows are already traced to the evidence matrix.
 2. **Facility/budget gate — issue [#15](https://github.com/Afthen/PS1-Research/issues/15):** verify EARIST inventory/access and whether ITDI CED can support a safe, affordable test. No inquiry has been sent.
 3. **Phase 03 — engineering feasibility:** verify expander, brake/torque/speed measurement, fuel mass-flow control, steam state/flow, uncertainty, and the PME/DOLE route.
 4. **Phase 05/06:** revise the manuscript as one coherent scope change only after the evidence and feasibility gates; complete the substantive adversarial review before final lock. Per issue #22, perform no visual checks or layout fixes until the manuscript is final and explicitly locked; then run the single Phase 07 visual-verification pass.
+5. **Notification activation — PR [#24](https://github.com/Afthen/PS1-Research/pull/24):** merge is still required before the scheduled 5-minute all-branch fallback can run from `main`; no merge has been performed.
 
 The maximum-power objective and 2× budget interpretation are recorded in [issue #16](https://github.com/Afthen/PS1-Research/issues/16) (closed). The computation-first response to the statistics question is in [issue #19](https://github.com/Afthen/PS1-Research/issues/19) (answered and closed). Dashboard readability was improved in response to [issue #20](https://github.com/Afthen/PS1-Research/issues/20) (closed).
 
@@ -106,7 +114,7 @@ The maximum-power objective and 2× budget interpretation are recorded in [issue
 ├── scripts/                   # Typst build and PDF-layout utilities
 └── .github/
     ├── ISSUE_TEMPLATE/        # [AGENT INBOX] issue template
-    └── workflows/typst.yml    # Typst CI and PDF preview publisher
+    └── workflows/             # branch-inactivity.yml; typst.yml
 ```
 
 ## Message the active agent through GitHub Issues
