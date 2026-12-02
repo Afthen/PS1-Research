@@ -40,3 +40,6 @@ These items remain unresolved because they require researcher/adviser decisions,
 
 
 23. **Quantitative temperature-treatment separation (M-116).** For each adjacent T-level pair, verify that the difference between achieved mean atomizer-inlet temperatures exceeds the expanded 95% uncertainty of that difference plus half the sum of the two full 95% within-level control-band widths. Estimate control bands empirically or with a justified distribution; do not infer normality without checking. Calculate from stable windows only. If a pair fails, widen levels or improve the measurement/control chain before definitive trials. This is a physical resolution rule, not a hypothesis test.
+
+
+24. **Atomizing-air control and energy boundary (M-117).** Confirm the selected atomizer type. If pneumatic/air-assisted, hold and record atomizing-air pressure/flow separately from combustion air, and include compressor/booster power or allocated facility compressed-air energy in the efficiency boundary. If facility air cannot be metered/allocated, disclose the exclusion and do not call the result complete system fuel-to-shaft efficiency. If the atomizer is not air-assisted, document its type and fuel/nozzle pressure. Do not assume an atomizing-air stream exists.
