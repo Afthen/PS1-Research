@@ -12,7 +12,7 @@ The revised candidate energy-conversion chain is:
 
 The shaft is the final useful output. The project does not include an electrical generator or grid connection. The steam expander may be a small reciprocating engine or an impulse turbine; the type is not selected yet.
 
-The primary steady-state system fuel-to-shaft efficiency is:
+The defined steady-state system fuel-to-shaft efficiency metric is:
 
 \[
 \eta_{ss} = \frac{P_{brake}}{\sum_j \dot m_{f,j} LHV_j + \sum_k P_{aux,k}}\times100\%
