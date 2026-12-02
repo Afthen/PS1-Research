@@ -2,15 +2,15 @@
 
 **Audit date:** 2026-12-02  
 **Manuscript:** `manuscript/revised_proposal.typ`  
-**Scope:** Existence and bibliographic metadata of the 41 references currently listed in the manuscript, plus consistency of in-text author citations. The audit register also retains screened/excluded source leads and does not imply that every lead is part of the submitted bibliography. Selected high-risk/closest-comparator claims have been checked against full text; this is not yet a claim-by-claim full-text audit of every statement.
+**Scope:** Existence and bibliographic metadata of the 43 references currently listed in the manuscript, plus consistency of in-text author citations. The audit register also retains screened/excluded source leads and does not imply that every lead is part of the submitted bibliography. Selected high-risk/closest-comparator claims have been checked against full text; this is not yet a claim-by-claim full-text audit of every statement.
 
 ## Findings
 
-- The current manuscript bibliography contains 41 cited entries. The source register also retains screened/excluded leads for audit traceability; those are not all in the submission bibliography. Each has a located publisher, official institutional, journal, legal, library, or other primary metadata record, but verification depth differs: some are full-text inspected, some are abstract/catalogue-only, and some still require full-text claim checks. This is an existence/metadata audit, not proof that every manuscript claim is supported.
+- The current manuscript bibliography contains 43 cited entries. The source register also retains screened/excluded leads for audit traceability; those are not all in the submission bibliography. Each has a located publisher, official institutional, journal, legal, library, or other primary metadata record, but verification depth differs: some are full-text inspected, some are abstract/catalogue-only, and some still require full-text claim checks. This is an existence/metadata audit, not proof that every manuscript claim is supported.
 - One material bibliographic error was found: the manuscript attributed the second author of Gad et al. (2021) as Abd-Elgawad. The publisher identifies the authors as M. S. Gad, Ahmed Mahfouz, and Ahmed Emara.
 - The manuscript's in-text citation for that work also named the wrong author. Both have been corrected.
 - In-text citations for works with three or more authors have been normalized to APA 7's `et al.` form.
-- The Pugazhvadivu and Jeyachandran (2005) DOI `10.1016/j.renene.2005.02.001` was rechecked against the publisher record and is correct. An earlier preliminary suspicion that it was wrong was a false positive; do not replace it with `10.1016/j.renene.2004.09.017`, which is a different article.
+- Pugazhvadivu and Jeyachandran (2005), DOI `10.1016/j.renene.2005.02.001`, is a real, correctly identified paper, but it is not in the current manuscript bibliography and is no longer cited. Do not confuse it with `10.1016/j.renene.2004.09.017`, which is a different article.
 - The Fernanda et al. article is listed as 2026 in the publisher's citation information, although the issue metadata labels the issue as Volume 26, No. 4 (October 2025). The 2026 publication date is retained; confirm the institution's preferred treatment of online publication versus issue date before final submission.
 
 ## Reference register
@@ -59,7 +59,7 @@
 | Namoco et al. (2017) | Verified: full PDF; authors, title, journal, volume/issue, pages 435–442; restaurant WCO pressurized stove and 30 psi fuel-tank test | https://www.arpnjournals.org/jeas/research_papers/rp_2017/jeas_0117_5637.pdf |
 | Nur Ichsan (2023) | Verified: official UPS repository record and accessible Chapters I–III/abstract; author, title, year, Mechanical Engineering thesis; Chapters IV–V restricted | https://repository.upstegal.ac.id/7487/ |
 | Pratama et al. (2025) | Verified: publisher PDF; three authors, title, *Mekanika: Jurnal Teknik Mesin*, Vol. 11 No. 1, pages 59–70, DOI; full text inspected | https://jurnal.untag-sby.ac.id/index.php/MEKANIKA/article/download/11875/7718 |
-| Pugazhvadivu and Jeyachandran (2005) | Verified: title, authors, *Renewable Energy*, volume 30, issue 14, pages 2189–2202; DOI confirmed correct | https://www.sciencedirect.com/science/article/pii/S0960148105000388 |
+| Pugazhvadivu and Jeyachandran (2005) — excluded from current bibliography | Metadata/DOI verified, but this pre-cutoff empirical study was removed from the current manuscript and is not counted in the core RRL. It is not an in-text citation. | https://www.sciencedirect.com/science/article/pii/S0960148105000388 |
 | Republic Act No. 8495 (1998) | Verified: Philippine Mechanical Engineering Act; Sections 33(a) and 35 address professional responsibility and signed/sealed mechanical plans | https://www.prc.gov.ph/sites/default/files/RA%208495%20Phil%20Mechanical%20Eng%20Act%20of%201998.PDF |
 | Sabeniano et al. (2018) | Verified: title, authors, journal, volume and issue | https://ejournals.ph/article.php?id=14817 |
 | Simpao et al. (2026) | Verified: USeP institutional record, E3S DOI, and accessible full-text copy inspected. Confirms household-collected WCO, WEO and 50:50 blend, WBT, efficiency and emissions methods/results. | https://usep.edu.ph/mcerti/2026/01/22/experimental-study-on-the-use-of-blended-waste-oils-as-toya-stove-fuel-emission-and-efficiency-analysis/ |
@@ -77,6 +77,7 @@
 | Wirawan et al. (2017) | Verified: full article PDF; WCO preheating temperature, pressure, droplet-size results, authors, pages and DOI | https://www.enggjournals.com/ijet/docs/IJET17-09-04-250.pdf |
 | Yulianto (2022) | Verified: official UPS repository record; thesis title, author, year, Mechanical Engineering program, and abstract describing 1/2/3 mm nozzles and pressure/time results | https://repository.upstegal.ac.id/5890/ |
 | Kaushik & Muthukumar (2020) | Verified: authors, title, *Energy*, volume 206, article 118102, DOI; publisher abstract and indexed sections report WCO/kerosene pressure-stove blends, 1.5–3 kW input, 50% maximum stable WCO blend, thermal-efficiency and emissions results. Full publisher PDF not publicly accessible in this audit. | https://doi.org/10.1016/j.energy.2020.118102 |
+| Khalighi et al. (2025) | Verified against the ACS publisher record and open-access full text: five authors, title, *ACS Omega*, 10(26), 27699–27721, DOI 10.1021/acsomega.4c09412. Full text reports Brookfield dynamic-viscosity measurements of raw WCO at atmospheric pressure over 297.73–372.20 K; the study supports the direction of the temperature-viscosity trend and the need for feedstock-specific characterization, not transferable setpoints or values. | https://pubs.acs.org/doi/10.1021/acsomega.4c09412 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC12242677/pdf/ |
 | Zuber et al. (2026) | Verified: authors, title, journal, volume/issue, article 043104, DOI | https://okayama.elsevierpure.com/en/publications/experimental-investigation-of-flame-stability-and-the-effect-of-a/ |
 
 ## Directly comparable-study verification
@@ -262,13 +263,11 @@ The full publisher PDF was rechecked. The method explicitly measures temperature
 
 ## Candidate supporting references not yet in the manuscript
 
-The following two sources were verified for M-97's uncited WCO-property statements and are recorded in the claim–evidence matrix/source-search log, but they have **not** been added to the manuscript or the current 38-entry bibliography. Add them only if the post-gate substantive rewrite uses the associated claims:
+The following WCO-property review source remains a candidate for a later background discussion but is not currently cited or included in the manuscript bibliography:
 
-- Awogbemi & Von Kallon (2024), DOI 10.1080/01430750.2024.2345253 — WCO property variability from repeated frying/heating, oxidation, hydrolysis, thermal degradation, polymerization, contamination, and source/usage conditions.
-- Khalighi et al. (2025), DOI 10.1021/acsomega.4c09412 — measured raw-WCO viscosity over 298–373 K; supports temperature-dependent rheology and the need for feedstock-specific viscosity characterization, not transferable setpoints or numerical values.
-- UK Department for Energy Security and Net Zero, CHPQA Guidance Note 29 v3 (2026), *Alternative Fuels — Energy Inputs*, GN29.1–GN29.2 and GN29.7–GN29.13 — gives a basis-explicit GCV/NCV conversion for alternative solid and liquid fuels using dry-basis hydrogen, as-received moisture, the 25 °C water-vaporization enthalpy, and ash when converting from a dry-ash-free basis. GN29.13 uses as-fired GCV for CHPQA energy-input accounting; this study's proposed NCV/LHV efficiency convention must be stated separately and must not be called CHPQA compliance. It is a candidate calculation framework, not a WCO-specific test standard; laboratory confirmation of raw-WCO sampling, calorimetry, elemental-analysis, moisture, ash-if-needed, and reporting-basis suitability remains mandatory. https://assets.publishing.service.gov.uk/media/699f53dd6457311dafbbcd17/chpqa-guidance-note-29-alternative-fuels-energy-inputs.pdf
+- Awogbemi & Von Kallon (2024), DOI 10.1080/01430750.2024.2345253 — review of WCO property variability associated with frying/heating, oxidation, hydrolysis, thermal degradation, polymerization, contamination, and source/usage conditions.
 
-These are background/methods candidates, not additions to the 8-local/7-international core RRL. The current manuscript bibliography contains 38 entries; these two background/methods sources remain excluded pending the post-gate substantive rewrite.
+Khalighi et al. (2025) is now cited in Chapter I and included in the bibliography as a non-core background/methods source. The UK Department for Energy Security and Net Zero, CHPQA Guidance Note 29 v3 (2026), is already cited in Chapter III and included as a basis-conversion reference; it is not a WCO-specific test standard. Neither source is counted in the 8-local/7-international core RRL. The current manuscript bibliography contains 43 entries.
 
 
 ## 2026-12-02 — Saputro et al. (2026) publisher-indexed retrieval update (M-66)
@@ -288,7 +287,7 @@ The working manuscript now contains 37 bibliography entries. Four entries were a
 
 ## 2026-12-02 — Current bibliography reconciliation after manuscript content sync
 
-- Current manuscript bibliography: **42 entries**. The Weerasinghe and Hounsham (2017) methods source is now cited in the Chapter II comparative synthesis and Chapter III method description. A manual author/year and corporate-abbreviation check found an in-text use for all 42 distinct reference entries; no uncited bibliography entry was detected.
+- Current manuscript bibliography: **43 entries**. The Weerasinghe and Hounsham (2017) methods source is now cited in the Chapter II comparative synthesis and Chapter III method description. A manual author/year and corporate-abbreviation check found an in-text use for all 42 distinct reference entries; no uncited bibliography entry was detected.
 - The 15 core RRL works remain 8 Philippine/local and 7 international. The remaining entries are separately classified background, methods, patent, regulatory, and standards sources; they are not counted as additional core RRL studies.
 - Added the Department for Energy Security and Net Zero (2026) CHPQA Guidance Note 29 v3 as a basis-conversion reference for as-fired NCV/LHV calculations. It is not presented as a WCO-specific test standard. Restored the IAPWS-IF97 in-text citation for supporting steam-property calculations.
 - Citation presence is verified; claim-level support and technical applicability remain subject to the separate evidence audit.
@@ -300,9 +299,9 @@ The working manuscript now contains 37 bibliography entries. Four entries were a
 - **Metadata:** The publisher record and University of the West of England institutional repository confirm authors Rohitha Weerasinghe and Sandra Hounsham, publication date 31 May 2017, peer-reviewed article status, journal/year/article ID, DOI, and an open-access full-text PDF.
 - **Claim support:** The inspected paper describes small reciprocating and Wankel engines tested as steam expanders on a table-top dynamometer; an inline torque transducer measures shaft torque, an optical pulse encoder provides speed/crank-angle signals, pressure/temperature are synchronously acquired, condensate is weighed for mass-flow determination, and a reheater-based analyzer is used because exhaust steam is wet.
 - **Limits:** This is a methods precedent only. It is not WCO-fired, does not investigate atomizer-inlet WCO temperature, and does not establish this project's pressure, power, efficiency, endurance, or safety limits. No numerical result is adopted as a design target.
-- **Manuscript use:** Cited in the Chapter II comparative synthesis and Chapter III measurement-method discussion. It is excluded from the 8-local/7-international core RRL; the bibliography now contains 42 entries.
+- **Manuscript use:** Cited in the Chapter II comparative synthesis and Chapter III measurement-method discussion. It is excluded from the 8-local/7-international core RRL; the bibliography now contains 43 entries.
 
 
 ## 2026-12-03 — Chapter I theoretical-framework citation placement (M-139)
 
-A sentence-level check localized citations to the claims they support: Pugazhvadivu and Jeyachandran (2005) for the temperature-dependent viscosity trend; White (2016) for the idealized Hagen–Poiseuille relation; Lefebvre and McDonell (2017) for atomization and dimensionless spray parameters; Turns (2012) for complete-combustion stoichiometry and excess-air ratio; IAPWS (2007) for steam-state properties; and Çengel et al. (2019) for the torque–angular-speed brake-power relation. All six works were already present in the 42-entry bibliography; this change adds no source and does not change the 8-local/7-international core RRL.
+A sentence-level check localized citations to the claims they support: Khalighi et al. (2025) for measured raw-WCO viscosity decreasing over the tested temperature range; White (2016) for the idealized Hagen–Poiseuille relation; Lefebvre and McDonell (2017) for atomization and dimensionless spray parameters; Turns (2012) for complete-combustion stoichiometry and excess-air ratio; IAPWS (2007) for steam-state properties; and Çengel et al. (2019) for the torque–angular-speed brake-power relation. The Khalighi reference was added after a consistency check found that the M-139 Pugazhvadivu citation had no corresponding bibliography entry. The current bibliography now contains 43 entries; the 8-local/7-international core RRL is unchanged.
