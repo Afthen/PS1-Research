@@ -112,6 +112,8 @@ The researcher has explicitly authorized the mechanical shaft-load end-use and e
 - PT Kilang Pertamina International (2025) patent application S00202508665: https://www.dgip.go.id/uploads/berita_resmi/file/2adf926c0dd8229f9083122dfd536911.pdf#page=24
 - Feri et al. (2025): https://doi.org/10.15294/jim.v7i1.12472
 - Siricharoenpanich et al. (2026): https://doi.org/10.3390/eng7020056 ; full text: https://www.preprints.org/manuscript/202512.0307
+- Alit, Rahman, and Ibrahim (2022), PNJ waste-burner steam-turbine study: https://prosiding.pnj.ac.id/index.php/sntm/article/view/174
+- Official PNJ thesis record for the same project (abstract and restricted thesis files): https://repository.pnj.ac.id/id/eprint/9228/
 - Japanese patent JP2004190935A (2004): https://patents.google.com/patent/JP2004190935A/en
 - US patent US6694928B2 (2004), *Combustion of fats and oils*: https://patents.google.com/patent/US6694928B2/en
 - Japanese patent JP2007291248A (2007), WCO/waste-lubricant reformed fuel for internal/external engines including steam boilers: https://patents.google.com/patent/JP2007291248A/en
