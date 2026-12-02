@@ -30,7 +30,7 @@ Full oil distillation/refining, deacidification, bleaching, solvent extraction, 
 ## 2. Primary response variables
 
 1. **Brake/shaft power**, calculated from measured shaft torque and rotational speed.
-2. **Overall fuel-to-shaft efficiency**, using shaft power as the useful output and including all external auxiliary electrical inputs within the declared boundary.
+2. **Steady-state system fuel-to-shaft efficiency**, using measured brake power as useful output and including every fuel and external auxiliary electrical input active during the same predeclared steady-state window. Label it WCO-to-shaft only if WCO is the sole steady-state fuel.
 
 Supporting measurements include WCO mass-consumption rate, steam mass flow/consumption, steam pressure and temperature/state, boiler pressure, shaft torque, shaft speed, exhaust temperature, combustion-stability events, and auxiliary electrical power.
 
