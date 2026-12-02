@@ -146,7 +146,7 @@ Each phase is recursively decomposable. A child task may be decomposed further w
 
 **Objective:** Produce the final institution-compliant Typst manuscript and reproducible PDF.
 
-- **07.1 Typography contract:** A4, 2 cm margins, Arial Narrow, 12 pt throughout, single spacing, justified paragraphs, and base word-space width equal to the measured capital-I glyph height.
+- **07.1 Typography contract:** A4, 2 cm margins, Arial Narrow, 12 pt throughout, single spacing, justified paragraphs, and base word-space width equal to the measured capital-I glyph height. Calibrate main equation glyphs by their visible x-height against the 12 pt body font; keep fractions in full display style and move fractional expressions out of prose rather than shrinking them to fit.
 - **07.2 Font licensing:** Obtain properly licensed, embeddable Arial Narrow regular/bold/italic faces or obtain explicit researcher approval for an alternative. Do not commit or embed restricted font files.
 - **07.3 Hierarchy:** Differentiate headings using weight, case, numbering, alignment, rules, and paragraph spacing—not different point sizes.
 - **07.4 Tables:** Keep all text at 12 pt; optimize column ratios and page layout using rendered wrapping/height evidence, not character-count guesses. Repeat table headers where appropriate and avoid orphan headings.
@@ -156,7 +156,7 @@ Each phase is recursively decomposable. A child task may be decomposed further w
 
 **Exit criteria:** Source and rendered PDF both satisfy the agreed specification; no clipping, overflow, broken references, missing assets, font substitution, or unreviewed page-layout defects remain.
 
-**Current status:** Typst CI passes on the latest `research-hardening` commit. The 12 pt declarations and global hyphenation setting have been checked, and RRL table layout has received iterative changes. Pages 11–15 of the latest 31-page PDF have been visually inspected: all four RRL tables are legible, use repeated headers, and keep rows intact across page breaks. The full PDF still requires inspection. Arial Narrow licensing/embedding and capital-I-height spacing remain blocked; the common RRL column ratio is selected using a reproducible PDF-based grid-search utility; the refined candidate awaits a fresh build and visual confirmation.
+**Current status:** Typst CI passes on commit 66ef0fe303b21ba60d04a39b161a00a4c85bfbcb (run 46803350850). Ordinary text—including headings, tables, references, headers, and footers—is 12 pt; heading hierarchy uses weight/style rather than point-size changes. The main equation font is New Computer Modern Math at 12.056 pt, calibrated to the 12 pt Libertinus Serif x-height (433/431); fractions are full display style, and fractional expressions in prose were moved into centered display equations. Pages 5–7 and 24–25 of the 32-page PDF were visually inspected, including theoretical equations and calorimeter fractions. Full-document visual inspection remains open. Arial Narrow licensing/embedding and capital-I-height word spacing remain blocked; the common RRL column ratio is selected using the reproducible PDF-based grid-search utility.
 
 ### Phase 08 — Integrated validation and defense readiness
 
