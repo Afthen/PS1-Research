@@ -69,7 +69,7 @@ Draw a system-boundary diagram and identify all energy inputs, useful outputs, l
 
 Asmoro et al. (2025) is a useful comparator: it reports WCO-stove electrical consumption separately from its fuel-only thermal-efficiency calculation. The proposed study's distinction must be a clearly defined net system boundary, not merely collecting an electrical-power reading.
 
-**M-145 fuel-state and measurement-plane control:** The WCO mass-flow rate and as-fired NCV/LHV multiplied in the fuel-energy rate must represent the same fuel stream and measurement plane. During pilot operation, compare moisture in conditioned-reservoir WCO with a safely collected, cooled/sealed atomizer-inlet sample at each proposed temperature treatment. Pair reservoir mass loss with conditioned-batch NCV/LHV only if moisture is unchanged within measurement uncertainty and downstream gravimetric verification confirms delivery equivalence. Otherwise use matched post-preheater mass flow and an atomizer-inlet sample to calculate the corresponding as-fired NCV/LHV, or use a reconciled mass balance. Do not pair reservoir flow with a different downstream fuel basis without correction. Count electrical preheater input once in the auxiliary-power sum. This is a quality-control check, not a second independent variable; no moisture loss is assumed.
+**M-145 fuel-state/measurement-plane control:** Keep WCO mass flow and as-fired NCV/LHV on the same stream and measurement plane. The paired-moisture pilot check and fallback measurement rule are specified in the fuel-energy-basis section below; this is a quality-control check, not a second independent variable.
 
 ## 4. WCO characterization: candidate tests and applicability
 
@@ -100,7 +100,7 @@ Full distillation, deacidification, bleaching, solvent extraction, and biodiesel
 
 ## 5. Temperature-treatment selection
 
-Do not copy the 350–390 °C settings used in Wirawan et al. (2017). That paper cites a flash-point value below its preheater test range, and that value is not a characterization of the present WCO batch.
+Do not copy the 350–390 °C settings used in Wirawan et al. (2017). That paper cites a flash-point value below its preheater test range, and that value is not a characterization of the present WCO batch. Thillen's patent also discloses a 120–160 °C liquid-fuel preheater for atomization; this is a design disclosure, not a verified safe or optimal treatment range for the present WCO, atomizer, or apparatus.
 
 Select T1–T3 only after measuring viscosity as a function of temperature, characterizing moisture/solids/acid value/HHV-LHV/flash point, confirming the safe operating envelope with a licensed PME, and checking that the preheater, pump, seals, hoses, nozzle, sensors, and pressure equipment are rated for the conditions. Ensure adjacent treatment levels are separated sufficiently relative to the combined uncertainty of atomizer-inlet temperature measurement and achievable control variation; if these are comparable to the level spacing, widen the levels or improve measurement/control before definitive trials. When applying the manuscript's band-separation rule, do not double-count repeatability or within-window control variation in both the empirical 95% within-level band and the expanded uncertainty of the difference; include only uncertainty components not already represented in the bands. Select the temperature sensor for suitable range, resolution, calibration, and response. Run preliminary tests to establish stable combustion and temperature control.
 
