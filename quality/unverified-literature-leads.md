@@ -315,7 +315,7 @@ The Polsri repository exposes several 2015 theses that appear to analyze differe
 **Interpretation and limits**
 
 - These are Indonesian (Polsri) records, not Philippine-local sources. They are pre-cutoff (2014–2015) and internal prior art, not part of the current 8-local/7-international core RRL.
-- The Erik Saputra abstract is direct prior art for a mini steam plant fired by a kerosene/WCO blend, with a reported 7.692 J/s output and 40.55% efficiency. It defeats any claim that a WCO-containing fuel has never been used in a mini steam-power plant.
+- The Erik Saputra abstract is direct design-level prior art for a mini steam plant using kerosene/WCO blend scenarios. It reports 7.692 J/s and 40.55% efficiency, but does not establish physical testing or the power-measurement basis. It defeats any claim that a WCO-containing fuel has never been proposed for a mini steam-power-plant design.
 - The other records describe boiler, furnace, condenser, and turbine aspects of what appears to be the same integrated plant. Do not count the six records as six independent prototypes or replications.
 - The abstracts do not establish single-source raw WCO, controlled WCO temperature immediately upstream of the atomizer, controlled fuel mass flow, direct brake/shaft torque measurement, or auxiliary-energy-inclusive fuel-to-shaft efficiency. The turbine-output abstracts do not clarify whether reported power is shaft or generator/electrical power.
 - Some full-text chapters are restricted in the repository. Do not fill missing methods/results from the abstracts or infer exact hardware beyond what is stated.
