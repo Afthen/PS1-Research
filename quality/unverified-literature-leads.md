@@ -281,3 +281,19 @@ The Polsri Mechanical Engineering repository lists several 2026 final-project re
 - The design/fabrication abstracts provide an adjacent mechanical-engineering burner architecture and a cost reference in IDR, but those figures are not a comparable quotation for a WCO-fired pressure-rated boiler/expander system and are excluded from the PHP budget.
 
 **Disposition:** Retain as an internal adjacent prior-art and practical burner-design reference. Exclude from the current core RRL and bibliography unless full texts are obtained and a specific, source-supported design/method comparison materially improves the manuscript. Do not infer technical details beyond the official abstracts.
+
+
+## Mariano Marcos State University 2025 localized dynamometer thesis — third-party copy only
+
+**Status: THIRD-PARTY FULL-TEXT COPY FOUND; OFFICIAL MMSU CATALOGUE RECORD NOT LOCATED; APPROVAL/FINAL VERSION UNVERIFIED**
+
+- **Authors:** Gerald Shane A. Bacunot, John Louie E. Bregaña, Aries R. Dela Cruz, and Patrick Galicia.
+- **Title:** *Development of Localized Dynamo-Meter for ECU Remapping and Engine Performance Testing at Mariano Marcos State University, College of Engineering* (July 2025).
+- **Institution/program:** Mariano Marcos State University, College of Engineering, BS Mechanical Engineering.
+- **Third-party copies:** https://www.scribd.com/document/976189224/Dynamometer-072825 and https://www.studocu.com/ph/document/mariano-marcos-state-university/mechanical-engineering/dynamometer-development-for-engine-performance-testing-me-2025/174530397
+- **Official catalogue:** Exact-title/author searches did not locate an MMSU OPAC record in this audit. The official MMSU OPAC is https://opac.mmsu.edu.ph/ but the direct search endpoint was inaccessible in the web session.
+- **Abstract/method preview:** Describes a low-cost motorcycle dynamometer using a roller platform, Prony brake, load cell/HX711, RPM sensor, Arduino, and Excel data logger. It targets motorcycles up to 155–175 cc and measures torque, RPM, fuel consumption, and brake power.
+- **Reported appendix cost:** ₱24,355 for the listed dynamometer/test setup, including angle bars ₱8,000, steel plate ₱3,750, AFR meter ₱6,700, load cell ₱1,200, Arduino ₱550, RPM sensor ₱150, and HX711 ₱100. This is a third-party-copy figure, not a supplier quote or verified final expenditure.
+- **Quality flags:** The copy contains visible reviewer comments in the manuscript body, approval-sheet signature dates appear blank, and different 2024/2025 title/version variants exist. The Arduino code uses a 0.20 m torque arm while the results section describes a 1.0 m lever arm with a 6 kg load, an unresolved fivefold geometry discrepancy if both are intended for the same torque calculation. The load-cell calibration factor is shown as a placeholder and no traceable calibration certificate is reported in the accessible text.
+
+**Disposition:** This is a potentially valuable Philippine-local dynamometer design/cost lead, but it is not authenticated as a final approved thesis. Do not cite it in the RRL or use ₱24,355 as a budget quote. Retain for internal design caution only; if an official MMSU catalogue record/full text becomes accessible, verify final approval/version, torque-arm geometry, calibration, repeatability, and actual expenditure before any use.
