@@ -226,13 +226,13 @@ Maintain three distinct layers:
 
 ## Current execution priorities
 
-1. Complete full visual inspection and evidence-based layout optimization of the latest RRL tables/PDF; keep issues #2 and #3 open until verified.
-2. Reconcile the `research-hardening` branch into a reviewable PR only after reviewing its accumulated changes and current CI/artifacts.
-3. Continue source-by-source claim verification, including the outstanding Philippine thesis/repository leads; keep the RRL count/recency audit synchronized.
-4. Resolve S1 experimental-method issues: mass-flow control, steam quality/state, sample-size justification, uncertainty, and energy-boundary closure.
-5. Obtain qualified PME/DOLE determinations and actual facility/feedstock/instrument decisions; these cannot be inferred by the agent.
-6. Resolve the licensed Arial Narrow route and exact spacing specification before claiming typography compliance.
-7. Complete the adversarial audit, post-revision prose audit, full PDF review, and defense simulation.
+1. **Phase 06 first — substantive research and technical validation.** The paper is not complete or defense-ready. Continue adversarial review; Phase 06 remains active and not passed.
+2. **Source and claim verification.** Retrieve and inspect the outstanding full texts and official records, prioritizing direct Philippine burner/steam comparators and potentially overlapping thesis lineages. Update the claim-evidence matrix, RRL classification, and research-gap statement from verified evidence.
+3. **Resolve S1 experimental-method findings.** Prioritize fuel mass-flow control (M-01), steam-state/quality measurement (M-02/M-52/M-59), sample-size/power justification (M-04), LHV basis (M-24/M-53), uncertainty, and energy-boundary closure. Distinguish agent-resolvable analysis from decisions requiring pilot data, instruments, laboratory access, PME, or DOLE.
+4. **Obtain external engineering and safety determinations.** Confirm the pressure-equipment classification, applicable code/permit route, PME responsible charge, facility, feedstock source, and actual instrument capabilities. Do not infer approvals or apparatus capabilities.
+5. **Complete the Phase 06 adversarial examination and defense simulation.** No unresolved S0/S1 findings may remain at phase exit; otherwise document a defensible limitation or external dependency.
+6. **Keep Phase 07 parked until Phase 06 passes.** The bounded issue #3 12 pt/equation request and narrow table-pagination legibility corrections are complete. Remaining formatting work—including the split reference entry, Arial Narrow licensing, capital-I-height spacing, and final layout optimization—stays queued for Phase 07.
+7. **After Phase 06/07 acceptance, reconcile the branch and PR.** Review accumulated branch changes, current CI/artifacts, and unique content before proposing consolidation. Do not merge without researcher authorization.
 
 ## Status vocabulary
 
