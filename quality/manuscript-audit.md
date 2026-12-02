@@ -661,3 +661,10 @@ The full 2021 JMIO article (DOI 10.46365/jmio.v2i02.435) and the near-identical 
 **Evidence limitations:** No numerical fuel preheat temperature, fuel or steam mass flow, steam-pressure history, no-steam control, thermal efficiency, or emissions measurement is reported. The paper incorrectly claims steam adds oxygen.
 
 **Disposition:** Selected to replace Asmoro et al. (2025) in the 7-source international core because it directly combines raw WCO, preheating, and steam-assisted burner operation. Cite the 2021 JMIO version only and qualify the contradictory WBT times. Asmoro is demoted to internal-only auxiliary-energy context and removed from the manuscript bibliography. The 8/7 balance and 31-entry bibliography are preserved.
+
+ 
+### M-92 — S2: Hikmah (2022) measures nozzle/burner temperatures but does not vary WCO inlet temperature
+
+The full publisher PDF was rechecked. It measures temperature at the spuyer/nozzle (Tsp), burner (Tb), burner tip (Tub), and flame tip (Tuj), while varying primary air–fuel ratio. WCO is preheated through a kerosene-heated coil and stabilization chamber; the reported maximum Tspuyer is 224 °C. This is important prior art for measuring nozzle-region temperature, but Tspuyer is not a controlled WCO inlet-temperature treatment immediately upstream of the atomizer. The independent variable is AFR, and no multiple inlet-temperature levels, steam output, shaft output, or auxiliary-inclusive system efficiency are tested.
+
+**Disposition:** Retain as a core international pressurized-WCO/preheating study. In the revised manuscript, distinguish its measured nozzle-region temperature from the proposed controlled WCO inlet-temperature factor. Do not claim that no prior WCO burner study has measured temperature anywhere in the burner.
