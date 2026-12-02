@@ -58,7 +58,9 @@ The current research direction uses one traceable, characterized WCO feedstock a
 ├── engineering/
 │   └── shaft-power-measurement-plan.md
 ├── scripts/
-│   └── check-typst.sh
+│   ├── check-typst.sh
+│   ├── optimize-rrl-columns.py
+│   └── requirements-layout.txt
 ├── research/
 │   ├── source-material/
 │   │   ├── original-draft.pdf
@@ -66,17 +68,22 @@ The current research direction uses one traceable, characterized WCO feedstock a
 │   └── history/
 │       └── model-turn-01.md … model-turn-08.md
 └── quality/
+    ├── README.md
     ├── master-execution-plan.md
-    ├── citation-audit.md
-    ├── rrl-balance-audit.md
-    ├── issue-inbox-protocol.md
-    ├── methodology-recommendations.md
     ├── progress-log.md
-    ├── manuscript-audit.md
+    ├── issue-inbox-protocol.md
+    ├── researcher-verification-notes.md
+    ├── research-cost-estimate.md
+    ├── methodology-recommendations.md
+    ├── shaft-power-measurement-plan.md → ../engineering/
+    ├── citation-audit.md
     ├── claim-evidence-matrix.md
+    ├── gap-validation-audit.md
+    ├── source-search-log.md
+    ├── rrl-balance-audit.md
     ├── unverified-literature-leads.md
-    ├── authorship-audit.md
-    └── research-cost-estimate.md
+    ├── manuscript-audit.md
+    └── authorship-audit.md
 ```
 
 ## Message the active agent through GitHub Issues
