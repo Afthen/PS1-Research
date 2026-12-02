@@ -1515,3 +1515,11 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - Cross-checked the current Typst reference section and citation audit: the manuscript contains 38 entries, while the core RRL remains 8 Philippine/local and 7 international.
 - Corrected stale 33-entry current-state references in the RRL balance audit and canonical project context. Historical dated counts in the citation audit and progress log were left intact as historical snapshots.
 - No source was added or removed; this is a dashboard/documentation consistency correction only.
+
+
+## 2026-12-02 — Secondary evidence-register count reconciliation
+
+- Scanned the current-state bibliography counts across the RRL balance audit, gap-validation audit, claim–evidence matrix, citation audit, and canonical project context.
+- Updated stale current-state 33-entry statements to 38 where appropriate, and corrected the Louis (2017) status: it is now cited as a Chapter III method-only rope-brake precedent and included in the 38-entry bibliography, but remains outside the 8/7 core RRL.
+- Preserved explicitly dated historical snapshots (31, 33, and 37 entries) in the progress and citation logs rather than rewriting their historical record.
+- No source was added or removed; this was an evidence-register consistency pass.
