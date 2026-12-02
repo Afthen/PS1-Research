@@ -1297,3 +1297,11 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - Clarified that startup-only electrical energy (ignition and auxiliary loads used only before steady state) must be recorded separately per run, just like startup/pilot fuel. Exclude those startup-only inputs from the primary steady-state denominator only when they end before the measurement window; include any load that continues during steady state.
 - A start-to-stop cycle efficiency must integrate all fuel and auxiliary energy from startup through shutdown. Updated the methodology recommendation, shaft-power measurement plan, M-99 audit disposition, master plan, project context, and README dashboard.
 - No manuscript edit was made; the recommendation remains pending researcher/adviser confirmation of the actual ignition/startup procedure.
+
+
+## 2026-12-02 — Inbox topic convention and live PDF preview (issue #25)
+
+- Renamed every historical `[AGENT INBOX]` issue (#2–#25) to `[AGENT INBOX] - <short topic>`. Updated `quality/issue-inbox-protocol.md`, `.github/ISSUE_TEMPLATE/agent-inbox.md`, and the README so future issues must use the same format.
+- Verified the current preview pipeline: on `research-hardening`, Typst CI compiles every `.typ` source and publishes the latest proposal PDF to `typst-preview`. Expanded the push path filter to include all of `manuscript/**`, ensuring linked source/assets also trigger a build.
+- Latest run [46884139766](https://github.com/Afthen/PS1-Research/actions/runs/46884139766) succeeded: compile, artifact upload, and preview publication all passed. The `typst-preview` README now identifies source commit `584a8f9ef70c2988971355929154adc34605efad`; the manuscript blob at that commit exactly matches the current `research-hardening` manuscript. The README's Latest PDF link therefore points to the current paper.
+- This automated build/publish is not a visual inspection. No visual checks or layout fixes were performed. Preview publishing is currently configured for `research-hardening`; the `main` workflow currently compiles/uploads artifacts but does not publish the preview.
