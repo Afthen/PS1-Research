@@ -89,7 +89,7 @@ How does the temperature of pretreated WCO immediately upstream of the burner at
 - Maximum sustained brake/shaft power delivered by the steam expander across the same predeclared brake-load sweep at each WCO-temperature treatment.
 
 **Secondary outcome**
-- Steady-state system-input-to-shaft efficiency at the corresponding maximum-power point, including every fuel and active external auxiliary electrical input within the same synchronized measurement window.
+- Steady-state system-input-to-shaft efficiency at the corresponding maximum-power point, including every steady-state fuel chemical-energy rate, every included external auxiliary electrical input, and any external thermal-energy input crossing the boundary over the same synchronized measurement window. When external thermal input is zero, label WCO-only firing WCO-to-shaft and continued co-firing mixed-fuel fuel-to-shaft; when it is nonzero, label the result total-input-to-shaft regardless of fuel mix.
 
 **Supporting outcomes**
 - Steam-generation/consumption rate and measured steam pressure, temperature, and state.

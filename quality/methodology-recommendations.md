@@ -49,7 +49,7 @@ The steam enthalpy must correspond to the measured state:
 
 - For verified superheated steam, use measured pressure and temperature with IAPWS-IF97.
 - For saturated wet steam, pressure and temperature alone do not determine quality. Use a suitable validated calorimeter (for example, a separating/throttling arrangement where appropriate to expected quality and pressure) or another accepted steam-quality method.
-- If quality or superheat cannot be established, do not calculate a steam-energy numerator or claim boiler/expander subsystem efficiency from pressure and temperature alone. The secondary research response—steady-state system-input-to-shaft efficiency—remains calculable from measured brake power, the mass-consumption rate and as-fired LHV/NCV of every fuel active during the window, and every active external auxiliary electrical input; steam-side efficiency is a separate optional secondary result.
+- If quality or superheat cannot be established, do not calculate a steam-energy numerator or claim boiler/expander subsystem efficiency from pressure and temperature alone. The secondary research response—steady-state system-input-to-shaft efficiency—remains calculable from measured brake power, the mass-consumption rate and as-fired LHV/NCV of every fuel active during the window, every active external auxiliary electrical input, and any external thermal-energy input crossing the boundary; steam-side efficiency is a separate optional secondary result.
 
 Choose the calorimeter only after the target pressure and expected steam condition are defined.
 
@@ -226,7 +226,7 @@ P_brake = 2*pi*N*T/60
 
 where (F) is reaction force, (r_perp) is the effective moment arm, (N) is shaft speed in rpm, and (T) is torque in N·m. Apply the same predeclared sequence of brake-load points at every WCO-temperature treatment, with the same control and stabilization rules. The sequence is used to identify the highest valid sustained brake-power point among those tested; it is not a second independent factor and does not claim a complete engine performance map. Define dwell, acceptance, and stop criteria before testing. Size the torque transducer or reaction-arm load cell from the expected torque range, not from generic laboratory availability. Commercial teaching engines are only about 5–7 W at roughly 1200–2000 rpm (approximately 0.03–0.04 N·m); at a 50 mm reaction arm this produces only about 0.5–0.8 N. A standard 50–100 N load cell may therefore be too coarse. Verify range, resolution, accuracy, creep, temperature sensitivity, calibration, and overload margin against the actual expander output.
 
-Steady-state system fuel-to-shaft efficiency is:
+Steady-state system-input-to-shaft efficiency is:
 
 ```
 eta_input-to-shaft = P_brake / (sum_j(m_dot_f,j * LHV_j) + sum_k(P_aux,k) + Q_dot_ext) * 100%
