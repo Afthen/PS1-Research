@@ -352,7 +352,7 @@ Oil from households, unrelated restaurants, engine-oil sources, mineral-oil sour
   [Acid value], [Describes feedstock degradation and helps characterize batch condition.], [Use a validated titrimetric method for fats/oils and report the result on a stated basis.],
   [Gross heating value (HHV)], [Provides the measured gross chemical-energy content of the selected WCO.], [Use oxygen-bomb calorimetry with a method validated by the laboratory for raw WCO; state the reporting basis.],
   [Lower heating value (LHV)], [Provides the fuel chemical-energy input used in the overall efficiency calculation.], [Calculate from HHV using measured hydrogen content and moisture, or use another justified validated method; document the equation, basis, and uncertainty. Do not label HHV as LHV.],
-  [Flash point], [Supports safe fuel storage, handling, and the permissible preheating range.], [Use a closed-cup method accepted by a qualified laboratory for fats/oils; document its range and applicability.],
+  [Flash point], [Informs fuel storage/handling risk and the preheating hazard assessment.], [Use a closed-cup method accepted by a qualified laboratory for fats/oils; document its range and applicability. Flash point alone is not a safe maximum operating temperature.],
   [Elemental hydrogen content], [Required with HHV and moisture to calculate LHV on a consistent basis.], [Use CHNS/O elemental analysis or another validated method appropriate to WCO; record basis and uncertainty.],
 )
 
@@ -429,7 +429,7 @@ Instrument models, ranges, serial numbers, calibration dates, and stated accurac
 2. Record source information and collection history. Assign a batch identifier to each collection.
 3. Apply the same settling, filtration, dehydration, homogenization, and storage procedure to the experimental batch.
 4. Measure density, kinematic viscosity at multiple temperatures, moisture, insoluble solids, acid value, HHV, LHV, and flash point using documented laboratory methods. Determine HHV calorimetrically and derive LHV using measured hydrogen content and moisture, or another justified laboratory-validated method.
-5. Plot or tabulate viscosity against temperature and use the result, equipment limits, and preliminary trials to select three safe and feasible burner-inlet temperatures.
+5. Plot or tabulate viscosity against temperature and use the result, equipment limits, flash-point data, and preliminary trials to propose three feasible burner-inlet temperatures. Flash point alone must not be treated as the maximum safe preheat temperature; the final operating envelope must be established through the qualified PME/process-safety review, considering vapor generation, hot surfaces, oxygen ingress, ignition sources, pressure, and material compatibility.
 
 === Phase 3. Instrument Calibration and Preliminary Operation
 
