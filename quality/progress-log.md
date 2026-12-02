@@ -1056,3 +1056,12 @@ Commits: README `b3d95967055d4b034574dc1243bc68c1bcb8eb0f`; cost register `ebb86
 - Inferential analysis is optional only if the final question requires population-level generalization and the independent-run design supports it. Removed default ANOVA, Bonferroni/Holm, generic power-analysis table, and fixed sample-size requirements from active planning recommendations. Repeated sensor samples within one run are not independent replicates.
 - Updated the methodology recommendations, master execution plan, manuscript audit, project context, and README status. The manuscript itself remains untouched pending the complete shaft-output scope/method rewrite gate.
 - Issue #19 closed as answered; closure does not mean the manuscript rewrite or Phase 04/03 gates have passed.
+
+
+## 2026-12-02 — M-91 source-set decision finalized: Nugroho replaces Asmoro
+
+- Replaced Asmoro et al. (2025) with Nugroho, Rahayu, and Rubiandana (2021) in the 7-source international Chapter II core. Nugroho is a closer direct comparator because it combines raw WCO, preheating, and steam-assisted pressure-stove operation; its numerical and measurement limitations remain explicit.
+- Moved Asmoro out of the manuscript RRL and bibliography. Its gasification-only study is retained in internal notes as an auxiliary-energy example but is not counted in the core RRL.
+- The 2022 JUSTEK Nugroho version is treated as the same project lineage and is not separately cited; use the valid 2021 JMIO DOI only.
+- Updated the manuscript synthesis/table/gap statement, bibliography, RRL balance audit, claim-evidence matrix, citation audit, manuscript audit, gap audit, master plan, and project context.
+- Preserved 8 Philippine/local + 7 international core RRL studies and the 31-entry manuscript bibliography. No new international row was added.
