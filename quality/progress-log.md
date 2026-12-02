@@ -383,3 +383,10 @@ This file is the durable, chronological record of meaningful repository work. Ke
 - The official ISAT U undergraduate-thesis catalogue also lists *Used oil Burner with automatic ignition* by Balandra, Calabit, and Fernandez (2023), BSEE, call no. 0909 B171 2023.
 - Fuel type is not specified in the catalogue, so this is recorded as a local burner/ignition lead only. It is not counted as WCO literature or added to Chapter II until the full thesis is obtained and the fuel is verified.
 - Updated the unverified-literature register, RRL verification queue, and adversarial audit (M-58).
+
+## 2026-12-02 — Two-outcome sample-size wording compiled and checked
+
+- Corrected Typst math syntax for alpha to `alpha` (Typst does not use LaTeX backslash commands in math mode). The rendered page now displays `α = 0.025` correctly.
+- Latest manuscript commit: `4cb3330af2ae9d7390a059ccd93eda68fd89cae0`; Typst CI run `46800548535` passed and produced the 30-page submission-only PDF.
+- Visually inspected page 25; the power-planning and multiplicity paragraph fits at 12 pt without clipping or overflow. The PDF-based RRL optimizer still reports the selected ratio as the best candidate in the configured search bounds, with 0 line-wrap mismatches across 96 cells.
+- The actual replicate count remains unresolved until pilot variance and practically meaningful differences are available; the 3–5 run range remains shakedown-only.
