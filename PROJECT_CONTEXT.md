@@ -458,3 +458,6 @@ The official Politeknik Negeri Sriwijaya repository identifies one 2015 mini ste
 ### Issue #18 — optional ISAT U test-apparatus thesis retrieval (open)
 
 The official ISAT U catalogue lists Philippine-local BSME theses for diesel/gasoline engine-generator performance test apparatus (2019), diesel/gasoline engine test beds (2017), dead-weight tester (2018), Saybolt viscometer (2018), flash/fire-point apparatus (2018), and vacuum-gauge calibration apparatus (2019). Public abstracts/full texts were not located. Issue #18 asks whether the researcher can access the diesel/gasoline test-bed and dead-weight tester theses; if not, no action is required and the records remain catalogue-only. They are not counted in the current 8-local/7-international core RRL until full text is reviewed.
+
+
+Additional pre-cutoff Japanese patent publication JP2006097671A (2006; Takamine Tsukamoto) was reviewed. It describes temperature-controlled WCO/waste-lubricant blending, pyrolysis/gasification, catalytic reforming, condensation and impurity removal to produce reformed fuel for diesel engines, gas turbines, steam boilers, or steam turbines. This is conceptual prior art for WCO-derived fuel/steam power generation, but uses reformed WCO/lubricant blend rather than raw WCO and reports no controlled burner-inlet temperature or direct brake/shaft experiment.
