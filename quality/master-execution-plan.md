@@ -6,7 +6,7 @@
 **Baseline:** `main`, PR #1 merged  
 **Last reconciled:** 2026-12-03
 
-## Current phase status — 2 December 2026
+## Current phase status — 3 December 2026
 
 | Phase | Status | Current position |
 |---|---|---|
