@@ -593,7 +593,7 @@ For supporting thermal characterization, the steam-side energy rate may be calcu
 
 #align(center)[$dot(Q)_s = dot(m)_s (h_s - h_("fw"))$]
 
-where $h_s$ is steam specific enthalpy at the measured pressure, temperature, and quality or superheat condition, and $h_("fw")$ is feedwater specific enthalpy. If wet steam is present, quality must be determined by a suitable calorimeter or validated method. The candidate separating-and-throttling calorimeter and its acceptance limitations are described by Rozzia et al. (2011). Steam properties will be obtained from an accepted steam table or formulation. This steam-side quantity is a supporting energy-balance measure and is not substituted for directly measured shaft power in the useful-output calculation.
+where $h_s$ is steam specific enthalpy at the measured pressure, temperature, and quality or superheat condition, and $h_("fw")$ is feedwater specific enthalpy. If wet steam is present, quality must be determined by a suitable calorimeter or validated method. The candidate separating-and-throttling calorimeter and its acceptance limitations are described by Rozzia et al. (2011). Steam properties will be obtained from the IAPWS industrial formulation IAPWS-IF97 or an accepted steam table (International Association for the Properties of Water and Steam [IAPWS], 2007). This steam-side quantity is a supporting energy-balance measure and is not substituted for directly measured shaft power in the useful-output calculation.
 
 === Combustion-Stability Indicators
 
