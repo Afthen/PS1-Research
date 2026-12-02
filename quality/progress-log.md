@@ -1037,3 +1037,12 @@ Commits: README `b3d95967055d4b034574dc1243bc68c1bcb8eb0f`; cost register `ebb86
 - Found severe dimensional, mass-flow, boiler-volume, wall-thickness, and raw-trial-average inconsistencies. The paper also incorrectly says steam increases oxygen.
 - Added M-90 to manuscript audit, gap audit, citation audit, claim-evidence matrix, and source-search log. Treat as steam-pressure-assisted used-motor-oil burner prior art, but not a valid WCO/pressure-vessel/shaft-power benchmark.
 - Source: https://doi.org/10.26740/jrm.v9i03.65130.
+
+ 
+## 2026-12-02 — Nugroho et al. raw-WCO steam-assisted burner screened (M-91)
+
+- Inspected full 2021 JMIO paper and near-identical 2022 JUSTEK version. Treat as one lineage; the 2022 record has a placeholder DOI, so cite the valid 2021 JMIO version only.
+- Confirmed raw WCO and used motor oil are tested in a preheated, steam-assisted pressure-type stove; nozzle diameter and 1 L WBT are measured.
+- Found conflicting reported WBT times for the 7 mm nozzle (abstract/conclusion 3.27/3.21 min versus discussion 5.4/5.35 min), and no numerical preheat temperature, fuel/steam flow, pressure history, no-steam control, efficiency, or emissions.
+- Added M-91 as a candidate international RRL replacement; no core count or manuscript change yet.
+- Sources: https://doi.org/10.46365/jmio.v2i02.435 ; 2022 duplicate version https://journal.ummat.ac.id/index.php/justek/article/download/6223/pdf.
