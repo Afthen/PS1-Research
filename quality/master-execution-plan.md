@@ -156,7 +156,7 @@ Each phase is recursively decomposable. A child task may be decomposed further w
 
 **Exit criteria:** Source and rendered PDF both satisfy the agreed specification; no clipping, overflow, broken references, missing assets, font substitution, or unreviewed page-layout defects remain.
 
-**Current status:** Typst CI passes on the latest `research-hardening` commit. The 12 pt declarations and global hyphenation setting have been checked, and RRL table layout has received iterative changes. Pages 11–15 of the latest 31-page PDF have been visually inspected: all four RRL tables are legible, use repeated headers, and keep rows intact across page breaks. The full PDF still requires inspection. Arial Narrow licensing/embedding and capital-I-height spacing remain blocked; the common RRL column ratio is an empirical layout choice, not a proven global optimum.
+**Current status:** Typst CI passes on the latest `research-hardening` commit. The 12 pt declarations and global hyphenation setting have been checked, and RRL table layout has received iterative changes. Pages 11–15 of the latest 31-page PDF have been visually inspected: all four RRL tables are legible, use repeated headers, and keep rows intact across page breaks. The full PDF still requires inspection. Arial Narrow licensing/embedding and capital-I-height spacing remain blocked; the common RRL column ratio is selected using a reproducible PDF-based grid-search utility; the refined candidate awaits a fresh build and visual confirmation.
 
 ### Phase 08 — Integrated validation and defense readiness
 
