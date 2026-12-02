@@ -469,6 +469,7 @@ The fuel-energy boundary will include the measured WCO chemical-energy input and
   [True-power analyzer], [Real electrical power and energy consumed by the preheater, blower, pumps, ignition, and controls.], [Measure real power/energy over the same interval as shaft output; account for power factor and non-sinusoidal loads rather than using nameplate ratings.],
   [Calibrated mass balance and synchronized data logger], [Fuel mass, auxiliary energy, timing, and sensor recording.], [Consistent time base and stored raw records for every independent run.],
   [Elemental-analysis report or external laboratory service (if required)], [Dry-basis hydrogen and, where needed, dry-basis ash for the selected LHV/NCV basis conversion.], [Use a method and reporting basis suitable for WCO; no assumed hydrogen value. Availability and cost must be confirmed before finalizing the method.],
+  [Fuel-characterization laboratory instruments or external service (including bomb calorimetry)], [Density, viscosity, moisture, insoluble solids, acid value, GCV/HHV, and flash point.], [Use documented methods suitable for raw WCO; report sample preparation, method, temperature, reporting basis, and measurement uncertainty.],
   [Exhaust temperature sensor], [Supporting exhaust temperature.], [Fixed and documented measurement location.],
   [Gas analyzer (only if emissions are added as an approved outcome)], [Concentrations of specified exhaust species.], [Calibrated analyzer and sampling protocol; not assumed available or included in the core study.],
 )
