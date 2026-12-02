@@ -1155,3 +1155,8 @@ Commits: README `b3d95967055d4b034574dc1243bc68c1bcb8eb0f`; cost register `ebb86
 - Verified Awogbemi & Von Kallon (2024) as a review source for repeated-heating/contamination-driven WCO property changes and Khalighi et al. (2025) as a full-text experimental source measuring raw-WCO viscosity over 298–373 K.
 - Added both to the claim–evidence matrix and source-search log as supporting background/methods sources, not core Chapter II additions. The 8-local/7-international RRL balance is unchanged.
 - Added manuscript audit finding M-97. Citation insertion is deferred to the substantive rewrite after the Phase 03/04 gates; no manuscript or PDF was changed.
+
+
+## 2026-12-02 — Branch notifier coverage qualification
+
+GitHub documentation confirms that a push-triggered workflow runs using the workflow file present in the pushed ref/commit. Therefore, the 120-second push-triggered check applies only to branches that contain `.github/workflows/branch-inactivity.yml`; it is not automatically injected into every other branch by merging to `main`. The scheduled/manual scan, once enabled on default branch `main`, enumerates all repository branches and checks their current head SHA. GitHub Actions' shortest supported schedule interval is five minutes, so branches without the workflow file will be detected on a best-effort 5-minute scan (actual alert delay can exceed 2 minutes). The README and master plan now state this limitation explicitly. No workflow logic or branch history was changed by this clarification.
