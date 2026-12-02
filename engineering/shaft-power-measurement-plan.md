@@ -127,6 +127,14 @@ This expression requires the correct exhaust state/enthalpy and a complete mass/
 
 The final type must be selected from actual component availability, achievable shaft output, pressure/temperature rating, manufacturability, and qualified safety review—not from novelty preference.
 
+### International steam-expander test-rig reference
+
+Weerasinghe and Hounsham (2017), *Small Engines as Bottoming Cycle Steam Expanders for Internal Combustion Engines*, tested small reciprocating and Wankel engines as steam expanders using a custom table-top dynamometer. Their measurement chain uses an inline torque transducer, optical pulse encoder for shaft speed/crank angle, pressure/temperature sensors at steam inlet/outlet/cylinder, and condensate mass collected over time. Because exhaust steam is wet, they added a reheater-based steam-quality analyzer; pressure and temperature alone cannot identify wet-steam quality. The paper describes reciprocating expanders as high-torque and relatively simple, with low operating speeds, and notes small-engine endurance/reliability concerns. It tests with industrial steam at 10–15 bar; those pressures are not design targets for this project.
+
+**Method implication:** The preferred measurement is direct inline torque plus encoder/tachometer. A reaction-arm brake with a calibrated load cell is a lower-cost alternative if its uncertainty is adequate. The study supports the need to distinguish actual shaft power from steam-side enthalpy-drop estimates and to avoid calculating engine efficiency unless exhaust steam state/quality is known.
+
+Source: Weerasinghe, R., and Hounsham, S. (2017), Journal of Combustion, Article ID 1742138, https://doi.org/10.1155/2017/1742138 (full open-access article).
+
 ### Preliminary preferred architecture (not yet frozen)
 
 A **single-cylinder reciprocating steam engine with a mechanical brake dynamometer** is the leading candidate over an impulse turbine for this project. Reasons: the shaft speed is lower than a typical small impulse rotor, the torque is more amenable to direct brake measurement, and commercial educational rigs already demonstrate a spring-balance/weight brake arrangement. The ESSOM TH120 specification reports approximately 7 W mechanical output at about 2000 rpm with a mechanical brake dynamometer; the Kinetics TH23 reports a 5 W double-acting reciprocating engine. These are feasibility references only, not target specifications.
