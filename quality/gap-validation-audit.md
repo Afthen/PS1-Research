@@ -335,3 +335,10 @@ Hussain, M. N., and Singh, P. H. (2022), *Performance and emission analysis of d
 **Evidence limit:** Only the publisher abstract was accessible. It does not explain the apparatus, define “load,” identify the source or location of brake power, or establish a steam engine/expander, dynamometer, direct torque × speed measurement, or shaft-power boundary. The title/abstract's “boiler” wording must not be expanded into an assumed boiler-to-expander system. The fuel is WCO-derived biodiesel/petroleum-diesel blend, not raw WCO direct-fired.
 
 **Gap disposition:** This is an adjacent international abstract-only lead that warrants full-text retrieval because of its unusual brake-power wording. It is not currently evidence of WCO-fired steam-to-shaft testing and does not close the raw-WCO/controlled-inlet-temperature/direct-shaft-measurement gap. Keep it out of the core RRL and bibliography until the full apparatus and measurement point are verified.
+
+ 
+## 2026-12-02 — M-84 (S2): Pepito et al. (2026) local biodiesel-burner study has an incomplete auxiliary-energy boundary
+
+The full open-access article reports an ethanol-derived WCO biodiesel forced-draft commercial burner with a 1 L open-vessel WBT. It reports 19.46% thermal efficiency and identifies a 12 V, 2.94 A blower. The nominal rating corresponds to 35.3 W, but actual blower power is not measured and blower electricity is not included in the fuel-only efficiency denominator. Its reported 1.48 MJ/L “specific fuel consumption” is defined as total energy supplied per volume of water boiled, not conventional mass-specific fuel consumption. The article also overstates complete combustion from zero HC despite reporting 22.3 ppm CO and omitting NOx/SOx. Its fuel is biodiesel, not raw WCO; it has no steam or shaft output.
+
+**Gap disposition:** Retain as local burner/WBT context, not as evidence of raw-WCO direct firing, pressurized steam, or steam-to-shaft output. Its energy-boundary omission reinforces the need to include all external auxiliaries in the proposed fuel-to-shaft denominator. Do not use the 19.46% value as a validated system benchmark.
