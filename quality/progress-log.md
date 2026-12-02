@@ -462,3 +462,14 @@ This file is the durable, chronological record of meaningful repository work. Ke
 - Added Ali (2024) to the manuscript bibliography and evidence/citation audits; manuscript reference count is now 38. Updated README dashboard, PROJECT_CONTEXT, master plan, and unverified-lead register.
 - Source record: https://digilib.unila.ac.id/83292/ ; institutional PDF: https://digilib.unila.ac.id/83292/3/digilib%20ali%20imrhan%20tanpa%20pembahasan%20-%20Ali%20Imrhan.pdf.
 - Typst CI and visual verification of the revised 32-page PDF remain pending.
+
+
+## 2026-12-02 — Formal research-gap challenge and direct preheating prior art
+
+- Processed researcher issue #11. The gap is now explicitly treated as a falsifiable hypothesis, not a fact to defend. The response and decision rules are recorded in issue #11 and `quality/gap-validation-audit.md`.
+- Rechecked the full Wirawan et al. (2017) article, DOI 10.21817/ijet/2017/v9i4/170904250. It varies WCO preheater setpoints from 350–390 °C and fuel pressure from 3–5 bar, then measures spray-droplet size. This directly defeats any claim that preheating-temperature/pressure effects on WCO atomization are unexplored. It does not report WBT, useful steam, or a system energy balance.
+- Located the 2011 Sjaffriadi and Sasongko APTECS paper on the BPPT biofuel pressure stove. It describes pressurized WCO combustion, kerosene-assisted startup/preheating, fuel pressure above 2 bar, 2 kg water-boiling tests over 30 minutes, and reported 55–60% combustion efficiency / 0.8–3.54 kW output. It predates the 2 December 2016 cutoff and is excluded from Chapter II and the bibliography; it is retained as internal prior art so the project does not make broad “first WCO pressure stove/WBT” claims.
+- The current bounded candidate is only the combined measured WCO temperature immediately upstream of the atomizer, pressurized useful-steam output, controlled fuel mass flow, and auxiliary-energy-inclusive system boundary. It remains provisional because direct integrated prior art and inaccessible thesis/patent leads still need disposition.
+- Replaced Anufriev et al. (2022) in Chapter II with Wirawan et al. (2017), preserving the 12-study international count and the 13-to-12 substantive local majority. Added Wirawan to the manuscript bibliography and removed the now-screened/uncited Anufriev 2022 reference; bibliography count remains 38.
+- Created `quality/gap-validation-audit.md`, added a Phase 04.6 gate to the master plan, and updated README/PROJECT_CONTEXT.
+- The latest Typst build after these manuscript changes is pending verification.
