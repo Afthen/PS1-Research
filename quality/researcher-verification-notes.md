@@ -43,3 +43,6 @@ These items remain unresolved because they require researcher/adviser decisions,
 
 
 24. **Atomizing-air control and energy boundary (M-117).** Confirm the selected atomizer type. If pneumatic/air-assisted, hold and record atomizing-air pressure/flow separately from combustion air, and include compressor/booster power or allocated facility compressed-air energy in the efficiency boundary. If facility air cannot be metered/allocated, disclose the exclusion and do not call the result complete system fuel-to-shaft efficiency. If the atomizer is not air-assisted, document its type and fuel/nozzle pressure. Do not assume an atomizing-air stream exists.
+
+
+25. **Expander exhaust/backpressure condition (M-118).** Confirm whether the selected expander exhausts to atmosphere or through a condenser. If a condenser is used, hold and record exhaust/condensing pressure and cooling-water inlet temperature/flow (plus outlet temperature for heat-rejection context) consistently across treatments. If atmospheric exhaust is used, document the fixed unobstructed discharge and ambient pressure. Include cooling-water auxiliary power as required by M-109.
