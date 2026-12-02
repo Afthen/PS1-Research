@@ -1601,3 +1601,10 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - Cross-checked the manuscript's brake-power calculation against the engineering measurement plan. The plan already required calculating instantaneous power from matched torque/speed samples and averaging those products over the steady-state interval; the manuscript did not state that averaging rule explicitly.
 - Added the rule to Chapter III and documented why multiplying separately averaged torque and speed is not generally equivalent when both fluctuate. If synchronized acquisition is unavailable, the approximation and uncertainty impact must be recorded.
 - Added M-107 to the manuscript audit and Phase 04.6.3 tracker. No instrument or acquisition system is assumed to be selected; synchronization and time-base validation remain open. Typst CI verification is pending.
+
+
+## 2026-12-02 — M-107 Typst preview verification
+
+- Typst CI run [46904908707](https://github.com/Afthen/PS1-Research/actions/runs/46904908707) completed successfully. The job compiled every Typst source, uploaded PDFs, and published the proposal preview.
+- The `typst-preview` branch README identifies source commit `075dd3446bf69b5337d0fff2f8c7263f032f42d3`, which contains the M-107 instantaneous torque×speed averaging rule.
+- Updated the root README and canonical project context to the verified preview source and marked the M-107 Phase 04/07 records build-verified. No visual/layout inspection was performed under issue #22.
