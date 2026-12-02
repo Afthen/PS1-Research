@@ -90,7 +90,7 @@ where:
 - (LHV_{WCO}) is the characterized feedstock lower heating value on a stated basis;
 - (sum P_{aux}) is measured external auxiliary electrical power inside the boundary.
 
-Include the WCO preheater, combustion-air blower, fuel pump, feedwater pump, ignition, control electronics, cooling-water pump, and other equipment inside the declared boundary. Use a true-power analyzer; do not substitute nameplate ratings. If recovered combustion heat is used for preheating, define the boundary to avoid double counting.
+Include the WCO preheater, combustion-air blower, fuel pump, feedwater pump, ignition, control electronics, cooling-water pump, and other equipment inside the declared boundary. Use a true-power analyzer; do not substitute nameplate ratings. If recovered combustion heat is used for preheating, define the boundary to avoid double counting. **Startup/pilot-fuel boundary remains to be defined:** if kerosene, LPG, diesel, biomass, or another fuel is used for ignition, warm-up, or flame stabilization, either (a) measure its mass/volume and include its chemical-energy input in a start-to-stop cycle efficiency, or (b) explicitly define the reported metric as steady-state WCO-to-shaft efficiency and exclude startup only because the integration window begins after the burner has reached the declared WCO-only steady state. Do not call the latter whole-cycle or overall start-up-inclusive efficiency. Report startup fuel/energy separately even if excluded from the steady-state metric.
 
 A supporting steam-to-shaft expander efficiency may be reported only if steam mass flow and inlet thermodynamic state are measured defensibly:
 
