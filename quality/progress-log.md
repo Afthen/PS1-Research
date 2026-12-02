@@ -784,3 +784,11 @@ This file is the durable, chronological record of meaningful repository work. Ke
 - Superseded the former ₱60,000–₱90,000 working planning figure. The only presently plausible scenario is an approved, operational institutional steam rig, expander, brake/dynamometer, and major instruments supplied in-kind; partial-instrument and no-rig scenarios must be reduced to ≤₱50,000 or rejected.
 - The 50 W minimum / 50–90 W target recommendation is conditional on this in-kind facility and remains pending researcher approval. If safe pressure equipment and measurement cannot be provided within the cap, return a feasibility/pivot decision; do not compromise safety, inspection, or calibration.
 - ITDI's official service description confirms physical/performance testing and load testing of construction/heavy equipment, and MIRDC confirms calibration services for torque, force, pressure, speed, temperature, and electrical instruments. Neither published scope expressly confirms an integrated WCO-fired steam-expander performance test; a written capability assessment is required before budgeting it as a DOST-hosted test.
+
+
+## 2026-12-02 — Researcher reduces hard budget ceiling to ₱40,000
+
+- Researcher clarified the total available budget is ₱10,000 per member × four members = **₱40,000 maximum**. This supersedes the earlier ₱50,000 ceiling.
+- Treat ₱40,000 as an all-in ceiling, including testing, calibration, transport, fabrication, consumables, inspection, and safety services unless explicitly clarified otherwise.
+- The earlier ₱25,000–₱45,000 best-case scenario is only partly compatible; actual dated quotes must prove a complete all-in total ≤₱40,000. The ₱40,000–₱80,000 under-instrumented scenario has no headroom and is not accepted as-is. A new pressure-system build is infeasible under the cap.
+- The 50 W minimum / 50–90 W target remains conditional on in-kind access to a permitted rig and measurement chain. If the safe integrated test cannot be achieved under the cap, return a feasibility/pivot decision instead of exceeding the budget or compromising safety.
