@@ -884,3 +884,13 @@ Commits: README `b3d95967055d4b034574dc1243bc68c1bcb8eb0f`; cost register `ebb86
 - The numerical maximum remains unidentifiable until issue #15 verifies the actual boiler/expander/brake/instrument chain and its continuous torque-speed/steam-consumption envelope.
 - Cost sensitivity: a trimmed candidate characterization/calibration allowance is ₱13,248 including a 15% reserve, leaving ₱6,752 for all other base-case costs. It remains a partial allowance and does not make a purchased pressure-system configuration feasible.
 - Updated the engineering plan, cost register, README dashboard, and PROJECT_CONTEXT. Issue #16 is closed as the optimization objective and derivation method are now recorded; issue #15 remains the sole open researcher-side facility blocker.
+
+
+## 2026-12-02 — Major pre-cutoff WCO steam-engine patent located
+
+- Targeted patent searching located Thillen/Phoenix Power Group, WO2012178081A1 (priority 2011-06-22; published 2012-12-27), *External combustion steam engine electrical generator*, with US family US20130001957A1/US9488367B2.
+- The specification expressly lists WCO as a possible fuel and describes a pump/filter/preheater (120–160 °C), atomizer/compressor, combustion chamber, coiled steam generator, multi-piston steam engine, crankshaft, condenser/working-fluid recirculation, and shaft-coupled generator/tachometer.
+- This is a strong architectural prior-art disclosure, but not experimental proof: no WCO-specific controlled trials, measured torque/dynamometer shaft-power curve, repeatability, uncertainty, or auxiliary-inclusive energy balance. Patent assertions of ≥6 kW and 200–300 psi / 450–600 °F are not accepted as validated performance data.
+- Cross-check exposed a material miscitation in Panadare & Rathod (2015): the review cites EP2159212A1 (Rohm and Haas, 2010) for the external-combustion WCO generator, but that patent is for glycerol purification. The review's descriptive passage appears to correspond to WO2012178081A1; the primary patent is used for the audit.
+- The integrated WCO-capable external-combustion steam-engine architecture is not novel. The remaining candidate contribution is a narrow empirical experiment on controlled measured WCO inlet temperature versus direct brake/shaft power and fuel-to-shaft performance with auxiliary energy accounted for. No first-system claim is permissible.
+- Added the patent and review miscitation to gap-validation, claim-evidence, citation, source-search, and manuscript audits; updated PROJECT_CONTEXT, master execution plan, and README dashboard. Manuscript remains unchanged because its steam-as-final-output scope is still inconsistent and facility feasibility remains open.
