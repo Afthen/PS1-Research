@@ -302,3 +302,11 @@ Targeted queries included: "waste cooking oil" + "steam engine" + torque/dynamom
 | Purnomo, Andromedo Cahyo (2025) | Confirmed in the official UNTAG 2025 year index with title *Pemilihan Bahan Dan Pembuatan Tungku Pembakaran Berbahan Bakar Minyak Jelantah Dengan Sistem Pemanas Awal*; no dedicated abstract located. | Index-only. Possible materials/fabrication stage of the Wibowo/Marwanto project, but relationship not proven. |
 
 The three records are likely related design/materials/fabrication/testing stages, but the relationship remains unconfirmed without full texts. Do not count them as independent replications or core RRL sources. No public full-text access was found in this refresh; no researcher contact is requested.
+
+
+### 2026-12-02 — Shukla et al. (2022) full-text follow-up
+
+- Located the publisher record and author-uploaded full text for Shukla, Dutta, Bardalai, and Dutta (2022), DOI 10.4273/ijvss.14.2.04. Publisher record: https://yanthrika.com/eja/index.php/ijvss/article/view/1949 ; author-uploaded full text: https://www.researchgate.net/publication/359127992_Performance_Assessment_of_a_Single-Cylinder_Diesel_Engine_with_Diesel_and_Waste_Cooking_Oil_Blends_Preheated_by_Engine_Exhaust_Gas.
+- Verified WCO from a Tezpur University canteen, overnight settling and filtration, 10/20/30% blends with diesel, exhaust-gas shell-and-tube preheater, nominal ~90 °C preheat, viscosity data from 40–100 °C, and brake-power/torque curves versus engine speed.
+- The preheat temperature is not varied; the independent comparisons are WCO blend percentage and engine speed. The paper does not specify measured injector-inlet WCO temperature or the torque/dynamometer measurement/calibration chain. It also reports inconsistent WCO flow rates (0.14 kg/s in one table versus 0.1–0.5 kg/s later), implausible for a 6.5 kW engine. Numerical flow/heat values are not adopted.
+- Disposition: internal-only adjacent prior art (M-82), not a core RRL row. It reinforces that preheated WCO-containing blends have been evaluated with engine brake output, but it does not close the raw-WCO external-combustion/steam-expander gap.
