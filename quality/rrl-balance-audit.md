@@ -4,7 +4,7 @@
 **Ten-year cutoff:** 2 December 2016 inclusive  
 **Year-only rule:** Include 2017 onward; exclude 2016 and earlier.  
 **Current Chapter II:** 8 Philippine/local studies or reports and 7 international studies.  
-**Current manuscript bibliography:** 44 entries.  
+**Current manuscript bibliography:** 45 entries.  
 **Status:** Lean-source gate applied. Only sources whose full text or sufficiently detailed technical content was inspected and which materially support the problem, feedstock, design, variables, methods, measurements, performance comparison, or gap remain in the core RRL.
 
 ## Counting and inclusion rules
@@ -62,7 +62,7 @@ These records are retained only in the manuscript's brief transparency note or i
 
 - No core RRL source is dated 2016 or earlier.
 - Older sources retained elsewhere in the manuscript are foundational textbooks, laws, codes, standards, or measurement guidance, not RRL studies.
-- The current manuscript bibliography contains 44 entries; every retained entry must have an in-text use. No screened/excluded source remains in the submission bibliography unless it is explicitly cited in the transparency note.
+- The current manuscript bibliography contains 45 entries; every retained entry must have an in-text use. No screened/excluded source remains in the submission bibliography unless it is explicitly cited in the transparency note.
 - The RRL balance is 8 Philippine/local studies/reports to 7 international studies. This is the actual pursued evidence base, not a target achieved by padding.
 
 ## Remaining verification
@@ -70,7 +70,7 @@ These records are retained only in the manuscript's brief transparency note or i
 1. Complete the citation-to-bibliography reconciliation after pruning; remove any orphaned entries and add no source unless it materially improves the argument.
 2. Finish claim-to-source verification for all eight local and seven international core studies.
 3. Keep catalogue-only, patent-only, and inaccessible prior-art leads in the internal gap audit; do not attribute technical findings to them.
-4. Patent searching has now identified two direct pre-cutoff architectural disclosures (Bassett, US8344528B2/WO2011003032A2; Thillen, WO2012178081A1/US20130001957A1/US9488367B2). System-architecture novelty is withdrawn. Continue searching specifically for empirical controlled WCO-inlet-temperature experiments with direct shaft torque/speed or brake-power measurement in a steam/Rankine system; pivot if such experimental prior art is authenticated. Do not add either patent to the 8/7 core RRL or current 44-entry bibliography.
+4. Patent searching has now identified two direct pre-cutoff architectural disclosures (Bassett, US8344528B2/WO2011003032A2; Thillen, WO2012178081A1/US20130001957A1/US9488367B2). System-architecture novelty is withdrawn. Continue searching specifically for empirical controlled WCO-inlet-temperature experiments with direct shaft torque/speed or brake-power measurement in a steam/Rankine system; pivot if such experimental prior art is authenticated. Do not add either patent to the 8/7 core RRL or current 45-entry bibliography.
 
 
 ## Screened international comparator — Alit et al. (2022), not selected for the core RRL
@@ -112,3 +112,8 @@ Nugroho, A. S., Rahayu, A. T., and Rubiandana, N. A. (2021), *Studi Eksperimenta
 The study uses a pressure-type stove with externally heated water routed as steam through a nozzle, compares raw WCO and used motor oil, preheats both fuels, varies nozzle diameter (3/5/7/10 mm), and measures flame characteristics and 1 L water-boiling time. It directly combines raw WCO, fuel preheating, and steam-assisted burner operation. Evidence limitations remain: no numeric preheat temperature, fuel/steam mass flow, steam-pressure history, no-steam control, efficiency, or emissions are reported; the paper incorrectly claims steam adds oxygen; and its 7 mm WBT times conflict between abstract/conclusion (3.27/3.21 min) and discussion (5.4/5.35 min).
 
 **Disposition:** Screened but not selected for the 7-source international core. Although it directly combines raw WCO, preheating, and steam-assisted combustion, the steam is a combustion aid rather than measured useful steam and the operating data are incomplete/inconsistent. Asmoro et al. (2025) remains in the core because its measured auxiliary electrical consumption supports the revised auxiliary-inclusive energy boundary. Cite Nugroho only if a concise prior-art acknowledgement is needed, and qualify its contradictory WBT values. The 8-local/7-international balance and 38-entry bibliography remain unchanged.
+
+
+### Non-core prior-art disclosure — Saputra (2015)
+
+Saputra's Polsri thesis is included in the manuscript transparency note and bibliography as abstract-level, pre-cutoff Indonesian design prior art for a kerosene/WCO-blend mini steam plant. It is not part of the 8-local/7-international core RRL. The reported efficiency and power values are not used as benchmarks because the public abstract identifies a literature-study/design method and the detailed methodology/results chapters are restricted.
