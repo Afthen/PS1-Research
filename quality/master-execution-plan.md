@@ -204,6 +204,8 @@ Maintain three distinct layers:
 
 ## Repository and communication rules
 
+0. Route all project correspondence through GitHub Issues. Do not use the ChatGPT chat interface for project updates, acknowledgements, questions, blockers, or decisions unless the researcher explicitly requests it or the platform requires it.
+
 1. Read `README.md`, `PROJECT_CONTEXT.md`, and relevant quality/audit documents before substantive changes.
 2. Treat `PROJECT_CONTEXT.md` as the canonical reconciled project state; update it in place, not as an append-only transcript.
 3. Preserve original evidence and historical discussion. Archive rather than silently delete.
