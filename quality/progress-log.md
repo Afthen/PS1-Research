@@ -1019,3 +1019,12 @@ Commits: README `b3d95967055d4b034574dc1243bc68c1bcb8eb0f`; cost register `ebb86
 - Found major inconsistencies in saturation pressure/temperature, heat-transfer ΔT, fuel-rate/heat-duty balance, and rectangular-vessel wall-thickness method/specification. The 531 m/s nozzle velocity is simulation-only.
 - Added M-88 S1 to manuscript audit, gap audit, citation audit, claim-evidence matrix, and source-search log. Retain as adjacent prior art; do not use its design calculations or safety claims as validated evidence.
 - Source: https://doi.org/10.21070/ijins.v26i4.2128.
+
+ 
+## 2026-12-02 — Sumarna et al. (2026 online) closed-steam thermal-core study screened (M-89)
+
+- Inspected the full 7-page PDF for a used-lubricating-oil pool-combustion experiment with a sealed steam-filled thermal core at 1.0, 1.5, and 2.0 bar.
+- Confirmed it varies steam-core pressure and reports triplicate flame/core temperatures and 120g burn-time data, but does not use WCO, measure WCO inlet temperature, produce steam flow, or drive a shaft.
+- Recorded missing heat-flux/fuel-surface/transient measurements, unclear pressure reference/instrument calibration, and n=3 without uncertainty. Publisher HTML has unrelated injected spam links; metadata cross-checked with official SINTA/GARUDA records.
+- Added M-89 as internal S2 prior art only; no core RRL or manuscript change.
+- Source: https://doi.org/10.29165/ajarcde.v11i1.1479.
