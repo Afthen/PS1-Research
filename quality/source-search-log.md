@@ -347,3 +347,12 @@ The three records are likely related design/materials/fabrication/testing stages
 - CO sensor accuracy is ±5% of 2,000 ppm full scale (= ±100 ppm), but reported values are 8.4–16.2 ppm. Do not accept the reported CO reduction or WHO 9 ppm threshold comparison as resolved by this sensor.
 - PM measurements are sampled over 15 minutes but compared with WHO 24-hour averages. Its 19.8% efficiency is misclassified against its own GACC table (Tier 2 begins at 20%; Tier 3 at 25%), and blend HHV is estimated by averaging component values.
 - Disposition: retain as local raw-WCO burner/WBT context; do not rely on its emission, tier, or efficiency claims as validated benchmarks. Added M-86.
+
+ 
+### 2026-12-02 — Sudarno et al. (2024) preheater-geometry paper retrieved
+
+- Official full text: https://doi.org/10.5937/jaes0-48185 ; PDF https://www.engineeringscience.rs/storage/old/pdf/48185OF.pdf.
+- Full article confirms the fuel is used motor-vehicle oil (filtered through cotton cloth), not WCO. It compares conventional, ring, and ring-plus-spiral preheaters; reports 45.76%, 50.28%, and 55.52% efficiency and 1.801, 1.859, and 1.921 g/s steam production.
+- No numerical measured fuel-inlet temperature or temperature-controlled treatment series is reported. The independent variable is preheater geometry.
+- The stated 9.76% improvement is 9.76 percentage points, not a 9.76% relative increase.
+- Disposition: M-87, internal adjacent preheater prior art only; no core RRL/bibliography change.
