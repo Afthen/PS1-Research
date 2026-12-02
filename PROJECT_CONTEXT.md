@@ -212,6 +212,8 @@ Before fabrication/operation, establish the design and operating pressures, capa
 
 Testing must not proceed with missing, bypassed, or unverified safety devices. No code-compliance or safety-certification claim may be made without the required documented review and approvals.
 
+**Boiler personnel cross-reference:** The 2001 Supreme Court E-Library Rule 1160 text points Rule 1162(7) to RA 8495 Section 34, while the OSHC-hosted consolidated OSH Standards PDF prints Section 36. RA 8495 identifies Section 34 as *Personnel Required in Mechanical Plant* and Section 36 as *Practice Not Allowed for Firms and Corporations*. The manuscript now states this discrepancy explicitly. The project's rated capacity/classification are unknown; obtain written DOLE clarification before operation and do not infer an operator requirement or exemption from the conflicting cross-reference alone.
+
 ---
 
 ## 7. Manuscript, formatting, and Typst workflow
