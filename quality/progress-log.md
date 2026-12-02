@@ -1683,3 +1683,10 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - PNS/BAFS 397:2024 requires regular instrument calibration/physical checks and describes stabilized dynamometer testing, but contains no torque/speed accuracy values. The earlier attribution of ±1% torque and ±0.5% speed to it was incorrect and has been withdrawn.
 - Corrected the manuscript, methodology recommendations, engineering plan, source-search log, citation audit, evidence matrix, manuscript audit, and researcher verification notes. The manuscript uses 1% of measured value or better as a provisional instrument-performance target informed by PABES 302:2020 only, and distinguishes this from the separately calculated complete-chain measurement uncertainty.
 - Added two standards references to the manuscript bibliography; current bibliography count is now 40. The 8-local/7-international core RRL is unchanged. Typst CI/preview verification is pending; no visual inspection was performed.
+
+
+## 2026-12-02 — M-110 Typst preview verification
+
+- Typst CI run [46912799946](https://github.com/Afthen/PS1-Research/actions/runs/46912799946) passed all compilation, artifact-upload, and preview-publication steps after the M-110 manuscript update.
+- The `typst-preview` branch README identifies source commit `0beaeba6e94c66f80e5fc71718ed4d823a281933`, which includes the two new standards references, provisional torque/speed instrument-performance target, and separate uncertainty-budget requirement.
+- Updated the root README, canonical project context, and Phase 07 preview record to the verified build. No visual inspection was performed under issue #22.
