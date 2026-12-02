@@ -17,7 +17,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Check out repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
       - name: Test cadence and rolling-comment logic
         run: node --test .github/scripts/branch-inactivity.test.cjs
 
@@ -34,10 +34,10 @@ jobs:
       push_started_at: ${{ steps.cadence.outputs.push_started_at }}
     steps:
       - name: Check out repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
       - name: Derive branch-specific median commit interval
         id: cadence
-        uses: actions/github-script@v7
+        uses: actions/github-script@v8
         with:
           script: |
             const { getThresholdForBranch } = require('./.github/scripts/branch-inactivity.cjs');
@@ -60,9 +60,9 @@ jobs:
       cancel-in-progress: false
     steps:
       - name: Check out repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
       - name: Update the single rolling inactivity comment
-        uses: actions/github-script@v7
+        uses: actions/github-script@v8
         env:
           PUSH_STARTED_AT: ${{ needs.wait-for-push.outputs.push_started_at }}
           PUSHED_REF: ${{ github.ref }}
@@ -87,9 +87,9 @@ jobs:
       cancel-in-progress: false
     steps:
       - name: Check out repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
       - name: Scan all branches and update the rolling inactivity comment
-        uses: actions/github-script@v7
+        uses: actions/github-script@v8
         with:
           script: |
             const { scanAndUpdate } = require('./.github/scripts/branch-inactivity.cjs');
