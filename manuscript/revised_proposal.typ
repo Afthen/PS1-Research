@@ -145,10 +145,10 @@ The primary response at each WCO temperature will be the maximum sustained brake
 
 Fuel-to-shaft efficiency is the ratio of measured brake power to the total energy-input rate crossing the declared system boundary:
 
-#align(center)[$dot(E)_("fuel") = dot(m)_("WCO") upright("LHV")_("WCO") + sum_j dot(m)_j upright("LHV")_j$]
+#align(center)[$dot(E)_("fuel") = sum_j dot(m)_(f,j) upright("LHV")_j$]
 #align(center)[$eta_("fuel-to-shaft") = (P_b / (dot(E)_("fuel") + dot(E)_("aux"))) times 100%$]
 
-where $dot(m)_("WCO")$ and $upright("LHV")_("WCO")$ are the WCO mass-flow rate and lower heating value, $dot(m)_j upright("LHV")_j$ represents any additional fuel that continues during the steady-state interval, and $dot(E)_("aux")$ is the measured real electrical power supplied to included auxiliaries. Startup-only pilot fuel will be quantified and reported separately from the steady-state metric. If pilot or co-fuel continues during steady-state operation, its chemical-energy rate must be included; it must not be omitted from the denominator. The result will be called WCO-to-shaft efficiency only when WCO is the sole steady-state fuel. If another fuel remains in use, the result will be called mixed-fuel fuel-to-shaft efficiency.
+Here $j$ indexes every fuel consumed during the steady-state interval, including WCO and any pilot/co-fuel, and $dot(E)_("aux")$ is the measured real electrical power supplied to all included auxiliaries. Use a measured or traceably cited as-fired LHV/NCV for each fuel. Startup-only pilot fuel will be quantified and reported separately from the steady-state metric. If pilot or co-fuel continues during steady-state operation, its chemical-energy rate must be included and its rate/composition held fixed across treatments. The result will be called WCO-to-shaft efficiency only when WCO is the sole steady-state fuel; otherwise it will be called mixed-fuel fuel-to-shaft efficiency.
 
 The auxiliary boundary will include the external electrical input to the WCO preheater, combustion-air blower, fuel pump, feedwater pump, ignition system, controls, and other included equipment. Real power will be measured over the same time interval as fuel consumption and shaft output rather than inferred from nameplate ratings. If recovered combustion heat supplies the preheater, the arrangement will be documented and the energy boundary defined to avoid double counting. Steam-side energy rate, calculated from steam mass flow and the feedwater-to-steam enthalpy rise, may be reported as a supporting thermal-balance quantity; it will not replace direct shaft-power measurement as the useful output.
 
@@ -161,7 +161,7 @@ The conceptual framework treats measured WCO temperature immediately upstream of
   table.header(repeat: true, [*Controlled feedstock and operating conditions*], [*Independent variable*], [*System response / dependent variables*]),
   [One traceable WCO source and standardized preparation; fixed burner/atomizer; controlled WCO mass flow and combustion-air setting; consistent boiler/expander inlet condition; identical brake-load sequence and measurement interval.],
   [WCO temperature measured immediately upstream of the burner atomizer at three empirically selected levels: $T_1$, $T_2$, and $T_3$.],
-  [*Primary:* maximum sustained brake/shaft power over the safe load sweep. *Secondary:* fuel-to-shaft efficiency at the corresponding maximum-power operating point. *Supporting:* steam mass flow/state, WCO consumption, specific WCO consumption, auxiliary electrical power, uninterrupted operating duration, flameouts, fuel-feed interruptions, nozzle-clogging events, and exhaust-gas temperature.],
+  [*Primary:* maximum sustained brake/shaft power over the safe load sweep. *Secondary:* fuel-to-shaft efficiency at the corresponding maximum-power operating point. *Supporting:* steam mass flow/state, WCO and any co-fuel consumption, specific WCO consumption, auxiliary electrical power, uninterrupted operating duration, flameouts, fuel-feed interruptions, nozzle-clogging events, and exhaust-gas temperature.],
 )
 #align(center)[#text(size: 12pt, style: "italic")[Table 1. Relationship among controlled conditions, the independent variable, and measured responses.]]
 
@@ -179,10 +179,10 @@ The exact integrated raw-WCO external-combustion configuration and controlled at
 
 Specifically, the study will seek to answer the following questions:
 
-1. What are the measured physical and thermal properties of the selected single-source WCO after the standardized preparation procedure, particularly its density, kinematic viscosity at selected temperatures, moisture content, insoluble-solids content, acid value, gross heating value (HHV), lower heating value (LHV), and flash point?
+1. What are the measured physical and thermal properties of the selected single-source WCO after the standardized preparation procedure, particularly its density, kinematic viscosity at selected temperatures, moisture content, insoluble-solids content, acid value, gross calorific value (GCV/HHV), elemental hydrogen, basis-explicit as-fired net calorific value (NCV/LHV), and flash point?
 2. How do the three measured WCO burner-inlet preheating-temperature levels affect the maximum sustained brake/shaft power obtained over the same prescribed load sweep within the verified safe continuous operating envelope?
 3. How does fuel-to-shaft efficiency at the corresponding maximum-power operating point vary among the three WCO temperature levels when all steady-state fuel-energy inputs and external auxiliary electrical inputs are included?
-4. How do the tested temperatures affect supporting indicators, including WCO mass-consumption rate, specific WCO consumption per unit shaft energy, steam mass flow and state, auxiliary electrical power, uninterrupted operating duration, flameout frequency, fuel-feed interruptions, nozzle-clogging events, and exhaust-gas temperature?
+4. How do the tested temperatures affect supporting indicators, including WCO mass-consumption rate, any co-fuel consumption, specific WCO consumption per unit shaft energy, steam mass flow and state, auxiliary electrical power, uninterrupted operating duration, flameout frequency, fuel-feed interruptions, nozzle-clogging events, and exhaust-gas temperature?
 5. Which tested WCO temperature produces the greatest sustained measured shaft power without violating the approved operating limits, and what fuel-to-shaft efficiency is measured at that operating point?
 
 == Research Hypotheses
