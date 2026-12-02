@@ -43,7 +43,7 @@
 | 1 | Ali (2024) | Universitas Lampung Mechanical Engineering thesis; zeolite-filtered WCO in a pressurized stove, fuel-tank pressure varied 3–5 bar, open-vessel WBT. Direct WCO pressure-stove comparator; no burner-inlet temperature factor or useful pressurized steam. |
 | 2 | Zhao et al. (2020) | Waste-oil domestic stove with heat recirculation/self-atomization. |
 | 3 | Gad et al. (2021) | WCO-containing spray combustion in an industrial boiler combustor. |
-| 4 | Anufriev et al. (2022) | Waste-liquid-fuel combustion with superheated-steam injection; fuel not established as restaurant WCO. |
+| 4 | Wirawan et al. (2017) | Direct WCO preheater-temperature (350–390 °C) and fuel-pressure (3–5 bar) variation with spray-droplet-size measurement; no WBT or steam output. |
 | 5 | Hikmah (2022) | Pressurized WCO stove with kerosene-assisted coil/stabilization-chamber preheating and primary-air/fuel-flow variation; no useful steam output or controlled WCO inlet-temperature factor. Publisher PDF author line conflicts with OJS citation metadata. |
 | 6 | Ho et al. (2024) | Air-assisted WCO atomization with a heating funnel. |
 | 7 | Sudarno et al. (2025) | Preheated WCO stove and WBT steam production; open vessel, fuel type as factor, not pressurized useful steam. |
