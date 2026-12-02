@@ -173,3 +173,11 @@ This file is the durable, chronological record of meaningful repository work. Ke
 - Removed Pugazhvadivu and Jeyachandran (2005) from the RRL and bibliography. Older theoretical references remain only where used for theory, not as RRL studies.
 - Added M-48 (S1) to keep the balance and date cutoff as explicit acceptance conditions. The Magnaye 2024 full text and Gaitan thesis still require retrieval; broader Philippine repository searching remains open.
 - Manuscript change commit: 7b17066de4d7ddab4734ba5791afb82fcacc8140.
+
+
+## 2026-12-02 — RRL compliance and bibliography reconciliation
+
+- Rechecked the revised Chapter II by source/work rather than unique surname: 11 Philippine/local works (including two distinct Magnaye et al. papers) and 9 international works (including two distinct Irawan et al. studies). The local majority is two works, not one, and remains after deduplicating the Sudarno thesis/article and Fernanda preprint/article lineages.
+- Confirmed no RRL source dated 2016 or earlier remains in Chapter II. The Pugazhvadivu and Jeyachandran (2005) study was also removed from the Chapter I background and bibliography. Older sources retained in the bibliography are legal, standards, metrology, or foundational theory authorities outside the RRL.
+- Removed obsolete citation-audit wording that claimed 39 bibliography entries; the revised bibliography now contains 44 entries. Re-alphabetized all 44 entries.
+- Updated the source matrix to reflect full-text findings for Irawan et al. (2025) and (2026), replacing outdated statements that their full texts were unavailable or their numerical results could be used as comparators.
