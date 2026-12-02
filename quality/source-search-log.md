@@ -126,7 +126,7 @@ The resulting conditional project budget is recorded in `quality/research-cost-e
 | Standard | Relevant requirements | Scope limitation / use |
 |---|---|---|
 | PNS/BAFS PABES 302:2020, four-wheel tractor methods of test | Measuring instruments checked/calibrated by official testing agency; Prony brake is a listed dynamometer option; torque and rotational speed accuracy table gives 1% of measured value; temperature 1 °C; repeated stable readings and deviation reporting. | Tractor PTO test standard, not steam expander. Use only as a local engineering benchmark. Official mirror: https://amtec.uplb.edu.ph/wp-content/uploads/2021/01/BPS-End_FWT_MoT.pdf |
-| PNS/BAFS 397:2024, internal-combustion engine methods of test | Calibrated dynamometer test; torque accuracy ±1%, speed ±0.5% of measured value. | Internal-combustion engine standard, not steam expander. Use as an adapted measurement-quality benchmark only. Official mirror: https://amtec.uplb.edu.ph/wp-content/uploads/2025/01/PNS-BAFS-397-2024-Internal-Combustion-Engine-%E2%80%94-Methods-of-Test.pdf |
+| PNS/BAFS 397:2024, internal-combustion engine methods of test | Requires regular calibration and physical checks of test instruments; describes stabilized dynamometer-based performance testing and records torque/speed. A full-text recheck found no torque/speed accuracy values in the standard. | Scope is reciprocating internal-combustion engines up to 20 kW for agricultural/biosystems purposes; use as a procedure-level adjacent reference only, not an accuracy benchmark for a steam expander. Official mirror: https://amtec.uplb.edu.ph/wp-content/uploads/2025/01/PNS-BAFS-397-2024-Internal-Combustion-Engine-%E2%80%94-Methods-of-Test.pdf |
 
 
 ### ISAT U 2017–2019 local test-apparatus catalogue search
