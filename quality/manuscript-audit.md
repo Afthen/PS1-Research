@@ -628,3 +628,12 @@ The full 14-page issue PDF for Fernanda, Mulyadi, Widodo, and Akbar (2026), *Ind
 5. The 531 m/s nozzle velocity is a simulation result, not a measured flow; pressure, steam state, and validation data are insufficient to accept it as a design target.
 
 **Disposition:** This is important adjacent prior art for a waste-oil-fired steam-jet/air-induction burner concept, but it is not WCO-specific, does not drive a shaft, and is not an experimentally validated pressure system. Acknowledge the concept in the internal gap audit; do not adopt its calculated values, boiler dimensions, wall thickness, fuel rate, or nozzle velocity.
+
+ 
+### M-89 — S2: Sumarna et al. (2026 online) tests steam pressure in a sealed thermal core, not WCO preheating or steam expansion
+
+The full 7-page article PDF (DOI 10.29165/ajarcde.v11i1.1479) was inspected. It is an experimental used-lubricating-oil pool-combustion study using a sealed steam-filled thermal core at 1.0, 1.5, and 2.0 bar. It reports triplicate flame/core temperature data and burning rates for 120 g oil burns. Flame temperature rises from 395.67 to 502.67 °C and burning rate from 7.38 to 9.02 g/min over the tested pressure range.
+
+**Limitations:** The fuel is used lubricating oil, not WCO. The steam remains sealed in a thermal core; there is no steam mass flow, expansion device, or shaft output. The study does not measure heat flux, fuel-surface temperature, or thermal transients; the authors explicitly state that causal heat-transfer mechanisms are not directly measured. Pressure reference (gauge/absolute), gauge accuracy/calibration, and sensor placement/calibration are not documented. Only three replicates are summarized, without uncertainty or SD.
+
+**Disposition:** Retain as internal adjacent prior art for the influence of a sealed steam thermal core on used-oil pool combustion. It does not close the controlled WCO inlet-temperature/steam-expander shaft-power gap and must not be used as a pressure-vessel safety or operating-pressure benchmark. The journal's publisher HTML currently shows unrelated injected spam links; metadata is corroborated through SINTA/GARUDA and the PDF was inspected.
