@@ -461,3 +461,6 @@ The official ISAT U catalogue lists Philippine-local BSME theses for diesel/gaso
 
 
 Additional pre-cutoff Japanese patent publication JP2006097671A (2006; Takamine Tsukamoto) was reviewed. It describes temperature-controlled WCO/waste-lubricant blending, pyrolysis/gasification, catalytic reforming, condensation and impurity removal to produce reformed fuel for diesel engines, gas turbines, steam boilers, or steam turbines. This is conceptual prior art for WCO-derived fuel/steam power generation, but uses reformed WCO/lubricant blend rather than raw WCO and reports no controlled burner-inlet temperature or direct brake/shaft experiment.
+
+
+Di Fraia et al. (2020), *Energy Conversion and Management* 211, 112763, DOI 10.1016/j.enconman.2020.112763, is adjacent prior art for straight waste-vegetable-oil internal-combustion engine performance and CHP integration. The experimental engine data are used to assess a real wastewater-treatment-plant CHP system; publisher snippets report higher specific fuel consumption than diesel and similar exhaust temperature at equal load. The full journal PDF is restricted, so no torque/power values or detailed test claims are adopted. It is not a WCO-fired boiler/steam-expander experiment and remains outside the core RRL pending full-text access.
