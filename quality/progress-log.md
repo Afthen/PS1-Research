@@ -1930,3 +1930,10 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - Clarified that the high-pressure limit/shutdown must use a sensing/control path independent of the normal pressure controller and must fail safe to shut off fuel/heat input. The pre-firing procedure now requires a function test. The relief valve remains a separate mechanical protection device.
 - Updated the instrument table, controlled-variable table, safety section, startup procedure, engineering plan, methodology recommendations, audit, Phase 04 tracker, README, canonical context, and researcher checklist. Setpoint/reset remain subject to code, manufacturer, and licensed PME review.
 - Current manuscript source is `2e65119d29046164e547f1a45c5e7df4ebb53e56`. No Typst CI run is recorded for the M-125–M-128 source; the published PDF remains at M-124 source commit `6f53be72f017030c5f5e16139bee5b987fe4ffd2` and is pending refresh.
+
+
+## 2026-12-02 — M-129 temperature-level uncertainty component separation
+
+- The T1–T3 separation rule previously included repeatability in the expanded uncertainty of the difference while empirical within-level bands also captured observed repeatability and within-window control variation. This could double-count the same contribution.
+- Updated the manuscript to include only uncertainty components not already represented in the empirical bands, excluding repeatability/control variation from U(ΔT,95) when already captured by C95. Updated methodology recommendations, researcher verification checklist, audit, Phase 04 tracker, README, and canonical project context. The numerical treatment levels remain pending feedstock characterization and pilot data.
+- Current manuscript source is `15889882708d9a028b9c71700bbef8549b37edd8`; no Typst CI run is recorded for the M-125–M-129 source. The published preview remains at M-124 source commit `6f53be72f017030c5f5e16139bee5b987fe4ffd2` and is pending refresh.
