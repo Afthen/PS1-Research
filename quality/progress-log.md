@@ -1147,3 +1147,11 @@ Commits: README `b3d95967055d4b034574dc1243bc68c1bcb8eb0f`; cost register `ebb86
 - Added a scheduled all-branch fallback every five minutes and a manual bootstrap trigger. Alerts are deduplicated by branch name + head SHA; a later commit starts a new inactivity window. The workflow only comments on issue #23; it does not modify or delete branches.
 - GitHub scheduled workflows execute only from the default branch. Because the workflow is currently on the unmerged `research-hardening` branch, repository-wide scheduled coverage will activate only after it is merged to `main`. The push-triggered job is present in the development branch but no merge was performed.
 - The README dashboard links to the workflow, and Phase 00.10 is marked complete in the master plan. Runtime notification verification remains pending the first eligible push/workflow run after the workflow is active.
+
+
+## 2026-12-02 — Phase 04.6.2 WCO-property claim-source check
+
+- The Chapter I introduction's WCO variability statement and the theoretical section's temperature-dependent WCO viscosity statement currently lack direct in-text citations.
+- Verified Awogbemi & Von Kallon (2024) as a review source for repeated-heating/contamination-driven WCO property changes and Khalighi et al. (2025) as a full-text experimental source measuring raw-WCO viscosity over 298–373 K.
+- Added both to the claim–evidence matrix and source-search log as supporting background/methods sources, not core Chapter II additions. The 8-local/7-international RRL balance is unchanged.
+- Added manuscript audit finding M-97. Citation insertion is deferred to the substantive rewrite after the Phase 03/04 gates; no manuscript or PDF was changed.
