@@ -557,7 +557,7 @@ where $P_b$ is brake/shaft power (W), $tau$ is torque (N m), and $N$ is rotation
 
 === Maximum Sustained Shaft Power
 
-For each temperature treatment, maximum sustained shaft power is the highest valid steady-state brake-power value observed across the prescribed load sequence within the approved safe continuous operating envelope. Points affected by instability, protection-device activation, equipment-limit exceedance, sensor fault, or unmeasured interruption will be excluded with a documented reason. A transient peak will not be treated as sustained output. The steady-state duration and acceptance criteria will be fixed during qualified preliminary operation before definitive trials.
+For each temperature treatment, maximum sustained shaft power is the highest valid steady-state brake-power value observed across the prescribed load sequence within the approved safe continuous operating envelope. Points affected by instability, protection-device activation, equipment-limit exceedance, sensor fault, or unmeasured interruption will be excluded with a documented reason. A transient peak will not be treated as sustained output. The steady-state duration, dwell window, monitored channels, allowable variation/trend limits, and out-of-tolerance rules will be fixed during qualified preliminary operation before definitive trials, using pilot repeatability, instrument uncertainty, system response, and the approved operating envelope.
 
 === WCO Mass-Consumption Rate and Specific Consumption
 
@@ -571,7 +571,7 @@ Specific WCO consumption will be calculated as:
 
 #align(center)[$upright("SFC")_("WCO") = dot(m)_("WCO") / P_b$]
 
-When mass flow is expressed in kg/h and brake power in kW, the unit is kg/kWh. If additional fuel continues during steady-state operation, its consumption and energy rate will also be reported; WCO-specific consumption will not be misrepresented as total fuel consumption.
+Express mass flow in kg/h and brake power in kW to obtain kg/kWh. If the measured mass rate is in kg/s, multiply it by 3600 to convert to kg/h before dividing by brake power. If other time or power units are used, convert them consistently to kg/kWh. If additional fuel continues during steady-state operation, its consumption and energy rate will also be reported; WCO-specific consumption will not be misrepresented as total fuel consumption.
 
 === Lower Heating Value and Reporting Basis
 
