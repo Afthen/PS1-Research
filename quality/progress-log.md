@@ -1682,7 +1682,7 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - PABES 302:2020 Table 1 gives a 1% minimum scale of accuracy for torque and rotational speed and Annex A lists a Prony brake; it is a four-wheel tractor/PTO test standard, not a steam-expander requirement.
 - PNS/BAFS 397:2024 requires regular instrument calibration/physical checks and describes stabilized dynamometer testing, but contains no torque/speed accuracy values. The earlier attribution of ±1% torque and ±0.5% speed to it was incorrect and has been withdrawn.
 - Corrected the manuscript, methodology recommendations, engineering plan, source-search log, citation audit, evidence matrix, manuscript audit, and researcher verification notes. The manuscript uses 1% of measured value or better as a provisional instrument-performance target informed by PABES 302:2020 only, and distinguishes this from the separately calculated complete-chain measurement uncertainty.
-- Added two standards references to the manuscript bibliography; current bibliography count is now 40. The 8-local/7-international core RRL is unchanged. Typst CI/preview verification is pending; no visual inspection was performed.
+- Added two standards references to the manuscript bibliography; current bibliography count is now 41 after a manual enumeration of the distinct author-year entries; the earlier 38/40 count was off by one. The 8-local/7-international core RRL is unchanged. Typst CI/preview verification is pending; no visual inspection was performed.
 
 
 ## 2026-12-02 — M-110 Typst preview verification
