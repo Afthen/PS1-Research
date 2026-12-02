@@ -1574,3 +1574,9 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - Re-read the current instruments, experimental-procedure, trial-control, data-screening, and data-reduction sections end-to-end. Cross-checked M-01, M-02, M-07, M-08, M-99, M-103, M-105, and M-106.
 - M-02 and M-106 corrections are integrated and compiled. No additional source-supported manuscript correction was identified in this bounded pass.
 - This is not apparatus validation or final acceptance. Pump/expander/brake selection, pressure boundary, laboratory methods, instrument-specific uncertainty, operating envelope, and PME/DOLE approvals remain open.
+
+
+## 2026-12-02 — M-97 dashboard visibility
+
+- Added M-97 to the manuscript-audit summary table and README dashboard. The two Chapter I WCO-property claims have verified supporting sources in the internal evidence matrix but remain uncited in the manuscript; citations/bibliography entries are deferred until the post-Phase 03/04 substantive rewrite as previously directed.
+- No manuscript change was made and the 8-local/7-international core RRL remains unchanged.
