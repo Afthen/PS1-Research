@@ -45,7 +45,7 @@ The steam enthalpy must correspond to the measured state:
 
 - For verified superheated steam, use measured pressure and temperature with IAPWS-IF97.
 - For saturated wet steam, pressure and temperature alone do not determine quality. Use a suitable validated calorimeter (for example, a separating/throttling arrangement where appropriate to expected quality and pressure) or another accepted steam-quality method.
-- If quality or superheat cannot be established, the study cannot defensibly calculate the steam-energy numerator from pressure and temperature alone. Add a measurement method or revise the efficiency objective.
+- If quality or superheat cannot be established, do not calculate a steam-energy numerator or claim boiler/expander subsystem efficiency from pressure and temperature alone. The primary fuel-to-shaft efficiency remains calculable from measured brake power, WCO mass flow, LHV, and auxiliary electrical power; steam-side efficiency is a separate optional secondary result.
 
 Choose the calorimeter only after the target pressure and expected steam condition are defined.
 
@@ -127,7 +127,7 @@ For a balanced one-way fixed-effects ANOVA with three independent groups, the fo
 
 These values use the noncentral-$F$ distribution with numerator degrees of freedom 2, denominator degrees of freedom $3(n-1)$, and noncentrality parameter $3nf^2$. They assume independent observations, balanced group sizes, approximately normal residuals, and a common within-group variance. They are planning sensitivities, not a sample-size prescription.
 
-Use pilot data to estimate the variance of each primary outcome and define a practically meaningful difference before selecting the final replicate count. Calculate the required sample size separately for steam-generation rate and system efficiency; the final per-group count must satisfy the more demanding of the two calculations. If blocking, unequal variance, repeated measures, or a different statistical model is required, recalculate power for that design rather than reusing this table.
+Use pilot data to estimate the variance of each primary outcome and define a practically meaningful difference before selecting the final replicate count. Calculate the required sample size separately for brake/shaft power and overall fuel-to-shaft efficiency; the final per-group count must satisfy the more demanding of the two calculations. If blocking, unequal variance, repeated measures, or a different statistical model is required, recalculate power for that design rather than reusing this table.
 
 Three to five runs per temperature are suitable for apparatus shakedown, not as a default confirmatory sample. If resources cannot support the powered sample, explicitly classify the work as exploratory and emphasize estimates, confidence intervals, and limitations rather than treating a nonsignificant result as evidence of no effect. The adviser/statistician must approve the final sample-size and multiplicity plan before definitive data collection.
 
