@@ -574,3 +574,11 @@ This file is the durable, chronological record of meaningful repository work. Ke
 - Updated quality/gap-validation-audit.md to correct the malformed prior-art table, include the 2014/2015 Polsri prior art, and align the gap with shaft power. Current gap remains provisional; no manuscript edits yet.
 - The researcher decision issue #13 was updated with all confirmed decisions and closed. The issue can be reopened if the end-use changes.
 - Commits: gap audit repair ec6115bc9a6067a838f44983aac68fadf436e8ef; engineering feasibility reference f48553872d97d5d7ee7e4e4649e591d09564b53e and 3a279648ab8c685fdf519ffde272e66a4bf4a39e.
+
+
+## 2026-12-02 — Additional pre-cutoff local WCO stove prior art
+
+- Expanded the Polsri repository search beyond the initial 2014–2015 records and identified Yudi Saputra (2014), *Campuran Minyak Jelantah Industri dan Kerosin sebagai Energi Alternatif pada Kompor Minyak* (official record: https://eprints.polsri.ac.id/886/). The abstract describes industrial WCO/kerosene blends for an oil stove, ratios listed as 100%, 90:10, and 80:20, and fuel-consumption/boiling-water application. Ratio basis and the 100% result are unclear in the abstract; full method not inspected.
+- Added Yudi Saputra (2014) to the internal literature-lead register, claim-evidence matrix, and gap-validation audit as pre-cutoff local WCO stove/fuel-consumption prior art only. It is not added to the current RRL or bibliography and does not establish steam/shaft output.
+- The 2015 Saputra mini steam-power thesis remains the closest direct local WCO/steam-power precedent; no full text was found in the additional public search. The current gap remains controlled measured WCO inlet temperature versus brake/shaft power at a defined load, with constant WCO mass flow and full auxiliary-energy accounting; this is still provisional.
+- Commits: leads a4449fbe16ce2099308b300429d6bb6d6c4f4c49; matrix 6c968b7c6885321c240753144136b0215259e931; gap table 399bbb88208559775e0d9b8768431182f575a6ed; gap synthesis f81cdac7bf058b1b7c9bcad949a385d7a763435e.
