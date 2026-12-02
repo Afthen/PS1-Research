@@ -52,6 +52,7 @@
 | Query | Findings | Disposition |
 |---|---|---|
 | `atmospheric pressure saturated steam 100 C applications cooking cleaning process heating official engineering source` | Spirax Sarco notes atmospheric steam has limited distribution utility; TLV and ASHRAE describe steam applications including heating, cleaning, humidification, and process use. | Atmospheric steam is useful for nearby direct heat, but not as a pressure-driven working fluid for an engine/shaft load. |
+| `\"micro steam turbine\" experimental \"shaft power\" torque measurement boiler small scale` / `\"small-scale steam engine\" experimental brake power torque dynamometer` | Weerasinghe and Hounsham (2017), Journal of Combustion, https://doi.org/10.1155/2017/1742138. Full open-access paper inspected. | Tests small reciprocating and Wankel steam expanders with inline torque transducer, optical encoder, steam P/T, condensate mass/time, and reheater-based wet-steam quality analyzer. Candidate international RRL addition; not WCO-fired and uses 10–15 bar industrial steam. |
 | `small reciprocating steam engine shaft power 50W 100W educational steam engine boiler specifications` | Kinetics TH23 and ESSOM TH120 miniature steam-plant specifications. TH120 lists a mechanical brake dynamometer; its nominal mechanical output is about 7 W at 2000 rpm. | Useful feasibility references only. The very low torque (~0.033 N·m at 7 W/2000 rpm) makes low-range torque measurement and load sizing critical. Do not adopt vendor pressure ratings as design values. |
 
 ## 6. Search limitations and next actions
