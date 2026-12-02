@@ -196,3 +196,19 @@ The official catalogue confirms a local engineering thesis about a used-oil burn
 - **Disposition:** Local boiler-control precedent for a mini steam-engine plant; no WCO combustion or fuel-temperature experiment. Abstract-level evidence only.
 
 **Synthesis if the project pivots to mechanical output:** A mini steam turbine/engine-generator demonstrator is already a well-established local educational/prototype format. The potential contribution cannot be “building a mini PLTU” or “using steam to generate electricity.” It would need to lie in the WCO-fired heat-source integration and a defensible controlled experiment with a clear system boundary, measured fuel temperature/mass flow, steam state/flow, shaft/electrical output, and all auxiliary energy included. The existing 2026 used-vegetable-oil boiler/steaming system and older WCO boiler/power-generation patents remain important prior art. Do not revise the approved contract until the researcher explicitly decides the end-use and the gap is revalidated.
+
+
+## Politeknik Negeri Sriwijaya 2015 WCO/kerosene mini steam-power thesis — Erik Saputra
+
+**Status: OFFICIAL INSTITUTIONAL REPOSITORY RECORD AND ABSTRACT VERIFIED; FULL METHODS/RESULTS NOT INSPECTED; PRE-CUTOFF INTERNAL PRIOR ART**
+
+- **Author:** Erik Saputra
+- **Title:** *Prototype Steam Power Plant (Efesiensi Termal SteamPower Plant Dengan Variasi Bahan Bakar Campuran Kerosin dan Minyak Jelantah)*
+- **Institution/program:** Politeknik Negeri Sriwijaya; thesis repository record
+- **Year:** 2015 (outside the proposal's 2 December 2016 RRL cutoff)
+- **Official repository:** https://eprints.polsri.ac.id/1990/
+- **Abstract-reported apparatus:** Mini steam-power plant with boiler/furnace, compressor, pumps, fuel tank, steam turbine, and condenser.
+- **Abstract-reported experiment:** Varies kerosene/used-cooking-oil blend ratios of 60:40, 70:30, and 80:20. The abstract says the optimum was 80% kerosene / 20% used cooking oil, with reported 40.55% efficiency and 7.692 J/s generated power. Its wording about a fixed 5 L fuel volume and parameter labels is unclear and needs full-method inspection.
+- **Evidence/access:** The official repository record is indexed, but the page returned HTTP 403 in this audit; only the institutional abstract metadata is available. The full thesis has not been retrieved or inspected.
+- **Relevance:** Direct local prior art for a kerosene/WCO-blend-fired mini steam-power plant with a turbine and generated mechanical/electrical power. It is not evidence of a 100% WCO-fired engine, controlled WCO inlet temperature, controlled fuel mass flow, or a shaft brake test.
+- **Disposition:** Retain as pre-cutoff internal prior art only; do not include in the current RRL or submission bibliography. Do not adopt its efficiency or output values as benchmarks. The existence of this thesis means the project cannot claim that WCO/kerosene blends have never been used in a local mini steam-power plant. A narrower candidate may be a controlled single-source WCO temperature experiment with direct shaft-load measurement, but that gap remains unverified pending broader search and any available full-text review.
