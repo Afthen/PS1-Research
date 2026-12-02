@@ -61,7 +61,7 @@
 |---|---|---|
 | `"Optimization of preheated Diesel-Waste cooking oil blend on performance and fuel consumption" 2026` | Saputro et al. (2026), *Fuel* 416, 138536, DOI https://doi.org/10.1016/j.fuel.2026.138536; peer-reviewed article, published 15 July 2026. Tests a four-stroke diesel engine using D100/B25/B50 and 50–80 °C preheating levels; analyzes torque, power, and BSFC using RSM. Institutional research metadata verifies six authors. | Strong adjacent prior art for WCO-containing-fuel preheating linked to torque/power. It is an internal-combustion engine using diesel/WCO blends, not a raw-WCO external-combustion boiler/steam expander. Full text inaccessible in this audit. Publisher abstract's 1.07 °C optimum conflicts with its 50–80 °C treatments; 4489.51 kW and 1612 Nm appear implausible as printed. Do not reuse numeric outcomes until the article tables are checked. |
 
-## 6. Search limitations and next actions
+## 7. Search limitations and next actions
 
 - This log records web-indexed searches and official repository/patent records inspected on 2 December 2026. It does not certify exhaustive coverage of all academic databases, paywalled theses, patent families, or non-indexed institutional repositories.
 - Several closest records remain abstract/catalogue-only: Saputra (2015), ISAT U Gaitan et al. (2024), the UNTAG Cirebon cluster, and local mini-PLTU theses. Their limitations are documented; no findings beyond accessible metadata/abstracts are attributed.
