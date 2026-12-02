@@ -723,3 +723,10 @@ The combined separating/throttling-calorimeter relations are separately supporte
 **Disposition:** No algebraic defect was identified in the checked Chapter I equations under their stated assumptions. The major correction is not algebraic but contractual: steam-energy rate, steam-based SFC, and steam-output efficiency are superseded by the approved shaft-output end-use. The audit does not certify pressure-vessel design, atomizer sizing, or apparatus safety. No manuscript change was made.
 
 
+
+
+### M-101 — S2: Authenticated USM 2017 micro steam-engine report is a direct rope-brake method precedent
+
+The official Universiti Sains Malaysia repository contains the complete 27-page BEng Mechanical Engineering project report by Mark Selvan A/L Anthony Rogers Louis (2017), *Performance of Micro Steam Engine*. It documents an LPG-fired 7.5 L vertical fire-tube boiler, pressure regulator, two-stroke Micro Wobbler steam engine, leather rope-brake dynamometer with two weighing scales, and tachometer. The author varies inlet pressure and applied load, holds engine speed near 1000 rpm, calculates torque from the difference between two scale forces multiplied by the effective radius, and calculates brake power from torque and rpm. The report states a highest brake power of 4.35 W at 4.5 bar and 0.2942 N load, with steam flow estimated from boiler water-level change.
+
+**Relevance:** This is a direct methods precedent for a small reciprocating steam expander and friction/rope brake; it supports retaining a reaction-arm/rope-brake candidate. **Limits:** It uses LPG, not WCO; it does not study burner-inlet WCO temperature, atomization, or auxiliary-inclusive fuel-to-shaft efficiency. The report does not establish traceable calibration or an uncertainty budget, and its reported efficiencies/power/pressure ratings are not adopted as benchmarks or design targets. The complete source is authenticated but remains a methods reference, not a core RRL study. No manuscript edit or bibliography change was made.
