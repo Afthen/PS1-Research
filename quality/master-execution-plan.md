@@ -14,13 +14,13 @@ The repository, research contract, source evidence, calculations, experimental m
 
 ## Governing research contract
 
-- **System:** Controlled waste-cooking-oil (WCO) combustion integrated with a boiler/steam-generation system.
+- **System:** Controlled WCO combustion integrated with a pressure-rated boiler and a steam expander delivering measurable mechanical shaft power to a brake/dynamometer load.
 - **Paper scope — Approach A:** One traceable, characterized commercial WCO source/batch; a controlled experiment.
 - **Machine scope — Approach B:** The prototype may be designed with adaptable fuel-conditioning and delivery provisions, but capability must not be represented as experimentally validated unless tested.
 - **Sole experimental factor:** WCO temperature immediately upstream of the burner atomizer.
-- **Primary outcomes:** Steam-generation rate and overall system energy efficiency.
+- **Primary outcomes:** Brake/shaft power and overall fuel-to-shaft system efficiency.
 - **Energy boundary:** Include external auxiliary electrical energy for all equipment inside the declared boundary.
-- **Steam:** The useful output; no turbine, engine, or mechanical-power-generation stage is in the current paper.
+- **Useful output:** Mechanical shaft power from a small steam expander/engine under an applied load. A generator is excluded. Expander type and load point remain to be selected.
 - **Exclusions:** No unsupported emissions claims, no multi-feedstock experimental comparison, no arbitrary treatment temperatures, and no claims of fabrication, testing, certification, or regulatory compliance before evidence exists.
 - **Safety:** Pressure-equipment classification, design, permits, inspection, testing, and professional responsibility require qualified PME and DOLE determination. No pressure-vessel fabrication or firing test before the applicable safety/regulatory route is established.
 
@@ -58,7 +58,7 @@ Each phase is recursively decomposable. A child task may be decomposed further w
 
 **Exit criteria:** No objective lacks a corresponding measurement; no measurement lacks a method and instrument; no conclusion exceeds the evidence; every unresolved decision has an owner or external dependency.
 
-**Current status:** A detailed working contract exists in `PROJECT_CONTEXT.md`. Adviser approval, facility, feedstock supplier, final operating envelope, and several apparatus decisions remain unconfirmed.
+**Current status:** The researcher has explicitly selected mechanical shaft power under a measured brake/dynamometer load as the useful end-use and excluded a generator (issue #13). The revised contract is recorded in `PROJECT_CONTEXT.md`. Expander type, load point, pressure/temperature envelope, facility, feedstock supplier, and qualified safety route remain unconfirmed.
 
 ### Phase 02 — Manuscript forensic and alignment audit
 
@@ -83,7 +83,7 @@ Each phase is recursively decomposable. A child task may be decomposed further w
 - **03.2 Fuel delivery:** Engineer a candidate mass-flow-control architecture; assess pump type, temperature/pressure/material compatibility, feedback, load-cell range/resolution, calibration, and independent gravimetric verification.
 - **03.3 Burner and combustion:** Define atomizer/burner selection, fuel conditioning, air supply, ignition, chamber geometry, flame stability indicators, and operating controls.
 - **03.4 Boiler and heat transfer:** Establish design requirements, heat duty, capacity, operating envelope, materials, heat-transfer surface, pressure boundary, and engineering calculations.
-- **03.5 Steam measurement:** Define mass-flow measurement and a defensible steam-state/quality method. Pressure and saturation temperature alone do not identify wet-steam quality.
+- **03.5 Steam/expander measurement:** Define steam mass-flow and state/quality measurement where required; select the steam expander; measure shaft torque and speed with a calibrated dynamometer/torque transducer; derive brake power. Pressure and saturation temperature alone do not identify wet-steam quality.
 - **03.6 Energy boundary:** Inventory all external energy inputs and useful outputs; include auxiliary electrical loads; account for water/steam mass balance, blowdown, venting, leakage, and inventory changes; prevent double-counting recovered heat.
 - **03.7 Instrumentation:** Specify range, accuracy, resolution, calibration/verification, acquisition interval, repeatability, and traceability.
 - **03.8 Uncertainty:** Build an uncertainty budget and propagate uncertainty through fuel rate, steam rate, enthalpy rise, and system efficiency.
@@ -92,7 +92,7 @@ Each phase is recursively decomposable. A child task may be decomposed further w
 
 **Exit criteria:** The complete apparatus and test method are specified with validated measurement capability and uncertainty; statistical choices are justified; all legal/professional safety hold points are cleared before fabrication or operation.
 
-**Current status:** Detailed methodology recommendations exist. Fuel mass-flow control and steam-quality apparatus validation remain unresolved. A conditional combined separating-and-throttling calorimeter method is specified, but the actual pressure/quality range, sample-line design, instruments, uncertainty, and PME/DOLE approval are still required. Sample-size sensitivity is documented, but the actual n remains blocked on pilot variance and practical effect. These are not to be converted into assumed capabilities.
+**Current status:** Detailed methodology recommendations and a shaft-power measurement plan exist. Fuel mass-flow control, expander selection, torque/speed instrumentation, steam-state measurement, and pressure-equipment safety validation remain unresolved. A conditional combined separating-and-throttling calorimeter method is specified, but the actual pressure/quality range, sample-line design, instruments, uncertainty, and PME/DOLE approval are still required. Sample-size sensitivity is documented, but the actual n remains blocked on pilot variance and practical effect. These are not to be converted into assumed capabilities.
 
 ### Phase 04 — Literature review and evidence integrity
 
