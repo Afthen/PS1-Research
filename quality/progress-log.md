@@ -603,3 +603,11 @@ This file is the durable, chronological record of meaningful repository work. Ke
 - Corrected PROJECT_CONTEXT's inaccessible-lead status: ISAT U is catalogue-only, UNTAG is abstract/index-only with likely shared lineage, Nur Ichsan has restricted results chapters, and the USM mirror is unauthenticated/excluded. No researcher outreach is assumed.
 - Updated README to state clearly that the current Typst manuscript still reflects the old steam-as-final-output scope and is not submission-ready until the revised contract and gap gates are incorporated. Repaired the repository map and quality index line breaks; added the engineering and source-search-log files to the maps.
 - Commits: source-search log e463714bcb5af2f536d2cb636d2fd63f22bbd018; quality index 86fab7d26156300d6dd984d9ee3e265f22addaeb and cda15a958d2131875219c037c8b71e22b669585e; master plan 70fec5914f2a3cb8d7ab569a74b04110520d11ab; gap audit 826b5c9411a9ae1b28f7a3d483f41b04f001cd07; manuscript audit 867105205fdff7ff9d80aa578c7ecb57b2e6926a; project context 2c66834415411606e0c6a20a6e09c842af209f10; README 24e6743877c680908d0dd516cdf5ace240417f19, 30955e7ca6ef346b9ac8b09c6cd0e04585cb33eb, 508f6e667ae08a6234706b43c90f08be28187c77, d21e607afcaa4a909afcc9a2c0cd25ef34b570bd.
+
+
+## 2026-12-02 — Shaft-load sensor sizing check
+
+- Extended the preliminary reciprocating-engine/brake recommendation with a load-cell sizing calculation. For a 50 mm reaction arm, 5 W at 2000 rpm gives about 0.48 N reaction force; 7 W gives 0.67 N; 25 W gives 2.39 N; and 50 W gives 4.77 N. A 5 W engine at 1200 rpm gives about 0.80 N. These are examples, not selected output targets.
+- The likely measurement range for a 5–7 W teaching engine is low: a generic 50–100 N load cell may be too coarse. Select a 0–5 N or 0–10 N calibrated sensor only after checking accuracy, resolution, creep, thermal sensitivity, calibration, and overload margin against the chosen expander.
+- Added the calculation and sizing caution to engineering/shaft-power-measurement-plan.md and quality/methodology-recommendations.md. Expander type, rated output, and brake-load point remain open; no component has been selected or purchased.
+- Commits: engineering 6537846b23b2dd76db4a2038ba76eaec65f5d8bc; methodology 5bf1b593980ec608ec97686972d51ff6d961103b.
