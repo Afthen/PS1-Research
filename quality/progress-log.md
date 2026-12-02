@@ -903,3 +903,11 @@ Commits: README `b3d95967055d4b034574dc1243bc68c1bcb8eb0f`; cost register `ebb86
 - No WCO-specific controlled trial, direct torque/dynamometer data, measured shaft-power curve, uncertainty, or auxiliary-inclusive fuel-to-shaft balance is reported.
 - Together with WO2012178081A1, this makes the integrated waste/food-oil-fired steam-to-mechanical-power architecture unequivocally pre-disclosed. The candidate research gap is only empirical controlled WCO inlet-temperature effects on direct brake/shaft power and fuel-to-shaft performance. Both patents remain internal prior art, not core RRL/bibliography.
 - Updated gap, claim-evidence, citation, source-search, manuscript, project-context, master-plan, and README audits. The manuscript remains unchanged pending facility and Phase 04 gates.
+
+
+## 2026-12-02 — Adjacent 2026 preheated WCO/diesel engine study screened
+
+- Located Saputro et al. (2026), *Fuel* 416, 138536, DOI 10.1016/j.fuel.2026.138536, a peer-reviewed study of D100/B25/B50 in a four-stroke diesel engine with 50–80 °C preheating and RSM analysis of torque, power, and BSFC.
+- Full text was not accessible. The abstract contains apparent inconsistencies (1.07 °C optimum despite 50–80 °C treatments; 4489.51 kW / 1612 Nm at 2779.57 rpm). No numerical results are repeated.
+- It is an adjacent internal-combustion/blended-fuel methodology comparator, not raw-WCO external combustion/steam-expander prior art. Retained outside the core RRL pending full-text inspection and comparison; it does not close the narrowed gap.
+- Added to source-search, claim-evidence, and gap audits.
