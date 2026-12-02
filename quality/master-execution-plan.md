@@ -1,0 +1,240 @@
+# PS1-Research — Master Execution Plan
+
+**Purpose:** Maintain the complete research-development lifecycle as a durable, recursively decomposable work plan. This is an execution-control document, not a chat transcript.  
+**Canonical project state:** `PROJECT_CONTEXT.md`  
+**Active development branch:** `research-hardening`  
+**Baseline:** `main`, PR #1 merged  
+**Last reconciled:** 2026-12-02
+
+## Mission
+
+Produce a technically defensible, properly cited, internally consistent, academically credible mechanical-engineering research manuscript, together with an organized and reproducible research repository and a defensible thesis presentation.
+
+The repository, research contract, source evidence, calculations, experimental method, manuscript, and defense must describe the same research. The manuscript is a verified expression of the research contract—not an independent source of truth.
+
+## Governing research contract
+
+- **System:** Controlled waste-cooking-oil (WCO) combustion integrated with a boiler/steam-generation system.
+- **Paper scope — Approach A:** One traceable, characterized commercial WCO source/batch; a controlled experiment.
+- **Machine scope — Approach B:** The prototype may be designed with adaptable fuel-conditioning and delivery provisions, but capability must not be represented as experimentally validated unless tested.
+- **Sole experimental factor:** WCO temperature immediately upstream of the burner atomizer.
+- **Primary outcomes:** Steam-generation rate and overall system energy efficiency.
+- **Energy boundary:** Include external auxiliary electrical energy for all equipment inside the declared boundary.
+- **Steam:** The useful output; no turbine, engine, or mechanical-power-generation stage is in the current paper.
+- **Exclusions:** No unsupported emissions claims, no multi-feedstock experimental comparison, no arbitrary treatment temperatures, and no claims of fabrication, testing, certification, or regulatory compliance before evidence exists.
+- **Safety:** Pressure-equipment classification, design, permits, inspection, testing, and professional responsibility require qualified PME and DOLE determination. No pressure-vessel fabrication or firing test before the applicable safety/regulatory route is established.
+
+Changes to this contract require an explicit researcher decision and reconciliation in `PROJECT_CONTEXT.md`.
+
+## Mission architecture and work breakdown
+
+Each phase is recursively decomposable. A child task may be decomposed further whenever it contains multiple independent evidence or verification requirements. Every task must have an observable completion criterion; editing a file alone is not completion.
+
+### Phase 00 — Repository and research baseline
+
+**Objective:** Establish a recoverable, traceable baseline before modifying research content.
+
+- **00.1 Access and state:** Confirm repository identity, permissions, default branch, active branches, PRs, issues, recent commits, and workflow state.
+- **00.2 Inventory:** Enumerate all files; identify authoritative sources, supporting evidence, historical records, generated outputs, temporary artifacts, and uncertain files.
+- **00.3 Provenance:** Identify the original proposal, current manuscript source, historical discussion, source PDFs, and derivative transcriptions.
+- **00.4 Branch reconciliation:** Compare development branches with `main`; identify unique changes, conflicts, and recoverable work.
+- **00.5 Disposition:** Assign each file a reasoned treatment: preserve, organize, archive, replace after verification, or remove only when proven obsolete/reproducible.
+- **00.6 Baseline report:** Record the authoritative manuscript, branch strategy, known defects, and safe consolidation plan.
+
+**Exit criteria:** Every relevant file has a known purpose and provenance; all useful branch work is accounted for; no source material is destroyed or silently discarded.
+
+**Current status:** Baseline consolidation PR #1 is merged. The active `research-hardening` branch contains substantial additional work and remains unmerged. The branch inventory and comparison are established; final branch consolidation is pending review and acceptance.
+
+### Phase 01 — Research specification and traceability
+
+**Objective:** Establish one explicit research contract and prove that every objective can be measured.
+
+- **01.1 Research identity:** Finalize the working title, engineering problem, research gap, general objective, specific objectives, research questions, and hypotheses if appropriate.
+- **01.2 Scope:** Define the system boundary, feedstock source/batch, independent variable, dependent variables, controlled variables, limitations, and exclusions.
+- **01.3 Variable operationalization:** Specify sensor locations, measurement units, treatment definitions, control tolerances, data-reduction equations, and acceptance conditions.
+- **01.4 Traceability graph:** Link problem → gap → objectives → questions → variables → apparatus/method → measurements → analysis → conclusions.
+- **01.5 Decision register:** Separate confirmed researcher decisions, evidence-backed facts, candidate designs, assumptions, and unresolved external approvals.
+
+**Exit criteria:** No objective lacks a corresponding measurement; no measurement lacks a method and instrument; no conclusion exceeds the evidence; every unresolved decision has an owner or external dependency.
+
+**Current status:** A detailed working contract exists in `PROJECT_CONTEXT.md`. Adviser approval, facility, feedstock supplier, final operating envelope, and several apparatus decisions remain unconfirmed.
+
+### Phase 02 — Manuscript forensic and alignment audit
+
+**Objective:** Understand the existing manuscript before revising it.
+
+- **02.1 Source reconstruction:** Identify all Typst entry points, imports, assets, bibliography entries, generated content, and source dependencies.
+- **02.2 Syntax-aware extraction:** Separate prose, headings, tables, captions, equations, citations, and document markup without losing technical meaning.
+- **02.3 Structural review:** Check chapter organization, argument progression, repetition, contradictions, terminology, missing explanations, and unsupported assertions.
+- **02.4 Technical review:** Check physical correctness, dimensional consistency, thermodynamics, mechanical-engineering relevance, units, assumptions, and terminology.
+- **02.5 Contract alignment:** Trace every substantive manuscript claim and planned procedure to the research contract.
+- **02.6 Finding register:** Record exact location, severity, objection, evidence, correction, scope impact, and verification procedure.
+
+**Exit criteria:** All material defects are recorded and prioritized; the manuscript does not promise experiments, results, capabilities, or approvals outside the research contract.
+
+**Current status:** Initial forensic and adversarial audit exists and has been expanded during hardening. Significant methodological and source-verification findings remain open.
+
+### Phase 03 — Experimental and engineering defensibility
+
+**Objective:** Establish that the proposed machine and experiment are physically possible, measurable, repeatable, and safe.
+
+- **03.1 Fuel characterization:** Define traceable collection, batch handling, conditioning, sampling, and laboratory methods for relevant WCO properties. Confirm each method is suitable for the actual waste-oil matrix.
+- **03.2 Fuel delivery:** Engineer a candidate mass-flow-control architecture; assess pump type, temperature/pressure/material compatibility, feedback, load-cell range/resolution, calibration, and independent gravimetric verification.
+- **03.3 Burner and combustion:** Define atomizer/burner selection, fuel conditioning, air supply, ignition, chamber geometry, flame stability indicators, and operating controls.
+- **03.4 Boiler and heat transfer:** Establish design requirements, heat duty, capacity, operating envelope, materials, heat-transfer surface, pressure boundary, and engineering calculations.
+- **03.5 Steam measurement:** Define mass-flow measurement and a defensible steam-state/quality method. Pressure and saturation temperature alone do not identify wet-steam quality.
+- **03.6 Energy boundary:** Inventory all external energy inputs and useful outputs; include auxiliary electrical loads; account for water/steam mass balance, blowdown, venting, leakage, and inventory changes; prevent double-counting recovered heat.
+- **03.7 Instrumentation:** Specify range, accuracy, resolution, calibration/verification, acquisition interval, repeatability, and traceability.
+- **03.8 Uncertainty:** Build an uncertainty budget and propagate uncertainty through fuel rate, steam rate, enthalpy rise, and system efficiency.
+- **03.9 Experimental design:** Define steady-state criteria, independent trial, randomization/blocking, pilot study, practically meaningful effect, a priori power/sample-size calculation, statistical model, assumption checks, and multiple-outcome correction.
+- **03.10 Safety and regulation:** Obtain qualified PME review and DOLE determination of classification, applicable code, permit, fabrication, inspection, pressure testing, operating controls, and emergency provisions.
+
+**Exit criteria:** The complete apparatus and test method are specified with validated measurement capability and uncertainty; statistical choices are justified; all legal/professional safety hold points are cleared before fabrication or operation.
+
+**Current status:** Detailed methodology recommendations exist. Fuel mass-flow control, steam-state measurement, uncertainty, sample size, component selection, facility access, and statutory clearance remain unresolved. These are not to be converted into assumed capabilities.
+
+### Phase 04 — Literature review and evidence integrity
+
+**Objective:** Establish a balanced, current, source-faithful literature review and a defensible research gap.
+
+- **04.1 Search protocol:** Record databases/repositories, search strings, search dates, inclusion/exclusion criteria, and local/international classification.
+- **04.2 Recency and balance:** Enforce the researcher's rule that Philippine/local RRL records outnumber international records and no RRL study is older than ten years relative to the proposal date. Recalculate after every material RRL edit.
+- **04.3 Lineage deduplication:** Count a thesis/article or preprint/article lineage once when it represents the same underlying project.
+- **04.4 Source authentication:** Verify publication existence, authors, title, date, venue, DOI/URL, institutional provenance, and source version.
+- **04.5 Full-text inspection:** For each substantive claim, locate the actual passage, method, table, figure, or result. Clearly label abstract-only, catalogue-only, restricted, and unverified evidence.
+- **04.6 Claim-to-source audit:** Classify support as verified, partial, misrepresented, unverified, or invalid; correct or remove unsupported claims.
+- **04.7 Comparative synthesis:** Compare studies by fuel, apparatus, independent factor, measured output, energy boundary, method, result, and limitation. Prefer concise tables and synthesis over repetitive source-by-source prose.
+- **04.8 Gap validation:** Compare the closest local and international prior art. State only the narrow contribution that survives the evidence.
+
+**Exit criteria:** Every bibliography entry is real and correctly described; every substantive literature claim is supported by the original source; local records remain a strict majority; the RRL meets the recency rule; no unauthenticated lead is cited as fact.
+
+**Current status:** The branch has a 15-local-record to 11-international-study RRL balance (the local total includes one funded R&D project listing), and a comparative-table format. The balance and recency audit exists. Several local theses/reports and full-text claim checks remain outstanding; the novelty claim remains provisional.
+
+### Phase 05 — Prose quality and authorship provenance
+
+**Objective:** Make the manuscript clear, specific, concise, and genuinely understood by its authors.
+
+- **05.1 Text-only assessment:** Evaluate rendered prose separately from Typst syntax.
+- **05.2 Diagnose:** Identify generic phrasing, repetitive cadence, redundant synthesis, unsupported generalizations, long multi-claim sentences, and inconsistent terminology.
+- **05.3 Revise selectively:** Improve specificity, explanation, source fidelity, and technical reasoning without changing the research scope.
+- **05.4 Reassess:** Re-extract the revised PDF and verify that edits did not alter meaning or introduce new claims.
+- **05.5 Provenance:** Preserve drafts, source annotations, adviser comments, calculations, design revisions, instrument records, raw data, and genuine coauthor contributions.
+- **05.6 Author comprehension:** Ensure each named author can explain the methods, equations, limitations, and sources.
+
+**Exit criteria:** The prose is clear and source-faithful, all authors understand and approve the content, and the genuine research trail is preserved. AI-detector percentages are not proof of authorship and are not an optimization target.
+
+**Current status:** An initial text-only authorship/prose audit exists. A targeted Chapter II synthesis revision has been made; post-revision extraction and author review remain.
+
+### Phase 06 — Adversarial thesis-panel examination
+
+**Objective:** Attempt to invalidate the research from independent technical and academic perspectives.
+
+- **06.1 Mechanical design challenge:** Originality, component selection, sizing, feasibility, and mechanical-engineering contribution.
+- **06.2 Thermodynamics challenge:** Energy balance, steam properties, efficiency boundary, heat losses, and assumptions.
+- **06.3 Methodology challenge:** Research gap, variable isolation, repeatability, controls, sampling, and statistical inference.
+- **06.4 Measurement challenge:** Sensor suitability, calibration, identifiability, uncertainty, and data reduction.
+- **06.5 Safety/regulatory challenge:** Pressure boundary, combustion hazards, legal classification, permits, professional responsibility, and emergency provisions.
+- **06.6 Evidence challenge:** Source authenticity, citation support, local prior art, contradictory results, and overclaimed novelty.
+- **06.7 Scope challenge:** Whether each claim matches what will actually be built, measured, and tested.
+- **06.8 Defense simulation:** Generate difficult questions, evidence-based answers, known unknowns, and required revisions.
+
+**Exit criteria:** No unresolved S0 (fatal) or S1 (major) findings; every remaining weakness has a documented limitation or defensible response; defense answers do not contradict the manuscript.
+
+**Current status:** The audit contains numerous findings, including unresolved S1 items. This phase is active and not passed.
+
+### Phase 07 — Manuscript reconstruction and document production
+
+**Objective:** Produce the final institution-compliant Typst manuscript and reproducible PDF.
+
+- **07.1 Typography contract:** A4, 2 cm margins, Arial Narrow, 12 pt throughout, single spacing, justified paragraphs, and base word-space width equal to the measured capital-I glyph height.
+- **07.2 Font licensing:** Obtain properly licensed, embeddable Arial Narrow regular/bold/italic faces or obtain explicit researcher approval for an alternative. Do not commit or embed restricted font files.
+- **07.3 Hierarchy:** Differentiate headings using weight, case, numbering, alignment, rules, and paragraph spacing—not different point sizes.
+- **07.4 Tables:** Keep all text at 12 pt; optimize column ratios and page layout using rendered wrapping/height evidence, not character-count guesses. Repeat table headers where appropriate and avoid orphan headings.
+- **07.5 Typesetting:** Check paragraph spacing, hyphenation, word spacing, headers/footers, front matter, references, figure/table/equation numbering, cross-references, and page breaks.
+- **07.6 Reproducible build:** Compile every Typst source with the pinned compiler; inspect diagnostics and preserve the generated artifact.
+- **07.7 Visual verification:** Inspect the complete rendered PDF, including cover, section transitions, all tables, equations, references, and page boundaries.
+
+**Exit criteria:** Source and rendered PDF both satisfy the agreed specification; no clipping, overflow, broken references, missing assets, font substitution, or unreviewed page-layout defects remain.
+
+**Current status:** Typst CI passes on the latest `research-hardening` commit. The 12 pt declarations and global hyphenation setting have been checked, and RRL table layout has received iterative changes. The latest PDF still requires full visual inspection. Arial Narrow licensing/embedding and capital-I-height spacing remain blocked.
+
+### Phase 08 — Integrated validation and defense readiness
+
+**Objective:** Demonstrate that the repository, contract, evidence, calculations, manuscript, and defense are mutually consistent.
+
+- **08.1 Repository acceptance:** Clean, traceable source tree; authoritative files identified; no unreviewed destructive cleanup.
+- **08.2 Contract acceptance:** Objectives, questions, variables, methods, and limitations align.
+- **08.3 Manuscript acceptance:** All chapters and claims are internally consistent.
+- **08.4 Citation acceptance:** Bibliography and claim-level support audits pass.
+- **08.5 Engineering acceptance:** Calculations, instruments, uncertainty, and procedures are defensible.
+- **08.6 Safety acceptance:** Required PME/DOLE determinations and documented approvals are obtained before fabrication/operation.
+- **08.7 Adversarial acceptance:** No unresolved S0/S1 findings.
+- **08.8 Build/PDF acceptance:** Reproducible Typst build and complete visual inspection pass.
+- **08.9 Defense acceptance:** Likely panel objections have evidence-backed answers and explicit limitations.
+
+**Exit criteria:** All acceptance gates pass with recorded evidence. A compiled PDF or a polished manuscript alone is not final acceptance.
+
+**Current status:** Not passed; multiple external approvals and technical verifications remain.
+
+## Recursive execution cycle
+
+Apply this cycle to every phase and subtask:
+
+1. **Discover** the actual state and available primary evidence.
+2. **Decompose** the objective into independent, testable requirements.
+3. **Inspect** the source, method, calculation, or artifact.
+4. **Prioritize** defects by severity and dependency.
+5. **Correct** the smallest scientifically justified unit.
+6. **Verify** the correction against its original acceptance criterion.
+7. **Challenge** the result adversarially.
+8. **Record** the decision, evidence, changed files, commit, and remaining limits.
+9. **Repeat** until the exit criteria are satisfied.
+
+Example: source verification → publisher/institutional record → full-text retrieval → passage/table inspection → claim comparison → manuscript correction → independent recheck.
+
+## Operating architecture
+
+Maintain three distinct layers:
+
+1. **Authoritative research:** research contract, researcher-approved decisions, primary source material, verified evidence, and raw results.
+2. **Development:** working branches, manuscript revisions, calculations, candidate designs, and proposed corrections.
+3. **Verification:** independent source checks, uncertainty/technical reviews, adversarial findings, build evidence, and acceptance records.
+
+`main` is the approved baseline. Development belongs on the active working branch and is proposed through reviewable PRs. Do not merge development into `main` prematurely.
+
+## Repository and communication rules
+
+1. Read `README.md`, `PROJECT_CONTEXT.md`, and relevant quality/audit documents before substantive changes.
+2. Treat `PROJECT_CONTEXT.md` as the canonical reconciled project state; update it in place, not as an append-only transcript.
+3. Preserve original evidence and historical discussion. Archive rather than silently delete.
+4. Never invent references, measurements, results, instrument capabilities, permissions, approvals, or safety compliance.
+5. Never change the research scope merely to improve presentation.
+6. Never treat compilation as proof of visual, technical, or academic correctness.
+7. Every material change must have a traceable commit and an appropriate verification result.
+8. Keep the progress log concise and reproducible; do not use it as a substitute for source evidence.
+9. Poll open `[AGENT INBOX]` issues before work and after each completed micro-step; read complete comment threads, including replies.
+10. Begin every agent-authored issue comment with `[AGENT REPLY]` as its first line. Do not infer authorship from GitHub's displayed account.
+11. Process inbox messages in creation order unless one is explicitly marked blocking or the researcher specifies another priority.
+12. GitHub Issues are a durable queue, not a background wake-up mechanism. Do not claim continuous monitoring while no active session is running.
+13. Close an issue only after its acceptance criteria are met; otherwise state the remaining verification or external blocker.
+14. No destructive cleanup or branch deletion until all unique content has been reconciled and verified.
+
+## Current execution priorities
+
+1. Complete full visual inspection and evidence-based layout optimization of the latest RRL tables/PDF; keep issues #2 and #3 open until verified.
+2. Reconcile the `research-hardening` branch into a reviewable PR only after reviewing its accumulated changes and current CI/artifacts.
+3. Continue source-by-source claim verification, including the outstanding Philippine thesis/repository leads; keep the RRL count/recency audit synchronized.
+4. Resolve S1 experimental-method issues: mass-flow control, steam quality/state, sample-size justification, uncertainty, and energy-boundary closure.
+5. Obtain qualified PME/DOLE determinations and actual facility/feedstock/instrument decisions; these cannot be inferred by the agent.
+6. Resolve the licensed Arial Narrow route and exact spacing specification before claiming typography compliance.
+7. Complete the adversarial audit, post-revision prose audit, full PDF review, and defense simulation.
+
+## Status vocabulary
+
+- **Not started:** no evidence-backed work yet.
+- **In progress:** work exists but acceptance criteria are incomplete.
+- **Blocked:** requires an external decision, resource, permission, or approval.
+- **Verified:** acceptance criteria passed with recorded evidence.
+- **Superseded:** replaced by a later explicit researcher decision; retain the history of the change.
+
+A task may be marked **Verified** only when its stated exit criteria—not merely its implementation—have been satisfied.
