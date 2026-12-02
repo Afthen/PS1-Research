@@ -148,6 +148,15 @@ A second commercial reference, the ESSOM TH120 Mini Steam Power Plant, explicitl
 
 Source: ESSOM, *TH 120 Mini Steam Power Plant*, https://essom.com/author/admin01/page/9/ (technical data at lines 117–141 of the product page).
 
+## 7A. Philippine measurement-standard references (adaptation only)
+
+Two Philippine National Standards provide useful local benchmarks for torque/speed measurement practice, but neither is directly normative for a steam expander:
+
+- **PNS/BAFS PABES 302:2020**, four-wheel tractor methods of test, requires measuring instruments to be checked/calibrated by the official testing agency and lists a Prony brake as one dynamometer option. Its accuracy table gives 1% of measured value for rotational speed and torque, and 1 °C for temperature. It also requires stable test conditions, repeated readings, and reporting of deviations. Its scope is tractor PTO performance, not a steam engine. Source: https://amtec.uplb.edu.ph/wp-content/uploads/2021/01/BPS-End_FWT_MoT.pdf
+- **PNS/BAFS 397:2024**, internal-combustion engine methods of test, specifies calibrated dynamometer-based engine testing and includes instrument accuracy requirements such as torque ±1% and speed ±0.5% of measured value. Its scope is internal-combustion engines, not a steam expander. Source: https://amtec.uplb.edu.ph/wp-content/uploads/2025/01/PNS-BAFS-397-2024-Internal-Combustion-Engine-%E2%80%94-Methods-of-Test.pdf
+
+**Provisional measurement target:** use these standards as a local engineering benchmark when setting measurement-system requirements, not as a claim of formal compliance. Target torque measurement uncertainty at or below ±1% and speed at or below ±1% if achievable with the selected brake/load cell and speed sensor; document calibration traceability, resolution, linearity, hysteresis, repeatability, alignment, zero drift, and combined uncertainty. If this target is not achievable at the low torque/speed range of the selected expander, quantify the actual uncertainty and revise the experimental design rather than claiming compliance.
+
 ## 8. Safety and regulatory hold points
 
 - The boiler/steam vessel and all pressurized lines, valves, fittings, and instruments require a qualified design/code determination and the applicable DOLE/PME review before fabrication or operation.
