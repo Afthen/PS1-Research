@@ -3,7 +3,7 @@
 **Proposal reference date:** 2 December 2026  
 **Ten-year cutoff:** 2 December 2016 inclusive  
 **Year-only rule:** Include 2017 onward; exclude 2016 and earlier.  
-**Current Chapter II:** 15 Philippine/local literature records (including one funded R&D project listing); 11 international research studies.  
+**Current Chapter II:** 15 Philippine/local literature records (including one funded R&D project listing); 12 international research studies.  
 **Status:** Meets the user's requested balance and recency rule at this revision.
 
 ## Counting rules
@@ -36,7 +36,7 @@
 | 14 | Durante et al. (2023) | Quezon National Agricultural School, Pagbilao, Quezon | Grey-literature modified household WCO stove vs LPG report; abstract only, methods/data unavailable. |
 | 15 | DOST-PCIEERD (2024) project listing | Xavier University–Ateneo de Cagayan project for Crystal Lake Food Industries | Funded 2023–2025 waste-oil-fired porous-media burner project; public listing states objectives only, not results. |
 
-## International works (11)
+## International works (12)
 
 | # | Work | Relevance / evidence limitation |
 |---:|---|---|
@@ -44,13 +44,14 @@
 | 2 | Zhao et al. (2020) | Waste-oil domestic stove with heat recirculation/self-atomization. |
 | 3 | Gad et al. (2021) | WCO-containing spray combustion in an industrial boiler combustor. |
 | 4 | Anufriev et al. (2022) | Waste-liquid-fuel combustion with superheated-steam injection; fuel not established as restaurant WCO. |
-| 5 | Ho et al. (2024) | Air-assisted WCO atomization with a heating funnel. |
-| 6 | Sudarno et al. (2025) | Preheated WCO stove and WBT steam production; open vessel, fuel type as factor, not pressurized useful steam. |
-| 7 | Nur Ichsan (2023) | Indonesian Mechanical Engineering thesis on WCO/used-oil jet stove with water-vapor injection; detailed results restricted and abstract reports one efficiency above 100%. |
-| 8 | Irawan et al. (2025) | WCO/used-oil steam-assisted incinerator; major flow and efficiency-equation inconsistencies. |
-| 9 | Irawan et al. (2026) | Steam-pressurized WCO incinerator burner; major fuel-volume and efficiency-reporting inconsistencies. |
-| 10 | Asmoro et al. (2025) | WCO gasification stove with separately measured 430.1 W auxiliary electricity; fuel-volume/FCR table inconsistency. |
-| 11 | Fernanda et al. (2025 preprint/2026 article) | Integrated waste-oil boiler design/CFD; one lineage, not physical validation; calculation/design inconsistencies. |
+| 5 | Hikmah (2022) | Pressurized WCO stove with kerosene-assisted coil/stabilization-chamber preheating and primary-air/fuel-flow variation; no useful steam output or controlled WCO inlet-temperature factor. Publisher PDF author line conflicts with OJS citation metadata. |
+| 6 | Ho et al. (2024) | Air-assisted WCO atomization with a heating funnel. |
+| 7 | Sudarno et al. (2025) | Preheated WCO stove and WBT steam production; open vessel, fuel type as factor, not pressurized useful steam. |
+| 8 | Nur Ichsan (2023) | Indonesian Mechanical Engineering thesis on WCO/used-oil jet stove with water-vapor injection; detailed results restricted and abstract reports one efficiency above 100%. |
+| 9 | Irawan et al. (2025) | WCO/used-oil steam-assisted incinerator; major flow and efficiency-equation inconsistencies. |
+| 10 | Irawan et al. (2026) | Steam-pressurized WCO incinerator burner; major fuel-volume and efficiency-reporting inconsistencies. |
+| 11 | Asmoro et al. (2025) | WCO gasification stove with separately measured 430.1 W auxiliary electricity; fuel-volume/FCR table inconsistency. |
+| 12 | Fernanda et al. (2025 preprint/2026 article) | Integrated waste-oil boiler design/CFD; one lineage, not physical validation; calculation/design inconsistencies. |
 
 ## Recency audit
 
@@ -62,6 +63,6 @@
 ## Remaining verification
 
 1. Obtain the full Gaitan et al. (2024) ISAT U thesis; catalogue title alone does not establish the technical contents.
-2. Retrieve the full Magnaye et al. (2024) paper and verify its bibliographic details and claims.
-3. Continue searching Philippine institutional repositories for additional direct WCO burner/steam studies, especially the potential USM thesis lead.
-4. Obtain the full ISAT U 2023 BSEE thesis *Used oil Burner with automatic ignition* (Balandra, Calabit, and Fernandez; call no. 0909 B171 2023) and confirm the fuel type. It is not counted as WCO literature until verified.\n5. Recalculate the local/international count whenever Chapter II is revised. Maintain a local majority after deduplicating research lineages.
+2. Magnaye et al. (2024) full text has been inspected; preserve the distinction between biodiesel-process feedstock preparation and burner preheating.
+3. Authenticate and retrieve the potential USM-KCC micro-steam-generator thesis through the official library route (researcher-action issue #9); do not cite the third-party mirror.
+4. Obtain the full Gaitan et al. (2024) ISAT U BSME thesis and the Balandra et al. (2023) BSEE thesis; confirm the former's technical configuration and the latter's fuel type (researcher-action issue #10). Neither may support technical claims until verified.\n5. Reconcile the Hikmah (2022) author-name discrepancy against the publisher's DOI metadata or author confirmation.\n6. Recalculate the local/international count whenever Chapter II is revised. Maintain a local majority after deduplicating research lineages.
