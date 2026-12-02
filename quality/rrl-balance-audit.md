@@ -29,6 +29,10 @@
 | 7 | Magnaye et al. (2024) | Full publisher PDF inspected; selected WCOs, filtration/preheating at 55–60 °C, and shell-derived catalyst for biodiesel conversion. | Local WCO feedstock-conditioning context; 55–60 °C is not a burner setpoint. |
 | 8 | Beron et al. (2024) | Full article inspected; vacuum-fryer WCO from Mindoro State University FIC, activated-charcoal filtration, transesterification, and chemical-property testing. | Local WCO source/filtration context; biodiesel pathway rather than direct combustion. |
 
+### Additional adjacent prior-art lead — not counted in the core RRL
+
+**Saputro et al. (2026), *Fuel* 416, 138536, DOI 10.1016/j.fuel.2026.138536.** The peer-reviewed article's publisher/institutional records identify a four-stroke diesel-engine experiment using D100, B25, and B50 with preheating levels of 50–80 °C and RSM analysis of torque, power, and BSFC. This is relevant to the general relationship between preheating WCO-containing fuels and shaft performance, but it uses diesel/WCO blends in an internal-combustion engine, not raw WCO burned in an external burner/boiler feeding a steam expander. The full text was not accessible in this audit, and the abstract contains apparent unit/decimal anomalies (1.07 °C optimum despite the 50–80 °C treatment levels; 4489.51 kW and 1612 Nm as printed). Do not use its numerical results until the full tables are verified. It is retained as adjacent prior art and is not counted in the 8-local/7-international core RRL pending full-text pursuit and a decision that it materially supports the revised shaft-output argument.
+
 ## International core studies (7)
 
 | # | Work | Pursued evidence | Why it remains |
