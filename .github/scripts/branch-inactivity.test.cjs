@@ -107,7 +107,7 @@ test('rolling comment stores state and only adds mention when requested', () => 
   assert.match(body, /branch-inactivity:rolling/);
   assert.deepEqual(parseState(body), state);
   const silent = renderCommentBody({ owner: 'Afthen', repo: 'PS1-Research', state, cadences, notify: false });
-  assert.doesNotMatch(silent, /^@Afthen/);
+  assert.doesNotMatch(silent, /@Afthen/, 'silent rolling-comment body must contain no owner mention anywhere');
 });
 
 test('new stale alert edits the existing rolling comment and re-adds the mention', async () => {
@@ -142,7 +142,7 @@ test('new stale alert edits the existing rolling comment and re-adds the mention
   });
   assert.equal(result.notified, true);
   assert.equal(updates.length, 2);
-  assert.doesNotMatch(updates[0], /^@Afthen/);
+  assert.doesNotMatch(updates[0], /@Afthen/, 'first edit must remove every occurrence of the owner mention before re-adding it');
   assert.match(updates[1], /^@Afthen/);
   assert.match(updates[1], /branch-inactivity:rolling/);
   assert.match(updates[1], /Quiet window started/);
