@@ -687,3 +687,10 @@ Two suitable supporting sources were verified and added to the internal claim–
 - Khalighi et al. (2025), *ACS Omega*, 10(26), 27699–27721, DOI 10.1021/acsomega.4c09412: measures raw-WCO viscosity across 298–373 K with a Brookfield rotational viscometer and reports temperature-dependent rheology. It supports measuring viscosity across the project's selected temperature range, but its values are not transferable to the study feedstock or atomizer.
 
 **Disposition:** Add appropriate citations during the substantive manuscript rewrite after the Phase 03 feasibility and Phase 04 gap/source gates. Keep both as supporting theory/methods references, not additional core Chapter II rows; the 8-local/7-international balance remains unchanged. No manuscript or PDF was edited in this pass.
+
+
+### M-98 — S2: LHV wording is internally inconsistent and the derivation equation/basis is absent
+
+The current manuscript describes LHV as a “measured” fuel property in the theoretical efficiency definition and research questions, but Chapter III says HHV will be measured calorimetrically and LHV will be calculated from HHV using measured hydrogen content and moisture (or another validated method). The manuscript does not state the actual conversion equation, reference temperature/latent-heat basis, or whether HHV, hydrogen, and moisture are reported on an as-received or dry basis. The internal methods recommendation correctly warns that ASTM D240 is scoped to liquid hydrocarbon fuels and does not automatically validate a raw-WCO HHV/LHV result.
+
+**Disposition:** In the post-gate manuscript rewrite, use “determined LHV” rather than “measured LHV” unless the laboratory provides a validated direct-LHV method. State the selected laboratory method, sample basis, elemental hydrogen/moisture basis, exact accepted HHV-to-LHV equation, reference conditions, and propagated uncertainty. Obtain the testing laboratory's written method-suitability confirmation for raw WCO. Do not silently assume an empirical hydrogen fraction or relabel HHV as LHV. No manuscript change was made in this audit pass.
