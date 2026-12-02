@@ -177,3 +177,12 @@ The full publisher PDF for *Evaluation of diaper waste combustion efficiency in 
 **Disposition:** Treat this as a configuration precedent for a steam-pressurized WCO/used-oil incinerator, not as validated numerical evidence. Do not use the reported 70% WCO efficiency or 0.9–2.0 L fuel-consumption values as benchmarks. Retain only the verified qualitative point that WCO has been used in a steam-assisted incinerator. Reassess the literature gap based on this prior art, but do not overstate its relevance to a boiler delivering steam as the useful product.
 
 Primary source: https://e-journal.pnl.ac.id/polimesin/article/download/8631/5953.
+
+
+### M-47 — S1: Irawan et al. (2025) steam-flow and thermal-efficiency definitions are internally unresolved
+
+The full publisher PDF for *Performance evaluation of a steam-assisted incinerator using used oil fuels for diaper waste treatment under natural convection* reports a water-vapor flow rate of 0.75 kg/h in the abstract (p. 258), but the methods section states 75 kg/h (p. 259), a 100-fold discrepancy. Its printed thermal-efficiency equation is η = (m_diapers Cp ΔT)/(V_fuel HHV_fuel t). The nomenclature defines V_fuel as volume of fuel (m³), not volumetric flow rate, and no density conversion is included. As printed, the denominator does not establish a dimensionally valid fuel-energy input; if V_fuel was intended as a flow rate, the nomenclature and units are wrong and require correction. The reported 87% (used motor oil) and 35% (WCO) therefore cannot be treated as validated energy efficiencies. The system uses steam to assist incinerator combustion; it does not deliver steam as the final useful output or report a complete boiler/steam-system energy balance.
+
+**Disposition:** Treat the paper as a WCO/steam-assisted incinerator precedent only. Do not use its reported efficiency values or steam-flow rate quantitatively until the source authors or a corrected full text resolve the contradictions. This 2025 study and the 2026 two-air-intake study are related work from the same author group/platform, though their convection configurations differ.
+
+Primary source: https://e-jurnal.pnl.ac.id/polimesin/article/download/P6932-25/4978.
