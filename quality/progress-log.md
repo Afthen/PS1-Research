@@ -1398,3 +1398,11 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - Added the indexed torque-results details to the prior-art comparison: seven engine speeds (1600–4000 rpm), three repeated measurements with standard error 0.01–1.3 N·m, and the B25-at-50 °C torque/power highlight. Clarified that the reported RSM optimum is D100 (pure diesel) at 1.07 °C, not a WCO-containing blend, and conflicts with the stated 50–80 °C treatment levels. The printed 4,489.51 kW / 1,612 N·m remain unreconciled and are not used.
 - Updated the root README and Phase 04 plan; the Saputro paper remains a separately classified bibliography comparator, not a core RRL row.
 - Current Typst preview source is commit 59f61284210b2cd5179d3959cc396e86757bb855; CI run 46888121483 succeeded and the preview branch README identifies the same source commit. No visual review was performed.
+
+
+## 2026-12-02 — M-98 LHV basis integration and latest PDF publication
+
+- Integrated the basis-explicit candidate NCV/LHV conversion into Chapter III. The manuscript now distinguishes as-received, dry, and dry-ash-free GCV/hydrogen reporting bases, with moisture and ash conversions, and explicitly states that CHPQA GN29 is a calculation reference rather than a WCO-specific test standard.
+- Added elemental-analysis/external-laboratory reporting as a conditional instrument/service requirement. The cost estimate keeps hydrogen/ash analysis unpriced pending a laboratory quote; raw-WCO method suitability and exact reporting basis remain unconfirmed.
+- Corrected the formula to convert as-received GCV to dry basis, and included hydrogen conversion from as-received or dry-ash-free to dry basis. No assumed hydrogen value is used.
+- Typst CI run 46888877696 passed and published the 38-page A4 PDF at source commit 534f11da3faa30fefc89150fa5b4ad74406b3030. Text extraction confirmed the new LHV subsection and formulas. No visual review was performed.
