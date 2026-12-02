@@ -2054,3 +2054,9 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - Updated the citation audit, claim–evidence matrix, gap-validation audit, manuscript audit (M-71/M-142), master plan, project context, RRL-balance audit, source-search log, README dashboard, and issue #29 preview record.
 - Typst CI run [46940625338](https://github.com/Afthen/PS1-Research/actions/runs/46940625338) succeeded for manuscript source commit `9d91f2f5834cc01d22e9219fe3cc979e4a5f9581`. The `typst-preview` README identifies the same source and the current manuscript blob matches. No visual inspection was performed under issue #22.
 - Key commits: manuscript `9d91f2f5834cc01d22e9219fe3cc979e4a5f9581`; citation audit `eaff061dbe4f15dca7bd99dff43f6bf322a3f99f`; gap audit `617c7d3d61a0ebcb8d04ff31483e8bc13880bb79`; manuscript audit `f3632ea81a70eaff8144b7883cf385914e21b705`; master plan `9ebd954ddc49d821cd9c4653b69e2382357df81a`; project context `5a0c8900dd69c26f08b8b431c8c2bf78dcf45f71`; RRL audit `e8dc3cf1519753b4a5990581ab14c31eecf02507`; source-search log `99e0b705ae35be1608e408f1d6c4ccfd9777e6f9`; README `388ef843dfa8eca051555f81df1662f527dc935f`.
+
+
+## 2026-12-03 — M-142 prior-art disposition reconciliation
+
+- Reconciled the manuscript audit (M-71/M-435), source-search log, and citation-audit cluster record after Saputra (2015) was added to the manuscript. Only Saputra is cited in the transparency note; the five companion Polsri theses remain internal-only. The source is abstract-level, pre-cutoff prior art and is not a core RRL study or a performance benchmark.
+- Commits: manuscript audit `da44059310f1b2865185aab95d3974d1bb9d8ccf`; source-search log `d12cf112fe90a53a68988e8fcc5197fc7f261d81`.
