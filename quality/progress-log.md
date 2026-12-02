@@ -1239,3 +1239,12 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - The abstract's mention of load-versus-brake-power plots remains ambiguous: no prime mover, load definition, dynamometer, or torque × speed measurement point is identified. Do not infer a steam expander or boiler-to-shaft configuration. A similar Scribd thesis was rejected as a different title/apparatus.
 - Updated `quality/gap-validation-audit.md`, `quality/source-search-log.md`, and `quality/master-execution-plan.md`. M-83 remains internal-only and outside the core RRL/bibliography; public retrieval is closed unless a new authenticated source appears.
 - No manuscript or bibliography edit was made; no build or visual/layout review was performed.
+
+
+## 2026-12-02 — Philippine boiler-rule and PME-responsibility source check
+
+- Cross-checked Rule 1160 against the Supreme Court E-Library and official DOLE OSHC 2020 OSH Standards PDF. Verified the boiler definition, permit/application provisions, and Rule 1162.01 standards-adoption text.
+- Verified that D.O. 74-05 specifically amends Rule 1162.02; the 2001 text reproduced in the 2020 OSHS PDF must not be used alone for amended inspection/test requirements. The BWC-hosted inspection manual found in this pass is dated 2004 despite a 2024 upload path, so it is not described as a 2024 revision.
+- Verified the DOLE BWC page lists separate boiler fabrication/installation applications and checked RA 8495 Sections 33(a) and 35 for PME responsible-charge and signature/seal requirements.
+- Updated `quality/citation-audit.md`, `quality/source-search-log.md`, and `quality/master-execution-plan.md`. The source text is verified; apparatus classification, exemptions, jurisdiction, and the applicable facility-specific permit/inspection pathway remain for DOLE and a licensed PME to confirm.
+- No manuscript change or legal conclusion was made; no build or visual/layout review was performed.
