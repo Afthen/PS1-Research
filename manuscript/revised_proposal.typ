@@ -241,7 +241,7 @@ The Philippine studies below are grouped by their contribution to the proposed w
   set text(size: 12pt)
   set table.cell(breakable: false)
   table(
-    columns: (1.22fr, 2.56fr, 2.22fr),
+    columns: (1.22fr, 2.565fr, 2.215fr),
   table.header(repeat: true, [*Study / setting*], [*Method or reported evidence*], [*Relevance and limitation*]),
   [Abrajano et al. (2023), Subic Bay, Olongapo, and Zambales], [Surveyed WCO disposal practices among 78 restaurants; reported collection routes and disposal behaviour.], [Supports Philippine commercial-WCO supply context; does not characterize fuel or test combustion.],
   [Balaria et al. (2021), Cabanatuan City], [Used interviews and observations to examine restaurant and eatery cooking-oil/grease disposal.], [Shows local disposal-practice variation; does not establish a specific supplier's volume or fuel quality.],
@@ -262,7 +262,7 @@ The Philippine studies below are grouped by their contribution to the proposed w
   set text(size: 12pt)
   set table.cell(breakable: false)
   table(
-    columns: (1.22fr, 2.56fr, 2.22fr),
+    columns: (1.22fr, 2.565fr, 2.215fr),
   table.header(repeat: true, [*Study / setting*], [*Method or reported evidence*], [*Relevance and limitation*]),
   [Namoco et al. (2017), Cagayan de Oro], [Modified a commercial pressurized kerosene stove for restaurant-derived WCO; tested kerosene/WCO blends at a stated 30 psi fuel-tank pressure.], [Direct local WCO-stove precedent; 30 psi is fuel pressure, not boiler pressure; no useful-steam measurement.],
   [Sabeniano et al. (2018), Philippines], [Designed a three-in-one stove combining electric heating, diesel/vegetable-oil operation, and charcoal.], [Adjacent multi-fuel stove design; use of characterized WCO and steam generation are not established.],
@@ -284,7 +284,7 @@ International studies provide additional detail on atomization, burner design, s
   set text(size: 12pt)
   set table.cell(breakable: false)
   table(
-    columns: (1.22fr, 2.56fr, 2.22fr),
+    columns: (1.22fr, 2.565fr, 2.215fr),
   table.header(repeat: true, [*Study*], [*Method or reported evidence*], [*Relevance and limitation*]),
   [Lapirattanakun and Charoensuk (2017)], [Developed a porous-media burner operating on waste vegetable oil.], [Burner/flame-stabilization precedent; no controlled burner-inlet temperature or useful-steam output.],
   [Zhao et al. (2020)], [Investigated direct waste-oil combustion in a domestic stove using internal heat recirculation and self-atomization; considered emissions and thermal performance.], [Shows burner architecture affects waste-oil combustion; domestic stove differs from the proposed pressure-steam system.],
@@ -301,7 +301,7 @@ International studies provide additional detail on atomization, burner design, s
   set text(size: 12pt)
   set table.cell(breakable: false)
   table(
-    columns: (1.22fr, 2.56fr, 2.22fr),
+    columns: (1.22fr, 2.565fr, 2.215fr),
   table.header(repeat: true, [*Study*], [*Method or reported evidence*], [*Relevance and limitation*]),
   [Nur Ichsan (2023), Universitas Pancasakti Tegal], [Tested a jet stove using used oil, WCO, and blends with water vapor injected into the flame; abstract reports WCO water evaporation and fuel-use values.], [Steam is combustion assistance, not final useful output; detailed results are restricted and reported efficiency for used oil exceeds 100%.],
   [Sudarno et al. (2025)], [Tested a preheated WCO stove; reported 1.697 g/s steam production, 0.213 g/s fuel use, and 54.51% thermal efficiency using an open-vessel water-boiling test.], [Closest WCO/steam-output comparator; compares fuel types, not inlet temperature, and does not establish pressurized delivery or auxiliary-power-inclusive efficiency.],
