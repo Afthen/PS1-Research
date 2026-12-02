@@ -1129,3 +1129,13 @@ Commits: README `b3d95967055d4b034574dc1243bc68c1bcb8eb0f`; cost register `ebb86
 - Bibliography count increased from 31 to **33**. Rechecked all 33 references against in-text use, including the new records and institutional aliases; all 33 have an in-text use, with no uncited or missing reference found.
 - Core RRL remains 8 Philippine/local + 7 international. Full-text access and possible Marwanto/Wibowo/Purnomo project-lineage overlap remain unresolved; do not count them as independent core studies.
 - A fresh Typst CI run and final reference-page visual review are required because the two references may change pagination.
+
+
+## 2026-12-02 — Inbox #21/#22 and bounded Phase 04.6.1 traceability pass
+
+- Added a direct master execution plan link and concise phase-status overview to the README dashboard. The master plan now contains an at-a-glance phase tracker; completed subitems are struck through, while no phase is marked complete unless its exit criteria pass.
+- Applied the researcher's instruction in issue #22: no further manuscript visual checks, PDF contact-sheet reviews, page-layout inspections, or visual/layout fixes until the manuscript is substantively final and the researcher explicitly locks it. Phase 07 is deferred to one complete final-production pass after lock. Non-visual source/build diagnostics remain permissible when needed; compilation is not visual acceptance.
+- Cross-checked all 15 current Chapter II core RRL rows against the claim–evidence matrix: all 8 local and 7 international sources have matching evidence records, and the manuscript's reported methods/results and limitations are represented. No missing matrix entry or unsupported numerical benchmark was found in this bounded row-level pass. This does not complete the sentence-level claim audit across Chapters I–III.
+- Corrected the citation-audit scope statement from 31 to 33 references; the manuscript's 33-entry bibliography and 8/7 core RRL balance remain unchanged.
+- No manuscript source or PDF was changed, and no visual inspection was performed.
+- Commits: README dashboard `e249e21fc288940eeafe6c0ed4a6c4827a3f739c`; master plan `75c75f856145d53d5c989165d60b2913d458e2ed`; citation audit and traceability update recorded in subsequent commits.
