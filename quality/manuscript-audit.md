@@ -521,3 +521,14 @@ Third-party 2024/2025 copies identify a Mariano Marcos State University BSME the
 **Additional S1 scope conflict:** The current manuscript still states that steam is the final useful output and explicitly excludes a steam turbine/engine/mechanical-power stage (revised_proposal.typ, lines 77 and 160). This conflicts with the current researcher-approved shaft-power objective. Do not patch isolated paragraphs; revise the complete system boundary, title/aims/objectives, conceptual framework, variables, apparatus, equations, instrumentation, statistical plan, and safety review together after Phase 04 and facility feasibility gates.
 
 **Required disposition:** Narrow all novelty language; remove any “first system” implication; retain WO2012178081A1 as internal prior art and cite it directly only if the final literature discussion needs it. The 2015 review's cited EP2159212A1 is a glycerol-purification patent and is a miscitation, not supporting evidence. Do not revise the manuscript until the scope and facility gate are passed.
+
+
+### M-77 — Earlier waste-oil Rankine/steam mechanical-power patent disclosure
+
+<badge> S1 </badge>
+
+**Evidence:** Bassett, *Waste oil electrical generation systems*, US8344528B2 (priority 2009-07-01; PCT family WO2011003032A2). The specification defines “environmentally hazardous waste oils” to include vegetable oils and similar oils used in the food industry. It discloses waste-oil atomization and preheating, a vaporizer, external-combustion/Rankine heat engine, mechanical-work output, condenser and condensate recirculation; dependent claims include steam turbine and piston/crankshaft embodiments with generator coupling.
+
+**Impact:** This is earlier architectural prior art than WO2012178081A1 and independently prevents any claim that the waste-oil/food-oil → steam/Rankine → mechanical-power → generator system architecture is novel. It is a patent disclosure, not experimental validation; no WCO-specific test, controlled fuel-inlet-temperature series, torque/dynamometer data, or auxiliary-inclusive energy balance is provided.
+
+**Required disposition:** Consider this patent alongside WO2012178081A1 in the gap statement. The only candidate contribution remains the narrow empirical relationship between controlled measured WCO inlet temperature and directly measured brake/shaft power and fuel-to-shaft performance, with constant fuel mass flow and auxiliary energy included. Do not claim first system or first conversion architecture.
