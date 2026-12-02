@@ -12,6 +12,21 @@ The revised candidate energy-conversion chain is:
 
 The shaft is the final useful output. The project does not include an electrical generator or grid connection. The steam expander may be a small reciprocating engine or an impulse turbine; the type is not selected yet.
 
+## 1A. WCO feedstock pre-processing (controlled preparation)
+
+Apply one preparation sequence to the entire experimental batch before splitting it among the temperature treatments:
+
+1. Quiescent settling/gravity separation of free water and dense food residues.
+2. Decant the clarified upper oil phase.
+3. Coarse filtration for visible food particles and large solids.
+4. Fine filtration using a pore rating selected from the actual pump/nozzle passage and supplier requirements.
+5. Controlled dehydration with safe vapor handling; consider vacuum dehydration only if justified by the moisture measurement and available equipment.
+6. Homogenize and store in a sealed, chemically compatible container.
+
+Record mass before/after each stage, batch identity, moisture and insoluble solids before/after conditioning, final conditioned-fuel yield, and storage conditions. Apply identical settling, filter rating, dehydration, and storage conditions to all T1–T3 trials. These are feedstock-preparation controls, not experimental factors.
+
+Full oil distillation/refining, deacidification, bleaching, solvent extraction, or biodiesel conversion is not included by default. Add a targeted treatment only if a measured contaminant or pilot failure demonstrates the need. Do not confuse controlled water removal (including possible vacuum dehydration) with distilling/fractionating the oil itself.
+
 ## 2. Primary response variables
 
 1. **Brake/shaft power**, calculated from measured shaft torque and rotational speed.
