@@ -79,15 +79,15 @@ Severity: **S0** fatal; **S1** major; **S2** significant; **S3** minor; **S4** e
 
 ## D. Priority order
 
-1. Resolve M-01 through M-04 before claiming that the experiment is adequately specified.
+1. Resolve M-01 through M-03 before claiming that the experiment is adequately specified; M-04's former mandatory power-analysis prescription is superseded by M-81.
 2. Resolve M-05 through M-08 before freezing equipment design and measurement procedures.
 3. Resolve M-10 through M-12 before fabrication.
 4. M-09 has been corrected by relabeling the three-column object as Table 1. M-16 has been corrected provisionally with a bounded literature-based gap statement. M-18 adds four close comparators; M-22 and M-23 add WCO-stove electrical-consumption and Philippine stove comparators; M-28 and M-29 add important Philippine pressurized-WCO-stove precedents; M-30 and M-31 add integrated waste-oil/steam-assisted combustion precedents; M-32 and M-33 add WCO preheating and burner-geometry studies with important measurement limitations; M-34 and M-35 add further steam-assisted WCO/waste-oil combustion precedents; M-38 traces the related 2022–2023 used-oil/steam-assisted burner lineage. M-36 and M-37 add a recent UNTAG Cirebon WCO-preheater thesis cluster requiring full-text review. M-19, M-20, and M-27 document comparator limitations and prevent unverified literature values or conclusions from becoming design targets. M-24 separates HHV measurement from LHV derivation; confirm laboratory capability and the calculation basis. M-25 and M-26 now require independent-run definitions and water/steam mass-balance closure. Resolve M-13 through M-15 during manuscript revision.
 5. Authenticate M-21 through the University of Southern Mindanao before accepting the local novelty claim; resolve M-22 and M-23 comparisons in the final literature synthesis.
-6. Resolve M-01 by selecting, calibrating, and validating the continuous fuel-flow controller; resolve M-02 by selecting the steam-state measurement method; resolve M-04 through a pilot-based power analysis; and complete the instrument-specific M-08 uncertainty budget.
+6. Resolve M-01 by selecting, calibrating, and validating the continuous fuel-flow controller; resolve M-02 by selecting the steam-state measurement method; apply M-81's pilot-informed engineering uncertainty/precision approach, with formal inferential statistics only if justified by the final independent-run design; and complete the instrument-specific M-08 uncertainty budget.
 7. Complete typography only after a licensed font route is established.
 
-## E. Current acceptance status
+## E. Initial acceptance snapshot (historical; see README and master execution plan for live status)
 
 - Typst compilation on `research-hardening` commit `8fc4c8b7b21484e927a72cb7280fccd0767a4f86`: **PASS** (run 46719505636).
 - PDF generation: **PASS**, 28-page A4 output.
@@ -98,6 +98,8 @@ Severity: **S0** fatal; **S1** major; **S2** significant; **S3** minor; **S4** e
 - Experimental design and measurement defensibility: **not yet accepted; S1 findings remain open**.
 - Pressure-equipment compliance: **not established**.
 - AI-detector percentage: **not available and not asserted**.
+
+This snapshot predates later source and manuscript-audit updates. The current manuscript bibliography has **33 entries**, and the lean Chapter II core remains **8 Philippine/local + 7 international**. The initial visual inspection recorded above is historical only. Per researcher issue #22, no further visual checks, PDF contact-sheet reviews, page-layout inspections, or visual/layout fixes may occur until the substantive manuscript is final and explicitly locked; Phase 07 is then a single final-production pass.
 
 
 ## F. Preview pipeline and typography finding — 2026-12-02
