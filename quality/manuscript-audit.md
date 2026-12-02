@@ -354,3 +354,14 @@ The USM micro-steam-generator lead remains unauthenticated after public-source s
 - Replaced Irawan et al. (2025, 2026) in Chapter II with Siricharoenpanich et al. (2026) and Feri et al. (2025), preserving 12 international RRL studies and 38 bibliography entries. The manuscript now explicitly distinguishes experimental used-oil boiler steam generation from a theoretical 2 bar boiler design that lists WCO but tests firewood.
 
 **Gap consequence:** WCO/used-vegetable-oil steam generation and a WCO-capable pressurized-boiler design are no longer defensible as novel system concepts. The remaining candidate is a controlled experimental validation of WCO as the actual fuel in a pressure-rated boiler, with measured fuel temperature immediately upstream of the atomizer, controlled fuel mass flow, measured steam pressure/output, and auxiliary-energy-inclusive efficiency. This remains provisional pending further exact integrated-system and patent/thesis search.
+
+
+## O. Lean RRL/source-pursuit pruning — 2026-12-02
+
+- Applied researcher issue #12: the core RRL now includes only sources whose full text or sufficiently detailed technical content was pursued and which materially support the feedstock context, design, variables, methods, measurements, performance comparison, or gap.
+- Removed Bitang et al. (2021) (restricted BSEd thesis), Catao et al. (2023) (restricted full text), Javier et al. (2024) (abstract-only project record), Durante et al. (2023) (abstract-only grey literature), Sabeniano et al. (2018) (adjacent multi-fuel design), Nur Ichsan (2023) (restricted detailed results), and Fernanda et al. (2026) (adjacent design with unresolved fuel/geometry calculations) from the manuscript and bibliography.
+- Demoted Ali (2024), Kaushik and Muthukumar (2020), Feri et al. (2025), Gaitan et al. (2024), and the DOST-PCIEERD project listing to a short transparency note; no technical claims are inferred beyond accessible records.
+- The resulting core RRL contains 8 Philippine/local studies/reports and 7 international studies. The manuscript bibliography contains 31 entries. The local-majority balance is maintained by pursued, materially relevant studies—not by catalogue-only records or abstract-only sources.
+- Reconciled the source set in quality/rrl-balance-audit.md, updated the citation-audit scope, master execution plan, README dashboard, and PROJECT_CONTEXT.
+
+**Disposition:** The core RRL is now lean and evidence-led. Continue full claim-to-source verification and the formal gap-validation gate; do not reintroduce demoted sources as full comparative rows unless their full texts are obtained and they materially change the research argument.
