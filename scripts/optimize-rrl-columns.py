@@ -2,7 +2,7 @@
 """Empirically optimize RRL table column ratios from a Typst-generated PDF.
 
 Requires PyMuPDF. Example:
-  python scripts/optimize-rrl-columns.py revised_proposal.pdf --start-page 11 --end-page 15
+  python scripts/optimize-rrl-columns.py revised_proposal.pdf --start-page 12 --end-page 16
 
 The optimizer detects three-column table grids, measures rendered words and row
 geometry, calibrates natural word spacing against the current PDF, then searches
@@ -152,8 +152,8 @@ def predicted_height(chunks, column_widths, widths, space_width, line_height, in
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("pdf", type=Path)
-    parser.add_argument("--start-page", type=int, default=11, help="First PDF page (1-based).")
-    parser.add_argument("--end-page", type=int, default=15, help="Last PDF page (1-based).")
+    parser.add_argument("--start-page", type=int, default=12, help="First PDF page (1-based).")
+    parser.add_argument("--end-page", type=int, default=16, help="Last PDF page (1-based).")
     parser.add_argument("--min-first", type=float, default=70)
     parser.add_argument("--max-first", type=float, default=150)
     parser.add_argument("--min-second", type=float, default=130)
