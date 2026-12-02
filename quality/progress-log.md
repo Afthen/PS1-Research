@@ -1248,3 +1248,10 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - Verified the DOLE BWC page lists separate boiler fabrication/installation applications and checked RA 8495 Sections 33(a) and 35 for PME responsible-charge and signature/seal requirements.
 - Updated `quality/citation-audit.md`, `quality/source-search-log.md`, and `quality/master-execution-plan.md`. The source text is verified; apparatus classification, exemptions, jurisdiction, and the applicable facility-specific permit/inspection pathway remain for DOLE and a licensed PME to confirm.
 - No manuscript change or legal conclusion was made; no build or visual/layout review was performed.
+
+
+## 2026-12-02 — M-98 elemental hydrogen basis completion
+
+- Completed the basis chain for the candidate GN29.12 conversion: dry-basis hydrogen is required. If CHN reports hydrogen as-received, convert using measured moisture; if it reports hydrogen or heating value on a dry-ash-free basis, measure ash and convert to dry basis before applying the NCV equations.
+- Updated the methodology recommendation, engineering measurement plan, cost-register method warning, M-98 audit disposition, claim-evidence matrix, and project context. The preferred laboratory report is dry-basis GCV and dry-basis hydrogen including ash, plus as-received moisture, to avoid an additional ash-analysis cost where possible.
+- Ash testing is not included in the current ₱7,490 characterization bundle and must be quoted separately if a daf-to-dry conversion is required. Raw-WCO method suitability remains unconfirmed; no manuscript or bibliography change was made.
