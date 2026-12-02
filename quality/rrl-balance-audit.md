@@ -9,7 +9,7 @@
 ## Counting rules
 
 - Count distinct studies, not the number of times cited.
-- Count one underlying research lineage once when a thesis and its later article report the same study (Sudarno et al. 2024/2025 lineage where supported; Fernanda et al. 2025 preprint/2026 article).
+- Count one underlying research lineage once when a thesis and its later article report the same study (the 2024 UMPO thesis and Sudarno et al. 2025 article; Fernanda et al. 2025 preprint/2026 article).
 - The two Magnaye et al. papers (2023 and 2024) are separate papers and are counted separately.
 - The two Irawan et al. papers (2025 and 2026) are separate studies and are counted separately.
 - Philippine/local classification is based on research setting, institutional provenance, or local study context—not author nationality or names.
