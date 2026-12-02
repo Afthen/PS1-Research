@@ -503,3 +503,13 @@ This file is the durable, chronological record of meaningful repository work. Ke
 - The manuscript bibliography now contains 31 entries. The old 13/12 and 38-entry counts are superseded by the 8/7 core RRL and 31-entry bibliography. Rozzia et al. (2011) remains only as a methodology reference for steam calorimetry, outside the RRL and recency count.
 - Updated the RRL balance audit, citation-audit scope, manuscript audit, master execution plan, README dashboard, and PROJECT_CONTEXT.
 - Latest Typst build and exact-PDF visual review after pruning remain pending.
+
+
+## 2026-12-02 — Final lean RRL and bibliography verification
+
+- Final core RRL: 8 Philippine/local studies/reports and 7 international studies. Abstract-only, catalogue-only, non-tested design, and unverified leads are acknowledged only in a short transparency note or retained in internal audits.
+- Final bibliography: 31 entries. Removed superseded/unpursued references and alphabetized the remaining entries.
+- Checked the manuscript for in-text use of all 31 bibliography entries; no orphaned entry remains. DOST-PCIEERD is cited by acronym after its full corporate name is introduced.
+- Removed the page break before Comparative Synthesis so it begins below the final RRL table; renamed the last RRL section to “WCO Steam Production and Boiler Performance”; shortened the transparency note.
+- Visually reviewed compiled PDF pages 12–15 and references pages 29–31. No clipping/overlap observed; the RRL tables and bibliography are legible. Full-document visual review remains open.
+- Typst CI passed on the layout commit. The subsequent corporate-author citation change is pending its own CI run.
