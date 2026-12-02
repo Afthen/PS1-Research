@@ -160,3 +160,8 @@ The proposed system's intended closed-vessel generation of steam above atmospher
 - Pressure and temperature at saturation do not determine wet-steam quality. The protocol must use a suitable calorimeter or validated mass/energy method if wet steam is possible; do not assume dryness fraction $x=1$.
 - If the facility cannot determine steam quality, the researchers must revise the measurement/energy-balance method or explicitly limit the efficiency claim.
 - Deriving LHV from HHV requires measured elemental hydrogen content and moisture on a consistent basis. Add CHNS/O analysis (or another validated hydrogen-content method) to feedstock characterization; do not calculate LHV from an assumed literature hydrogen fraction.
+
+
+## Flash-point interpretation and preheat limit
+
+Flash point is a flammability indicator under a specified test method; it is not by itself a safe maximum WCO operating temperature. Set the three burner-inlet treatment temperatures only after the feedstock's closed-cup flash point, vapor-generation risk, hot-surface/ignition exposure, oxygen ingress, pressure, pump/seal/line material compatibility, and the qualified PME/process-safety review have been considered. Do not define the maximum setpoint as simply “below flash point.”
