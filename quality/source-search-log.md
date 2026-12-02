@@ -123,3 +123,12 @@ The resulting conditional project budget is recorded in `quality/research-cost-e
 
 The official ISAT U Iloilo City Campus Library undergraduate-thesis catalogue lists 2019 diesel/gasoline engine-generator performance test apparatus, 2017 diesel/gasoline engine test beds, 2018 dead-weight tester, 2018 Saybolt T-second viscometer, 2018 flash/fire-point testing apparatus, and 2019 vacuum-gauge calibration apparatus. Exact titles, authors, and call numbers are recorded in quality/unverified-literature-leads.md. Public abstract/full-text searches did not locate copies. Issue #17 tracks optional researcher retrieval; catalogue-only records are not counted in the 8-local/7-international core RRL.
 
+
+ 
+### 2026-12-02 — Philippine steam-to-shaft prototype search: TUP–Visayas Tesla turbine lead
+
+| Search | Result | Evidence level / disposition |
+|---|---|---|
+| `"Development of a Steam Driven Tesla Turbine" "Technological University of the Philippines"` | Located a third-party Scribd copy stating TUP–Visayas, March 2026, and naming Agio, Aragon, Aranico, Ballados/Balldaos, Estrabon, and Lorico. It describes a rice-husk rocket stove, copper-coil flash boiler, accumulators, and Tesla turbine. | Third-party full-copy only; exact-title/TUPV-domain searches did not locate an official institutional repository record. Do not cite or count in the core RRL. |
+| `site:tupv.edu.ph "Steam Driven Tesla Turbine"` / `site:repository.tupv.edu.ph Tesla turbine steam driven thesis` | No official institutional record surfaced in the indexed results. | Authentication remains unresolved; no technical claims attributed as verified. |
+| Full-copy content review | The copy reports three runs and pressure/RPM/temperature readings (typical 5–40 psi, transient peak 60 psi, RPM up to ~17,854). It does not report shaft torque, brake load, mechanical power, steam mass flow/quality, or fuel-to-shaft efficiency; fuel is rice husk. | Adjacent local steam-to-rotation prototype only. Exclude from manuscript/RRL; do not use the transient pressure as a safe design benchmark. |
