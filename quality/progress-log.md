@@ -295,3 +295,10 @@ This file is the durable, chronological record of meaningful repository work. Ke
 - Added M-54 (S2): flash point is a test-specific flammability indicator and cannot alone establish the safe maximum WCO preheat temperature.
 - Updated the feedstock-property table and temperature-selection procedure to require qualified PME/process-safety review of vapor generation, hot surfaces, oxygen ingress, ignition sources, pressure, and material compatibility.
 - Added the explicit prohibition against setting the maximum preheat temperature solely by choosing a value below the measured flash point.
+
+
+## 2026-12-02 — WCO preheat safety clarification build verified
+
+- Typst CI run 46791850552 succeeded for manuscript commit 0c60a6f111c1aa43d13db4d791bdea2b9fd2b921.
+- Verified the `typst-preview` branch README points to that exact source commit and the PDF has been regenerated.
+- Added M-54 (S2): flash point informs the hazard assessment but is not itself a safe maximum WCO preheat temperature. The operating envelope must be established through qualified PME/process-safety review.
