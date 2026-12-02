@@ -9,6 +9,7 @@ A mechanical-engineering research proposal for a controlled experiment using one
 | Item | Current state |
 |---|---|
 | **Working branch** | `research-hardening` — not merged |
+| **Master execution plan** | [Phase tracker, dependencies, and exit criteria](quality/master-execution-plan.md) |
 | **Baseline** | `main`, PR [#1](https://github.com/Afthen/PS1-Research/pull/1) merged |
 | **Manuscript** | [`manuscript/revised_proposal.typ`](manuscript/revised_proposal.typ) — working Chapters I–III proposal |
 | **Latest PDF** | [Open compiled preview](https://github.com/Afthen/PS1-Research/blob/typst-preview/revised_proposal.pdf) |
@@ -19,6 +20,20 @@ A mechanical-engineering research proposal for a controlled experiment using one
 | **Hard budget** | ₱40,000 total; conservative 2× rule gives ≤₱20,000 base-case |
 | **Facility status** | Unverified; EARIST inventory/access is the main researcher-side blocker |
 | **Submission readiness** | **Not ready** — manuscript still describes steam as the final useful output |
+
+
+## Master-plan progress
+
+| Phase | Status |
+|---|---|
+| 00–02 — Baseline, research contract, manuscript audit | In progress |
+| 03 — Engineering feasibility | Blocked by facility/apparatus verification |
+| 04 — Literature and evidence integrity | **Active** — claim checks and gap validation |
+| 05–06 — Authorship and adversarial review | In progress; major findings remain |
+| 07 — Final document production | Deferred until the manuscript is final and locked |
+| 08 — Integrated acceptance | Pending earlier gates |
+
+Completed subitems are struck through in the [master execution plan](quality/master-execution-plan.md). No phase is marked complete until its exit criteria pass. Per issue [#22](https://github.com/Afthen/PS1-Research/issues/22), no further visual checks or layout fixes will be performed until the manuscript is final and explicitly locked.
 
 ## Decisions and constraints
 
