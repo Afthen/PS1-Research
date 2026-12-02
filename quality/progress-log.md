@@ -162,3 +162,14 @@ This file is the durable, chronological record of meaningful repository work. Ke
 - Added `quality/issue-inbox-protocol.md`: while an agent session is active, poll before work and after each completed micro-step; interrupt at the next safe boundary to process new messages; acknowledge, record commit/build evidence, and close only when complete.
 - Updated README and PROJECT_CONTEXT with the exact title convention and links to the template/protocol.
 - Explicit limitation recorded: GitHub Issues are a durable queue, not a wake-up channel. An issue cannot independently wake a dormant ChatGPT session or guarantee continuous background execution; a live session or later session must poll it.
+
+
+## 2026-12-02 — RRL recency and Philippine-majority requirements implemented
+
+- Applied the researcher's requirements: both local and international literature; local count strictly greater; no RRL sources older than ten years.
+- Defined the cutoff from the proposal date (2 December 2026): exact cutoff 2 December 2016; year-only sources must be 2017 or later. Foundational theory, standards, laws, and metrology references may remain outside the RRL and are not counted.
+- Rebuilt Chapter II into Philippine/local and international sections. The current RRL register counts 11 Philippine/local works and 9 international works, after counting the Sudarno thesis/article and Fernanda preprint/article as one lineage each.
+- Added six Philippine studies: Balaria et al. (2021), Bitang et al. (2021), Magnaye et al. (2023), Magnaye et al. (2024), Beron et al. (2024), and Pepito et al. (2026). Their relevance is bounded: several concern biodiesel conversion rather than raw-oil combustion; the Gaitan et al. (2024) thesis remains catalogue-only.
+- Removed Pugazhvadivu and Jeyachandran (2005) from the RRL and bibliography. Older theoretical references remain only where used for theory, not as RRL studies.
+- Added M-48 (S1) to keep the balance and date cutoff as explicit acceptance conditions. The Magnaye 2024 full text and Gaitan thesis still require retrieval; broader Philippine repository searching remains open.
+- Manuscript change commit: 7b17066de4d7ddab4734ba5791afb82fcacc8140.
