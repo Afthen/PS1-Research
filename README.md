@@ -12,7 +12,7 @@
 | Execution plan | [Master plan](quality/master-execution-plan.md) |
 | Manuscript | [Revised Chapters I–III](manuscript/revised_proposal.typ) |
 | Core RRL | 8 Philippine/local + 7 international; 45 bibliography entries |
-| Costed partial | ₱13,248 characterization/calibration allowance; **not** an all-in project estimate |
+| Costed partial | ₱13,248 trimmed package; omits density, acid value, insoluble solids, and ash-if-needed; **not** all-in |
 | Latest preview | [Compiled PDF](https://github.com/Afthen/PS1-Research/blob/typst-preview/revised_proposal.pdf) |
 | Preview build | [Typst CI run 46940625338](https://github.com/Afthen/PS1-Research/actions/runs/46940625338) — successful; source commit `9d91f2f5834cc01d22e9219fe3cc979e4a5f9581` |
 | Submission status | **Not ready** — facility, safe apparatus, budget, regulatory route, and adviser approval remain open |
