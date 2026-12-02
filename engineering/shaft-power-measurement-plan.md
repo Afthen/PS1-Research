@@ -54,9 +54,7 @@ where (F) is the measured reaction force and (r_perp) is the perpendicular dista
 
 Brake power is:
 
-[
-P_b = rac{2pi N T}{60}
-]
+\(P_b = \frac{2\pi N T}{60}\)
 
 where (N) is shaft speed in revolutions per minute and (T) is torque in N·m. The resulting power is in watts.
 
@@ -81,12 +79,7 @@ Do not select a brake from a nominal power rating alone. First estimate the expa
 
 Overall fuel-to-shaft efficiency:
 
-[
-eta_{f	o s} =
-rac{P_b}
-{dot m_f,LHV_{WCO}+sum P_{aux}}
-	imes 100%
-]
+\(\eta_{f\to s} = \frac{P_b}{\dot m_f\,LHV_{WCO}+\sum P_{aux}}\times100\%\)
 
 where:
 
@@ -99,11 +92,7 @@ Include the WCO preheater, combustion-air blower, fuel pump, feedwater pump, ign
 
 A supporting steam-to-shaft expander efficiency may be reported only if steam mass flow and inlet thermodynamic state are measured defensibly:
 
-[
-eta_{expander} =
-rac{P_b}{dot m_s(h_{in}-h_{exhaust})}
-	imes 100%
-]
+\(\eta_{expander} = \frac{P_b}{\dot m_s(h_{in}-h_{exhaust})}\times100\%\)
 
 This expression requires the correct exhaust state/enthalpy and a complete mass/energy boundary. Do not use it if wet-steam quality, exhaust condition, or mass flow is not known.
 
