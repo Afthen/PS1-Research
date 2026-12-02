@@ -39,3 +39,12 @@ This file is the durable, chronological record of meaningful repository work. Ke
 - The definitive replicate count is now exclusively determined by an a priori power analysis using pilot variance, a pre-specified practically meaningful effect, three treatment groups, and adjustment for two primary outcomes.
 - Independent trial definition now explicitly requires a separate startup–steady-state–shutdown cycle after documented return to starting conditions. Repeated readings within a run are not independent replicates.
 - Updated M-04. It remains S1/open until pilot variance, practical effect size, final power calculation, and adviser/statistician approval are available.
+
+
+## 2026-12-02 — Power-analysis consistency correction
+
+- A cross-section consistency check found a stale Chapter III Research Design statement prescribing at least three definitive trials per temperature and preferring five. This contradicted the updated power-analysis method elsewhere in the chapter.
+- Removed the fixed replicate target. Definitive sample size now depends on an a priori power analysis using pilot variance, a practically meaningful effect, three treatment groups, and adjustment for two primary outcomes.
+- Defined a definitive independent trial as a separate startup–steady-state–shutdown cycle after return to documented starting conditions.
+- Typst CI passed after this manuscript correction: [run 46784731983](https://github.com/Afthen/PS1-Research/actions/runs/46784731983).
+- The automatic PDF preview refreshed and now points to source commit `fdf85658cbd0000a759c4d3957fe2ccb172fa993`: https://github.com/Afthen/PS1-Research/blob/typst-preview/revised_proposal.pdf
