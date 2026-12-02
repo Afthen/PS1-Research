@@ -464,3 +464,8 @@ Additional pre-cutoff Japanese patent publication JP2006097671A (2006; Takamine 
 
 
 Di Fraia et al. (2020), *Energy Conversion and Management* 211, 112763, DOI 10.1016/j.enconman.2020.112763, is adjacent prior art for straight waste-vegetable-oil internal-combustion engine performance and CHP integration. The experimental engine data are used to assess a real wastewater-treatment-plant CHP system; publisher snippets report higher specific fuel consumption than diesel and similar exhaust temperature at equal load. The full journal PDF is restricted, so no torque/power values or detailed test claims are adopted. It is not a WCO-fired boiler/steam-expander experiment and remains outside the core RRL pending full-text access.
+
+
+### 2026-12-02 — TUP–Visayas adjacent steam-turbine lead
+
+A third-party Scribd copy dated March 2026 describes *Development of a Steam Driven Tesla Turbine for Mechanical Engineering Laboratory* and states TUP–Visayas provenance. It describes a rice-husk rocket stove, copper-coil flash boiler, accumulators, and Tesla turbine; reports temperature, pressure, and RPM but no shaft torque, brake load, measured mechanical power, steam mass flow/quality, or fuel-to-shaft efficiency. The copy has program/author-name inconsistencies and no official institutional record was located. It is an unverified Philippine adjacent prior-art lead only: do not cite/count it in the RRL or claim its technical details as authenticated. It narrows generic local biomass-fired steam-turbine novelty but does not establish WCO firing or direct shaft-power measurement. See quality/unverified-literature-leads.md and issue-free internal audit M-74.
