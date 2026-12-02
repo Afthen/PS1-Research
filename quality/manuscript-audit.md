@@ -389,3 +389,22 @@ The official Universitas Pancasakti Tegal repository identifies Nur Yasin (2024)
 ### Issue #13 — atmospheric steam usefulness clarified; end-use still unresolved
 
 The researcher asked whether non-pressurized steam is useful. Atmospheric saturated steam is approximately 100 °C and can serve direct, nearby applications such as steaming/cooking, cleaning, humidification, and low-temperature heating. It cannot be conveyed along a steam pipe under its own pressure and is not equivalent to a pressurized process-steam utility. The pressure requirement must follow the actual intended task, not be chosen to protect a novelty claim. The agent replied in issue #13 with references from Spirax Sarco, TLV, and ASHRAE and asked the researcher to identify the steam's intended use. No pressure boundary or novelty claim is to be finalized until that decision is received.
+
+
+### M-61 — S1: research contract revised to mechanical shaft output
+
+The researcher confirmed that the prototype should deliver useful mechanical shaft power under an applied load and that a generator is unnecessary. The former contract treated steam as the final useful output and explicitly excluded an engine/turbine. The revised candidate system is WCO conditioning → metered atomization → combustion → pressure-rated boiler → steam expander → measured brake/dynamometer shaft load.
+
+**Required manuscript alignment:** Replace steam-generation rate as the primary useful output with brake/shaft power and overall fuel-to-shaft efficiency. Retain steam flow/state/pressure/temperature as supporting measurements. Measure torque and rotational speed directly; calculate brake power using P_b = 2πNT/60. Include all auxiliary electrical inputs in the fuel-to-shaft energy boundary. No generator is included.
+
+**Open engineering decisions:** Expander type (reciprocating engine or impulse turbine), brake/dynamometer architecture, load-setting/control rule, torque/speed instrumentation, operating pressure/temperature, and condensate/exhaust arrangement. Do not revise the manuscript until the prior-art and feasibility gate is complete. See engineering/shaft-power-measurement-plan.md.
+
+**Prior-art consequence:** Saputra (2015), Polsri, reports a local mini steam-power plant fired with kerosene/WCO blends; Afriyani (2014) and Lia Ningsih (2014) report local WCO/kerosene pressurized-stove studies. All are pre-cutoff and internal prior art only. The revised gap cannot be generic WCO steam-power integration or a generic mini PLTU.
+
+### M-62 — S2: WCO pre-processing must be standardized and documented
+
+The researcher asked whether WCO pre-processing (e.g. filtration and distillation) is considered. The existing contract already included settling, filtration, and dehydration; the sequence is now made explicit in PROJECT_CONTEXT.md, quality/methodology-recommendations.md, and engineering/shaft-power-measurement-plan.md.
+
+**Candidate fixed sequence:** quiescent settling/gravity separation → decanting → coarse filtration → fine filtration selected from pump/nozzle requirements → controlled dehydration with safe vapor handling → homogenization and sealed storage. Record mass at each stage, raw/conditioned moisture and insoluble solids, and final fuel yield. Apply the same preparation to the whole batch before splitting it among temperature treatments.
+
+**Distillation decision:** Full oil distillation/refining is not a default requirement for direct combustion. Controlled water removal (including possible vacuum dehydration) is distinct from fractionating/distilling the oil itself. Add more intensive treatment only if a measured contaminant or pilot failure justifies it; do not add biodiesel-refining operations by habit. The preparation protocol is a controlled condition, not another independent variable.
