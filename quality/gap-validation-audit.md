@@ -1,6 +1,6 @@
 # Research-gap validation audit
 
-**Proposal reference date:** 2 December 2026  
+**Proposal reference date:** 3 December 2026  
 **Current status:** PROVISIONAL — do not claim first-ever novelty or assert absence of similar Philippine work.  
 **Working branch:** `research-hardening`
 
