@@ -473,3 +473,13 @@ This file is the durable, chronological record of meaningful repository work. Ke
 - Replaced Anufriev et al. (2022) in Chapter II with Wirawan et al. (2017), preserving the 12-study international count and the 13-to-12 substantive local majority. Added Wirawan to the manuscript bibliography and removed the now-screened/uncited Anufriev 2022 reference; bibliography count remains 38.
 - Created `quality/gap-validation-audit.md`, added a Phase 04.6 gate to the master plan, and updated README/PROJECT_CONTEXT.
 - The latest Typst build after these manuscript changes is pending verification.
+
+
+## 2026-12-02 — Pressure-stove performance paper and patent prior art
+
+- Located Kaushik and Muthukumar (2020), *Energy*, DOI 10.1016/j.energy.2020.118102. The publisher abstract/indexed sections describe WCO/kerosene blends (10/90, 25/75, 50/50 vol.) in conventional and porous-radiant pressure cook-stoves. Stable operation was reported up to 50% WCO; at 1.5–3 kW and maximum WCO blending, reported PRB efficiency was 45.3–37.8% versus 36.2–28.6% for the conventional stove. It has no useful steam output or isolated burner-inlet WCO-temperature factor; full publisher PDF is not publicly accessible in this audit.
+- Replaced Zhao et al. (2020) with Kaushik and Muthukumar (2020) in Chapter II, keeping the international count at 12 and the bibliography at 38.
+- Located Indian Patent Office Journal No. 29/2018, application 201821019762 A (filed 26 May 2018; published 20 July 2018), *Used and Waste Cooking Oil Stove and Method Thereof*. Its disclosure describes two pressure tanks, hand-pump pressure to 2 bar, a 50:50 used soybean cooking oil/kerosene blend, kerosene startup, five-minute copper-coil preheating around the burner, pressure gauges, and fuel-flow valves. The patent's 40.47% efficiency claim is not accepted as validated performance. A third-party aggregator reports “abandoned” status, but official legal status remains unverified.
+- The patent is internal prior art, not a peer-reviewed study and not included in the RRL count. It defeats claims that the pressurized WCO/kerosene blend + coil preheating + flow regulation arrangement is novel by itself.
+- Updated the manuscript, gap-validation audit, claim-evidence matrix, RRL balance audit, citation audit, master plan, PROJECT_CONTEXT, and progress log.
+- The combined pressurized useful-steam-output / measured burner-inlet-temperature / auxiliary-energy boundary remains provisional; exact integrated prior art has not yet been ruled out.
