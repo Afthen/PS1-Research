@@ -40,6 +40,16 @@ Until these checks are complete, do not cite this document in the manuscript or 
 The official catalogue establishes that a local BSME thesis with this title exists. It does not expose an abstract or full text in the search result. Do not infer its design or results from the title alone. Request the thesis from the library and compare the fuel-delivery arrangement, tank pressure, burner/vaporizer design, any water-steam subsystem, independent variables, measurements, and conclusions. This is a verified local prior-project record, but its technical content remains unknown.
 
 
+### Official ISAT U Library retrieval route identified — 2026-12-02
+
+- **Library:** ISAT U Iloilo City Campus Library: https://library.isatu.edu.ph/
+- **Undergraduate-thesis catalogue:** https://library.isatu.edu.ph/undergraduate-theses/
+- **Contact:** (033) 320-7190, local 218 (Library Office), as listed on the official library page.
+- **Primary record:** Gaitan, Pardilla, and Porras (2024), *Pressurized Used Cooking Oil Stove*, call number 0910 G144 2024, BSME.
+- **Secondary local lead:** Balandra, Calabit, and Fernandez (2023), *Used oil Burner with automatic ignition*, call number 0909 B171 2023; the fuel type remains unknown.
+
+**Researcher action:** Request the authorized full text of the 2024 BSME thesis and the 2023 burner thesis, or written confirmation of access restrictions. For the 2024 thesis, confirm adviser, submission/approval status, year, and actual burner/pressure/preheating/steam configuration. For the 2023 thesis, confirm whether “used oil” means WCO, lubricating oil, or another feedstock. Do not infer technical findings from catalogue titles.
+
 ## Universitas Pancasakti Tegal 2023 thesis: WCO and water-vapor-assisted jet stove
 
 **Status: INSTITUTIONAL RECORD VERIFIED — CHAPTERS IV–V RESTRICTED**
