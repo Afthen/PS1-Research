@@ -1508,3 +1508,10 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - Added an explicit conditional nonlinearity-adequacy check to the manuscript's uncertainty-control procedure and to the methodology recommendations. Updated the claim–evidence matrix, citation audit, source-search log, master plan, README dashboard, and canonical project context.
 - This does not prescribe Monte Carlo unconditionally or complete the numerical uncertainty budget. Instrument-specific input distributions, covariance, and the adequacy of first-order propagation remain pending actual instrument selection and pilot data.
 - Typst CI run [46900022023](https://github.com/Afthen/PS1-Research/actions/runs/46900022023) was the branch-inactivity notifier run; the actual **Typst CI run [46899929349](https://github.com/Afthen/PS1-Research/actions/runs/46899929349) passed**, compiled every Typst source, and published the preview at source commit `b5ebb13e584cf625730cb24052c6ce415e049cec`. No visual inspection or layout adjustment was performed, consistent with issue #22.
+
+
+## 2026-12-02 — Current bibliography-count reconciliation
+
+- Cross-checked the current Typst reference section and citation audit: the manuscript contains 38 entries, while the core RRL remains 8 Philippine/local and 7 international.
+- Corrected stale 33-entry current-state references in the RRL balance audit and canonical project context. Historical dated counts in the citation audit and progress log were left intact as historical snapshots.
+- No source was added or removed; this is a dashboard/documentation consistency correction only.
