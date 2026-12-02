@@ -26,7 +26,7 @@ This file is the durable, chronological record of meaningful repository work. Ke
 
 - Retrieved the official UK Government CHP Quality Assurance Programme *Guidance Note 29 v3 — Alternative Fuels: Energy Inputs* (2026), GN29.12. It provides a dry-basis to as-received NCV/LHV conversion using measured hydrogen, moisture, and the 25 °C latent heat of vaporization.
 - Recorded the candidate equations and strict basis requirements in `engineering/shaft-power-measurement-plan.md` and `quality/methodology-recommendations.md`; added the source to `quality/citation-audit.md`, `quality/claim-evidence-matrix.md`, and `quality/source-search-log.md`; updated M-98 and the master plan/project context.
-- The guidance is not a WCO-specific test standard. The testing laboratory must confirm raw-WCO sampling, calorimetry, elemental-hydrogen, and moisture-method suitability and state the exact basis. No literature hydrogen assumption or double moisture correction is permitted.
+- The guidance is not a WCO-specific test standard. The testing laboratory must confirm raw-WCO sampling, calorimetry, elemental-hydrogen, and moisture-method suitability and state the exact basis. If the lab reports dry-ash-free heating value, measured ash is required for conversion to dry basis; the current fee bundle does not include ash analysis. GN29.13's CHPQA accounting uses as-fired GCV, whereas this study's proposed efficiency uses as-fired NCV/LHV and must state that convention without claiming CHPQA compliance. No literature hydrogen assumption or double moisture correction is permitted.
 - No manuscript or bibliography edit was made, no build was run, and no visual/layout inspection was performed.
 
 
