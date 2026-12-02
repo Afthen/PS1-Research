@@ -142,9 +142,7 @@ The conceptual framework treats fuel preheating temperature at the burner inlet 
 
 #table(
   columns: (1.15fr, 1fr, 1.25fr),
-  [*Controlled feedstock and operating conditions*],
-  [*Independent variable*],
-  [*System response / dependent variables*],
+  table.header(repeat: true, [*Controlled feedstock and operating conditions*], [*Independent variable*], [*System response / dependent variables*]),
   [One traceable WCO source; standardized settling, filtration, and dehydration; fixed burner and atomizer; controlled fuel mass flow and combustion-air setting; fixed feedwater inlet condition and boiler operating condition.],
   [WCO temperature measured immediately upstream of the burner atomizer at three empirically selected levels: $T_1$, $T_2$, and $T_3$.],
   [*Primary:* steam-generation rate and overall system energy efficiency. *Supporting:* WCO consumption rate, specific fuel consumption, uninterrupted operating duration, flameout count, fuel-feed interruptions, nozzle-clogging events, and exhaust-gas temperature.],
@@ -223,7 +221,7 @@ The study will not compare different types of WCO, optimize fuel-air ratio, inve
 
 #table(
   columns: (1.1fr, 2.7fr),
-  [*Term*], [*Operational definition in this study*],
+  table.header(repeat: true, [*Term*], [*Operational definition in this study*]),
   [Auxiliary power input], [Electrical power consumed by supporting equipment included within the defined system boundary, such as the preheater, blower, and fuel pump.],
   [Burner-inlet preheating temperature], [The temperature of the conditioned WCO measured immediately upstream of the burner atomizer; this is the independent variable.],
   [Combustion stability], [Operational continuity assessed using recorded uninterrupted run duration, flameout events, fuel-feed interruptions, and nozzle-clogging events.],
@@ -373,7 +371,7 @@ Oil from households, unrelated restaurants, engine-oil sources, mineral-oil sour
 
 #table(
   columns: (1.1fr, 1.35fr, 1.55fr),
-  [*Property*], [*Purpose in the experiment*], [*Proposed measurement approach*],
+  table.header(repeat: true, [*Property*], [*Purpose in the experiment*], [*Proposed measurement approach*]),
   [Density], [Supports conversion between volume and mass and interpretation of fuel delivery.], [Use a calibrated density meter or suitable hydrometer at a stated temperature; confirm the selected fats/oils method with the laboratory.],
   [Kinematic viscosity at several temperatures], [Establishes the viscosity–temperature relationship used to select $T_1$, $T_2$, and $T_3$.], [Use a calibrated capillary or rotational viscometer across the treatment range; confirm method suitability for raw WCO and report temperature and shear conditions.],
   [Moisture content], [Checks dehydration effectiveness and identifies water contamination.], [Use Karl Fischer or another validated fats/oils moisture method; confirm sample compatibility with the laboratory.],
@@ -393,7 +391,7 @@ The integrated system will comprise the following functional stages: (1) a WCO s
 
 #table(
   columns: (1fr, 1.35fr, 1.55fr),
-  [*Stage*], [*Function*], [*Key measurements or controls*],
+  table.header(repeat: true, [*Stage*], [*Function*], [*Key measurements or controls*]),
   [Fuel conditioning], [Prepare one traceable WCO batch using standardized settling, filtration, and dehydration.], [Batch ID, density, viscosity, moisture, solids, acid value, HHV/LHV, flash point.],
   [Preheating and delivery], [Bring WCO to the treatment temperature and deliver it to the atomizer.], [Burner-inlet temperature, WCO mass-flow rate, auxiliary electrical input.],
   [Combustion], [Atomize and burn WCO with controlled air supply.], [Air-flow setting, flameout and interruption events, exhaust-gas temperature.],
@@ -407,7 +405,7 @@ The energy boundary will include the WCO fuel and the external electrical inputs
 
 #table(
   columns: (0.85fr, 1.1fr, 2.05fr),
-  [*Variable role*], [*Variable*], [*Operational definition / treatment*],
+  table.header(repeat: true, [*Variable role*], [*Variable*], [*Operational definition / treatment*]),
   [Independent], [WCO burner-inlet preheating temperature], [Three measured levels ($T_1$, $T_2$, $T_3$) at a sensor immediately upstream of the atomizer. Setpoints will be selected from feedstock characterization and safe preliminary trials.],
   [Primary dependent], [Steam-generation rate], [Mass of generated steam per unit time, measured directly with a calibrated mass-flow device or by a validated full-condensation and condensate-weighing method.],
   [Primary dependent], [Overall system energy efficiency], [Useful steam energy rate divided by WCO chemical-energy rate plus external auxiliary power input, multiplied by 100%.],
@@ -427,7 +425,7 @@ The energy boundary will include the WCO fuel and the external electrical inputs
 
 #table(
   columns: (1.25fr, 1.35fr, 1.4fr),
-  [*Instrument / equipment*], [*Measurement or function*], [*Minimum requirement*],
+  table.header(repeat: true, [*Instrument / equipment*], [*Measurement or function*], [*Minimum requirement*]),
   [Calibrated temperature sensors (e.g., thermocouples or RTDs)], [WCO at heater outlet and burner inlet, combustion chamber where required, exhaust gas, feedwater, and steam.], [Range and accuracy suitable for the selected application; sensor placement documented.],
   [Pressure gauge and pressure transducer], [Boiler operating pressure and relevant fuel/air pressures.], [Suitable pressure rating, calibration, and independent overpressure protection.],
   [WCO reservoir on load cell with variable-speed positive-displacement metering pump (candidate)], [Continuous fuel delivery with gravimetric mass-loss feedback and independent verification.], [Pump compatible with WCO viscosity, temperature, and pressure; calibrate across all treatment conditions and isolate the load cell from vibration.],
