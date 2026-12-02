@@ -383,3 +383,12 @@ The three records are likely related design/materials/fabrication/testing stages
 - Confirms a built used-motor-oil (Honda AHM MPX2 10W-30) stove with sealed water/steam tube, pressure gauge, 2.5 bar stated pressure, 8/9/10-hole 2 mm nozzle variants, and 1 L WBT using 800 mL oil.
 - Found severe errors: steam described as increasing oxygen; water density used for steam flow; (Q_{th}=7.54e-5) m³/s miswritten as 0.00754 m³/s and then used as velocity; 0.0136 kg/s body vs 5.4 kg/s conclusion; boiler volume 3.14 cm³ vs 31.4 L; 5.64 µm calculated wall; and incorrect WBT averages.
 - Disposition: M-90 S1 internal prior art only. Do not rely on 2.5 bar, flow, boiler sizing, strength, or time results.
+
+ 
+### 2026-12-02 — Nugroho et al. raw-WCO steam-assisted burner full-text review
+
+- 2021 JMIO full PDF: https://ejournal.polihasnur.ac.id/jmio/id/article/download/20/20 ; DOI 10.46365/jmio.v2i02.435; *Jurnal Mesin Industri & Otomotif*, 2(2), 21–26.
+- 2022 JUSTEK full PDF: https://journal.ummat.ac.id/index.php/justek/article/download/6223/pdf; same authors, substantially same title/abstract/apparatus/results, placeholder DOI 10.31764/justek.vXiY.ZZZ. Treat as one project lineage; use 2021 JMIO as the valid citation.
+- Confirms pressure-type burner, external water heating/steam nozzle, raw WCO and used motor oil, preheated fuels, nozzle diameter 3/5/7/10 mm, flame appearance, and 1 L WBT.
+- The 2021 discussion contradicts the abstract/conclusion/chart on 7 mm boiling time (3.27/3.21 min vs 5.4/5.35 min). No numeric fuel preheat temp, fuel/steam mass flow, steam pressure history, no-steam control, efficiency, or emissions. Incorrectly claims steam adds oxygen.
+- Added M-91 as candidate international RRL replacement, not counted pending row-by-row utility comparison.
