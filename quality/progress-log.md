@@ -1732,3 +1732,10 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - Cross-checked the fuel-to-shaft efficiency equation against the declared system boundary. External auxiliary electrical inputs were explicit, but a possible mechanically shaft-driven process auxiliary had no stated treatment relative to the brake measurement plane.
 - Added a rule that the brake must measure net shaft output downstream of any mechanical auxiliary takeoff, or the auxiliary's shaft-power demand must be quantified and subtracted from gross shaft power. Mechanically consumed shaft power must not be counted as useful output.
 - No shaft-driven auxiliary or drivetrain arrangement is assumed. Final measurement plane and any mechanical auxiliary inventory remain dependent on the selected expander/facility. Typst CI/preview verification is pending; no visual inspection was performed under issue #22.
+
+
+## 2026-12-02 — M-113 Typst preview verification
+
+- Typst CI run [46914061779](https://github.com/Afthen/PS1-Research/actions/runs/46914061779) passed compilation, artifact upload, and preview publication after the M-113 energy-boundary clarification.
+- The `typst-preview` branch README identifies manuscript source commit `86c197b96481d373bcf5968110889cd8aaf7ec50`, which includes the rule for mechanically shaft-driven process auxiliaries and the brake measurement plane.
+- Updated the root README, canonical project context, and Phase 07 preview record. No visual inspection was performed under issue #22.
