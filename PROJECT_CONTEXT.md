@@ -85,9 +85,11 @@ How does the temperature of pretreated WCO immediately upstream of the burner at
 
 ### Outcomes
 
-**Primary outcomes**
-- Brake/shaft power delivered by the steam expander under a defined mechanical load.
-- Steady-state system fuel-to-shaft efficiency, including every fuel and active external auxiliary electrical input within the same synchronized measurement window.
+**Primary outcome**
+- Maximum sustained brake/shaft power delivered by the steam expander across the same predeclared brake-load sweep at each WCO-temperature treatment.
+
+**Secondary outcome**
+- Steady-state system fuel-to-shaft efficiency at the corresponding maximum-power point, including every fuel and active external auxiliary electrical input within the same synchronized measurement window.
 
 **Supporting outcomes**
 - Steam-generation/consumption rate and measured steam pressure, temperature, and state.
@@ -171,7 +173,7 @@ All energy-rate terms must use compatible units. Include measured external auxil
 
 ### Statistical treatment
 
-Calculate the primary outcomes for each independent run, then report individual values, descriptive repeatability (mean, standard deviation/range), and propagated measurement uncertainty. Plot outcomes against actual measured WCO inlet temperature and report absolute/percentage changes with uncertainty. Formal inference (regression or group comparison) is conditional, not mandatory: use it only if the final question requires population-level generalization and the number/design of independent runs support it. Do not prescribe ANOVA, multiplicity correction, or a generic power-analysis sample size before pilot data and the final design exist. If the run count is small, present an engineering characterization with explicit limitations rather than a p-value-driven conclusion.
+Calculate the primary and secondary outcomes for each independent run, then report individual values, descriptive repeatability (mean, standard deviation/range), and propagated measurement uncertainty. Plot outcomes against actual measured WCO inlet temperature and report absolute/percentage changes with uncertainty. Formal inference (regression or group comparison) is conditional, not mandatory: use it only if the final question requires population-level generalization and the number/design of independent runs support it. Do not prescribe ANOVA, multiplicity correction, or a generic power-analysis sample size before pilot data and the final design exist. If the run count is small, present an engineering characterization with explicit limitations rather than a p-value-driven conclusion.
 
 ---
 
