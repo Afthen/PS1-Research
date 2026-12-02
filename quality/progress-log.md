@@ -492,3 +492,14 @@ This file is the durable, chronological record of meaningful repository work. Ke
 - Located the official DGIP 2025 patent bulletin entry for PT Kilang Pertamina International Unit VI Balongan application S00202508665 (publication 2025/S/02887). It discloses electric preheating of filtered WCO above 200 °C, vaporization, blower-fed air, and a burner with reported 600–800 °C flame. Inventor Andromedo Cahyo Purnomo also appears in the UNTAG Cirebon 2025 preheater thesis cluster. Full patent specification and legal status remain unverified.
 - Replaced Irawan et al. (2025, 2026) with Siricharoenpanich et al. (2026) and Feri et al. (2025) in Chapter II. International RRL count remains 12; bibliography remains 38.
 - The gap is now narrower: the system concept of used-vegetable-oil steam generation and a WCO-capable 2 bar boiler design both exist. The remaining candidate is controlled experimental validation of WCO as the actual fuel in a pressure-rated boiler, with measured upstream fuel temperature, controlled mass flow, measured steam pressure/output, and auxiliary-energy-inclusive efficiency. This is still provisional; exact integrated experimental prior art must be searched before any novelty claim.
+
+
+## 2026-12-02 — Complete lean RRL pruning (researcher issue #12)
+
+- Audited every current Chapter II row against full-text access, technical relevance, and actual use in the argument.
+- Removed Bitang et al. (2021) (restricted BSEd thesis), Catao et al. (2023) (restricted full text), Javier et al. (2024) (abstract-only project record), Durante et al. (2023) (abstract-only grey literature), Sabeniano et al. (2018) (adjacent multi-fuel design), Nur Ichsan (2023) (restricted detailed results), and Fernanda et al. (2026) (adjacent design with unresolved fuel/geometry calculations) from the manuscript and bibliography.
+- Demoted Ali (2024), Kaushik and Muthukumar (2020), Feri et al. (2025), Gaitan et al. (2024), and the DOST-PCIEERD project listing to a concise transparency note; their evidence limitations are explicit and no findings are inferred beyond accessible records.
+- Retained 8 Philippine/local and 7 international core studies/reports. Each retained source has full text or sufficiently detailed technical content inspected and materially supports feedstock context, design, variables, methods, measurement, performance comparison, or the gap.
+- The manuscript bibliography now contains 31 entries. The old 13/12 and 38-entry counts are superseded by the 8/7 core RRL and 31-entry bibliography. Rozzia et al. (2011) remains only as a methodology reference for steam calorimetry, outside the RRL and recency count.
+- Updated the RRL balance audit, citation-audit scope, manuscript audit, master execution plan, README dashboard, and PROJECT_CONTEXT.
+- Latest Typst build and exact-PDF visual review after pruning remain pending.
