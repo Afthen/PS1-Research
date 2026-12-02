@@ -31,3 +31,11 @@ This file is the durable, chronological record of meaningful repository work. Ke
 - Clarified the controlled-variable table to require a predeclared tolerance, not merely a nominally constant volumetric pump setting.
 - Updated M-01 to partially addressed but still S1/open: no pump/controller has yet been selected or validated. The method is a candidate, not a confirmed apparatus capability.
 - Next verification: obtain actual pump curve/material/temperature/pressure ratings, load-cell capacity and resolution, controller response, and bench-test data before claiming fuel mass-flow control is achieved.
+
+
+## 2026-12-02 — Remove contradictory fixed replicate target
+
+- Found and corrected a stale Research Design paragraph that still prescribed at least three trials per temperature and preferred five, contradicting the later power-analysis requirement.
+- The definitive replicate count is now exclusively determined by an a priori power analysis using pilot variance, a pre-specified practically meaningful effect, three treatment groups, and adjustment for two primary outcomes.
+- Independent trial definition now explicitly requires a separate startup–steady-state–shutdown cycle after documented return to starting conditions. Repeated readings within a run are not independent replicates.
+- Updated M-04. It remains S1/open until pilot variance, practical effect size, final power calculation, and adviser/statistician approval are available.
