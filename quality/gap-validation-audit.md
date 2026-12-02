@@ -371,3 +371,12 @@ Its emissions conclusions require strict qualification. The CO sensor specificat
 The full *Journal of Applied Engineering Science* paper (DOI 10.5937/jaes0-48185) reports conventional, ring-preheated, and ring-plus-spiral-preheated stoves using filtered used motor-vehicle oil. Reported efficiencies are 45.76%, 50.28%, and 55.52%; steam production is 1.801, 1.859, and 1.921 g/s. It does not report measured numerical fuel-inlet temperatures or vary temperature independently; the factor is preheater geometry. Its 9.76% improvement statement is a percentage-point difference, not a relative percentage increase.
 
 **Gap disposition:** This source confirms that waste-oil stove preheating hardware and steam output have prior art, but it is not WCO and does not demonstrate controlled WCO inlet-temperature effects. Keep it as internal adjacent prior art, not a core RRL source or a WCO performance benchmark.
+
+ 
+## 2026-12-02 — M-88 (S1): Fernanda et al. (2026) describes a waste-oil-fired steam-jet burner, but not a validated boiler or shaft expander
+
+The full 14-page issue PDF (DOI 10.21070/ijins.v26i4.2128) describes a 40 cm cubic boiler fired by used motor oil, with steam routed through a nozzle to induce combustion airflow instead of a blower/compressor. It is design/calculation work, not an experimental validation. It is not specifically WCO and does not produce shaft power.
+
+The paper is important adjacent prior art but its numerical design is not reliable as a benchmark: it assumes 100 °C/1 atm vaporization while specifying 2 bar working pressure; states ΔT = 75 °C but uses 25 °C in the heat-duty calculations; reports 38.382 kW duty and 1.2 kg/h fuel consumption despite its own 38 MJ/kg LHV and 60% assumed efficiency requiring about 6.06 kg/h; and applies a cylindrical-shell equation to a cubic vessel, calculating 2.14 mm wall thickness including corrosion allowance but specifying 2 mm plate. No pressure test or code compliance evidence is provided. The 531 m/s nozzle velocity is simulated, not measured.
+
+**Gap disposition:** This source prevents any claim that steam-jet assistance of waste-oil combustion is unprecedented. It does not close the candidate gap for a WCO-fired steam expander with direct shaft measurement, controlled inlet-temperature effects, or auxiliary-inclusive fuel-to-shaft efficiency. Do not use its design calculations or claimed safety as validated evidence.
