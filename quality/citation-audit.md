@@ -110,3 +110,6 @@ The existence and text of Rule 1160 and RA 8495 are verified against the Supreme
 - The RRL source count is 8 Philippine/local to 7 international core studies; the transparency-note records are not counted.
 
 This reconciliation is a bibliography/citation presence check, not a substitute for the remaining claim-by-claim technical evidence audit.
+
+
+| JP2004190935A (2004) | Full Google Patents publication text inspected. Published 8 July 2004; Japanese application JP2002358926A filed 11 December 2002; inventors Nobuo Morimoto, Nobuaki Shimizu, Shigeru Nozawa, Hiroshi Ishizaka, and Kazuki Kobayashi; original assignee Babcock Hitachi KK. Claims cover vegetable-oil/WCO and heavy-oil supply/blending/switching, exhaust catalyst/filter, and boiler or diesel-engine combustion. Detailed embodiment is a diesel generator; description §54 separately states that steam from a boiler may drive a steam turbine/generator. This is patent disclosure, not experimental validation. Google legal status is not treated as a legal conclusion. | https://patents.google.com/patent/JP2004190935A/en |
