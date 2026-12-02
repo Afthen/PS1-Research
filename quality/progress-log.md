@@ -1081,3 +1081,10 @@ Commits: README `b3d95967055d4b034574dc1243bc68c1bcb8eb0f`; cost register `ebb86
 - The study varies primary AFR, not WCO inlet temperature. Its reported 224 °C maximum is nozzle-region temperature, not a controlled WCO inlet treatment upstream of the atomizer.
 - Updated the claim-evidence matrix, citation audit, manuscript audit, gap audit, and source-search log. The Chapter II Hikmah row now distinguishes nozzle-region temperature from a controlled WCO inlet-temperature factor. No RRL count or bibliography change. Typst CI run 46863756828 compiled all .typ sources and published the refreshed proposal PDF preview successfully.
 - This prevents overclaiming that no previous WCO burner study measured temperature at any location.
+
+
+## 2026-12-02 — Correction to M-91 source-set selection
+
+- The initial M-91 entry recorded Nugroho et al. (2021) as a proposed replacement for Asmoro et al. (2025). A subsequent row-by-row utility comparison reversed that provisional selection before any manuscript change: Nugroho's steam is a combustion aid rather than measured useful steam, and its operating data are incomplete/inconsistent. Asmoro's measured 430.1 W auxiliary electrical consumption more directly supports the revised auxiliary-inclusive fuel-to-shaft boundary.
+- Final disposition: retain Asmoro in the 7-source international core; keep Nugroho internal-only. The 8-local/7-international balance and 31-entry bibliography remain unchanged. No manuscript citation or bibliography entry was changed in this comparison.
+- Reconciled the README-referenced project context, master plan, RRL balance audit, claim-evidence matrix, citation audit, gap audit, and manuscript audit. The earlier M-91 progress entry remains as a historical record of the provisional decision; this correction is the final status.
