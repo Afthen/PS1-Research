@@ -561,3 +561,8 @@ M-145 budget impact: the current partial three-point service allowance includes 
 ### 2026-12-03 — USM-KCC used-oil micro-steam-generator lead
 
 A two-page third-party preview exposes a high-priority local lead: Churchill C. Lacumbo, BSEE, USM-KCC, *Design and Development of Used Oil-Powered Stove with Built in Off-Grid Micro Steam Generator*. The embedded title page names USM-KCC, while College Sidekick metadata says University of St Thomas; the 23-page copy may be a research outline, is unauthenticated, and only its first two pages are visible. The preview describes used engine oil and cooking oil, a boiler, micro-steam motor, and generator. The official USM library page lists an OPAC, but it was inaccessible in this check. Public-only retrieval remains exhausted; no researcher outreach is requested, per [issue #9](https://github.com/Afthen/PS1-Research/issues/9). Keep this as an internal prior-art risk only; do not cite or use performance claims until authenticated. No national-absence/firstness claim is allowed while unresolved.
+
+
+### 2026-12-03 — M-146 Thillen patent preheat range made explicit
+
+The manuscript now states that Thillen (2012) discloses a 120–160 °C liquid-fuel preheater to assist atomization. This is a design specification, not an experimentally validated WCO optimum or controlled temperature-response result. The thesis continues to disclaim novelty for WCO preheating and the integrated external-combustion steam-power architecture; its bounded contribution remains measured atomizer-inlet temperature versus direct sustained shaft power with matched fuel/auxiliary energy accounting. Thillen was already in the bibliography, so no new reference was added.
