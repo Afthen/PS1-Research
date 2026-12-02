@@ -607,3 +607,10 @@ The full *E3S Web of Conferences* article by Simpao et al. (2026), DOI 10.1051/e
 - The 50:50 blend HHV of 40 MJ/kg is estimated by averaging 38 and 42 MJ/kg values for the individual fuels; it is not reported as a measured blend calorific value.
 
 **Disposition:** Retain as a local raw-WCO burner/WBT comparator. Do not repeat its CO reduction, WHO-threshold, or cookstove-tier claims as validated results. Treat its thermal-efficiency values as indicative only because the blend HHV is estimated. It does not measure steam or shaft output and does not vary measured burner-inlet WCO temperature.
+
+ 
+### M-87 — S2: Sudarno et al. (2024) demonstrates used-motor-oil stove preheating, not WCO inlet-temperature control
+
+The full *Journal of Applied Engineering Science* article (DOI 10.5937/jaes0-48185) was inspected. It explicitly identifies its fuel as used motor-vehicle oil, filtered through three layers of cotton cloth. It compares a conventional stove, a ring preheater, and a ring-plus-spiral preheater, reporting 45.76%, 50.28%, and 55.52% efficiency and steam production of 1.801, 1.859, and 1.921 g/s. The paper does not report a numerical measured fuel-inlet temperature or a temperature-controlled treatment series; its experimental factor is preheater geometry. Its stated 9.76% improvement is the difference in percentage points (55.52 − 45.76), not a 9.76% relative increase.
+
+**Disposition:** Important adjacent prior art for preheater geometry and waste-oil stove performance, but not a WCO study. Keep internal to gap validation; do not count it in the 8-local/7-international core RRL or claim it establishes a WCO preheat setpoint or measured WCO temperature response.
