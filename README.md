@@ -15,7 +15,7 @@ A mechanical-engineering research proposal for a controlled experiment using one
 | **Research output** | Measured mechanical shaft power under a brake/dynamometer load; **no generator** |
 | **Independent variable** | Measured WCO temperature immediately upstream of the atomizer |
 | **Primary outcomes** | Brake/shaft power and fuel-to-shaft efficiency |
-| **Core RRL** | 8 Philippine/local + 7 international studies; 31 bibliography entries |
+| **Core RRL** | 8 Philippine/local + 7 international studies; 33 bibliography entries |
 | **Hard budget** | ₱40,000 total; conservative 2× rule gives ≤₱20,000 base-case |
 | **Facility status** | Unverified; EARIST inventory/access is the main researcher-side blocker |
 | **Submission readiness** | **Not ready** — manuscript still describes steam as the final useful output |
@@ -52,7 +52,7 @@ See the [gap-validation audit](quality/gap-validation-audit.md), [RRL balance au
 
 ## Current priorities
 
-1. **Phase 04 — evidence integrity:** finish claim-by-claim verification of the 31 retained references and finalize the narrow research gap.
+1. **Phase 04 — evidence integrity:** finish claim-by-claim verification of the 33 retained references and finalize the narrow research gap.
 2. **Facility/budget gate — issue [#15](https://github.com/Afthen/PS1-Research/issues/15):** verify EARIST inventory/access and whether ITDI CED can support a safe, affordable test. No inquiry has been sent.
 3. **Phase 03 — engineering feasibility:** verify expander, brake/torque/speed measurement, fuel mass-flow control, steam state/flow, uncertainty, and the PME/DOLE route.
 4. **Phase 05/06:** revise the manuscript as one coherent scope change only after the evidence and feasibility gates; then complete adversarial and visual review.
