@@ -32,6 +32,9 @@ Project Study 1 research repository for the design, fabrication, and experimenta
 | **Partial three-point planning allowance** | **₱14,283** |
 
 **Important:** This is a partial estimate, not the total prototype budget.
+ 
+A narrower **candidate** characterization/calibration bundle removes density and acid-value tests (if gravimetric fuel delivery is used and acidity is not a study variable) while retaining three-point viscosity, moisture, flash point, HHV, CHN for LHV derivation, and the calibrated inlet-temperature channel. Its provisional partial allowance is **₱13,248 including a 15% reserve**, leaving **₱6,752** of the ₱20,000 base-case limit for every other apparatus, measurement, fabrication, inspection, transport, and facility cost. This is only a budget sensitivity case; ITDI must confirm method suitability and per-temperature fees. It still does not make a purchased pressure-system scenario feasible.
+
 
 The ₱14,283 figure provisionally includes a three-point WCO-viscosity screening allowance; ITDI must confirm whether the ₱840 Brookfield fee is charged per temperature point. A conditional expanded calibration scenario adds ITDI NMD fees for one load cell/proving ring, pressure gauge, and tachometer to the temperature-channel allowance. Combined with the three-point characterization scenario, this gives a **₱22,994.25 partial service allowance** including a 15% reserve. The selected instrument types/ranges must be accepted by DOST before treating this as a quote; power-analyzer and flowmeter calibration remain unpriced. These figures exclude the apparatus itself.
 
