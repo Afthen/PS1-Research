@@ -277,7 +277,7 @@ The Philippine studies below are grouped by their contribution to the proposed w
   
   
   
-  [Simpao et al. (2026), University of Southeastern Philippines], [Compared WCO, waste engine oil, and a 50:50 blend in a commercial TOYA stove; assessed WBT performance, combustion, and emissions.], [Recent local waste-oil stove study; no WCO temperature factor or steam output; household-collected WCO.],
+  [Simpao et al. (2026), University of Southeastern Philippines], [Compared WCO, waste engine oil, and a 50:50 blend in a commercial TOYA stove; assessed WBT performance, combustion, and emissions.], [Recent local raw-WCO burner/WBT study; no WCO temperature factor or steam output. Reported CO values are below the sensor's stated ±100 ppm accuracy, and 15-minute PM samples are not comparable to 24-hour WHO limits.],
   )
 }
 #set text(size: 12pt)
