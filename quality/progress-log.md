@@ -434,3 +434,12 @@ This file is the durable, chronological record of meaningful repository work. Ke
 - Expanded the UNTAG Cirebon prior-art search. Official repository abstracts/indexes identify the WCO-preheater records by Wibowo and Marwanto, with Purnomo index-only, plus adjacent mini-PLTU records by Wiguna, Komaruddin, and Subagja. Full-text access and possible project-lineage overlap remain unresolved; the three mini-PLTU records are not counted as independent studies or added to Chapter II.
 - Reconciled the manuscript bibliography count to 37 (the README previously said 38, PROJECT_CONTEXT 39, and citation audit 36). The Chapter II count remains 15 Philippine/local records to 12 international works. No bibliography or RRL entry was added in this pass.
 - Updated the unverified-lead register, claim-evidence matrix, citation audit, RRL balance audit, master plan, project context, and README. The working branch remains research-hardening; no merge or PR was created.
+
+
+## 2026-12-02 — Evidence-qualified RRL count and catalogue-only claim correction
+
+- Rechecked the local RRL row count against the researcher's requirement that actual Philippine/local studies outnumber international studies. The 15 displayed local records comprise 13 studies/reports, one DOST-PCIEERD funded project listing, and one catalogue-only Gaitan et al. (2024) thesis record.
+- The two non-study contextual records are now reported separately rather than included in the completed-study count. The defensible substantive balance is **13 local studies/reports to 12 international studies**; the local majority remains one.
+- Corrected Chapter I so the documented Namoco et al. (2017) pressurized-stove experiment is not conflated with the catalogue-only ISAT U Gaitan thesis. The latter is retained as evidence of a local thesis record only; no apparatus or results are inferred.
+- Narrowed the gap wording: the ISAT U full text remains unavailable, the USM lead is unauthenticated and excluded from the verified evidence set, and no claim that no similar Philippine work exists is permitted.
+- Updated README, PROJECT_CONTEXT, master plan, RRL balance audit, claim-evidence matrix, and manuscript audit. Manuscript correction commit: 88f47ccebc1c4a3235ab9dd5b0aba17738268ead.
