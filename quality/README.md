@@ -13,6 +13,7 @@ This directory contains review records, not substitutes for the manuscript or so
 Findings should be updated in place when corrected. Every material finding should identify the affected manuscript location, severity, evidence, corrective action, and verification status.
 
 - `claim-evidence-matrix.md`: what each source actually supports and what it does not establish.
+- `gap-validation-audit.md`: falsifiable gap hypothesis, closest prior art, search protocol, stop rule, and pivot criteria; includes pre-cutoff prior art excluded from the RRL.
 
 - `unverified-literature-leads.md`: potentially relevant grey-literature items that must be authenticated before citation.
 
