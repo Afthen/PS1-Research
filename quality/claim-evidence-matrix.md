@@ -70,7 +70,12 @@
 
 A third-party mirror exposes an excerpt of a document titled *Design and Development of Used Oil-Powered Stove with Built In Off-Grid Micro Steam Generator*, attributed in the document text to Churchill C. Lacumbo and a BS Electrical Engineering thesis at the University of Southern Mindanao–Kidapawan City Campus. The mirror metadata inconsistently lists University of St. Thomas and a different course; no authenticated official catalogue record or full text was located in the public-source search. The excerpt is not authenticated. The researcher cannot contact USM, and no outreach is requested. **Disposition:** exclude from the RRL, bibliography, and technical claims; retain only as an unresolved internal prior-art risk. Do not cite the mirror or claim that no similar Philippine work exists. See issue #9 (closed) and quality/unverified-literature-leads.md.
 
-## Outstanding source checks
+## M-98 — lower/net calorific value calculation and reporting basis
+
+| Source | Evidence inspected | Permitted use / limitation |
+|---|---|---|
+| UK Department for Energy Security and Net Zero, CHPQA Guidance Note 29 v3 (2026), *Alternative Fuels — Energy Inputs*, GN29.1–GN29.2, GN29.7–GN29.12, pp. 1–4. https://assets.publishing.service.gov.uk/media/699f53dd6457311dafbbcd17/chpqa-guidance-note-29-alternative-fuels-energy-inputs.pdf | Official guidance states that bomb calorimetry determines gross calorific value (GCV/HHV) for solid and liquid fuels; net calorific value (NCV/LHV) is derived. It gives `NCV_dry = GCV_dry − (2.442 × 8.936 × H_dry)/100` and `NCV_ar = NCV_dry × (100 − m_ar)/100 − 2.442 × m_ar/100`, where H and moisture are mass percentages on dry and as-received bases. It also gives `GCV_dry = GCV_ar × 100/(100 − m_ar)` when conversion from as-received GCV is needed. | Supports the calculation structure, explicit basis conversions, and need for measured hydrogen/moisture; does not validate a specific calorimetry/elemental-analysis method for raw WCO. Use only after the laboratory confirms sample preparation, method suitability, and reported basis. No literature hydrogen assumption or double moisture correction. |
+
 
 1. Obtain and inspect the full text of Fernanda et al. (2026) to reconcile the abstract's reported steam rate, heating power, and fuel-consumption rate.
 2. Verify the full method and instrument details in Wirawan et al. (2017), especially the provenance and test method for the cited 309 °C flash point.
