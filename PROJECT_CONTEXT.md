@@ -533,3 +533,8 @@ The manuscript safety section now explicitly covers guarding of the expander sha
 ### M-112 — Independent preheater overtemperature protection (2 December 2026)
 
 The manuscript now requires an independent preheater overtemperature cutout separate from the normal controller, a fail-safe fuel shutoff, and stop/trip criteria for sensor failure and loss of fuel flow while heating. This does not set a safe operating temperature. Actual cutout sensor, setpoint, reset logic, interlocks, heater/fuel-delivery architecture, and qualified PME/process-safety review remain open.
+
+
+### M-113 — Mechanical auxiliary/shaft measurement-plane boundary (2 December 2026)
+
+The manuscript now requires any mechanically shaft-driven process auxiliary to be reconciled with the brake measurement plane: measure net shaft output downstream of the auxiliary takeoff, or quantify and subtract the mechanical auxiliary demand from gross shaft power. Do not count mechanically consumed shaft power as useful output. No shaft-driven auxiliary is assumed; the final drivetrain and measurement plane remain equipment-dependent.
