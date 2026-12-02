@@ -217,3 +217,14 @@ Official references: FY2025 PMR https://itdi.dost.gov.ph/images/BidsandAwards/Pr
 
 Publisher PDFs: Yani https://ojs.ummetro.ac.id/index.php/turbo/article/download/711/pdf ; Chore https://inpressco.com/wp-content/uploads/2017/11/Paper61979-1985.pdf ; Marbun https://www.e-journals.irapublishing.com/index.php/IRAJTMA/article/download/204/246.
 
+### 2026-12-02 — PNJ/Badak LNG waste-burner steam-turbine cluster
+
+| Source | Access / verified information | Disposition |
+|---|---|---|
+| Alit, Rahman & Ibrahim (2022), Prosiding Seminar Nasional Teknik Mesin PNJ, pp. 1223–1232 | Official full paper accessible: https://prosiding.pnj.ac.id/sntm/article/download/174/175/216. Describes a waste-burner/steam-generator/superheater/turbocharger-turbine/generator system built at LNG Academy/PT Badak NGL. Design: 15 barg, 4 L batch water, paper/waste feed 0.25 kg/min, biodiesel feed 1 L/h. Valve-opening test: 7–11 barg inlet, 398–515 °C, 0.742–0.902 g/s; optimum 10 barg, 0.886 g/s, calculated 421.011 W. | Full-text direct prior art for waste-burner → pressurized steam → turbine/generator and valve/flow optimization. Power is calculated as ṁ(h₁−h₂), not measured shaft torque × rpm. No direct shaft power or measured electrical output in the proceedings paper. Do not use 421 W as actual mechanical output. |
+| Mpu Alit (2022), PNJ thesis record | Official repository abstract reports 37 W “actual power” at 10 barg and 0.886 g/s. Chapters 2–4 are restricted to PNJ; output measurement method cannot be checked. | Related thesis/publication lineage; do not combine 37 W with 421 W or assume they share the same measurement boundary. |
+| Raden Mirza Gading Kandiawan (2022), PNJ thesis record | Official repository abstract describes a waste-burner hybrid steam generator with steam ejector using biodiesel produced from used cooking oil; paper waste is incinerated. Full methods/results restricted. | Strong adjacent prior-art lead for WCO-derived biodiesel in a waste-burner/steam-generator system, but not raw WCO direct firing and not verified shaft power. |
+| Jerry Farhan (2022), PNJ thesis record | Official repository abstract describes PID control of a mini steam power plant using incinerator waste heat; full technical chapters restricted. | Related project-cluster record; not independent replication until shared apparatus/data lineage is authenticated. |
+
+The 15 kg/h paper-waste feed and 1 L/h biodiesel feed suggest a single Badak LNG/PNJ project lineage. Treat the records as one cluster, not three independent studies. This is essential contextual prior art and must prevent broad first-of-kind claims, but the restricted thesis abstracts are not counted as completed full-text RRL studies.
+
