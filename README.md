@@ -10,7 +10,7 @@ A mechanical-engineering research proposal for a controlled experiment using one
 |---|---|
 | **Working branch** | `research-hardening` — not merged |
 | **Master execution plan** | [Phase tracker, dependencies, and exit criteria](quality/master-execution-plan.md) |
-| **Branch inactivity alerts** | [GitHub Actions workflow](.github/workflows/branch-inactivity.yml) — adaptive push quiet period; the last completed run reported **150 seconds** from five owner ratings. One additional 👍 was added after that run and will be incorporated on the next trigger (60–600 s bounds). GitHub-native mention verified in run [46872047673](https://github.com/Afthen/PS1-Research/actions/runs/46872047673). The 5-minute all-branch fallback is in [PR #24](https://github.com/Afthen/PS1-Research/pull/24), awaiting merge to `main`. |
+| **Branch inactivity alerts** | [GitHub Actions workflow](.github/workflows/branch-inactivity.yml) — adaptive push quiet period; the latest observed bot alert reported **140 seconds** from six owner reactions (4 👍, 2 👎); the threshold is recalculated from the latest 10 reactions on every push or scheduled trigger (60–600 s bounds). GitHub-native mention verified in run [46872047673](https://github.com/Afthen/PS1-Research/actions/runs/46872047673). The 5-minute all-branch fallback is in [PR #24](https://github.com/Afthen/PS1-Research/pull/24), awaiting merge to `main`. |
 | **Baseline** | `main`, PR [#1](https://github.com/Afthen/PS1-Research/pull/1) merged |
 | **Manuscript** | [`manuscript/revised_proposal.typ`](manuscript/revised_proposal.typ) — working Chapters I–III proposal |
 | **Latest PDF** | [Open compiled preview](https://github.com/Afthen/PS1-Research/blob/typst-preview/revised_proposal.pdf) |
