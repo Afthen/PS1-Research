@@ -268,8 +268,6 @@ The Philippine studies below are grouped by their contribution to the proposed w
 )
 #set text(size: 12pt)
 
-The local studies establish practical Philippine relevance across WCO collection, conversion equipment, pressurized cooking stoves, and industrial burner development. Their evidence is heterogeneous: the strongest direct raw-WCO burner precedent is Namoco et al. (2017), while several engineering studies convert WCO to biodiesel and therefore cannot be treated as raw-oil combustion tests. The Gaitan thesis and DOST-PCIEERD project require final-report retrieval before their technical details can be used.
-
 #pagebreak()
 == International Literature and Studies
 
@@ -280,7 +278,7 @@ International studies provide additional detail on atomization, burner design, s
 #set text(size: 12pt)
 #table(
   columns: (1.15fr, 2.65fr, 2.2fr),
-  [*Study*], [*Method or reported evidence*], [*Relevance and limitation*],
+  table.header([*Study*], [*Method or reported evidence*], [*Relevance and limitation*]),
   [Lapirattanakun and Charoensuk (2017)], [Developed a porous-media burner operating on waste vegetable oil.], [Burner/flame-stabilization precedent; no controlled burner-inlet temperature or useful-steam output.],
   [Zhao et al. (2020)], [Investigated direct waste-oil combustion in a domestic stove using internal heat recirculation and self-atomization; considered emissions and thermal performance.], [Shows burner architecture affects waste-oil combustion; domestic stove differs from the proposed pressure-steam system.],
   [Gad et al. (2021)], [Examined spray and combustion of light diesel/WCO blends with additives in an industrial boiler combustor.], [Boiler-combustor precedent; blended/additized fuel differs from single-source raw WCO.],
