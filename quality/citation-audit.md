@@ -78,3 +78,8 @@ The existence and text of Rule 1160 and RA 8495 are verified against the Supreme
 2. Confirm the final institutional citation style and apply it consistently.
 3. Add page or section locators for direct quotations, if any are introduced.
 4. Recheck all metadata after the final literature-search expansion.
+
+
+| Catao et al. (2023) | Official University of Mindanao Main repository record and abstract verified; BSChemEng undergraduate thesis on WCO transesterification using KOH-supported durian-peel biochar catalyst; reports 91.08% maximum biodiesel yield. Full PDF is restricted to authenticated users; no direct-burner findings. | https://repository.umindanao.edu.ph/handle/20.500.14045/1916 |
+| DOST-PCIEERD (2024) | Official 2024 list of PCIEERD-funded projects confirms Xavier University–Ateneo de Cagayan project, 1 Feb 2023–31 Jan 2025, to design/fabricate/test waste-oil porous-media burner for food-industry application. Public project record gives objectives and beneficiaries, not technical results. | https://pcieerd.dost.gov.ph/images/pdf/Transparency_Seal/2024/IV/2024_List_of_Projects.pdf |
+| Durante et al. (2023) | Quezon National Agricultural School one-page abstract verified; Diploma in Agricultural Technology research report comparing WCO and LPG in a modified household stove at Pagbilao, Quezon. No test protocol or numerical efficiency data exposed. Treat as grey literature and do not rely on its broad performance claim. | https://qnas.edu.ph/wp-content/uploads/2024/12/Durante-A.A.A.-et-al.-Optimizing-Fuel-Efficiency-A-Comparative-Study-of-Waste-Cooking-Oil-and-Traditional-Fuels-in-Household-Stoves.pdf |
