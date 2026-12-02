@@ -1586,3 +1586,11 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 
 - Re-read the complete open issue #23 thread. Its latest bot alert on `research-hardening` reports a 160-second quiet period based on eight owner feedback reactions; the earlier seven-reaction/130-second value is historical.
 - Updated the README dashboard and Phase 00 notifier record to show the latest observed 160-second threshold. The native five-minute all-branch fallback remains pending PR #24 merge and is not a guaranteed two-minute SLA; no external service or merge was authorized.
+
+
+## 2026-12-02 — Chapter II source-to-claim bounded audit
+
+- Re-read the complete current Chapter II: all 15 core RRL rows, the comparative synthesis, and the transparency note. Cross-checked source-specific methods/results/limitations and quantitative comparator statements against the claim–evidence matrix, citation audit, and RRL-balance register.
+- No unsupported numerical benchmark, source-scope mismatch, or missing evidence-register link requiring a manuscript correction was identified. Existing source limitations remain stated; no core RRL or bibliography changes were made (8 local / 7 international; 38 references).
+- Retained documented author-metadata discrepancies for Hikmah (2022) and Sudarno et al. (2025); manuscript citations follow the publisher-recommended or primary-PDF/official-thesis-supported forms already recorded in the citation audit.
+- M-97's two Chapter I background citations remain deliberately deferred to the post-Phase 03/04 rewrite. M-81 and the remaining design/instrumentation/statistical/safety audit are still open.
