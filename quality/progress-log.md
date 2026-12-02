@@ -1160,3 +1160,10 @@ Commits: README `b3d95967055d4b034574dc1243bc68c1bcb8eb0f`; cost register `ebb86
 ## 2026-12-02 — Branch notifier coverage qualification
 
 GitHub documentation confirms that a push-triggered workflow runs using the workflow file present in the pushed ref/commit. Therefore, the 120-second push-triggered check applies only to branches that contain `.github/workflows/branch-inactivity.yml`; it is not automatically injected into every other branch by merging to `main`. The scheduled/manual scan, once enabled on default branch `main`, enumerates all repository branches and checks their current head SHA. GitHub Actions' shortest supported schedule interval is five minutes, so branches without the workflow file will be detected on a best-effort 5-minute scan (actual alert delay can exceed 2 minutes). The README and master plan now state this limitation explicitly. No workflow logic or branch history was changed by this clarification.
+
+
+## 2026-12-02 — Phase 04.6.3 LHV claim/method consistency finding
+
+- The manuscript calls LHV “measured” in its theory/research questions, but Chapter III actually proposes measuring HHV and deriving LHV from measured hydrogen content and moisture. No conversion equation, reference basis, or HHV/H/moisture reporting basis is specified.
+- Added M-98 to the manuscript audit and made explicit in the remaining Phase 04.6.3 task. In the post-gate rewrite, state the validated laboratory method, basis, equation, reference conditions, and uncertainty; do not label HHV as LHV or assume an unmeasured hydrogen fraction.
+- No manuscript edit was made.
