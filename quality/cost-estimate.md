@@ -50,6 +50,16 @@ These are incremental estimates for a student-built WCO subsystem and measuremen
 
 The line-item ranges overlap by scenario: do not add every maximum blindly. Remove equipment supplied by EARIST, then produce a final bill of materials after the expander, pressure envelope, and instrumentation are selected.
 
+## Price and calibration sources
+
+- DOST-ITDI Testing and Analysis fee schedule (fuel characterization): https://itdi.dost.gov.ph/technical-services-fees/testing-and-analysis/
+- DOST-ITDI National Metrology Division calibration fees (load cells, pressure gauges/transducers, tachometers, thermometers/thermocouples): https://itdi.dost.gov.ph/technical-services-fees/nmd-calibration-fees/
+- DOST-MIRDC in-house testing/calibration services: https://mirdc.dost.gov.ph/in-house-testing-services-2/
+- RS Philippines product catalogue (pressure transmitters, gauges, thermocouples, steam relief valves): https://ph.rs-online.com/
+- element14 Philippines product catalogue (force gauges and instrumentation): https://ph.element14.com/
+
+The RS/element14 figures above are catalogue observations from 2 December 2026, not binding quotations. Marketplace prices for generic load cells/controllers are not accepted as proof of accuracy or suitability for steam service. The final bill of materials must use manufacturer datasheets, range/accuracy specifications, and written supplier quotations.
+
 ## 4. Pressure equipment is the major cost and compliance risk
 
 The steam expander requires a pressure-rated boiler and steam circuit. The system must not use an improvised pressure vessel or a generic low-cost relief valve.
