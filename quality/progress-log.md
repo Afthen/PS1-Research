@@ -2066,3 +2066,12 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 
 - Clarified that the README's ₱13,248 figure is the **trimmed partial** characterization/calibration package, not the ₱14,283 three-point package and not a complete characterization or all-in project estimate. The trimmed package omits density, acid value, insoluble-solids determination, and ash if a daf basis requires conversion.
 - README commit: `b1c01a3974139ea743f1d86a0b013909225102a4`.
+
+
+## 2026-12-03 — Reconcile canonical context and Phase 04 plan through M-142
+
+- Updated `PROJECT_CONTEXT.md` in place to record the M-125–M-142 manuscript/evidence changes, the current 45-entry bibliography, the 8-local/7-international core RRL, the M-142 Polsri prior-art qualification, and the latest published preview source/run. Corrected the unresolved-action wording so the ≤₱20,000 base-case / ≤₱40,000 risk-adjusted budget rule is recorded as the current working interpretation rather than a pending question.
+- Updated `quality/master-execution-plan.md` to the 3 December state and added a consolidated Phase 04.6.3 M-125–M-142 reconciliation. Kept the phase open: sentence-level source verification, final gap acceptance, facility access, statistical framing, and apparatus/safety gates remain unresolved.
+- Rechecked the open issue inbox. Only issue #15 (researcher-side facility/inventory action) and issue #28 (H0/H1 decision) remain open. No new researcher instruction was present.
+- Verification: fetched the updated files after each write; no manuscript source changed, so no new Typst build or visual inspection was claimed. The latest preview remains run [46940625338](https://github.com/Afthen/PS1-Research/actions/runs/46940625338), source commit `9d91f2f5834cc01d22e9219fe3cc979e4a5f9581`.
+- Remaining: continue Phase 04.6.3 sentence-level claim verification; do not close #15 or #28 without the required external confirmation/researcher decision.
