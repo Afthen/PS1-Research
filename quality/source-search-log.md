@@ -481,7 +481,7 @@ The official repository item page for Erik Saputra's 2015 *Prototype Steam Power
 - Disposition: the manuscript's cautious wording is supported, but boiler classification, any student-scale exemption, responsible DOLE office, current application pathway, and actual requirements must be confirmed for the chosen facility/apparatus with DOLE and a licensed PME. No legal conclusion or design permission is inferred from this source check.
 
 
-## 2026-12-02 — Publisher-indexed retrieval refresh for Saputro et al. (2026) (M-100)
+## 2026-12-02 — M-66 publisher-indexed retrieval refresh for Saputro et al. (2026)
 
 **Queries:** Exact DOI 10.1016/j.fuel.2026.138536; exact article title plus full text PDF; publisher and institutional research-output records.
 
@@ -491,4 +491,4 @@ The official repository item page for Erik Saputra's 2015 *Prototype Steam Power
 
 **Limits:** This is diesel/WCO blend internal combustion, not raw-WCO external combustion/boiler/steam-expander. The publisher abstract's 1.07 °C optimum is incompatible with its listed 50–80 °C levels; the printed 4,489.51 kW and 1,612 N·m at 2,779.57 rpm are dimensionally/physically unreconciled. Do not repeat the figures as validated data. No exact-match conclusion is possible without full methods/tables.
 
-**Disposition:** Keep as internal high-priority comparator M-100; it defeats generic novelty around preheating WCO-containing fuels and optimizing their engine torque/power. It does not establish the exact raw-WCO steam-expander shaft-output experiment. Further search is not justified unless a new full-text source or institutional copy appears.
+**Disposition:** Keep as internal high-priority comparator M-66; it defeats generic novelty around preheating WCO-containing fuels and optimizing their engine torque/power. It does not establish the exact raw-WCO steam-expander shaft-output experiment. Further search is not justified unless a new full-text source or institutional copy appears.
