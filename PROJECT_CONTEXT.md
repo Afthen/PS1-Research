@@ -74,7 +74,7 @@ This is the proposed working title for the revised scope; the manuscript has not
 
 ### Central research question
 
-How does the temperature of pretreated WCO immediately upstream of the burner atomizer affect brake shaft power and overall fuel-to-shaft efficiency of an integrated WCO-fired boiler/steam-expander system under a defined mechanical load and controlled fuel mass flow?
+How does the temperature of pretreated WCO immediately upstream of the burner atomizer affect brake shaft power and steady-state system fuel-to-shaft efficiency of an integrated WCO-fired boiler/steam-expander system under a defined mechanical load and controlled fuel mass flow?
 
 ### Experimental factor
 
