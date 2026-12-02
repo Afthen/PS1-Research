@@ -719,3 +719,11 @@ This file is the durable, chronological record of meaningful repository work. Ke
 - The listed Approved Budget for Contract is ₱9,523,809.52 for the complete set; the notice is marked awarded, but the ABC is not the actual awarded price or a component quote. It is not an estimate for this student-built prototype.
 - Added the 90 W benchmark to issue #16, the cost register, shaft-power measurement plan, PROJECT_CONTEXT, and master plan. This gives the researcher a Philippine institutional scale reference between 5–10 W miniature kits and 0.5–1.0 kW trainer plants.
 - Source: https://notices.philgeps.gov.ph/GEPSNONPILOT/Tender/PrintableBidNoticeAbstractUI.aspx?refid=8555570.
+
+
+## 2026-12-02 — MMSU localized dynamometer thesis lead and cost caution
+
+- Found a third-party copy of a 2025 MMSU BSME thesis by Bacunot, Bregaña, Dela Cruz, and Galicia on a localized motorcycle dynamometer using a roller, Prony brake, load cell/HX711, RPM sensor, Arduino, and Excel logging.
+- The copy lists ₱24,355 in materials/equipment cost, including a ₱1,200 load cell, ₱550 Arduino, ₱150 RPM sensor, and ₱100 HX711. This is not a quote or verified final expenditure and is not included in the project budget.
+- The official MMSU OPAC record was not located. The third-party copy contains reviewer comments and unsigned approval dates; the Arduino code uses a 0.20 m torque arm while the results text describes a 1.0 m arm, an unresolved fivefold geometry discrepancy. The load-cell calibration factor is a placeholder.
+- Added to unverified-literature-leads.md and research-cost-estimate.md as an internal Philippine-local design/cost lead only. Do not cite it in the RRL or adopt its cost until the final approved thesis and measurement geometry/calibration are authenticated.
