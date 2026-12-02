@@ -203,3 +203,18 @@ Disposition: Record as adjacent steam-jet/waste-oil burner design prior art, not
 Full 7-page PDF inspected: https://ajarcde-safe-network.org/index.php/index.php/ajarcde/article/download/1479/1199/6355. Publisher metadata gives DOI 10.29165/ajarcde.v11i1.1479; the official SINTA journal profile lists AJARCDE as SINTA 2 and GARUDA independently indexes the article. The article appears online 1 November 2026 in Vol. 11 No. 1 (2027). It tests used lubricating oil (not WCO) in a pool-combustion apparatus with a sealed steam-filled thermal core at 1.0, 1.5, and 2.0 bar. Triplicate flame-temperature means are 395.67, 416.00, and 502.67 °C; reported burning rates are 7.38, 8.10, and 9.02 g/min for 120 g fuel burns.
 
 Evidence limits: the steam is sealed in a thermal core; no steam flow, expansion, or shaft work is measured. Heat flux, fuel-surface temperature, and transient thermal response are not measured; the authors explicitly acknowledge that causal heat-transfer mechanisms remain hypotheses. Pressure gauge/absolute reference, gauge accuracy/calibration, and sensor placement/calibration are not described. The three replicates are summarized without SD/uncertainty. Publisher HTML pages displayed unrelated injected spam links in navigation; the article record is corroborated through SINTA/GARUDA, and the PDF content was inspected. Treat as internal adjacent prior art only, not as a validated pressure/safety benchmark or WCO inlet-temperature study.
+
+ 
+### Firiski et al. (2024) — built used-motor-oil steam-pressure stove (full text; internal-only)
+
+Full 8-page publisher PDF inspected: https://ejournal.unesa.ac.id/index.php/jurnal-rekayasa-mesin/article/download/65130/52397. Publisher issue page identifies *Jurnal Rekayasa Mesin*, Vol. 9 No. 3 (December 2024), pp. 380–387, DOI 10.26740/jrm.v9i03.65130. UNESA repository also lists a 2025 D4 thesis with the same title/author lineage; treat these as one project lineage, not independent studies. The prototype burns used Honda AHM MPX2 10W-30 motor oil, uses a sealed water/steam tube and pressure gauge, and tests 8/9/10-hole 2 mm nozzle variants at a stated 2.5 bar while boiling 1 L water with 800 mL used oil. The procedure uses gasoline (Pertalite) to initiate combustion. Fuel is used motor oil, not WCO.
+
+Critical technical/data issues:
+- The article claims steam increases oxygen content; steam does not add oxygen to the combustion air.
+- The orifice calculation yields (Q_{th}=7.54\times10^{-5}\,m^3/s), then incorrectly restates it as 0.00754 m³/s and uses 0.00754 as a velocity. It applies water density to a steam-flow calculation. The body reports 0.0136 kg/s while the conclusion reports 5.4 kg/s.
+- Boiler volume is calculated as 3.14 cm³ using r=0.002 m, but elsewhere the boiler body is stated as 0.0314 m³ (31.4 L).
+- The wall-thickness calculation yields 5.64 µm and is not a credible pressure-vessel design calculation.
+- Raw boiling-time readings do not match the reported averages. From the table: 8 holes = (378.06+381.06+375)/3 = 378.04 s, not 391.02; 9 holes = (271.02+303.06+275.04)/3 = 283.04 s, not 275.04; 10 holes = (247.02+250.02+244.08)/3 = 247.04 s, not 247.02. Abstract and graph also contain conflicting means.
+- No no-steam control, calibrated pressure history, measured steam flow, fuel mass flow, efficiency, emissions, or shaft output is reported.
+
+Disposition: Acknowledge as a built steam-pressure-assisted used-motor-oil burner precedent, but keep it internal-only. Do not adopt its 2.5 bar pressure, flow, boiler volume, wall thickness, or boiling-time claims as validated design evidence. It does not establish WCO combustion or steam-to-shaft power.
