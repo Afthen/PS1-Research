@@ -313,6 +313,7 @@ International studies provide additional detail on atomization, burner design, s
 }
 #set text(size: 12pt)
 
+#pagebreak()
 == Comparative Synthesis
 
 The literature can be compared across four distinct functions:
