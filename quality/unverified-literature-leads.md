@@ -383,3 +383,33 @@ Exact-title/author searches did not locate public abstracts or full texts. The o
 **Critical limitations:** The 2025 copy contains reviewer comments embedded in the text and an unsigned/date-blank approval sheet. The 2024/2025 title and year variants appear to be one project lineage, not separate studies. The 2025 copy contains a 0.20 m versus 1.0 m torque-arm discrepancy in its calculation/design material; its calibration factor and force/load-cell chain are not independently traceable. It tests an internal-combustion motorcycle engine on a roller/Prony-brake dynamometer, not a steam expander. The ₱24,355 appendix cost is not a quote for this project and excludes a pressure-rated boiler/steam expander.
 
 **Disposition:** Retain as an important Philippine-local dynamometer-design lead, but do not cite/count it in the core RRL or use its calibration/results until an official final record is authenticated and the torque-arm/load-cell chain is independently checked. It indicates that low-cost local Prony-brake/load-cell/Arduino dynamometer construction has been attempted; it does not validate the proposed steam-expander measurement system. No researcher contact is requested.
+
+
+## 2026-12-02 — UNTAG Cirebon official-repository WCO-preheater and mini-PLTU abstracts
+
+### Marwanto (2025), WCO stove with preheating — official abstract only
+
+- Repository record: https://eprints.untagcirebon.ac.id/id/eprint/243/ (Universitas 17 Agustus 1945 Cirebon, Other thesis; deposited 22 April 2026).
+- Title: *Pengujian Tungku Pembakaran Berbahan Bakar Minyak Jelantah Dengan Sistem Pemanas Awal* [Testing a Waste-Cooking-Oil-Fueled Stove with a Preheating System].
+- Abstract reports a preheater intended to reduce WCO viscosity/improve atomization; combustion-chamber temperature reaches about 450 °C in about 9 minutes with the preheater active; a 2 L water-boiling test from 34 °C to 100 °C takes 21 minutes; flame reportedly remains stable after the preheater is switched off.
+- No full methods/results tables were retrieved. The abstract gives no numerical measured WCO temperature at the atomizer inlet, fuel mass flow, pressure, steam generation, shaft power, auxiliary-energy balance, calibration, or uncertainty. Do not interpret the 450 °C as WCO temperature; it is stated as chamber temperature.
+- Disposition: strong local adjacent prior-art lead for a preheated raw-WCO stove, but abstract-only and not core RRL. It defeats broad claims that a Philippine WCO stove with a preheating system has never been tested; it does not establish the proposed controlled fuel-inlet-temperature/steam-expander shaft-power experiment.
+
+### Wibowo (2025), WCO stove with preheating — official abstract only
+
+- Repository record: https://eprints.untagcirebon.ac.id/id/eprint/280/ (Universitas 17 Agustus 1945 Cirebon, Other thesis; deposited 4 May 2026).
+- Title: *Desain Rancang Bangun Tungku Pembakaran Berbahan Bakar Minyak Jelantah Dengan Sistem Pemanasan Awal* [Design and Construction of a Waste-Cooking-Oil-Fueled Combustion Furnace with a Preheating System].
+- Abstract describes CAD design, material selection, fabrication, and performance testing. It says preheating accelerates combustion by about 6 minutes to reach a stated “flash point” of 315–330 °C and reports an average combustion temperature of about 450 °C.
+- The abstract's wording does not establish whether 315–330 °C is a measured oil temperature, a claimed WCO flash point, or a mislabelled combustion/preheater temperature. Do not treat it as a verified fuel-inlet setpoint or safe operating range. No numeric fuel mass flow, pressure, steam, shaft power, auxiliary boundary, calibration, or uncertainty is available in the abstract.
+- Disposition: local preheated-WCO furnace design/test lead, abstract-only; not core RRL until full text and measurement points are verified. It reinforces that WCO preheating/furnace construction is not a novelty claim.
+
+### Purnomo (2025), WCO furnace material selection and fabrication — index only
+
+- Repository year index lists Andromedo Cahyo Purnomo (2025), *Pemilihan Bahan Dan Pembuatan Tungku Pembakaran Berbahan Bakar Minyak Jelantah Dengan Sistem Pemanas Awal* [Material Selection and Fabrication of a Waste-Cooking-Oil-Fueled Furnace with a Preheating System]. The individual record/full text was not independently retrieved in this search.
+- Treat as a possible adjacent record, not a separate validated study or independent project lineage until the full record and overlap with Marwanto/Wibowo are checked.
+
+### Subagja (2025) and Wiguna (2025), UNTAG gravity-assisted mini-PLTU prototypes — official abstracts only
+
+- Subagja record: https://eprints.untagcirebon.ac.id/id/eprint/281/. Abstract describes a mini-PLTU prototype using water-gravity energy to provide initial boiler pressure, with boiler, turbine, condenser, heating system, and measuring instruments; target output is approximately 250 W and the abstract claims steam drives a turbine/alternator. No WCO fuel is identified.
+- Wiguna record: https://eprints.untagcirebon.ac.id/id/eprint/157/. Abstract describes a gravity-circulation mini-PLTU with boiler, impulse steam turbine, and permanent-magnet alternator; claims it generated electrical energy but provides no quantified measured output in the accessible abstract. No WCO fuel is identified.
+- These are distinct local steam-system design/build leads unless full-text comparison establishes overlap. The abstracts do not provide direct shaft torque measurement, fuel-to-shaft efficiency, or WCO-fired boiler operation. Keep internal-only; do not cite as WCO prior art or infer validated performance from abstracts.
