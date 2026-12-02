@@ -177,3 +177,31 @@ Third-party copies identify a 2024/2025 Mariano Marcos State University BSME the
 
 Journal context: the journal's official SINTA profile currently lists SINTA 2 and its announcement states the upgraded accreditation is effective from Vol. 9 No. 1 (2025). This is metadata context only; it does not validate the article's methods or results.
 
+## 2026-12-02 — Full-text Indonesian used-lubricating-oil steam/flow-control comparators
+
+Three additional full-text studies were inspected because their titles/abstracts mention steam pressure, steam injection, or fuel-flow control. All explicitly concern **used lubricating oil**, not restaurant WCO.
+
+### Mafruddin et al. (2022) — water-vapor-assisted waste-lubricant stove
+
+The full TURBO paper (Vol. 11 No. 2, 2022; DOI 10.24127/trb.v11i2.2336) identifies the fuel as waste oil from motor-vehicle lubricants. A 150 W blower supplies air; water is heated and steam is injected into the combustion zone. The experiment varies air velocity (9, 10, 11 m/s) and the number of steam holes (8, 9, 10). It reports a maximum 605.6 °C flame temperature and 10.91% stove efficiency at 10 m/s and 10 steam holes.
+
+**Gap relevance:** This is prior art for steam-assisted combustion of waste lubricating oil and interactions between air supply and steam-hole configuration. Steam is an atomization/combustion aid, not a useful steam product. No WCO, steam-to-shaft conversion, shaft torque/power, controlled fuel inlet temperature, or auxiliary-inclusive energy boundary is established.
+
+### Firiski et al. (2024; related UNESA D4 thesis record, 2025) — used-oil stove using steam pressure
+
+The full Jurnal Rekayasa Mesin PDF identifies the fuel as used Honda AHM MPX2 10W-30 motorcycle lubricating oil. A water-filled L-pipe/steam tube supplies steam through 8/9/10 nozzle holes to assist combustion. The paper states 2.5 bar steam pressure and reports boiling 1 L of water with 800 mL used oil; gasoline/pertalite is used for ignition/startup. The varied factor is nozzle-hole count, not steam pressure or fuel temperature. The UNESA repository separately lists a 2025 D4 thesis with the same title and lead author; treat these as one likely project lineage until provenance is checked.
+
+**Source-quality/method caveats:** The PDF header says Vol. XX/No. XX/April 2024 while OJS metadata assigns Vol. 9 No. 3/December 2024. The reported boiling-time means conflict with the three replicate values and with the abstract/graph/conclusion; the mass-flow/orifice calculations contain unit/arithmetic errors; and the plate-thickness calculation gives 5.64 μm from inconsistent inputs. The paper's pressure-boundary calculations are not an acceptable engineering design basis.
+
+**Gap relevance:** It demonstrates steam-assisted combustion of used lubricating oil with an open-vessel water-boiling test, not WCO-fired useful steam output or shaft work. Do not transfer its pressure, calculations, or performance numbers.
+
+### Hafid et al. (2026) — valve opening and fuel delivery in a multi-burner waste-oil stove
+
+The full JTTM paper (Vol. 7 No. 1, 2026; DOI 10.37373/jttm.v7i1.2094) uses SAE 10W-40 used lubricating oil, density 900 kg/m³ and viscosity 0.310 Pa·s, after filtration and sedimentation. A three-burner stove with a 150 W blower varies valve opening (30°, 35°, 40°); volumetric fuel consumption and K-type thermocouple temperatures are measured in three repetitions. It reports unstable/sooty over-fueling at 40° and identifies 35° as the practical compromise.
+
+**Source-quality/method caveats:** AFR is inferred, not measured directly; HHV is assumed at 40 MJ/kg; uncertainty/calibration is not reported. Treat reported heat-release/efficiency magnitudes cautiously.
+
+**Gap relevance:** It supports the engineering importance of metered fuel flow and avoiding over-fueling in high-viscosity waste-oil burners, but is not WCO and has no steam/shaft output.
+
+**Disposition of all three:** Internal adjacent prior-art/method sources only. They do not alter the configuration-specific WCO-fired steam-to-shaft gap candidate and are excluded from the lean core RRL and manuscript bibliography. They reinforce that steam-assisted combustion and waste-oil flow control are not novel in themselves.
+
