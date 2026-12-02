@@ -170,3 +170,13 @@ Official pages: https://itdi.dost.gov.ph/technical-services-fees/nmd-calibration
 
 Publisher article page: https://ajarcde-safe-network.org/index.php/index.php/ajarcde/article/view/1479 ; full PDF: https://ajarcde-safe-network.org/index.php/index.php/ajarcde/article/download/1479/1164/6130 ; SINTA profile: https://sinta.kemdiktisaintek.go.id/journals/profile/9181.
 
+### 2026-12-02 — Full-text review: used-lubricating-oil steam-assisted and flow-control studies
+
+| Source | Full-text evidence | Disposition |
+|---|---|---|
+| Mafruddin et al. (2022), TURBO 11(2), DOI 10.24127/trb.v11i2.2336 | Full PDF identifies waste motor-vehicle lubricating oil as fuel. A 150 W blower supplies air and heated water produces steam injected into the combustion zone. Air velocity (9/10/11 m/s) and steam-hole count (8/9/10) are varied. Maximum reported flame temperature is 605.6 °C and stove efficiency 10.91% at 10 m/s and 10 holes. | Used-lubricant combustion, not WCO. Steam is combustion assistance, not useful steam output. No shaft output or WCO inlet-temperature test. Internal-only prior art. |
+| Firiski et al. (2024; related UNESA D4 thesis record, 2025), Jurnal Rekayasa Mesin 9(3), DOI 10.26740/jrm.v9i03.65130 | Full PDF identifies used Honda AHM MPX2 10W-30 motorcycle oil. A water-filled L-pipe supplies steam through 8/9/10 holes; the paper states 2.5 bar and reports a 1 L water-boiling test using 800 mL used oil, with pertalite/gasoline used for startup. No fuel inlet-temperature or steam-pressure factor is varied. | Not WCO; steam is a combustion aid, not useful steam output. Replicate means conflict with raw values/abstract/graph/conclusion; calculations contain unit/arithmetic errors; pressure-boundary design is not reliable. Treat the 2024 article and 2025 UNESA thesis as one likely lineage; internal-only. |
+| Hafid et al. (2026), JTTM 7(1), DOI 10.37373/jttm.v7i1.2094 | Full PDF uses SAE 10W-40 waste lubricating oil after filtration/sedimentation; a three-burner system with 150 W blower varies valve opening (30°, 35°, 40°). Fuel flow is measured volumetrically and temperatures by K-type thermocouples, three repetitions. It reports over-fueling/soot/unstable flames at 40° and identifies 35° as a practical compromise. | Not WCO, no steam/shaft output. AFR is inferred rather than measured; HHV is assumed at 40 MJ/kg and no uncertainty/calibration is reported. Internal-only comparator for fuel-flow control and over-fueling risk. |
+
+Publisher PDFs: Mafruddin https://ojs.ummetro.ac.id/index.php/turbo/article/download/2336/pdf ; Firiski https://ejournal.unesa.ac.id/index.php/jurnal-rekayasa-mesin/article/download/65130/52397 ; Hafid https://jurnal.sttmcileungsi.ac.id/index.php/jttm/article/download/2094/973/.
+
