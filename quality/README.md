@@ -1,6 +1,7 @@
 # Quality assurance
 
 - `master-execution-plan.md`: canonical hierarchical research-development plan, phase status, exit criteria, and execution rules.
+- `researcher-verification-notes.md`: internal researcher/adviser decisions and verification checklist; deliberately excluded from the submission PDF.
 
 This directory contains review records, not substitutes for the manuscript or source evidence.
 
