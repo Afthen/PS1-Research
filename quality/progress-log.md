@@ -1191,3 +1191,10 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - Rechecked Erik Saputra's Polsri (2015) mini steam-power thesis page. The official page lists Chapters I, II, and V as downloadable but Chapters III (methodology) and IV (results/discussion) as restricted; the PDF files could not be retrieved, so the technical evidence remains abstract-level. Updated the source lead, gap audit, and M-71 access note.
 - Added Awogbemi & Von Kallon (2024) and Khalighi et al. (2025) to the internal claim-evidence matrix for M-97. Added a separate note in the citation audit confirming they are candidate support sources, not yet cited and not part of the current 33-entry bibliography or 8/7 core RRL.
 - No manuscript source was edited; no visual inspection was performed.
+
+
+## 2026-12-02 — M-99 startup/pilot-fuel energy-boundary audit
+
+- The proposed fuel-to-shaft efficiency denominator accounts for WCO chemical input and external auxiliary electricity but does not yet define treatment of ignition, startup, warm-up, or pilot fuel.
+- Added M-99. If the experiment uses kerosene/LPG/diesel/biomass for startup, a start-to-stop cycle efficiency must include that fuel's chemical energy. If the primary metric is steady-state WCO-to-shaft efficiency, the integration window must begin after defined WCO-only steady state and startup fuel/energy must be reported separately.
+- Updated the engineering shaft-power plan and methodology recommendations; added the decision to Phase 04.6.3. No manuscript edit was made.
