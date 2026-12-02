@@ -1222,3 +1222,11 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - Reaction feedback is read at the beginning of each push run and scheduled scan. GitHub does not provide a reliable reaction-added workflow trigger, so a reaction change is applied on the next run; the scheduled fallback checks every five minutes.
 - Alerts still deduplicate by branch + head SHA, mention `@Afthen`, and never modify/delete branches. Push-triggered 100-second checks only apply on branches containing the workflow; repository-wide scheduled coverage requires merge to default branch `main`. No merge was performed.
 - The previous 120-second push threshold is now an adaptive baseline, not the current effective delay. A successful post-update workflow run is still required to validate the new GitHub Actions script.
+
+
+## 2026-12-02 — Adaptive notifier threshold refresh after third 👍
+
+- The researcher added a 👍 reaction to the latest bot alert on issue #23. The feedback window now contains three owner 👍 ratings and no 👎 ratings.
+- The current adaptive threshold is therefore 90 seconds (120-second baseline minus 30 seconds), within the 60–600 second bounds.
+- Updated the working README dashboard, the isolated activation-PR README, the master-plan status, and the project context. Earlier progress entries remain historical snapshots of the threshold at the time they were written.
+- No workflow code changed. The next eligible push/scheduled run will recompute the threshold from the current reactions.
