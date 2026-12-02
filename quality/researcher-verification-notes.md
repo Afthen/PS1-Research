@@ -31,3 +31,6 @@ These items remain unresolved because they require researcher/adviser decisions,
 
 
 20. **Mechanical auxiliaries and shaft measurement plane (M-113).** Confirm whether any process auxiliary is mechanically driven by the expander shaft. If so, ensure the brake measures net useful shaft power downstream of that takeoff or quantify and subtract the auxiliary demand from gross shaft power. Do not count mechanical auxiliary demand as useful output or subtract it twice. The final arrangement remains pending expander/facility selection.
+
+
+21. **Combustion exhaust and workplace atmosphere (M-114).** Capture combustion gases, vapors, and mists at source and discharge them to a safe location away from occupied areas/air intakes. For indoor or near-occupied testing, have qualified OSH personnel approve ventilation and workplace-exposure monitoring; use calibrated ambient CO/other contaminant measurement where warranted, compare against applicable limits, and define stop/evacuation criteria. This is worker-safety monitoring, not an emissions-performance outcome. Do not infer a numeric limit or continuous-monitoring requirement from the proposal.
