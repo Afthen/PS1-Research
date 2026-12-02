@@ -316,3 +316,12 @@ This file is the durable, chronological record of meaningful repository work. Ke
 - Typst CI run 46792176723 succeeded for manuscript commit 6aa3f2dbe3b18f13ef9a8f88b9030698f61bbd7e.
 - Verified `typst-preview` points to that exact source commit and the PDF has been regenerated.
 - The Magnaye et al. (2024) publisher PDF is now inspected; its 55–60 °C WCO preheat is for biodiesel-process pretreatment, not burner operation. M-55 records this distinction.
+
+
+## 2026-12-02 — Compact RRL evidence tables implemented
+
+- Processed inbox issue #2, **[AGENT INBOX] New RRL Format**: Chapter II should not be a wall of prose; use tables, figures, bullets, and concise writing for at-a-glance readability.
+- Rebuilt the RRL as four compact comparative tables: Philippine WCO supply/conversion; Philippine stove/burner/industrial R&D; international conditioning/atomization/burner studies; and international steam-production/steam-assistance studies. Each row separates study/setting, actual method or evidence, and relevance/limitation.
+- Replaced the long prose synthesis with four comparison bullets and a concise provisional gap statement. No figure was inserted because no verified common dataset or original diagram materially improved the comparison; no decorative or copyrighted figures were used.
+- Recounted the actual table entries: **15 Philippine/local records (14 studies/reports plus one funded DOST-PCIEERD project listing) versus 11 international studies**. Sudarno thesis/article and Fernanda preprint/article are counted once per research lineage. The local majority is four records.
+- Manuscript commit: `f9bb23fed9097a108b58c6af65ef8eec49e0fd27`. Typst CI run `46793334245` completed successfully. The `typst-preview` branch README records this exact source SHA. Visual inspection of the rendered PDF remains required.
