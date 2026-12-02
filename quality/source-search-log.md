@@ -257,3 +257,11 @@ The 15 kg/h paper-waste feed and 1 L/h biodiesel feed suggest a single Badak LNG
 - This is strong pre-cutoff architecture prior art but not experimental evidence: no WCO-specific test, measured torque × speed, brake/dynamometer curve, controlled inlet-temperature trial, uncertainty, repeatability, or auxiliary-inclusive fuel-to-shaft balance.
 - Combined with WO2012178081A1, the patent record makes system-architecture novelty untenable. The only candidate gap remains controlled measured WCO inlet temperature versus direct brake/shaft power and fuel-to-shaft performance with explicit auxiliary-energy accounting.
 - Added to gap-validation and claim-evidence audits as internal prior art; not added to core RRL or bibliography.
+
+
+## 2026-12-02 — New adjacent WCO-preheating/shaft-performance article
+
+- Located Saputro, B. A., Khoirina, N., Aji Nugroho, R. A., Richard, R., Wang, W. C., and Surjosatyo, A. (2026), “Optimization of preheated Diesel-Waste cooking oil blend on performance and fuel consumption in 4-Stroke diesel engines using response Surface Methodology,” *Fuel*, 416, 138536. DOI: https://doi.org/10.1016/j.fuel.2026.138536. The NCKU institutional research portal identifies it as a peer-reviewed article published 15 July 2026.
+- Publisher/institutional abstracts describe a four-stroke diesel engine using D100/B25/B50, preheating levels 50–80 °C, and RSM analysis of torque, power, and BSFC. It is relevant to the general preheating-temperature/performance methodology.
+- Full text was not accessible. The abstract reports an optimum at 1.07 °C despite the 50–80 °C tested levels and 4489.51 kW / 1612 Nm at 2779.57 rpm; these values are internally implausible and likely contain unit/decimal errors. No numerical claims are accepted without the full tables.
+- It is an internal-combustion diesel study using WCO/diesel blends, not raw WCO burned in an external burner/boiler feeding a steam expander. Retain as adjacent prior art only; not counted in the 8-local/7-international core RRL or manuscript bibliography pending full-text inspection and a row-by-row utility comparison.
