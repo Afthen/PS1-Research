@@ -1261,3 +1261,11 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 
 - Removed a duplicated JP2009079082A row from the patent prior-art table in `quality/gap-validation-audit.md`; retained one row with the full patent title and the existing technical limitation/disposition.
 - The surrounding narrative and patent-source link remain unchanged. No prior-art conclusion or manuscript content changed.
+
+
+## 2026-12-02 — Provisional gap decision and comparative synthesis status
+
+- Completed the internal comparative synthesis across the closest WCO preheating/engine torque-power, used-vegetable-oil boiler/steam, WCO/kerosene mini-PLTU, and patent prior-art records. The comparison is maintained in `quality/gap-validation-audit.md` and `quality/claim-evidence-matrix.md`; Chapter II integration remains deferred until the single post-gate manuscript rewrite.
+- **Decision:** provisionally retain the narrow, configuration-specific question: measured burner-inlet WCO temperature versus direct brake/shaft power and fuel-to-shaft efficiency in an external-combustion boiler/steam-expander system, with one characterized WCO source, controlled mass flow, defined brake load, and all external auxiliary electrical input included.
+- This is not a final novelty claim. Saputro et al. (2026), Siricharoenpanich et al. (2026), Saputra (2015), patents, and incomplete local records establish substantial partial overlap. No “first-ever” or national-absence claim is permitted. Reopen if an authenticated full text reveals an exact comparator or if facility/safety/budget feasibility fails; adviser approval remains mandatory.
+- Updated `quality/gap-validation-audit.md`, `quality/master-execution-plan.md`, `README.md`, and `PROJECT_CONTEXT.md`. No manuscript content was changed.
