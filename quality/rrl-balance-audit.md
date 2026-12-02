@@ -4,7 +4,7 @@
 **Ten-year cutoff:** 2 December 2016 inclusive  
 **Year-only rule:** Include 2017 onward; exclude 2016 and earlier.  
 **Current Chapter II:** 8 Philippine/local studies or reports and 7 international studies.  
-**Current manuscript bibliography:** 41 entries.  
+**Current manuscript bibliography:** 42 entries.  
 **Status:** Lean-source gate applied. Only sources whose full text or sufficiently detailed technical content was inspected and which materially support the problem, feedstock, design, variables, methods, measurements, performance comparison, or gap remain in the core RRL.
 
 ## Counting and inclusion rules
@@ -62,7 +62,7 @@ These records are retained only in the manuscript's brief transparency note or i
 
 - No core RRL source is dated 2016 or earlier.
 - Older sources retained elsewhere in the manuscript are foundational textbooks, laws, codes, standards, or measurement guidance, not RRL studies.
-- The current manuscript bibliography contains 41 entries; every retained entry must have an in-text use. No screened/excluded source remains in the submission bibliography unless it is explicitly cited in the transparency note.
+- The current manuscript bibliography contains 42 entries; every retained entry must have an in-text use. No screened/excluded source remains in the submission bibliography unless it is explicitly cited in the transparency note.
 - The RRL balance is 8 Philippine/local studies/reports to 7 international studies. This is the actual pursued evidence base, not a target achieved by padding.
 
 ## Remaining verification
@@ -70,7 +70,7 @@ These records are retained only in the manuscript's brief transparency note or i
 1. Complete the citation-to-bibliography reconciliation after pruning; remove any orphaned entries and add no source unless it materially improves the argument.
 2. Finish claim-to-source verification for all eight local and seven international core studies.
 3. Keep catalogue-only, patent-only, and inaccessible prior-art leads in the internal gap audit; do not attribute technical findings to them.
-4. Patent searching has now identified two direct pre-cutoff architectural disclosures (Bassett, US8344528B2/WO2011003032A2; Thillen, WO2012178081A1/US20130001957A1/US9488367B2). System-architecture novelty is withdrawn. Continue searching specifically for empirical controlled WCO-inlet-temperature experiments with direct shaft torque/speed or brake-power measurement in a steam/Rankine system; pivot if such experimental prior art is authenticated. Do not add either patent to the 8/7 core RRL or 38-entry bibliography.
+4. Patent searching has now identified two direct pre-cutoff architectural disclosures (Bassett, US8344528B2/WO2011003032A2; Thillen, WO2012178081A1/US20130001957A1/US9488367B2). System-architecture novelty is withdrawn. Continue searching specifically for empirical controlled WCO-inlet-temperature experiments with direct shaft torque/speed or brake-power measurement in a steam/Rankine system; pivot if such experimental prior art is authenticated. Do not add either patent to the 8/7 core RRL or current 42-entry bibliography.
 
 
 ## Screened international comparator — Alit et al. (2022), not selected for the core RRL
@@ -84,7 +84,7 @@ The study uses a paper-waste incinerator/waste burner, boiler/superheater, and t
 
 **Weerasinghe, R., and Hounsham, S. (2017), *Small Engines as Bottoming Cycle Steam Expanders for Internal Combustion Engines*, Journal of Combustion, 2017, Article ID 1742138.** DOI: https://doi.org/10.1155/2017/1742138. Full open-access paper inspected. It tests small reciprocating and Wankel engines as steam expanders using a custom table-top dynamometer. Torque is measured with an inline transducer, speed/crank angle with an optical encoder, steam pressure/temperature at inlet/outlet/cylinder, and condensate mass/time. Because exhaust steam is wet, the authors use a reheater-based steam-quality analyzer; pressure and temperature alone are insufficient. The study reports tests at 10–15 bar from an industrial steam source and notes small-engine endurance/reliability issues. It is not WCO-fired and is not a combustion-system comparator, but it is a direct international methodology source for expander selection and shaft-power measurement.
 
-**Disposition:** Use primarily as a methods citation for expander testing, inline torque measurement, speed encoding, steam-state measurement, condensate measurement, and the need for steam-quality determination. It need not become a separate Chapter II row unless the final synthesis materially requires it. It is not counted in the current 8-local/7-international RRL or 38-entry bibliography.
+**Disposition:** Use primarily as a methods citation for expander testing, inline torque measurement, speed encoding, steam-state measurement, condensate measurement, and the need for steam-quality determination. It is now cited in the Chapter II comparative synthesis and Chapter III as a methods-only source. It is not counted in the 8-local/7-international core RRL.
 
 ### Candidate Philippine-local addition — MMSU 2025 localized dynamometer (not counted)
 
