@@ -42,6 +42,23 @@ The official catalogue search result establishes that a local BSME thesis with t
 
 The official ISAT U library page is https://library.isatu.edu.ph/ and lists (033) 320-7190 local 218 for the Library Office. No public full text was located. Issue #10 records the optional retrieval request if the researcher has access; if not, no further action is required. Keep the thesis catalogue-only until an authorized full text becomes publicly available; do not infer its pressure, preheater, steam circuit, or results from the title.
 
+## Universitas Lampung 2024 Mechanical Engineering thesis — Ali
+
+**Status: OFFICIAL INSTITUTIONAL RECORD AND PARTIAL THESIS PDF VERIFIED**
+
+- **Author:** Ali Imrhan Febriansyah (repository metadata: Ali, Imrhan Febriansyah)
+- **Title:** *Pengaruh Penggunaan Filter Zeolit pada Minyak Jelantah terhadap Hasil Pembakaran* [Effect of Zeolite Filters in Waste Cooking Oil on Combustion Results]
+- **Program/institution:** S1 Mechanical Engineering, Faculty of Engineering, Universitas Lampung
+- **Year:** 2024; thesis examination date shown as 31 May 2024
+- **Official record:** https://digilib.unila.ac.id/83292/
+- **Accessible institutional PDF:** https://digilib.unila.ac.id/83292/3/digilib%20ali%20imrhan%20tanpa%20pembahasan%20-%20Ali%20Imrhan.pdf
+
+**Inspected content:** The accessible PDF includes the abstract, approval/front matter, Chapters I–III, conclusion, and bibliography, but omits Chapter IV results/discussion. The method describes activated zeolite filtration (200 g zeolite for 1,000 g WCO), 5 L fuel tanks, 500 mL kerosene for startup/preheating and 1,000 mL WCO, manually pressurized fuel tanks at 3, 4, and 5 bar, and a 2 kg open-pot water-boiling test. It records water mass/temperature and flame temperature; the abstract/conclusion report a 10-minute boil and 34.2% WBT thermal efficiency at 5 bar.
+
+**Limits:** The 3–5 bar variable is fuel-tank pressure, not boiler/steam pressure. Steam is not collected or delivered as a pressurized useful output. WCO burner-inlet temperature and fuel mass-flow are not measured as controlled factors; kerosene is used during startup/preheating. No auxiliary electrical-energy balance, uncertainty budget, or clearly defined independent-replicate protocol is documented in the accessible material. The 34.2% value is a reported open-vessel stove WBT result, not a pressurized boiler/system-efficiency benchmark.
+
+**Disposition:** Include as a direct international pressurized-WCO stove and filtration/pressure comparator. It establishes prior art for pressure-stove operation and water-boiling performance; it does not address the proposed burner-inlet-temperature factor or useful pressurized steam output.
+
 ## Universitas Pancasakti Tegal 2023 thesis: WCO and water-vapor-assisted jet stove
 
 **Status: INSTITUTIONAL RECORD VERIFIED — CHAPTERS IV–V RESTRICTED**
@@ -61,7 +78,7 @@ The thesis tests used lubricating oil, WCO, and mixtures with added water vapor.
 **Status: THREE RELATED 2025 RECORDS IDENTIFIED; TWO ABSTRACTS VERIFIED; FULL THESIS TEXTS NOT LOCATED**
 
 - **Wibowo, Cahya Tri (2025):** *Desain Rancang Bangun Tungku Pembakaran Berbahan Bakar Minyak Jelantah Dengan Sistem Pemanasan Awal*. Official record: https://eprints.untagcirebon.ac.id/id/eprint/280/. The abstract describes a WCO-fired stove with preheating and claims a 315–330 °C flash-point range after about six minutes; this is not a validated or safe setpoint and must not be adopted.
-- **Marwanto (2025):** *Pengujian Tungku Pembakaran Berbahan Bakar Minyak Jelantah Dengan Sistem Pemanas Awal*. Official record: https://eprints.untagcirebon.ac.id/id/eprint/243/. The abstract reports a ~450 °C combustion-chamber temperature after about nine minutes and a 21-minute time to boil 2 L of water, but does not report measured WCO inlet temperature or mass flow.
+- **Marwanto (2025):** *Pengujian Tungku Pembakaran Berbahan Bakar Minyak Jelantah Dengan Sistem Pemanas Awal*. Official record: https://eprints.untagcirebon.ac.id/id/eprint/243/. A separately indexed institutional abstract PDF is publicly accessible at https://eprints.untagcirebon.ac.id/id/eprint/243/1/Abstract%20pages%20from%20Laporan%20Tugas%20Akhir%20-%20Final%20-%20Marwanto%20Setiawan.pdf. The abstract reports a ~450 °C combustion-chamber temperature after about nine minutes and a 21-minute time to boil 2 L of water, but does not report measured WCO inlet temperature or mass flow. This verifies the abstract only, not the full thesis.
 - **Purnomo, Andromedo Cahyo (2025):** *Pemilihan Bahan Dan Pembuatan Tungku Pembakaran Berbahan Bakar Minyak Jelantah Dengan Sistem Pemanas Awal*. Listed in the official UNTAG Cirebon 2025 repository index: https://eprints.untagcirebon.ac.id/view/year/2025.html. A dedicated record/abstract was not located; this is index-only and is not counted in the RRL.
 
 These titles may be related components of one stove-development project. The Wibowo and Marwanto abstracts may describe design/fabrication and testing of the same system; do not count them as independent experimental replications until the full documents establish their relationship. Public searches found no downloadable full texts; the official record pages expose abstracts only in indexed results. No researcher contact is currently requested. Compare burner, preheater, actual oil-temperature sensor location, flow control, safety provisions, water-boiling tests, and whether any steam is delivered as useful output.
