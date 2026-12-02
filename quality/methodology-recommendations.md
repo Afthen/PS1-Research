@@ -104,7 +104,7 @@ Flash point alone is not a complete safety limit. Assess hot surfaces, vapor spa
 
 The primary outcomes are **computed engineering quantities**, not quantities to be estimated by ANOVA:
 
-1. For every synchronized torque/speed sample, calculate brake power using (P_b(t)=2\pi N(t)T(t)/60) when (N) is rpm. If speed is recorded in revolutions per second, omit the division by 60. Average the instantaneous power samples over the predeclared steady-state window; do not multiply separately averaged torque and speed when both fluctuate.
+1. For every synchronized torque/speed sample, calculate brake power using \\(P_b(t)=2\\pi N(t)T(t)/60\\) when \\(N\\) is rpm. If speed is recorded in revolutions per second, omit the division by 60. Average the instantaneous power samples over the predeclared steady-state window; do not multiply separately averaged torque and speed when both fluctuate.
 2. For each independent run, calculate fuel-to-shaft efficiency from measured brake power, WCO mass-flow rate, characterized LHV, and measured auxiliary electrical power inside the boundary.
 3. Propagate calibration, resolution, repeatability, and other instrument uncertainties through the power and efficiency calculations. Keep measurement uncertainty separate from run-to-run repeatability.
 
