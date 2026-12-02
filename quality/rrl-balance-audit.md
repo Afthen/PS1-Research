@@ -4,7 +4,7 @@
 **Ten-year cutoff:** 2 December 2016 inclusive  
 **Year-only rule:** Include 2017 onward; exclude 2016 and earlier.  
 **Current Chapter II:** 8 Philippine/local studies or reports and 7 international studies.  
-**Current manuscript bibliography:** 40 entries.  
+**Current manuscript bibliography:** 41 entries.  
 **Status:** Lean-source gate applied. Only sources whose full text or sufficiently detailed technical content was inspected and which materially support the problem, feedstock, design, variables, methods, measurements, performance comparison, or gap remain in the core RRL.
 
 ## Counting and inclusion rules
