@@ -2001,3 +2001,10 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - Added Weerasinghe and Hounsham (2017) to the Chapter II comparative synthesis and Chapter III method discussion. The full open-access paper supports a small steam-expander measurement rig using an inline torque transducer, optical pulse encoder, synchronized steam pressure/temperature acquisition, condensate mass measurement, and a reheater-based wet-steam quality analyzer.
 - Kept the source method-only: it is not WCO combustion evidence, no performance/pressure values are transferred as design targets, and it is not counted in the 8-local/7-international core RRL. Added the reference to the bibliography (42 entries) and updated the evidence/citation/RRL audits.
 - Manuscript source commit: `dade27533567f851f068a3e9e87d8531003226e3`. Typst CI run [46932511954](https://github.com/Afthen/PS1-Research/actions/runs/46932511954) passed compilation, artifact upload (`typst-pdfs`, ID `15633454549`), and preview publication; the preview README matches the source SHA. No visual inspection performed under issue #22.
+
+
+### 2026-12-03 — M-139: localize theoretical-framework citations
+
+- Added targeted citations to the Chapter I claims on temperature-dependent viscosity (Pugazhvadivu & Jeyachandran, 2005), Hagen–Poiseuille flow (White, 2016), atomization/dimensionless groups (Lefebvre & McDonell, 2017), combustion stoichiometry/excess air (Turns, 2012), steam-state properties (IAPWS, 2007), and torque–angular-speed brake power (Çengel et al., 2019).
+- All six references were already present in the bibliography. No new source was added; the 42-entry bibliography and 8-local/7-international core RRL are unchanged.
+- Manuscript source commit: `8f2232bee0363e11c7a1c6f5420f4d659096581f`. Typst CI/provenance verification pending at log entry. No visual inspection performed under issue #22.
