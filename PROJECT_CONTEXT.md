@@ -538,3 +538,8 @@ The manuscript now requires an independent preheater overtemperature cutout sepa
 ### M-113 — Mechanical auxiliary/shaft measurement-plane boundary (2 December 2026)
 
 The manuscript now requires any mechanically shaft-driven process auxiliary to be reconciled with the brake measurement plane: measure net shaft output downstream of the auxiliary takeoff, or quantify and subtract the mechanical auxiliary demand from gross shaft power. Do not count mechanically consumed shaft power as useful output. No shaft-driven auxiliary is assumed; the final drivetrain and measurement plane remain equipment-dependent.
+
+
+### M-115 — Temperature-treatment resolvability (2 December 2026)
+
+The manuscript now requires adjacent WCO atomizer-inlet temperature treatments to be separated sufficiently relative to the combined measurement uncertainty and achievable control variation. If these are comparable to the level spacing, widen the treatments or improve the sensor/control chain before definitive trials. Sensor range, resolution, calibration, and response must suit the selected levels. Numerical T1–T3 remain pending feedstock characterization, equipment limits, and PME/process-safety approval.
