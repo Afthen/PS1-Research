@@ -1925,29 +1925,35 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - Current manuscript source is `780c3ddd52924b6486c6f9dc93155039c60275f3`. No Typst CI run is recorded for the current M-125/M-126/M-127 source; the published PDF remains at M-124 source commit `6f53be72f017030c5f5e16139bee5b987fe4ffd2` and is pending refresh.
 
 
-## 2026-12-02 — M-128 independent boiler high-pressure limit/shutdown
+## 2026-12-02 — M-129 independent boiler high-pressure limit/shutdown
 
 - Clarified that the high-pressure limit/shutdown must use a sensing/control path independent of the normal pressure controller and must fail safe to shut off fuel/heat input. The pre-firing procedure now requires a function test. The relief valve remains a separate mechanical protection device.
 - Updated the instrument table, controlled-variable table, safety section, startup procedure, engineering plan, methodology recommendations, audit, Phase 04 tracker, README, canonical context, and researcher checklist. Setpoint/reset remain subject to code, manufacturer, and licensed PME review.
 - Current manuscript source is `2e65119d29046164e547f1a45c5e7df4ebb53e56`. No Typst CI run is recorded for the M-125–M-128 source; the published PDF remains at M-124 source commit `6f53be72f017030c5f5e16139bee5b987fe4ffd2` and is pending refresh.
 
 
-## 2026-12-02 — M-129 temperature-level uncertainty component separation
+## 2026-12-02 — M-130 temperature-level uncertainty component separation
 
 - The T1–T3 separation rule previously included repeatability in the expanded uncertainty of the difference while empirical within-level bands also captured observed repeatability and within-window control variation. This could double-count the same contribution.
 - Updated the manuscript to include only uncertainty components not already represented in the empirical bands, excluding repeatability/control variation from U(ΔT,95) when already captured by C95. Updated methodology recommendations, researcher verification checklist, audit, Phase 04 tracker, README, and canonical project context. The numerical treatment levels remain pending feedstock characterization and pilot data.
 - Current manuscript source is `15889882708d9a028b9c71700bbef8549b37edd8`; no Typst CI run is recorded for the M-125–M-129 source. The published preview remains at M-124 source commit `6f53be72f017030c5f5e16139bee5b987fe4ffd2` and is pending refresh.
 
 
-## 2026-12-02 — M-130 steam-quality sampling plane
+## 2026-12-02 — M-131 steam-quality sampling plane
 
 - The separator-plus-throttling calorimeter method was described as representative but did not specify that the sample must represent the steam entering the expander. A sample taken upstream of a state-changing pressure-reducing/control component or a heat-loss segment may not represent expander-inlet conditions.
 - The manuscript now requires sampling at or immediately upstream of the expander inlet, downstream of state-changing components, and documenting the sampling plane and any intervening heat/pressure loss. Updated the instrument table, Phase 03 measurement gate, engineering plan, methodology recommendations, audit, Phase 04 tracker, README, canonical project context, and researcher verification checklist. Final probe design remains subject to facility/PME review.
 - Current manuscript source is `842bec2482a6cda94e1d552f708ce881342c3193`. No Typst CI run is recorded for the M-125–M-130 source; the published preview remains at M-124 source commit `6f53be72f017030c5f5e16139bee5b987fe4ffd2` and is pending refresh.
 
 
-## 2026-12-02 — M-131 expander-inlet steam mass-flow measurement plane
+## 2026-12-02 — M-132 expander-inlet steam mass-flow measurement plane
 
 - The steam-side energy calculation depends on the mass flow entering the expander, but the instrument list previously allowed a meter or condensate collection without defining how the measured plane related to the expander inlet. Added a requirement to measure at or immediately upstream of the expander inlet, or validate a mass balance that reconciles an alternate plane and accounts for drains, vents, leakage, condensate capture, and inventory changes.
 - Updated the instrument table, steam mass-flow definition, condensate-capture conditions, trial procedure, engineering plan, methodology recommendations, audit, Phase 04 tracker, README, canonical project context, and researcher verification checklist. The actual measurement/collection arrangement remains a facility and design gate.
 - Current manuscript source is `dfdff5014a96ccd6289c95b049215369eca35ab4`. No Typst CI run is recorded for the M-125–M-131 source; the published preview remains at M-124 source commit `6f53be72f017030c5f5e16139bee5b987fe4ffd2` and is pending refresh.
+
+
+## 2026-12-02 — M-128 conditional system-input-to-shaft terminology synchronization
+
+- Confirmed the general metric is system-input-to-shaft efficiency, with conditional labels tied to the actual energy boundary: WCO-to-shaft for WCO-only firing when external thermal input is zero; mixed-fuel fuel-to-shaft when co-fuel continues and external thermal input is zero; total-input-to-shaft whenever external thermal input is present.
+- The manuscript already carries this distinction through the research questions, objectives, operational definition, gap statement, system boundary, formula, and data analysis. Added the formal audit/plan/checklist record and clarified that this terminology decision does not resolve the separate inferential-framing decision in issue #28.
