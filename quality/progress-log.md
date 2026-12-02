@@ -347,3 +347,11 @@ This file is the durable, chronological record of meaningful repository work. Ke
 - Changed the common three-column RRL ratio from `(1.35fr, 2.55fr, 2.1fr)` to `(1.35fr, 2.35fr, 2.3fr)` across all four comparative tables, shifting width toward the relevance/limitation column after visual inspection showed that it carried longer wrapped caveats.
 - Marked the long Sudarno et al. (2025) row's cells unbreakable so the row cannot continue onto the next page with blank leading cells.
 - Manuscript commit: `77ccb8c4aa664401143f5cd289052f416cd4de2f`. Typst CI and visual reinspection are pending.
+
+
+## 2026-12-02 — RRL pagination visually verified
+
+- Inspected pages 11–15 of the latest 31-page PDF generated from manuscript commit `1f76139007e0dc5a7e772afc15776605a1cfd7de`.
+- Rebalanced the four RRL tables to a common `(1.35fr, 2.35fr, 2.3fr)` ratio and made each data row unbreakable while preserving table-level pagination and repeated headers. Removed the forced page break between Philippine and international literature so content flows naturally.
+- Verified that the Simpao and Sudarno rows no longer split into blank-cell continuations, table borders remain within the text area, and all table text remains 12 pt. PDF remains 31 A4 pages.
+- Typst CI run `46798715624` passed and published the matching PDF preview. This completes the visual check for issue #2's RRL presentation; the entire PDF still needs inspection. The selected common ratio is empirically measured, not claimed as a mathematical global optimum.
