@@ -1183,3 +1183,11 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - The `notify-after-push` job completed both the 120-second wait and head-SHA verification. `github-actions[bot]` then posted a comment on issue #23 containing an explicit `@Afthen` mention and the current branch/head SHA/idle duration. This verifies the push-triggered notification path and the GitHub-native mention mechanism at the repository event/comment level.
 - The user's actual notification-panel display cannot be observed from repository tools. The mention comment is the native GitHub notification trigger; delivery remains subject to the user's GitHub notification settings.
 - The scheduled all-branch fallback is not yet active because the workflow is not on default branch `main`; no merge was performed. Issue #23 remains open for repository-wide activation/acceptance.
+
+
+## 2026-12-02 — Closest prior-art retrieval and candidate citation register reconciled
+
+- Targeted raw-WCO/steam-expander/shaft-torque searches found no new directly matching full-text experimental study. The closest adjacent fuel-temperature/torque comparator remains Saputro et al. (2026) M-66 (diesel/WCO blends, internal-combustion engine); the search outcome is recorded without treating it as proof of absence.
+- Rechecked Erik Saputra's Polsri (2015) mini steam-power thesis page. The official page lists Chapters I, II, and V as downloadable but Chapters III (methodology) and IV (results/discussion) as restricted; the PDF files could not be retrieved, so the technical evidence remains abstract-level. Updated the source lead, gap audit, and M-71 access note.
+- Added Awogbemi & Von Kallon (2024) and Khalighi et al. (2025) to the internal claim-evidence matrix for M-97. Added a separate note in the citation audit confirming they are candidate support sources, not yet cited and not part of the current 33-entry bibliography or 8/7 core RRL.
+- No manuscript source was edited; no visual inspection was performed.
