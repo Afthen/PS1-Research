@@ -265,3 +265,29 @@ The current three-point service allowance (₱14,283 including its 15% reserve) 
 
 Power is to be derived from actual measured torque and speed using P = 2πNT/60 at a repeatable brake-load point. A candidate engine's steam-consumption map or qualified pilot measurement is required before boiler duty and fuel demand can be sized. Do not scale power linearly from the 5 W/7 W educational trainers, use the ASCOT 90 W institutional trainer as a design target, or use the previous 50 W recommendation as a minimum. The target is the maximum sustainable output that the verified apparatus and risk-adjusted budget can support, not the maximum nameplate rating.
 
+## 10. DOST-ITDI CED as a potential in-kind boiler / MOA testing partner
+
+A stronger alternative facility lead was identified on 2 December 2026:
+
+- ITDI's official FY2025 first-semester Procurement Monitoring Report lists a **Horizontal Fire Tube Steam Boiler**, competitive-bidding procurement, ₱1,500,000 ABC and ₱1,075,000 contract cost.
+- ITDI's official Notice to Proceed page lists the supply, delivery, installation, and commissioning of one horizontal fire-tube steam boiler by System Processor and Construction Corporation.
+- ITDI's Chemicals and Energy Division (CED) works in alternative/renewable fuels, energy systems, and equipment prototypes for scale-up processing/production.
+- ITDI Citizen's Charter 2025 provides external CED R&D technical services through an MOA or standardized fees. The standardized-fee service is available to academe and states “Who may avail: All”. The MOA fee depends on agreed scope, personnel hours, equipment depreciation/maintenance, utilities, supplies, and ITDI remittances. A 20% student discount is listed for basic-education through postgraduate students.
+
+**Budget treatment:** This is a potential institutional resource, not a free or approved facility. No boiler specification, working pressure, steam capacity, commissioning/acceptance certificate, operating manual, external-student access permission, or integrated expander/brake availability has been confirmed. Do not deduct any equipment, operator, fuel, or service cost until CED supplies a written scope and quotation. The standardized CED fee list does not publish a boiler/steam-expander performance-test package; a custom WCO-fired boiler/expander experiment would likely require an MOA and a bespoke cost estimate.
+
+**Formal inquiry scope to price:**
+1. Confirm boiler installation/commissioning, current serviceability, rated steam capacity, working/design pressure, burner/fuel arrangement, and permitted operating envelope.
+2. Ask whether CED can host/co-supervise a WCO-fired burner/boiler test under an MOA, and identify required safety/permit documents.
+3. Confirm whether ITDI has a steam expander, brake/dynamometer, torque-speed instruments, steam-flow/condition instruments, and safe test area. If not, identify which items the group must supply.
+4. Request the minimum MOA/technical-service cost after the 20% student discount, with a clearly bounded pilot scope.
+
+Official references:
+- FY2025 ITDI Procurement Monitoring Report: https://itdi.dost.gov.ph/images/BidsandAwards/ProcurementMonitoringReport/2025/ITDI-Submission_of_FY_2025_1st_Sem_PMR.pdf
+- ITDI Notice to Proceed: https://itdi.dost.gov.ph/work-with-us/bids-and-awards/notice-to-proceed/
+- ITDI Citizen's Charter 2025: https://itdi.dost.gov.ph/images/CitizenCharter/ITDICC03262025.pdf (CED external R&D/MOA and standardized-fee services, pp. 302–320)
+- CED directory: https://itdi.dost.gov.ph/what-we-do/research-and-development-2/chemicals-and-energy-2/cae-contact-us/
+- CED staff/expertise: https://itdi.dost.gov.ph/who-we-are/research-development-division/chemicals-and-energy/ced-staff/
+
+**Budget decision:** ITDI CED is now a high-priority facility route to investigate alongside EARIST, but the 2× budget rule remains unchanged: total base-case project estimate ≤₱20,000 and risk-adjusted amount ≤₱40,000. A bespoke MOA may exceed that threshold; no cost is assumed until quoted.
+
