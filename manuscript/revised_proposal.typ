@@ -252,6 +252,7 @@ The Philippine studies below are grouped by their contribution to the proposed w
 
 === Philippine Stove, Burner, and Industrial R&D
 
+#pagebreak()
 #set text(size: 8.5pt)
 #table(
   columns: (1.15fr, 2.65fr, 2.2fr),
@@ -287,6 +288,7 @@ International studies provide additional detail on atomization, burner design, s
 
 === WCO Steam Production and Steam-Assisted Combustion
 
+#pagebreak()
 #set text(size: 8.5pt)
 #table(
   columns: (1.15fr, 2.65fr, 2.2fr),
@@ -312,16 +314,6 @@ The literature can be compared across four distinct functions:
 **Provisional research gap.** Under a fixed and characterized WCO feedstock, burner configuration, fuel mass-flow target, combustion-air condition, and boiler operating condition, determine how measured WCO temperature immediately upstream of the atomizer affects the rate and energy efficiency of pressurized steam delivered as the useful product, with all external auxiliary electrical inputs included. This is a bounded configuration-specific question, not a claim of first-ever WCO steam generation. It remains subject to retrieval of the full ISAT U thesis, authentication of the potentially overlapping USM thesis lead, and adviser approval of the final apparatus.
 
 **Literature balance.** The studies summarized above comprise 15 Philippine/local research or project records and 11 international works. The local total includes a thesis catalogue record and a public R&D project listing; neither is used to claim technical results that are not publicly available. The international total counts the Sudarno thesis/article and Fernanda preprint/article as one lineage each. The count is by distinct work or research lineage, not by number of citations.
-== Synthesis and Provisional Research Gap
-
-The literature shows that WCO collection, local feedstock recovery, preheating, atomization, stove design, steam-assisted combustion, and WCO-related water heating have all been investigated. The Philippine studies are especially important for establishing local supply and engineering context: restaurant disposal surveys describe the collection problem; local biodiesel studies demonstrate WCO processing and characterization pathways; and Philippine stove/burner studies establish that WCO has already been used in pressurized cooking devices and commercial burner systems. These local works do not yet establish the exact proposed combination of a controlled burner-inlet WCO temperature factor and pressurized steam delivered as the useful output.
-
-International studies provide more detailed burner and steam-system precedents. Ho et al. (2024) investigated WCO atomization with heating; Gad et al. (2021) examined WCO-containing spray combustion in an industrial boiler combustor; and Sudarno et al. (2025) reported steam production from a preheated WCO stove. The steam-assisted incinerator and boiler studies by Irawan et al. (2025, 2026), Anufriev et al. (2022), and Fernanda et al. (2026) further establish that steam-integrated waste-oil combustion is not new. Their steam is used to atomize fuel or assist combustion/incineration, rather than being assessed as the delivered useful product. Some of these sources contain internal data or calculation inconsistencies, so their quantitative results are not used as benchmarks.
-
-The remaining research question is narrower: under a fixed and characterized WCO feedstock, burner configuration, fuel mass-flow target, combustion-air condition, and boiler operating condition, how does measured WCO temperature immediately upstream of the atomizer affect the rate and energy efficiency of pressurized steam delivered as the useful product when all external auxiliary electrical inputs are included? The closest direct WCO steam-production study compares fuel types in an open-vessel water-boiling test, while other integrated systems use steam as a combustion aid. The proposed study will investigate this bounded combination without claiming to be the first WCO burner, the first WCO stove to boil water, or the first waste-oil system to integrate steam.
-
-The literature balance for this chapter is 14 Philippine/local literature records (including one government-funded R&D project listing) and 11 international research studies, counting distinct works rather than duplicate publications from the same research lineage. The Gaitan et al. (2024) item is a catalogue-verified thesis record whose technical contents remain inaccessible; it is retained as a local research lead and must not be used to assert a technical finding. The final gap remains provisional until the full ISAT U thesis and potentially overlapping USM thesis lead are authenticated and compared, and the adviser approves the final apparatus configuration.
-
 #pagebreak()
 #align(center)[#heading(level: 1, numbering: none)[CHAPTER III: METHODOLOGY]]
 
