@@ -571,7 +571,7 @@ Specific WCO consumption will be calculated as:
 
 #align(center)[$upright("SFC")_("WCO") = dot(m)_("WCO") / P_b$]
 
-Express mass flow in kg/h and brake power in kW to obtain kg/kWh. If the measured mass rate is in kg/s, multiply it by 3600 to convert to kg/h before dividing by brake power. If other time or power units are used, convert them consistently to kg/kWh. If additional fuel continues during steady-state operation, its consumption and energy rate will also be reported; WCO-specific consumption will not be misrepresented as total fuel consumption.
+Express mass flow in kg/h and brake power in kW to obtain kg/kWh. If the measured mass rate is in kg/s, multiply it by 3600 to convert to kg/h before dividing by brake power. If other time or power units are used, convert them consistently to kg/kWh. Preserve the raw mass/time observation and the unit conversion in the calculation record. If additional fuel continues during steady-state operation, its consumption and energy rate will also be reported; WCO-specific consumption will not be misrepresented as total fuel consumption.
 
 === Lower Heating Value and Reporting Basis
 
