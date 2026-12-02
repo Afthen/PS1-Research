@@ -53,7 +53,7 @@ Completed subitems are struck through in the [master execution plan](quality/mas
 - **Research approach:** one traceable, characterized WCO batch; controlled experiment; machine design may be adaptable, but untested capability must not be claimed.
 - **System boundary:** WCO conditioning and metered delivery → atomization/combustion → pressure-rated boiler → steam expander → measured brake load. Steam is the working fluid, not the final useful output.
 - **Sole experimental factor:** actual WCO temperature at the atomizer inlet. Control WCO mass flow and other operating conditions.
-- **Energy accounting:** calculate shaft power from synchronized torque × speed; include all external auxiliary electrical loads in fuel-to-shaft efficiency.
+- **Energy accounting:** calculate shaft power from synchronized torque × speed; calculate steady-state system fuel-to-shaft efficiency from all fuel chemical-energy rates plus active external auxiliary electrical power over the same window..
 - **Optimization:** maximize sustained shaft power only within a verified safe continuous operating envelope and the budget rule. The former 50 W / 50–90 W recommendation is superseded; no wattage target is frozen.
 - **Safety:** no pressure-vessel fabrication, pressure testing, or firing before the applicable DOLE route and qualified PME review are established. Safety, inspection, calibration, and measurement validity are hard constraints.
 
