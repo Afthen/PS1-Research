@@ -13,7 +13,7 @@ The currently identifiable one-point external-service baseline is **₱10,740**:
 
 For a more realistic three-point viscosity screening profile, provisionally add two further Brookfield-viscosity measurements at ₱840 each (₱1,680), subject to ITDI confirming whether the fee is charged per temperature point and whether one sample can be used. This gives a provisional three-point service subtotal of **₱12,420** and, with a 15% reserve of ₱1,863, a **₱14,283 partial planning allowance**. The ₱12,351 figure remains the one-point baseline only. These are partially costed research-services allowances. It is **not** the total project budget and excludes the boiler, burner, expander, pressure-rated piping/valves/safety devices, fuel-delivery hardware, brake/dynamometer, electrical instrumentation, fabrication, inspection, transport, consumables, and any equipment EARIST cannot lend.
 
-Do not present ₱12,351 as the total cost of the machine. A defensible all-in estimate is blocked until the EARIST inventory is checked, the expander and load are selected, the pressure-equipment design is reviewed by a licensed PME, and supplier quotations are obtained.
+Do not present ₱12,351 as the total cost of the machine. A conditional project-cost envelope is now available: **₱25,000–₱45,000** if an approved EARIST thermal-power trainer and key instruments are available; **₱40,000–₱80,000** if a certified steam rig exists but measurement/control instruments are missing; and **₱150,000–₱300,000+** if the team must obtain a complete permitted pressure-rated steam system. The working planning figure is **₱60,000–₱90,000** until the laboratory inventory is verified. These are scenario estimates, not quotations; the expander, pressure boundary, and actual equipment gaps remain unselected.
 
 ## 1. Publicly priced external services
 
@@ -36,6 +36,11 @@ Do not present ₱12,351 as the total cost of the machine. A defensible all-in e
 |---|---:|---:|---|
 | Thermocouple probe/wire, 0–200 °C, first five calibration points | ₱1,450 | ₱1,450 | DOST-MIRDC published rate. Confirm the exact service scope and whether the probe can be calibrated with its indicator as a complete measurement chain. |
 | Temperature indicator (RTD/T/C) | ₱1,800 | ₱1,800 | DOST-MIRDC published rate. |
+| Load cell / proving ring below 5 kN (ISO 376) | ₱5,800 per direction | ₱5,800 | DOST-ITDI NMD current published fee; confirm that the selected low-force range and fixture are accepted. | 
+| Pressure gauge (0–20 bar) | ₱975 | ₱975 | DOST-ITDI NMD published fee. | 
+| Non-contact tachometer (up to 18,000 r/min) | ₱800 | ₱800 | DOST-ITDI NMD published fee. | 
+| Digital thermometer (first four calibration points) | ₱2,180 | ₱2,180 | DOST-ITDI NMD; additional calibration point ₱650 and additional probe ₱1,090. | 
+| Thermocouple with indicator (300–1000 °C) | ₱2,150 per point | quote | DOST-ITDI NMD published fee; only relevant if the flue-gas/metal temperature range requires it. |
 | **Provisional calibration subtotal** |  | **₱3,250** | One probe/wire and one indicator only; additional probes/channels cost extra. |
 
 The actual treatment-temperature range is not yet selected. If the eventual range exceeds 0–200 °C, this calibration line must be replaced with the correct range and quote. Calibration of pressure transducers/gauges, load cells, torque measurement, tachometer/encoder, electrical power analyzer, and flow instruments is not yet priced.
@@ -63,6 +68,33 @@ The reserve is a budgeting allowance, not a supplier quote. The base bundle cont
 | **Partial three-point planning allowance** | **₱14,283** |
 
 This scenario is more appropriate for preliminary viscosity-versus-temperature screening across three candidate treatment levels, but it is not a confirmed ITDI quotation. Ask ITDI whether multiple temperature readings are charged as separate tests, whether a single sample volume is sufficient, and whether a different method/instrument is recommended for WCO. Do not mistake three characterization points for the final experimental replicate count.
+
+## 3A. Conditional whole-project cost scenarios
+
+The scenarios below are the first practical budget estimate for the revised WCO-fired steam-to-shaft project. They assume the same research scope: one conditioned WCO batch, three burner-inlet temperature treatments, direct shaft torque/speed measurement, and no generator.
+
+| Scenario | Included assumptions | Estimated project cost |
+|---|---|---:|
+| **A1 — EARIST trainer and major instruments available** | A permitted, operational trainer supplies the boiler/expander/condenser and usable pressure/steam instrumentation; a brake/dynamometer or calibrated shaft measurement is available; EARIST provides machine-shop access and most characterization equipment. Student purchases only WCO conditioning/fuel system, missing probes/fittings, calibration, ITDI sample tests, guards/consumables, and contingency. | **₱25,000–₱45,000** |
+| **A2 — Steam rig available, measurement package incomplete** | A certified boiler/expander is accessible, but the team must add a brake/load measurement, tachometer/encoder, pressure/temperature channels, DAQ, and some calibration services. | **₱40,000–₱80,000** |
+| **B — No usable permitted steam rig** | The team must source or commission a pressure-rated boiler/steam expander/condenser, steam-rated safety devices, installation, inspection/permit, pressure testing, and the WCO subsystem. | **₱150,000–₱300,000+** planning envelope; the pressure subsystem must be quoted after PME review. |
+
+**Working planning figure:** ₱60,000–₱90,000 until the EARIST inventory is confirmed. This is deliberately above the best-case scenario and below a full new pressure-system build. It must be replaced by a bill of materials and dated quotations after the lab audit.
+
+Do not add every maximum in the line-item tables: several items are alternatives or may already be available in the trainer. The budget scenarios are conditional and must be recalculated once the actual equipment gaps are known.
+
+### Public catalogue price checks (2 December 2026)
+
+| Instrument/component | Observed price reference | Budget interpretation |
+|---|---:|---|
+| Industrial K-type temperature probes | Approximately ₱2,300–₱4,200 each (RS Philippines catalogue) | 2–3 probes can consume ₱4,600–₱12,600; choose the sheath, junction, temperature range, and pressure interface first. |
+| 0–10 bar pressure transmitter | Approximately ₱11,500 (RS Philippines catalogue) | One process transmitter; verify steam temperature rating and use a siphon/thermal protection where required. |
+| 10 bar mechanical pressure gauge | Approximately ₱1,500 (RS Philippines catalogue) | Operator indication only; not a substitute for an independently sized safety valve. |
+| Industrial steam safety/relief valve examples | Approximately ₱26,700–₱81,600 (RS Philippines catalogue) | Major cost driver if no approved boiler/safety train is available. Final valve must be selected for capacity, set pressure, steam service, and code. |
+| KERN 6 N digital force gauge | Approximately ₱8,900 (element14 Philippines catalogue) | Useful reference for reaction-arm brake measurement; a 2–5 N gauge with finer resolution may require a separate quotation. |
+| Generic 5 kg load-cell/HX711 kit | Approximately ₱144 (Plusivo Philippines listing) | Prototype electronics only; not accepted as a research-grade force measurement without calibration, range/accuracy verification, and an uncertainty budget. |
+
+These are catalogue observations, not binding quotations. The final selection must be based on the actual expander torque, speed, process pressure/temperature, calibration range, and manufacturer datasheets.
 
 ## 4. Equipment and fabrication — not yet responsibly priceable
 
@@ -95,6 +127,13 @@ Request a written or photographed inventory/availability response for:
 A tool being present on campus does not automatically mean it is calibrated, operational, rated for the intended service, or authorized for this project.
 
 ### What public EARIST documents establish — and do not establish
+
+**Additional 2023 asset lead:** EARIST's FY2023 Annual Procurement Plan, page 54, lists a **Thermal Power Plant Trainer for the Enhancement of Engineering Laboratories** with a total ABC of **₱12,000,000**, including a stated **₱10,000,000 CHED grant**, and schedules the first six procurement milestones in Q2 2023 and the remaining milestones (including delivery and acceptance) in Q3 2023. EARIST's President's Corner also reports securing a ₱10 million CHED grant. However, no publicly accessible award/acceptance/commissioning record or technical specification for this specific trainer was located in the reviewed disclosures. The plan and grant announcement do not prove it was delivered or is accessible to BSME students. Treat it as a **high-priority potential existing asset**, not confirmed equipment.
+
+- FY2023 APP (page 54): https://earist.edu.ph/wp-content/uploads/2023/02/EARIST-APP-FY-2023.pdf
+- President's Corner: https://www.earist.education/presidents-corner
+- Transparency/procurement disclosures reviewed: https://www.earist.education/transparency
+
 
 - EARIST's 2026 Indicative Annual Procurement Plan lists an HVAC 3-in-1 refrigeration/freezer/air-conditioning trainer and an augmented-reality welding simulator. This confirms planned procurement entries, not that either item is already delivered or that the ME department has the instruments needed for this project.
 - An EARIST annual report documents rehabilitation of an Institute Science Laboratory room in 2020. It does not identify the current inventory of the Mechanical Engineering laboratories.
