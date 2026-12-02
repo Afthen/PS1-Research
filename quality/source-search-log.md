@@ -533,3 +533,16 @@ The Transparency Seal's accessible FY2023 Award Notice Abstract list contains se
 - Inspected the official DOLE/Occupational Safety and Health Center-hosted *Occupational Safety and Health Standards (as amended)* PDF: https://oshc.dole.gov.ph/wp-content/uploads/2020/12/OSH-Standard-2020.pdf . The title page identifies the standards as amended in 1989 and the document as reprinted with permission; no separate publication date is shown, so the manuscript cites it as n.d. rather than treating the upload path as a publication year.
 - Rule 1076.02 addresses clean-air supply and mechanical ventilation where natural ventilation is inadequate. Rule 1076.03(1) requires work-generated dusts, gases, vapors, and mists to be removed at their points of origin and not permitted to permeate workrooms. Rule 1077.03 includes ventilation and substance concentrations in workplace measurements and assigns those measurements to suitably trained safety/medical personnel.
 - Corrected the manuscript's generic ventilation wording to require source capture and safe exhaust discharge, plus OSH-approved ventilation/exposure monitoring for indoor or near-occupied testing. Calibrated ambient CO/other contaminant measurement is conditional on the risk assessment; no numeric limit, continuous-monitoring mandate, or emissions-performance claim is inferred.
+
+
+## 2026-12-03 — Weerasinghe and Hounsham (2017) steam-expander measurement method citation (M-138)
+
+**Queries:** Exact DOI `10.1155/2017/1742138`; exact article title; institutional repository record for the full article.
+
+**Sources inspected:** Publisher full-text record at Wiley/Hindawi (`https://onlinelibrary.wiley.com/doi/10.1155/2017/1742138`) and University of the West of England institutional repository record (`https://uwe-repository.worktribe.com/output/889030`). The publisher record identifies the open-access *Journal of Combustion* 2017 article, Article ID 1742138; the repository confirms authors Rohitha Weerasinghe and Sandra Hounsham, publication date 31 May 2017, peer-reviewed status, and an accessible PDF.
+
+**Evidence relevant to the proposed method:** The paper tests small reciprocating and Wankel engines as steam expanders. Its table-top dynamometer couples the expander shaft inline through a torque transducer and uses a pulse encoder for speed/crank-angle signals. It synchronizes pressure and temperature acquisition at the steam/engine locations and collects condensate on electronic scales for mass-flow determination. Wet exhaust requires a reheater-based steam-quality analyzer; pressure and temperature alone are insufficient to determine the wet-steam state.
+
+**Limits:** The engines are below 20 cc, supplied from an industrial steam source, and tested at 10–15 bar in the reported steam tests. The paper is not WCO-fired, does not study burner-inlet WCO temperature, and does not establish the present prototype's pressure, power, endurance, efficiency, or safety envelope. No reported performance value is adopted as a target.
+
+**Disposition:** Added as a methods-only citation in the Chapter II comparative synthesis and Chapter III instrumentation/method discussion, and added to the 42-entry bibliography. The 8-local/7-international core RRL remains unchanged.
