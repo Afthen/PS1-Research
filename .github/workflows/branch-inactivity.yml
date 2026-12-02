@@ -27,7 +27,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 360
     concurrency:
-      group: branch-inactivity-wait-${{ github.ref }}
+      group: branch-inactivity-${{ github.ref }}
       cancel-in-progress: true
     outputs:
       threshold_seconds: ${{ steps.cadence.outputs.threshold_seconds }}
