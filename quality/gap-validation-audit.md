@@ -34,6 +34,8 @@ This is a hypothesis, not an established fact. It is not a claim that WCO stoves
 | USM-KCC Lacumbo lead | Third-party 23-page research-outline upload mentions an off-grid micro-steam generator with used oil. | Not authenticated; conflicting institutional metadata; excluded from RRL/bibliography/technical claims. Keep as unresolved prior-art risk, not evidence of absence. |
 | UNTAG Cirebon Wibowo/Marwanto/Purnomo cluster (2025) | Official institutional records/index and two abstracts identify WCO stoves with preheating; Marwanto abstract reports chamber temperature and open-vessel water-boiling time. | Full reports not located; possible shared project lineage. No verified burner-inlet temperature, controlled fuel mass flow, or pressurized useful steam. |
 
+| Nur Yasin (2024), Universitas Pancasakti Tegal | Official Mechanical Engineering thesis record/abstract describes an LPG-fired steam-generator boiler design; abstract states 17 psi operating pressure and 100 psi internal pressure, 5 mm alloy-steel shell, and SolidWorks analysis. | Not WCO-fired; Chapters IV–V restricted; pressure terminology and ASME/code basis are unresolved. It is local boiler-design context, not direct WCO prior art or evidence of safe pressure-vessel design. |
+
 ## 3. Immediate implications
 
 The following gap formulations are already disproven or too broad and must not appear in the manuscript:
