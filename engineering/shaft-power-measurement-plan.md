@@ -257,3 +257,14 @@ Two Philippine National Standards provide useful local benchmarks for torque/spe
 7. PME/DOLE and adviser/statistician review gates are documented.
 
 Until these criteria are met, this file is a candidate plan—not a final apparatus specification or evidence of validated shaft-power capability.
+
+
+### Recent wet-steam expander test-stand comparator — Zima et al. (2026), not a design target
+
+**Zima, W., Cebula, A., Morański, K., and Cisek, J. (2026).** “Simulation and Experimental Testing of Waste Heat Utilisation for Electricity Generation Using a Rotary Blower Driven by Wet Steam.” *Energies*, 19(20), 4799. Published 11 October 2026. DOI: https://doi.org/10.3390/en19204799. [Full open-access article](https://www.mdpi.com/1996-1073/19/20/4799).
+
+The paper builds a wet-steam test stand around a 700 kg/h, 1 MPa nominal oil-fired boiler and a commercial Roots blower operated in reverse as an expander. It injects feedwater into saturated steam and reports expander-inlet conditions of approximately 2–2.8 bar(g), 425–500 kg/h wet-steam flow, and quality 0.70–0.83. The measured generator-terminal output is approximately 70–130 W. For a representative point, the authors estimate about 19 W of auxiliary electrical demand (injection-water, condensate, and cooling-water pumps), reducing 71.5 W gross electrical output to about 52.5 W net; the reported boiler thermal input is 228.3 kW. The test stand reaches steady state after roughly 30 minutes of measurement following a longer warm-up.
+
+**Critical measurement limitation:** The study does not directly measure expander shaft torque. It measures generator speed and terminal electrical power, then calculates generator-shaft power using a generator-efficiency curve and calculates expander performance using an assumed 80% mechanical efficiency. The authors explicitly list adding a torque-measurement system as future work. Auxiliary pump consumption is estimated rather than directly metered. Thus its shaft-power values are indirect estimates, not a brake/dynamometer measurement. Its steam-quality method is also an indirect mass/energy calculation using saturated-steam flow, injection-water flow, and calculated condensate; it is not a direct calorimeter result.
+
+**Disposition:** Retain as a recent internal methods/feasibility comparator, not a WCO prior-art source or core RRL entry. It reinforces the need for direct torque × speed measurement and measured auxiliary power in the present project. Do not transfer its 700 kg/h boiler, 2–2.8 bar(g), wet-steam flow/quality, or 70–130 W generator output as design targets; the rig is much larger, uses fuel oil, and employs an indirect generator-based measurement chain. No manuscript or bibliography change is made.
