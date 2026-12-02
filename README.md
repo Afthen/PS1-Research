@@ -14,7 +14,7 @@ A mechanical-engineering research proposal for a controlled experiment using one
 | **Baseline** | `main`, PR [#1](https://github.com/Afthen/PS1-Research/pull/1) merged |
 | **Manuscript** | [`manuscript/revised_proposal.typ`](manuscript/revised_proposal.typ) — working Chapters I–III proposal |
 | **Latest PDF** | [Open compiled preview](https://github.com/Afthen/PS1-Research/blob/typst-preview/revised_proposal.pdf) |
-| **Preview provenance** | Source commit `20b74465a29e6c3e06729727f93bb504631b27ff`; Typst CI run [46889509817](https://github.com/Afthen/PS1-Research/actions/runs/46889509817) compiled and published the current 39-page A4 manuscript. The repo has one `.typ` source, compiled by `scripts/check-typst.sh`; audit/plan documents are not part of the submission PDF. Rebuilds automatically when `.typ` or `manuscript/**` files change. |
+| **Preview provenance** | Source commit `c09d5a4d0a8a37c985ff8eac2db347d44f74d6bc`; Typst CI run [46889864338](https://github.com/Afthen/PS1-Research/actions/runs/46889864338) compiled and published the current 39-page A4 manuscript. The repo has one `.typ` source, compiled by `scripts/check-typst.sh`; audit/plan documents are not part of the submission PDF. Rebuilds automatically when `.typ` or `manuscript/**` files change. |
 | **Research output** | Measured mechanical shaft power under a brake/dynamometer load; **no generator** |
 | **Independent variable** | Measured WCO temperature immediately upstream of the atomizer |
 | **Primary outcomes** | Brake/shaft power and steady-state system fuel-to-shaft efficiency; label WCO-to-shaft only if WCO is the sole steady-state fuel |
