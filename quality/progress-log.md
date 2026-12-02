@@ -1909,3 +1909,10 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - Clarified that kg/kWh requires WCO mass flow in kg/h and brake power in kW; if gravimetric mass flow is in kg/s, multiply by 3600 before division. The calculation record must preserve the raw mass/time observation and explicit unit conversion.
 - Also aligned the earlier maximum-sustained-power paragraph with M-122 by naming the monitored channels, dwell window, variation/trend limits, and out-of-tolerance rules that must be set during qualified pilot operation.
 - Updated the audit, Phase 04 tracker, methodology recommendations, researcher checklist, README, and canonical project context. The last published PDF remains source commit 6f53be72f017030c5f5e16139bee5b987fe4ffd2; no Typst run is yet recorded for the M-125 manuscript source, so preview verification remains pending.
+
+
+## 2026-12-02 — M-126 WCO aliquot thermal-history control
+
+- Added sealed, labelled aliquots for independent runs where practical, avoiding repeated heat/cool cycling between temperature treatments. If reuse is unavoidable, the protocol must record and balance heat/cool cycle count and cumulative residence time at each treatment temperature, with aliquot ID retained in the raw data.
+- Updated the controlled-variable table, feedstock preparation, trial procedure, engineering measurement plan, methodology recommendations, researcher verification checklist, audit, Phase 04 tracker, README, and canonical project context. No fixed hot-hold duration was invented before equipment/pilot definition.
+- The current manuscript source is `bba64900e503cbbe2204a2369cb1d310309ec4bc`. The latest published preview remains at M-124 source commit `6f53be72f017030c5f5e16139bee5b987fe4ffd2`; no Typst run is recorded for the current M-125/M-126 source, so preview verification remains pending.
