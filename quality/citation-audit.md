@@ -254,3 +254,13 @@ The full publisher PDF was rechecked. The method explicitly measures temperature
 - Added Marwanto (2025), eprint 243, and Wibowo (2025), eprint 280, to the manuscript's concise prior-art transparency note and bibliography. Both are official repository records with abstracts only; neither is counted in the 8-local/7-international core RRL.
 - The abstract-level claims are limited to the records' stated WCO-preheater stove designs, chamber/tungku temperatures, and water-boiling tests. No measured WCO atomizer-inlet temperature, fuel mass flow, steam/shaft output, or auxiliary-inclusive energy balance is inferred.
 - The manuscript bibliography is now **33 entries**. Rechecked all 33 entries against in-text uses, including the new Marwanto/Wibowo transparency citations and institutional aliases. All 33 have an in-text use; no uncited entry or missing reference was identified. This remains a citation-presence check, not completion of technical claim-to-source verification.
+
+
+## Candidate supporting references not yet in the manuscript
+
+The following two sources were verified for M-97's uncited WCO-property statements and are recorded in the claim–evidence matrix/source-search log, but they have **not** been added to the manuscript or the 33-entry bibliography. Add them only if the post-gate substantive rewrite uses the associated claims:
+
+- Awogbemi & Von Kallon (2024), DOI 10.1080/01430750.2024.2345253 — WCO property variability from repeated frying/heating, oxidation, hydrolysis, thermal degradation, polymerization, contamination, and source/usage conditions.
+- Khalighi et al. (2025), DOI 10.1021/acsomega.4c09412 — measured raw-WCO viscosity over 298–373 K; supports temperature-dependent rheology and the need for feedstock-specific viscosity characterization, not transferable setpoints or numerical values.
+
+These are background/methods candidates, not additions to the 8-local/7-international core RRL. The current manuscript bibliography remains 33 entries until the manuscript itself is revised and the citation register is reconciled.
