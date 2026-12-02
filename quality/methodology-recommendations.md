@@ -166,7 +166,7 @@ Include calibration traceability, instrument resolution, repeatability, drift, a
 These links support the stated method scopes. They do not replace the testing laboratory's confirmation that a particular method is valid for the actual waste-oil matrix and measurement range.
 
 
-The uncertainty framework is [JCGM 100:2008](https://doi.org/10.59161/JCGM100-2008E) and its [2026 amendment on nonlinearity in measurement models](https://doi.org/10.59161/PPDI3267), both published by the BIPM/JCGM. The framework does not replace an instrument-specific uncertainty budget.
+The uncertainty framework is [JCGM 100:2008](https://doi.org/10.59161/JCGM100-2008E) and its [2026 amendment on nonlinearity in measurement models](https://doi.org/10.59161/PPDI3267), both published by the BIPM/JCGM. The framework does not replace an instrument-specific uncertainty budget. Assess whether first-order linearization is adequate for each measurement model, especially the fuel-to-shaft efficiency ratio and heating-value basis conversions. If nonlinearity is significant, use Monte Carlo propagation as identified by the amendment or include the required higher-order Taylor terms; do not assume first-order propagation is sufficient.
 
 ## 10A. Trial independence and water mass balance
 
