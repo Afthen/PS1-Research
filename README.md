@@ -71,4 +71,4 @@ The proposal is not yet approved by the adviser, the test facility and WCO suppl
 
 ## Timing limitation
 
-GitHub Actions documents a five-minute minimum schedule interval; scheduled runs can also be delayed or dropped under load. Push-triggered checks only run on branches containing this workflow. Therefore the 140-second threshold is a detection threshold, not a guaranteed two-minute notification SLA for every branch. See https://docs.github.com/en/actions/reference/workflows-and-actions/workflow-syntax#onschedule and https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows#schedule.
+GitHub Actions documents a five-minute minimum schedule interval; scheduled runs can also be delayed or dropped under load. Push-triggered checks only run on branches containing this workflow. Therefore the 130-second threshold is a detection threshold, not a guaranteed two-minute notification SLA for every branch. See https://docs.github.com/en/actions/reference/workflows-and-actions/workflow-syntax#onschedule and https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows#schedule.
