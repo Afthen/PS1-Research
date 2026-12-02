@@ -668,3 +668,10 @@ The full 2021 JMIO article (DOI 10.46365/jmio.v2i02.435) and the near-identical 
 The full publisher PDF was rechecked. It measures temperature at the spuyer/nozzle (Tsp), burner (Tb), burner tip (Tub), and flame tip (Tuj), while varying primary air–fuel ratio. WCO is preheated through a kerosene-heated coil and stabilization chamber; the reported maximum Tspuyer is 224 °C. This is important prior art for measuring nozzle-region temperature, but Tspuyer is not a controlled WCO inlet-temperature treatment immediately upstream of the atomizer. The independent variable is AFR, and no multiple inlet-temperature levels, steam output, shaft output, or auxiliary-inclusive system efficiency are tested.
 
 **Disposition:** Retain as a core international pressurized-WCO/preheating study. In the revised manuscript, distinguish its measured nozzle-region temperature from the proposed controlled WCO inlet-temperature factor. Do not claim that no prior WCO burner study has measured temperature anywhere in the burner.
+
+
+### M-96 — S2: UNTAG Cirebon WCO-preheater abstracts added to transparency note; 33-entry bibliography requires fresh layout review
+
+Marwanto (2025, eprint 243) and Wibowo (2025, eprint 280) are official repository records with abstract-level evidence of WCO-preheated stove designs and water-boiling/combustion-chamber observations. They do not establish measured WCO temperature immediately upstream of an atomizer, controlled fuel mass flow, steam/shaft output, or an auxiliary-inclusive energy boundary. They are not counted in the core RRL because full texts and possible project-lineage overlap remain unresolved.
+
+**Disposition:** The manuscript now acknowledges both records briefly in the prior-art transparency note and cites their official repository records. The bibliography increases from 31 to 33 entries; the 8-local/7-international core is unchanged. The previous 31-entry visual pagination audit is superseded. Rebuild Typst and visually recheck the references pages, page count, and any split entries before Phase 07 acceptance.
