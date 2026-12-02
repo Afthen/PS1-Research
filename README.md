@@ -14,6 +14,7 @@ A mechanical-engineering research proposal for a controlled experiment using one
 | **Baseline** | `main`, PR [#1](https://github.com/Afthen/PS1-Research/pull/1) merged |
 | **Manuscript** | [`manuscript/revised_proposal.typ`](manuscript/revised_proposal.typ) — working Chapters I–III proposal |
 | **Latest PDF** | [Open compiled preview](https://github.com/Afthen/PS1-Research/blob/typst-preview/revised_proposal.pdf) |
+| **Preview provenance** | Source commit `584a8f9`; its manuscript blob matches the current `research-hardening` source. The repo currently has one `.typ` file, compiled by `scripts/check-typst.sh`; audit/plan documents are not part of the submission PDF. Rebuilds automatically when `.typ` or `manuscript/**` files change. |
 | **Research output** | Measured mechanical shaft power under a brake/dynamometer load; **no generator** |
 | **Independent variable** | Measured WCO temperature immediately upstream of the atomizer |
 | **Primary outcomes** | Brake/shaft power and steady-state system fuel-to-shaft efficiency; label WCO-to-shaft only if WCO is the sole steady-state fuel |
