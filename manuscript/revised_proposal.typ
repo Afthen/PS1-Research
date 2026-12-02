@@ -253,7 +253,6 @@ The Philippine studies below are grouped by their contribution to the proposed w
 )
 #set text(size: 12pt)
 
-#pagebreak()
 === Philippine Stove, Burner, and Industrial R&D
 
 #set text(size: 12pt)
@@ -271,6 +270,7 @@ The Philippine studies below are grouped by their contribution to the proposed w
 
 The local studies establish practical Philippine relevance across WCO collection, conversion equipment, pressurized cooking stoves, and industrial burner development. Their evidence is heterogeneous: the strongest direct raw-WCO burner precedent is Namoco et al. (2017), while several engineering studies convert WCO to biodiesel and therefore cannot be treated as raw-oil combustion tests. The Gaitan thesis and DOST-PCIEERD project require final-report retrieval before their technical details can be used.
 
+#pagebreak()
 == International Literature and Studies
 
 International studies provide additional detail on atomization, burner design, steam production, and system energy boundaries.
@@ -289,7 +289,6 @@ International studies provide additional detail on atomization, burner design, s
 )
 #set text(size: 12pt)
 
-#pagebreak()
 === WCO Steam Production and Steam-Assisted Combustion
 
 #set text(size: 12pt)
