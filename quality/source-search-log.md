@@ -365,3 +365,12 @@ The three records are likely related design/materials/fabrication/testing stages
 - Fuel is used motor oil (“oli bekas”), not WCO. No fabricated/tested boiler, pressure test, or shaft expander is reported.
 - Identified critical inconsistencies: 2 bar design pressure vs 100 °C/1 atm vaporization assumption; ΔT stated as 75 °C but 25 °C substituted in heat calculations; 38.382 kW duty vs 1.2 kg/h fuel despite 38 MJ/kg LHV and 60% assumed efficiency (requires ~6.06 kg/h); cylindrical-shell formula applied to cubic vessel; calculated 2.14 mm wall vs specified 2 mm plate.
 - Added M-88 S1 as internal adjacent prior art. Do not use numerical design or safety claims as benchmarks.
+
+ 
+### 2026-12-02 — Sumarna et al. closed-steam thermal-core paper retrieved
+
+- Full PDF: https://ajarcde-safe-network.org/index.php/index.php/ajarcde/article/download/1479/1199/6355 ; DOI 10.29165/ajarcde.v11i1.1479.
+- Article appears online 1 Nov 2026 in Vol. 11 No. 1 (2027); official SINTA journal profile lists AJARCDE as SINTA 2 and GARUDA indexes the article.
+- Full text describes used lubricating oil pool combustion with a sealed steam-filled thermal core at 1.0, 1.5, and 2.0 bar. Triplicate flame/core temperatures and 120g burn-time data are reported.
+- It does not use WCO, measure WCO inlet temperature, produce a steam flow, or drive a shaft. Heat flux/fuel-surface temperature/transients and instrument calibration/uncertainty are absent; pressure gauge reference is unclear.
+- Publisher HTML contains unrelated injected spam links; source metadata cross-checked against SINTA/GARUDA, PDF reviewed. M-89 S2, internal-only; no core RRL change.
