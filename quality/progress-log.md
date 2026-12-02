@@ -1065,3 +1065,11 @@ Commits: README `b3d95967055d4b034574dc1243bc68c1bcb8eb0f`; cost register `ebb86
 - The 2022 JUSTEK Nugroho version is treated as the same project lineage and is not separately cited; use the valid 2021 JMIO DOI only.
 - Updated the manuscript synthesis/table/gap statement, bibliography, RRL balance audit, claim-evidence matrix, citation audit, manuscript audit, gap audit, master plan, and project context.
 - Preserved 8 Philippine/local + 7 international core RRL studies and the 31-entry manuscript bibliography. No new international row was added. Typst CI run 46863274505 compiled every .typ source successfully and published the refreshed proposal PDF to the typst-preview branch.
+
+
+## 2026-12-02 — Additional steam-engine brake-method search
+
+- Targeted English and Indonesian searches for raw-WCO/used-cooking-oil steam turbines, steam engines, dynamometers, and shaft torque did not surface a new authenticated raw-WCO steam-to-shaft experiment.
+- Screened Abdul Aziz et al. (2024), a UNIKL MIMET technical bulletin describing a propane-fired ~2 bar boiler, steam motor, and spring-scale/poly-brake load. It is not WCO-related and is retained only as an internal methods comparator.
+- Audited its load/torque arithmetic: 50 g at 56 mm implies approximately 0.02746 N·m, not the reported 27.44 N·m; the 20 g case similarly differs by approximately 1000×. Do not use its numerical torque/power results.
+- Recorded the source and limitation in the claim-evidence matrix, citation audit, and source-search log. Weerasinghe and Hounsham (2017) remains the stronger steam-expander measurement reference.
