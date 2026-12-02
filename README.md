@@ -31,7 +31,7 @@
 
 - [ ] **Facility and cost feasibility:** [issue #15](https://github.com/Afthen/PS1-Research/issues/15) — EARIST inventory/access and qualified test route remain unverified.
 - [ ] **Statistical framing:** [issue #28](https://github.com/Afthen/PS1-Research/issues/28) — H0/H1 inferential design or descriptive exploratory evaluation.
-- [ ] **Research gap:** provisional; ISAT U 2024 pressurized-WCO-stove thesis is catalogue-only; USM-KCC micro-steam lead is unauthenticated. No researcher contact requested ([USM #9](https://github.com/Afthen/PS1-Research/issues/9), [ISAT U #10](https://github.com/Afthen/PS1-Research/issues/10)). See [gap audit](quality/gap-validation-audit.md).
+- [ ] **Research gap:** narrowed to controlled raw-WCO atomizer-inlet temperature versus measured shaft power and matched energy accounting; patent architecture/preheating is prior art. ISAT U/USM local leads remain unresolved; no contact requested. See [gap audit](quality/gap-validation-audit.md) and [issues #9–10](https://github.com/Afthen/PS1-Research/issues/9).
 - [ ] **Manuscript lock:** visual review is deferred until the researcher declares the manuscript final; [issue #22](https://github.com/Afthen/PS1-Research/issues/22) is closed with that instruction.
 
 ## Key records
