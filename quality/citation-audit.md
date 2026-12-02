@@ -196,3 +196,10 @@ Major calculation/design inconsistencies:
 - The 531 m/s nozzle velocity is simulation-derived; the article does not provide a measured operating pressure/state or test result validating this flow.
 
 Disposition: Record as adjacent steam-jet/waste-oil burner design prior art, not as a validated prototype or pressure-vessel design. Fuel is used motor oil, not WCO; the steam is used to induce combustion airflow, not to drive a shaft expander. Do not cite its calculated values as engineering benchmarks or claim it demonstrates a safe 2 bar boiler.
+
+ 
+### Sumarna et al. (2026 online) — closed-steam thermal-core experiment (internal adjacent prior art)
+
+Full 7-page PDF inspected: https://ajarcde-safe-network.org/index.php/index.php/ajarcde/article/download/1479/1199/6355. Publisher metadata gives DOI 10.29165/ajarcde.v11i1.1479; the official SINTA journal profile lists AJARCDE as SINTA 2 and GARUDA independently indexes the article. The article appears online 1 November 2026 in Vol. 11 No. 1 (2027). It tests used lubricating oil (not WCO) in a pool-combustion apparatus with a sealed steam-filled thermal core at 1.0, 1.5, and 2.0 bar. Triplicate flame-temperature means are 395.67, 416.00, and 502.67 °C; reported burning rates are 7.38, 8.10, and 9.02 g/min for 120 g fuel burns.
+
+Evidence limits: the steam is sealed in a thermal core; no steam flow, expansion, or shaft work is measured. Heat flux, fuel-surface temperature, and transient thermal response are not measured; the authors explicitly acknowledge that causal heat-transfer mechanisms remain hypotheses. Pressure gauge/absolute reference, gauge accuracy/calibration, and sensor placement/calibration are not described. The three replicates are summarized without SD/uncertainty. Publisher HTML pages displayed unrelated injected spam links in navigation; the article record is corroborated through SINTA/GARUDA, and the PDF content was inspected. Treat as internal adjacent prior art only, not as a validated pressure/safety benchmark or WCO inlet-temperature study.
