@@ -64,5 +64,8 @@
 
 1. Obtain the full Gaitan et al. (2024) ISAT U thesis; catalogue title alone does not establish the technical contents.
 2. Magnaye et al. (2024) full text has been inspected; preserve the distinction between biodiesel-process feedstock preparation and burner preheating.
-3. Authenticate and retrieve the potential USM-KCC micro-steam-generator thesis through the official library route (researcher-action issue #9); do not cite the third-party mirror.
-4. Obtain the full Gaitan et al. (2024) ISAT U BSME thesis and the Balandra et al. (2023) BSEE thesis; confirm the former's technical configuration and the latter's fuel type (researcher-action issue #10). Neither may support technical claims until verified.\n5. Reconcile the Hikmah (2022) author-name discrepancy against the publisher's DOI metadata or author confirmation.\n6. Recalculate the local/international count whenever Chapter II is revised. Maintain a local majority after deduplicating research lineages.
+3. USM-KCC micro-steam-generator lead: public-source search exhausted; no authenticated record/full text found. It is excluded from the RRL and bibliography and retained only as an internal unresolved prior-art risk (issue #9 closed; no researcher contact requested).
+4. Gaitan et al. (2024) remains catalogue-only; Balandra et al. (2023) remains an unclassified used-oil burner record with unknown fuel type. Public retrieval is exhausted; no researcher contact requested (issue #10 closed).
+5. Compare the UNTAG Cirebon WCO-preheater records (Wibowo, Marwanto, Purnomo) and adjacent mini-PLTU records (Wiguna, Komaruddin, Subagja). Full reports are not publicly available or are access-restricted; resolve possible project lineages before counting any as independent studies.
+6. Reconcile the Hikmah (2022) author-name discrepancy against publisher DOI metadata or author confirmation.
+7. Recalculate the local/international count whenever Chapter II is revised. Maintain a local majority after deduplicating research lineages.
