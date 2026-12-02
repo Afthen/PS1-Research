@@ -374,3 +374,12 @@ The three records are likely related design/materials/fabrication/testing stages
 - Full text describes used lubricating oil pool combustion with a sealed steam-filled thermal core at 1.0, 1.5, and 2.0 bar. Triplicate flame/core temperatures and 120g burn-time data are reported.
 - It does not use WCO, measure WCO inlet temperature, produce a steam flow, or drive a shaft. Heat flux/fuel-surface temperature/transients and instrument calibration/uncertainty are absent; pressure gauge reference is unclear.
 - Publisher HTML contains unrelated injected spam links; source metadata cross-checked against SINTA/GARUDA, PDF reviewed. M-89 S2, internal-only; no core RRL change.
+
+ 
+### 2026-12-02 — Firiski et al. (2024) full-text and thesis-lineage review
+
+- Full article PDF: https://ejournal.unesa.ac.id/index.php/jurnal-rekayasa-mesin/article/download/65130/52397 ; publisher issue record: https://ejournal.unesa.ac.id/index.php/jurnal-rekayasa-mesin/issue/view/3166 ; DOI 10.26740/jrm.v9i03.65130.
+- UNESA repository also lists a 2025 D4 thesis with the same title/author; count one project lineage.
+- Confirms a built used-motor-oil (Honda AHM MPX2 10W-30) stove with sealed water/steam tube, pressure gauge, 2.5 bar stated pressure, 8/9/10-hole 2 mm nozzle variants, and 1 L WBT using 800 mL oil.
+- Found severe errors: steam described as increasing oxygen; water density used for steam flow; (Q_{th}=7.54e-5) m³/s miswritten as 0.00754 m³/s and then used as velocity; 0.0136 kg/s body vs 5.4 kg/s conclusion; boiler volume 3.14 cm³ vs 31.4 L; 5.64 µm calculated wall; and incorrect WBT averages.
+- Disposition: M-90 S1 internal prior art only. Do not rely on 2.5 bar, flow, boiler sizing, strength, or time results.
