@@ -1772,4 +1772,11 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 
 - Revisited M-115 after checking whether the qualitative words 'sufficiently separated' and 'comparable' yielded a reproducible pilot-data decision. They did not.
 - Added a predeclared adjacent-level non-overlap criterion: the difference between achieved mean temperatures must exceed the expanded 95% uncertainty of that difference plus half the sum of the full 95% within-level control-band widths. Control bands are empirical or based on a justified distribution; the normal approximation uses 3.92 standard deviations for the full 95% width. This is a physical treatment-resolution check, not a significance test.
-- Added M-116 to the manuscript audit, Phase 04 tracker, README, project context, and researcher verification checklist. Pilot data are still required to evaluate T1–T3. Typst CI verification is pending; no visual inspection was performed under issue #22.
+- Added M-116 to the manuscript audit, Phase 04 tracker, README, project context, and researcher verification checklist. Pilot data are still required to evaluate T1–T3. Typst CI verification completed in run [46916576342](https://github.com/Afthen/PS1-Research/actions/runs/46916576342), source commit `a755d71b5100adb238e3aceb99ccf70bd3cf7e9b`; no visual inspection was performed under issue #22.
+
+
+## 2026-12-02 — M-116 Typst preview verification
+
+- Typst CI run [46916576342](https://github.com/Afthen/PS1-Research/actions/runs/46916576342) passed compilation and published the proposal preview after the M-116 quantitative treatment-level separation rule.
+- The `typst-preview` branch README identifies source commit `a755d71b5100adb238e3aceb99ccf70bd3cf7e9b`, matching the current manuscript source. The first compile attempt exposed a Typst subscript-tokenization issue; the paired index was quoted using the manuscript's existing text-subscript convention, and the subsequent compile passed.
+- Updated the README, canonical project context, and Phase 07 preview record. No visual/layout inspection was performed under issue #22.
