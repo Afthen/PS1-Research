@@ -848,3 +848,11 @@ Commits: README `b3d95967055d4b034574dc1243bc68c1bcb8eb0f`; cost register `ebb86
 - The standardized-fee CED route is open to academe/all customers but does not list a boiler/steam-expander performance test. A custom integrated test likely requires an MOA. The fee formula includes staff hours, equipment depreciation/maintenance, utilities, supplies, a 15% direct charge on client direct cost, and 12.5% ITDI remittances; a 20% student discount is listed.
 - Updated issue #15 and the cost/source-search records. ITDI remains a potential high-value facility partner, not a confirmed or free resource. The base-case ≤₱20,000 / risk-adjusted ≤₱40,000 budget and schedule feasibility remain unresolved.
 
+## 2026-12-02 — Mini steam-engine power/torque literature audit
+
+- Reviewed Yani et al. (2018), TURBO 7(1), DOI 10.24127/trb.v7i1.711: LPG-fired mini boiler/piston engine/generator; reports 0.15 W electrical and 60 psi, but no torque, steam flow, heat input, or energy balance; pressure-temperature and load/no-load reporting are inconsistent.
+- Reviewed Chore et al. (2017), IJAIE 7(6): modified stepper/Tesla-style mini turbine, tabulated 39.52 W brake power at 2,000 rpm and 31.16 kg/h steam, but abstract claims 0.217 N·m at 30,000 rpm (~681 W); design flow 2 g/s conflicts with test data and a 3 kW heater cannot sustain the stated steam enthalpy flow. Additional unit/calculation inconsistencies make the source low-confidence; do not use its power as a target.
+- Reviewed Marbun et al. (2025), SINTA 4, DOI 10.56862/irajtma.v4i2.204: Robinson engine at 0.5–2.5 bar; reports 6.1 W electrical at 975.6 rpm, but no torque, direct shaft power, steam flow, or fuel/heat input.
+- Gap effect: miniature steam expanders and low-pressure steam-to-electricity systems are prior art. The available small-scale literature does not provide a reliable continuous shaft-power map for the intended integrated WCO system. Do not claim first miniature steam plant/steam engine/shaft power measurement. The maximum output must come from the verified accessible expander's actual rated map or qualified direct test.
+- Added to the claim-evidence matrix, gap-validation audit, source-search log, and citation audit; reported to issue #16. No wattage target was selected.
+
