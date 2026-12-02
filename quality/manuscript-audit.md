@@ -660,7 +660,7 @@ The full 2021 JMIO article (DOI 10.46365/jmio.v2i02.435) and the near-identical 
 
 **Evidence limitations:** No numerical fuel preheat temperature, fuel or steam mass flow, steam-pressure history, no-steam control, thermal efficiency, or emissions measurement is reported. The paper incorrectly claims steam adds oxygen.
 
-**Disposition:** Screened but not selected for the 7-source international core. Although it directly combines raw WCO, preheating, and steam-assisted combustion, the steam is a combustion aid rather than measured useful steam and the operating data are incomplete/inconsistent. Keep it in the internal prior-art/gap audit; it has been removed from the manuscript RRL table and bibliography. Asmoro et al. (2025) replaces it in the international core because its measured auxiliary electrical consumption supports the revised energy-boundary method. The 8/7 balance and 31-entry bibliography remain unchanged.
+**Disposition:** Screened but not selected for the 7-source international core. Although it directly combines raw WCO, preheating, and steam-assisted combustion, the steam is a combustion aid rather than measured useful steam and the operating data are incomplete/inconsistent. Keep it in the internal prior-art/gap audit; it has been removed from the manuscript RRL table and bibliography. Asmoro et al. (2025) replaces it in the international core because its measured auxiliary electrical consumption supports the revised energy-boundary method. The 8/7 balance and 33-entry bibliography remain unchanged.
 
  
 ### M-92 — S2: Hikmah (2022) measures nozzle/burner temperatures but does not vary WCO inlet temperature
