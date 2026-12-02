@@ -488,3 +488,6 @@ A third-party Scribd copy dated March 2026 describes *Development of a Steam Dri
 
  
 Hussain and Singh (2022), *Performance and emission analysis of diesel-fired boiler using biodiesel made from waste cooking oil*, *Journal of Biofuels*, 13(1), 28–38, DOI 10.5958/0976-4763.2022.00004.6, is a newly identified abstract-only adjacent lead. The publisher abstract describes WCO-derived biodiesel/petroleum-diesel blends (B10/B20) used in a boiler and mentions plant-efficiency-versus-load and load-versus-brake-power plots. The full apparatus and brake-power measurement point are unknown; do not infer a steam expander or direct shaft measurement. Keep it internal-only pending full-text retrieval. It does not change the 8-local/7-international RRL or 31-entry bibliography.
+
+
+Pepito et al. (2026) is retained in the local core RRL as an ethanol-derived WCO-biodiesel/forced-draft burner and open-vessel WBT comparator, not as raw-WCO or steam-to-shaft evidence. Full text shows its reported 19.46% fuel-only thermal efficiency excludes the nominal 35.3 W blower input (actual power not measured); its SFC is energy per water volume, and zero HC does not establish complete combustion when CO is measurable and NOx/SOx were not tested. Do not use its efficiency as a validated benchmark (M-84).
