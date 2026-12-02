@@ -947,3 +947,10 @@ Commits: README `b3d95967055d4b034574dc1243bc68c1bcb8eb0f`; cost register `ebb86
 - The preheat temperature is not varied as an experimental factor; comparisons are by blend percentage and engine speed. No measured injector-inlet WCO temperature or torque/dynamometer calibration chain is specified. A 0.14 kg/s WCO flow in one table conflicts with later 0.1–0.5 kg/s and is implausible for the stated 6.5 kW engine. Numerical flow/heat values are not adopted.
 - Added M-82 (S2) as internal adjacent prior art. It defeats generic claims that preheated WCO-containing blends have never been assessed alongside brake output, but does not close the raw-WCO external-combustion/steam-expander gap. It is not counted in the core 8-local/7-international RRL.
 - Updated the claim/evidence matrix, gap-validation audit, manuscript audit, RRL balance audit, source-search log, master execution plan, and README dashboard. The manuscript and core RRL were not changed.
+
+
+## 2026-12-02 — Budget headroom clarified for issue #15
+
+- Reconciled the 2× rule against the actual partial service estimates. The base-case ceiling is ₱20,000 (absolute risk-adjusted ceiling ₱40,000).
+- The ₱14,283 three-point characterization plus one temperature-channel allowance leaves only ₱5,717 for every other cost. A trimmed ₱13,248 laboratory bundle leaves ₱6,752. The ₱22,994.25 expanded calibration scenario already exceeds the entire base-case limit by ₱2,994.25.
+- Updated issue #15 and the README dashboard. These are partial service allowances, not complete quotations; only verified in-kind equipment/services and a minimum valid test package could make the project feasible. No safety or measurement requirement may be omitted to fit the cap.
