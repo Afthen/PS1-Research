@@ -292,3 +292,12 @@ The working manuscript now contains 37 bibliography entries. Four entries were a
 - The 15 core RRL works remain 8 Philippine/local and 7 international. The remaining entries are separately classified background, methods, patent, regulatory, and standards sources; they are not counted as additional core RRL studies.
 - Added the Department for Energy Security and Net Zero (2026) CHPQA Guidance Note 29 v3 as a basis-conversion reference for as-fired NCV/LHV calculations. It is not presented as a WCO-specific test standard. Restored the IAPWS-IF97 in-text citation for supporting steam-property calculations.
 - Citation presence is verified; claim-level support and technical applicability remain subject to the separate evidence audit.
+
+
+## 2026-12-03 — Weerasinghe and Hounsham (2017) methods-reference verification (M-138)
+
+- **Reference:** Weerasinghe, R., & Hounsham, S. (2017). Small engines as bottoming cycle steam expanders for internal combustion engines. *Journal of Combustion, 2017*, Article 1742138. https://doi.org/10.1155/2017/1742138
+- **Metadata:** The publisher record and University of the West of England institutional repository confirm authors Rohitha Weerasinghe and Sandra Hounsham, publication date 31 May 2017, peer-reviewed article status, journal/year/article ID, DOI, and an open-access full-text PDF.
+- **Claim support:** The inspected paper describes small reciprocating and Wankel engines tested as steam expanders on a table-top dynamometer; an inline torque transducer measures shaft torque, an optical pulse encoder provides speed/crank-angle signals, pressure/temperature are synchronously acquired, condensate is weighed for mass-flow determination, and a reheater-based analyzer is used because exhaust steam is wet.
+- **Limits:** This is a methods precedent only. It is not WCO-fired, does not investigate atomizer-inlet WCO temperature, and does not establish this project's pressure, power, efficiency, endurance, or safety limits. No numerical result is adopted as a design target.
+- **Manuscript use:** Cited in the Chapter II comparative synthesis and Chapter III measurement-method discussion. It is excluded from the 8-local/7-international core RRL; the bibliography now contains 42 entries.
