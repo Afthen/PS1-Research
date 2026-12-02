@@ -1642,3 +1642,10 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - Added a cautious manuscript sentence requiring DOLE confirmation of any applicable personnel/qualification requirement after final rated capacity and boiler classification are known. No section number, staffing threshold, or exemption is asserted in the manuscript.
 - Added M-108 to the manuscript audit, reconciled the internal citation/evidence records, and added the requirement to Phase 03 and the researcher verification checklist. No bibliography entry was added because the 2020 PDF is retained as an internal discrepancy source, not cited in the manuscript.
 - Typst CI verification is pending.
+
+
+## 2026-12-02 — M-108 Typst preview verification
+
+- Typst CI run [46906739896](https://github.com/Afthen/PS1-Research/actions/runs/46906739896) completed successfully. The job compiled every Typst source, uploaded PDFs, and published the proposal preview.
+- The `typst-preview` branch README identifies source commit `a310d568ec389f4ab7e426d096ac588c0f2e4de7`, which contains the M-108 boiler-operating personnel gate sentence.
+- Updated the root README and canonical project context to the verified preview source and marked the M-108 Phase 04/07 records build-verified. No visual/layout inspection was performed under issue #22.
