@@ -97,13 +97,13 @@ Dynamic viscosity ($mu$) describes a fluid’s resistance to shear, while kinema
 
 #align(center)[$nu = mu / rho$]
 
-where $rho$ is the fluid density. For many liquid vegetable-oil fuels, viscosity decreases as temperature rises over the operating range. This trend is relevant because the pressure drop and flow rate through a fuel line depend on viscosity and geometry.
+where $rho$ is the fluid density. For many liquid vegetable-oil fuels, viscosity decreases as temperature rises over the operating range (Pugazhvadivu & Jeyachandran, 2005). This trend is relevant because the pressure drop and flow rate through a fuel line depend on viscosity and geometry.
 
 For steady, fully developed, laminar flow of a Newtonian fluid through a straight circular tube, the Hagen–Poiseuille relationship is:
 
 #align(center)[$Q = (pi D^4 Delta P) / (128 mu L)$]
 
-where $Q$ is volumetric flow rate, $D$ is tube inside diameter, $Delta P$ is pressure drop, $mu$ is dynamic viscosity, and $L$ is tube length. The relationship demonstrates that, for the stated idealized conditions, flow is inversely proportional to viscosity. It is not a complete model of a real burner system: fittings, bends, filters, pumps, non-isothermal sections, entrance effects, and the atomizer can make the flow more complex. It will therefore be used as a qualitative design relationship rather than as a substitute for experimental mass-flow measurement.
+where $Q$ is volumetric flow rate, $D$ is tube inside diameter, $Delta P$ is pressure drop, $mu$ is dynamic viscosity, and $L$ is tube length. The relationship demonstrates that, for the stated idealized conditions, flow is inversely proportional to viscosity. It is not a complete model of a real burner system: fittings, bends, filters, pumps, non-isothermal sections, entrance effects, and the atomizer can make the flow more complex. It will therefore be used as a qualitative design relationship rather than as a substitute for experimental mass-flow measurement (White, 2016).
 
 === Atomization and Spray Formation
 
@@ -115,25 +115,25 @@ Atomization is the breakup of a continuous liquid stream into droplets. Smaller 
   $upright("Oh") = mu / sqrt(rho sigma D)$
 ]
 
-where $u$ is a characteristic velocity, $D$ is a characteristic length, and $sigma$ is surface tension. In general, viscosity resists deformation and breakup, while inertial forces and gas–liquid interaction can promote it. Preheating may reduce $mu$ and therefore change spray formation. The magnitude and direction of the practical effect must be measured for the selected fuel and atomizer; the study will not infer droplet size or atomization efficiency solely from fuel temperature.
+where $u$ is a characteristic velocity, $D$ is a characteristic length, and $sigma$ is surface tension. In general, viscosity resists deformation and breakup, while inertial forces and gas–liquid interaction can promote it. Preheating may reduce $mu$ and therefore change spray formation. The magnitude and direction of the practical effect must be measured for the selected fuel and atomizer; the study will not infer droplet size or atomization efficiency solely from fuel temperature (Lefebvre & McDonell, 2017).
 
 === Combustion and Air–Fuel Requirement
 
-The chemical energy stored in WCO is released through oxidation during combustion. For an idealized fuel represented by $C_x H_y O_z$, complete oxidation can be written as:
+The chemical energy stored in WCO is released through oxidation during combustion. For an idealized fuel represented by $C_x H_y O_z$, complete oxidation can be written as (Turns, 2012):
 
 #align(center)[$C_x H_y O_z + (x + y/4 - z/2) O_2 -> x C O_2 + (y/2) H_2 O$]
 
-Actual WCO is a mixture of compounds rather than a single pure substance. A theoretical air requirement can be estimated only when a suitable elemental or empirical fuel composition is available. The actual air supplied relative to theoretical air is often expressed by the excess-air ratio, $lambda$. In this experiment, the combustion-air setting will be held constant across temperature treatments. No claim of complete combustion, reduced toxic emissions, or regulatory emissions compliance will be made unless appropriate gas-analysis measurements are performed.
+Actual WCO is a mixture of compounds rather than a single pure substance. A theoretical air requirement can be estimated only when a suitable elemental or empirical fuel composition is available. The actual air supplied relative to theoretical air is often expressed by the excess-air ratio, $lambda$ (Turns, 2012). In this experiment, the combustion-air setting will be held constant across temperature treatments. No claim of complete combustion, reduced toxic emissions, or regulatory emissions compliance will be made unless appropriate gas-analysis measurements are performed.
 
 === Steam Expansion and Brake-Shaft Power
 
-Steam is the working fluid that transfers energy from the boiler to the mechanical expander. Its pressure, temperature, mass flow, and, where applicable, quality describe the state and available energy supplied to the expander. These quantities are required to characterize the operating condition and support a thermal balance, but steam enthalpy rise is not the final useful output of this study. The final useful output is mechanical power measured at the expander shaft before any generator.
+Steam is the working fluid that transfers energy from the boiler to the mechanical expander. Its pressure, temperature, mass flow, and, where applicable, quality describe the state and available energy supplied to the expander. These quantities are required to characterize the operating condition and support a thermal balance (International Association for the Properties of Water and Steam [IAPWS], 2007), but steam enthalpy rise is not the final useful output of this study. The final useful output is mechanical power measured at the expander shaft before any generator.
 
 For a rotating shaft, brake power is the product of measured torque and angular speed:
 
 #align(center)[$P_b = tau omega = tau (2 pi N / 60)$]
 
-where $P_b$ is brake/shaft power (W), $tau$ is measured shaft torque (N m), $omega$ is angular speed (rad/s), and $N$ is rotational speed (rev/min). If torque is obtained from a reaction-arm force measurement, the torque is:
+where $P_b$ is brake/shaft power (W), $tau$ is measured shaft torque (N m), $omega$ is angular speed (rad/s), and $N$ is rotational speed (rev/min) (Çengel et al., 2019). If torque is obtained from a reaction-arm force measurement, the torque is:
 
 #align(center)[$tau = F r_("perp")$]
 
