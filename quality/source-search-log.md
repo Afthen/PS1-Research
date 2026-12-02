@@ -149,3 +149,15 @@ The official ISAT U Iloilo City Campus Library undergraduate-thesis catalogue li
 |---|---|---|
 | Exact-title/author search for “Development of Localized Dynamo-Meter for ECU Remapping and Engine Performance Testing”; MMSU-domain searches | Third-party Studocu/Scribd copies of 2024/2025 title variants by Bacunot, Bregana, Dela Cruz, and Galicia; no official MMSU record or authenticated final PDF found. | Treat as one unverified local project lineage. Do not cite/count in core RRL or rely on technical results. |
 | Copy-level method audit | Roller/Prony-brake, load cell/HX711, RPM sensor, Arduino, spreadsheet logging; 2025 copy includes torque/power data and ₱24,355 cost appendix. It contains reviewer comments and unsigned/date-blank approval sheet; torque arm differs between 0.20 m and 1.0 m in calculation/design text. | Calibration chain not traceable from the copy. Retain as a local design lead only; do not use its numerical output or cost as a benchmark. |
+
+### 2026-12-02 — DOST calibration cost alternatives and in-plant logistics
+
+| Source | Verified current public information | Budget/measurement implication |
+|---|---|---|
+| ITDI National Metrology Division fee schedule | Comparative calibration of push-pull gauges/dynamometers/low-accuracy force transducers below 0.2 kN is listed at ₱1,300; ISO 376 load-cell/proving-ring calibration below 5 kN is ₱5,800 per direction. | The cheaper service is explicitly low-accuracy. Do not assume it meets the small-force uncertainty target; obtain ITDI confirmation for the exact sensor, fixture, range, traceability, and uncertainty. |
+| DOST-MIRDC in-house calibration schedule | Lists single-direction torque meter ₱1,950, tachometer ₱700, 0–200 °C thermocouple probe/wire ₱1,450, and temperature indicator ₱1,800. | Potential alternatives to the current mixed calibration allowance; exact transducer category, range, uncertainty, and certificate scope must be confirmed. |
+| DOST-MIRDC in-plant service procedure | Requires customer-provided air-conditioned transport for staff/standards and a competent equipment operator; in-plant fees list ₱2,000 within Metro Manila and ₱3,000 outside Metro Manila, in addition to applicable charges. | On-site calibration is not automatically cheaper. For removable instruments, compare bringing them to the MIRDC lab against transport/onsite costs; in-plant service may make sense only for multiple or non-removable channels. |
+
+Official pages: https://itdi.dost.gov.ph/technical-services-fees/nmd-calibration-fees/ ; https://mirdc.dost.gov.ph/in-house-testing-services-2/ ; https://mirdc.dost.gov.ph/in-plant-services/.
+
+
