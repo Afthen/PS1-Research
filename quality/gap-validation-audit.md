@@ -389,3 +389,12 @@ The full PDF (DOI 10.29165/ajarcde.v11i1.1479) reports triplicate tests at 1.0, 
 It does not use WCO, does not measure fuel-inlet temperature, and does not produce/expand steam through a prime mover. No steam mass flow, heat flux, fuel-surface temperature, or transient thermal response is reported. The pressure reference, gauge accuracy/calibration, and sensor placement are unclear; only three replicates are reported without uncertainty. Publisher HTML showed unrelated injected spam links, although article metadata is corroborated by SINTA/GARUDA and the PDF itself was inspected.
 
 **Gap disposition:** Acknowledge steam-pressure/thermal-core effects on used-oil combustion as prior art. It does not close the proposed raw-WCO controlled-inlet-temperature/steam-expander shaft-output gap. Do not adopt its 2.0 bar setting as a safe or optimal design point.
+
+ 
+## 2026-12-02 — M-90 (S1): Firiski et al. (2024) built a steam-pressure-assisted used-motor-oil stove
+
+The full article describes a built/tested used-motor-oil burner with a sealed water/steam tube and pressure gauge. It uses used Honda AHM MPX2 10W-30 motor oil, 2.5 bar stated steam pressure, and 8/9/10-hole 2 mm nozzle variants; a 1 L WBT uses 800 mL oil. A matching 2025 UNESA D4 thesis exists, so count one project lineage.
+
+The paper is not WCO-specific and does not measure steam mass flow, fuel mass flow, efficiency, emissions, or shaft output. Its design/data contain severe inconsistencies: water density is used in a steam-flow calculation; (Q_{th}=7.54\times10^{-5}\,m^3/s) is restated as 0.00754 m³/s and used as a velocity; flow is 0.0136 kg/s in the body but 5.4 kg/s in the conclusion; boiler volume is 3.14 cm³ in one calculation but 31.4 L elsewhere; wall thickness is calculated as 5.64 µm; and raw WBT trial means do not match the reported values (correct arithmetic means are 378.04, 283.04, and 247.04 s).
+
+**Gap disposition:** This source confirms a built steam-pressure-assisted used-oil burner has prior art. Do not claim first steam-assisted used-oil burner or use its 2.5 bar design, flow, strength, or WBT results as valid benchmarks. It does not close the raw-WCO controlled-inlet-temperature/steam-expander shaft-power gap.
