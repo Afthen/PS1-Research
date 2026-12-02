@@ -1,0 +1,61 @@
+# Source-search log
+
+**Search date:** 2 December 2026  
+**Purpose:** Phase 04 source verification and gap challenge after the researcher selected mechanical shaft power under a brake/dynamometer load as the useful output.  
+**Status:** Search is active and the gap remains provisional. This log records representative exact queries and the resulting source leads; it is not evidence that every database or repository has been exhausted.
+
+## 1. WCO steam-power / mechanical-output searches
+
+| Query | Search scope/result | Disposition |
+|---|---|---|
+| `"waste cooking oil" "steam engine" boiler turbine patent` | Found Japanese WCO boiler/power-generation patent records and US patent US6694928B2, which burns filtered WCO in an oxygen-enriched compression-ignition engine and recovers exhaust heat to a steam turbine. | Add patent disclosures to internal prior-art register; distinguish direct WCO-fired boiler from engine exhaust-heat recovery. |
+| `"used cooking oil" "steam turbine" boiler experimental power generation` | Found Erik Saputra (2015), Polsri, mini steam-power thesis using kerosene/WCO blends; found local mini-PLTU/steam-engine thesis records and recent WCO boiler/steam studies. | Saputra is pre-cutoff internal prior art; local mini-PLTU records are adjacent non-WCO prototypes; recent WCO boiler papers are checked separately. |
+| `"waste cooking oil" "steam power plant" turbine` | Search results included JP2004190935A, US6694928B2, and the Polsri 2015 mini steam-power thesis. | Generic WCO power-generation novelty is defeated. The proposed controlled inlet-temperature-to-shaft-output relation remains unverified. |
+| `"minyak jelantah" "turbin uap" boiler turbin uap` | Identified Indonesian mini-PLTU and WCO/kerosene steam-power thesis records. | Classify by actual fuel: WCO blend, LPG, diesel, or non-WCO. Do not treat all mini-PLTU studies as WCO comparators. |
+
+## 2. Philippine / Indonesian institutional repository searches
+
+| Query | Official record/result | Disposition |
+|---|---|---|
+| `site:eprints.polsri.ac.id "PROTOTYPE STEAM POWER PLANT" "Minyak Jelantah"` | Erik Saputra (2015), *Prototype Steam Power Plant (Efesiensi Termal SteamPower Plant Dengan Variasi Bahan Bakar Campuran Kerosin dan Minyak Jelantah)*, https://eprints.polsri.ac.id/1990/ | Pre-cutoff; official abstract reports 60:40, 70:30, and 80:20 kerosene/WCO blends, 40.55% efficiency, and 7.692 J/s output. Full text not retrieved; internal prior art only. |
+| `site:eprints.polsri.ac.id "EFISIENSI TERMAL KOMPOR TEKAN MINYAK JELANTAH" Afriyani 2014` | Afriyani (2014), https://eprints.polsri.ac.id/94/ | Pre-cutoff pressurized WCO/kerosene stove; abstract lists blend ratios including 100:0 but omits the 100% WCO result. |
+| `site:eprints.polsri.ac.id "CAMPURAN MINYAK JELANTAH DAN KEROSENE" "PERFORMANSI PEMBAKARAN" 2014` | Lia Ningsih (2014), https://eprints.polsri.ac.id/863/ | Pre-cutoff pressurized-stove blend study; abstract-only. |
+| `site:eprints.polsri.ac.id "CAMPURAN MINYAK JELANTAH INDUSTRI DAN KEROSIN SEBAGAI ENERGI ALTERNATIF PADA KOMPOR MINYAK"` | Yudi Saputra (2014), https://eprints.polsri.ac.id/886/ | Pre-cutoff WCO/kerosene stove and fuel-consumption study; ratio basis partly unclear in abstract. |
+| `"PERANCANGAN TABUNG BOILER UNTUK PEMBUATAN MESIN UAP" repository upstegal` | Nur Yasin (2024), Universitas Pancasakti Tegal, https://repository.upstegal.ac.id/9642/ | LPG-fired boiler-design thesis; abstract contains unresolved 17 psi operating vs 100 psi internal-pressure descriptions; Chapters IV–V restricted. Internal boiler-design context only. |
+| `"mini PLTU" boiler steam turbine prototype undergraduate thesis Indonesia` | Arwizet et al. (2024), Resky and Wachyudi (2024), Syaputra (2025), and UNTAG Cirebon 2025 thesis cluster. | Adjacent local mini steam-power prototypes using LPG/diesel/other non-WCO fuels. They establish that a generic mini-PLTU demonstrator is not novel. |
+| Exact-title search for `Pressurized Used Cooking Oil Stove` and Gaitan/Pardilla/Porras | Official ISAT U library thesis catalogue lists Gaitan et al. (2024), BSME, call no. 0910 G144 2024. | Catalogue-only; no public abstract/full text located. No technical claims attributed. |
+| Exact-title/author and USM-domain searches for `Design and Development of Used Oil-Powered Stove with Built In Off-Grid Micro Steam Generator` | No authenticated institutional record or full text located; only a third-party mirror with conflicting institution/course metadata. | Excluded from RRL, bibliography, and technical claims; retained as unresolved internal prior-art risk. No researcher outreach requested. |
+
+## 3. Patent searches
+
+| Query / record | Disclosed subject | Relevance and limits |
+|---|---|---|
+| `"waste cooking oil" "steam power plant" turbine patent` → JP2004190935A | WCO combustion device and boiler/steam-turbine power-generation arrangement. | Pre-cutoff direct boiler/power-generation disclosure; full claims/specification require further legal/technical review. |
+| JP4148847B2 | WCO burner with boiler-connected configuration. | Pre-cutoff burner/boiler prior art; not experimental performance evidence. |
+| US6694928B2, https://patents.google.com/patent/US6694928B2/en | Filtered WCO combustion in an oxygen-enriched compression-ignition engine; engine generator and exhaust heat recovery to a steam boiler/turbine/generator. | WCO power-generation/steam-recovery prior art, but not a WCO-fired external boiler. |
+| JP2007291248A, https://patents.google.com/patent/JP2007291248A/en | WCO sieving, heating to about 90 °C and separation, then blending with treated waste lubricating oil for internal/external engines including steam boilers. | Pre-cutoff fuel-reforming patent; not single-source raw WCO or an experimental shaft-output study. |
+| JP2009079082A, https://patents.google.com/patent/JP2009079082A/en | Cavitation dispersion of fuel-oil/WCO blend with temperature-controlled recirculation (50 °C upper limit, preferably 40 °C). | Pre-cutoff fuel-blend conditioning; tank temperature is not burner-inlet preheating and the described power-generation embodiment is diesel-engine based. |
+| `"waste cooking oil" "steam turbine" "boiler" patent` | Also returned JP2018030961A (WCO-impregnated wood biomass boiler fuel), JP7461327B2 (biodiesel from WCO to diesel generator), and older waste-oil engine/power patents. | Adjacent biomass/biodiesel/engine disclosures; not direct WCO-fired steam-expander experiments. Retain only when they materially constrain broad claims. |
+
+## 4. Feedstock preparation / distillation searches
+
+| Query | Findings | Disposition |
+|---|---|---|
+| `waste cooking oil pretreatment filtration dehydration before direct combustion burner used cooking oil fuel preheating` | Literature and patent records describe filtration, removal of water/solids, and fuel-specific reforming/blending routes. | Use settling, decanting, staged filtration, and verified dehydration as the fixed direct-combustion preparation train. |
+| `used cooking oil distillation pretreatment direct combustion burner filtration dehydration` | Found patent JP2007291248A's 90 °C separation step for a reformed WCO/waste-lubricant blend, not a universal direct-combustion requirement. | Do not copy full oil distillation/refining into the project without a measured contaminant/process need. Distinguish water removal from fractionating the oil. |
+| `waste cooking oil pretreatment settling filtration water removal before burner atomization research` | Supports the need to control solids and moisture before pumping/atomization; exact filter grade remains nozzle/pump-specific. | Apply one fixed preparation protocol to the entire batch; characterize moisture and insoluble solids before/after. |
+
+## 5. Steam end-use / shaft measurement searches
+
+| Query | Findings | Disposition |
+|---|---|---|
+| `atmospheric pressure saturated steam 100 C applications cooking cleaning process heating official engineering source` | Spirax Sarco notes atmospheric steam has limited distribution utility; TLV and ASHRAE describe steam applications including heating, cleaning, humidification, and process use. | Atmospheric steam is useful for nearby direct heat, but not as a pressure-driven working fluid for an engine/shaft load. |
+| `small reciprocating steam engine shaft power 50W 100W educational steam engine boiler specifications` | Kinetics TH23 and ESSOM TH120 miniature steam-plant specifications. TH120 lists a mechanical brake dynamometer; its nominal mechanical output is about 7 W at 2000 rpm. | Useful feasibility references only. The very low torque (~0.033 N·m at 7 W/2000 rpm) makes low-range torque measurement and load sizing critical. Do not adopt vendor pressure ratings as design values. |
+
+## 6. Search limitations and next actions
+
+- This log records web-indexed searches and official repository/patent records inspected on 2 December 2026. It does not certify exhaustive coverage of all academic databases, paywalled theses, patent families, or non-indexed institutional repositories.
+- Several closest records remain abstract/catalogue-only: Saputra (2015), ISAT U Gaitan et al. (2024), the UNTAG Cirebon cluster, and local mini-PLTU theses. Their limitations are documented; no findings beyond accessible metadata/abstracts are attributed.
+- The USM-KCC micro-steam-generator lead is unauthenticated and excluded from technical claims.
+- Next search work should focus on forward/backward citation chasing from Saputra (2015), JP2004190935A, JP2007291248A, US6694928B2, and the closest post-2016 WCO boiler studies; then complete the feasibility comparison of a small reciprocating engine and a reaction-arm brake/dynamometer.
+- Do not claim absence of a Philippine study or “first-ever” novelty. The current candidate remains a controlled measured WCO burner-inlet temperature versus brake/shaft power and fuel-to-shaft efficiency at a defined load, with constant WCO mass flow and all auxiliary energy included.
