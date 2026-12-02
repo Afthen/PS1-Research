@@ -55,6 +55,12 @@
 | `\"micro steam turbine\" experimental \"shaft power\" torque measurement boiler small scale` / `\"small-scale steam engine\" experimental brake power torque dynamometer` | Weerasinghe and Hounsham (2017), Journal of Combustion, https://doi.org/10.1155/2017/1742138. Full open-access paper inspected. | Tests small reciprocating and Wankel steam expanders with inline torque transducer, optical encoder, steam P/T, condensate mass/time, and reheater-based wet-steam quality analyzer. Candidate international RRL addition; not WCO-fired and uses 10–15 bar industrial steam. |
 | `small reciprocating steam engine shaft power 50W 100W educational steam engine boiler specifications` | Kinetics TH23 and ESSOM TH120 miniature steam-plant specifications. TH120 lists a mechanical brake dynamometer; its nominal mechanical output is about 7 W at 2000 rpm. | Useful feasibility references only. The very low torque (~0.033 N·m at 7 W/2000 rpm) makes low-range torque measurement and load sizing critical. Do not adopt vendor pressure ratings as design values. |
 
+## 6. 2026 WCO-preheating / torque / power comparator
+
+| Query / record | Findings | Disposition |
+|---|---|---|
+| `"Optimization of preheated Diesel-Waste cooking oil blend on performance and fuel consumption" 2026` | Saputro et al. (2026), *Fuel* 416, 138536, DOI https://doi.org/10.1016/j.fuel.2026.138536; peer-reviewed article, published 15 July 2026. Tests a four-stroke diesel engine using D100/B25/B50 and 50–80 °C preheating levels; analyzes torque, power, and BSFC using RSM. Institutional research metadata verifies six authors. | Strong adjacent prior art for WCO-containing-fuel preheating linked to torque/power. It is an internal-combustion engine using diesel/WCO blends, not a raw-WCO external-combustion boiler/steam expander. Full text inaccessible in this audit. Publisher abstract's 1.07 °C optimum conflicts with its 50–80 °C treatments; 4489.51 kW and 1612 Nm appear implausible as printed. Do not reuse numeric outcomes until the article tables are checked. |
+
 ## 6. Search limitations and next actions
 
 - This log records web-indexed searches and official repository/patent records inspected on 2 December 2026. It does not certify exhaustive coverage of all academic databases, paywalled theses, patent families, or non-indexed institutional repositories.
