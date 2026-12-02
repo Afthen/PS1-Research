@@ -205,3 +205,31 @@ The full JTTM paper (Vol. 7 No. 1, 2026; DOI 10.37373/jttm.v7i1.2094) uses SAE 1
 
 **Disposition of all three:** Internal adjacent prior-art/method sources only. They do not alter the configuration-specific WCO-fired steam-to-shaft gap candidate and are excluded from the lean core RRL and manuscript bibliography. They reinforce that steam-assisted combustion and waste-oil flow control are not novel in themselves.
 
+## 2026-12-02 — Mini steam-engine / shaft-power comparator audit
+
+Three additional regional/international steam-engine studies were screened because the new project objective explicitly maximizes measured shaft power.
+
+### Yani et al. (2018) — Indonesian mini steam-plant teaching prototype
+
+Full TURBO PDF, DOI 10.24127/trb.v7i1.711, inspected. The prototype uses an LPG-heated mini boiler made from a freon cylinder, a reciprocating piston steam engine, and a generator. The procedure states 60 psi boiler pressure, steam temperatures of 239.4–259.2 °C, and 1,612–1,872 rpm. The loaded table reports 12 V and 12.5 mA (0.15 W), while the abstract/conclusion describe 0.15 W without a lamp load.
+
+**Limitations:** no torque/direct shaft-power, steam-flow, fuel-flow, heat-input, uncertainty, or energy-balance measurement. The reported 60 psi and 239–259 °C state requires verification because the temperature is far above saturation at that pressure; the no-load/loaded output description is inconsistent. It is a teaching prototype, not a WCO system. Do not use 0.15 W as a performance benchmark.
+
+### Chore et al. (2017) — modified stepper/Tesla-style mini steam turbine
+
+Full PDF inspected (International Journal of Advance Industrial Engineering, 7(6), 1979–1985; PDF host: INPRESSCO). A 7 L electric-heated mini steam generator (stated maximum 3 kW) feeds a modified stepper-motor reaction turbine. The paper claims 2 bar steam and tabulates brake power of 39.52 W at 2,000 rpm and steam flow 31.16 kg/h; it also claims 0.217 N·m at 30,000 rpm in the abstract.
+
+**Major inconsistencies:** 0.217 N·m at 30,000 rpm implies about 681 W, not the tabulated 39.52 W; the design steam rate is stated as 2 g/s while the test table gives 31.16 kg/h; a 3 kW heater cannot plausibly sustain the reported steam enthalpy flow; one condensate-collection calculation has a denominator/result mismatch; 2 bar/110 °C is not superheated steam; and specific steam consumption units are ambiguous/incorrect. Source/journal metadata is also inconsistent across hosts.
+
+**Disposition:** low-confidence internal prior art only. It demonstrates that miniature steam turbines and brake-power calculations have been attempted, so do not claim first miniature steam-to-shaft testing. Its 39.52 W result is not a credible power target, performance benchmark, or design basis.
+
+### Marbun et al. (2025) — low-pressure Robinson engine
+
+Full publisher PDF inspected: IRAJTMA 4(2), 188–194, DOI 10.56862/irajtma.v4i2.204; journal is SINTA 4. A mini Robinson engine uses a small boiler rated to 2.5 bar. The study varies steam pressure from 0.5 to 2.5 bar and measures pressure, temperature, flywheel rpm, voltage, current, and electrical power. It reports 975.6 rpm and 6.1 W electrical output at 2.5 bar using a NEMA 17 stepper generator and 5 W lamp load; instrument accuracies are stated.
+
+**Limitations:** no torque or direct shaft-power measurement, no steam mass flow, no fuel/heat input, and no reconstructable complete thermal efficiency boundary. Electrical output is not shaft power. It is not WCO-fired.
+
+**Gap effect:** This is a useful adjacent comparator for low-pressure miniature steam-engine behavior and pressure/RPM/electrical-output instrumentation. It defeats any claim that low-pressure steam engine prototypes are unprecedented, but it does not establish WCO-fired operation or direct shaft-power characterization. It should be considered for Phase 05 only if the RRL needs a mini-expander comparator; it is not automatically added to the core RRL.
+
+**Overall gap implication:** Do not claim first mini steam power plant, first low-pressure steam engine, first steam turbine, or first brake-power calculation. The remaining contribution must be framed around the specific integration and controlled evaluation of raw WCO combustion/fuel conditioning with a permitted steam expander, directly measured torque and speed, and a defensible auxiliary-inclusive fuel-to-shaft energy boundary.
+
