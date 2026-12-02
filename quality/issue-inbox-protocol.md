@@ -1,8 +1,10 @@
 # GitHub issue inbox protocol
 
-**Message title convention:** `[AGENT INBOX] <short imperative or decision>`
+**Message title convention:** `[AGENT INBOX] - <short topic>`
 
-Example: `[AGENT INBOX] Make Philippine RRL sources outnumber international sources`
+The hyphen and topic are mandatory. Never create an issue with the bare `[AGENT INBOX]` prefix. Keep the topic concise (about 3–8 words) and descriptive enough to distinguish the thread in the dashboard.
+
+Example: `[AGENT INBOX] - Philippine RRL source balance`
 
 Use the repository's **Agent inbox message** issue template. One issue should contain one coherent instruction or decision. Include links and acceptance criteria when they matter. Do not put secrets or credentials in issues.
 
