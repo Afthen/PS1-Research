@@ -451,3 +451,14 @@ This file is the durable, chronological record of meaningful repository work. Ke
 - Visually inspected updated PDF pages 8, 13, and 16. Page 8 carries the corrected distinction between the documented Namoco et al. pressurized-stove experiment and the catalogue-only ISAT U thesis, plus the explicit USM uncertainty boundary. Page 13's local RRL table remains legible with the catalogue-only and project-listing limitations visible. Page 16's revised 13/12 substantive study balance and bounded research-gap wording fit without clipping or table overflow.
 - This is a targeted review of changed/affected pages, not a new full-document contact-sheet review. The complete 32-page PDF inspection remains open and Phase 07 remains parked pending Phase 06 acceptance.
 - Latest preview: https://github.com/Afthen/PS1-Research/blob/typst-preview/revised_proposal.pdf
+
+
+## 2026-12-02 — Add Universitas Lampung WCO pressure-stove thesis comparator
+
+- Located and inspected the official Universitas Lampung Digital Library record and institutional PDF for Ali Imrhan Febriansyah (2024), *Pengaruh Penggunaan Filter Zeolit pada Minyak Jelantah terhadap Hasil Pembakaran*, an S1 Mechanical Engineering thesis.
+- The accessible PDF contains abstract/front matter, Chapters I–III, conclusion, and references, but omits Chapter IV results/discussion. The method describes 200 g activated zeolite filtering 1,000 g WCO, 500 mL kerosene for startup/preheating, 1,000 mL WCO, manually pressurized fuel tanks at 3/4/5 bar, and a 2 kg open-pot WBT. The abstract/conclusion report a 10-minute boil and 34.2% WBT efficiency at 5 bar.
+- Corrected the pressure boundary: 3–5 bar is fuel-tank pressure, not steam/boiler pressure. The study does not measure pressurized useful-steam output, isolate burner-inlet WCO temperature, report controlled fuel mass flow, or include auxiliary electrical input. Do not use 34.2% as a pressurized-boiler efficiency benchmark.
+- Replaced the less-direct Lapirattanakun and Charoensuk (2017) WVO porous-media burner row with Ali (2024) in Chapter II, keeping the international count at 12 and substantive RRL balance at 13 local studies/reports to 12 international studies. The two local contextual records remain separately displayed.
+- Added Ali (2024) to the manuscript bibliography and evidence/citation audits; manuscript reference count is now 38. Updated README dashboard, PROJECT_CONTEXT, master plan, and unverified-lead register.
+- Source record: https://digilib.unila.ac.id/83292/ ; institutional PDF: https://digilib.unila.ac.id/83292/3/digilib%20ali%20imrhan%20tanpa%20pembahasan%20-%20Ali%20Imrhan.pdf.
+- Typst CI and visual verification of the revised 32-page PDF remain pending.
