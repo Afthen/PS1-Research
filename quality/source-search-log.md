@@ -160,4 +160,13 @@ The official ISAT U Iloilo City Campus Library undergraduate-thesis catalogue li
 
 Official pages: https://itdi.dost.gov.ph/technical-services-fees/nmd-calibration-fees/ ; https://mirdc.dost.gov.ph/in-house-testing-services-2/ ; https://mirdc.dost.gov.ph/in-plant-services/.
 
+### 2026-12-02 — Full-text review of Sumarna et al. (2026) closed-steam thermal core
+
+| Search / source | Full-text findings | Disposition |
+|---|---|---|
+| "closed-steam pressure" "thermal core" used oil; DOI 10.29165/ajarcde.v11i1.1479 | Retrieved the publisher PDF for Sumarna et al. (2026 online; Vol. 11 No. 1, 2027), AJARCDE, pp. 192–197. The authors explicitly identify the fuel as used lubricating oil. A sealed steam-filled thermal core is placed within a pool-combustion flame; core steam pressure is varied at 1.0, 1.5, and 2.0 bar. The paper reports flame/core temperature, burn time for 120 g oil, calculated burning rate, and qualitative stability. It does not produce useful steam or drive an expander. | Full-text adjacent prior art only. It defeats broad novelty for closed steam thermal cores in waste-lubricating-oil combustion, but is not WCO and not a boiler-to-shaft system. Exclude from the core RRL/bibliography; record in the claim-evidence and gap audits. |
+| Full-text method/results check | The authors state heat flux, temperature distribution, and transient thermal behavior were not measured; the mechanism remains hypothetical. The first steam-pressure cell in Table 1 is blank despite the text identifying it as 1.0 bar. No instrument uncertainty/calibration analysis is reported in the inspected method/results. | Do not transfer the reported pressures/temperatures as design guidance or use the numerical outcomes as performance benchmarks. |
+| Journal indexing context | Official SINTA profile currently lists AJARCDE as SINTA 2; the journal announcement says the upgraded status is effective from Vol. 9 No. 1 (2025). | Metadata context only; journal accreditation does not independently validate the article's methods or results. |
+
+Publisher article page: https://ajarcde-safe-network.org/index.php/index.php/ajarcde/article/view/1479 ; full PDF: https://ajarcde-safe-network.org/index.php/index.php/ajarcde/article/download/1479/1164/6130 ; SINTA profile: https://sinta.kemdiktisaintek.go.id/journals/profile/9181.
 
