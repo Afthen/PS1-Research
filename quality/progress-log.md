@@ -1097,3 +1097,10 @@ Commits: README `b3d95967055d4b034574dc1243bc68c1bcb8eb0f`; cost register `ebb86
 - Replaced the Nugroho row in the manuscript's international combustion table with an Asmoro row, updated the introduction and comparative synthesis, removed the Nugroho reference, and inserted the full Asmoro citation. The bibliography remains exactly 31 entries; the core balance remains 8 local / 7 international. Verified programmatically from the manuscript source: Asmoro present, Nugroho absent.
 - Reconciled the RRL balance audit, claim-evidence matrix, citation audit, gap audit, manuscript audit, project context, and master plan to the final selection.
 - Typst CI for manuscript commit 65b3e70e8ce4309238318fd4c643bb61a5cda45f completed successfully. This was an RRL/source-set correction only; the manuscript's old steam-as-useful-output scope remains a known submission blocker pending the full shaft-output rewrite gate.
+
+
+## 2026-12-02 — 31-entry citation/reference consistency pass
+
+- After the RRL source swap, counted 31 bibliography entries in the current Typst manuscript and checked in-text citations against the references, including institutional aliases (DOLE, DOST-PCIEERD, IAPWS, JCGM), grouped citations, and multi-author works.
+- All 31 reference entries have corresponding in-text use; no missing bibliography entry or uncited reference was identified in this pass. This verifies citation presence only; technical claim-to-source verification remains open.
+- Recorded the check in quality/citation-audit.md.
