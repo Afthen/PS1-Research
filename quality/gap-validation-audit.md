@@ -342,3 +342,16 @@ Hussain, M. N., and Singh, P. H. (2022), *Performance and emission analysis of d
 The full open-access article reports an ethanol-derived WCO biodiesel forced-draft commercial burner with a 1 L open-vessel WBT. It reports 19.46% thermal efficiency and identifies a 12 V, 2.94 A blower. The nominal rating corresponds to 35.3 W, but actual blower power is not measured and blower electricity is not included in the fuel-only efficiency denominator. Its reported 1.48 MJ/L “specific fuel consumption” is defined as total energy supplied per volume of water boiled, not conventional mass-specific fuel consumption. The article also overstates complete combustion from zero HC despite reporting 22.3 ppm CO and omitting NOx/SOx. Its fuel is biodiesel, not raw WCO; it has no steam or shaft output.
 
 **Gap disposition:** Retain as local burner/WBT context, not as evidence of raw-WCO direct firing, pressurized steam, or steam-to-shaft output. Its energy-boundary omission reinforces the need to include all external auxiliaries in the proposed fuel-to-shaft denominator. Do not use the 19.46% value as a validated system benchmark.
+
+ 
+## 2026-12-02 — M-85 (S1): Siricharoenpanich et al. (2026) is direct used-oil steam-generation prior art, but reported state/flow data are not validated
+
+The full peer-reviewed *Eng* article and accessible preprint were rechecked. The authors report a 100 L used-vegetable-oil/crude-glycerol burner–boiler and steam generation for mushroom-substrate steaming. The paper must be acknowledged as direct used-oil steam-generation prior art; it defeats any generic claim that used vegetable oil has never been used to generate steam.
+
+Its quantitative claims have material internal inconsistencies:
+- The method says the WBT starts with 3,000 g water; Table 6's remaining plus evaporated masses total 6.0 kg for each test.
+- Table 6 uses saturated-liquid/vapor enthalpies 417.5/2,674 kJ/kg (approximately 100 °C saturation) while reporting boiling/steam temperatures of 112–115 °C, without reporting corresponding pressure.
+- “Boiling steam flow rate” is stated as 6.0–6.1 m³/min, but the method does not explain the flow measurement or provide enough duration/flow data to reconcile it with the evaporated-water mass.
+- Blower electricity is included in economic cost but excluded from the reported thermal-efficiency denominator.
+
+**Gap disposition:** Retain as direct used-vegetable-oil steam-output prior art, but do not use its efficiency, volumetric flow, steam state, or boiler sizing as validated benchmarks. It does not establish a verified pressurized WCO steam-to-shaft system, controlled burner-inlet-temperature response, direct shaft-power measurement, or auxiliary-inclusive fuel-to-shaft efficiency. No broad used-oil-to-steam novelty claim is defensible.
