@@ -637,3 +637,18 @@ The full 7-page article PDF (DOI 10.29165/ajarcde.v11i1.1479) was inspected. It 
 **Limitations:** The fuel is used lubricating oil, not WCO. The steam remains sealed in a thermal core; there is no steam mass flow, expansion device, or shaft output. The study does not measure heat flux, fuel-surface temperature, or thermal transients; the authors explicitly state that causal heat-transfer mechanisms are not directly measured. Pressure reference (gauge/absolute), gauge accuracy/calibration, and sensor placement/calibration are not documented. Only three replicates are summarized, without uncertainty or SD.
 
 **Disposition:** Retain as internal adjacent prior art for the influence of a sealed steam thermal core on used-oil pool combustion. It does not close the controlled WCO inlet-temperature/steam-expander shaft-power gap and must not be used as a pressure-vessel safety or operating-pressure benchmark. The journal's publisher HTML currently shows unrelated injected spam links; metadata is corroborated through SINTA/GARUDA and the PDF was inspected.
+
+ 
+### M-90 — S1: Firiski et al. (2024) built a used-motor-oil steam-pressure burner, but its flow, boiler sizing, strength, and boiling-time calculations are invalid/inconsistent
+
+The full 8-page *Jurnal Rekayasa Mesin* article (DOI 10.26740/jrm.v9i03.65130) and UNESA repository record were inspected. It describes a built/tested used Honda AHM MPX2 10W-30 motor-oil stove with a sealed water/steam tube, pressure gauge, and 8/9/10-hole 2 mm nozzle variants at a stated 2.5 bar. The WBT uses 1 L water and 800 mL used motor oil; gasoline is used to initiate combustion. The UNESA repository lists a 2025 D4 thesis with the same title/author lineage; count one project lineage. This is genuine adjacent prior art for a steam-pressure-assisted waste-motor-oil burner, but not WCO or shaft expansion.
+
+**Critical technical/data errors:**
+1. It claims steam increases oxygen content; steam does not add oxygen.
+2. Its orifice calculation gives (Q_{th}=7.54\times10^{-5}\,m^3/s), then restates it as 0.00754 m³/s and treats 0.00754 as a velocity. It uses water density for a steam-flow calculation. The body reports 0.0136 kg/s, while the conclusion reports 5.4 kg/s.
+3. It calculates boiler volume as 3.14 cm³ using radius 0.002 m, but elsewhere states the boiler body volume as 0.0314 m³ (31.4 L).
+4. Its wall-thickness calculation yields 5.64 µm, which is not a credible pressure-vessel design basis.
+5. Its raw trial data do not match the reported means: 8-hole average is 378.04 s (not 391.02); 9-hole average is 283.04 s (not 275.04); 10-hole average is 247.04 s (not 247.02). Abstract, table, and graph disagree.
+6. No no-steam control, calibrated pressure trace, measured steam flow, fuel mass flow, efficiency, emissions, or shaft output is reported.
+
+**Disposition:** Acknowledge the built steam-pressure-assisted used-motor-oil burner as prior art. Do not use its 2.5 bar, flow, boiler volume, wall thickness, or boiling-time results as design benchmarks. It does not demonstrate raw-WCO operation or a steam-to-shaft system.
