@@ -154,3 +154,11 @@ This file is the durable, chronological record of meaningful repository work. Ke
 - Found a 100-fold flow inconsistency: abstract reports 0.75 kg/h water-vapor flow; methods state 75 kg/h.
 - Found a dimensional issue in the printed efficiency equation: fuel volume (m³) × HHV (J/kg) × time is used as denominator without density or a clear volumetric-flow definition, despite nomenclature defining volume rather than flow rate. The reported 87% and 35% efficiencies cannot be accepted as validated system-efficiency figures.
 - Added M-47 (S1), updated citation audit, claim-evidence matrix, and manuscript synthesis. Do not use the paper's steam flow or efficiency values quantitatively until corrected.
+
+
+## 2026-12-02 — GitHub Issues inbox interface established
+
+- Added `.github/ISSUE_TEMPLATE/agent-inbox.md` with the required title prefix `[AGENT INBOX]` and structured fields for message, context, scope, priority, acceptance criteria, and agent response.
+- Added `quality/issue-inbox-protocol.md`: while an agent session is active, poll before work and after each completed micro-step; interrupt at the next safe boundary to process new messages; acknowledge, record commit/build evidence, and close only when complete.
+- Updated README and PROJECT_CONTEXT with the exact title convention and links to the template/protocol.
+- Explicit limitation recorded: GitHub Issues are a durable queue, not a wake-up channel. An issue cannot independently wake a dormant ChatGPT session or guarantee continuous background execution; a live session or later session must poll it.
