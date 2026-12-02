@@ -2,7 +2,7 @@
 
 **Audit date:** 2026-12-02  
 **Manuscript:** `manuscript/revised_proposal.typ`  
-**Scope:** Existence and bibliographic metadata of the 33 references currently listed in the manuscript, plus consistency of in-text author citations. The audit register also retains screened/excluded source leads and does not imply that every lead is part of the submitted bibliography. Selected high-risk/closest-comparator claims have been checked against full text; this is not yet a claim-by-claim full-text audit of every statement.
+**Scope:** Existence and bibliographic metadata of the 38 references currently listed in the manuscript, plus consistency of in-text author citations. The audit register also retains screened/excluded source leads and does not imply that every lead is part of the submitted bibliography. Selected high-risk/closest-comparator claims have been checked against full text; this is not yet a claim-by-claim full-text audit of every statement.
 
 ## Findings
 
@@ -107,7 +107,7 @@ The existence and text of Rule 1160 and RA 8495 are verified against the Supreme
 
 ## Final bibliography-to-citation reconciliation — 2026-12-02
 
-- The manuscript contains 33 bibliography entries after lean-source pruning.
+- At the time of this dated audit entry, the manuscript contained 33 entries; the current count is 38 after later prior-art, methods, regulatory, and LHV-basis additions.
 - Each of the 33 retained entries has at least one corresponding in-text citation/use in the manuscript; no screened/excluded source remains in the bibliography unless explicitly cited in the short prior-art transparency note.
 - All narrative author–date citations resolve to a bibliography entry. The DOST-PCIEERD corporate author is cited by its acronym after the full organization name is written on first use.
 - The references are alphabetized by first author/organization, with repeated authors ordered consistently.
@@ -280,3 +280,11 @@ The official Universiti Sains Malaysia repository record and complete 27-page BE
 ## 2026-12-02 — Manuscript shaft-output alignment citation reconciliation (M-102)
 
 The working manuscript now contains 37 bibliography entries. Four entries were added and cited in the scope-alignment revision: Bassett (2013) and Thillen (2012) as patent prior-art disclosures; Louis (2017) as a methods-only micro-steam-engine/rope-brake precedent; and Saputro et al. (2026) as an abstract/introduction-level preheated diesel/WCO engine-performance comparator. Their source classes and limitations are stated in Chapter II/III; none is counted in the 8-local/7-international core RRL. The new in-text citations and reference entries match. The existing 33-entry bibliography reconciliation is retained as historical; the current count is 37. Typst CI run 46887538153 compiled and published the revised 36-page A4 PDF. No visual/layout review was performed after this content update; that remains deferred until explicit final lock.
+
+
+## 2026-12-02 — Current bibliography reconciliation after manuscript content sync
+
+- Current manuscript bibliography: **38 entries**. A scan of the manuscript body against the reference list found an in-text citation for all 38 entries; no uncited bibliography entry was detected.
+- The 15 core RRL works remain 8 Philippine/local and 7 international. The remaining entries are separately classified background, methods, patent, regulatory, and standards sources; they are not counted as additional core RRL studies.
+- Added the Department for Energy Security and Net Zero (2026) CHPQA Guidance Note 29 v3 as a basis-conversion reference for as-fired NCV/LHV calculations. It is not presented as a WCO-specific test standard. Restored the IAPWS-IF97 in-text citation for supporting steam-property calculations.
+- Citation presence is verified; claim-level support and technical applicability remain subject to the separate evidence audit.
