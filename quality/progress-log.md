@@ -1746,3 +1746,10 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - Rechecked the treatment-level selection procedure against the measurement-uncertainty requirements. The manuscript used viscosity, flash point, equipment limits, and preliminary trials to choose T1–T3, but did not explicitly require adjacent levels to be resolvable relative to atomizer-inlet temperature uncertainty and achieved control variation.
 - Added a rule to widen treatment spacing or improve the sensor/control chain before definitive trials if combined measurement uncertainty or control variation is comparable to the level spacing. Sensor range, resolution, calibration, and response must be suitable for the selected levels.
 - Numerical T1–T3 remain blocked on feedstock characterization, equipment capability, and PME/process-safety approval. Typst CI/preview verification is pending; no visual inspection was performed under issue #22.
+
+
+## 2026-12-02 — M-114/M-115 Typst preview verification
+
+- Typst CI run [46914813614](https://github.com/Afthen/PS1-Research/actions/runs/46914813614) passed the compile job and published the proposal preview after the M-114 exhaust/workplace-atmosphere correction and M-115 temperature-treatment resolvability criterion.
+- The `typst-preview` branch README identifies manuscript source commit `11a05f79825dde1f25d123d7599ecbfdb3251f1a`, matching the current manuscript source and containing both corrections.
+- Reconciled the README, canonical project context, and Phase 07 preview records. No visual/layout inspection was performed under issue #22.
