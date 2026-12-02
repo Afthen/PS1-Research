@@ -1367,3 +1367,10 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - Rechecked the official FY2023 APP, President's Corner, 2023 Transparency Seal, and current EARIST BAC public search. The ₱12M APP entry and ₱10M CHED grant are confirmed as planned/funded procurement context only.
 - The accessible FY2023 Award Notice Abstract list does not name the trainer; the current BAC index likewise did not surface a matching record. The linked 2023 procurement-monitoring report and goods-contract/NOA/NTP and purchase-order folders are Google Drive-hosted; their contents could not be retrieved through public indexing in this pass.
 - This is not evidence of non-procurement. Delivery, acceptance, commissioning, operation, equipment specification, and student access remain unverified. No institution was contacted and no inquiry was sent. Issue #15 remains the facility/access blocker; no budget item is removed.
+
+
+## 2026-12-02 — M-01 gravimetric fuel-flow architecture hardened
+
+- Expanded the candidate WCO flow-control architecture: variable-speed positive-displacement pump; weigh tank on an isolated frame with thermal standoff and flexible low-force hose connections; no unaccounted return/bypass flow; filtered mass-versus-time slope for PID feedback; raw mass/time, filtered flow, setpoint, and pump command logged.
+- Required independent timed gravimetric verification at or near the burner inlet, at each treatment temperature and operating pressure. Reservoir mass loss alone is not accepted as proof of controlled burner delivery.
+- Updated `quality/methodology-recommendations.md`, the M-01 row in `quality/manuscript-audit.md`, and Phase 03 fuel-delivery, energy-boundary, and uncertainty tasks in `quality/master-execution-plan.md`. M-01 remains open until hardware is selected, calibrated, and demonstrated under actual hot-WCO/downstream-pressure conditions.
