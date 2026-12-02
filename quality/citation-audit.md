@@ -155,3 +155,10 @@ This reconciliation is a bibliography/citation presence check, not a substitute 
 - The specification explicitly defines environmentally hazardous waste oils to include vegetable oils and similar oils used in the food industry, and discloses atomized waste-oil combustion, waste-oil preheating, a Rankine/external-combustion heat engine, mechanical work, condenser/condensate recirculation, and a generator. It includes steam-turbine and piston/crankshaft embodiments.
 - This is patent disclosure, not WCO experimental proof: no WCO-specific test, controlled temperature series, direct torque × speed measurement, brake-load curve, uncertainty, repeatability, or auxiliary-inclusive fuel-to-shaft energy balance is reported.
 - This earlier patent independently defeats system-architecture novelty and must be considered alongside WO2012178081A1. Both are internal prior art only; neither is part of the 31-entry manuscript bibliography or 8/7 core RRL.
+
+ 
+### Abstract-only adjacent lead — not in the manuscript bibliography
+
+Hussain, M. N., & Singh, P. H. (2022). Performance and emission analysis of diesel-fired boiler using biodiesel made from waste cooking oil. *Journal of Biofuels, 13*(1), 28–38. https://doi.org/10.5958/0976-4763.2022.00004.6. Publisher record: https://indianjournals.com/article/jbf-13-1-004.
+
+The publisher abstract states that WCO was transesterified to biodiesel, blended with petroleum diesel as B10 and B20, and used in a boiler. It mentions plots of plant efficiency versus load, load versus brake power, and BSFC versus biodiesel blend. **The complete article was not accessible in this search.** The abstract does not explain the apparatus, the meaning of load/brake power, the location or method of power measurement, or whether a steam expander/dynamometer was present. Do not infer a boiler-to-shaft configuration. The fuel is WCO-derived biodiesel/petroleum-diesel blends, not raw WCO direct firing. Retain as an internal abstract-only prior-art lead; do not cite in the manuscript or count in the core RRL unless full text is obtained and the technical relevance is established.
