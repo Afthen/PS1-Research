@@ -365,3 +365,14 @@ The USM micro-steam-generator lead remains unauthenticated after public-source s
 - Reconciled the source set in quality/rrl-balance-audit.md, updated the citation-audit scope, master execution plan, README dashboard, and PROJECT_CONTEXT.
 
 **Disposition:** The core RRL is now lean and evidence-led. Continue full claim-to-source verification and the formal gap-validation gate; do not reintroduce demoted sources as full comparative rows unless their full texts are obtained and they materially change the research argument.
+
+
+## P. Lean RRL visual and bibliography review — 2026-12-02
+
+- Reviewed the compiled 31-page PDF after the 8-local/7-international RRL pruning.
+- Chapter II pages 12–14 were visually inspected: local supply/feedstock table, local stove/burner table, international fuel-conditioning table, and WCO steam-output/boiler table render without clipping or overflow. Comparative synthesis begins directly below the final table after removing an unnecessary page break.
+- Page 15 was inspected: provisional gap and transparency note fit without clipping. The literature-balance statement is legible and reports 8/7.
+- References pages 29–31 were visually inspected. The 31-entry bibliography is alphabetized, wraps within page margins, and has no visible clipping or overlap.
+- Typst CI for the bibliography/synthesis layout commit passed; the later DOST corporate-author citation and PROJECT_CONTEXT-only updates still require the next CI check.
+
+**Disposition:** RRL and bibliography visual review passes for the inspected pages. Full-document contact-sheet/typography review remains open.
