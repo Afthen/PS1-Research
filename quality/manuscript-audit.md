@@ -378,13 +378,13 @@ The USM micro-steam-generator lead remains unauthenticated after public-source s
 **Disposition:** RRL and bibliography visual review passes for the inspected pages. Full-document contact-sheet/typography review remains open.
 
 
-### M-60 — S2: local boiler-design thesis identified; abstract pressure basis is ambiguous
+### M-60 — S2: Indonesian boiler-design thesis identified; abstract pressure basis is ambiguous
 
 The official Universitas Pancasakti Tegal repository identifies Nur Yasin (2024), *Perancangan Tabung Boiler Untuk Pembuatan Mesin Uap*, a Mechanical Engineering thesis. The abstract describes an LPG-fired wet-steam generator and reports 17 psi operating pressure alongside a separate 100 psi “internal pressure,” a 5 mm alloy-steel shell, an 85% joint coefficient, and SolidWorks static-analysis results including a safety factor of 22. Chapters I–III and references/appendices are listed publicly; Chapters IV–V are restricted.
 
 **Challenge:** The abstract does not explain whether 100 psi is a design, test, or other internal pressure, nor reconcile it with the 17 psi operating value. It does not expose the applicable ASME code section/edition, design calculation basis, material certification, weld examination, relief-device sizing, inspection, or regulatory approval. The abstract's safety-factor claim is not proof of code compliance.
 
-**Disposition:** Added to the internal prior-art register and claim-evidence matrix as local boiler-design context only. It is LPG-fired, not WCO-fired, and does not test the proposed fuel-temperature factor; do not add it to the WCO RRL or bibliography and do not use its dimensions/pressure/thickness/safety factor as design benchmarks. Full technical review would require the accessible document and independent qualified code review. Source: https://repository.upstegal.ac.id/9642/.
+**Disposition:** Added to the internal prior-art register and claim-evidence matrix as Indonesian boiler-design context only. It is LPG-fired, not WCO-fired, and does not test the proposed fuel-temperature factor; do not add it to the WCO RRL or bibliography and do not use its dimensions/pressure/thickness/safety factor as design benchmarks. Full technical review would require the accessible document and independent qualified code review. Source: https://repository.upstegal.ac.id/9642/.
 
 ### Issue #13 — mechanical end-use and WCO pre-processing decisions recorded
 
