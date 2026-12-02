@@ -188,3 +188,11 @@ This file is the durable, chronological record of meaningful repository work. Ke
 - Typst CI run 46789321179 completed successfully for manuscript commit 7c1b75c260f54899c831550279bb067e714ebaf7.
 - Verified the `typst-preview` branch README points to that exact source commit and the generated PDF preview is published: https://github.com/Afthen/PS1-Research/blob/typst-preview/revised_proposal.pdf.
 - The build validates compilation only; the PDF still needs visual inspection, and the existing Arial Narrow 12 pt/capital-I-height word-spacing issue remains open.
+
+
+## 2026-12-02 — Finalized current RRL count and pruned uncited bibliography entries
+
+- Added Asmoro et al. (2025) to the international RRL because its separately measured 430.1 W electrical load is directly relevant to the proposed full-system energy boundary. Its fuel-volume/FCR inconsistency remains qualified under M-45.
+- The Chapter II balance is now 11 Philippine/local works to 10 international works. Local literature remains the majority after deduplicating research lineages.
+- Removed 12 bibliography entries that were no longer cited after Chapter II was narrowed, including old or less relevant burner/steam studies not discussed in the final review. Their earlier source-verification notes remain in the audit trail; excluded sources are not counted as RRL or included in the submission reference list.
+- The manuscript bibliography now contains 32 entries, alphabetized. Current manuscript commit: 51fe12dbe618d29bc9f3981fadb08acb3d49bf79.
