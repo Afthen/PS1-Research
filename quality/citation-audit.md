@@ -264,7 +264,7 @@ The full publisher PDF was rechecked. The method explicitly measures temperature
 
 ## Candidate supporting references not yet in the manuscript
 
-The M-97 WCO-property background sources are now integrated in Chapter I as non-core support: Awogbemi & Von Kallon (2024) supports the property-variability statement, and Khalighi et al. (2025) supports the measured raw-WCO viscosity-temperature trend. Both remain outside the 8-local/7-international core RRL. The UK Department for Energy Security and Net Zero, CHPQA Guidance Note 29 v3 (2026), is cited in Chapter III as a basis-conversion reference, not a WCO-specific test standard. The current manuscript bibliography contains 44 entries.
+The M-97 WCO-property background sources are now integrated in Chapter I as non-core support: Awogbemi & Von Kallon (2024) supports the property-variability statement, and Khalighi et al. (2025) supports the measured raw-WCO viscosity-temperature trend. Both remain outside the 8-local/7-international core RRL. The UK Department for Energy Security and Net Zero, CHPQA Guidance Note 29 v3 (2026), is cited in Chapter III as a basis-conversion reference, not a WCO-specific test standard. The current manuscript bibliography contains 45 entries.
 
 
 ## 2026-12-02 — Saputro et al. (2026) publisher-indexed retrieval update (M-66)
