@@ -136,3 +136,12 @@ The researcher has explicitly authorized the mechanical shaft-load end-use and e
 - USM-KCC unresolved lead: https://www.collegesidekick.com/study-docs/15867107
 - UNTAG Wibowo (2025): https://eprints.untagcirebon.ac.id/id/eprint/280/
 - UNTAG Marwanto (2025): https://eprints.untagcirebon.ac.id/id/eprint/243/
+
+ 
+## 2026-12-02 — Additional Philippine adjacent steam-expander lead
+
+A third-party full-copy search located *Development of a Steam Driven Tesla Turbine for Mechanical Engineering Laboratory* (document states TUP–Visayas, March 2026; authors include Agio, Aragon, Aranico, Ballados/Balldaos, Estrabon, and Lorico): https://www.scribd.com/document/1025574240/Development-of-a-Steam-Driven-Tesla-Turbine
+
+The copy describes a rice-husk rocket stove, copper-coil flash boiler, accumulators, and a Tesla turbine. It reports steam pressure and turbine RPM over three runs, but does not report measured shaft torque, brake/dynamometer loading, shaft power, steam mass flow/quality, or fuel-to-shaft efficiency. The fuel is rice husk, not WCO. The copy itself has program/identity inconsistencies (the project title refers to a Mechanical Engineering laboratory, while approval/request letters identify BSE Electrical Engineering students; one author surname varies). Exact-title and TUPV-domain searches did not locate an official institutional record/full text.
+
+**Disposition:** Internal, unverified Philippine prior-art risk only. It defeats a broad claim that no recent local student prototype has coupled biomass heat, flash steam generation, and a small steam turbine, but it does not establish WCO combustion or direct shaft-power measurement. Exclude from the RRL, bibliography, and claim-evidence assertions unless an authenticated institutional source becomes available. Do not use its reported 60 psi transient peak as a design pressure or safety benchmark. The bounded gap remains focused on raw-WCO external combustion, controlled measured burner-inlet temperature, and direct brake/shaft performance with a complete auxiliary-energy boundary.
