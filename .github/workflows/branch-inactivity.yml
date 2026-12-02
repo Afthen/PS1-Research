@@ -1,0 +1,81 @@
+name: Branch inactivity notifier
+
+on:
+  push:
+    branches:
+      - "**"
+  schedule:
+    - cron: "*/5 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  notify-after-push:
+    if: github.event_name == 'push' && github.ref_type == 'branch'
+    runs-on: ubuntu-latest
+    concurrency:
+      group: branch-inactivity-${{ github.ref }}
+      cancel-in-progress: true
+    steps:
+      - name: Wait for the two-minute quiet period
+        run: sleep 120
+      - name: Notify if this commit is still the branch head
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPOSITORY: ${{ github.repository }}
+          BRANCH: ${{ github.ref_name }}
+          PUSHED_SHA: ${{ github.sha }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          encoded_branch=$(jq -rn --arg value "$BRANCH" '$value | @uri')
+          branch_data=$(gh api "repos/${REPOSITORY}/branches/${encoded_branch}" 2>/dev/null || true)
+          if [[ -z "$branch_data" ]]; then echo "Branch no longer exists; no alert."; exit 0; fi
+          head_sha=$(jq -r '.commit.sha' <<< "$branch_data")
+          if [[ "$head_sha" != "$PUSHED_SHA" ]]; then echo "A newer commit superseded this inactivity window."; exit 0; fi
+          commit_date=$(gh api "repos/${REPOSITORY}/commits/${head_sha}" --jq '.commit.committer.date')
+          now=$(date -u +%s)
+          commit_epoch=$(date -u -d "$commit_date" +%s)
+          idle_seconds=$((now - commit_epoch))
+          if (( idle_seconds < 120 )); then echo "Commit timestamp is less than two minutes old."; exit 0; fi
+          marker="<!-- branch-inactivity:${BRANCH}:${head_sha} -->"
+          comments=$(gh api --paginate "repos/${REPOSITORY}/issues/23/comments" --jq '.[].body')
+          if grep -Fq -- "$marker" <<< "$comments"; then echo "This branch head has already been reported."; exit 0; fi
+          idle_minutes=$((idle_seconds / 60))
+          body=$(printf '[BRANCH IDLE ALERT]\n\nBranch: %s\n\nLatest commit: %s — %s UTC\n\nNo newer commit was pushed for at least %s minutes (threshold: 2 minutes). A later commit starts a new inactivity window.\n\n%s' "$BRANCH" "$head_sha" "$commit_date" "$idle_minutes" "$marker")
+          gh api "repos/${REPOSITORY}/issues/23/comments" -f body="$body" >/dev/null
+          echo "Posted branch inactivity notification to issue #23."
+
+  scan-all-branches:
+    if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Scan all repository branches and notify once per stale head
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPOSITORY: ${{ github.repository }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          comments=$(gh api --paginate "repos/${REPOSITORY}/issues/23/comments" --jq '.[].body')
+          mapfile -t branches < <(gh api --paginate "repos/${REPOSITORY}/branches" --jq '.[].name')
+          for branch in "${branches[@]}"; do
+            encoded_branch=$(jq -rn --arg value "$branch" '$value | @uri')
+            branch_data=$(gh api "repos/${REPOSITORY}/branches/${encoded_branch}" 2>/dev/null || true)
+            [[ -z "$branch_data" ]] && continue
+            head_sha=$(jq -r '.commit.sha' <<< "$branch_data")
+            commit_date=$(gh api "repos/${REPOSITORY}/commits/${head_sha}" --jq '.commit.committer.date')
+            now=$(date -u +%s)
+            commit_epoch=$(date -u -d "$commit_date" +%s)
+            idle_seconds=$((now - commit_epoch))
+            (( idle_seconds >= 120 )) || continue
+            marker="<!-- branch-inactivity:${branch}:${head_sha} -->"
+            if grep -Fq -- "$marker" <<< "$comments"; then echo "Already reported: $branch @ $head_sha"; continue; fi
+            idle_minutes=$((idle_seconds / 60))
+            body=$(printf '[BRANCH IDLE ALERT]\n\nBranch: %s\n\nLatest commit: %s — %s UTC\n\nNo newer commit has been pushed for approximately %s minutes (threshold: 2 minutes). A later commit starts a new inactivity window.\n\n%s' "$branch" "$head_sha" "$commit_date" "$idle_minutes" "$marker")
+            gh api "repos/${REPOSITORY}/issues/23/comments" -f body="$body" >/dev/null
+            echo "Posted inactivity notification for $branch."
+          done
