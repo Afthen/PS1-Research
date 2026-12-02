@@ -1112,3 +1112,11 @@ Commits: README `b3d95967055d4b034574dc1243bc68c1bcb8eb0f`; cost register `ebb86
 - Located an additional Purnomo (2025) WCO-preheated-furnace title in the official year index, but no individual record/abstract; project overlap is unresolved.
 - Located official abstracts for Subagja (2025), Wiguna (2025), and Komaruddin (2025) mini-PLTU/steam-system theses. They are local steam-system prior art but do not identify WCO as boiler fuel or establish torque-based shaft power; prototype lineage remains unresolved.
 - Updated quality/unverified-literature-leads.md, quality/gap-validation-audit.md, and quality/source-search-log.md. No source was added to the 8-local/7-international core RRL or the 31-entry bibliography.
+
+
+## 2026-12-02 — Screened full-text Suwarno et al. (2024) WCO stove study
+
+- Retrieved and inspected the six-page SENAPAS proceedings paper on a WCO stove with blower/PWM control and water-heating tests.
+- It reports 500 mL water heating from 30 °C to 100 °C in 8–9 minutes (~270 W water-heating rate), ~100 mL WCO per hour, and tissue/spiritus startup tests. The blower/controller intermittently stops.
+- It does not measure WCO temperature at an atomizer inlet, controlled fuel-temperature levels, blower electrical power, a complete energy balance, steam pressure/flow, or shaft power. Its 270 W is calculated water-heating rate, not burner/shaft output; the 100 mL/h and thermal-efficiency claims lack a transparent fuel-energy calculation.
+- Logged as internal-only in the claim-evidence matrix, gap audit, and source-search log; no core RRL or bibliography change.
