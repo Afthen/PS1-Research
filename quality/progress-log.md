@@ -2123,3 +2123,10 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - Updated the manuscript to require paired moisture checks between conditioned reservoir WCO and a safely collected atomizer-inlet sample during pilot operation, plus downstream gravimetric delivery verification.
 - Reservoir mass loss and conditioned-batch NCV/LHV may be paired only when moisture is unchanged within measurement uncertainty and downstream delivery is equivalent. Otherwise use a matched atomizer-inlet sample and post-preheater mass flow or a reconciled mass balance. This is a measurement-quality control, not a new independent variable; no moisture loss is assumed.
 - Aligned the engineering shaft-power plan and methodology recommendations. The electrical preheater input remains counted once in auxiliary power.
+
+
+## 2026-12-03 — M-145 paired-moisture verification costed provisionally
+
+- The cost register now includes three additional atomizer-inlet moisture checks (one at each T1–T3 pilot level) at the published ₱450/sample rate: ₱1,350 before reserve, subject to ITDI confirming per-sample pricing, sample volume, cooling/sealing procedure, and method suitability for thermally exposed raw WCO.
+- Updated the three-point partial service subtotal to ₱13,770 and the 15%-reserved allowance to ₱15,835.50. The base-case remainder is ₱4,164.50 before all apparatus, fabrication, inspection, transport, and other costs. The trimmed partial package with the same paired-moisture checks is ₱14,800.50, still incomplete.
+- Updated the facility inquiry and researcher verification checklist. If an in-house validated moisture method is available, compare its scope/uncertainty and cost before using the external-service allowance; do not assume the extra checks are free.
