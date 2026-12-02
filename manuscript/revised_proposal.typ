@@ -97,7 +97,7 @@ Dynamic viscosity ($mu$) describes a fluid’s resistance to shear, while kinema
 
 #align(center)[$nu = mu / rho$]
 
-where $rho$ is the fluid density. For many liquid vegetable-oil fuels, viscosity decreases as temperature rises over the operating range (Pugazhvadivu & Jeyachandran, 2005). This trend is relevant because the pressure drop and flow rate through a fuel line depend on viscosity and geometry.
+where $rho$ is the fluid density. A recent measurement study found that waste cooking oil dynamic viscosity decreased as temperature increased over 297.73–372.20 K at atmospheric pressure; the proposed study will characterize its actual feedstock over the selected operating range rather than assume that a published curve applies (Khalighi et al., 2025). This trend is relevant because the pressure drop and flow rate through a fuel line depend on viscosity and geometry.
 
 For steady, fully developed, laminar flow of a Newtonian fluid through a straight circular tube, the Hagen–Poiseuille relationship is:
 
@@ -715,6 +715,8 @@ Joint Committee for Guides in Metrology. (2008). *Evaluation of measurement data
 Joint Committee for Guides in Metrology. (2026). *Evaluation of measurement data—Guide to the expression of uncertainty in measurement: Amendment 1, nonlinearity in measurement models* (JCGM 100:2008/Amd.1:2026). Bureau International des Poids et Mesures. https://doi.org/10.59161/PPDI3267
 
 Kaushik, L. K., & Muthukumar, P. (2020). Thermal and economic performance assessments of waste cooking oil/kerosene blend operated pressure cook-stove with porous radiant burner. *Energy, 206*, 118102. https://doi.org/10.1016/j.energy.2020.118102
+
+Khalighi, S., Ferreira, A. G. M., Santos, J. B., Cruz, P. F., & Brito, R. M. M. (2025). Correlation and prediction of waste cooking oil and biodiesel viscosities. *ACS Omega, 10*(26), 27699–27721. https://doi.org/10.1021/acsomega.4c09412
 
 Lefebvre, A. H., & McDonell, V. G. (2017). *Atomization and sprays* (2nd ed.). CRC Press.
 
