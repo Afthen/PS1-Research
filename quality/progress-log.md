@@ -972,3 +972,13 @@ Commits: README `b3d95967055d4b034574dc1243bc68c1bcb8eb0f`; cost register `ebb86
 - Preserved the key current decisions: shaft output/no generator, measured WCO atomizer-inlet temperature, 8-local/7-international core RRL, 31 bibliography entries, ₱40,000 ceiling with the conservative ≤₱20,000 base-case rule, facility blocker, and manuscript scope mismatch.
 - Moved detailed source-by-source prior-art discussion out of the README; the evidence remains in the gap, citation, claim-evidence, and source-search registers.
 - Verified the updated README links and dashboard content. No manuscript source changed; no Typst build was required.
+
+ 
+## 2026-12-02 — Pepito et al. (2026) full-text and auxiliary-energy audit (M-84)
+
+- Inspected the full open-access USTP publisher PDF for the ethanol-derived WCO biodiesel forced-draft burner study.
+- Confirmed it is a 1 L open-vessel WBT comparator using biodiesel rather than raw WCO; no steam delivery or shaft output is measured.
+- Found that the reported 19.46% thermal efficiency excludes the nominal 35.3 W blower electrical load (12 V × 2.94 A); actual blower power was not measured. The 1.48 MJ/L “SFC” is energy input per volume of water boiled, not conventional fuel-specific consumption.
+- Qualified the article's zero-HC/complete-combustion statement because CO is 22.3 ppm and NOx/SOx were not measured. The reported crude biodiesel mass exceeds the oil input due to residual ethanol; density exceeds the cited ASTM D6751 range.
+- Updated the citation audit, claim-evidence matrix, RRL balance audit, manuscript audit, gap audit, and source-search log. The source remains in the 8-local core RRL as local burner/WBT context; no manuscript text was changed in this audit microstep.
+- Source: https://ie.rlsociety.org/index.php/ie/article/download/44/24.
