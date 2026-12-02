@@ -1470,3 +1470,10 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - Added explicit unit handling for the supporting steam-side enthalpy-rate equation: kg/s × kJ/kg yields kW; kg/h requires division by 3600 to convert kJ/h to kW.
 - Applied the same note in the methodology recommendations and recorded M-105 as a minor clarity finding. The equation remains a supporting thermal-balance measure, not a substitute for direct shaft power.
 - No visual review performed; manuscript source change will be validated by the existing Typst CI workflow only.
+
+
+## 2026-12-02 — Adaptive branch notifier threshold refresh
+
+- Re-read the full issue #23 thread and confirmed a subsequent bot alert on `branch-inactivity-activation` reported a **140-second** threshold from six owner reactions (4 👍, 2 👎). This supersedes the previous dashboard wording that described 140 seconds as merely the next expected threshold after a 150-second run.
+- Updated the research-hardening README, master execution plan, isolated PR #24 description and README, and edited the existing agent reply in issue #23 in place. PR #24 remains open and unmerged; its five-minute scheduled scan still requires explicit review/merge to `main`. No branch was merged or modified by the notifier.
+- Commits: research README `55f8b5d620a963c17c422f790820b694098d1aac`; master plan `9cd6b728dc692c9c914fa7b91deaa32da00287a0`; PR README `4982738cbbb0f3a4549e85798acc7d5d5c1536a1`. Issue comment `7345550914` was edited in place.
