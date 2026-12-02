@@ -409,3 +409,10 @@ The three records are likely related design/materials/fabrication/testing stages
 - Confirmed temperature measurements at spuyer/nozzle (Tsp), burner (Tb), burner tip (Tub), and flame tip (Tuj); the independent variable is primary AFR.
 - WCO is preheated through a kerosene-heated coil/stabilization chamber. The reported Tspuyer maximum of 224 °C is a nozzle-region temperature, not a controlled WCO inlet-temperature treatment upstream of the atomizer.
 - Updated claim-evidence and gap records; no source-set or bibliography change. Added M-92.
+
+
+### 2026-12-02 — Facility public-record recheck: EARIST trainer / ITDI boiler
+
+- Re-ran exact-phrase searches on EARIST's official domain for the Thermal Power Plant Trainer award, notice to proceed, delivery, inspection, and acceptance. The only surfaced official trainer record remains the FY2023 APP (p. 54), which schedules procurement in Q2/Q3 2023 and lists ₱12,000,000 including a ₱10,000,000 CHED grant. The President's Corner confirms the grant was secured. No official award, NTP, delivery, acceptance, commissioning, or current-inventory record surfaced in the targeted search.
+- Rechecked ITDI official records. The FY2025 first-semester PMR, Notice of Award, and Notice to Proceed pages identify the Horizontal Fire Tube Steam Boiler awarded to System Processor and Construction Corporation. These establish procurement/award/NTP, but no retrieved official record establishes current installation, commissioning, inspection/acceptance, serviceability, external-student access, or an available steam expander/brake/torque-speed chain.
+- Disposition unchanged: EARIST remains the lowest-friction first inquiry; ITDI CED remains the parallel/fallback capability inquiry. No facility is treated as free, available, safe for WCO firing, or usable without written confirmation. No institution has been contacted.
