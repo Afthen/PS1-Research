@@ -1852,3 +1852,16 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - Created [issue #28 — Resolve H0/H1 inference path](https://github.com/Afthen/PS1-Research/issues/28) using the repository's Agent inbox template. It asks the researcher to choose between (A) retaining formal H0/H1 with an approved independent-run inferential plan or (B) reframing as a descriptive exploratory engineering evaluation without significance claims.
 - Posted an `[AGENT REPLY]` interpretation and recommendation. The decision is high priority after facility/run-feasibility and adviser/statistician gates; no isolated manuscript/statistics edit was made.
 - Added issue #28 to the README dashboard, canonical project context, M-81 audit disposition, and Phase 04 execution plan. Acceptance criteria prohibit inventing a test or sample size before pilot/design evidence.
+
+
+## 2026-12-02 — M-122 quantitative steady-state acceptance framework
+
+- The manuscript used “predetermined steady state” and “predeclared steady-state criterion” without specifying an auditable framework. Added a requirement to predeclare monitored channels, stabilization/dwell windows, allowable within-window variation and trend limits, and out-of-tolerance handling.
+- The monitored set includes WCO atomizer-inlet temperature/mass flow, combustion air, boiler/expander inlet state, furnace draft where controlled, expander exhaust/backpressure, condenser cooling-water conditions if used, and torque/speed and auxiliary-power signals at the selected load point. Numerical limits must be based on pilot repeatability, instrument uncertainty, system response, and the approved operating envelope; apply the same rules across treatments and load points. No arbitrary thresholds were invented.
+- Updated the engineering measurement plan, methodology recommendations, audit, Phase 04 tracker, README, canonical project context, and researcher verification checklist. Actual limits remain pending the selected equipment and qualified pilot operation.
+
+## 2026-12-02 — M-122 Typst preview verification
+
+- Typst CI run [46920067103](https://github.com/Afthen/PS1-Research/actions/runs/46920067103) passed compilation, artifact upload, and preview publication.
+- The `typst-preview` branch README identifies source commit `fdae1ac98cc4c495b805c0be2936fa027fe40914`; the current manuscript blob matches that source. No visual/layout inspection was performed under issue #22.
+- Updated the README dashboard, canonical project context, and Phase 07 preview record. Numerical steady-state tolerances remain open until equipment selection and pilot data.
