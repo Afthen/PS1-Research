@@ -1902,3 +1902,10 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - Typst CI run [46921458904](https://github.com/Afthen/PS1-Research/actions/runs/46921458904) passed compilation, artifact upload, and preview publication.
 - The typst-preview branch README identifies source commit 6f53be72f017030c5f5e16139bee5b987fe4ffd2; the current manuscript blob matches that source. No visual/layout inspection was performed under issue #22.
 - Updated the README dashboard, canonical project context, and Phase 07 preview record to the corrected equation build.
+
+
+## 2026-12-02 — M-125 SFC unit conversion and preview status
+
+- Clarified that kg/kWh requires WCO mass flow in kg/h and brake power in kW; if gravimetric mass flow is in kg/s, multiply by 3600 before division. The calculation record must preserve the raw mass/time observation and explicit unit conversion.
+- Also aligned the earlier maximum-sustained-power paragraph with M-122 by naming the monitored channels, dwell window, variation/trend limits, and out-of-tolerance rules that must be set during qualified pilot operation.
+- Updated the audit, Phase 04 tracker, methodology recommendations, researcher checklist, README, and canonical project context. The last published PDF remains source commit 6f53be72f017030c5f5e16139bee5b987fe4ffd2; no Typst run is yet recorded for the M-125 manuscript source, so preview verification remains pending.
