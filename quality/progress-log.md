@@ -521,3 +521,10 @@ This file is the durable, chronological record of meaningful repository work. Ke
 - Located Japanese patent JP4148847B2 (2008), *Burner for waste cooking oil*, with a boiler-connected burner configuration.
 - Both predate the ten-year RRL cutoff and remain internal prior-art disclosures only. They are not peer-reviewed experimental studies, and no measured performance or steam-pressure claim is adopted from the patent records.
 - Added both to the gap-validation audit and claim-evidence matrix. The combined experimental gap remains provisional; broad claims that WCO boiler/steam power concepts are new are not permitted.
+
+
+## 2026-12-02 — Open blocking decision on steam pressure boundary
+
+- Opened researcher issue #13 to confirm whether pressure-rated steam delivery is a non-negotiable prototype requirement or whether atmospheric/low-pressure steam is acceptable.
+- This decision is material because Siricharoenpanich et al. (2026) already demonstrates used-vegetable-oil boiler steam output without reporting pressure, while Feri et al. (2025) designs a 2 bar boiler listing WCO as an option but does not test WCO.
+- Until the researcher answers, do not lock the boiler pressure boundary, pressure-vessel/safety design, or final research-gap wording.
