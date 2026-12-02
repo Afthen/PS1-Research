@@ -38,9 +38,9 @@ The current research direction uses one traceable, characterized WCO feedstock a
 
 ## Branch inactivity notifications
 
-The [branch inactivity workflow](.github/workflows/branch-inactivity.yml) posts a GitHub-native `@Afthen` mention when a branch head remains unchanged beyond an adaptive quiet period. Researcher feedback is collected from 👍/👎 reactions on bot alert comments: 👍 reduces the delay by 10 seconds, 👎 increases it by 30 seconds, using the latest 10 ratings, a 120-second baseline, and 60–600 second bounds. The latest observed bot alert reported 160 seconds from eight owner feedback reactions. The threshold is recalculated from the latest 10 reactions on every push or scheduled trigger.
+The [branch inactivity workflow](.github/workflows/branch-inactivity.yml) derives a quiet threshold for each branch from the median of up to 20 recent positive inter-commit gaps. It applies a 120-second minimum and a five-hour cap. Branches with fewer than five gaps use the median of eligible branch medians; if no branch has enough history, the fallback is 120 seconds. A branch's quiet timer starts when a new head is first observed, using the push event where available and the next scan otherwise.
 
-A five-minute scheduled scan checks every repository branch and is activated when this workflow is merged into the default branch. Push-triggered checks operate on branches that contain the workflow file. Alerts are deduplicated by branch and commit SHA; branches are never modified or deleted. See [issue #23](https://github.com/Afthen/PS1-Research/issues/23).
+The notifier maintains **one rolling comment** on [issue #23](https://github.com/Afthen/PS1-Research/issues/23), editing it in place rather than creating a new comment for every alert. When a branch/head newly crosses its threshold, the workflow removes and re-adds `@Afthen` in the edit to generate a fresh GitHub notification; resolved branches are removed silently. The old 👍/👎 reaction-feedback mechanism is removed. Push-triggered checks wait for the branch-specific cadence on branches containing the workflow. A five-minute scheduled scan checks all repository branches after this workflow is merged into the default branch. GitHub's schedule is best-effort and not an exact delivery SLA. Branches are never modified or deleted.
 
 ## Build
 
