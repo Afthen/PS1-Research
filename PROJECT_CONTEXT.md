@@ -556,3 +556,8 @@ The WCO fuel-energy rate must pair mass flow and NCV/LHV values for the same fue
 
 
 M-145 budget impact: the current partial three-point service allowance includes three provisional additional atomizer-inlet moisture checks (3 × ₱450), giving ₱13,770 before reserve and ₱15,835.50 with 15% reserve. The base-case remainder is ₱4,164.50. The trimmed partial package including the same paired checks is ₱14,800.50, leaving ₱5,199.50; it remains incomplete. ITDI must confirm per-sample pricing and method suitability; an accepted in-house method may be cheaper but must not be assumed.
+
+
+### 2026-12-03 — USM-KCC used-oil micro-steam-generator lead
+
+A two-page third-party preview exposes a high-priority local lead: Churchill C. Lacumbo, BSEE, USM-KCC, *Design and Development of Used Oil-Powered Stove with Built in Off-Grid Micro Steam Generator*. The embedded title page names USM-KCC, while College Sidekick metadata says University of St Thomas; the 23-page copy may be a research outline, is unauthenticated, and only its first two pages are visible. The preview describes used engine oil and cooking oil, a boiler, micro-steam motor, and generator. The official USM library page lists an OPAC, but it was inaccessible in this check. Full text/catalog verification is assigned to [issue #31](https://github.com/Afthen/PS1-Research/issues/31). Keep this as an internal prior-art risk only; do not cite or use performance claims until authenticated. No national-absence/firstness claim is allowed while unresolved.
