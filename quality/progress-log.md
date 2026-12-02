@@ -1759,3 +1759,10 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - Typst CI run [46914813614](https://github.com/Afthen/PS1-Research/actions/runs/46914813614) passed the compile job and published the proposal preview after the M-114 exhaust/workplace-atmosphere correction and M-115 temperature-treatment resolvability criterion.
 - The `typst-preview` branch README identifies manuscript source commit `11a05f79825dde1f25d123d7599ecbfdb3251f1a`, matching the current manuscript source and containing both corrections.
 - Reconciled the README, canonical project context, and Phase 07 preview records. No visual/layout inspection was performed under issue #22.
+
+
+## 2026-12-02 — M-112 safety-wording consolidation preview
+
+- Removed a duplicate mention of independent preheater overtemperature protection from the first safety-control list; the detailed requirement remains stated once with its independence from the normal controller and fail-safe fuel-shutoff logic.
+- Typst CI run [46915722542](https://github.com/Afthen/PS1-Research/actions/runs/46915722542) compiled every Typst source, uploaded PDFs, and published the updated preview. The `typst-preview` README identifies source commit `95a4e30a1d3532f376b7fb688588286f79aa8ecc`.
+- No visual inspection was performed under issue #22.
