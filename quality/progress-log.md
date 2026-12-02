@@ -280,3 +280,11 @@ This file is the durable, chronological record of meaningful repository work. Ke
 - M-52 (S1): Clarified that pressure and temperature at saturation cannot determine wet-steam quality. Added requirement for a suitable calorimeter or validated mass/energy method if wet steam is possible; prohibited assuming $x=1$. If unavailable, the energy-efficiency claim must be explicitly limited or the measurement method redesigned.
 - M-53 (S1): Added elemental hydrogen content (CHNS/O analysis or validated equivalent) to the WCO characterization plan because the proposed LHV calculation from HHV requires hydrogen content and moisture. No assumed literature hydrogen value may substitute for feedstock measurement.
 - Updated `quality/methodology-recommendations.md` and Chapter III. Both findings remain implementation gates pending facility/laboratory confirmation.
+
+
+## 2026-12-02 — Steam-quality and LHV characterization build verified
+
+- Typst CI run 46791444865 succeeded for manuscript commit 9029c9da732fce5ddcd0e8e381eb6f9cf59109b9.
+- Verified `typst-preview` points to the same source commit and the PDF was regenerated: https://github.com/Afthen/PS1-Research/blob/typst-preview/revised_proposal.pdf.
+- Corrected two S1 measurement gaps in Chapter III: wet-steam quality cannot be inferred from saturated pressure/temperature alone, and LHV calculation from HHV requires measured hydrogen content and moisture. Added calorimeter/validated quality measurement and CHNS/O elemental analysis requirements.
+- M-52 and M-53 remain implementation gates pending confirmation of laboratory/facility capabilities; compilation does not establish instrument availability or method validation.
