@@ -443,3 +443,11 @@ This file is the durable, chronological record of meaningful repository work. Ke
 - Corrected Chapter I so the documented Namoco et al. (2017) pressurized-stove experiment is not conflated with the catalogue-only ISAT U Gaitan thesis. The latter is retained as evidence of a local thesis record only; no apparatus or results are inferred.
 - Narrowed the gap wording: the ISAT U full text remains unavailable, the USM lead is unauthenticated and excluded from the verified evidence set, and no claim that no similar Philippine work exists is permitted.
 - Updated README, PROJECT_CONTEXT, master plan, RRL balance audit, claim-evidence matrix, and manuscript audit. Manuscript correction commit: 88f47ccebc1c4a3235ab9dd5b0aba17738268ead.
+
+
+## 2026-12-02 — Latest manuscript correction build and targeted PDF review
+
+- Typst CI run 46807149613 passed for manuscript commit 88f47ccebc1c4a3235ab9dd5b0aba17738268ead. The generated submission PDF is 32 A4 pages; the workflow artifact and preview branch README both identify this exact source commit.
+- Visually inspected updated PDF pages 8, 13, and 16. Page 8 carries the corrected distinction between the documented Namoco et al. pressurized-stove experiment and the catalogue-only ISAT U thesis, plus the explicit USM uncertainty boundary. Page 13's local RRL table remains legible with the catalogue-only and project-listing limitations visible. Page 16's revised 13/12 substantive study balance and bounded research-gap wording fit without clipping or table overflow.
+- This is a targeted review of changed/affected pages, not a new full-document contact-sheet review. The complete 32-page PDF inspection remains open and Phase 07 remains parked pending Phase 06 acceptance.
+- Latest preview: https://github.com/Afthen/PS1-Research/blob/typst-preview/revised_proposal.pdf
