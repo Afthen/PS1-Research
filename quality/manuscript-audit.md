@@ -312,3 +312,12 @@ The records may represent related student work or different prototypes in the sa
 Official records: https://eprints.untagcirebon.ac.id/id/eprint/157/ ; https://eprints.untagcirebon.ac.id/id/eprint/232/ ; https://eprints.untagcirebon.ac.id/id/eprint/281/.
 
 **Disposition:** Retain in the internal source register. Do not add to the Chapter II count or submission bibliography until relevance and lineage treatment are explicitly settled. The related WCO-preheater thesis records by Wibowo and Marwanto (with Purnomo index-only) remain a separate possible project cluster; their abstracts do not establish controlled burner-inlet temperature or useful pressurized steam output.
+
+
+## K. Catalogue-only local thesis and defensible RRL count — 2026-12-02
+
+The Gaitan, Pardilla, and Porras (2024) ISAT U catalogue record was previously grouped in a Chapter I sentence with Namoco et al. (2017) as evidence of WCO use in pressurized stoves. The official catalogue confirms only the thesis title, authors, year, program, and call number; its abstract and full text are unavailable. That is evidence of a local thesis record, not verification of its apparatus, tests, or findings.
+
+**Disposition:** Chapter I wording now distinguishes Namoco et al. (2017), whose pressurized-stove experiment is documented, from the catalogue-only ISAT U thesis record. Chapter II retains the Gaitan row with an explicit no-findings-attributed limitation. The local RRL count is now reported conservatively as 13 studies/reports versus 12 international studies. The DOST-PCIEERD funded project listing and Gaitan catalogue-only thesis are displayed as two additional local context records, not counted as completed studies. The local substantive-study majority remains one.
+
+The USM micro-steam-generator lead remains unauthenticated after public-source search exhaustion and is excluded from the RRL, bibliography, and technical claims. Do not claim that no similar Philippine work exists.
