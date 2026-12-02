@@ -954,3 +954,12 @@ Commits: README `b3d95967055d4b034574dc1243bc68c1bcb8eb0f`; cost register `ebb86
 - Reconciled the 2× rule against the actual partial service estimates. The base-case ceiling is ₱20,000 (absolute risk-adjusted ceiling ₱40,000).
 - The ₱14,283 three-point characterization plus one temperature-channel allowance leaves only ₱5,717 for every other cost. A trimmed ₱13,248 laboratory bundle leaves ₱6,752. The ₱22,994.25 expanded calibration scenario already exceeds the entire base-case limit by ₱2,994.25.
 - Updated issue #15 and the README dashboard. These are partial service allowances, not complete quotations; only verified in-kind equipment/services and a minimum valid test package could make the project feasible. No safety or measurement requirement may be omitted to fit the cap.
+
+ 
+## 2026-12-02 — Abstract-only WCO-biodiesel boiler/brake-power lead screened (M-83)
+
+- Located the publisher record for Hussain and Singh (2022), *Journal of Biofuels*, 13(1), 28–38, DOI 10.5958/0976-4763.2022.00004.6.
+- The abstract says WCO-derived biodiesel was blended with petroleum diesel (B10/B20) and used in a boiler; it mentions plant-efficiency-versus-load, load-versus-brake-power, and BSFC plots.
+- The complete article was not accessible. The abstract does not identify the prime mover, applied load, power-measurement location, or whether any steam expander/dynamometer was used. Do not infer a boiler-to-shaft system; fuel is biodiesel/diesel blend, not raw WCO.
+- Added M-83 to the manuscript audit, gap validation, claim-evidence matrix, citation audit, and source-search log. Kept it out of the core RRL and bibliography pending full-text retrieval. No manuscript source changed.
+- Publisher record: https://indianjournals.com/article/jbf-13-1-004.
