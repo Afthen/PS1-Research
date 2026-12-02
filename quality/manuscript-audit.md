@@ -118,3 +118,12 @@ Reference: [Typst text reference — spacing](https://typst.app/docs/reference/t
 - Verified preview branch metadata points to that source commit.
 - Preview: https://github.com/Afthen/PS1-Research/blob/typst-preview/revised_proposal.pdf
 - The preview branch is generated output only; never edit it manually or merge it into `main`.
+
+
+### M-40 — S2: refine the closest-comparator record and resolve a byline metadata conflict
+
+A fresh full-text inspection of Sudarno et al. (2025), *Optimizing Used Oil Stove Performance with Various Fuel Types and Preheating Systems* (TURBO 14(1), 180–189; DOI 10.24127/trb.v14i1.4106), confirms that the study reports 1.697 g/s steam production, 0.213 g/s fuel consumption, and 54.51% WBT thermal efficiency for its used-cooking-oil condition. The WCO was obtained from household waste, not the proposed single traceable commercial-establishment batch. The independent factor was fuel type (WCO, used motor oil, and new oil) with a ring-plus-spiral preheater; it did not vary measured WCO inlet temperature. The WBT used an open vessel and measured water heating/evaporation, not pressurized steam delivered from a boiler. Its efficiency equation uses fuel energy as the denominator and does not show external blower electricity there.
+
+A bibliographic conflict remains: the PDF first-page byline spells the third author's name “Arya Eka Rahmatulloh,” while the publisher's HTML metadata spells it “Arya Eka Ramatulloh.” The manuscript currently follows publisher metadata. Confirm the preferred spelling from an author/ORCID record before final reference freeze.
+
+**Disposition:** The existing gap paragraph is directionally accurate, but future revisions must retain these distinctions. This comparator prevents any claim that preheated WCO stoves have not produced steam. It does not by itself resolve whether the proposed exact pressurized-steam/temperature/energy-boundary combination is novel.
