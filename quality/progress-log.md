@@ -1484,3 +1484,11 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - Verified against GitHub's official Actions documentation that scheduled workflows have a five-minute minimum interval and may be delayed or dropped under load. Push-triggered checks only apply to branches containing the workflow file.
 - Updated README, PR #24 description/README, and the existing issue #23 agent reply. The 140-second adaptive value is an inactivity threshold, not a guaranteed two-minute end-to-end notification SLA for all branches.
 - Added a blocking decision in issue #23: accept the native best-effort five-minute scan for branches without the workflow, or authorize a separate GitHub App/webhook service for a closer two-minute window. PR #24 remains unmerged.
+
+
+## 2026-12-02 — M-81 formal-hypothesis / optional-inference alignment check
+
+- Re-read the current shaft-output hypotheses and Chapter III statistical treatment after the M-102 manuscript synchronization.
+- The old steam-generation hypotheses cited in the historical M-81 finding have been replaced, but a residual ambiguity remains: the manuscript states formal H0/H1 for maximum sustained shaft power and fuel-to-shaft efficiency while inferential testing is optional and the study may be reported as exploratory.
+- Updated M-81, the Phase 04.6.3 execution note, the canonical project context, the researcher verification checklist, and the README dashboard. No manuscript edit was made because the inferential-versus-descriptive decision depends on the final independent-run design and adviser review, and M-81 prohibits an isolated statistics-only patch.
+- Post-gate disposition: either approve a justified independent-run inferential design and retain H0/H1, or recast/remove formal hypotheses and limit conclusions to descriptive, configuration-specific engineering results. No statistical-significance or population-level claim without the approved design.
