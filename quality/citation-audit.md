@@ -99,3 +99,14 @@ The existence and text of Rule 1160 and RA 8495 are verified against the Supreme
 | Nur Ichsan (2023) | Official Universitas Pancasakti Tegal repository record and accessible Chapters I–III PDF verified. Mechanical Engineering thesis on jet stove using used oil, WCO, and water-vapor injection; abstract reports WCO 1 L evaporation time 8.75 min, fuel consumption 0.17 mL/s, power 248.23 W, efficiency 0.36. Abstract also reports 1.01 efficiency for used oil (>100%), so numerical efficiency values are suspect. Chapters IV–V are restricted; detailed results and calculations cannot be checked. | https://repository.upstegal.ac.id/7487/ |
 
 | Rozzia et al. (2011) | Official ENEA/CIRTEN technical report (NNFISS-LP3-032; RdS/2011/50), September 2011. Sections 6.2.2–6.2.6 (pp. 89–93) describe separating, throttling, combined separating/throttling, and electrical calorimeters. The report states that throttling alone is limited to high-quality steam and recommends at least 5 °C downstream superheat for confidence; a separator can be used upstream for wetter steam. | https://iris.enea.it/retrieve/dd11e37c-d7e6-5d97-e053-d805fe0a6f04/NNFISS-LP3-032.pdf |
+
+
+## Final bibliography-to-citation reconciliation — 2026-12-02
+
+- The manuscript contains 31 bibliography entries after lean-source pruning.
+- Each of the 31 retained entries has at least one corresponding in-text citation/use in the manuscript; no screened/excluded source remains in the bibliography unless explicitly cited in the short prior-art transparency note.
+- All narrative author–date citations resolve to a bibliography entry. The DOST-PCIEERD corporate author is cited by its acronym after the full organization name is written on first use.
+- The references are alphabetized by first author/organization, with repeated authors ordered consistently.
+- The RRL source count is 8 Philippine/local to 7 international core studies; the transparency-note records are not counted.
+
+This reconciliation is a bibliography/citation presence check, not a substitute for the remaining claim-by-claim technical evidence audit.
