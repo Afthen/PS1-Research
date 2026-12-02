@@ -407,3 +407,11 @@ This file is the durable, chronological record of meaningful repository work. Ke
 - PDF text extraction reports 12.0 pt for ordinary text and 12.056 pt for main math glyphs; 8.439 pt and 6.028 pt are standard subscript/nested-subscript styles.
 - Manuscript commit 66ef0fe303b21ba60d04a39b161a00a4c85bfbcb; Typst CI run 46803350850 passed and generated a 32-page A4 PDF. Visually inspected pages 5–7 and 24–25; full-height fractions are legible and no clipping was observed on the inspected pages.
 - Arial Narrow licensing/embedding, capital-I-height base word spacing, and full-document visual inspection remain open. No complete institutional-typography compliance claim is made.
+
+## 2026-12-02 — Full-PDF review and research-first sequencing
+
+- Reviewed the 32-page compiled PDF as a complete contact sheet and inspected full-resolution pages across the cover/front matter, Chapters I–III, RRL tables, methodology tables, equations, safety section, and references.
+- Found methodology table headers were not repeated on page breaks, and one research-instrument row split across pages 21–22. Added repeated headers to all 10 manuscript tables and globally set table cells to non-breakable.
+- Verified pages 18–22 in the rebuilt PDF: headers repeat on continuation pages and each table row remains intact. Typst CI passed on commit b5a0db049d9dbfaba5d2dc716b741507334b4c04 (run 46804327670); the PDF remains 32 A4 pages.
+- Noted one bibliography entry (Durante et al., 2023) split across pages 30–31, with the URL continuation at the top of page 31. Queued for Phase 07; not addressed while formatting is paused.
+- Researcher issue #8 clarified priority: the substantive paper is not finished. Phase 06 remains active and not passed; broad Phase 07 formatting/layout work is parked until Phase 06 exit criteria are met. The issue #3 12 pt/equation work and narrow table-pagination legibility corrections are complete; this does not constitute final manuscript acceptance.
