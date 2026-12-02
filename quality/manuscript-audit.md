@@ -652,3 +652,12 @@ The full 8-page *Jurnal Rekayasa Mesin* article (DOI 10.26740/jrm.v9i03.65130) a
 6. No no-steam control, calibrated pressure trace, measured steam flow, fuel mass flow, efficiency, emissions, or shaft output is reported.
 
 **Disposition:** Acknowledge the built steam-pressure-assisted used-motor-oil burner as prior art. Do not use its 2.5 bar, flow, boiler volume, wall thickness, or boiling-time results as design benchmarks. It does not demonstrate raw-WCO operation or a steam-to-shaft system.
+
+ 
+### M-91 — S2: Nugroho et al. (2021) directly combines raw WCO, fuel preheating, and steam-assisted burner operation, but reports are incomplete/inconsistent
+
+The full 2021 JMIO article (DOI 10.46365/jmio.v2i02.435) and the near-identical 2022 JUSTEK version were inspected. The study describes a pressure-type stove with externally heated water producing steam through a nozzle; it compares used cooking oil (raw WCO) and used motor oil, preheats the fuels, varies nozzle diameter (3/5/7/10 mm), and records flame characteristics and 1 L WBT time. The 2021 abstract/conclusion report 3.27 min for WCO and 3.21 min for used motor oil at 7 mm, but its discussion later gives 5.4 and 5.35 min for the same condition. The 2022 version repeats the 3.27/3.21 min values. The 2022 article has a placeholder DOI and substantially duplicates the 2021 paper; count one lineage.
+
+**Evidence limitations:** No numerical fuel preheat temperature, fuel or steam mass flow, steam-pressure history, no-steam control, thermal efficiency, or emissions measurement is reported. The paper incorrectly claims steam adds oxygen.
+
+**Disposition:** Strong candidate to replace a less relevant international core RRL row because it directly combines raw WCO, preheating, and steam-assisted burner operation. Compare it against the current 7 international rows before changing the 8/7 balance; do not add as an eighth international source. If selected, cite the 2021 JMIO version only and qualify the contradictory WBT times.
