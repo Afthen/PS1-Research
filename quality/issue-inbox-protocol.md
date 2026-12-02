@@ -17,6 +17,10 @@ Because the GitHub connector may post through the researcher's account, GitHub's
 - Never infer authorship from the GitHub account name, avatar, or displayed author. Read the marker and the full comment thread.
 - Agent replies must not use the `[AGENT INBOX]` prefix, which is reserved for researcher instructions.
 
+## Reply-edit rule
+
+When a researcher adds a message to an issue that already has an `[AGENT REPLY]`, edit the **most recent agent-authored top-level comment** in place instead of posting another comment. Add a new comment only when the issue has no prior agent reply. Keep the edited response consolidated and current; do not create duplicate progress replies. For existing threads with multiple historical agent comments, use the latest agent comment as the editable current response on the next reply; do not rewrite unrelated closed-thread history without a reason.
+
 ## Communication channel rule
 
 All project correspondence must be routed through GitHub Issues, not the ChatGPT chat interface. This includes acknowledgements, progress reports, decisions, questions, blockers, commit references, and verification results. Use the `[AGENT REPLY]` marker for every agent-authored comment. Use chat only when required by the platform or when the researcher explicitly asks for a chat response.
