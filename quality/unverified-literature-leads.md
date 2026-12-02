@@ -63,3 +63,15 @@ The thesis tests used lubricating oil, WCO, and mixtures with added water vapor.
 - **Purnomo, Andromedo Cahyo (2025):** *Pemilihan Bahan Dan Pembuatan Tungku Pembakaran Berbahan Bakar Minyak Jelantah Dengan Sistem Pemanas Awal*. Listed in the official UNTAG Cirebon 2025 repository index: https://eprints.untagcirebon.ac.id/view/year/2025.html. A dedicated record/abstract was not located in this audit.
 
 These titles may be related components of one stove-development project. Do not count them as independent replications until the full documents and project relationships are checked. Obtain all available theses and compare the burner, preheater, actual oil-temperature sensor location, flow control, safety provisions, water-boiling tests, and whether any steam is delivered as useful output.
+
+
+## University of Muhammadiyah Ponorogo 2024 thesis underlying Sudarno et al. (2025)
+
+**Status: OFFICIAL REPOSITORY RECORD VERIFIED; FULL THESIS CHAPTERS II–V RESTRICTED**
+
+- **Student:** Arya Eka Rahmatulloh (repository catalogue display: Eka, Arya)
+- **Title:** *Pengaruh Variasi Jenis Bahan Bakar Terhadap Efisiensi Distribusi Temperatur dan Emisi Gas Buang pada Kompor Berbahan Bakar Minyak Bekas* (2024)
+- **Official repository record:** https://eprints.umpo.ac.id/14757/
+- **Accessible material:** Official repository metadata, abstract, title/front matter, and Chapter I. Chapters II–V and the full thesis are restricted to registered users.
+
+The thesis uses a spiral-preheated stove and compares household WCO, used motor oil, and new oil. Its abstract reports WCO thermal efficiency of 54.51%. The 2025 Sudarno et al. journal article reports the same WCO/fuel-comparison configuration and matching performance values; treat the thesis and article as one research lineage, not two independent studies. This official thesis front matter resolves the third author's spelling in the 2025 article as **Rahmatulloh**, despite the publisher HTML/Crossref metadata spelling **Ramatulloh**. Do not claim that restricted chapters have been inspected. Obtain Chapters II–V if detailed thesis-level method comparison is necessary.
