@@ -90,6 +90,16 @@ where:
 - (LHV_{WCO}) is the characterized feedstock lower heating value on a stated basis;
 - (sum P_{aux}) is measured external auxiliary electrical power inside the boundary.
 
+**Fuel heating-value basis:** Use the lower/net calorific value of the conditioned WCO on an as-fired (as-received at the burner) mass basis. A candidate transparent conversion in UK CHPQA Guidance Note 29 v3 (2026), GN29.12, is:
+
+```text
+NCV_dry = GCV_dry - (2.442 × 8.936 × H_dry) / 100
+NCV_ar  = NCV_dry × (100 - m_ar) / 100 - 2.442 × m_ar / 100
+GCV_dry = GCV_ar × 100 / (100 - m_ar)   [if GCV is reported as-received]
+```
+
+`GCV`/`NCV` are in MJ/kg; `H_dry` and `m_ar` are hydrogen and moisture mass percentages on dry and as-received bases, respectively. The 2.442 MJ/kg term is water vaporization enthalpy at 25 °C; 8.936 kg water is formed per kg of hydrogen. This is a candidate conversion framework for alternative solid/liquid fuels, not a WCO-specific test standard. Obtain the laboratory's written confirmation of raw-WCO method suitability and reporting basis before applying it. Do not mix bases or correct moisture twice. Use measured hydrogen and moisture from the conditioned batch and propagate their uncertainties into `NCV_ar`. Source: https://assets.publishing.service.gov.uk/media/699f53dd6457311dafbbcd17/chpqa-guidance-note-29-alternative-fuels-energy-inputs.pdf (GN29.12, pp. 3–4).
+
 Include the WCO preheater, combustion-air blower, fuel pump, feedwater pump, ignition, control electronics, cooling-water pump, and other equipment inside the declared boundary. Use a true-power analyzer; do not substitute nameplate ratings. If recovered combustion heat is used for preheating, define the boundary to avoid double counting. **Recommended primary boundary — pending researcher/adviser confirmation:** use **steady-state net WCO-to-shaft system efficiency** as the primary efficiency outcome because the experiment compares burner-inlet WCO temperature under controlled steady operating conditions. Begin the integration window only after the burner has reached the predeclared WCO-only steady state. Use the same synchronized window for brake power, WCO mass consumption, and measured auxiliary electrical energy. Exclude startup/pilot fuel from this steady-state denominator only when its use has ended before the window; record its type, amount, and chemical energy separately for every independent run. If any pilot fuel continues during the steady-state window, include its chemical-energy rate in the denominator. A separate start-to-stop cycle efficiency may be reported only if all fuel and auxiliary inputs over the complete cycle are measured and integrated over that same interval. Do not call the steady-state primary metric “overall” or cycle efficiency. This is an agent recommendation, not an approved researcher decision; confirm the actual ignition/startup procedure and terminology with the adviser before freezing the manuscript.
 
 A supporting steam-to-shaft expander efficiency may be reported only if steam mass flow and inlet thermodynamic state are measured defensibly:
