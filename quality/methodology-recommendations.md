@@ -35,7 +35,7 @@ For all steam-property lookups using IAPWS-IF97, use absolute pressure. If a fie
 A throttling calorimeter alone is acceptable only if the outlet is demonstrably superheated. A separating calorimeter alone can be biased by incomplete droplet separation. If the combined arrangement is impractical or cannot meet its uncertainty requirement, select another validated calorimetric method or redesign the steam outlet to a verified superheated state. Do not infer quality from boiler pressure alone. This candidate method is based on the ENEA technical report's discussion of separating, throttling, and combined calorimeters (Rozzia et al., 2011, pp. 89–93).
 
 
-Steam mass flow may be measured with a calibrated steam meter suitable for the expected pressure, temperature, and quality, or by complete condensate collection. If condensate collection is used, demonstrate that all steam is captured and condensed, and quantify losses and collection delay.
+Steam mass flow used in the expander energy balance must represent flow entering the expander. Prefer a calibrated steam meter at or immediately upstream of the expander inlet; if another measurement plane or condensate collection after the expander is used, validate a mass balance that reconciles the measured quantity to expander-inlet flow, including intervening drains, vents, leakage, and inventory changes. Demonstrate complete condensate capture and quantify losses/collection delay.
 
 The useful steam-energy rate is:
 
