@@ -2,7 +2,7 @@
 
 > **Purpose:** This is the repository's maintained working context for future conversations and agents. It is a reconciled project-state document, **not a verbatim chat transcript and not an append-only history**. The latest explicit researcher decisions and verified repository artifacts take precedence over older discussion.
 
-**Last reconciled:** 2026-12-03  
+**Last reconciled:** 2026-12-04  
 **Repository:** [Afthen/PS1-Research](https://github.com/Afthen/PS1-Research)  
 **Active working branch:** `research-hardening` (created from the merged `main` baseline)  
 **Baseline consolidation PR:** [PR #1 — merged](https://github.com/Afthen/PS1-Research/pull/1)  
@@ -10,6 +10,14 @@
 **Merged baseline commit:** `55e6ad89fb5f1910f91196f1d268c1bac5e34870`
 
 ---
+
+## Latest reconciliation — 4 December 2026
+
+- **Latest researcher deltas:** Issues #15, #28, and #32 were re-read in full. The existing agent-authored replies were edited in place to acknowledge the newest researcher comments; no duplicate replies were added. #15 now explicitly records DOST as the preferred route and the external facility stage as deferred until next semester. #28 reiterates first-principles mechanical engineering without backwards-compatibility constraints. #32 confirms rheology method selection is an engineering decision, not a preference question. Issue #26's existing agent reply was also updated to record the current correspondence rule and this reconciliation.
+- **Controlling facility sequence:** No external inquiry is to be sent this semester. At restart, begin with a low-friction, non-committal DOST-ITDI CED capability inquiry for the integrated test; use OneLab separately for WCO characterization referral and MIRDC for calibration after instrument selection. This sequence does not establish access, serviceability, technical suitability, or affordability. EARIST has no usable apparatus. The ₱20,000 base-case / ₱40,000 all-in ceiling and all safety, calibration, measurement-validity, PME, and DOLE gates remain binding.
+- **Engineering method:** Use first-principles derivation from verified properties, supplier operating maps, and closed mass/energy balances; directly measure loaded-shaft torque and speed; use configuration-specific performance maps with propagated uncertainty. The selected controlled-rate coaxial-cylinder rotational-rheometry method is an engineering decision. Do not retain legacy methods merely for backwards compatibility.
+- **Retired automation:** No replacement or automatic branch-monitoring feature is active or planned. Maintained project documents contain no active references to the retired experiment. Historical issue comments, commits, and infrastructure failures remain provenance and are not current requirements.
+- **Scope of this reconciliation:** No manuscript source, apparatus, experiment, or research contract was changed. No outreach, Typst validation, PDF generation, visual review, fabrication, or merge to `main` was performed. Issues #15 and #33 remain open for their deferred external-feasibility and final-validation gates.
 
 ## Latest reconciliation — 3 December 2026
 
