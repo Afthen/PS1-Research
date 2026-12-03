@@ -2444,3 +2444,12 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - Corrected the methodology recommendation's source attribution: issue #13 establishes the mechanical shaft-load/no-generator contract, issue #28 selects the configuration-specific shaft-power and system-input-to-shaft-efficiency performance map, and issue #19 establishes the computation-first analysis approach.
 - Reconciled the Phase 04.6.3/M-99 execution-plan note so researcher/adviser confirmation is no longer presented as pending metric selection. Actual startup sequence and the classification of startup-only versus continuing inputs remain facility/pilot implementation checks. Every input continuing in the steady-state window remains part of the efficiency denominator.
 - Added M-164 to the manuscript audit as a supporting-document consistency finding. No manuscript source, equation, experiment factor, primary/secondary outcome hierarchy, hardware selection, or safety claim changed. No Typst build or GitHub Actions run was required.
+
+
+## 2026-12-03 — M-165 used-crankcase-oil boiler/preheater patent screened
+
+- Screened Niederholtmeyer, *Process and apparatus for utilizing waste oil*, US4392820A (priority 29 December 1980; published 12 July 1983; [Google Patents full text](https://patents.google.com/patent/US4392820A/en)).
+- The patent describes separate conventional and waste-oil feed paths, boiler heat or electric-resistance preheating with temperature sensing/control, filters, pressure relief/return, and use of conventional fuel for startup/shutdown. The identified waste oil is vehicle crankcase/lubricating oil, not restaurant-derived WCO.
+- The disclosed 180–230 °F temperature range is patent design disclosure only; it is not a WCO treatment recommendation, validated operating limit, or safe setpoint for this project.
+- Added the record to the internal gap-validation and claim-evidence registers and this audit trail. It is not cited in the manuscript, not added to the bibliography or 8/7 core RRL, and supplies no experimental, steam-expander, direct shaft-power, or auxiliary-inclusive energy evidence. The narrower raw-WCO temperature-to-direct-shaft-output gap remains provisional.
+- No manuscript, research-variable, apparatus, budget, or safety decision changed. No Typst build or GitHub Actions run was required.
