@@ -125,6 +125,13 @@ Calculate the shear-rate ranges in the actual candidate pump passages and fuel l
 - Maintain and independently verify WCO mass flow. Temperature-dependent density/viscosity makes fixed volumetric delivery inadequate as proof of constant mass flow.
 - Select a feasible expander operating envelope and predeclared brake-load sequence/control rule during preliminary testing. Do not select treatment temperatures before feedstock characterization and qualified safety review.
 - Define steady-state criteria for boiler pressure, steam state, fuel temperature, fuel mass flow, shaft speed/torque, and auxiliary loads.
+
+### 6.1 WCO fuel-delivery circuit characterization (required before firing)
+
+The rheometer flow curve is the material-property input; it does not replace a test of the selected pump/filter/line/nozzle assembly. Before combustion trials, characterize the actual fuel circuit at each candidate WCO temperature in an approved enclosed non-ignition arrangement. Use the same pump, filter, line, fittings, and atomizer intended for the burner. Record nozzle-inlet WCO temperature, pump speed, pump-discharge pressure, nozzle-inlet pressure, filter differential pressure, and WCO mass flow. Determine mass flow gravimetrically over a timed interval from feed-reservoir mass loss or a collection vessel; reconcile any return flow, leakage, or bypass so the result represents fuel delivered to the nozzle.
+
+Use one predeclared pump-speed control rule to maintain the same target WCO mass flow within the experimental tolerance. Record the pump speed and pressures required to maintain that target as process responses; do not silently treat them as fixed when viscosity changes. If air-assisted atomization is used, hold and record atomizing-air pressure/flow separately from combustion air. This establishes the actual pump operating point and pressure-loss behavior and checks whether the measured rheology/model is representative of the hardware. Do not use the hot-oil spray arrangement without qualified enclosure, ventilation, fire protection, and PME/institutional safety approval. This is an apparatus-validation cost and must be included in the hardware/instrumentation budget; it is not automatically covered by the external rheology quote.
+
 - Define an independent run as a full startup–steady-state–shutdown cycle after return to the specified starting state. Randomize treatment order and block by day/batch where needed.
 - Record raw time-series torque, speed, steam conditions, fuel mass, and auxiliary power; calculate run-level averages only after predeclared stability criteria are met.
 
