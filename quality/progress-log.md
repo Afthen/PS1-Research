@@ -2269,3 +2269,10 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - Parsed the current manuscript bibliography and cross-checked each first-author surname against the manuscript body. All 48 entries have in-text use after normalizing institutional authors/abbreviations, including DOST-PCIEERD and ISO.
 - Added Anton Paar and ISO 3219-2:2021 / ISO 3219-3:2026 to the claim-evidence matrix with explicit limits: Anton Paar is vendor guidance, and the ISO parts are general rheometry frameworks, not WCO-specific method validation.
 - This closes citation-presence checking only. The remaining Phase 04.6 work is sentence-level claim support against the actual cited source passages, tables, or figures; metadata and in-text appearance are not proof of support.
+
+
+## 2026-12-03 — Non-Newtonian pipe shear-rate calculation
+
+- Added the nominal apparent wall-shear-rate estimate for straight circular tubing under steady, fully developed laminar flow: γ̇_app = 8V/D = 32Q/(πD³). Added the Rabinowitsch–Mooney correction γ̇_w = [(3n' + 1)/(4n')]γ̇_app, where n' is the local slope d ln(τ)/d ln(γ̇_app) from the measured WCO flow curve.
+- Explicitly limited the correction to the applicable laminar, fully developed, axisymmetric tube-flow regime. Pump clearances, filters, bends, and atomizer passages require their own geometry-specific analysis or actual-circuit pressure–flow characterization; the circular-tube formula must not be applied to them.
+- Updated the manuscript, engineering shaft-power measurement plan, and methodology recommendations. Manuscript commit `d7e4cc8a500db2116c03cc727bb5428a13245e83` passed [Typst CI run 47013404624](https://github.com/Afthen/PS1-Research/actions/runs/47013404624); all Typst sources compiled, artifact `typst-pdfs` ID `15673938876` uploaded, and preview publication matched the source commit. No visual review under issue #22.
