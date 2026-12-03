@@ -1197,7 +1197,7 @@ The manuscript now uses this property and method consistently. It also clarifies
 
 ### M-155 — S2: Polsri companion turbine-performance thesis omitted from prior-art transparency paragraph
 
-**Location:** Chapter I, Introduction, paragraph discussing the Polsri mini steam-power-plant lineage.
+**Location:** Chapter I, Introduction, paragraph discussing the Polsri mini steam-power-plant lineage; Chapter II, Comparative Synthesis and additional prior-art note.
 
 **Finding:** The internal gap audit had already identified Yudda (2015), a companion thesis that varied turbine control-valve opening and reported generated-power values. The manuscript cited Saputra (2015), whose abstract describes a kerosene/WCO-blend design/literature study, but omitted this companion turbine-performance record. Omitting it could imply that the Polsri lineage had no turbine-performance testing.
 
