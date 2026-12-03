@@ -53,7 +53,7 @@ This branch is a recoverable snapshot of the active development state and sessio
 
 ## Revalidation during 2026-12-03 continuation
 
-- The checkpoint branch was compared with `research-hardening`: it is one commit ahead (the checkpoint file itself) and zero commits behind. Its parent is the exact active branch head `692da771933c80c9d0394e5ff5ed9c374fcaded1`; no active-branch commit was omitted.
+- The checkpoint branch comparison confirmed that its merge base is the exact active branch head `692da771933c80c9d0394e5ff5ed9c374fcaded1`, with zero active-branch commits missing. Its checkpoint-only commits preserve the session handoff without changing `research-hardening`.
 - Re-ran local checks against exact Git-blob-matched repository files using Node 22.16.0, npm 10.9.2, PyYAML 6.0.3, and Bash: both JavaScript syntax checks passed; notifier suite passed 11/11; both workflow YAML files parsed; `bash -n scripts/check-typst.sh` passed.
 - Exact local blob matching was confirmed for all five files listed in issue #33: notifier source, notifier tests, both workflow YAML files, and the Typst build script. The individual blob SHAs are preserved in the current agent reply on issue #33.
 - Latest inspected Typst run `47024168159` (attempt 2) failed before allocation: job `143973176956` has runner ID 0, no runner name, and zero steps. No compiler diagnostic exists. No Actions jobs were started or rerun during this session.
