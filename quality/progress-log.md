@@ -2299,3 +2299,11 @@ Commits: README `b3d95967055d4b034574dc1243bc68c1bcb8eb0f`; cost register `ebb86
 - No regression suite was executed; PR #37's CI failures remain unexplained because GitHub returned no step/log records. No post-merge scheduled/manual scan has been confirmed, and no workflow was dispatched in this review. Issue #36 remains open until operational behavior is demonstrated.
 - Updated `PROJECT_CONTEXT.md` with the bounded source-review status. This confirms implementation intent in source, not runtime correctness. The notifier remains on `main` and absent from `research-hardening`; no code changes or merge were made.
 - Rechecked the open issue inbox; no outstanding `[AGENT INBOX]` issue was present.
+
+## 2026-12-04 — Phase 05.5.1 existing-artifact provenance inventory
+
+- Created `quality/provenance-register.md` after inspecting the full `research-hardening` Git tree. It inventories the original supplied proposal PDF and working transcription, all eight archived model-turn records, M-178 submission source, engineering design/calculation records, literature/source audits, and decision/progress/verification records.
+- Recorded each primary historical/current source path and exact Git blob where available. Clarified which documents are current authority versus immutable history and why the transcription does not replace the PDF.
+- Explicitly identified evidence classes not yet available: adviser approvals/comments, genuine coauthor comprehension/contributions, formal institutional/PME/DOLE approvals, confirmed supplier/facility performance data, selected/calibrated instruments, pilot/raw data, and analysis scripts tied to actual runs. No such record was fabricated or assumed.
+- Marked Phase 05.5.1 complete and split the continuing 05.5.2 capture obligation into the master plan. Phase 05.5 remains open until prospective evidence actually exists and is preserved.
+- Indexed the register in `quality/README.md` and root `README.md`; the current M-178 manuscript source was not changed. Rechecked the open issue inbox after each micro-step; no `[AGENT INBOX]` issue was waiting.
