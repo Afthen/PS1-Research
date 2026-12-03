@@ -14,7 +14,7 @@
 | Core RRL | 8 Philippine/local + 7 international; 56 bibliography entries |
 | Costed partial | ₱12,937.50 known-price non-rheology services + M-145 checks, with 15% reserve; same-temperature density, rheometry, and required fuel-circuit validation remain unpriced; not all-in |
 | Latest preview | [Compiled PDF](https://github.com/Afthen/PS1-Research/blob/typst-preview/revised_proposal.pdf) |
-| Preview build | **Stale** — current manuscript commit `2a3da390195680ae49070d0777b0f59efe783a0a`, blob `5d04be519ebb3702b7097aa48d1c4b2a876b0c04`. The latest known Typst run `47020119902` and its retry failed before runner steps/logs; subsequent manuscript edits (M-158 pump-inlet characterization, M-159 waste-edible-oil boiler patent prior art, and the mechanical performance-map/efficiency-map framing) have not been built. No current PDF artifact was produced. See [issue #33](https://github.com/Afthen/PS1-Research/issues/33). |
+| Preview build | **Stale** — current manuscript commit `2a3da390195680ae49070d0777b0f59efe783a0a`, blob `5d04be519ebb3702b7097aa48d1c4b2a876b0c04`. Latest Typst CI run [47024168159](https://github.com/Afthen/PS1-Research/actions/runs/47024168159) and its authorized failed-job rerun both failed before runner steps/logs (`logs_url=null`, `steps=null`). No compiler output or current PDF artifact exists. See [issue #33](https://github.com/Afthen/PS1-Research/issues/33). |
 | Submission status | **Not ready** — facility, safe apparatus, budget, regulatory route, and adviser approval remain open |
 
 ## Research contract
