@@ -2530,3 +2530,12 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - Explicitly prohibited duplicate density measurement when the pump-inlet temperature coincides with a treatment temperature; clarified pump-sizing as a use of the property.
 - Cross-checked the research question, Phase 2 procedure, M-158 decision, and researcher verification notes. No density data, pump location, laboratory quote, or method capability is claimed.
 - Typst compilation and visual review were not performed, as directed.
+
+
+## 2026-12-03 — M-174 DOST route and facility-stage scheduling
+
+- Responded to the researcher's issue #15 questions in the existing latest agent-authored comment (comment ID 7378731158), preserving the issue's one-current-reply protocol.
+- Distinguished three DOST functions: ITDI CED as the first government technical/facility-host inquiry; OneLab as the WCO testing/referral network, not an integrated steam-expander host; and MIRDC as a calibration route after actual instrument ranges are selected. Checked current official ITDI facilities/services, OneLab referral description, CED contact, and 2025 Citizen's Charter links in the issue reply.
+- Researcher direction: defer external facility/provider outreach and quote collection until next semester. This is a schedule deferral only; issue #15 remains open, no host/access/service is assumed, and the ≤₱20,000 base-case / ₱40,000 risk-adjusted budget and all PME/DOLE/safety/calibration/measurement hold points remain unchanged.
+- Updated README, master execution plan, and PROJECT_CONTEXT.md on `research-hardening` to make the DOST-first next-semester restart sequence explicit. Continue non-host-dependent engineering, evidence, manuscript, and defense work in the interim.
+- No facility inquiry was sent, no apparatus was accessed, and no experiment/fabrication was authorized.
