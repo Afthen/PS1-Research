@@ -488,6 +488,8 @@ A two-page public preview on [College Sidekick](https://www.collegesidekick.com/
 
 The official [USM Kundo E. Pahm Learning Resource Center page](https://www.usm.edu.ph/student/kundo-e-pahm-learning-resource-center/) lists the university OPAC at opac.usm.edu.ph and USM-KCC library staff, but the OPAC was inaccessible during this search and no official catalog record was found through public search. **Researcher-contact rule:** no outreach is requested; the researcher has stated they cannot contact USM. Retain the unresolved lead under the existing disposition in [issue #9](https://github.com/Afthen/PS1-Research/issues/9).
 
+**2026-12-03 public recheck:** Exact-title and author searches again surfaced only the third-party College Sidekick copy; no official USM repository/catalog record was located. Search results on the official USM domain that contain the surname “Lacumbo” are unrelated registrant/administrative lists and do not authenticate the thesis or its author. The College Sidekick listing still conflicts between its “University of St Thomas” metadata and the embedded USM-KCC title page. No outreach was made, consistent with the researcher's no-contact instruction. The lead remains unauthenticated and cannot support a novelty or performance claim.
+
 **Disposition:** Treat as the closest identified local used-oil/steam-generator prior-art risk, not as verified evidence. Do not add it to the core RRL or bibliography and do not make performance claims from the preview. No national-absence or “first” claim is permitted while this lead remains unresolved.
 
 
