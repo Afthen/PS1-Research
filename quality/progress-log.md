@@ -2548,3 +2548,12 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - Updated issue #33: renamed it `[DEFERRED] - Typst validation after manuscript completion` and replaced its stale active-recovery instructions with the researcher's final drafting deferral, exact current source/blob provenance, and final acceptance criteria. No CI or compiler work was attempted.
 - Rechecked the open issue inbox after these edits; no new researcher inbox message was present.
 - No manuscript source, apparatus design, or experiment was changed. External outreach remains parked until next semester; safety, regulatory, measurement, and budget gates remain open.
+
+
+## 2026-12-03 — M-176 close obsolete EARIST inventory workstream
+
+- Reworked the cost register's equipment-resource table so it asks what is available at the selected external host rather than what EARIST might provide.
+- Replaced the old EARIST equipment-availability audit with a closed project disposition: the researcher confirms no EARIST apparatus is usable; historical procurement/grant records remain provenance only; no inventory request or in-kind deduction is permitted.
+- Replaced the obsolete EARIST-first immediate action list with current-semester desk-work boundaries and the next-semester DOST-ITDI CED → OneLab → MIRDC sequence, followed by comparison of other external hosts.
+- Updated the cost register's remaining update trigger and DOST-ITDI section to state that outreach/quotes are deferred until next semester. The complete base-case budget remains undetermined; the ₱20,000 / ₱40,000 limits and all safety/measurement requirements remain binding.
+- No external inquiry, purchase, apparatus access, fabrication, pressure test, or Typst validation was attempted.
