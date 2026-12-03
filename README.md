@@ -31,7 +31,7 @@
 
 - [ ] **Facility, rheology quote, and cost feasibility:** [issue #15](https://github.com/Afthen/PS1-Research/issues/15) — verify EARIST inventory/access and obtain ITDI's WCO-suitable multi-speed rotational-rheology protocol, shear-rate coverage, and itemized quote before setting T1–T3.
 - [x] **Statistical framing:** [issue #28](https://github.com/Afthen/PS1-Research/issues/28) — descriptive exploratory engineering evaluation; formal H0/H1 and population-level significance claims removed.
-- [ ] **Research gap:** narrowed to controlled raw-WCO atomizer-inlet temperature versus measured shaft power and matched energy accounting; patent architecture/preheating is prior art. ISAT U/USM local leads remain unresolved; no contact requested. See [gap audit](quality/gap-validation-audit.md), [USM issue #9](https://github.com/Afthen/PS1-Research/issues/9), and [ISAT U issue #10](https://github.com/Afthen/PS1-Research/issues/10).
+- [ ] **Research gap:** narrowed to controlled raw-WCO atomizer-inlet temperature versus measured shaft power and matched energy accounting; patent architecture/preheating and adjacent used-lubricating-oil boiler/control work are prior art. M-148's Sanata Dharma cluster is internal-only, not WCO or shaft-output validation. ISAT U/USM local leads remain unresolved; no contact requested. See [gap audit](quality/gap-validation-audit.md), [USM issue #9](https://github.com/Afthen/PS1-Research/issues/9), and [ISAT U issue #10](https://github.com/Afthen/PS1-Research/issues/10).
 - [ ] **Manuscript lock:** visual review is deferred until the researcher declares the manuscript final; [issue #22](https://github.com/Afthen/PS1-Research/issues/22) is closed with that instruction.
 
 ## Key records
