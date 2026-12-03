@@ -14,7 +14,7 @@
 | Core RRL | 8 Philippine/local + 7 international; 55 bibliography entries |
 | Costed partial | ₱12,937.50 known-price non-rheology services + M-145 checks, with 15% reserve; same-temperature density, rheometry, and required fuel-circuit validation remain unpriced; not all-in |
 | Latest preview | [Compiled PDF](https://github.com/Afthen/PS1-Research/blob/typst-preview/revised_proposal.pdf) |
-| Preview build | **Stale** — current manuscript commit `f72090edc2692c4a3a27e93b4062b55de740442e`, blob `39314f7246db7273e6ab051ff23aee2126ec41f4`. The latest known Typst run `47020119902` and its retry failed before runner steps/logs; subsequent manuscript edits (PIP edition caveat, WCO-specific NPSH3 validation, and gear-pump low-speed slip criterion) have not been built. No current PDF artifact was produced. See [issue #33](https://github.com/Afthen/PS1-Research/issues/33). |
+| Preview build | **Stale** — current manuscript commit `9ddd3ed26e063f50d8a920f61f5f4a4e581fef5b`, blob `9f1703c593bfc813d4b7b2ca86a31e0c01de05c6`. The latest known Typst run `47020119902` and its retry failed before runner steps/logs; subsequent manuscript edits (M-158 pump-inlet rheology/density point) have not been built. No current PDF artifact was produced. See [issue #33](https://github.com/Afthen/PS1-Research/issues/33). |
 | Submission status | **Not ready** — facility, safe apparatus, budget, regulatory route, and adviser approval remain open |
 
 ## Research contract
