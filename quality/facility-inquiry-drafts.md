@@ -54,7 +54,8 @@ Please identify a DOST or OneLab member laboratory that can confirm all of the f
 2. Coaxial-cylinder geometry, bob/cup dimensions and gap, torque range, temperature range, and calibration.
 3. Log-spaced increasing and decreasing steady-shear-rate sweeps at each requested temperature, with torque, stress, shear rate, apparent dynamic viscosity, and actual sample temperature reported.
 4. Whether the instrument covers the shear-rate range expected in the actual pump, lines, filter, and atomizer; if not, identify a suitable high-shear or actual-circuit pressure–flow alternative. We will not extrapolate beyond the validated range.
-5. Required sample volume, number of samples/temperature points, fee basis, turnaround, and whether the requested work falls within the laboratory's accredited scope.
+5. The upper validated laminar shear-rate limit at each temperature before inertial/secondary-flow or turbulence effects occur in the selected cup-and-bob geometry. If a standard gap is insufficient, state whether a narrower-gap or double-gap coaxial-cylinder system is available and its validated torque/rate envelope.
+6. Required sample volume, number of samples/temperature points, fee basis, turnaround, and whether the requested work falls within the laboratory's accredited scope.
 
 Please also identify which network laboratory can provide suitable raw-WCO methods and itemized prices for density, moisture, insoluble solids, acid value, flash point, gross calorific value/HHV, CHN hydrogen, and ash if needed for the reporting basis. We understand that each method must be confirmed for this waste-oil matrix and that a listed petroleum/fats-and-oils fee does not automatically establish suitability.
 
