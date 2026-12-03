@@ -1,6 +1,7 @@
 # Quality assurance
 
 - `master-execution-plan.md`: canonical hierarchical research-development plan, phase status, exit criteria, and execution rules.
+- `branch-reconciliation.md`: disposition of all eight repository branches, merged PR provenance, recoverable snapshots, and the no-merge boundary.
 - `researcher-verification-notes.md`: internal researcher/adviser decisions and verification checklist; deliberately excluded from the submission PDF.
 - `facility-inquiry-drafts.md`: DOST-first next-semester restart sequence and ready-to-edit ITDI CED, OneLab, MIRDC, and alternative-host inquiry drafts; EARIST is excluded as an apparatus route, and drafts are not sent correspondence or evidence of access.
 
