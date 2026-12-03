@@ -11,7 +11,6 @@
 | Current dashboard | [Open development README](https://github.com/Afthen/PS1-Research/blob/research-hardening/README.md) |
 | Research contract | [PROJECT_CONTEXT.md](PROJECT_CONTEXT.md) |
 | Manuscript baseline | [Revised proposal](manuscript/revised_proposal.typ) |
-| Branch notifier | [PR #24 merged](https://github.com/Afthen/PS1-Research/pull/24) |
 | Status | Development branch remains unmerged; proposal is not ready for submission |
 
 ## Current research direction
