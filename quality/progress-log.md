@@ -2293,3 +2293,10 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - Cross-checked the 15-psig power-boiler threshold against both the Supreme Court E-Library Rule 1160 text and the OSHC-hosted consolidated OSH Standards PDF. Both state 1.055 kg/cm² gauge (15 psig) for the power-boiler definition.
 - Confirmed Rule 1162(1) requires a permit before any boiler is installed or operated; the 15-psig definition is not a permit exemption. The low-pressure heating boiler category additionally requires exclusive heating use, so it must not be assumed for a steam-expander prototype.
 - The manuscript's wording is accurate and appropriately leaves the project's exact classification to written DOLE Regional Office confirmation. No pressure-test factor or exemption is inferred.
+
+
+## 2026-12-03 — EARIST trainer grant confirmed; operational access still unverified
+
+- The official EARIST President's Corner reports a ₱10 million CHED grant for procurement of a Thermal Power Plant Trainer for Engineering Laboratories. This confirms a funded procurement project, not an awarded contract, delivered/accepted unit, commissioned trainer, current serviceability, specifications, or student access.
+- Checked the official EARIST BAC site and ran targeted public searches; no matching award/delivery record was found in indexed results. Treat this as an incomplete public search, not proof that no record exists.
+- Updated the EARIST inquiry draft, dashboard, canonical context, source-search log, and issue #15 agent reply. The researcher should request the award/PO, delivery/acceptance, commissioning, inventory ID, nameplate/specifications, DOLE permit/inspection records, calibration/serviceability, expander/brake instrumentation, and supervised access terms.
