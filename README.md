@@ -7,15 +7,15 @@
 | Item | Current state |
 |---|---|
 | Working branch | `research-hardening` — development branch; not merged |
-| Baseline | `main`; [PR #1 merged](https://github.com/Afthen/PS1-Research/pull/1) |
+| Baseline | `main`; [PR #1 merged](https://github.com/Afthen/PS1-Research/pull/1); [PR #35](https://github.com/Afthen/PS1-Research/pull/35) is the pending default-branch cleanup gate |
 | Research contract | [PROJECT_CONTEXT.md](PROJECT_CONTEXT.md) |
 | Execution plan | [Master plan](quality/master-execution-plan.md) |
 | Manuscript | [Revised Chapters I–III](manuscript/revised_proposal.typ) |
 | Core RRL | 8 Philippine/local + 7 international; 56 bibliography entries |
 | Costed partial | ₱12,937.50 known-price non-rheology services + M-145 checks, with 15% reserve; same-temperature density, rheometry, and required fuel-circuit validation remain unpriced; not all-in |
 | Latest preview | [Compiled PDF](https://github.com/Afthen/PS1-Research/blob/typst-preview/revised_proposal.pdf) |
-| Preview build | **Stale — current manuscript is not compiled.** Current source commit `2f53c65e40ca10f5b9ae8f8cc3c762bbcc608690`, manuscript blob `954e70d76cca8b85e3c37b0b4565f52ab3d48768`. Last successful Typst build: [run 47017090916](https://github.com/Afthen/PS1-Research/actions/runs/47017090916), source `fcff3330e169ed0752bbd3d55959b415745df58e`. Latest attempt: [run 47042783465](https://github.com/Afthen/PS1-Research/actions/runs/47042783465), on the M-172 manuscript commit; job `144035053260` failed before runner allocation (`logs_url=null`, `steps=null`). No current PDF/artifact or preview publication was produced. Typst 0.15.1 is unavailable in the local runtime. See [issue #33](https://github.com/Afthen/PS1-Research/issues/33). |
-| Local checks | **Typst compilation unavailable.** Previously recorded exact-blob workflow/shell preflight checks remain historical; the current M-172 equations received a symbolic sensitivity-coefficient check. The new manuscript source has not been compiled or rendered, and no visual review was performed. Do not treat static or algebraic checks as a Typst build. See [issue #33](https://github.com/Afthen/PS1-Research/issues/33). |
+| Preview build | **Stale — current manuscript is not compiled.** Current source commit `2f53c65e40ca10f5b9ae8f8cc3c762bbcc608690` (M-178), manuscript blob `954e70d76cca8b85e3c37b0b4565f52ab3d48768`. Last successful Typst build: [run 47017090916](https://github.com/Afthen/PS1-Research/actions/runs/47017090916), source `fcff3330e169ed0752bbd3d55959b415745df58e`. Latest actual attempt: [run 47042783465](https://github.com/Afthen/PS1-Research/actions/runs/47042783465), on M-172; job `144035053260` failed before runner allocation (`logs_url=null`, `steps=null`). Subsequent M-173–M-178 manuscript updates have not been compiled. No current PDF/artifact or preview publication was produced. Typst 0.15.1 is unavailable in the local runtime. Per researcher direction, validation is deferred until substantive content is complete; see [issue #33](https://github.com/Afthen/PS1-Research/issues/33). |
+| Local checks | **Typst compilation deferred.** The M-172 uncertainty equations received a symbolic sensitivity-coefficient check; later M-173–M-178 edits have not been compiled or rendered. No visual review was performed. Do not treat static or algebraic checks as a Typst build. See [issue #33](https://github.com/Afthen/PS1-Research/issues/33). |
 | Submission status | **Not ready** — no usable EARIST apparatus; external test facility/partner, safe apparatus, all-in budget, regulatory route, and adviser approval remain open |
 
 ## Research contract
