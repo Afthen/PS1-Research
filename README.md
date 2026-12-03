@@ -7,7 +7,7 @@
 | Item | Current state |
 |---|---|
 | Working branch | `research-hardening` — development branch; not merged |
-| Baseline | `main`; [PR #1 merged](https://github.com/Afthen/PS1-Research/pull/1); [PR #35](https://github.com/Afthen/PS1-Research/pull/35) is the pending default-branch cleanup gate |
+| Baseline | `main`; [PR #1 merged](https://github.com/Afthen/PS1-Research/pull/1); [PR #35](https://github.com/Afthen/PS1-Research/pull/35) merged — repository cleanup complete |
 | Research contract | [PROJECT_CONTEXT.md](PROJECT_CONTEXT.md) |
 | Execution plan | [Master plan](quality/master-execution-plan.md) |
 | Manuscript | [Revised Chapters I–III](manuscript/revised_proposal.typ) |
