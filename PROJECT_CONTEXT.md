@@ -126,7 +126,7 @@ Hold these as consistently as the apparatus allows, and record deviations:
 - The same predeclared sequence of brake-load points and the same control/stabilization rule, applied at every WCO-temperature treatment; the sequence is an operating procedure, not a second independent factor.
 - Start-up, stabilization, steady-state measurement interval, and shutdown procedure.
 
-Temperature changes can alter density and viscosity. A fixed volumetric delivery setting does not necessarily maintain the same fuel mass-flow rate. Fuel delivery therefore needs gravimetric measurement or another validated mass-flow method.
+Temperature changes can alter density and viscosity. Measure WCO density at every candidate treatment temperature using a calibrated pycnometer in a temperature-controlled bath or validated temperature-controlled density meter. Convert gravimetric mass flow to volumetric flow using $Q=dot(m)/rho(T)$ for pipe shear-rate, Reynolds-number, and hydraulic calculations; ambient-temperature density is not a substitute. A fixed volumetric delivery setting does not necessarily maintain the same fuel mass-flow rate. Fuel delivery therefore needs gravimetric measurement or another validated mass-flow method.
 
 ---
 
