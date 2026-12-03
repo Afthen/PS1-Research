@@ -643,3 +643,12 @@ The Chapter III design-review procedure now requires an evidence-led sizing sequ
 
 
 - **M-174 (3 December 2026) — pump-inlet density table correction:** The manuscript feedstock-property table now explicitly requires density at the actual pump-inlet temperature and each candidate treatment temperature when distinct; coincident temperatures are not duplicated. This aligns the table with the research question, Phase 2 procedure, M-158 decision, and researcher verification notes. This is a text consistency correction only. Pump location, actual property values, provider method/capability, quote, and uncertainty remain unverified under issue #15. Manuscript commit: `c9b13ab077f5ad8b015dd853d86b2779587f1f8b`; manuscript blob: `b3043a102e66ba6248b7019b2292bef76af61d2f`. Typst compilation remains deliberately deferred under issue #33.
+
+ 
+### 2026-12-04 — M-184 researcher-owned gap and GitHub Actions authorization
+
+The bounded working research gap is established and owned by the researchers from the documented prior-art audit. The defense panel challenges it during the thesis defense; no separate pre-defense adviser gap-acceptance gate is assumed. Inaccessible/unauthenticated local leads remain evidence limitations and do not support a national-absence claim. Reopen the gap only if authenticated exact prior art or a material scope change defeats the distinction. Facility/expander access, safety, calibration, pilot limits, and budget are separate experiment-execution gates.
+
+The current manuscript is M-184: source commit `b39279ff992a6877a9e500798d324158a9c8cf4f`, manuscript blob `ea5193bf167aea10b31e6c265aada94f6dfd789e`. The researcher authorized all GitHub Actions on 4 December. The push-triggered Typst CI run [47230565883](https://github.com/Afthen/PS1-Research/actions/runs/47230565883) and failed-job rerun attempt 2 both failed before runner allocation (runner ID 0, empty runner name, no steps). No Typst compiler command or diagnostic exists; no current PDF, artifact, or preview was produced. The active Typst workflow is enabled. The connected GitHub toolset exposes push-triggered runs and failed-job reruns but no workflow-dispatch action; the owner can use Actions → Typst CI → Run workflow on `research-hardening` when hosted-runner allocation is available.
+
+Visual review remains separately locked until the researcher explicitly declares the manuscript substantively final (issue #22). External facility/provider outreach and quotations remain deliberately deferred until next semester (issue #15).
