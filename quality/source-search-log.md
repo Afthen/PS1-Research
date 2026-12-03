@@ -594,3 +594,15 @@ A focused search for wet-steam expander test stands identified Zima, Cebula, Mor
 **Institutional verification attempts:** official USM library page https://www.usm.edu.ph/student/kundo-e-pahm-learning-resource-center/ lists the university OPAC at https://opac.usm.edu.ph and USM-KCC library staff. The OPAC did not load in this pass; exact-title/author searches restricted to usm.edu.ph and opac.usm.edu.ph returned no official record.
 
 **Disposition:** High-priority local prior-art lead; not authenticated and not a bibliography source. No researcher contact is requested, per issue #9. Reopen only if authenticated full text or new official evidence becomes publicly available. If obtained, verify whether the study uses raw WCO alone or mixed used engine/cooking oil, whether the prototype was built and tested, burner/boiler and micro-steam-motor arrangement, fuel preheat temperature, steam conditions, direct shaft torque/speed versus generator-only output, fuel consumption, and system-efficiency boundary. No gap closure or national-absence claim until this is resolved.
+
+
+## 2026-12-03 — WCO viscosity method and fee-scope audit (M-147)
+
+| Query / source | Verified result | Disposition |
+|---|---|---|
+| DOST-ITDI current Testing and Analysis fee page — Fats and Oils | Lists **Viscosity (Cannon-Fenske), ASTM D445, ₱600, 200 mL/analyte** and **Viscosity (Brookfield), ASTM D2564/1084, ₱840**. | The D445 line is the provisional cost candidate for the manuscript's kinematic-viscosity property, but raw-WCO suitability, treatment-temperature range, sample preparation, precision, and per-temperature billing require ITDI confirmation. |
+| ASTM D445-26 official scope | Determines kinematic viscosity by timing gravity flow through a calibrated glass-capillary viscometer; dynamic viscosity may be calculated as kinematic viscosity × density. The scope is liquid petroleum products and primarily Newtonian flow. | Do not claim automatic applicability to raw WCO. If using a rotational method instead, report dynamic/apparent viscosity and its shear conditions; same-temperature density is needed to convert it to kinematic viscosity. |
+| ASTM D1084 official scope | Covers viscosity test methods for free-flowing adhesives. | The ITDI Brookfield line's D1084 reference does not establish a valid raw-WCO method. |
+| ASTM D2564 official scope | Covers solvent cements for PVC piping systems. | The ITDI Brookfield line's D2564 reference does not establish a valid raw-WCO method. |
+
+**Cost consequence:** The previous Brookfield-based three-point budget is superseded provisionally. Using the listed ₱600 D445 fee as a per-temperature planning assumption, the one-point external-service baseline becomes ₱10,500; the three-point partial allowance including M-145 paired moisture checks becomes ₱15,007.50 after 15% reserve; the trimmed partial allowance becomes ₱13,972.50 after reserve. None is a quotation or complete project budget. See issue #32; no T1–T3 values or final method are selected.
