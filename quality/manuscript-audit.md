@@ -17,6 +17,16 @@ This is an initial audit, not final acceptance. No experiment has been conducted
 
 **Verification:** Manuscript, methodology recommendations, and engineering plan are aligned. Typst build is pending; no new experimental data or apparatus validation is implied.
 
+### M-161 — S2: Boiler control-volume equation mixed boiler-outlet and expander-inlet measurement planes
+
+**Location:** Chapter III, Research Instruments and Experimental Procedure; Chapter III, “Steam Mass Flow and Supporting Steam-Side Enthalpy Balance”; quality/methodology-recommendations.md; engineering/shaft-power-measurement-plan.md; researcher verification notes.
+
+**Finding:** M-160 correctly limited the simplified $\dot m_s(h_s-h_{fw})$ expression to a conditional feedwater-to-expander-inlet enthalpy-rise indicator. However, the general equation labelled as the boiler water/steam control-volume balance still used $h_s$ defined at the expander inlet while its stored-energy term was $U_{boiler}$ and its other outlets were defined as boiler outlets. When a steam line separates the boiler outlet from the expander inlet, these are different control-volume planes. Using expander-inlet enthalpy in a boiler-only balance silently includes intervening line heat loss/state change without including the steam-line inventory and any intervening streams in the control volume.
+
+**Correction:** The boiler-only balance now uses main-steam flow and enthalpy at the boiler outlet ($\dot m_{bo}h_{bo,out}$), with every other boiler outlet, feedwater inlet enthalpy, and boiler water/metal inventory change. The expander-inlet state remains separately defined for expander characterization and the feedwater-to-expander-inlet indicator. If the two physical planes coincide, one state measurement may serve both; otherwise measure/reconcile the planes and account for intervening drains, vents, leaks, sample branches, and line-inventory changes. Do not report the boiler water-side rate without the required boiler-outlet state/flow and mass-balance closure.
+
+**Verification:** The equation and procedural measurement planes are aligned in the manuscript and engineering/methodology records. Typst compilation remains unavailable in the current runtime; no new experimental or apparatus evidence is implied. Direct torque × speed remains the primary shaft-power measurement.
+
 ## A. Text-only writing assessment
 
 The prose was reviewed independently of Typst commands, layout declarations, and mathematical source syntax.
@@ -1248,14 +1258,3 @@ The manuscript now uses this property and method consistently. It also clarifies
 **Disposition:** Added Ino (2022) to the Chapter I prior-art discussion, Chapter II comparative synthesis, provisional gap statement, bibliography, claim-evidence matrix, and gap-validation audit. The manuscript now explicitly treats waste-edible-oil-capable process-steam generation and integrated fuel heating/circulation/line management as prior art; the remaining candidate contribution is the controlled measured raw-WCO atomizer-inlet-temperature/direct shaft-power relationship and synchronized energy boundary. The patent is a non-core patent disclosure, not an additional RRL study. The 8-local/7-international core RRL remains unchanged.
 
 **Evidence:** JP2022141525A, published 29 September 2022; granted as JP7619847B2 on 22 January 2025. [Patent record](https://patents.google.com/patent/JP7619847B2/en).
-
-
-### M-161 — S2: Boiler control-volume equation mixed boiler-outlet and expander-inlet measurement planes
-
-**Location:** Chapter III, Research Instruments and Experimental Procedure; Chapter III, “Steam Mass Flow and Supporting Steam-Side Enthalpy Balance”; quality/methodology-recommendations.md; engineering/shaft-power-measurement-plan.md; researcher verification notes.
-
-**Finding:** M-160 correctly limited the simplified $\dot m_s(h_s-h_{fw})$ expression to a conditional feedwater-to-expander-inlet enthalpy-rise indicator. However, the general equation labelled as the boiler water/steam control-volume balance still used $h_s$ defined at the expander inlet while its stored-energy term was $U_{boiler}$ and its other outlets were defined as boiler outlets. When a steam line separates the boiler outlet from the expander inlet, these are different control-volume planes. Using expander-inlet enthalpy in a boiler-only balance silently includes intervening line heat loss/state change without including the steam-line inventory and any intervening streams in the control volume.
-
-**Correction:** The boiler-only balance now uses main-steam flow and enthalpy at the boiler outlet ($\dot m_{bo}h_{bo,out}$), with every other boiler outlet, feedwater inlet enthalpy, and boiler water/metal inventory change. The expander-inlet state remains separately defined for expander characterization and the feedwater-to-expander-inlet indicator. If the two physical planes coincide, one state measurement may serve both; otherwise measure/reconcile the planes and account for intervening drains, vents, leaks, sample branches, and line-inventory changes. Do not report the boiler water-side rate without the required boiler-outlet state/flow and mass-balance closure.
-
-**Verification:** The equation and procedural measurement planes are aligned in the manuscript and engineering/methodology records. Typst compilation remains unavailable in the current runtime; no new experimental or apparatus evidence is implied. Direct torque × speed remains the primary shaft-power measurement.
