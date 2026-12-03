@@ -2413,3 +2413,9 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - Updated the manuscript, methodology recommendations, engineering measurement plan, manuscript audit, master execution plan, and canonical context. Source commit: `44d226561af71f1787de5051d38dbe5ddfbbcd2c`; manuscript blob: `138e8f525e1edb1a9917a0429176165bfd620892`.
 - Re-ran local executable checks against exact Git-blob-matched files: Node syntax checks, all 11 notifier tests, both workflow YAML parses, and `bash -n scripts/check-typst.sh` passed. A static scan of the complete 800-line manuscript found balanced delimiters, an even count of math delimiters, and the required M-162 state-plane language. This does not validate Typst semantics or replace compilation.
 - Typst compilation remains blocked: the runtime has no full repository checkout or pinned Typst 0.15.1 binary/package cache, and its network cannot retrieve the release. No GitHub Actions run was spent after the quota limit was reported. No PDF artifact or current preview exists; the last published preview remains on the older source. No visual review was performed under issue #22's final-lock condition. Issue #33 remains open.
+
+
+## 2026-12-03 — M-162 inline notation correction
+
+- Final source review caught one prose occurrence of the boiler-outlet enthalpy symbol written as literal Typst text rather than inline math. Wrapped the symbol in the manuscript's established inline-math delimiters; no measurement meaning or method changed.
+- Current manuscript source commit: `1cd3017f96e9ee0684e787b1c49dc43cb13aa8c0`; blob: `eb83eab5c9f93b866694991ebe5ccc3c73609566`. Typst compilation remains unverified; no Actions run was used.
