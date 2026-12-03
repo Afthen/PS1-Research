@@ -22,7 +22,7 @@ May we ask whether the department or institute currently has an operational ther
 
 If available, could you kindly confirm or share an equipment inventory/specification sheet covering:
 
-1. Boiler/steam-generator make and model, rated capacity, design/working pressure and temperature, current inspection/permit status, and safety devices.
+1. Boiler/steam-generator make and model, rated capacity, design/working pressure and temperature, current DOLE permit-to-operate number/expiry, latest inspection report/date, applicable hydrostatic/NDT test records, manufacturer certificate/nameplate, design code, safety devices, and responsible PME/boiler operator. Please confirm the Rule 1161 classification and permit pathway; do not assume a low-pressure rating is an exemption.
 2. Steam expander type/model, rated speed/power, and steam-consumption or operating data.
 3. Whether the shaft is accessible and whether a brake/dynamometer, torque sensor, and tachometer/encoder are included.
 4. Available pressure, temperature, steam-flow/condensate, fuel-flow, and electrical-power instruments, including calibration status if known.
@@ -76,7 +76,7 @@ ITDI's official procurement and award/notice-to-proceed records identify a horiz
 
 Could CED please confirm:
 
-1. Whether the boiler is installed, commissioned, operational, and potentially available for an external academic project; if so, its rated steam capacity, design/working pressure and temperature, burner arrangement, and operating/safety limits.
+1. Whether the boiler is installed, commissioned, operational, and potentially available for an external academic project; if so, its rated steam capacity, design/working pressure and temperature, burner arrangement, and operating/safety limits. Please also confirm its current DOLE permit-to-operate number/expiry, latest inspection report/date, applicable hydrostatic/NDT test records, manufacturer certificate/nameplate, design code, safety devices, and responsible PME/boiler operator. Confirm the Rule 1161 classification and permit pathway for external academic testing; do not assume a low-pressure rating is an exemption.
 2. Whether CED can host or co-supervise a WCO-fired burner/boiler pilot, and what PME/DOLE, ventilation, fire-protection, and institutional requirements apply.
 3. Whether ITDI has a steam expander/engine, brake/dynamometer, torque-speed instruments, steam-flow/state instruments, and a suitable test area.
 4. Whether an initial feasibility assessment can be handled as a short technical service or requires an MOA; please provide the minimum scope, fee/student discount, required documents, and realistic timeline.
