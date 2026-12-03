@@ -49,9 +49,9 @@
 - [Researcher verification notes](quality/researcher-verification-notes.md)
 - [Issue inbox protocol](quality/issue-inbox-protocol.md)
 
-## Build validation
+## Final build validation
 
-Typst CI uses version **0.15.1** and publishes PDFs as workflow artifacts/preview. Build locally with `bash scripts/check-typst.sh`.
+Typst 0.15.1 validation is **deferred until substantive manuscript content is complete** (issue #33). Do not install/recover runners, compile, generate PDFs, or publish previews during drafting. At the final validation gate, use `bash scripts/check-typst.sh`, compile every Typst source, and verify exact source/blob parity before publishing a preview.
 
 ## Working rules
 
