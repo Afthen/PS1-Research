@@ -2453,3 +2453,10 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - The disclosed 180–230 °F temperature range is patent design disclosure only; it is not a WCO treatment recommendation, validated operating limit, or safe setpoint for this project.
 - Added the record to the internal gap-validation and claim-evidence registers and this audit trail. It is not cited in the manuscript, not added to the bibliography or 8/7 core RRL, and supplies no experimental, steam-expander, direct shaft-power, or auxiliary-inclusive energy evidence. The narrower raw-WCO temperature-to-direct-shaft-output gap remains provisional.
 - No manuscript, research-variable, apparatus, budget, or safety decision changed. No Typst build or GitHub Actions run was required.
+
+
+## 2026-12-03 — M-166 dashboard verification wording clarified
+
+- Updated the README local-check row to distinguish the previously recorded exact-Git-blob preflight from the current-runtime scratch rerun. The current rerun passes syntax, 11/11 notifier tests, workflow YAML parsing, and shell syntax, but the two manually rehydrated JavaScript files did not match their upstream blob SHAs; the rerun is therefore supplemental, not an exact-source verification.
+- The prior exact-source result remains documented in the earlier preflight record. Typst 0.15.1 remains unavailable in this runtime; no compile/PDF was produced and no GitHub Actions job was dispatched.
+- No source implementation, manuscript, or research decision changed.
