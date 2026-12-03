@@ -2262,3 +2262,10 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - Clarified that a low-pressure rating is not an automatic exemption; the actual Rule 1161 classification and permit pathway must be confirmed with the DOLE Regional Office. Do not transfer a hydrostatic-test factor or schedule without DOLE/PME direction.
 - Updated the EARIST and ITDI facility inquiry drafts to request current DOLE permit-to-operate number/expiry, latest inspection report, applicable hydrostatic/NDT records, manufacturer certificate/nameplate, design code, rated pressure/temperature, safety devices, and responsible PME/boiler operator. Updated the M-12/M-17 audit rows, researcher checklist, source-search log, README, canonical context, master plan, and issue #15 agent comment.
 - No pressure test, fabrication, modification, or operation is authorized by this research plan. No external correspondence has been sent. The safety and permit gate remains open under issue #15.
+
+
+## 2026-12-03 — 48-entry in-text citation-presence cross-check
+
+- Parsed the current manuscript bibliography and cross-checked each first-author surname against the manuscript body. All 48 entries have in-text use after normalizing institutional authors/abbreviations, including DOST-PCIEERD and ISO.
+- Added Anton Paar and ISO 3219-2:2021 / ISO 3219-3:2026 to the claim-evidence matrix with explicit limits: Anton Paar is vendor guidance, and the ISO parts are general rheometry frameworks, not WCO-specific method validation.
+- This closes citation-presence checking only. The remaining Phase 04.6 work is sentence-level claim support against the actual cited source passages, tables, or figures; metadata and in-text appearance are not proof of support.
