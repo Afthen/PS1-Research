@@ -14,7 +14,7 @@
 | Core RRL | 8 Philippine/local + 7 international; 54 bibliography entries |
 | Costed partial | ₱12,937.50 known-price non-rheology services + M-145 checks, with 15% reserve; same-temperature density, rheometry, and required fuel-circuit validation remain unpriced; not all-in |
 | Latest preview | [Compiled PDF](https://github.com/Afthen/PS1-Research/blob/typst-preview/revised_proposal.pdf) |
-| Preview build | **Stale** — current manuscript commit `2e2602e1a96ca9a0ff659094919e2c8852c26d63`, blob `6afd98da3d4c0823885dc7e824e9a7688f0297de`; latest branch head `7d6afe9639d60b6a3ab9ff18fd8a2f6bea7a2373`. Runs `47019744732`, `47019759078`, and `47020119902` failed before any job steps/logs were created; retrying `47020119902` failed the same way. No current PDF artifact was produced. See [issue #33](https://github.com/Afthen/PS1-Research/issues/33). |
+| Preview build | **Stale** — current manuscript commit `2e2602e1a96ca9a0ff659094919e2c8852c26d63`, blob `6afd98da3d4c0823885dc7e824e9a7688f0297de`; latest branch head `6d58248b73fcc63cb08aa7a8e9212246ab786ef3`. Runs `47019744732`, `47019759078`, and `47020119902` failed before runner steps/logs; retrying `47020119902` also failed. The unrelated branch-inactivity workflow failed before steps as well. No current PDF artifact was produced. See [issue #33](https://github.com/Afthen/PS1-Research/issues/33). |
 | Submission status | **Not ready** — facility, safe apparatus, budget, regulatory route, and adviser approval remain open |
 
 ## Research contract
