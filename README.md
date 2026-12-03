@@ -30,6 +30,7 @@
 ## Open gates
 
 - [ ] **Facility and cost feasibility:** [issue #15](https://github.com/Afthen/PS1-Research/issues/15) — EARIST inventory/access and qualified test route remain unverified.
+- [ ] **WCO viscosity method/basis:** [issue #32](https://github.com/Afthen/PS1-Research/issues/32) — reconcile kinematic versus dynamic/apparent viscosity and confirm a raw-WCO-suitable lab method before setting T1–T3.
 - [ ] **Statistical framing:** [issue #28](https://github.com/Afthen/PS1-Research/issues/28) — H0/H1 inferential design or descriptive exploratory evaluation.
 - [ ] **Research gap:** narrowed to controlled raw-WCO atomizer-inlet temperature versus measured shaft power and matched energy accounting; patent architecture/preheating is prior art. ISAT U/USM local leads remain unresolved; no contact requested. See [gap audit](quality/gap-validation-audit.md), [USM issue #9](https://github.com/Afthen/PS1-Research/issues/9), and [ISAT U issue #10](https://github.com/Afthen/PS1-Research/issues/10).
 - [ ] **Manuscript lock:** visual review is deferred until the researcher declares the manuscript final; [issue #22](https://github.com/Afthen/PS1-Research/issues/22) is closed with that instruction.
