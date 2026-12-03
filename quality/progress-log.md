@@ -2286,3 +2286,10 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - The manuscript change passed [Typst CI run 47014091011](https://github.com/Afthen/PS1-Research/actions/runs/47014091011); all Typst sources compiled, artifact `typst-pdfs` (ID `15674674190`) uploaded, and `typst-preview` identifies the same source commit with a matching manuscript blob. No visual review under issue #22.
 
 - **Density conversion and Typst recovery:** The manuscript now requires WCO density at each actual treatment temperature using a calibrated pycnometer in a temperature-controlled bath or validated temperature-controlled density meter, then uses (Q=\dot m/\rho(T)) to convert gravimetric mass flow to volumetric flow for shear-rate, Reynolds-number, and hydraulic calculations. The first build on commit `7c763a19c21b8ada7a05f5392683154ed1d40b5f` failed because Typst does not use the TeX `\approx` token; this was corrected to Typst's `approx` operator in commit `29495174153826cf47ed2f3134e2c29b547b8158`. The corrected source passed [Typst CI run 47014091011](https://github.com/Afthen/PS1-Research/actions/runs/47014091011); all sources compiled, artifact `typst-pdfs` ID `15674674190` uploaded, and `typst-preview` matches the source commit/blob.
+
+
+## 2026-12-03 — Rule 1161 threshold verified against official texts
+
+- Cross-checked the 15-psig power-boiler threshold against both the Supreme Court E-Library Rule 1160 text and the OSHC-hosted consolidated OSH Standards PDF. Both state 1.055 kg/cm² gauge (15 psig) for the power-boiler definition.
+- Confirmed Rule 1162(1) requires a permit before any boiler is installed or operated; the 15-psig definition is not a permit exemption. The low-pressure heating boiler category additionally requires exclusive heating use, so it must not be assumed for a steam-expander prototype.
+- The manuscript's wording is accurate and appropriately leaves the project's exact classification to written DOLE Regional Office confirmation. No pressure-test factor or exemption is inferred.
