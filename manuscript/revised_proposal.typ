@@ -697,6 +697,8 @@ Bureau of Agriculture and Fisheries Standards. (2024). *Internal combustion engi
 
 Çengel, Y. A., Boles, M. A., & Kanoğlu, M. (2019). *Thermodynamics: An engineering approach* (9th ed.). McGraw-Hill Education.
 
+Chhabra, R. P., & Richardson, J. F. (1999). *Non-Newtonian flow in the process industries: Fundamentals and engineering applications*. Butterworth-Heinemann. https://doi.org/10.1016/B978-0-7506-3770-1.X5000-3
+
 Department for Energy Security and Net Zero. (2026). *CHPQA Guidance Note 29: Alternative Fuels—Energy Inputs* (Version 3). UK Government. https://assets.publishing.service.gov.uk/media/699f53dd6457311dafbbcd17/chpqa-guidance-note-29-alternative-fuels-energy-inputs.pdf
 
 Department of Labor and Employment. (n.d.). *Occupational Safety and Health Standards (as amended)*. Occupational Safety and Health Center. https://oshc.dole.gov.ph/wp-content/uploads/2020/12/OSH-Standard-2020.pdf
