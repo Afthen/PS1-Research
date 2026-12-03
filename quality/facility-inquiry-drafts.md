@@ -25,7 +25,7 @@ If available, could you kindly confirm or share an equipment inventory/specifica
 1. Boiler/steam-generator make and model, rated capacity, design/working pressure and temperature, current DOLE permit-to-operate number/expiry, latest inspection report/date, applicable hydrostatic/NDT test records, manufacturer certificate/nameplate, design code, safety devices, and responsible PME/boiler operator. Please confirm the Rule 1161 classification and permit pathway; do not assume a low-pressure rating is an exemption.
 2. Steam expander type/model, rated speed/power, and steam-consumption or operating data.
 3. Whether the shaft is accessible and whether a brake/dynamometer, torque sensor, and tachometer/encoder are included.
-4. Available pressure, temperature, steam-flow/condensate, fuel-flow, and electrical-power instruments, including calibration status if known.
+4. Available pressure, temperature, steam-flow/condensate, fuel-flow, and electrical-power instruments, including calibration status if known; also confirm whether a calibrated pycnometer or temperature-controlled density meter and bath are available for WCO density measurements at each treatment temperature.
 5. Whether external WCO-burner integration is permitted, and which approvals or manufacturer/PME reviews would be required.
 6. Booking conditions, technician supervision, allowable student access, and any use or service fees.
 
@@ -56,6 +56,7 @@ Please identify a DOST or OneLab member laboratory that can confirm all of the f
 4. Whether the instrument covers the shear-rate range expected in the actual pump, lines, filter, and atomizer; if not, identify a suitable high-shear or actual-circuit pressure–flow alternative. We will not extrapolate beyond the validated range.
 5. The upper validated laminar shear-rate limit at each temperature before inertial/secondary-flow or turbulence effects occur in the selected cup-and-bob geometry. If a standard gap is insufficient, state whether a narrower-gap or double-gap coaxial-cylinder system is available and its validated torque/rate envelope.
 6. Required sample volume, number of samples/temperature points, fee basis, turnaround, and whether the requested work falls within the laboratory's accredited scope.
+7. WCO density at each actual treatment temperature using a calibrated pycnometer in a temperature-controlled bath or a validated temperature-controlled density meter, with the measurement temperature and calibration reported. This density is required to convert gravimetric fuel mass flow to volumetric flow ($Q = dot(m)/rho(T)$) for shear-rate and hydraulic calculations; ambient-temperature density is not an acceptable substitute.
 
 Please also identify which network laboratory can provide suitable raw-WCO methods and itemized prices for density, moisture, insoluble solids, acid value, flash point, gross calorific value/HHV, CHN hydrogen, and ash if needed for the reporting basis. We understand that each method must be confirmed for this waste-oil matrix and that a listed petroleum/fats-and-oils fee does not automatically establish suitability.
 
