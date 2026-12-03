@@ -6,6 +6,7 @@ on:
       - ".github/workflows/branch-inactivity.yml"
       - "scripts/branch_commit_cadence.py"
       - "scripts/branch_inactivity_comment.py"
+      - "scripts/scan_branch_inactivity.sh"
       - "tests/test_branch_commit_cadence.py"
       - "tests/test_branch_inactivity_comment.py"
   schedule:
@@ -34,6 +35,9 @@ jobs:
         with:
           python-version: "3.12"
 
+      - name: Check scan script syntax
+        run: bash -n scripts/scan_branch_inactivity.sh
+
       - name: Test inactivity notifier
         run: python -m unittest discover -s tests -p 'test_*.py'
 
@@ -56,34 +60,11 @@ jobs:
       - name: Test inactivity notifier
         run: python -m unittest discover -s tests -p 'test_*.py'
 
+      - name: Check scan script syntax
+        run: bash -n scripts/scan_branch_inactivity.sh
+
       - name: Scan all branches and maintain one notification
-        env:
-          GH_TOKEN: ${{ github.token }}
-          REPOSITORY: ${{ github.repository }}
-          ALERT_ISSUE: "36"
-        shell: bash
-        run: |
-          set -euo pipefail
-          stale_branches='[]'
-          mapfile -t branches < <(gh api --paginate "repos/${REPOSITORY}/branches" --jq '.[].name')
-
-          for branch in "${branches[@]}"; do
-            encoded_branch="$(jq -rn --arg value "$branch" '$value | @uri')"
-            branch_data="$(gh api "repos/${REPOSITORY}/branches/${encoded_branch}" 2>/dev/null || true)"
-            [[ -z "$branch_data" ]] && continue
-
-            head_sha="$(jq -r '.commit.sha' <<< "$branch_data")"
-            commit_date="$(jq -r '.commit.commit.committer.date' <<< "$branch_data")"
-            commit_history="$(gh api "repos/${REPOSITORY}/commits?sha=${encoded_branch}&per_page=30")"
-            cadence="$(python scripts/branch_commit_cadence.py <<< "$commit_history")"
-            threshold_seconds="$(jq -r '.median_seconds // empty' <<< "$cadence")"
-            interval_count="$(jq -r '.interval_count' <<< "$cadence")"
-            commit_count="$(jq -r '.commit_count' <<< "$cadence")"
-
-            if [[ -z "$threshold_seconds" ]]; then
-              echo "Insufficient commit history; no cadence threshold for $branch ($commit_count commits)."
-              continue
-            fi
+        run: bash scripts/scan_branch_inactivity.sh
 
             now="$(date -u +%s)"
             commit_epoch="$(date -u -d "$commit_date" +%s)"
