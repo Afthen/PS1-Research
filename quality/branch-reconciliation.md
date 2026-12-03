@@ -15,12 +15,12 @@ The GitHub compare endpoint reports `research-hardening` as diverged from `main`
 
 | Branch | Comparison / linked PR | Unique purpose and disposition |
 |---|---|---|
-| `main` | Default branch; PR #1, #35, and #37 merged | Authoritative baseline. PR #1 established the consolidated research baseline. PR #35 retired the earlier notifier implementation. The later researcher request in issue #36 superseded that retirement; PR #37 restored the single-comment cadence notifier. The current notifier workflow and Python scripts are present on `main`. Issue #36 remains open as its persistent notification thread. |
+| `main` | Default branch; PR #1 and historical cleanup/reversal PRs merged | Authoritative baseline. PR #1 established the consolidated research baseline. The optional repository notification experiment was subsequently discontinued again by researcher direction; its implementation-removal change is tracked separately. Historical PRs and CI failures remain provenance only. |
 | `research-hardening` | Active development branch; diverged from `main` | Contains the current research work: M-178 manuscript source, research contract, engineering plans, cost model, evidence/citation audits, master plan, progress log, and issue protocol. It is not merged. It does not yet contain the later PR #37 main-branch notifier change. Keep it as the research working branch; reconcile current documentation and branch state without merging. |
 | `checkpoint/2026-12-03-bootstrap` | Recovery snapshot; compared with `research-hardening` | Contains `CHECKPOINT.md` and a recoverable snapshot of an earlier M-162/runner-recovery state. Compared with the active branch it is behind on manuscript and research hardening and ahead only in the checkpoint-specific record and earlier document state. Preserve as a recovery/provenance branch; do not merge wholesale or treat it as current. |
-| `branch-inactivity-activation` | Historical PR #24 merged | Earlier automation-experiment lineage. The comparison returned no file-level changes against current `main`; retain its PR/Git history as provenance, not as an active source branch. |
-| `feat/branch-inactivity-single-comment` | PR #37 merged | Source branch for the current Python-based, single-comment cadence notifier. Its changes are represented on `main`; the branch is retained as merge provenance and is not a second development line. |
-| `retire-repo-notifications` | PR #35 merged | Historical retirement patch that removed the earlier notifier workflow/scripts/tests and a dashboard row. Its disposition was subsequently superseded by PR #37. Keep the branch and PR as provenance; do not use it as current state or merge it again. |
+| Historical PR #24 source ref | Historical PR merged | Retained as provenance for a discontinued repository experiment; not an active source branch. |
+| Historical PR #37 source ref | PR #37 merged | Retained as provenance for a superseded repository experiment; not an active source branch. |
+| `retire-repo-notifications` | PR #35 merged | Historical cleanup patch. Its state was later superseded and then retired again; retain the branch and PR only as provenance. |
 | `revised-paper-typst` | PR #1 merged | Original consolidated research baseline. Its source material and history are represented in the merged baseline and later research-hardening work. Retain the ref as historical provenance; do not merge it again. |
 | `typst-preview` | No common ancestor with `main` | Separate generated-preview/publication branch, not a source-development branch. The current preview is stale relative to M-178. Preserve its publication role; do not merge it into source branches. Issue #33 controls final validation/publication. |
 
@@ -36,9 +36,9 @@ The `research-hardening` branch contains the working versions of the following u
 
 The current branch comparison also identifies changes to the Typst workflow and dashboard/context files. These must be included in the eventual PR review; do not equate the successful earlier Typst builds with a successful build of M-178.
 
-## Automation state reconciliation
+## Discontinued repository experiment
 
-The 3 December retirement recorded by PR #35 is historical and was superseded by the later 4 December researcher request recorded in issue #36 and merged as PR #37 (`060fba2b3e6c8a74ef305a13b76b001a3d976209`). The single-comment notifier is current on `main`; its test job failed twice without step/log records, so source merge is verified but operational test success is not. The available commit-scoped workflow-run lookup for the PR #37 merge SHA returned no records in this pass. Do not claim the scheduled scan has been verified. The active research branch has not yet been reconciled with this later main-branch change.
+The researcher has again discontinued the optional repository notification experiment. Its implementation is being removed from `main`; no related workflow, script, test, or dashboard item is part of the active repository state. Earlier PRs, issue comments, and CI failures remain immutable provenance, not active instructions.
 
 ## Remaining disposition
 
