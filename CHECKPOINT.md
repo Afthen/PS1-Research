@@ -69,3 +69,9 @@ This branch is a recoverable snapshot of the active development state and sessio
 - A local rerun in this runtime completed the 11-test branch-inactivity suite, Node syntax checks, both workflow YAML parses, and `bash -n scripts/check-typst.sh`. The two manually rehydrated JavaScript files did not reproduce the exact Git blob SHA, so treat this as supplemental only; the earlier exact-blob local verification recorded in `quality/progress-log.md` is the authoritative source-matched check.
 - Typst 0.15.1 is still unavailable locally, no cached package/binary exists, and the runtime cannot resolve GitHub for download. No Typst compilation, PDF artifact, or visual review was produced. No GitHub Actions run was started.
 - Continue from `research-hardening`; keep `main` unchanged. The open gates remain issue #15 (facility, lab/provider, budget and legal-access verification) and issue #33 (a successful current-source Typst build/artifact/preview). Continue Phase 04 sentence-level claim verification after resolving the repository's source/engineering-document consistency.
+
+## 2026-12-03 — M-163 documentation reconciliation
+
+- Active branch is now `68b55f6f751e860caefd778a6435fd3bf720f740`. The prior metric-note fix was followed by a documentation-only consistency commit updating the canonical context, quality directory map, and progress log. The execution plan and manuscript remain unchanged.
+- The engineering plan now describes steady-state system-input-to-shaft efficiency as the current secondary performance-map measure, not an undecided recommendation. The two documentation maps distinguish selected measurement decisions (including the researcher-selected coaxial-cylinder rheology method) from facility-specific implementation and qualified review that remain pending.
+- The checkpoint merge preserves both the prior checkpoint history and the active branch lineage. It does not merge development into `main`.
