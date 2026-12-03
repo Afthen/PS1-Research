@@ -777,3 +777,5 @@ White, F. M. (2016). *Fluid mechanics* (8th ed.). McGraw-Hill Education.
 Wibowo, C. T. (2025). *Desain rancang bangun tungku pembakaran berbahan bakar minyak jelantah dengan sistem pemanasan awal* [Other thesis, Universitas 17 Agustus 1945 Cirebon]. Repository UNTAG Cirebon. https://eprints.untagcirebon.ac.id/id/eprint/280/
 
 Wirawan, I. K. G., Ghurri, A., & Septiadi, W. N. (2017). Effect of pressure and preheating temperature on droplet measure of waste cooking oil. *International Journal of Engineering and Technology, 9*(4), 3253–3258. https://doi.org/10.21817/ijet/2017/v9i4/170904250
+
+Yudda, H. A. (2015). *Uji kinerja turbin pada steam power plant (Ditinjau dari persen bukaan katup control terhadap daya yang dihasilkan)* [Other thesis, Politeknik Negeri Sriwijaya]. Politeknik Negeri Sriwijaya Repository. https://eprints.polsri.ac.id/1952/
