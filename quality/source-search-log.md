@@ -766,3 +766,14 @@ A separate [BSP 2026-0005 rheometer procurement](https://www.bsp.gov.ph/Lists/Pr
 **Limitations:** It uses WCO/heavy-oil mixed fuel and fuel switching; it does not demonstrate raw WCO alone, a controlled atomizer-inlet-temperature experiment, boiler/steam-expander instrumentation, direct shaft torque/rpm, brake-load testing, or fuel-to-shaft efficiency. It is a pre-cutoff patent publication, not experimental performance evidence.
 
 **Disposition:** Added to the manuscript prior-art transparency paragraph and bibliography only to prevent architecture-novelty claims. It does not change the bounded research gap: measured raw-WCO burner-inlet temperature versus direct shaft output and declared energy boundary in the proposed external-combustion experiment. The detailed embodiment and the steam-turbine alternative must not be conflated.
+
+
+## 2026-12-03 — Yudda (2015) Polsri companion turbine thesis retrieval refresh
+
+**Record:** Yudda, H. A. (2015), *Uji kinerja turbin pada steam power plant (Ditinjau dari persen bukaan katup control terhadap daya yang dihasilkan)*, official Politeknik Negeri Sriwijaya repository item 1952: https://eprints.polsri.ac.id/1952/.
+
+**Publicly indexed abstract:** Reports turbine control-valve openings of 90%, 60%, and 30%; maximum generated-power values of 1.321, 1.031, and 0.767 kW; and steady values of 0.569, 0.514, and 0.431 kW. The abstract discusses lamp operating time but does not identify whether the stated power is measured directly at the turbine shaft or at generator/electrical terminals. It also does not establish the fuel used in this companion test.
+
+**Retrieval result:** Targeted exact-title, repository-path, chapter, and PDF searches did not surface a new lawful public copy of the methodology/results chapters. Only the indexed abstract remains verified. Do not infer shaft torque, rpm, brake load, generator efficiency, or WCO fuel use from this abstract.
+
+**Disposition:** Added as a non-core prior-art citation in Chapter I because it documents a turbine-performance test within the same Polsri mini steam-plant lineage. It is not counted as one of the 15 core RRL sources and does not establish raw-WCO-only firing, controlled WCO burner-inlet temperature, direct shaft-brake measurement, or auxiliary-inclusive fuel-to-shaft efficiency.
