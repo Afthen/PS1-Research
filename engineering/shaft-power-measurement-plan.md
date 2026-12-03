@@ -170,6 +170,34 @@ This expression requires the correct exhaust state/enthalpy and a complete mass/
 
 **Critical distinction:** Alit, Rahman, and Ibrahim (2022) at PNJ calculate a peak turbine power of 421.011 W from steam mass flow and inlet/outlet enthalpy; the associated thesis abstract separately reports 37 W actual power. The accessible proceedings paper does not explain the direct measurement behind the 37 W. This illustrates why ṁ(h_in−h_out) must be treated as a steam-side thermodynamic power estimate, not measured shaft output. The project's primary result must come from measured shaft torque and speed; report the steam-side estimate separately and compare them only after defining the expander efficiency and measurement boundaries.
 
+
+
+### 5.1 Covariance-aware uncertainty model
+
+For a measurement model $y=f(x)$, use the JCGM covariance form $u_c^2(y)=J Sigma_x J^T$, where $J$ contains the sensitivity coefficients and $Sigma_x$ contains input variances and covariances. For a reaction arm, $tau=F r_perp$ and:
+
+```text
+u_c²(tau) = r_perp² u²(F) + F² u²(r_perp)
+            + 2 F r_perp cov(F, r_perp)
+```
+
+For a rope brake, propagate both force channels and the effective radius through $tau=(F_1-F_2)r_eff$. Include calibration, resolution, repeatability, drift, hysteresis, alignment, geometry, and common-reference covariance as applicable.
+
+Calculate synchronized instantaneous shaft power as $P_b(t)=tau(t)2 pi N(t)/60$ and average the product over the accepted window. Do not use the product of separate mean torque and mean speed unless their covariance is shown negligible. Propagate torque/speed uncertainty through the product, including covariance.
+
+For each fuel, $dot(E)_(f,j)=dot(m)_(f,j)LHV_j$. Propagate mass-flow and as-fired LHV/NCV uncertainty, including shared-balance and sample/basis-conversion covariance. Build the total input rate from every included fuel, auxiliary electrical input, and external thermal input, then propagate the complete sum using the covariance matrix.
+
+For $eta=P_b/dot(E)_(in)$, first-order propagation is:
+
+```text
+u²(eta) = u²(P_b)/E_in² + P_b² u²(E_in)/E_in⁴
+          − 2 P_b cov(P_b, E_in)/E_in³
+```
+
+Multiply the standard uncertainty by 100 for percentage reporting. Use Monte Carlo propagation or the higher-order JCGM treatment when the ratio or LHV conversion is materially nonlinear. Report input distributions, correlations, convergence, and coverage interval for Monte Carlo results. Report expanded uncertainty only with a justified coverage factor and stated coverage probability; do not assume $k=2$ automatically gives 95% coverage.
+
+For treatment differences, include covariance between results, especially shared calibration components. Report uncertainty for every candidate load point. If neighboring candidate maxima overlap materially within their uncertainty, report the maximum as unresolved between those points rather than claiming a unique optimum. Do not extrapolate beyond tested loads or the approved operating envelope.
+
 ## 6. Experimental control
 
 - Keep WCO source/batch, preparation, burner/atomizer, combustion-air supply, feedwater inlet condition, expander exhaust/backpressure, and the same predeclared brake-load sequence/control rule consistent across all three WCO-temperature treatments. Use absolute pressure for steam-property calculations; if gauge pressure is measured, record simultaneous local atmospheric pressure and convert to absolute pressure. If a condenser produces subatmospheric exhaust pressure, use an absolute-pressure or suitably ranged vacuum transducer. If a condenser is used, hold and record cooling-water inlet temperature and flow; if atmospheric exhaust is used, document the fixed unobstructed discharge arrangement. If the atomizer is air-assisted, separately hold and record atomizing-air pressure/flow; do not treat atomizing air as combustion air. Include compressor/booster power or allocated facility compressed-air energy in the energy boundary. The load sequence identifies the highest valid sustained power among tested points; it is not a second independent variable. Select treatment temperatures only after measuring the conditioned WCO's apparent dynamic-viscosity flow curves versus shear rate at multiple temperatures, moisture, insoluble solids, and flash point, and after checking the pump/nozzle and heater ratings. The researcher selected the mechanically relevant property in issue #32: apparent dynamic viscosity as a function of shear rate and temperature. Use a temperature-controlled rotational rheometer in steady-shear controlled-rate mode, with **coaxial-cylinder (concentric-cylinder/cup-and-bob) geometry** as the selected measuring geometry under ISO 3219-2:2021 and ISO 3219-3:2026. This geometry is selected for liquid oil; the provider must confirm bob/cup dimensions and gap against instrument torque range, filtered particle size, sample volume, temperature range, wall-slip/end-effect/evaporation controls, and the upper validated laminar shear-rate limit before inertial/secondary-flow onset at each temperature. If onset falls inside the required circuit range, use a validated narrower-gap or double-gap coaxial-cylinder system and re-establish torque/rate coverage; never treat post-onset values as absolute viscosity. If the provider cannot supply this geometry over the required range, it is not suitable for the selected protocol; do not accept an unvalidated substitution. At each temperature, equilibrate the sample, apply a consistent documented pre-shear/rest sequence, and run log-spaced increasing/decreasing shear-rate sweeps. Record torque, shear stress, rpm, calculated shear rate, geometry dimensions/gap, actual sample temperature, sample conditioning, repeatability, and calibration. Do not accept one arbitrary spindle speed as a material property.
