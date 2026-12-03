@@ -68,6 +68,8 @@ These items remain unresolved because they require researcher/adviser decisions,
 
 42. **Conditional efficiency label follows the measured thermal boundary (M-135).** Verify that `Q̇_ext` includes only externally supplied thermal energy crossing the boundary, not the delivered duty of an electrically powered heater already measured in `ΣP_aux`. If `Q̇_ext>0`, report total-input-to-shaft regardless of fuel mix; if `Q̇_ext=0`, use WCO-to-shaft only for WCO-only firing or mixed-fuel fuel-to-shaft when another fuel continues.
 
+43. **Feedstock measurement-plane and method alignment (M-154).** Confirm the final protocol and raw records use coaxial-cylinder/cup-and-bob steady-shear rheometry with increasing/decreasing sweeps and a provider-validated laminar shear-rate range; density measured at each actual treatment temperature by calibrated pycnometer/temperature-controlled bath or validated temperature-controlled density meter; and WCO mass flow measured gravimetrically at the atomizer inlet. Use reservoir mass loss only after preheater-loss and downstream-delivery equivalence are demonstrated.
+
 **USM-KCC prior-art gate:** No researcher contact is requested for the USM-KCC Lacumbo lead, per [issue #9](https://github.com/Afthen/PS1-Research/issues/9). Public-only retrieval is exhausted; reopen only if authenticated full text or new official evidence becomes publicly available. Do not rely on the two-page third-party preview. If obtained, verify whether it is a completed prototype, fuel type/blending, preheat temperature, steam conditions, direct shaft torque/speed versus generator-only output, and energy boundary.
 
 
