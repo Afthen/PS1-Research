@@ -101,7 +101,7 @@ BS Mechanical Engineering
 [Institution / department]  
 [Adviser and institutional contact, if appropriate]
 
-## D. Other publicly identified laboratory leads — not yet validated
+## E. Other publicly identified laboratory leads — not yet validated
 
 - **D&L Analytical Laboratory, Quezon City:** its public service page lists “Rheology” and identifies the laboratory at 65 Calle Industria, Bagumbayan, Quezon City. Its public accreditation statement limits the listed PNS ISO/IEC 17025:2017 scope to specified polymer thermal-property tests (DSC/TGA); it does not establish accredited WCO rheology. Use its website contact form to ask whether raw WCO, temperature-controlled coaxial-cylinder flow curves, and the required shear-rate range are within capability. No fee or sample requirement is published on the page.
 - **SGS Philippines, Makati:** its public pages list viscosity among physical/mechanical laboratory services and describe customized testing; the OneLab portal also lists SGS Philippines as a member. The public pages do not specify a WCO-suitable rotational method, geometry, shear-rate range, or price. Contact only if OneLab cannot identify a suitable provider.
