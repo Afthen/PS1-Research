@@ -2498,3 +2498,12 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - Unit checks: N·m × rad/s gives W; kg/h divided by kW gives kg/kWh; kg/h × MJ/kg divided by 3.6 gives kW; kg/s × MJ/kg multiplied by 1000 gives kW; kg/s × kJ/kg gives kW. The boiler control-volume balance remains conditional on synchronized stream states/flows and inventory accounting.
 - Compared the manuscript's as-fired NCV conversion with current CHPQA GN29 v3, GN29.12, page 4. Equations for GCV/NCV on dry/as-received/dry-ash-free bases and the 2.442 MJ/kg and 8.936 water-formation constants match the official guidance (the current GOV.UK page records a 26 March 2026 update). The guidance remains a basis-conversion reference, not a WCO-specific laboratory test validation.
 - No numerical uncertainty calculation or instrument validation is possible until instruments, provider data and pilot measurements exist. No Typst build or visual review was performed.
+
+
+## 2026-12-03 — M-172 covariance-aware measurement uncertainty
+
+- Added explicit uncertainty models to Chapter III for reaction-arm/rope-brake torque, synchronized instantaneous torque × speed, fuel chemical-energy input, and the system-input-to-shaft efficiency ratio.
+- Required full covariance propagation for shared calibration and measurement inputs; specified Monte Carlo or higher-order JCGM treatment when ratio/LHV-conversion nonlinearity is material.
+- Clarified that maximum-power selection uses the highest valid mean among tested load points, but adjacent candidates whose uncertainty overlaps materially must be reported as unresolved rather than a uniquely identified optimum.
+- Synchronized the model in `engineering/shaft-power-measurement-plan.md` and `quality/methodology-recommendations.md`; recorded M-172 in the manuscript audit and canonical context.
+- Symbolic sensitivity-coefficient checks passed. No instrument-specific uncertainty, calibration adequacy, or experimental result is claimed. Typst compilation and PDF/visual review were not performed; issue #22's lock remains respected.
