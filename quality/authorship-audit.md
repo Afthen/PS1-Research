@@ -1,7 +1,7 @@
 # Text-only authorship and prose-quality audit
 
-**Status:** Initial text-only audit completed; targeted editorial revision remains open.  
-**Scope:** Rendered manuscript words only. Typst source syntax, markup commands, and source-code structure were not evaluated as prose.  
+**Status:** The original PDF-based audit below is a historical baseline. A current-source text-only reassessment was completed on 3 December 2026; author comprehension and approval remain open.  
+**Historical baseline scope:** Rendered manuscript words only. The current-source reassessment is separately identified in Section 7 and does not claim a new rendered-PDF extraction.  
 **Source build:** GitHub Actions run [46722204542](https://github.com/Afthen/PS1-Research/actions/runs/46722204542), manuscript commit `4f80ad5507668f441cece8d5ffed501c65856734`.  
 **PDF:** 31-page A4 output, Typst 0.15.1.
 
@@ -76,3 +76,28 @@ Do not invent laboratory observations, personal writing history, or authorship e
 ## 6. Revision update — 2026-12-02
 
 The duplicated synthesis passages in Chapter II were consolidated into a source-specific comparison that separates (a) WCO preheating/atomization, (b) WCO steam production in a water-boiling-test setup, (c) steam-assisted combustion/incineration, and (d) system-efficiency boundaries. The revision avoids restating the same source limitations in two consecutive paragraphs. Re-extract the next successful PDF and reassess sentence length, repeated phrases, and paragraph cadence; this edit has not yet received a post-revision extraction-based audit.
+
+
+## 7. Current-source text-only reassessment — 3 December 2026
+
+**Source:** `manuscript/revised_proposal.typ` on `research-hardening`, M-178 commit `2f53c65e40ca10f5b9ae8f8cc3c762bbcc608690`, blob `954e70d76cca8b85e3c37b0b4565f52ab3d48768`. The source is 833 lines. This reassessment used the current source text only; it did not compile Typst, recreate a PDF, or inspect page layout.
+
+### Current findings against the historical A-01–A-07 list
+
+- **A-01 — repeated “final useful output” wording:** Reduced. The phrase occurs four times in the current source scan, rather than the approximately ten occurrences in the historical PDF baseline. The current manuscript consistently distinguishes the useful mechanical shaft output from steam as the working fluid. No further global replacement is warranted.
+- **A-02 — repetitive source-by-source RRL cadence:** The Chapter II presentation has since been reorganized into four comparative evidence tables and a concise synthesis. The earlier paragraph-cadence observation is superseded for the current structure; source-specific limitations remain visible in the table rows.
+- **A-03 — long multi-claim sentences:** Technical qualifications still produce long sentences, especially where measurement planes, conditional balances, or safety dependencies must be stated together. A raw-source sentence split is not reliable because Typst table cells and markup contaminate segmentation. Do not split sentences mechanically; revise only where separate claims can be made clearer without weakening a technical condition.
+- **A-04 — repeated “the study will” openings:** The phrase occurs ten times in the current source scan. Future tense is appropriate for a proposal, and the occurrences are not all interchangeable generic openings. No mechanical tense rewrite is recommended; revise only where a sentence can name the actual operation more directly.
+- **A-05 — source-access limitations:** Retained. Catalogue-only, abstract-only, restricted, metadata-conflicted, and internal-only prior-art records continue to be explicitly qualified. They are not represented as fully verified experimental evidence.
+- **A-06 — internal researcher-verification section:** The current Typst source does not contain the former internal verification-notes section. The checklist is maintained separately in `quality/researcher-verification-notes.md`.
+- **A-07 — title versus operational variable wording:** The title retains “burner-inlet fuel temperature,” while the operational definition and method identify the measured variable as bulk WCO temperature immediately upstream of the atomizer. This distinction is explicitly defined in the manuscript. Adviser confirmation of the final title remains a human approval item; it is not changed unilaterally.
+
+A static scan found no `TODO`, `FIXME`, `TBD`, or generic placeholder marker in the current source. This is a bounded text scan, not proof that every institutional cover-page or submission requirement has been satisfied.
+
+### Remaining Phase 05 gates
+
+1. Each named student author must independently understand and approve the methods, equations, assumptions, limitations, and source claims. The agent cannot certify another author's comprehension.
+2. Adviser/institutional confirmation remains necessary for the title and any required acknowledgment wording.
+3. The final rendered-PDF extraction and visual/layout review remain deferred under issues #33 and #22, respectively. Do not treat this source scan as a substitute for either gate.
+
+No AI-detector score was generated or used as an authorship measure.
