@@ -6,6 +6,17 @@
 
 This is an initial audit, not final acceptance. No experiment has been conducted and no result is inferred.
 
+
+### M-160 — S2: Steam-side enthalpy-rise equation lacked its mass-balance assumptions
+
+**Location:** Chapter III, Data Reduction and Calculations, “Steam Mass Flow and Supporting Steam-Side Enthalpy Balance”; quality/methodology-recommendations.md; engineering/shaft-power-measurement-plan.md.
+
+**Finding:** The manuscript used ṁ_s(h_s − h_fw) as a general steam-side energy rate while also requiring separate measurement/accounting of feedwater, blowdown, vents, drains, leakage, and boiler inventory changes. The simplified expression assumes the feedwater and expander-steam mass rates are equal and other boiler outlets/storage changes are negligible. If blowdown or other outlets are material, it is not the complete boiler water-side energy balance and must not be called boiler heat transfer.
+
+**Correction:** Relabelled the expression as a conditional steam-side enthalpy-rise indicator and stated its assumptions. Added the general boiler water/steam control-volume balance with all measured outlet enthalpy flows and the boiler-inventory energy-change term. If the mass balance does not close within uncertainty or material streams are unmeasured, the derived boiler water-side rate is omitted. Direct torque × speed remains the only shaft-power measurement.
+
+**Verification:** Manuscript, methodology recommendations, and engineering plan are aligned. Typst build is pending; no new experimental data or apparatus validation is implied.
+
 ## A. Text-only writing assessment
 
 The prose was reviewed independently of Typst commands, layout declarations, and mathematical source syntax.
