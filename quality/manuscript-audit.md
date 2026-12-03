@@ -1348,3 +1348,14 @@ Two current journal records were examined after the previous source screen. DOI 
 **Correction:** Updated the table row to explicitly include the actual pump-inlet temperature and to prohibit duplicate measurement when it coincides with a treatment temperature. The stated purpose now includes pump sizing as well as shear-rate, Reynolds-number, and hydraulic calculations.
 
 **Verification:** Compared the revised row against the research question, Phase 2 procedure, M-158 decision, and researcher verification notes. This is a text-consistency correction only; pump location, actual temperatures, density results, laboratory method capability, price, and uncertainty remain unverified. No Typst compilation or visual review was performed, consistent with the researcher's deferral.
+
+
+### M-177 — S2: Expander-inlet state control was conflated with steam-flow response
+
+**Location:** Chapter I, Introduction and Conceptual Framework; Chapter III, controlled operating conditions, preliminary operation, and quality-control procedure; methodology recommendations; adversarial defense answer to the steam-sizing question.
+
+**Finding:** The manuscript treated the steam-expander inlet condition as a controlled setting, while the conceptual mechanism described steam conditions as a variable response to WCO temperature. This wording did not distinguish the expander's common approved inlet-state target (pressure, temperature, and quality where applicable) from steam mass flow, which is a measured process response. It could be read either as allowing uncontrolled inlet-state drift or as forcing steam flow to remain constant and suppressing part of the system response.
+
+**Correction:** The proposal now states that the same approved expander-inlet pressure/temperature/quality target is maintained within predeclared tolerances across temperature treatments, with actual values and deviations recorded. Steam mass flow is measured as a process response and is not assumed or forced to a common value unless the selected expander requires a separate fixed-flow operating constraint. The conceptual mechanism now links WCO temperature to combustion/boiler heat transfer and resulting steam mass flow at the common inlet-state target. If the inlet-state tolerance cannot be maintained, the run cannot be represented as a like-for-like common-state comparison; deviations must be handled under the predeclared acceptance rule.
+
+**Verification:** Cross-checked the introduction, conceptual framework, controlled-conditions table, procedure, quality-control list, methodology recommendations, and panel answer. This is a textual control/response clarification only; the actual expander map, feasible inlet-state tolerance, steam-flow meter, and pilot acceptance criteria remain facility-dependent and unverified. No Typst compilation or visual review was performed, consistent with issues #33 and #22.
