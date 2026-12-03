@@ -11,10 +11,10 @@
 | Research contract | [PROJECT_CONTEXT.md](PROJECT_CONTEXT.md) |
 | Execution plan | [Master plan](quality/master-execution-plan.md) |
 | Manuscript | [Revised Chapters I–III](manuscript/revised_proposal.typ) |
-| Core RRL | 8 Philippine/local + 7 international; 54 bibliography entries |
+| Core RRL | 8 Philippine/local + 7 international; 55 bibliography entries |
 | Costed partial | ₱12,937.50 known-price non-rheology services + M-145 checks, with 15% reserve; same-temperature density, rheometry, and required fuel-circuit validation remain unpriced; not all-in |
 | Latest preview | [Compiled PDF](https://github.com/Afthen/PS1-Research/blob/typst-preview/revised_proposal.pdf) |
-| Preview build | **Stale** — current manuscript commit `2e2602e1a96ca9a0ff659094919e2c8852c26d63`, blob `6afd98da3d4c0823885dc7e824e9a7688f0297de`; latest branch head `6d58248b73fcc63cb08aa7a8e9212246ab786ef3`. Runs `47019744732`, `47019759078`, and `47020119902` failed before runner steps/logs; retrying `47020119902` also failed. The unrelated branch-inactivity workflow failed before steps as well. No current PDF artifact was produced. See [issue #33](https://github.com/Afthen/PS1-Research/issues/33). |
+| Preview build | **Stale** — current manuscript commit `b891bfee60dde296327f4275ff82e8ed74f8fcf1`, blob `9467ec1929a609202f27f41efc115ba6505d8fd3`; latest branch head `b666e7121285fabf2426caf7650de0707b84b617`. The latest known Typst run `47020119902` and its retry failed before runner steps/logs; subsequent manuscript edits (PIP edition caveat and citation) have not been built. No current PDF artifact was produced. See [issue #33](https://github.com/Afthen/PS1-Research/issues/33). |
 | Submission status | **Not ready** — facility, safe apparatus, budget, regulatory route, and adviser approval remain open |
 
 ## Research contract
