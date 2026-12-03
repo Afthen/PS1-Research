@@ -14,7 +14,7 @@
 | Core RRL | 8 Philippine/local + 7 international; 48 bibliography entries |
 | Costed partial | ₱12,937.50 known-price non-rheology services + M-145 checks, with 15% reserve; selected rotational rheology service remains unpriced; not all-in |
 | Latest preview | [Compiled PDF](https://github.com/Afthen/PS1-Research/blob/typst-preview/revised_proposal.pdf) |
-| Preview build | **Current** — [Typst CI run 47011208220](https://github.com/Afthen/PS1-Research/actions/runs/47011208220) succeeded on manuscript commit `fd56314b7cfe77f6cd46e352688b93fe101534f1`; PDF artifact uploaded and `typst-preview` published from the same source. |
+| Preview build | **Current** — [Typst CI run 47011837746](https://github.com/Afthen/PS1-Research/actions/runs/47011837746) succeeded on manuscript commit `b5b01ab37cf7359ccd42d708bf47ea67b34333a4`; PDF artifact uploaded and `typst-preview` published from the same source. |
 | Submission status | **Not ready** — facility, safe apparatus, budget, regulatory route, and adviser approval remain open |
 
 ## Research contract
