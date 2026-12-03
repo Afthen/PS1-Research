@@ -3,6 +3,7 @@
 - `master-execution-plan.md`: canonical hierarchical research-development plan, phase status, exit criteria, and execution rules.
 - `branch-reconciliation.md`: disposition of all eight repository branches, merged PR provenance, recoverable snapshots, and the no-merge boundary.
 - `research-traceability-matrix.md`: maps the research problem/gap through questions, objectives, variables, apparatus, measurement, calculations, outputs, and external acceptance gates.
+- `provenance-register.md`: inventories preserved original inputs, imported history, current research/design records, and evidence classes not yet generated; distinguishes extant provenance from future data/approval requirements.
 - `researcher-verification-notes.md`: internal researcher/adviser decisions and verification checklist; deliberately excluded from the submission PDF.
 - `facility-inquiry-drafts.md`: DOST-first next-semester restart sequence and ready-to-edit ITDI CED, OneLab, MIRDC, and alternative-host inquiry drafts; EARIST is excluded as an apparatus route, and drafts are not sent correspondence or evidence of access.
 
