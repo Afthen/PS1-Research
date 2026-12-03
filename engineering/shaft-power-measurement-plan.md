@@ -63,6 +63,29 @@ Full oil distillation/refining, deacidification, bleaching, solvent extraction, 
 
 **Decision status:** external gear pump is the first candidate; progressive-cavity is the fallback if the measured fluid/solids/suction duty exceeds the gear-pump envelope. No model, pump location, displacement, speed, motor, nozzle pressure, or numeric flow is frozen. Obtain supplier data/quotation only after WCO characterization and the actual burner/nozzle duty are defined.
 
+### Pump sizing and acceptance calculation sequence
+
+Do not size the pump from a generic burner rating or a literature viscosity value. Use the measured WCO properties and the selected nozzle/burner requirements:
+
+1. **Required volumetric flow at the pump inlet:**
+   \[Q_{req}(T)=\frac{\dot m_{WCO,req}}{\rho(T)}\]
+   Use the density at the actual pump-inlet temperature. The target mass flow comes from the selected burner heat duty/nozzle specification and the approved energy balance; neither is currently fixed.
+2. **Positive-displacement capacity:**
+   \[Q_{th}=V_d n,\qquad Q_{actual}=Q_{th}-Q_{slip}=\eta_v V_d n\]
+   where (V_d) is displacement per revolution, (n) is revolutions per second, (Q_{slip}) is internal leakage/slip, and (eta_v) is volumetric efficiency. Obtain the supplier's capacity/slip curves at the measured viscosity/temperature and required differential pressure. Verify actual delivery gravimetrically; do not infer (eta_v) from water data or assume it is constant across treatments.
+3. **Required differential pressure:**
+   \[\Delta p_{req}=p_{nozzle}-p_{reservoir}+\Delta p_{filter}+\Delta p_{line}+\rho g\Delta z\]
+   Use absolute pressures for the reservoir and nozzle terms or a consistent differential-pressure balance. Determine filter and line losses at the actual WCO rheology and flow; use the measured flow curve for non-Newtonian losses and validate the assembled circuit by pressure/flow testing. Include the atomizer's required pressure/air-assist conditions from its manufacturer.
+4. **Suction availability:** for a vented reservoir, calculate
+   \[NPSH_A=\frac{p_{atm}-p_v(T)}{\rho(T)g}+z_s-h_{f,suction}\]
+   where (z_s) is the liquid-surface elevation above the pump suction datum and (h_{f,suction}) is the suction-line loss. For a sealed/pressurized reservoir, replace atmospheric pressure with the measured absolute gas pressure above the liquid. Compare with the supplier's NPSH3 requirement at the actual viscosity, temperature, flow, and speed, including the supplier/qualified engineer's required margin. Check cold-start filling and viscosity; a low NPSH3 rating does not remove the need to verify available suction head.
+5. **Pump shaft power and drive:**
+   \[P_{hyd}=\Delta p_{req}Q_{actual},\qquad P_{pump,shaft}=\frac{P_{hyd}}{\eta_p}\]
+   where η_p is the supplier-supported overall pump efficiency at the selected operating point. Size the drive for the full operating envelope, starting torque, viscosity/temperature extremes, and manufacturer requirements; do not use a water-only curve or generic motor nameplate as proof.
+6. **Independent overpressure protection:** size the relief device and return path for the pump's maximum credible discharge at maximum permitted speed, with the discharge blocked, and set pressure no higher than the allowable limit of the weakest protected component. Install upstream of the first discharge isolation valve. Confirm the pump's internal relief is not being treated as the sole protection unless the qualified design explicitly accepts it. The relief line must not be isolatable or restricted; any relief event terminates the run and invalidates its data.
+
+**Release gate:** no pump purchase or hot-oil/combustion operation until the measured WCO property range, target mass flow, nozzle pressure, filter/line losses, NPSH margin, cold-start torque, supplier capacity/slip curves, materials/seal compatibility, motor duty, and independently reviewed relief design are documented. The non-ignition test must then demonstrate the required gravimetric mass flow and stable pressure at each candidate temperature with no cavitation, leakage, unmetered return, or relief opening.
+
 ## 2. Primary and secondary response variables
 
 1. **Primary — maximum sustained brake/shaft power**, calculated from measured shaft torque and rotational speed across the same predeclared brake-load sequence at every WCO-temperature treatment. The primary response is the highest valid sustained value among the tested load points within the approved safe continuous operating envelope.
