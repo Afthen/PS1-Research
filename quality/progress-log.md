@@ -2344,3 +2344,9 @@ Commits: README `b3d95967055d4b034574dc1243bc68c1bcb8eb0f`; cost register `ebb86
 - Scanned all 833 lines of the current M-178 source for explicit placeholder markers, obsolete steam-as-final-output framing, unsupported first/national-absence/novel-architecture claims, false external-contact/access claims, and stale default inferential-statistics commitments.
 - No matches were found for the prohibited placeholder/scope/claim classes. Generator mentions are limited to prior-art descriptions and the explicit project exclusion. Statistical language retains the computation-first distinction and does not reinstate default ANOVA/p-values/population inference. The gap remains explicitly provisional.
 - Added M-183 to `quality/manuscript-audit.md` and split Phase 02.6 into a completed bounded lexical scan (02.6.1) and a live semantic/finding register (02.6.2). This does not constitute parsing, citation verification, compilation, visual review, or physical acceptance.
+
+## 2026-12-04 — Repository current-state synchronization
+
+- Reconciled the project context, master execution plan, branch inventory, progress record, and controlling status issue so they present one consistent current scope.
+- Retained historical CI failures and superseded decisions in GitHub history without carrying obsolete work into current requirements.
+- No manuscript, engineering design, external-facility decision, physical safety gate, or research acceptance criterion changed.
