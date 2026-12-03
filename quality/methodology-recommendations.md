@@ -43,13 +43,21 @@ A throttling calorimeter alone is acceptable only if the outlet is demonstrably 
 
 Steam mass flow used in the expander energy balance must represent flow entering the expander. Prefer a calibrated steam meter at or immediately upstream of the expander inlet; if another measurement plane or condensate collection after the expander is used, validate a mass balance that reconciles the measured quantity to expander-inlet flow, including intervening drains, vents, leakage, and inventory changes. Demonstrate complete condensate capture and quantify losses/collection delay. If a calorimeter sample branch is installed, place the main-flow meter downstream of the sample takeoff or measure and subtract the sample mass over the same interval; do not assume the diverted sample flow is negligible.
 
-The useful steam-energy rate is:
+A preliminary steam-side enthalpy-rise indicator relative to the boiler-feedwater state may be calculated as:
 
 ```
-Q̇_s = ṁ_s (h_s − h_fw)
+Ė_s,rel = ṁ_s (h_s − h_fw)
 ```
 
-Use steam mass flow in kg/s and enthalpy in kJ/kg to obtain kW. If mass flow is in kg/h, divide the resulting kJ/h by 3600 to obtain kW.
+Use steam mass flow in kg/s and enthalpy in kJ/kg to obtain kW. If mass flow is in kg/h, divide the resulting kJ/h by 3600 to obtain kW. This is **not** a general boiler heat-transfer rate. The simplified expression assumes steady boiler inventory, feedwater mass flow equal to expander-inlet steam flow within measurement uncertainty, and negligible blowdown, vents, drains, leakage, and other outlets.
+
+If any additional outlet stream is material, calculate the water/steam-side control-volume balance:
+
+```
+Q̇_water = ṁ_s h_s + Σ_k(ṁ_k h_k) − ṁ_fw h_fw + dU_boiler/dt
+```
+
+Here k covers every measured boiler outlet other than expander steam (including blowdown, vents, drains, and leakage), and U_boiler is stored energy in the boiler water/metal inventory. Use one enthalpy reference state and synchronized flow/state measurements for every stream. At verified steady state, dU_boiler/dt = 0. If the mass balance does not close within its uncertainty or material streams are unmeasured, report steam flow/state only and omit a derived boiler water-side heat-transfer rate. This is a supporting thermodynamic balance, not measured shaft power.
 
 The steam enthalpy must correspond to the measured state:
 
