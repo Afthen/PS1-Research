@@ -117,7 +117,7 @@ Atomization is the breakup of a continuous liquid stream into droplets. Smaller 
   $upright("Oh") = mu / sqrt(rho sigma D)$
 ]
 
-where $u$ is a characteristic velocity, $D$ is a characteristic length, and $sigma$ is surface tension. In general, viscosity resists deformation and breakup, while inertial forces and gas–liquid interaction can promote it. Preheating may reduce $mu$ and therefore change spray formation. The magnitude and direction of the practical effect must be measured for the selected fuel and atomizer; the study will not infer droplet size or atomization efficiency solely from fuel temperature (Lefebvre & McDonell, 2017).
+where $u$ is a characteristic velocity, $D$ is a characteristic length, and $sigma$ is surface tension. For shear-dependent WCO, $mu$ in these groups must be interpreted as apparent dynamic viscosity evaluated at a representative shear rate and temperature; it is not a single constant across the fuel-delivery and atomization system. The groups remain explanatory here because the study does not directly measure droplet size, surface tension, or the local nozzle flow field. In general, viscosity resists deformation and breakup, while inertial forces and gas–liquid interaction can promote it. Preheating may reduce apparent viscosity at a given shear rate and therefore change spray formation. The magnitude and direction of the practical effect must be measured for the selected fuel and atomizer; the study will not infer droplet size or atomization efficiency solely from fuel temperature (Lefebvre & McDonell, 2017).
 
 === Combustion and Air–Fuel Requirement
 
