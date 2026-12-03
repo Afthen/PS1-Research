@@ -1,6 +1,6 @@
 # RRL balance and source-pursuit audit
 
-**Proposal reference date:** 2 December 2026  
+**Proposal reference date:** 3 December 2026  
 **Ten-year cutoff:** 2 December 2016 inclusive  
 **Year-only rule:** Include 2017 onward; exclude 2016 and earlier.  
 **Current Chapter II:** 8 Philippine/local studies or reports and 7 international studies.  
@@ -29,9 +29,14 @@
 | 7 | Magnaye et al. (2024) | Full publisher PDF inspected; selected WCOs, filtration/preheating at 55–60 °C, and shell-derived catalyst for biodiesel conversion. | Local WCO feedstock-conditioning context; 55–60 °C is not a burner setpoint. |
 | 8 | Beron et al. (2024) | Full article inspected; vacuum-fryer WCO from Mindoro State University FIC, activated-charcoal filtration, transesterification, and chemical-property testing. | Local WCO source/filtration context; biodiesel pathway rather than direct combustion. |
 
-### Additional adjacent prior-art lead — not counted in the core RRL
+### Additional adjacent prior-art leads — not counted in the core RRL
 
 **Saputro et al. (2026), *Fuel* 416, 138536, DOI 10.1016/j.fuel.2026.138536.** The peer-reviewed article's publisher/institutional records identify a four-stroke diesel-engine experiment using D100, B25, and B50 with preheating levels of 50–80 °C and RSM analysis of torque, power, and BSFC. This is relevant to the general relationship between preheating WCO-containing fuels and shaft performance, but it uses diesel/WCO blends in an internal-combustion engine, not raw WCO burned in an external burner/boiler feeding a steam expander. The complete article PDF/figures/tables remain inaccessible, but publisher search-indexed excerpts report B25 at 50 °C matching diesel torque/power and performance reduction above 80 °C attributed to early ignition; torque error bars reflect three repeated measurements. The abstract's 1.07 °C optimum despite 50–80 °C treatments and 4489.51 kW / 1612 Nm as printed remain unusable pending full-table verification. Do not use its numerical results. It is retained as adjacent prior art and is not counted in the 8-local/7-international core RRL pending full-text pursuit and a decision that it materially supports the revised shaft-output argument.
+
+
+**Suprianto et al. (2024), *E3S Web of Conferences* 475, 05002, DOI 10.1051/e3sconf/202447505002, and Pribadi et al. (2024), *E3S Web of Conferences* 475, 05003, DOI 10.1051/e3sconf/202447505003.** Both full papers were inspected. They concern used lubricating/engine oil, not WCO. Suprianto models boiler MIMO control and PID/decoupler response for a plasma-burner/boiler system; its mention of steam turbines is not accompanied by measured turbine torque/speed or shaft output. Pribadi describes a used-lubricating-oil burner stove and reports Brookfield NDJ-8S viscosity readings (44.2–56.3 cP) without spindle/rpm/temperature/shear details; its method does not report measured steam state/flow or shaft output. The shared authors/institution/conference suggest a related cluster, but a common project lineage is unproven. These are adjacent used-lubricant burner/boiler-control sources, not WCO RRL evidence and not two independent replications. They are excluded from the 8/7 core and 45-entry bibliography.
+
+**U.S. Environmental Protection Agency (1980), *Used Oil Burned As A Fuel*, SW-892, Volume I.** Full report inspected. The Site C appendix documents 1978 Tests 4–9 on a nominal 18,000 lb/h water-tube steam boiler at 450 psi and 545–550 °F, manually controlled at 17,500 lb/h and 460 psi during tests, using a steam-atomizing burner. Fuel conditions include raw crankcase-oil blends and reprocessed/industrial used oil. The report covers combustion logistics and stack/emissions tests, not turbine/expander torque/speed or shaft output. It is historical used-lubricating/industrial-oil boiler prior art, not WCO and not a modern RRL candidate. Keep internal to the gap/safety audit; exclude from the core and bibliography.
 
 ## International core studies (7)
 
