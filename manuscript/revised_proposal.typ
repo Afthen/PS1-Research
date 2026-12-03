@@ -109,6 +109,16 @@ For steady, fully developed, laminar flow of a Newtonian fluid through a straigh
 
 where $Q$ is volumetric flow rate, $D$ is tube inside diameter, $Delta P$ is pressure drop, $mu$ is dynamic viscosity, and $L$ is tube length. This equation is a Newtonian limiting case, not a general WCO fuel-line model. It may be used quantitatively only where the measured WCO flow curve demonstrates Newtonian behavior over the local shear-rate range and the flow is laminar. For shear-dependent conditions, use the measured constitutive curve in an appropriate non-Newtonian pressure-drop calculation; for the filter and atomizer, whose internal passages and losses may be complex, validate the actual fuel circuit by measuring pressure drop and gravimetric mass flow at each relevant temperature. Fittings, bends, pumps, non-isothermal sections, entrance effects, and the atomizer must not be collapsed into an unverified Hagen–Poiseuille estimate (White, 2016).
 
+For a straight circular tube with steady, fully developed laminar flow, the nominal apparent wall shear rate may be estimated from the mean velocity $V$ and inside diameter $D$:
+
+#align(center)[$dot(gamma)_("app") = 8V/D = 32Q/(pi D^3)$]
+
+For a shear-thinning fluid, apply the Rabinowitsch–Mooney correction using the local slope of the measured flow curve:
+
+#align(center)[$dot(gamma)_w = ((3n' + 1)/(4n')) dot(gamma)_("app"), quad n' = d ln(tau)/d ln(dot(gamma)_("app"))$]
+
+This correction is limited to the applicable steady, fully developed, laminar, axisymmetric tube-flow assumptions. It is not a direct shear-rate calculation for gear-pump clearances, filters, bends, or atomizer passages; use their geometry-specific analysis or the actual-circuit pressure–flow test. The resulting tube estimate is a basis for selecting rheometer shear-rate coverage, not permission to extrapolate beyond the instrument's validated laminar range (White, 2016).
+
 === Atomization and Spray Formation
 
 Atomization is the breakup of a continuous liquid stream into droplets. Smaller droplets generally provide greater surface area per unit fuel mass and can improve evaporation and mixing with combustion air. Atomization depends on liquid properties, including density, viscosity, and surface tension, as well as nozzle geometry and the relative motion of the liquid and assisting gas. Dimensionless parameters commonly used to describe these effects include the Reynolds number ($upright("Re")$), Weber number ($upright("We")$), and Ohnesorge number ($upright("Oh")$):
