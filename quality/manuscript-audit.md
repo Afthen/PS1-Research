@@ -1200,3 +1200,14 @@ The manuscript now uses this property and method consistently. It also clarifies
 **Finding:** After M-147 selected apparent dynamic-viscosity flow curves using temperature-controlled steady-shear coaxial-cylinder rheometry, the feedstock table still allowed a generic rotational viscometer/geometry/spindle. The same table allowed a hydrometer at an unspecified temperature even though density at each actual treatment temperature is required for $Q=\dot m/\rho(T)$ and the shear-rate/hydraulic calculations. The operational variable table also described reservoir mass loss without making delivered atomizer-inlet mass flow the governing measurement plane.
 
 **Disposition:** Updated the feedstock table to specify cup-and-bob coaxial-cylinder rheometry, log-spaced increasing/decreasing sweeps, and the provider-established upper valid laminar shear-rate limit. Specified calibrated pycnometry in a temperature-controlled bath or a validated temperature-controlled density meter at each actual treatment temperature. Added the density measurement system to the instrument list and aligned the procedure. Defined WCO mass-consumption rate at the atomizer-inlet measurement plane; reservoir mass loss is a conditional substitute only after no material preheater loss and downstream gravimetric equivalence are demonstrated. This correction aligns the proposal tables with the already selected method; it does not establish provider capability, facility access, or validated circuit performance.
+
+
+### M-155 — S2: Polsri companion turbine-performance thesis omitted from prior-art transparency paragraph
+
+**Location:** Chapter I, Introduction, paragraph discussing the Polsri mini steam-power-plant lineage.
+
+**Finding:** The internal gap audit had already identified Yudda (2015), a companion thesis that varied turbine control-valve opening and reported generated-power values. The manuscript cited Saputra (2015), whose abstract describes a kerosene/WCO-blend design/literature study, but omitted this companion turbine-performance record. Omitting it could imply that the Polsri lineage had no turbine-performance testing.
+
+**Disposition:** Added Yudda (2015) as a non-core prior-art note. The wording records the valve-opening levels and reported generated-power trend but explicitly states that the accessible abstract does not establish whether power was measured at the turbine shaft or generator/electrical terminals, and that method/results chapters remain restricted. It is not counted in the 15-source core RRL and is not evidence of a raw-WCO test.
+
+**Evidence:** [Politeknik Negeri Sriwijaya repository item 1952](https://eprints.polsri.ac.id/1952/), indexed abstract only.
