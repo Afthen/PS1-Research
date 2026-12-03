@@ -14,7 +14,7 @@
 | Core RRL | 8 Philippine/local + 7 international; 55 bibliography entries |
 | Costed partial | ₱12,937.50 known-price non-rheology services + M-145 checks, with 15% reserve; same-temperature density, rheometry, and required fuel-circuit validation remain unpriced; not all-in |
 | Latest preview | [Compiled PDF](https://github.com/Afthen/PS1-Research/blob/typst-preview/revised_proposal.pdf) |
-| Preview build | **Stale** — current manuscript commit `b891bfee60dde296327f4275ff82e8ed74f8fcf1`, blob `9467ec1929a609202f27f41efc115ba6505d8fd3`; latest branch head `346efaeb1aa0b16e571b3d391da8fe8d25184162`. The latest known Typst run `47020119902` and its retry failed before runner steps/logs; subsequent manuscript edits (PIP edition caveat and citation) have not been built. No current PDF artifact was produced. See [issue #33](https://github.com/Afthen/PS1-Research/issues/33). |
+| Preview build | **Stale** — current manuscript commit `414527e622546f8dc3141a61dbeebfd0ca973349`, blob `8e1df2da1ab447be300432ab080e8f51595c3ec3`; latest branch head `a55de751aa50f8113b19f4c41db758d60bf6fe54`. The latest known Typst run `47020119902` and its retry failed before runner steps/logs; subsequent manuscript edits (PIP edition caveat and WCO-specific NPSH3 requirement) have not been built. No current PDF artifact was produced. See [issue #33](https://github.com/Afthen/PS1-Research/issues/33). |
 | Submission status | **Not ready** — facility, safe apparatus, budget, regulatory route, and adviser approval remain open |
 
 ## Research contract
