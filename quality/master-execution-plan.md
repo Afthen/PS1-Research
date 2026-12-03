@@ -14,7 +14,7 @@
 | 01 — Research specification | In progress | Shaft-output contract and 2× budget objective recorded; facility, expander, operating envelope, and adviser approval unresolved. |
 | 02 — Manuscript forensic audit | In progress | Initial audit exists; major scope/method and evidence defects remain. |
 | 03 — Engineering defensibility | Blocked / in progress | Safe apparatus, facility access, mass-flow control, expander, torque/speed chain, uncertainty, and PME/DOLE route are unverified. Issue #15 is the researcher-side facility blocker. |
-| 04 — Literature/evidence integrity | In progress — active | 8 local / 7 international core RRL and 49 bibliography entries retained; M-125–M-151 reconciled; 3 Dec adjacent engine/boiler comparator screen logged; sentence-level claim verification and final gap decision remain open. |
+| 04 — Literature/evidence integrity | In progress — active | 8 local / 7 international core RRL and 50 bibliography entries retained; M-125–M-151 reconciled; 3 Dec adjacent engine/boiler comparator screen logged; sentence-level claim verification and final gap decision remain open. |
 | 05 — Prose/authorship | In progress | Initial audit and targeted Chapter II revision exist; post-revision review and author confirmation remain. |
 | 06 — Adversarial examination | In progress | S0/S1 findings remain; exit criteria not passed. |
 | 07 — Final document production | Deferred | No further visual checks or layout fixes until the manuscript is final and explicitly locked (issue #22). |
