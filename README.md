@@ -25,7 +25,7 @@ See the [active branch dashboard](https://github.com/Afthen/PS1-Research/blob/re
 - `engineering/` — apparatus and measurement plans (expanded on the active branch)
 - `quality/` — research contract, execution plan, audits, evidence, and cost records
 - `research/` — original source material and preserved historical discussion
-- `.github/workflows/` — build and repository automation
+- `.github/workflows/` — build workflows
 - `scripts/` — local checks
 
 ## Working rules
