@@ -109,12 +109,12 @@ For every close source, inspect backward references and forward citations. Recor
 
 ## 6. Candidate pivots if the gap fails
 
-No alternate gap has been validated. If the current controlled temperature-to-shaft-output question fails the prior-art or feasibility test, candidate pivots for a new search—not approved replacements—include:
+No alternate gap has been validated. If authenticated prior art defeats the current controlled temperature-to-shaft-output gap, or if the proposed experiment proves infeasible despite the gap remaining defensible, candidate pivots for a new search—not approved replacements—include:
 - a controlled WCO mass-flow/atomization regime linked to brake power and combustion stability;
 - a targeted feedstock-conditioning method tied to a measured contaminant and validated effect on pump/nozzle reliability;
 - a narrowly defined burner/boiler/expander integration improvement with measured performance and a defensible energy boundary.
 
-Do not pivot to a comparative engine-type study or add a second experimental factor without explicit researcher approval and an adviser-approved redesign.
+Do not pivot to a comparative engine-type study or add a second experimental factor without explicit researcher approval and any ordinary departmental/adviser approval required for the redesigned proposal.
 
 The approved end-use is mechanical shaft load; the sole candidate independent variable remains WCO temperature immediately upstream of the atomizer. Do not add fuel blend ratio, filtration grade, or engine type as experimental factors without explicit researcher approval.
 
