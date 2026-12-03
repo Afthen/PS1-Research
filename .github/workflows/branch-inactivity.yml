@@ -57,48 +57,15 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Test inactivity notifier
-        run: python -m unittest discover -s tests -p 'test_*.py'
-
       - name: Check scan script syntax
         run: bash -n scripts/scan_branch_inactivity.sh
 
+      - name: Test inactivity notifier
+        run: python -m unittest discover -s tests -p 'test_*.py'
+
       - name: Scan all branches and maintain one notification
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPOSITORY: ${{ github.repository }}
+          ALERT_ISSUE: "36"
         run: bash scripts/scan_branch_inactivity.sh
-
-            now="$(date -u +%s)"
-            commit_epoch="$(date -u -d "$commit_date" +%s)"
-            idle_seconds=$((now - commit_epoch))
-            (( idle_seconds >= threshold_seconds )) || continue
-
-            stale_branches="$(jq \
-              --arg branch "$branch" \
-              --arg head_sha "$head_sha" \
-              --arg commit_date "$commit_date" \
-              --argjson threshold_seconds "$threshold_seconds" \
-              --argjson interval_count "$interval_count" \
-              --argjson commit_count "$commit_count" \
-              '. + [{branch: $branch, head_sha: $head_sha, commit_date: $commit_date, threshold_seconds: $threshold_seconds, interval_count: $interval_count, commit_count: $commit_count}]' \
-              <<< "$stale_branches")"
-            echo "Stale branch detected: $branch @ $head_sha (threshold ${threshold_seconds}s)."
-          done
-
-          comments_json="$(gh api --paginate "repos/${REPOSITORY}/issues/${ALERT_ISSUE}/comments?per_page=100" | jq -s 'add // []')"
-          sync_input="$(jq -n --argjson comments "$comments_json" --argjson branches "$stale_branches" '{comments: $comments, branches: $branches}')"
-          sync_plan="$(python scripts/branch_inactivity_comment.py <<< "$sync_input")"
-          comment_id="$(jq -r '.comment_id // empty' <<< "$sync_plan")"
-          should_write="$(jq -r '.should_write' <<< "$sync_plan")"
-          body="$(jq -r '.body' <<< "$sync_plan")"
-          stale_count="$(jq -r '.stale_branch_count' <<< "$sync_plan")"
-
-          if [[ "$should_write" == "true" ]]; then
-            if [[ -n "$comment_id" ]]; then
-              gh api --method PATCH "repos/${REPOSITORY}/issues/comments/${comment_id}" -f body="$body" >/dev/null
-              echo "Updated the existing inactivity comment ${comment_id}; ${stale_count} branches currently exceed their limits."
-            else
-              gh api "repos/${REPOSITORY}/issues/${ALERT_ISSUE}/comments" -f body="$body" >/dev/null
-              echo "Created the single inactivity comment; ${stale_count} branches currently exceed their limits."
-            fi
-          else
-            echo "No comment change needed; ${stale_count} branches currently exceed their limits."
-          fi
