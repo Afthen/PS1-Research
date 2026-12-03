@@ -363,7 +363,7 @@ Maintain three distinct layers:
 6. Never treat compilation as proof of visual, technical, or academic correctness.
 7. Every material change must have a traceable commit and an appropriate verification result.
 8. Keep the progress log concise and reproducible; do not use it as a substitute for source evidence.
-9. Poll open `[AGENT INBOX]` issues before work and after each completed micro-step; read complete comment threads, including replies.
+9. Poll open `[AGENT INBOX]` issues before work and after each completed micro-step; read complete comment threads, including replies. Treat each issue body as the canonical current-state record and comments as incoming deltas; reconcile the body in place, acknowledge every new researcher-authored instruction, and edit the latest agent reply rather than appending duplicate progress.
 10. Begin every agent-authored issue comment with `[AGENT REPLY]` as its first line. Do not infer authorship from GitHub's displayed account.
 11. Process inbox messages in creation order unless one is explicitly marked blocking or the researcher specifies another priority.
 12. GitHub Issues are a durable queue, not a background wake-up mechanism. Do not claim continuous monitoring while no active session is running.
