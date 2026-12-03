@@ -93,3 +93,9 @@ This branch is a recoverable snapshot of the active development state and sessio
 - The M-165 updates are in `quality/gap-validation-audit.md`, `quality/source-search-log.md`, `quality/claim-evidence-matrix.md`, `quality/manuscript-audit.md`, `quality/master-execution-plan.md`, `quality/progress-log.md`, and `PROJECT_CONTEXT.md`.
 - The current manuscript source is unchanged at commit `1cd3017f96e9ee0684e787b1c49dc43cb13aa8c0`, blob `eb83eab5c9f93b866694991ebe5ccc3c73609566`. No Typst build or GitHub Actions run was dispatched.
 - Open gates remain issue #15 (facility/equipment/laboratory/budget/professional approval) and issue #33 (current-source Typst compile, artifact and preview parity). Keep `main` unchanged; visual review remains blocked until issue #22's explicit lock.
+
+
+## 2026-12-03 — M-166 local-check dashboard clarification
+
+- Active `research-hardening` is now at `bdf6dc8ffc4331e7bae96507acf08c65f19a530d`. README distinguishes the earlier exact-Git-blob preflight recorded in the progress log from the current-runtime scratch rerun, which passes syntax, 11/11 notifier tests, YAML parsing, and shell syntax but is not exact-source verification because the rehydrated JavaScript files did not reproduce upstream blob SHAs.
+- No application source or manuscript changed. Typst 0.15.1 remains unavailable locally; no compile/PDF or GitHub Actions run was produced.
