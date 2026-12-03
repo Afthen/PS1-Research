@@ -2221,7 +2221,7 @@ Commits: README `b3d95967055d4b034574dc1243bc68c1bcb8eb0f`; cost register `ebb86
 
 - **Issue #36 conflict resolution:** A newly opened task conflicted with the latest researcher direction. Read its complete body/thread (no prior comments), then acknowledged the superseding direction in a new [AGENT REPLY], replaced the current issue title/body with a retired disposition, and closed it as not planned. The original task remains visible in issue/Git history as provenance; it is not an active requirement.
 
-## 2026-12-04 — Full branch reconciliation and notifier-state correction
+## 2026-12-04 — Full branch reconciliation and historical-state correction
 
 - Re-inventoried all eight current repository branch refs and compared the active research branch, recovery snapshot, merged-PR branches, and preview branch. Added `quality/branch-reconciliation.md` and indexed it in `quality/README.md`.
 - Completed Phase 00.4 for branch inventory, comparison, unique-work classification, provenance, and disposition. `research-hardening` remains intentionally unmerged from `main`; its 2,780-ahead/5-behind compare result is a commit-graph measure, not evidence that a wholesale merge is safe. No merge/rebase or branch deletion was attempted.
