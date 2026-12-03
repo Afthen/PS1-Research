@@ -18,6 +18,8 @@ Dear Mechanical Engineering Laboratory Custodian,
 
 We are a four-member BSME thesis group assessing the feasibility of an experimental study on a waste-cooking-oil-fired boiler and steam expander. The intended useful output is measured mechanical shaft power under a brake/dynamometer load; the project does not include an electrical generator.
 
+EARIST's official President's Corner reports a ₱10 million CHED grant for the project “Procurement of Thermal Power Plant Trainer for the Enhancement of Engineering Laboratories” (https://earist.edu.ph/presidents-corner/). We understand that the grant announcement does not establish procurement award, delivery, commissioning, current serviceability, or student access. We would appreciate confirmation of the project's current status and the trainer's inventory/specification details.
+
 May we ask whether the department or institute currently has an operational thermal power plant trainer or another permitted steam-engine/steam-turbine test rig that student thesis groups may access?
 
 If available, could you kindly confirm or share an equipment inventory/specification sheet covering:
