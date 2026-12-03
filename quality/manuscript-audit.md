@@ -1204,3 +1204,14 @@ The manuscript now uses this property and method consistently. It also clarifies
 **Disposition:** Added Yudda (2015) as a non-core prior-art note. The wording records the valve-opening levels and reported generated-power trend but explicitly states that the accessible abstract does not establish whether power was measured at the turbine shaft or generator/electrical terminals, and that method/results chapters remain restricted. It is not counted in the 15-source core RRL and is not evidence of a raw-WCO test.
 
 **Evidence:** [Politeknik Negeri Sriwijaya repository item 1952](https://eprints.polsri.ac.id/1952/), indexed abstract only.
+
+
+### M-157 — S2: Fuel-pump architecture and positive-displacement protection were under-specified
+
+**Location:** Chapter III, “Experimental Procedure — Phase 3. Instrument Calibration and Preliminary Operation”; research instruments table; `engineering/shaft-power-measurement-plan.md`.
+
+**Finding:** The proposal identified a variable-speed positive-displacement pump as a candidate but did not state a defensible pump-type comparison or explicitly require a discharge relief path for the metering pump. Pump speed cannot be treated as delivered mass flow because internal slip changes with differential pressure and fluid viscosity. A blocked strainer/nozzle or closed isolation valve can overpressure a positive-displacement pump and downstream piping.
+
+**Disposition:** Added a provisional low-speed external-gear rotary PD pump as the first candidate and a progressing-cavity pump as fallback if measured WCO rheology, solids, suction duty, or shear sensitivity exceed the gear-pump supplier's envelope. The manuscript now records the gear-pump trade-offs (low NPSH3 and viscosity flexibility versus low-viscosity slip/capacity loss and high-temperature clearance change), the progressing-cavity trade-offs (low-pulsation, speed-proportional low-shear metering versus stator material/temperature limits and dry-run damage), and the requirement for an independent full-capacity relief path upstream of the first discharge isolation valve. Gravimetric mass-flow feedback remains the measurement basis; pump rpm is only a manipulated variable. Danfoss BFP 11 L3L manufacturer data are used as a model-specific caution, not a WCO rating or drop-in selection. No pump model, displacement, motor, location, operating speed, or pressure is frozen. Supplier confirmation at the measured WCO duty, cold-start/NPSH checks, materials compatibility, and approved relief design remain required. No pump has been purchased or tested.
+
+**Evidence:** PIP REEP006 §§5.2.1, 5.2.5, and 5.2.7; DOE-HDBK-1018/1-93, Module 3, pp. 27–28; Danfoss BFP 11 L3L manufacturer specification, Product No. 071N7141. See `quality/source-search-log.md` (M-157) and `engineering/shaft-power-measurement-plan.md`.
