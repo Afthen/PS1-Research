@@ -2307,3 +2307,10 @@ Commits: README `b3d95967055d4b034574dc1243bc68c1bcb8eb0f`; cost register `ebb86
 - Explicitly identified evidence classes not yet available: adviser approvals/comments, genuine coauthor comprehension/contributions, formal institutional/PME/DOLE approvals, confirmed supplier/facility performance data, selected/calibrated instruments, pilot/raw data, and analysis scripts tied to actual runs. No such record was fabricated or assumed.
 - Marked Phase 05.5.1 complete and split the continuing 05.5.2 capture obligation into the master plan. Phase 05.5 remains open until prospective evidence actually exists and is preserved.
 - Indexed the register in `quality/README.md` and root `README.md`; the current M-178 manuscript source was not changed. Rechecked the open issue inbox after each micro-step; no `[AGENT INBOX]` issue was waiting.
+
+## 2026-12-04 — M-182 documentary adversarial challenge versus physical acceptance
+
+- Added M-182 to `quality/adversarial-defense-readiness.md` to distinguish three bounded documentary challenges from the corresponding physical/site gates. It maps mechanical concept (06.1.1), measurement-plane/equation identifiability (06.4.1), and documentary safety/regulatory holdpoints (06.5.1) to current evidence.
+- Updated the master plan with explicit subtask splits. The documentary challenges are complete at their stated scope; facility-specific component selection/numerical sizing (06.1.2), actual calibrated instrument chain (06.4.2), and site-specific safety/legal acceptance (06.5.2) remain open. Phase 06 overall remains not passed; no S1 physical hold was cleared.
+- No machine, component, pressure boundary, instrument, test arrangement, or operating point was selected or approved. No fabrication, modification, pressure test, firing, experimental test, or external contact occurred.
+- Rechecked the issue inbox after each coherent edit; no open `[AGENT INBOX]` thread was present.
