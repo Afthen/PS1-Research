@@ -38,6 +38,8 @@
 
 **U.S. Environmental Protection Agency (1980), *Used Oil Burned As A Fuel*, SW-892, Volume I.** Full report inspected. The Site C appendix documents 1978 Tests 4–9 on a nominal 18,000 lb/h water-tube steam boiler at 450 psi and 545–550 °F, manually controlled at 17,500 lb/h and 460 psi during tests, using a steam-atomizing burner. Fuel conditions include raw crankcase-oil blends and reprocessed/industrial used oil. The report covers combustion logistics and stack/emissions tests, not turbine/expander torque/speed or shaft output. It is historical used-lubricating/industrial-oil boiler prior art, not WCO and not a modern RRL candidate. Keep internal to the gap/safety audit; exclude from the core and bibliography.
 
+**Politeknik Hasnur, Muhammad Rizky (2025), *Rancang Bangun Pembangkit Listrik Tenaga Uap (PLTU) Sederhana Berbahan Bakar Oli Bekas* (Scribd-hosted copy).** The copy identifies a D3 Automotive final-project/proposal and describes a small pressure-cooker-style steam generator, turbine, and DC generator, with claimed electrical output from V×I. It is unauthenticated; no official institutional record was found, and the document contradicts itself on proposal/final status, boiler fuel (used oil vs LPG), pressure, electrical output, and efficiency. It does not report direct shaft torque/power and is not WCO. Retain as an unverified internal lead only; do not cite, count in the core RRL, or use as a benchmark.
+
 ## International core studies (7)
 
 | # | Work | Pursued evidence | Why it remains |
