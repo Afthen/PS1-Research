@@ -2291,3 +2291,11 @@ Commits: README `b3d95967055d4b034574dc1243bc68c1bcb8eb0f`; cost register `ebb86
 - Updated the master-plan phase table: Phase 01.2/01.4/01.5 and Phase 02.1/02.3/02.4/02.5 bounded deliverables are recorded complete; Phase 01.1/01.3, Phase 02.2/02.6, Phase 03, human approvals, current Typst validation, and final acceptance remain open at their proper boundaries.
 - The research manuscript file remains unchanged at M-178 source commit `2f53c65e40ca10f5b9ae8f8cc3c762bbcc608690`, blob `954e70d76cca8b85e3c37b0b4565f52ab3d48768`. No current build, external inquiry, apparatus operation, experiment, fabrication, purchase, visual review, or merge to `main` was performed.
 - The open `[AGENT INBOX]` search returned no outstanding correspondence after each micro-step.
+
+## 2026-12-04 — PR #37 notifier source-level review
+
+- Re-read the merged `main` workflow, cadence helper, comment reconciler, scan script, and both regression-test files. Confirmed from source the five-minute schedule/manual dispatch, PR test job, `issues:write` permission for scheduled/manual scans, positive-gap median from up to 30 branch commits, single stable bot-comment selection, and create/patch/no-op/clear behavior.
+- Updated issue #36's canonical body and existing `[AGENT REPLY]` in place with the source review and explicit verification boundary. No researcher-authored comment was changed.
+- No regression suite was executed; PR #37's CI failures remain unexplained because GitHub returned no step/log records. No post-merge scheduled/manual scan has been confirmed, and no workflow was dispatched in this review. Issue #36 remains open until operational behavior is demonstrated.
+- Updated `PROJECT_CONTEXT.md` with the bounded source-review status. This confirms implementation intent in source, not runtime correctness. The notifier remains on `main` and absent from `research-hardening`; no code changes or merge were made.
+- Rechecked the open issue inbox; no outstanding `[AGENT INBOX]` issue was present.
