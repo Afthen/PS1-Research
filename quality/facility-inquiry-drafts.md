@@ -46,7 +46,7 @@ BS Mechanical Engineering
 
 We are a four-member Bachelor of Science in Mechanical Engineering thesis group seeking a laboratory to characterize conditioned raw waste cooking oil (WCO) for a controlled burner/steam-expander study.
 
-Our required rheology measurement is **apparent dynamic viscosity as a function of shear rate and temperature**, not a single kinematic-viscosity value. The selected method is temperature-controlled rotational rheometry in steady-shear, controlled-rate mode, using coaxial-cylinder/concentric-cylinder (cup-and-bob) geometry as the starting configuration under ISO 3219-2:2021 and ISO 3219-3:2026 guidance.
+Our required rheology measurement is **apparent dynamic viscosity as a function of shear rate and temperature**, not a single kinematic-viscosity value. The selected method is temperature-controlled rotational rheometry in steady-shear, controlled-rate mode, using coaxial-cylinder/concentric-cylinder (cup-and-bob) geometry as the selected measuring geometry under ISO 3219-2:2021 and ISO 3219-3:2026 guidance.
 
 Please identify a DOST or OneLab member laboratory that can confirm all of the following:
 
