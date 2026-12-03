@@ -1359,3 +1359,14 @@ Two current journal records were examined after the previous source screen. DOI 
 **Correction:** The proposal now states that the same approved expander-inlet pressure/temperature/quality target is maintained within predeclared tolerances across temperature treatments, with actual values and deviations recorded. Steam mass flow is measured as a process response and is not assumed or forced to a common value unless the selected expander requires a separate fixed-flow operating constraint. The conceptual mechanism now links WCO temperature to combustion/boiler heat transfer and resulting steam mass flow at the common inlet-state target. If the inlet-state tolerance cannot be maintained, the run cannot be represented as a like-for-like common-state comparison; deviations must be handled under the predeclared acceptance rule.
 
 **Verification:** Cross-checked the introduction, conceptual framework, controlled-conditions table, procedure, quality-control list, methodology recommendations, and panel answer. This is a textual control/response clarification only; the actual expander map, feasible inlet-state tolerance, steam-flow meter, and pilot acceptance criteria remain facility-dependent and unverified. No Typst compilation or visual review was performed, consistent with issues #33 and #22.
+
+
+### M-178 — S3: Acknowledgment credited prospective external partners before contribution
+
+**Location:** Front matter, Acknowledgment.
+
+**Finding:** The prior wording thanked a prospective partner establishment and laboratory personnel whose cooperation was expected in the future. That could imply assistance had already been provided when no facility or laboratory arrangement was confirmed.
+
+**Correction:** Removed prospective external parties from the current acknowledgment. The text now recognizes guidance and support received during proposal preparation and states that external contributors will be acknowledged in the final manuscript only after their contributions are confirmed.
+
+**Verification:** Checked against issue #15 and the current facility status: no external inquiry, facility access, or laboratory service is claimed. Adviser identity and institutionally required acknowledgment wording remain for researcher confirmation. No Typst compilation or visual review was performed.
