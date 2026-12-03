@@ -12,7 +12,7 @@ The latest researcher deltas in issues #15, #28, and #32 have been acknowledged 
 
 The first-principles engineering direction is controlling: backwards compatibility is not a constraint. Derive the system from verified physical properties, supplier operating maps, and closed mass/energy balances; directly measure loaded-shaft torque and speed; and use configuration-specific performance maps with propagated uncertainty. Rheology method selection is an engineering decision, not a researcher preference: controlled-rate, temperature-controlled coaxial-cylinder rotational rheometry remains selected, with actual-circuit non-ignition validation required.
 
-The retired repository automation remains retired; no replacement or automatic branch-monitoring feature is active or planned. Historical issue comments, commits, and infrastructure failures remain provenance. The maintained project documents contain no active references to that retired feature. No external outreach, fabrication, apparatus operation, Typst validation, visual review, or merge to `main` is authorized by this reconciliation.
+The retired repository automation remains retired; no replacement is active or planned. Historical issue comments, commits, and infrastructure failures remain provenance. The maintained project documents contain no active references to that retired feature. No external outreach, fabrication, apparatus operation, Typst validation, visual review, or merge to `main` is authorized by this reconciliation.
 
 ## Current phase status — 4 December 2026
 
