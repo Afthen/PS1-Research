@@ -85,8 +85,9 @@ The selected rotational rheology service is unpriced and is excluded from all su
 | **Partial known-price allowance, excluding rheology** | **₱12,937.50** |
 | Selected multi-speed rotational rheology service | **TBD — required** |
 | Actual pump/filter/line/nozzle pressure–flow and gravimetric mass-flow validation at candidate WCO temperatures | **TBD — required; apparatus/instrumentation cost not included.** |
+| WCO density at each candidate temperature (calibrated pycnometer or validated density meter) | **TBD — required** | Required to convert gravimetric mass flow to volumetric flow using $Q = dot(m)/rho(T)$ for tube shear-rate, Reynolds-number, and hydraulic calculations. Ambient-temperature density is not a substitute. In-house measurement is acceptable only with a calibrated pycnometer and temperature-controlled bath; otherwise obtain an external quote. |
 
-The reserve is a budgeting allowance, not a supplier quote. The known-price allowance excludes the selected rheology measurement itself, required actual fuel-circuit pressure–flow/gravimetric validation, any high-shear follow-up, repeated independent-run characterization if required, insoluble-solids testing, possible ash analysis, facility/MOA costs, apparatus, fabrication, inspection, transport, and other project costs. It cannot be used to claim the project fits the ≤₱20,000 base-case target.
+The reserve is a budgeting allowance, not a supplier quote. The known-price allowance excludes the selected rheology measurement itself, required same-temperature WCO density measurements, actual fuel-circuit pressure–flow/gravimetric validation, any high-shear follow-up, repeated independent-run characterization if required, insoluble-solids testing, possible ash analysis, facility/MOA costs, apparatus, fabrication, inspection, transport, and other project costs. It cannot be used to claim the project fits the ≤₱20,000 base-case target.
 
 ### Three-temperature rheology requirement
 
