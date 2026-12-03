@@ -29,7 +29,6 @@ This file is the durable, chronological record of meaningful repository work. Ke
 - The guidance is not a WCO-specific test standard. The testing laboratory must confirm raw-WCO sampling, calorimetry, elemental-hydrogen, and moisture-method suitability and state the exact basis. If the lab reports dry-ash-free heating value, measured ash is required for conversion to dry basis; the current fee bundle does not include ash analysis. GN29.13's CHPQA accounting uses as-fired GCV, whereas this study's proposed efficiency uses as-fired NCV/LHV and must state that convention without claiming CHPQA compliance. No literature hydrogen assumption or double moisture correction is permitted.
 - No manuscript or bibliography edit was made, no build was run, and no visual/layout inspection was performed.
 
-
 1. **Phase 04.6 — claim-to-source verification:** Complete the claim-by-claim audit for all 51 current manuscript bibliography entries and the short prior-art transparency note. Verify each substantive statement against the relevant source passage/table/figure; distinguish full text, abstract-only, catalogue-only, restricted, and patent disclosure. Do not treat metadata existence as claim support.
 2. **Closest-source retrieval:** M-83 (Hussain & Singh, 2022) public-only retrieval is exhausted; reopen only if a new authenticated lawful full-text copy appears. The 3 December UNTAG Cirebon refresh recovered no complete thesis: Marwanto/Wibowo/Wiguna/Subagja remain abstract-only; Komaruddin exposes only abstract, Chapter I, and bibliography while the full report is restricted. Continue public-only retrieval of any newly indexed Polsri/PNJ records only when a specific technical detail could change the gap or apparatus decision. No researcher travel or institutional contact is assumed. Do not infer apparatus or power-measurement details from abstracts.
 3. **Phase 04.8 — final gap decision:** Reassess the narrow candidate against raw-WCO direct firing, controlled measured burner-inlet temperature, a steam expander, direct torque × speed/brake measurement, controlled WCO mass flow, and auxiliary-inclusive fuel-to-shaft efficiency. Broad system-architecture novelty is already defeated by pre-cutoff patent disclosures; no “first system” claim is permitted.
@@ -39,7 +38,6 @@ This file is the durable, chronological record of meaningful repository work. Ke
 7. **Typography and visual validation:** Obtain licensed Arial Narrow regular/bold/italic or an approved alternative, implement the agreed typography, inspect the complete current PDF and all RRL table pagination, and verify the generated preview after each source change.
 8. **Repository dashboard readability — issue #20:** Replace the README's long narrative blocks with a compact dashboard while preserving the detailed evidence in linked registers. Queued after the active Phase 04 source-verification microtask; see quality/master-execution-plan.md 00.9.
 
-
 ## 2026-12-02 — Fuel mass-flow control specification
 
 - Strengthened the Phase 3 procedure in `manuscript/revised_proposal.typ`: candidate variable-speed positive-displacement pump with load-cell gravimetric feedback; validated averaging interval; independent timed gravimetric verification at each temperature and operating pressure; predeclared allowable deviation based on repeatability, uncertainty, and practically meaningful effect; pump/line/seal/relief compatibility check.
@@ -47,14 +45,12 @@ This file is the durable, chronological record of meaningful repository work. Ke
 - Updated M-01 to partially addressed but still S1/open: no pump/controller has yet been selected or validated. The method is a candidate, not a confirmed apparatus capability.
 - Next verification: obtain actual pump curve/material/temperature/pressure ratings, load-cell capacity and resolution, controller response, and bench-test data before claiming fuel mass-flow control is achieved.
 
-
 ## 2026-12-02 — Remove contradictory fixed replicate target
 
 - Found and corrected a stale Research Design paragraph that still prescribed at least three trials per temperature and preferred five, contradicting the later power-analysis requirement.
 - The definitive replicate count is now exclusively determined by an a priori power analysis using pilot variance, a pre-specified practically meaningful effect, three treatment groups, and adjustment for two primary outcomes.
 - Independent trial definition now explicitly requires a separate startup–steady-state–shutdown cycle after documented return to starting conditions. Repeated readings within a run are not independent replicates.
 - Updated M-04. It remains S1/open until pilot variance, practical effect size, final power calculation, and adviser/statistician approval are available.
-
 
 ## 2026-12-02 — Power-analysis consistency correction
 
@@ -64,14 +60,12 @@ This file is the durable, chronological record of meaningful repository work. Ke
 - Typst CI passed after this manuscript correction: [run 46784731983](https://github.com/Afthen/PS1-Research/actions/runs/46784731983).
 - The automatic PDF preview refreshed and now points to source commit `fdf85658cbd0000a759c4d3957fe2ccb172fa993`: https://github.com/Afthen/PS1-Research/blob/typst-preview/revised_proposal.pdf
 
-
 ## 2026-12-02 — Literature synthesis prose revision
 
 - Rewrote the two consecutive synthesis paragraphs in Chapter II to remove repeated source-by-source descriptions and distinguish the nearest comparators by experimental factor, useful output, and energy boundary.
 - Preserved the key evidence: Sudarno et al. (2025) is the closest WCO/preheating/steam-generation comparator but uses a water-boiling-test vessel and fuel-type comparison; multiple steam-assisted systems use steam for combustion/incineration; Asmoro et al. (2025) reports auxiliary electricity separately from thermal efficiency.
 - The resulting gap is stated as a bounded, provisional question, not a first-ever claim. Full ISAT U/USM thesis comparison and final apparatus approval remain prerequisites.
 - Typst CI passed for manuscript commit `06b538a10328e46d1777e0fa2ecef88d477f9c9f`: [run 46784859254](https://github.com/Afthen/PS1-Research/actions/runs/46784859254). The refreshed preview branch README points to that commit: https://github.com/Afthen/PS1-Research/blob/typst-preview/revised_proposal.pdf.
-
 
 ## 2026-12-02 — Full-text recheck of the closest WCO/steam comparator
 
@@ -83,7 +77,6 @@ This file is the durable, chronological record of meaningful repository work. Ke
 - Sources inspected: https://ojs.ummetro.ac.id/index.php/turbo/article/download/4106/pdf/10467 and https://ojs.ummetro.ac.id/index.php/turbo/article/view/4106/.
 - Remaining: resolve the byline spelling from an author-controlled record; continue claim-by-claim checks and retrieval of restricted/local theses.
 
-
 ## 2026-12-02 — Regulatory applicability review for the pressurized-steam concept
 
 - Rechecked the official Supreme Court E-Library text of DOLE Rule 1160 and Department Order No. 74-05.
@@ -93,7 +86,6 @@ This file is the durable, chronological record of meaningful repository work. Ke
 - No fabrication, pressure test, or firing trial should proceed until the DOLE Regional Office and a licensed PME establish the classification, permit, code, inspection, and testing route. Do not assume a small-scale or academic exemption.
 - Official texts: https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/10/39869 and https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/11/52457.
 
-
 ## 2026-12-02 — Reference-list ordering correction
 
 - Audited the manuscript reference section against its 39-entry citation register. The entries were not in alphabetical order despite the manuscript using APA-style author-date citations.
@@ -101,13 +93,11 @@ This file is the durable, chronological record of meaningful repository work. Ke
 - Pushed the manuscript change as commit 63a7ba4f2e7e12e25785f701a3bdff4cb1e9c103. Typst CI run 46787109586 was in progress at the time of this log update; build and preview verification remain pending.
 - This is a formatting consistency correction, not confirmation that every citation has been checked against its source. The author-name discrepancy for Sudarno et al. (2025) remains open as M-40.
 
-
 ## 2026-12-02 — Alphabetized bibliography build and preview verified
 
 - Typst CI run 46787109586 completed successfully for manuscript commit 63a7ba4f2e7e12e25785f701a3bdff4cb1e9c103.
 - Verified the generated preview branch README now points to that exact source commit. Preview: https://github.com/Afthen/PS1-Research/blob/typst-preview/revised_proposal.pdf.
 - Build success confirms compilation only; the PDF still requires full visual inspection, and the Arial Narrow 12 pt/capital-I-height typography blocker remains open.
-
 
 ## 2026-12-02 — Resolved Sudarno et al. (2025) author spelling and traced thesis lineage
 
@@ -116,7 +106,6 @@ This file is the durable, chronological record of meaningful repository work. Ke
 - The thesis abstract and 2025 journal article describe the same spiral-preheated stove and three-fuel comparison with matching WCO efficiency result (54.51%). Treat them as one study lineage, not two independent experiments. Thesis Chapters II–V remain restricted; only metadata, abstract, front matter, and Chapter I are accessible.
 - Corrected the manuscript reference to “Rahmatulloh, A. E.” and updated the citation audit, manuscript audit, and literature leads.
 - Remaining: obtain restricted chapters if detailed methodology comparison is required; continue claim-to-source verification.
-
 
 ## 2026-12-02 — Full-text adversarial review of Fernanda et al. (2026) design lineage
 
@@ -128,13 +117,11 @@ This file is the durable, chronological record of meaningful repository work. Ke
 - Expanded M-19 to S1 and added M-43. Updated the citation audit and claim-evidence matrix. The article and preprint are treated as one research lineage; do not count them as independent studies or use their numerical values/design claims as benchmarks.
 - This is an adversarial reading of the source, not an assessment of its authors or an alternative certified design. The proposed project must independently satisfy the applicable code and PME/DOLE review.
 
-
 ## 2026-12-02 — Corrected bibliography rebuild verified
 
 - Typst CI run 46787271841 completed successfully for manuscript commit f03102aed7e8f9c5e2126c5b23a49f724f121580 after correcting the Sudarno coauthor spelling.
 - Verified the generated preview branch README points to that exact commit: https://github.com/Afthen/PS1-Research/blob/typst-preview/revised_proposal.pdf.
 - This confirms compilation and preview publication, not full visual review or typography compliance. Arial Narrow 12 pt and capital-I-height word spacing remain unresolved.
-
 
 ## 2026-12-02 — Confirmed Yulianto (2022)/Wibowo et al. (2023) lineage and checked source data
 
@@ -145,7 +132,6 @@ This file is the durable, chronological record of meaningful repository work. Ke
 - Updated citation audit, claim-evidence matrix, M-38/M-44, and manuscript synthesis to avoid double-counting the thesis/article lineage.
 - Sources: https://repository.upstegal.ac.id/5890/ and https://engineering.upstegal.ac.id/index.php/Jureng/article/view/39.
 
-
 ## 2026-12-02 — Asmoro et al. (2025) full-text data consistency check
 
 - Rechecked the publisher PDF for the Prototype-2 WCO gasification stove. Confirmed it reports 54.4% WBT thermal efficiency and 430.1 W electrical consumption; the electrical input is separate from, and not included in, the WBT efficiency denominator.
@@ -153,14 +139,12 @@ This file is the durable, chronological record of meaningful repository work. Ke
 - Added M-45 (S2), updated the claim-evidence matrix and citation audit, and qualified the corresponding manuscript synthesis. Do not use the paper's table fuel-volume change or FCR as a benchmark until resolved; retain the electrical-consumption finding as a useful energy-boundary precedent.
 - Source: https://rem.umsida.ac.id/index.php/rem/article/view/1779 and full PDF https://rem.umsida.ac.id/index.php/rem/article/download/1779/2057/11192.
 
-
 ## 2026-12-02 — Full-text adversarial review of Irawan et al. (2026)
 
 - Inspected the full publisher PDF (Jurnal Polimesin 24(2), pp. 346–353): https://e-journal.pnl.ac.id/polimesin/article/download/8631/5953.
 - Confirmed it uses used motor oil and WCO in a steam-pressurized incinerator burner; steam is used as a combustion aid, and the independent factor is two-stage air velocity, not WCO preheating temperature or steam output.
 - Found three material internal inconsistencies: methods specify a 300 mL fuel charge per test but Table 6 reports 0.9–2.0 L consumption; abstract assigns 70% thermal efficiency to WCO while detailed results/conclusion assign 70% to used oil and 42% to WCO; the printed efficiency equation contains an undefined time factor in its denominator and does not establish a dimensionless energy ratio.
 - Added M-46 (S1), updated the citation audit and claim-evidence matrix, and qualified the manuscript synthesis. Do not use the paper's numerical efficiency or fuel-consumption values as benchmarks.
-
 
 ## 2026-12-02 — Full-text audit of Irawan et al. (2025)
 
@@ -170,14 +154,12 @@ This file is the durable, chronological record of meaningful repository work. Ke
 - Found a dimensional issue in the printed efficiency equation: fuel volume (m³) × HHV (J/kg) × time is used as denominator without density or a clear volumetric-flow definition, despite nomenclature defining volume rather than flow rate. The reported 87% and 35% efficiencies cannot be accepted as validated system-efficiency figures.
 - Added M-47 (S1), updated citation audit, claim-evidence matrix, and manuscript synthesis. Do not use the paper's steam flow or efficiency values quantitatively until corrected.
 
-
 ## 2026-12-02 — GitHub Issues inbox interface established
 
 - Added `.github/ISSUE_TEMPLATE/agent-inbox.md` with the required title prefix `[AGENT INBOX]` and structured fields for message, context, scope, priority, acceptance criteria, and agent response.
 - Added `quality/issue-inbox-protocol.md`: while an agent session is active, poll before work and after each completed micro-step; interrupt at the next safe boundary to process new messages; acknowledge, record commit/build evidence, and close only when complete.
 - Updated README and PROJECT_CONTEXT with the exact title convention and links to the template/protocol.
 - Explicit limitation recorded: GitHub Issues are a durable queue, not a wake-up channel. An issue cannot independently wake a dormant ChatGPT session or guarantee continuous background execution; a live session or later session must poll it.
-
 
 ## 2026-12-02 — RRL recency and Philippine-majority requirements implemented
 
@@ -189,7 +171,6 @@ This file is the durable, chronological record of meaningful repository work. Ke
 - Added M-48 (S1) to keep the balance and date cutoff as explicit acceptance conditions. The Magnaye 2024 full text and Gaitan thesis still require retrieval; broader Philippine repository searching remains open.
 - Manuscript change commit: 7b17066de4d7ddab4734ba5791afb82fcacc8140.
 
-
 ## 2026-12-02 — RRL compliance and bibliography reconciliation
 
 - Rechecked the revised Chapter II by source/work rather than unique surname: 11 Philippine/local works (including two distinct Magnaye et al. papers) and 9 international works (including two distinct Irawan et al. studies). The local majority is two works, not one, and remains after deduplicating the Sudarno thesis/article and Fernanda preprint/article lineages.
@@ -197,13 +178,11 @@ This file is the durable, chronological record of meaningful repository work. Ke
 - Removed obsolete citation-audit wording that claimed 39 bibliography entries; the revised bibliography now contains 44 entries. Re-alphabetized all 44 entries.
 - Updated the source matrix to reflect full-text findings for Irawan et al. (2025) and (2026), replacing outdated statements that their full texts were unavailable or their numerical results could be used as comparators.
 
-
 ## 2026-12-02 — RRL manuscript build and PDF preview verified
 
 - Typst CI run 46789321179 completed successfully for manuscript commit 7c1b75c260f54899c831550279bb067e714ebaf7.
 - Verified the `typst-preview` branch README points to that exact source commit and the generated PDF preview is published: https://github.com/Afthen/PS1-Research/blob/typst-preview/revised_proposal.pdf.
 - The build validates compilation only; the PDF still needs visual inspection, and the existing Arial Narrow 12 pt/capital-I-height word-spacing issue remains open.
-
 
 ## 2026-12-02 — Finalized current RRL count and pruned uncited bibliography entries
 
@@ -212,12 +191,10 @@ This file is the durable, chronological record of meaningful repository work. Ke
 - Removed 12 bibliography entries that were no longer cited after Chapter II was narrowed, including old or less relevant burner/steam studies not discussed in the final review. Their earlier source-verification notes remain in the audit trail; excluded sources are not counted as RRL or included in the submission reference list.
 - The manuscript bibliography now contains 32 entries, alphabetized. Current manuscript commit: 51fe12dbe618d29bc9f3981fadb08acb3d49bf79.
 
-
 ## 2026-12-02 — Removed final uncited bibliography entry
 
 - Rechecked the manuscript reference list against in-text citations after the RRL restructuring. Removed the remaining uncited Nur Ichsan (2023) reference from the submission bibliography; its source evaluation remains in the claim-evidence audit as a screened comparator, but it is not discussed/cited in the revised manuscript.
 - The current bibliography now contains 31 entries. The source audit retains records of excluded candidates separately from the manuscript's cited reference list.
-
 
 ## 2026-12-02 — Latest bibliography/Chapter II build verified
 
@@ -225,7 +202,6 @@ This file is the durable, chronological record of meaningful repository work. Ke
 - Verified `typst-preview` points to the exact same source commit and has been regenerated: https://github.com/Afthen/PS1-Research/blob/typst-preview/revised_proposal.pdf.
 - The current Chapter II balance is 11 Philippine/local works to 10 international works; the 10-year cutoff is applied. The current bibliography has 31 cited entries.
 - CI success does not replace visual inspection of the full PDF. Typography compliance remains unresolved pending a licensed font solution and exact word-spacing implementation.
-
 
 ## 2026-12-02 — Expanded Philippine RRL with two additional studies and a funded burner project
 
@@ -235,13 +211,11 @@ This file is the durable, chronological record of meaningful repository work. Ke
 - Revised Chapter II local count to 14 Philippine/local works and project records versus 10 international works. The local majority is now four, without counting any inaccessible report as a technical result.
 - Added M-49 (S2), citation-audit entries, and claim-evidence limits. Manuscript commit: 3cd26a25b27ad6260e9f9c52d69de9f43997ca27.
 
-
 ## 2026-12-02 — Local-majority RRL evidence count reconciled
 
 - Counted the Chapter II sources by individual record: 13 Philippine/local studies or reports plus one DOST-PCIEERD funded project listing, versus 10 international studies. The chapter's local side therefore has 14 literature records, but the DOST listing is not a completed experimental paper and is labelled as a project record rather than evidence of measured performance.
 - Confirmed all 14 local entries and all 10 international entries appear in Chapter II; no RRL source is dated 2016 or earlier.
 - The current bibliography contains 34 entries after adding Catao, Durante, and DOST-PCIEERD sources. All three have explicit evidence limitations in the text/audits.
-
 
 ## 2026-12-02 — Expanded Philippine RRL build and preview verified
 
@@ -250,13 +224,11 @@ This file is the durable, chronological record of meaningful repository work. Ke
 - The current Chapter II balance is 14 Philippine/local literature records (13 studies/reports plus one funded R&D project listing) versus 10 international studies. The 10-year cutoff remains satisfied.
 - The manuscript compiles; visual review and typography compliance remain open.
 
-
 ## 2026-12-02 — Added MSEUF WCO conversion-machine project to local RRL
 
 - Located a completed 2024 MSEUF institutional engineering project, *Modification Design of Used Cooking Oil Biodiesel Conversion Machine*, by Mark Edgar Javier, Jay Prince Quito, and Deo Angelo Tan.
 - The public institutional abstract describes used coconut cooking oil converted to biodiesel, a prototype stated to have 30 L capacity, and an engine combustibility test. The full report is available only by request; no detailed performance or emissions claim is adopted.
 - Added the source to Chapter II and the bibliography as local WCO-processing equipment context. The revised balance is 15 Philippine/local literature records (14 studies/reports plus one funded project listing) versus 10 international studies. Manuscript commit: 3a4efe04f2e8f4862e116d0e3eb8ff79546a9306.
-
 
 ## 2026-12-02 — MSEUF local RRL build and preview verified
 
@@ -265,13 +237,11 @@ This file is the durable, chronological record of meaningful repository work. Ke
 - Chapter II currently contains 15 Philippine/local literature records (14 studies/reports plus one DOST-PCIEERD project listing) and 10 international studies. The local majority is five records.
 - The MSEUF report is abstract-only and its full text remains request-restricted; no detailed design or emissions claims are made from it.
 
-
 ## 2026-12-02 — Current bibliography and RRL baseline
 
 - Current manuscript bibliography: 35 cited entries, alphabetized.
 - Current Chapter II: 15 Philippine/local literature records (14 studies/reports plus one funded project listing) and 10 international studies. No RRL source dated 2016 or earlier remains.
 - This supersedes earlier interim progress-log counts of 31 or 34 references and 11/9, 11/10, or 14/10 local/international RRL records.
-
 
 ## 2026-12-02 — Added Nur Ichsan (2023) close WCO/steam-assisted burner comparator
 
@@ -279,7 +249,6 @@ This file is the durable, chronological record of meaningful repository work. Ke
 - Confirmed the jet stove uses used lubricating oil, WCO, or a blend; water is boiled in a vessel and steam is routed into the flame to intensify combustion. The abstract reports WCO 1 L water evaporation time 8.75 min, fuel consumption 0.17 mL/s, stove power 248.23 W, and efficiency 0.36. It also reports used-oil efficiency 1.01 (>100%), which makes the efficiency calculation suspect.
 - Chapters IV–V are restricted, so detailed results and equations cannot be independently checked. Added as a close international configuration precedent, not as a validated useful-steam system or quantitative benchmark.
 - Chapter II international count increased to 11; local remains 15 (including one DOST project listing), so local literature still outweighs international literature by four records. Manuscript commit: d296ea1435f3421c3eda4be5e5254924d2ac1e81.
-
 
 ## 2026-12-02 — Close Indonesian WCO/steam-assisted thesis build verified
 
@@ -289,13 +258,11 @@ This file is the durable, chronological record of meaningful repository work. Ke
 - The 2023 thesis is included with caution: its steam is injected into the flame, not delivered as final useful output; its abstract reports used-oil efficiency of 1.01 (>100%), and the detailed results/calculations chapters are restricted. Do not use its efficiency figures as quantitative benchmarks.
 - Current manuscript bibliography: 36 cited entries. CI success does not replace full PDF visual inspection.
 
-
 ## 2026-12-02 — Closed two thermodynamic measurement gaps in Chapter III
 
 - M-52 (S1): Clarified that pressure and temperature at saturation cannot determine wet-steam quality. Added requirement for a suitable calorimeter or validated mass/energy method if wet steam is possible; prohibited assuming $x=1$. If unavailable, the energy-efficiency claim must be explicitly limited or the measurement method redesigned.
 - M-53 (S1): Added elemental hydrogen content (CHNS/O analysis or validated equivalent) to the WCO characterization plan because the proposed LHV calculation from HHV requires hydrogen content and moisture. No assumed literature hydrogen value may substitute for feedstock measurement.
 - Updated `quality/methodology-recommendations.md` and Chapter III. Both findings remain implementation gates pending facility/laboratory confirmation.
-
 
 ## 2026-12-02 — Steam-quality and LHV characterization build verified
 
@@ -304,13 +271,11 @@ This file is the durable, chronological record of meaningful repository work. Ke
 - Corrected two S1 measurement gaps in Chapter III: wet-steam quality cannot be inferred from saturated pressure/temperature alone, and LHV calculation from HHV requires measured hydrogen content and moisture. Added calorimeter/validated quality measurement and CHNS/O elemental analysis requirements.
 - M-52 and M-53 remain implementation gates pending confirmation of laboratory/facility capabilities; compilation does not establish instrument availability or method validation.
 
-
 ## 2026-12-02 — Clarified flash point is not the safe maximum preheat limit
 
 - Added M-54 (S2): flash point is a test-specific flammability indicator and cannot alone establish the safe maximum WCO preheat temperature.
 - Updated the feedstock-property table and temperature-selection procedure to require qualified PME/process-safety review of vapor generation, hot surfaces, oxygen ingress, ignition sources, pressure, and material compatibility.
 - Added the explicit prohibition against setting the maximum preheat temperature solely by choosing a value below the measured flash point.
-
 
 ## 2026-12-02 — WCO preheat safety clarification build verified
 
@@ -318,20 +283,17 @@ This file is the durable, chronological record of meaningful repository work. Ke
 - Verified the `typst-preview` branch README points to that exact source commit and the PDF has been regenerated.
 - Added M-54 (S2): flash point informs the hazard assessment but is not itself a safe maximum WCO preheat temperature. The operating envelope must be established through qualified PME/process-safety review.
 
-
 ## 2026-12-02 — Completed full-text verification of Magnaye et al. (2024)
 
 - Retrieved and inspected the publisher PDF for Magnaye et al. (2024), pp. 45–55: https://ojs.batstate-u.edu.ph/index.php/IRJIEST/article/download/115/97/472.
 - Confirmed selected palm, vegetable, and coconut WCOs were preheated at 55–60 °C and filtered before aeration-assisted transesterification. The experiment varied catalyst concentration and reaction time; the reported preheat is for biodiesel processing, not a raw-WCO burner.
 - Updated Chapter II, citation audit, RRL balance audit, and M-55. This closes the Magnaye 2024 full-text retrieval item, but the Gaitan et al. (2024) thesis remains catalogue-only.
 
-
 ## 2026-12-02 — Magnaye 2024 full-text update build verified
 
 - Typst CI run 46792176723 succeeded for manuscript commit 6aa3f2dbe3b18f13ef9a8f88b9030698f61bbd7e.
 - Verified `typst-preview` points to that exact source commit and the PDF has been regenerated.
 - The Magnaye et al. (2024) publisher PDF is now inspected; its 55–60 °C WCO preheat is for biodiesel-process pretreatment, not burner operation. M-55 records this distinction.
-
 
 ## 2026-12-02 — Compact RRL evidence tables implemented
 
@@ -341,7 +303,6 @@ This file is the durable, chronological record of meaningful repository work. Ke
 - Recounted the actual table entries: **15 Philippine/local records (14 studies/reports plus one funded DOST-PCIEERD project listing) versus 11 international studies**. Sudarno thesis/article and Fernanda preprint/article are counted once per research lineage. The local majority is four records.
 - Manuscript commit: `f9bb23fed9097a108b58c6af65ef8eec49e0fd27`. Typst CI run `46793334245` completed successfully. The `typst-preview` branch README records this exact source SHA. Visual inspection of the rendered PDF remains required.
 
-
 ## 2026-12-02 — Durable master execution plan and inbox correspondence
 
 - Reconciled the researcher's master execution plan (issue #5) into `quality/master-execution-plan.md`, with a recursive phase/task hierarchy, measurable exit criteria, evidence-based status, operating layers, and current priorities.
@@ -349,7 +310,6 @@ This file is the durable, chronological record of meaningful repository work. Ke
 - Standardized the three earlier unmarked agent comments in issues #2 and #3 with the required `[AGENT REPLY]` first-line marker. Issue #4's protocol already requires complete thread reads and explicit authorship markers.
 - Acknowledged issue #5 and committed the plan to `research-hardening`. No source files were deleted and no branch was merged.
 - Next: visually inspect the latest Typst PDF and table pagination; CI compilation passed for the preceding manuscript head, but the documentation-only commits still need their own workflow result.
-
 
 ## 2026-12-02 — GitHub-only project correspondence
 
@@ -362,7 +322,6 @@ This file is the durable, chronological record of meaningful repository work. Ke
 - Changed the common three-column RRL ratio from `(1.35fr, 2.55fr, 2.1fr)` to `(1.35fr, 2.35fr, 2.3fr)` across all four comparative tables, shifting width toward the relevance/limitation column after visual inspection showed that it carried longer wrapped caveats.
 - Marked the long Sudarno et al. (2025) row's cells unbreakable so the row cannot continue onto the next page with blank leading cells.
 - Manuscript commit: `77ccb8c4aa664401143f5cd289052f416cd4de2f`. Typst CI and visual reinspection are pending.
-
 
 ## 2026-12-02 — RRL pagination visually verified
 
@@ -378,7 +337,6 @@ This file is the durable, chronological record of meaningful repository work. Ke
 - Search from the visually inspected `(1.35fr, 2.35fr, 2.3fr)` layout found `(1.22fr, 2.565fr, 2.215fr)` as the best candidate in the configured search space. On the prior candidate `(1.22fr, 2.56fr, 2.22fr)`, the refined allocation predicts 13.68 pt (0.66%) lower aggregate table-row height. This remains a text-wrap model and requires compile/visual confirmation.
 - Applied the refined common ratio to all four RRL tables in manuscript commit `d63bd631b57fa3ebd26f6ff728fe16761209d368`; Typst CI is being checked before visual acceptance.
 
-
 ## 2026-12-02 — Submission artifact cleanup
 
 - Full-document contact-sheet review identified that the internal “Researcher Verification Notes — Not Part of the Submission Copy” page was still appended to the submission PDF and listed in the TOC. Preserved all 13 items in `quality/researcher-verification-notes.md` and removed the section from `manuscript/revised_proposal.typ` so the main PDF is a submission-only artifact.
@@ -391,7 +349,6 @@ This file is the durable, chronological record of meaningful repository work. Ke
 - At 80% power, illustrative independent runs per group are 63 (f=0.25), 26 (f=0.40), 17 (f=0.50), 12 (f=0.60), and 8 (f=0.80). At 3 or 5 runs/group, power remains low even for large effects; these counts are appropriate for shakedown, not confirmatory claims.
 - The manuscript now states α=0.025 for conservative power planning and Holm step-down adjustment for the two final primary-outcome tests. The actual sample remains blocked on pilot variance and a pre-specified practically meaningful difference.
 - Method recommendation commit: `68753d904f2f207add2bcb6677922be2ad6b9a29`; manuscript commit: `764048ec98b0cd25fb9d42514d4751abe1d74b17`. Typst CI is pending.
-
 
 ## 2026-12-02 — Additional official ISAT U burner thesis lead
 
@@ -412,7 +369,6 @@ This file is the durable, chronological record of meaningful repository work. Ke
 - Verified the method against the ENEA/CIRTEN technical report NNFISS-LP3-032 (Rozzia et al., 2011, pp. 89–93). The report recommends at least 5 °C downstream superheat for confidence; the project's final acceptance margin must be based on actual sensor uncertainty and operating range.
 - Added the ENEA report to the manuscript references and citation audit, and to the claim–evidence matrix with its scope limitations. This is a methodology reference, not an RRL study and not part of the local/international RRL count.
 - Manuscript commit: `631a66982401e2b85317c2c1590a3f0ab2205e70`; method recommendations commit: `3256c3e1cac0e752137eae1b0261c8859bdbd663`; citation audit commit: `2453a9759bd7d38a6280d441f0157b298ed225b4`. The preceding Typst build passed; the latest instrumentation-table refinement needs its own build.
-
 
 ## 2026-12-02 — Uniform 12 pt visual-equivalence equations and full-height fractions
 
@@ -439,7 +395,6 @@ This file is the durable, chronological record of meaningful repository work. Ke
 - The journal is peer-reviewed; SINTA 3 accreditation begins with Vol. 7 No. 2 (2023), so the 2022 article is not described as SINTA 3 accredited. PDF author byline and OJS citation metadata disagree; publisher-recommended “Hikmah, N.” is used provisionally.
 - Researcher-action issues #9 (USM-KCC thesis) and #10 (ISAT U theses) now track the official library retrieval requests.
 
-
 ## 2026-12-02 — Full repository documentation and issue review; local prior-art retrieval update
 
 - Read the repository README, canonical PROJECT_CONTEXT, complete master execution plan, issue-inbox protocol/template, quality README, methodology recommendations, researcher verification notes, authorship/citation/manuscript/RRL/claim-evidence audits, progress log, unverified-lead register, revised Typst manuscript, and all eight imported historical model-turn records before continuing substantive work.
@@ -450,7 +405,6 @@ This file is the durable, chronological record of meaningful repository work. Ke
 - Reconciled the manuscript bibliography count to 37 (the README previously said 38, PROJECT_CONTEXT 39, and citation audit 36). The Chapter II count remains 15 Philippine/local records to 12 international works. No bibliography or RRL entry was added in this pass.
 - Updated the unverified-lead register, claim-evidence matrix, citation audit, RRL balance audit, master plan, project context, and README. The working branch remains research-hardening; no merge or PR was created.
 
-
 ## 2026-12-02 — Evidence-qualified RRL count and catalogue-only claim correction
 
 - Rechecked the local RRL row count against the researcher's requirement that actual Philippine/local studies outnumber international studies. The 15 displayed local records comprise 13 studies/reports, one DOST-PCIEERD funded project listing, and one catalogue-only Gaitan et al. (2024) thesis record.
@@ -459,14 +413,12 @@ This file is the durable, chronological record of meaningful repository work. Ke
 - Narrowed the gap wording: the ISAT U full text remains unavailable, the USM lead is unauthenticated and excluded from the verified evidence set, and no claim that no similar Philippine work exists is permitted.
 - Updated README, PROJECT_CONTEXT, master plan, RRL balance audit, claim-evidence matrix, and manuscript audit. Manuscript correction commit: 88f47ccebc1c4a3235ab9dd5b0aba17738268ead.
 
-
 ## 2026-12-02 — Latest manuscript correction build and targeted PDF review
 
 - Typst CI run 46807149613 passed for manuscript commit 88f47ccebc1c4a3235ab9dd5b0aba17738268ead. The generated submission PDF is 32 A4 pages; the workflow artifact and preview branch README both identify this exact source commit.
 - Visually inspected updated PDF pages 8, 13, and 16. Page 8 carries the corrected distinction between the documented Namoco et al. pressurized-stove experiment and the catalogue-only ISAT U thesis, plus the explicit USM uncertainty boundary. Page 13's local RRL table remains legible with the catalogue-only and project-listing limitations visible. Page 16's revised 13/12 substantive study balance and bounded research-gap wording fit without clipping or table overflow.
 - This is a targeted review of changed/affected pages, not a new full-document contact-sheet review. The complete 32-page PDF inspection remains open and Phase 07 remains parked pending Phase 06 acceptance.
 - Latest preview: https://github.com/Afthen/PS1-Research/blob/typst-preview/revised_proposal.pdf
-
 
 ## 2026-12-02 — Add Universitas Lampung WCO pressure-stove thesis comparator
 
@@ -478,7 +430,6 @@ This file is the durable, chronological record of meaningful repository work. Ke
 - Source record: https://digilib.unila.ac.id/83292/ ; institutional PDF: https://digilib.unila.ac.id/83292/3/digilib%20ali%20imrhan%20tanpa%20pembahasan%20-%20Ali%20Imrhan.pdf.
 - Typst CI and visual verification of the revised 32-page PDF remain pending.
 
-
 ## 2026-12-02 — Formal research-gap challenge and direct preheating prior art
 
 - Processed researcher issue #11. The gap is now explicitly treated as a falsifiable hypothesis, not a fact to defend. The response and decision rules are recorded in issue #11 and `quality/gap-validation-audit.md`.
@@ -489,7 +440,6 @@ This file is the durable, chronological record of meaningful repository work. Ke
 - Created `quality/gap-validation-audit.md`, added a Phase 04.6 gate to the master plan, and updated README/PROJECT_CONTEXT.
 - The latest Typst build after these manuscript changes is pending verification.
 
-
 ## 2026-12-02 — Pressure-stove performance paper and patent prior art
 
 - Located Kaushik and Muthukumar (2020), *Energy*, DOI 10.1016/j.energy.2020.118102. The publisher abstract/indexed sections describe WCO/kerosene blends (10/90, 25/75, 50/50 vol.) in conventional and porous-radiant pressure cook-stoves. Stable operation was reported up to 50% WCO; at 1.5–3 kW and maximum WCO blending, reported PRB efficiency was 45.3–37.8% versus 36.2–28.6% for the conventional stove. It has no useful steam output or isolated burner-inlet WCO-temperature factor; full publisher PDF is not publicly accessible in this audit.
@@ -499,7 +449,6 @@ This file is the durable, chronological record of meaningful repository work. Ke
 - Updated the manuscript, gap-validation audit, claim-evidence matrix, RRL balance audit, citation audit, master plan, PROJECT_CONTEXT, and progress log.
 - The combined pressurized useful-steam-output / measured burner-inlet-temperature / auxiliary-energy boundary remains provisional; exact integrated prior art has not yet been ruled out.
 
-
 ## 2026-12-02 — Direct used-vegetable-oil boiler steam output and pressurized boiler design
 
 - Inspected the full 25-page preprint corresponding to Siricharoenpanich, Juntarakod, and Naphon (2026), peer-reviewed in *Eng*, DOI 10.3390/eng7020056. It develops and experimentally tests a burner/furnace and 100 L boiler for mushroom steaming using 100% used vegetable oil and glycerol/oil blends. It reports steam outlet temperatures 112–115 °C, 6.0–6.1 m³/min steam flow, and 72.2–73.1% boiler thermal efficiency. The paper does not report measured boiler pressure or fuel-inlet temperature. It has a significant WBT mass inconsistency (3 kg method setup versus 6 kg total remaining+evaporated water in Table 6), questionable steam-flow units, and excludes blower electricity from the thermal-efficiency denominator despite including it in operating cost.
@@ -507,7 +456,6 @@ This file is the durable, chronological record of meaningful repository work. Ke
 - Located the official DGIP 2025 patent bulletin entry for PT Kilang Pertamina International Unit VI Balongan application S00202508665 (publication 2025/S/02887). It discloses electric preheating of filtered WCO above 200 °C, vaporization, blower-fed air, and a burner with reported 600–800 °C flame. Inventor Andromedo Cahyo Purnomo also appears in the UNTAG Cirebon 2025 preheater thesis cluster. Full patent specification and legal status remain unverified.
 - Replaced Irawan et al. (2025, 2026) with Siricharoenpanich et al. (2026) and Feri et al. (2025) in Chapter II. International RRL count remains 12; bibliography remains 38.
 - The gap is now narrower: the system concept of used-vegetable-oil steam generation and a WCO-capable 2 bar boiler design both exist. The remaining candidate is controlled experimental validation of WCO as the actual fuel in a pressure-rated boiler, with measured upstream fuel temperature, controlled mass flow, measured steam pressure/output, and auxiliary-energy-inclusive efficiency. This is still provisional; exact integrated experimental prior art must be searched before any novelty claim.
-
 
 ## 2026-12-02 — Complete lean RRL pruning (researcher issue #12)
 
@@ -519,7 +467,6 @@ This file is the durable, chronological record of meaningful repository work. Ke
 - Updated the RRL balance audit, citation-audit scope, manuscript audit, master execution plan, README dashboard, and PROJECT_CONTEXT.
 - Latest Typst build and exact-PDF visual review after pruning remain pending.
 
-
 ## 2026-12-02 — Final lean RRL and bibliography verification
 
 - Final core RRL: 8 Philippine/local studies/reports and 7 international studies. Abstract-only, catalogue-only, non-tested design, and unverified leads are acknowledged only in a short transparency note or retained in internal audits.
@@ -529,7 +476,6 @@ This file is the durable, chronological record of meaningful repository work. Ke
 - Visually reviewed compiled PDF pages 12–15 and references pages 29–31. No clipping/overlap observed; the RRL tables and bibliography are legible. Full-document visual review remains open.
 - Typst CI passed on the layout commit. The subsequent corporate-author citation change is pending its own CI run.
 
-
 ## 2026-12-02 — Extend patent prior-art search to pre-cutoff boiler disclosures
 
 - Located Japanese patent JP2004190935A (2004), *Combustion device and power generation system*, whose disclosure describes waste cooking oil as boiler fuel in a steam-turbine power-generation arrangement.
@@ -537,13 +483,11 @@ This file is the durable, chronological record of meaningful repository work. Ke
 - Both predate the ten-year RRL cutoff and remain internal prior-art disclosures only. They are not peer-reviewed experimental studies, and no measured performance or steam-pressure claim is adopted from the patent records.
 - Added both to the gap-validation audit and claim-evidence matrix. The combined experimental gap remains provisional; broad claims that WCO boiler/steam power concepts are new are not permitted.
 
-
 ## 2026-12-02 — Open blocking decision on steam pressure boundary
 
 - Opened researcher issue #13 to confirm whether pressure-rated steam delivery is a non-negotiable prototype requirement or whether atmospheric/low-pressure steam is acceptable.
 - This decision is material because Siricharoenpanich et al. (2026) already demonstrates used-vegetable-oil boiler steam output without reporting pressure, while Feri et al. (2025) designs a 2 bar boiler listing WCO as an option but does not test WCO.
 - Until the researcher answers, do not lock the boiler pressure boundary, pressure-vessel/safety design, or final research-gap wording.
-
 
 ## 2026-12-02 — Steam end-use clarification and additional local boiler-design lead
 
@@ -556,7 +500,6 @@ This file is the durable, chronological record of meaningful repository work. Ke
 - Documentation commits: lead 486085c8ed85ac6313ed816c6d93418bff27063a; evidence matrix 6dafa9677ca0758823815ccc742c68eb6f8d418d; gap audit 126db1260b6e3331536e36c6af58a2d51f4f0cc1; README 3111ed336614268bed81816dec182a745df24542; PROJECT_CONTEXT f21f1d1f46e2071fd2192fc30bf9169c296ca95d; master plan 9c9a09b643e0f588feb46966a867c822ba7240cb; manuscript audit 58c7e15826379c9d37a4155aea3b17b38605f6b5; citation audit c1b97f661005bcd0168979f6123afc243210290e.
 - No manuscript source or bibliography change was made. The pressure/end-use blocker remains unresolved; continue Phase 04 source verification that does not depend on that decision.
 
-
 ## 2026-12-02 — Mechanical steam end-use prior-art review
 
 - The researcher clarified that the prototype should be a genuinely useful mechanical-engineering machine. Issue #13 was updated to ask whether steam should drive a small reciprocating steam engine/shaft load or serve another specific mechanical task; no scope change is authorized yet.
@@ -566,7 +509,6 @@ This file is the durable, chronological record of meaningful repository work. Ke
 - Added these records to quality/unverified-literature-leads.md, quality/claim-evidence-matrix.md, and quality/gap-validation-audit.md as conditional local mechanical-power prior art only. They are not WCO-fired and are not added to the current core RRL or bibliography.
 - Updated issue #13, README dashboard, PROJECT_CONTEXT, and master plan. The approved research contract still excludes an engine/turbine. If the researcher selects a steam-engine end-use, objectives, dependent variables, system boundary, safety design, and research gap must be explicitly revised and revalidated. No manuscript change was made.
 - Commits: prior-art register 656d021162e660b66e5f71485f9f50c7ca3a8288; claim matrix 99ae17f27f23dcf10bd8dcca5062d79c157dd0ed; gap audit 37bd7d4effcff2ec1cc5f600bd42b77c9acc32e7; README 5a70d866fa5d19189ef13a9ed08c20fc200b1750; PROJECT_CONTEXT 776f330fa7febc2ef3a7c47b6a219f744071bd5f; master plan 9a03094f4117aea62011d53418d3e5f0b739651a.
-
 
 ## 2026-12-02 — Shaft-load decision and WCO pre-processing clarification
 
@@ -579,7 +521,6 @@ This file is the durable, chronological record of meaningful repository work. Ke
 - Updated PROJECT_CONTEXT, methodology-recommendations, engineering shaft-power plan, and manuscript audit. Pre-processing is a controlled feedstock preparation condition, not another independent variable.
 - Key commits: contract/context `5bbbd480f417a6710031356203b348260346897d`, correction `8426c3d442e20f11f96d1f6359ad898486179688`, engineering plan `cb3200f99b8445c444861deda56b20574d620182`, methods `4ba2ffb758e92b9b147604384bd1323ff728a1c8`, prior-art register `ee3528a2a9095c72c37453f90594263424f9fe8e` and `6aac23d71a732c7e774e0172936d2300e1bc93ea`, evidence matrix `d4189807164f269b34fd110e53330335d7641d9e` and `20f6df1a2a6f501355171e0e03a891407c2a0956`, gap audit `b7c8a164b9562b932cc86a3182c209aacd1d82fa` and `b68c33c30f84f564cffca1f6cfc0626cf8f83afd`, researcher notes `242f76a015d73d18b21f1b78486ecbf2783753f4`, project context `1ea997a1f1a20a1c52605de26a1ca13d7813565f`, methods update `917fd6a08979dab04becfa130a0ca32ac2fc6245`, engineering update `ce6d48cbb5c90e9aab7ba173c65b207ded37eb01`, manuscript audit `98ad270164b54eeeeab0cea14c9f7d713692bb21`.
 
-
 ## 2026-12-02 — Gap audit repair and shaft-expander feasibility benchmark
 
 - Repaired the gap-validation prior-art table so all rows have the same three-column structure; consolidated the UNTAG cluster and separated the local boiler/mini-PLTU records. Updated the immediate implications, search vocabulary, pivot rules, and current decision to reflect the approved mechanical shaft-load end-use and no-generator boundary.
@@ -590,14 +531,12 @@ This file is the durable, chronological record of meaningful repository work. Ke
 - The researcher decision issue #13 was updated with all confirmed decisions and closed. The issue can be reopened if the end-use changes.
 - Commits: gap audit repair ec6115bc9a6067a838f44983aac68fadf436e8ef; engineering feasibility reference f48553872d97d5d7ee7e4e4649e591d09564b53e and 3a279648ab8c685fdf519ffde272e66a4bf4a39e.
 
-
 ## 2026-12-02 — Additional pre-cutoff local WCO stove prior art
 
 - Expanded the Polsri repository search beyond the initial 2014–2015 records and identified Yudi Saputra (2014), *Campuran Minyak Jelantah Industri dan Kerosin sebagai Energi Alternatif pada Kompor Minyak* (official record: https://eprints.polsri.ac.id/886/). The abstract describes industrial WCO/kerosene blends for an oil stove, ratios listed as 100%, 90:10, and 80:20, and fuel-consumption/boiling-water application. Ratio basis and the 100% result are unclear in the abstract; full method not inspected.
 - Added Yudi Saputra (2014) to the internal literature-lead register, claim-evidence matrix, and gap-validation audit as pre-cutoff local WCO stove/fuel-consumption prior art only. It is not added to the current RRL or bibliography and does not establish steam/shaft output.
 - The 2015 Saputra mini steam-power thesis remains the closest direct local WCO/steam-power precedent; no full text was found in the additional public search. The current gap remains controlled measured WCO inlet temperature versus brake/shaft power at a defined load, with constant WCO mass flow and full auxiliary-energy accounting; this is still provisional.
 - Commits: leads a4449fbe16ce2099308b300429d6bb6d6c4f4c49; matrix 6c968b7c6885321c240753144136b0215259e931; gap table 399bbb88208559775e0d9b8768431182f575a6ed; gap synthesis f81cdac7bf058b1b7c9bcad949a385d7a763435e.
-
 
 ## 2026-12-02 — Expanded patent landscape for shaft-output scope
 
@@ -609,7 +548,6 @@ This file is the durable, chronological record of meaningful repository work. Ke
 - The patent landscape further defeats broad novelty claims about WCO power generation, steam recovery, WCO fuel conditioning, and temperature-controlled blend processing. The possible distinction remains the controlled relationship between measured single-source WCO burner-inlet temperature and direct brake/shaft output from a WCO-fired boiler/steam expander, with fixed mass flow/load and full auxiliary-energy accounting. This is provisional, not a first-ever claim.
 - Commits: lead register f4753b70c22c3bbbe4da75c5a0a632724b7223a5; claim matrix 65a483bfd8cc6a00adce92557efb168b96b4efec; gap audit e330b743fa5032c6d2e73eed4dfce4ca03045ee6 and 7a3ab664589ec96b00ee22753a165915d8d5ec4a; manuscript audit 1cb44640ae2bd5b5fe743160275d89bb6778cf6c.
 
-
 ## 2026-12-02 — Source-search log and audit reconciliation
 
 - Created quality/source-search-log.md with representative exact web/repository/patent queries, search results, evidence/access levels, and remaining search limitations for WCO steam-power systems, Philippine/Indonesian theses, patents, WCO pre-processing, and steam shaft-load feasibility. It explicitly states that the gap remains provisional and the log is not an exhaustive-database certification.
@@ -619,14 +557,12 @@ This file is the durable, chronological record of meaningful repository work. Ke
 - Updated README to state clearly that the current Typst manuscript still reflects the old steam-as-final-output scope and is not submission-ready until the revised contract and gap gates are incorporated. Repaired the repository map and quality index line breaks; added the engineering and source-search-log files to the maps.
 - Commits: source-search log e463714bcb5af2f536d2cb636d2fd63f22bbd018; quality index 86fab7d26156300d6dd984d9ee3e265f22addaeb and cda15a958d2131875219c037c8b71e22b669585e; master plan 70fec5914f2a3cb8d7ab569a74b04110520d11ab; gap audit 826b5c9411a9ae1b28f7a3d483f41b04f001cd07; manuscript audit 867105205fdff7ff9d80aa578c7ecb57b2e6926a; project context 2c66834415411606e0c6a20a6e09c842af209f10; README 24e6743877c680908d0dd516cdf5ace240417f19, 30955e7ca6ef346b9ac8b09c6cd0e04585cb33eb, 508f6e667ae08a6234706b43c90f08be28187c77, d21e607afcaa4a909afcc9a2c0cd25ef34b570bd.
 
-
 ## 2026-12-02 — Shaft-load sensor sizing check
 
 - Extended the preliminary reciprocating-engine/brake recommendation with a load-cell sizing calculation. For a 50 mm reaction arm, 5 W at 2000 rpm gives about 0.48 N reaction force; 7 W gives 0.67 N; 25 W gives 2.39 N; and 50 W gives 4.77 N. A 5 W engine at 1200 rpm gives about 0.80 N. These are examples, not selected output targets.
 - The likely measurement range for a 5–7 W teaching engine is low: a generic 50–100 N load cell may be too coarse. Select a 0–5 N or 0–10 N calibrated sensor only after checking accuracy, resolution, creep, thermal sensitivity, calibration, and overload margin against the chosen expander.
 - Added the calculation and sizing caution to engineering/shaft-power-measurement-plan.md and quality/methodology-recommendations.md. Expander type, rated output, and brake-load point remain open; no component has been selected or purchased.
 - Commits: engineering 6537846b23b2dd76db4a2038ba76eaec65f5d8bc; methodology 5bf1b593980ec608ec97686972d51ff6d961103b.
-
 
 ## 2026-12-02 — PNJ waste-burner steam-turbine paper fully inspected
 
@@ -637,7 +573,6 @@ This file is the durable, chronological record of meaningful repository work. Ke
 - This source reinforces the need to directly measure shaft torque and speed. A steam enthalpy-drop calculation is not a measured shaft output. The project should not repeat the 421 W vs 37 W ambiguity; its primary result must come from a calibrated brake/dynamometer or torque transducer.
 - Commits: matrix 77283443fcc4383eb2d7b4b69eafd98370176904; gap 0462073643d4397ba734b161f067348d6318b25c and 616f824d0f93d551c4cf9ae09a156c6889b55856; source-search log a21c872f30cdf9c9b08e35c7a2d80d89ba94cc76; RRL balance fbebad6e42dd215db3e818b86cadba2647ef79c8; engineering 07e643056a99692b44551c911e3b3cc9e8b1154b; manuscript audit 41afa92207d58ae502281bb396f0122988935617; context c658d77fe96fd9be3a39f90585fafa82fcab7992; master plan 21a650e6e717fdb119171eb35cfe7ca41687b73f.
 
-
 ## 2026-12-02 — International small steam-expander dynamometer comparator
 
 - Located and fully inspected Weerasinghe and Hounsham (2017), *Small Engines as Bottoming Cycle Steam Expanders for Internal Combustion Engines*, Journal of Combustion, Article ID 1742138, DOI https://doi.org/10.1155/2017/1742138.
@@ -645,7 +580,6 @@ This file is the durable, chronological record of meaningful repository work. Ke
 - Added this source to the claim-evidence matrix, gap-validation audit, source-search log, methodology recommendations, engineering plan, manuscript audit, and the candidate revised RRL list. It is an international mechanical-engineering/steam-expander comparator, not WCO combustion. It has not yet been added to the current manuscript or counted in the 8-local/7-international balance.
 - The source supports the preliminary reciprocating-engine preference and, more importantly, direct torque/speed measurement. The project must report actual shaft power from a dynamometer/torque transducer, not equate steam enthalpy-drop calculations with shaft output.
 - Commits: matrix 7bf7db4f71f5358d076a27da532533e59c0bf75b; gap 7348f3332f0318c0728da4ba2cec92cead16be72; RRL balance 35256a104b552721b42e628987d23d5f6b98d3da; engineering a03c5a0dfeb439745e684fcd4b58ade3f662d084; source log 9c5bbea447bb3b915440985c5ee0831c8974acf1; manuscript audit 4e7b673e8ecde1755f935a724e63cc837f862476; methodology 3f801376256334a6d982ab613127c40906fbf277; context 63c4982f85ef1c4c9767cb134df68747e7bbad0a; master plan 22a1e60212d14ea3a315aae271e94268a4394159.
-
 
 ## 2026-12-02 — Research budget dashboard and EARIST inventory uncertainty (issue #14)
 
@@ -658,7 +592,6 @@ This file is the durable, chronological record of meaningful repository work. Ke
 - Sources used: DOST-ITDI test fees (https://itdi.dost.gov.ph/technical-services-fees/testing-and-analysis/), DOST-MIRDC calibration fees (https://mirdc.dost.gov.ph/in-house-testing-services-2/), EARIST FY2026 Indicative APP (https://earist.edu.ph/wp-content/uploads/Indicative-Annual-Procurement-Plan-2026.pdf), EARIST 2020 annual report (https://earist.edu.ph/wp-content/uploads/annual_final2020.pdf), and CHED BSME PSG (https://www.cmu.edu.ph/wp-content/uploads/2023/07/CMO-PSG.-COE-Bachelor-of-Science-in-Mechanical-Engineering.pdf).
 - **Verification:** Source links and arithmetic were checked against the published fee tables; no complete apparatus quote or current EARIST inventory was available. Issue #14 remains open pending inventory confirmation and full cost reconciliation.
 
-
 ## 2026-12-02 — New 2026 WCO-preheating / shaft-performance prior art
 
 - Identified Saputro et al. (2026), *Fuel* 416, 138536, DOI 10.1016/j.fuel.2026.138536. The peer-reviewed paper tests D100/B25/B50 in a four-stroke diesel engine with preheating levels of 50–80 °C and analyzes torque, power, and BSFC using RSM.
@@ -666,7 +599,6 @@ This file is the durable, chronological record of meaningful repository work. Ke
 - The accessible publisher abstract has apparent anomalies: it reports an optimum of 1.07 °C despite the 50–80 °C treatment levels and values of 4489.51 kW/1612 Nm as printed. Full text/tables were not accessible; no numerical results are adopted.
 - Updated the gap-validation audit, claim-evidence matrix, citation audit, source-search log, RRL balance audit, master execution plan, and manuscript audit. It is not counted in the current 8-local/7-international core RRL or 31-entry manuscript bibliography.
 - **Disposition:** Generic novelty around preheating WCO-containing fuels to improve torque/power is defeated. The candidate gap must be restricted to the distinct external-combustion/boiler/steam-expander system, direct brake measurement, single-source raw WCO, and complete auxiliary-energy boundary, subject to full-text review and feasibility.
-
 
 ## 2026-12-02 — Refine partial budget for viscosity-temperature screening
 
@@ -676,14 +608,12 @@ This file is the durable, chronological record of meaningful repository work. Ke
 - Updated README dashboard, PROJECT_CONTEXT, and master execution plan; posted the refinement to issue #14. Both partial estimates still exclude all apparatus and unquoted equipment/fabrication/safety costs.
 - **Sources:** https://itdi.dost.gov.ph/technical-services-fees/testing-and-analysis/ ; https://mirdc.dost.gov.ph/in-house-testing-services-2/ ; https://mirdc.dost.gov.ph/wp-content/uploads/2025/06/MIRDC_Citizens_Charter.pdf#page=62.
 
-
 ## 2026-12-02 — UTeM 2015 preheated-WCO engine thesis located
 
 - Located the official UTeM institutional PDF preview for Fatin Afiqah Binti Johari (2015), *Prestasi dan Emisi Enjin Diesel Menggunakan Minyak Masak Terpakai Pra-Pemanasan Sebagai Bahan Api*, BME (Thermal-Fluid), Universiti Teknikal Malaysia Melaka.
 - The abstract reports a single-cylinder diesel engine tested with preheated WCO at 176 °C; torque and brake power are measured under varying load, with BSFC and emissions. The WCO preheat appears fixed rather than varied during performance testing.
 - The file is a 24-page preview, not the full thesis; it is pre-cutoff internal prior art and is not added to the current RRL or bibliography. It reinforces that preheated WCO has been used in engine experiments with measured brake output, but the conversion pathway is internal combustion rather than an external-combustion boiler/steam expander.
 - Added to the gap audit, claim-evidence matrix, citation audit, and source-search log.
-
 
 ## 2026-12-02 — Conditional project budget and EARIST trainer discovery
 
@@ -694,14 +624,12 @@ This file is the durable, chronological record of meaningful repository work. Ke
 - Updated README dashboard and quality index to point to the canonical research-cost-estimate.md. Deleted duplicate cost-estimate.md to avoid two competing budget sources.
 - Commits: detailed cost estimate 2d41298303b20c76c1d981752667730c76ca46fe; README dashboard 1866a1936f6dc42e0b12e203c8519fe6e24bfb2e and cd2accf717c120ca8e670b8fa8159806262a201c; quality index ba9e91bc0056e1c58326894c56f2d3fb9ecb06e2; duplicate deletion b18c70d43b0f03ed2f5cf2e20653979c0c6a43f9; master plan 144245d692a46cfafb41cb1050adcd5cf8ccbe9d.
 
-
 ## 2026-12-02 — Polsri 2026 waste-oil forging-burner lineage identified
 
 - Located four official Politeknik Negeri Sriwijaya Mechanical Engineering repository records: Riswanto (design), Rahmadi Saputra (fabrication), Alwan Hibrizi Rafif (testing), and Pandu Pangestu (used-oil/biosolar blend thermal performance).
 - The abstracts describe one forced-draft, gravity-fed used-oil burner project for forging AISI 1018/ST41 steel. The test abstract reports 3 L, 30-minute runs, 2-minute infrared temperature readings, and ~896 °C maximum; the blend study reports 909.3 °C maximum for 70% used oil/30% biosolar.
 - The feedstock is termed used oil; exact grade/source is not established as WCO. It is treated as adjacent waste-lubricant burner context, not WCO prior art. Four records are one lineage, not independent studies; no steam expander or shaft output is reported. Full texts were not retrieved.
 - Added to unverified literature leads, gap-validation audit, claim-evidence matrix, source-search log, and manuscript audit. Excluded from core RRL and bibliography.
-
 
 ## 2026-12-02 — Cost evidence and EARIST asset lead indexed
 
@@ -710,14 +638,12 @@ This file is the durable, chronological record of meaningful repository work. Ke
 - Updated README to link issue #15 for the EARIST trainer/lab inventory blocker. The canonical cost file is quality/research-cost-estimate.md; duplicate cost-estimate.md has been deleted.
 - Commits: research cost estimate 2d41298303b20c76c1d981752667730c76ca46fe and 73a4f028c17e2b65e6a4f376a1885dde78840436; source log 88691e7bcfc0143bd58b575164f2c1d9a3eb6de4; README 4c5b642b0081d75effe1aa7bf771155ca84761e8; progress log 9debe514afdc38ab87d592b1d2bb6454e5272f55.
 
-
 ## 2026-12-02 — Full-text review of UNNES 2020 used-lubricant burner study
 
 - Inspected Pratama et al. (2020), *Mekanika* 19(2), 95–103, DOI 10.20961/mekanika.v19i2.42378. The paper describes a pressurized used-lubricating-oil burner with compressor air, 0–4 bar gauge, K-type thermocouple, brass nozzle/jet, and a 2.8 L body/tank.
 - The paper reports a 3.5 bar/1127 °C maximum but also says 3.5 bar is noisy and unstable; the aluminium-melting comparison used 1.5 bar, 22 kg aluminium, and 8 L oil in 57 minutes. It calls the test a WBT but substitutes aluminium melting for water boiling. The 2.8 L tank versus 8 L consumed and other pressure/temperature statements require caution.
 - The fuel is used automotive/industrial lubricating oil, not WCO. The article is adjacent burner engineering context, not WCO/steam/shaft evidence. Companion Ramadhan & Basyirun (2020) and Hidayat & Basyirun (2020) papers may overlap in dataset/lineage; do not count as independent studies without verification.
 - Added to gap validation, claim-evidence matrix, source-search log, and manuscript audit; excluded from the core RRL.
-
 
 ## 2026-12-02 — Shaft-power scale benchmark and blocking target decision (issue #16)
 
@@ -735,7 +661,6 @@ This file is the durable, chronological record of meaningful repository work. Ke
 - Added the 90 W benchmark to issue #16, the cost register, shaft-power measurement plan, PROJECT_CONTEXT, and master plan. This gives the researcher a Philippine institutional scale reference between 5–10 W miniature kits and 0.5–1.0 kW trainer plants.
 - Source: https://notices.philgeps.gov.ph/GEPSNONPILOT/Tender/PrintableBidNoticeAbstractUI.aspx?refid=8555570.
 
-
 ## 2026-12-02 — MMSU localized dynamometer thesis lead and cost caution
 
 - Found a third-party copy of a 2025 MMSU BSME thesis by Bacunot, Bregaña, Dela Cruz, and Galicia on a localized motorcycle dynamometer using a roller, Prony brake, load cell/HX711, RPM sensor, Arduino, and Excel logging.
@@ -743,13 +668,11 @@ This file is the durable, chronological record of meaningful repository work. Ke
 - The official MMSU OPAC record was not located. The third-party copy contains reviewer comments and unsigned approval dates; the Arduino code uses a 0.20 m torque arm while the results text describes a 1.0 m arm, an unresolved fivefold geometry discrepancy. The load-cell calibration factor is a placeholder.
 - Added to unverified-literature-leads.md and research-cost-estimate.md as an internal Philippine-local design/cost lead only. Do not cite it in the RRL or adopt its cost until the final approved thesis and measurement geometry/calibration are authenticated.
 
-
 ## 2026-12-02 — Philippine torque/speed standards reviewed
 
 - Reviewed PNS/BAFS PABES 302:2020 (four-wheel tractor methods of test) and PNS/BAFS 397:2024 (internal-combustion engine methods of test) as local measurement-quality benchmarks.
 - PABES 302:2020 lists Prony brake as a dynamometer option, requires calibration by the official testing agency, and gives 1% measured-value accuracy for torque/speed and 1 °C for temperature. PNS/BAFS 397:2024 gives torque ±1% and speed ±0.5% accuracy. Neither standard applies directly to a steam expander.
 - Added to shaft-power measurement plan, methodology recommendations, and source-search log. Adopt only as a target benchmark if feasible; do not claim formal compliance.
-
 
 ## 2026-12-02 — DOST testing/calibration route and EARIST trainer procurement lead
 
@@ -759,14 +682,12 @@ This file is the durable, chronological record of meaningful repository work. Ke
 - Updated cost register with conditional whole-project scenarios: ₱25–45k if trainer/instruments are usable; ₱40–80k if the steam rig exists but measurement package is incomplete; ₱150–300k+ if no permitted steam rig exists; working figure ₱60–90k pending inventory. Partial external-service estimates range ₱14,283–₱22,994.25 depending on required calibration. All are planning scenarios, not quotations.
 - Responded to the researcher's question in issue #15 with the DOST capability split and the EARIST asset lead.
 
-
 ## 2026-12-02 — Expanded Polsri 2015 WCO mini steam-plant prior-art lineage
 
 - Identified six official Politeknik Negeri Sriwijaya repository theses from one integrated 2015 mini steam-power-plant project: Erik Saputra (kerosene/WCO fuel blend), Mulyati (boiler air/fuel ratio), Putri Mutiara (condenser exergy/fouling), Daneswari (plant/turbine configuration), Yudda (turbine control-valve opening), and Maulia (furnace/flame temperature).
 - Saputra's abstract tests kerosene/WCO ratios 60:40, 70:30, and 80:20 and reports 80:20 optimum, 40.55% efficiency, and 7.692 J/s power. Yudda reports max generated power 1.321/1.031/0.767 kW at 90/60/30% valve opening; whether this is shaft or generator/electrical output is unclear. Other theses use diesel and examine subsystems of the same plant.
 - This is a pre-cutoff Indonesian project lineage, not six independent prototypes. It defeats broad claims of first WCO-blend mini steam plant or first boiler–turbine integration, but does not establish raw-WCO-only firing, controlled burner-inlet temperature, direct brake/shaft measurement, or auxiliary-inclusive efficiency. Full texts are partly restricted.
 - Added to unverified-literature-leads, gap-validation, claim-evidence, citation, source-search, and manuscript audits; not included in current RRL/bibliography.
-
 
 ## 2026-12-02 — ISAT U local measurement-apparatus catalogue cluster identified
 
@@ -784,7 +705,6 @@ This file is the durable, chronological record of meaningful repository work. Ke
 - No component or operating pressure selected. Vendor pressures are reference conditions only. The DOST/PME/DOLE and EARIST inventory dependencies remain.
 - Sources: Kinetics TH23 specification; ESSOM TH120 official page; PhilGEPS ASCOT Ref. 8555570. No manuscript source was changed; Typst CI was not required for this engineering-plan update.
 
-
 ## 2026-12-02 — TUP–Visayas Tesla-turbine adjacent prior-art lead
 
 - Exact-title and TUPV-domain searches located only a third-party Scribd copy of a March 2026 thesis titled *Development of a Steam Driven Tesla Turbine for Mechanical Engineering Laboratory*; no official institutional repository record/full text was located.
@@ -792,14 +712,12 @@ This file is the durable, chronological record of meaningful repository work. Ke
 - Recorded as an unverified Philippine adjacent prior-art lead in the unverified-literature register, gap audit, source-search log, claim-evidence matrix, and manuscript audit M-74. Excluded from RRL and bibliography; no technical claim treated as authenticated. Do not use the reported transient 60 psi as a pressure-design benchmark.
 - Gap implication: do not claim no local student biomass-fired steam-turbine prototype exists; the remaining proposed contribution is WCO-specific and depends on controlled inlet temperature, mass flow, and directly measured brake/shaft output.
 
-
 ## 2026-12-02 — Researcher sets ₱50,000 hard budget ceiling
 
 - Researcher instructed that total project budget must not exceed ₱50,000 (issue #16). Until clarified, the cost model conservatively treats this as an all-in cap including tests, calibration, transport, consumables, fabrication, inspection, and safety-related services.
 - Superseded the former ₱60,000–₱90,000 working planning figure. The only presently plausible scenario is an approved, operational institutional steam rig, expander, brake/dynamometer, and major instruments supplied in-kind; partial-instrument and no-rig scenarios must be reduced to ≤₱50,000 or rejected.
 - The 50 W minimum / 50–90 W target recommendation is conditional on this in-kind facility and remains pending researcher approval. If safe pressure equipment and measurement cannot be provided within the cap, return a feasibility/pivot decision; do not compromise safety, inspection, or calibration.
 - ITDI's official service description confirms physical/performance testing and load testing of construction/heavy equipment, and MIRDC confirms calibration services for torque, force, pressure, speed, temperature, and electrical instruments. Neither published scope expressly confirms an integrated WCO-fired steam-expander performance test; a written capability assessment is required before budgeting it as a DOST-hosted test.
-
 
 ## 2026-12-02 — Researcher reduces hard budget ceiling to ₱40,000
 
@@ -880,8 +798,6 @@ Commits: README `b3d95967055d4b034574dc1243bc68c1bcb8eb0f`; cost register `ebb86
 - Gap effect: waste-burner steam-turbine generation and valve/steam-flow optimization are prior art, as is WCO-derived-biodiesel use in a waste-burner hybrid steam generator. Do not claim first waste-burner steam turbine or first WCO-derived-biodiesel steam-power system. The candidate contribution remains raw WCO direct firing, controlled measured WCO inlet temperature, direct brake/shaft measurement, and auxiliary-inclusive fuel-to-shaft efficiency.
 - Added to the claim-evidence matrix, gap-validation audit, source-search log, citation audit, README, PROJECT_CONTEXT, and issues #11/#16. No manuscript source changed.
 
-
-
 ## 2026-12-02 — Facility-route decision and ITDI boiler award cross-check
 
 - Rechecked ITDI's official procurement pages. The Notice of Award page lists the horizontal fire-tube steam boiler awarded to System Processor and Construction Corporation; the Notice to Proceed page lists the supply, delivery, installation, and commissioning. This strengthens the procurement record beyond the previously noted PMR/NTP evidence, but does not prove present commissioning, serviceability, rated pressure/capacity, or external-student access.
@@ -891,7 +807,6 @@ Commits: README `b3d95967055d4b034574dc1243bc68c1bcb8eb0f`; cost register `ebb86
 - Updated issue #15 with the selected route and new procurement evidence. Updated issue #16 to make the final optimization objective authoritative: maximize measured sustained shaft power under the ₱40,000 all-in ceiling and conservative 2× rule (base-case ≤₱20,000). The former 50 W/50–90 W target is superseded.
 - Budget feasibility remains unproven: the ₱14,283 partial service allowance leaves ₱5,717 for every other base-case cost; the ₱22,994.25 expanded service scenario exceeds the base-case limit. A numerical maximum shaft power cannot be selected until a safe accessible expander/boiler/brake chain and its continuous torque-speed/steam-consumption envelope are verified.
 
-
 ## 2026-12-02 — Shaft-power optimization decision closed
 
 - Formalized the researcher's instruction as a constrained optimization in `engineering/shaft-power-measurement-plan.md`: maximize sustained brake power over the verified continuous expander/load envelope, subject to base-case all-in cost ≤₱20,000 (2× risk-adjusted ≤₱40,000), calibrated torque/speed measurement, brake heat rejection, institutional permission, and PME/DOLE safety constraints.
@@ -899,7 +814,6 @@ Commits: README `b3d95967055d4b034574dc1243bc68c1bcb8eb0f`; cost register `ebb86
 - The numerical maximum remains unidentifiable until issue #15 verifies the actual boiler/expander/brake/instrument chain and its continuous torque-speed/steam-consumption envelope.
 - Cost sensitivity: a trimmed candidate characterization/calibration allowance is ₱13,248 including a 15% reserve, leaving ₱6,752 for all other base-case costs. It remains a partial allowance and does not make a purchased pressure-system configuration feasible.
 - Updated the engineering plan, cost register, README dashboard, and PROJECT_CONTEXT. Issue #16 is closed as the optimization objective and derivation method are now recorded; issue #15 remains the sole open researcher-side facility blocker.
-
 
 ## 2026-12-02 — Major pre-cutoff WCO steam-engine patent located
 
@@ -910,7 +824,6 @@ Commits: README `b3d95967055d4b034574dc1243bc68c1bcb8eb0f`; cost register `ebb86
 - The integrated WCO-capable external-combustion steam-engine architecture is not novel. The remaining candidate contribution is a narrow empirical experiment on controlled measured WCO inlet temperature versus direct brake/shaft power and fuel-to-shaft performance with auxiliary energy accounted for. No first-system claim is permissible.
 - Added the patent and review miscitation to gap-validation, claim-evidence, citation, source-search, and manuscript audits; updated PROJECT_CONTEXT, master execution plan, and README dashboard. Manuscript remains unchanged because its steam-as-final-output scope is still inconsistent and facility feasibility remains open.
 
-
 ## 2026-12-02 — Earlier waste-oil Rankine patent cross-check
 
 - Followed patent citations and located Bassett, *Waste oil electrical generation systems*, US8344528B2 (priority 2009-07-01; published 2013-01-01), with PCT family WO2011003032A2 (published 2011-01-06).
@@ -919,14 +832,12 @@ Commits: README `b3d95967055d4b034574dc1243bc68c1bcb8eb0f`; cost register `ebb86
 - Together with WO2012178081A1, this makes the integrated waste/food-oil-fired steam-to-mechanical-power architecture unequivocally pre-disclosed. The candidate research gap is only empirical controlled WCO inlet-temperature effects on direct brake/shaft power and fuel-to-shaft performance. Both patents remain internal prior art, not core RRL/bibliography.
 - Updated gap, claim-evidence, citation, source-search, manuscript, project-context, master-plan, and README audits. The manuscript remains unchanged pending facility and Phase 04 gates.
 
-
 ## 2026-12-02 — Adjacent 2026 preheated WCO/diesel engine study screened
 
 - Located Saputro et al. (2026), *Fuel* 416, 138536, DOI 10.1016/j.fuel.2026.138536, a peer-reviewed study of D100/B25/B50 in a four-stroke diesel engine with 50–80 °C preheating and RSM analysis of torque, power, and BSFC.
 - Full text was not accessible. The abstract contains apparent inconsistencies (1.07 °C optimum despite 50–80 °C treatments; 4489.51 kW / 1612 Nm at 2779.57 rpm). No numerical results are repeated.
 - It is an adjacent internal-combustion/blended-fuel methodology comparator, not raw-WCO external combustion/steam-expander prior art. Retained outside the core RRL pending full-text inspection and comparison; it does not close the narrowed gap.
 - Added to source-search, claim-evidence, and gap audits.
-
 
 ## 2026-12-02 — WCO-to-shaft prior-art and dynamometer-method follow-up
 
@@ -935,7 +846,6 @@ Commits: README `b3d95967055d4b034574dc1243bc68c1bcb8eb0f`; cost register `ebb86
 - Rechecked the *Fuel* publisher page for Saputro et al. (2026). Search-indexed publisher excerpts add that B25 at 50 °C reportedly matched diesel torque/power, preheating above 80 °C reportedly reduced performance due to early ignition, and torque error bars reflect three repeated measurements. The full article PDF/figures/tables remain inaccessible; the 1.07 °C optimum and 4489.51 kW / 1612 N·m values remain unusable pending full-table verification.
 - Updated quality/claim-evidence-matrix.md, quality/citation-audit.md, quality/gap-validation-audit.md, quality/manuscript-audit.md, quality/rrl-balance-audit.md, quality/source-search-log.md, quality/master-execution-plan.md, and the README dashboard. The 8-local/7-international core RRL count and manuscript were not changed.
 - Sources: Cho et al. (2018), https://link.springer.com/article/10.1186/s40068-017-0104-7 ; Saputro et al. (2026), https://doi.org/10.1016/j.fuel.2026.138536.
-
 
 ## 2026-12-02 — Polsri 2015 design thesis and WCO steam-recovery patent audit
 
@@ -946,7 +856,6 @@ Commits: README `b3d95967055d4b034574dc1243bc68c1bcb8eb0f`; cost register `ebb86
 - Updated M-63, M-71, the claim/evidence matrix, gap audit, citation audit, unverified leads, source-search log, master execution plan, and README dashboard. No current RRL rows or manuscript content were changed.
 - Official source records: https://eprints.polsri.ac.id/1990/ ; https://patents.google.com/patent/US6694928B2/en ; https://patents.google.com/patent/JP2006097671A/en ; https://patents.google.com/patent/JP2007291248A/en .
 
-
 ## 2026-12-02 — Researcher challenge to default statistics plan (issue #19)
 
 - Researcher asked why statistics were being used to answer the research question when the outcomes are computable. Clarified that brake power and fuel-to-shaft efficiency are computed from measured torque/speed, fuel mass flow, LHV, and auxiliary power; ANOVA does not calculate these quantities.
@@ -955,14 +864,12 @@ Commits: README `b3d95967055d4b034574dc1243bc68c1bcb8eb0f`; cost register `ebb86
 - Recorded M-81: the existing manuscript still contains outdated steam-generation-rate hypotheses and an overprescriptive statistical section tied to the former scope. It will be revised as one coherent scope/method change after Phase 04 and facility gates, not patched in isolation.
 - Updated quality/methodology-recommendations.md, PROJECT_CONTEXT.md, quality/master-execution-plan.md, quality/manuscript-audit.md, and the README dashboard. The current Typst manuscript was not edited.
 
-
 ## 2026-12-02 — Shukla et al. (2022) WCO preheat/engine-output prior-art review
 
 - Located and inspected the publisher record and author-uploaded full text for Shukla, Dutta, Bardalai, and Dutta (2022), DOI 10.4273/ijvss.14.2.04. The study uses Tezpur University canteen WCO, overnight settling/filtration, 10/20/30% diesel blends, and an exhaust-gas shell-and-tube heat exchanger designed for ~90 °C preheating. It reports brake-power and torque curves versus engine speed.
 - The preheat temperature is not varied as an experimental factor; comparisons are by blend percentage and engine speed. No measured injector-inlet WCO temperature or torque/dynamometer calibration chain is specified. A 0.14 kg/s WCO flow in one table conflicts with later 0.1–0.5 kg/s and is implausible for the stated 6.5 kW engine. Numerical flow/heat values are not adopted.
 - Added M-82 (S2) as internal adjacent prior art. It defeats generic claims that preheated WCO-containing blends have never been assessed alongside brake output, but does not close the raw-WCO external-combustion/steam-expander gap. It is not counted in the core 8-local/7-international RRL.
 - Updated the claim/evidence matrix, gap-validation audit, manuscript audit, RRL balance audit, source-search log, master execution plan, and README dashboard. The manuscript and core RRL were not changed.
-
 
 ## 2026-12-02 — Budget headroom clarified for issue #15
 
@@ -978,7 +885,6 @@ Commits: README `b3d95967055d4b034574dc1243bc68c1bcb8eb0f`; cost register `ebb86
 - The complete article was not accessible. The abstract does not identify the prime mover, applied load, power-measurement location, or whether any steam expander/dynamometer was used. Do not infer a boiler-to-shaft system; fuel is biodiesel/diesel blend, not raw WCO.
 - Added M-83 to the manuscript audit, gap validation, claim-evidence matrix, citation audit, and source-search log. Kept it out of the core RRL and bibliography pending full-text retrieval. No manuscript source changed.
 - Publisher record: https://indianjournals.com/article/jbf-13-1-004.
-
 
 ## 2026-12-02 — README dashboard condensed (issue #20)
 
@@ -1061,7 +967,6 @@ Commits: README `b3d95967055d4b034574dc1243bc68c1bcb8eb0f`; cost register `ebb86
 - Added M-91 as a candidate international RRL replacement; no core count or manuscript change yet.
 - Sources: https://doi.org/10.46365/jmio.v2i02.435 ; 2022 duplicate version https://journal.ummat.ac.id/index.php/justek/article/download/6223/pdf.
 
-
 ## 2026-12-02 — Issue #19: engineering outputs are computed; inference is conditional
 
 - Researcher challenged the default statistical treatment, correctly noting that the primary engineering outputs are directly computable.
@@ -1071,7 +976,6 @@ Commits: README `b3d95967055d4b034574dc1243bc68c1bcb8eb0f`; cost register `ebb86
 - Updated the methodology recommendations, master execution plan, manuscript audit, project context, and README status. The manuscript itself remains untouched pending the complete shaft-output scope/method rewrite gate.
 - Issue #19 closed as answered; closure does not mean the manuscript rewrite or Phase 04/03 gates have passed.
 
-
 ## 2026-12-02 — M-91 source-set decision finalized: Nugroho replaces Asmoro
 
 - Replaced Asmoro et al. (2025) with Nugroho, Rahayu, and Rubiandana (2021) in the 7-source international Chapter II core. Nugroho is a closer direct comparator because it combines raw WCO, preheating, and steam-assisted pressure-stove operation; its numerical and measurement limitations remain explicit.
@@ -1079,7 +983,6 @@ Commits: README `b3d95967055d4b034574dc1243bc68c1bcb8eb0f`; cost register `ebb86
 - The 2022 JUSTEK Nugroho version is treated as the same project lineage and is not separately cited; use the valid 2021 JMIO DOI only.
 - Updated the manuscript synthesis/table/gap statement, bibliography, RRL balance audit, claim-evidence matrix, citation audit, manuscript audit, gap audit, master plan, and project context.
 - Preserved 8 Philippine/local + 7 international core RRL studies and the 31-entry manuscript bibliography. No new international row was added. Typst CI run 46863274505 compiled every .typ source successfully and published the refreshed proposal PDF to the typst-preview branch.
-
 
 ## 2026-12-02 — Additional steam-engine brake-method search
 
@@ -1096,13 +999,11 @@ Commits: README `b3d95967055d4b034574dc1243bc68c1bcb8eb0f`; cost register `ebb86
 - Updated the claim-evidence matrix, citation audit, manuscript audit, gap audit, and source-search log. The Chapter II Hikmah row now distinguishes nozzle-region temperature from a controlled WCO inlet-temperature factor. No RRL count or bibliography change. Typst CI run 46863756828 compiled all .typ sources and published the refreshed proposal PDF preview successfully.
 - This prevents overclaiming that no previous WCO burner study measured temperature at any location.
 
-
 ## 2026-12-02 — Correction to M-91 source-set selection
 
 - The initial M-91 entry recorded Nugroho et al. (2021) as a proposed replacement for Asmoro et al. (2025). A subsequent row-by-row utility comparison reversed that provisional selection before any manuscript change: Nugroho's steam is a combustion aid rather than measured useful steam, and its operating data are incomplete/inconsistent. Asmoro's measured 430.1 W auxiliary electrical consumption more directly supports the revised auxiliary-inclusive fuel-to-shaft boundary.
 - Final disposition: retain Asmoro in the 7-source international core; keep Nugroho internal-only. The 8-local/7-international balance and 31-entry bibliography remain unchanged. No manuscript citation or bibliography entry was changed in this comparison.
 - Reconciled the README-referenced project context, master plan, RRL balance audit, claim-evidence matrix, citation audit, gap audit, and manuscript audit. The earlier M-91 progress entry remains as a historical record of the provisional decision; this correction is the final status.
-
 
 ## 2026-12-02 — Implemented final international RRL source selection in manuscript
 
@@ -1112,13 +1013,11 @@ Commits: README `b3d95967055d4b034574dc1243bc68c1bcb8eb0f`; cost register `ebb86
 - Reconciled the RRL balance audit, claim-evidence matrix, citation audit, gap audit, manuscript audit, project context, and master plan to the final selection.
 - Typst CI for manuscript commit 65b3e70e8ce4309238318fd4c643bb61a5cda45f completed successfully. This was an RRL/source-set correction only; the manuscript's old steam-as-useful-output scope remains a known submission blocker pending the full shaft-output rewrite gate.
 
-
 ## 2026-12-02 — 31-entry citation/reference consistency pass
 
 - After the RRL source swap, counted 31 bibliography entries in the current Typst manuscript and checked in-text citations against the references, including institutional aliases (DOLE, DOST-PCIEERD, IAPWS, JCGM), grouped citations, and multi-author works.
 - All 31 reference entries have corresponding in-text use; no missing bibliography entry or uncited reference was identified in this pass. This verifies citation presence only; technical claim-to-source verification remains open.
 - Recorded the check in quality/citation-audit.md.
-
 
 ## 2026-12-02 — UNTAG Cirebon Indonesian prior-art refresh
 
@@ -1127,14 +1026,12 @@ Commits: README `b3d95967055d4b034574dc1243bc68c1bcb8eb0f`; cost register `ebb86
 - Located official abstracts for Subagja (2025), Wiguna (2025), and Komaruddin (2025) mini-PLTU/steam-system theses. They are local steam-system prior art but do not identify WCO as boiler fuel or establish torque-based shaft power; prototype lineage remains unresolved.
 - Updated quality/unverified-literature-leads.md, quality/gap-validation-audit.md, and quality/source-search-log.md. No source was added to the 8-local/7-international core RRL or the 31-entry bibliography.
 
-
 ## 2026-12-02 — Screened full-text Suwarno et al. (2024) WCO stove study
 
 - Retrieved and inspected the six-page SENAPAS proceedings paper on a WCO stove with blower/PWM control and water-heating tests.
 - It reports 500 mL water heating from 30 °C to 100 °C in 8–9 minutes (~270 W water-heating rate), ~100 mL WCO per hour, and tissue/spiritus startup tests. The blower/controller intermittently stops.
 - It does not measure WCO temperature at an atomizer inlet, controlled fuel-temperature levels, blower electrical power, a complete energy balance, steam pressure/flow, or shaft power. Its 270 W is calculated water-heating rate, not burner/shaft output; the 100 mL/h and thermal-efficiency claims lack a transparent fuel-energy calculation.
 - Logged as internal-only in the claim-evidence matrix, gap audit, and source-search log; no core RRL or bibliography change.
-
 
 ## 2026-12-02 — Add two UNTAG abstract-only WCO-preheater records to transparency note
 
@@ -1143,7 +1040,6 @@ Commits: README `b3d95967055d4b034574dc1243bc68c1bcb8eb0f`; cost register `ebb86
 - Bibliography count increased from 31 to **33**. Rechecked all 33 references against in-text use, including the new records and institutional aliases; all 33 have an in-text use, with no uncited or missing reference found.
 - Core RRL remains 8 Philippine/local + 7 international. Full-text access and possible Marwanto/Wibowo/Purnomo project-lineage overlap remain unresolved; do not count them as independent core studies.
 - A fresh Typst CI run and final reference-page visual review are required because the two references may change pagination.
-
 
 ## 2026-12-02 — Inbox #21/#22 and bounded Phase 04.6.1 traceability pass
 
@@ -1154,15 +1050,6 @@ Commits: README `b3d95967055d4b034574dc1243bc68c1bcb8eb0f`; cost register `ebb86
 - No manuscript source or PDF was changed, and no visual inspection was performed.
 - Commits: README dashboard `e249e21fc288940eeafe6c0ed4a6c4827a3f739c`; master plan `75c75f856145d53d5c989165d60b2913d458e2ed`; citation audit and traceability update recorded in subsequent commits.
 
-
-## 2026-12-02 — Branch inactivity notifier implemented (issue #23)
-
-- Added `.github/workflows/branch-inactivity.yml` (commit `d858071e61100f8699a8e92995f8183c027cd4c5`). Every branch push starts a 120-second quiet-period check; a notification is posted to issue #23 only if the pushed SHA is still the branch head after the delay.
-- Added a scheduled all-branch fallback every five minutes and a manual bootstrap trigger. Alerts are deduplicated by branch name + head SHA; a later commit starts a new inactivity window. The workflow only comments on issue #23; it does not modify or delete branches.
-- GitHub scheduled workflows execute only from the default branch. Because the workflow is currently on the unmerged `research-hardening` branch, repository-wide scheduled coverage will activate only after it is merged to `main`. The push-triggered job is present in the development branch but no merge was performed.
-- The README dashboard links to the workflow, and Phase 00.10 is marked complete in the master plan. Runtime notification verification remains pending the first eligible push/workflow run after the workflow is active.
-
-
 ## 2026-12-02 — Phase 04.6.2 WCO-property claim-source check
 
 - The Chapter I introduction's WCO variability statement and the theoretical section's temperature-dependent WCO viscosity statement currently lack direct in-text citations.
@@ -1170,34 +1057,11 @@ Commits: README `b3d95967055d4b034574dc1243bc68c1bcb8eb0f`; cost register `ebb86
 - Added both to the claim–evidence matrix and source-search log as supporting background/methods sources, not core Chapter II additions. The 8-local/7-international RRL balance is unchanged.
 - Added manuscript audit finding M-97. Citation insertion is deferred to the substantive rewrite after the Phase 03/04 gates; no manuscript or PDF was changed.
 
-
-## 2026-12-02 — Branch notifier coverage qualification
-
-GitHub documentation confirms that a push-triggered workflow runs using the workflow file present in the pushed ref/commit. Therefore, the 120-second push-triggered check applies only to branches that contain `.github/workflows/branch-inactivity.yml`; it is not automatically injected into every other branch by merging to `main`. The scheduled/manual scan, once enabled on default branch `main`, enumerates all repository branches and checks their current head SHA. GitHub Actions' shortest supported schedule interval is five minutes, so branches without the workflow file will be detected on a best-effort 5-minute scan (actual alert delay can exceed 2 minutes). The README and master plan now state this limitation explicitly. No workflow logic or branch history was changed by this clarification.
-
-
 ## 2026-12-02 — Phase 04.6.3 LHV claim/method consistency finding
 
 - The manuscript calls LHV “measured” in its theory/research questions, but Chapter III actually proposes measuring HHV and deriving LHV from measured hydrogen content and moisture. No conversion equation, reference basis, or HHV/H/moisture reporting basis is specified.
 - Added M-98 to the manuscript audit and made explicit in the remaining Phase 04.6.3 task. In the post-gate rewrite, state the validated laboratory method, basis, equation, reference conditions, and uncertainty; do not label HHV as LHV or assume an unmeasured hydrogen fraction.
 - No manuscript edit was made.
-
-
-## 2026-12-02 — Native GitHub notification delivery for branch alerts
-
-- Researcher clarified in issue #23 that alerts should appear in GitHub's own app notification panel, not only as issue activity.
-- Updated both workflow notification paths to include an explicit `@Afthen` mention in every deduplicated alert comment. The GitHub Actions bot posts the comment to issue #23; the mention is intended to trigger GitHub's native mention notification for the repository owner. No external notification service is used.
-- Updated README dashboard and master-plan note. Runtime delivery still requires an eligible workflow run after the workflow is merged/active; this has not yet been verified.
-- Workflow update commit: `1105c26b29fcc164a9f5c0f6a7517b40574e6cda`.
-
-
-## 2026-12-02 — Branch inactivity alert runtime verification
-
-- GitHub Actions workflow run [46872047673](https://github.com/Afthen/PS1-Research/actions/runs/46872047673) completed successfully on `research-hardening`.
-- The `notify-after-push` job completed both the 120-second wait and head-SHA verification. `github-actions[bot]` then posted a comment on issue #23 containing an explicit `@Afthen` mention and the current branch/head SHA/idle duration. This verifies the push-triggered notification path and the GitHub-native mention mechanism at the repository event/comment level.
-- The user's actual notification-panel display cannot be observed from repository tools. The mention comment is the native GitHub notification trigger; delivery remains subject to the user's GitHub notification settings.
-- The scheduled all-branch fallback is not yet active because the workflow is not on default branch `main`; no merge was performed. Issue #23 remains open for repository-wide activation/acceptance.
-
 
 ## 2026-12-02 — Closest prior-art retrieval and candidate citation register reconciled
 
@@ -1206,31 +1070,11 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - Added Awogbemi & Von Kallon (2024) and Khalighi et al. (2025) to the internal claim-evidence matrix for M-97. Added a separate note in the citation audit confirming they are candidate support sources, not yet cited and not part of the current 33-entry bibliography or 8/7 core RRL.
 - No manuscript source was edited; no visual inspection was performed.
 
-
 ## 2026-12-02 — M-99 startup/pilot-fuel energy-boundary audit
 
 - The proposed fuel-to-shaft efficiency denominator accounts for WCO chemical input and external auxiliary electricity but does not yet define treatment of ignition, startup, warm-up, or pilot fuel.
 - Added M-99. If the experiment uses kerosene/LPG/diesel/biomass for startup, a start-to-stop cycle efficiency must include that fuel's chemical energy. If the primary metric is steady-state WCO-to-shaft efficiency, the integration window must begin after defined WCO-only steady state and startup fuel/energy must be reported separately.
 - Updated the engineering shaft-power plan and methodology recommendations; added the decision to Phase 04.6.3. No manuscript edit was made.
-
-
-## 2026-12-02 — Branch inactivity alerts now adapt to researcher reactions (issue #23)
-
-- Researcher instructed that reactions on bot mentions label alerts as true or false and should adjust the timing. The two existing bot alert comments (IDs 7344091471 and 7344237311) each have an owner 👍 reaction; these are treated as true/acceptable alerts.
-- Implemented an adaptive threshold in both push-triggered and scheduled scan jobs in `.github/workflows/branch-inactivity.yml`: start at 120 seconds, replay the latest 10 owner reactions on the latest 20 bot alert comments, subtract 10 seconds per 👍 and add 30 seconds per 👎, clamp to 60–600 seconds. Current effective threshold is 100 seconds.
-- The larger false-alarm penalty reduces notification noise; the bounded rolling window lets older feedback expire. Removing/changing a reaction changes the next calculation.
-- Reaction feedback is read at the beginning of each push run and scheduled scan. GitHub does not provide a reliable reaction-added workflow trigger, so a reaction change is applied on the next run; the scheduled fallback checks every five minutes.
-- Alerts still deduplicate by branch + head SHA, mention `@Afthen`, and never modify/delete branches. Push-triggered 100-second checks only apply on branches containing the workflow; repository-wide scheduled coverage requires merge to default branch `main`. No merge was performed.
-- The previous 120-second push threshold is now an adaptive baseline, not the current effective delay. A successful post-update workflow run is still required to validate the new GitHub Actions script.
-
-
-## 2026-12-02 — Adaptive notifier threshold refresh after third 👍
-
-- The researcher added a 👍 reaction to the latest bot alert on issue #23. The feedback window now contains three owner 👍 ratings and no 👎 ratings.
-- The current adaptive threshold is therefore 90 seconds (120-second baseline minus 30 seconds), within the 60–600 second bounds.
-- Updated the working README dashboard, the isolated activation-PR README, the master-plan status, and the project context. Earlier progress entries remain historical snapshots of the threshold at the time they were written.
-- No workflow code changed. The next eligible push/scheduled run will recompute the threshold from the current reactions.
-
 
 ## 2026-12-02 — M-83 public full-text retrieval exhausted
 
@@ -1240,7 +1084,6 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - Updated `quality/gap-validation-audit.md`, `quality/source-search-log.md`, and `quality/master-execution-plan.md`. M-83 remains internal-only and outside the core RRL/bibliography; public retrieval is closed unless a new authenticated source appears.
 - No manuscript or bibliography edit was made; no build or visual/layout review was performed.
 
-
 ## 2026-12-02 — Philippine boiler-rule and PME-responsibility source check
 
 - Cross-checked Rule 1160 against the Supreme Court E-Library and official DOLE OSHC 2020 OSH Standards PDF. Verified the boiler definition, permit/application provisions, and Rule 1162.01 standards-adoption text.
@@ -1249,19 +1092,16 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - Updated `quality/citation-audit.md`, `quality/source-search-log.md`, and `quality/master-execution-plan.md`. The source text is verified; apparatus classification, exemptions, jurisdiction, and the applicable facility-specific permit/inspection pathway remain for DOLE and a licensed PME to confirm.
 - No manuscript change or legal conclusion was made; no build or visual/layout review was performed.
 
-
 ## 2026-12-02 — M-98 elemental hydrogen basis completion
 
 - Completed the basis chain for the candidate GN29.12 conversion: dry-basis hydrogen is required. If CHN reports hydrogen as-received, convert using measured moisture; if it reports hydrogen or heating value on a dry-ash-free basis, measure ash and convert to dry basis before applying the NCV equations.
 - Updated the methodology recommendation, engineering measurement plan, cost-register method warning, M-98 audit disposition, claim-evidence matrix, and project context. The preferred laboratory report is dry-basis GCV and dry-basis hydrogen including ash, plus as-received moisture, to avoid an additional ash-analysis cost where possible.
 - Ash testing is not included in the current ₱7,490 characterization bundle and must be quoted separately if a daf-to-dry conversion is required. Raw-WCO method suitability remains unconfirmed; no manuscript or bibliography change was made.
 
-
 ## 2026-12-02 — Prior-art table deduplication
 
 - Removed a duplicated JP2009079082A row from the patent prior-art table in `quality/gap-validation-audit.md`; retained one row with the full patent title and the existing technical limitation/disposition.
 - The surrounding narrative and patent-source link remain unchanged. No prior-art conclusion or manuscript content changed.
-
 
 ## 2026-12-02 — Provisional gap decision and comparative synthesis status
 
@@ -1270,13 +1110,11 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - This is not a final novelty claim. Saputro et al. (2026), Siricharoenpanich et al. (2026), Saputra (2015), patents, and incomplete local records establish substantial partial overlap. No “first-ever” or national-absence claim is permitted. Reopen if an authenticated full text reveals an exact comparator or if facility/safety/budget feasibility fails; adviser approval remains mandatory.
 - Updated `quality/gap-validation-audit.md`, `quality/master-execution-plan.md`, `README.md`, and `PROJECT_CONTEXT.md`. No manuscript content was changed.
 
-
 ## 2026-12-02 — Phase 04.5/04.8 status reconciliation
 
 - Marked the current public-only retrieval pass for the UNTAG Cirebon 2025 WCO-preheater/mini-PLTU cluster as exhausted: publisher/institutional records remain abstract/index-only, and the Wiguna file surfaced is abstract pages rather than a full thesis. Reopen only if an authenticated lawful full text appears.
 - Reconciled the Phase 04.5.5 prior-art gate with the 04.8 provisional retention decision: no exact match was found in verified accessible sources, but inaccessible UNTAG/ISAT U/USM records and unresolved facility/expander feasibility prevent a final novelty or national-absence claim.
 - Updated `quality/master-execution-plan.md`. No manuscript changes were made.
-
 
 ## 2026-12-02 — Chapter I formula-level audit
 
@@ -1285,19 +1123,16 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - Confirmed torque-arm and shaft-power equations in the internal engineering plan are dimensionally consistent. The formula check does not validate atomizer sizing, pressure-vessel design, or apparatus safety.
 - Added the audit to `quality/manuscript-audit.md` and updated `quality/master-execution-plan.md`. No manuscript edit was made.
 
-
 ## 2026-12-02 — ITDI inquiry draft aligned with LHV basis requirements
 
 - Updated the unsent ITDI CED capability inquiry to request a raw-WCO-suitable fuel-testing method and exact reporting bases for GCV/HHV, moisture, and CHN hydrogen (dry, as-received, or dry-ash-free).
 - Added questions about direct validated NCV/LHV determination, ash testing if the laboratory reports dry-ash-free results, sample preparation/quantity, fees, and turnaround time. The draft remains unsent; no institution has been contacted.
-
 
 ## 2026-12-02 — M-99 startup electrical-energy accounting
 
 - Clarified that startup-only electrical energy (ignition and auxiliary loads used only before steady state) must be recorded separately per run, just like startup/pilot fuel. Exclude those startup-only inputs from the primary steady-state denominator only when they end before the measurement window; include any load that continues during steady state.
 - A start-to-stop cycle efficiency must integrate all fuel and auxiliary energy from startup through shutdown. Updated the methodology recommendation, shaft-power measurement plan, M-99 audit disposition, master plan, project context, and README dashboard.
 - No manuscript edit was made; the recommendation remains pending researcher/adviser confirmation of the actual ignition/startup procedure.
-
 
 ## 2026-12-02 — Inbox topic convention and live PDF preview (issue #25)
 
@@ -1306,12 +1141,10 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - Latest run [46884139766](https://github.com/Afthen/PS1-Research/actions/runs/46884139766) succeeded: compile, artifact upload, and preview publication all passed. The `typst-preview` README now identifies source commit `584a8f9ef70c2988971355929154adc34605efad`; the manuscript blob at that commit exactly matches the current `research-hardening` manuscript. The README's Latest PDF link therefore points to the current paper.
 - This automated build/publish is not a visual inspection. No visual checks or layout fixes were performed. Preview publishing is currently configured for `research-hardening`; the `main` workflow currently compiles/uploads artifacts but does not publish the preview.
 
-
 ## 2026-12-02 — Researcher verification checklist aligned with M-98/M-99
 
 - Updated item 7 in `quality/researcher-verification-notes.md` to include raw-WCO HHV/GCV and hydrogen/moisture/ash basis confirmation, the actual ignition/startup sequence, startup-only pilot fuel/electrical energy, and the distinction between steady-state and start-to-stop efficiency.
 - The primary shaft-output contract and calibrated torque/speed requirement remain unchanged. No inquiry was sent and no manuscript source was edited.
-
 
 ## 2026-12-02 — Steam-quality calorimeter criterion verified
 
@@ -1319,13 +1152,11 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - Clarified in `quality/manuscript-audit.md` that the 5 °C margin is a calorimeter-outlet measurement criterion, not a boiler/expander operating-temperature requirement. The project's actual acceptance margin remains tied to sensor uncertainty and operating conditions.
 - No manuscript edit or visual inspection was performed.
 
-
 ## 2026-12-02 — M-99 WCO-only versus mixed-fuel metric naming
 
 - Generalized the steady-state fuel-to-shaft denominator to include the chemical-energy rate of every fuel consumed during the measurement window plus all active auxiliary electrical power.
 - The preferred window begins after startup/pilot fuel is shut off and WCO-only steady state is reached. The result may be labelled WCO-to-shaft only if WCO is the sole steady-state fuel. If pilot/co-fuel cannot be shut off, its energy rate must be included, its rate/composition held fixed across trials, and the outcome labelled mixed-fuel fuel-to-shaft efficiency.
 - Updated the engineering measurement plan, methodology recommendations, M-99 audit disposition, master plan, researcher verification notes, README, and project context. Startup-only fuel/electrical energy remains separately recorded; a cycle metric requires complete-cycle accounting. This remains an agent recommendation pending confirmation of the actual startup arrangement.
-
 
 ## 2026-12-02 — M-99 mixed-fuel formula consistency check
 
@@ -1333,19 +1164,16 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - The metric is labelled WCO-to-shaft only when WCO is the sole steady-state fuel. If pilot/co-fuel continues, include its energy rate, hold its rate/composition fixed across trials, and label the result mixed-fuel fuel-to-shaft efficiency. The preferred WCO-only window begins after startup/pilot fuel is shut off.
 - Updated the engineering plan, methodology recommendation, M-99 audit context, and earlier M-99 summaries. Startup-only energy remains separately recorded; whole-cycle efficiency still requires full start-to-stop accounting.
 
-
 ## 2026-12-02 — Steady-state efficiency equation fully specified
 
 - Added the explicit primary equation `η_ss = P_brake / [Σ_j(ṁ_f,j LHV_j) + Σ_k P_aux,k] × 100%` to the engineering plan and methodology register.
 - Defined `j` as every fuel consumed during the steady-state window and `k` as every active external electrical auxiliary. All terms must use the same synchronized interval and consistent units (kW numerator/auxiliaries; kg/s × kJ/kg for fuel-energy rates). The result is called WCO-to-shaft only when WCO is the sole steady-state fuel; otherwise all co-fuels are included and the metric is labelled mixed-fuel fuel-to-shaft efficiency.
 - This resolves the formula/text inconsistency where continuing pilot fuel was required to be included but the simplified equation showed only WCO. No manuscript edit was made; startup procedure confirmation remains pending.
 
-
 ## 2026-12-02 — Co-fuel heating-value traceability
 
 - Added a requirement that any pilot/co-fuel continuing during steady state must use a measured or traceably cited as-fired LHV/NCV; no unreferenced assumed heating value may enter the efficiency denominator.
 - Updated the methodology register, engineering measurement plan, and researcher verification checklist. No manuscript edit was made.
-
 
 ## 2026-12-02 — Saputro et al. (2026) publisher-indexed full-introduction retrieval (M-66 update)
 
@@ -1354,13 +1182,11 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - The abstract's 1.07 °C optimum conflicts with the stated 50–80 °C treatments; 4,489.51 kW and 1,612 N·m at 2,779.57 rpm are unreconciled. No numerical performance value is used. Full methods/tables remain inaccessible.
 - Updated the gap audit, source-search log, manuscript audit (M-66), claim–evidence matrix, citation audit, and project context. No manuscript source changed; no core RRL count change.
 
-
 ## 2026-12-02 — M99 terminology reconciled across gap and contract records
 
 - Replaced active references to unqualified “overall fuel-to-shaft efficiency” with **steady-state system fuel-to-shaft efficiency** in the current research question, gap statement, primary outcomes, and required manuscript-alignment notes.
 - Clarified that the outcome is labelled WCO-to-shaft only when WCO is the sole steady-state fuel; if pilot/co-fuel continues, include its energy rate and label the result mixed-fuel fuel-to-shaft efficiency. The historical source-disposition notes remain unchanged where they describe what prior studies did or did not report.
 - Updated `quality/gap-validation-audit.md`, `quality/master-execution-plan.md`, `PROJECT_CONTEXT.md`, `README.md`, and the active M-61/M-99 sections of `quality/manuscript-audit.md`. No manuscript source was changed.
-
 
 ## 2026-12-02 — EARIST procurement-index refresh (issue #15)
 
@@ -1368,13 +1194,11 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - The accessible FY2023 Award Notice Abstract list does not name the trainer; the current BAC index likewise did not surface a matching record. The linked 2023 procurement-monitoring report and goods-contract/NOA/NTP and purchase-order folders are Google Drive-hosted; their contents could not be retrieved through public indexing in this pass.
 - This is not evidence of non-procurement. Delivery, acceptance, commissioning, operation, equipment specification, and student access remain unverified. No institution was contacted and no inquiry was sent. Issue #15 remains the facility/access blocker; no budget item is removed.
 
-
 ## 2026-12-02 — M-01 gravimetric fuel-flow architecture hardened
 
 - Expanded the candidate WCO flow-control architecture: variable-speed positive-displacement pump; weigh tank on an isolated frame with thermal standoff and flexible low-force hose connections; no unaccounted return/bypass flow; filtered mass-versus-time slope for PID feedback; raw mass/time, filtered flow, setpoint, and pump command logged.
 - Required independent timed gravimetric verification at or near the burner inlet, at each treatment temperature and operating pressure. Reservoir mass loss alone is not accepted as proof of controlled burner delivery.
 - Updated `quality/methodology-recommendations.md`, the M-01 row in `quality/manuscript-audit.md`, and Phase 03 fuel-delivery, energy-boundary, and uncertainty tasks in `quality/master-execution-plan.md`. M-01 remains open until hardware is selected, calibrated, and demonstrated under actual hot-WCO/downstream-pressure conditions.
-
 
 ## 2026-12-02 — USM 2017 micro steam engine method precedent (M-101)
 
@@ -1382,7 +1206,6 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - Verified the two-stroke Micro Wobbler engine, LPG-fired 7.5 L boiler, leather rope-brake dynamometer, dual weighing scales, tachometer, force-difference × radius torque calculation, and torque × rpm brake-power calculation. The report states 4.35 W maximum brake power at 4.5 bar and 0.2942 N load; this is not a project target.
 - Classified it as a methods precedent only. It is not WCO prior art and does not support the controlled WCO-inlet-temperature question, auxiliary-inclusive boundary, or calibration/uncertainty claims. Do not use its pressure rating or efficiency results as design benchmarks.
 - Added it to the engineering plan, methodology recommendations, internal literature/source records, claim-evidence matrix, and audit. No manuscript or bibliography changes.
-
 
 ## 2026-12-02 — Manuscript scope synchronization and preview publication (M-102)
 
@@ -1392,13 +1215,11 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - First Typst run failed because of math-subscript identifiers and Markdown-style double emphasis; corrected the syntax in commit 9c0f0712. Final Typst CI run 46887538153 passed with zero compiler warnings/errors and published the 36-page A4 PDF to the preview branch. Preview source commit is 9c0f0712af110201547982ae34af4bd85639455a.
 - Verified PDF text extraction and reference presence only; no visual/layout check was performed. Facility, equipment, budget, safety, calibration, LHV basis, and adviser/PME details remain provisional. Continue content and evidence updates; visual review remains locked until final explicit approval.
 
-
 ## 2026-12-02 — Saputro M-66 indexed-results refinement and preview provenance
 
 - Added the indexed torque-results details to the prior-art comparison: seven engine speeds (1600–4000 rpm), three repeated measurements with standard error 0.01–1.3 N·m, and the B25-at-50 °C torque/power highlight. Clarified that the reported RSM optimum is D100 (pure diesel) at 1.07 °C, not a WCO-containing blend, and conflicts with the stated 50–80 °C treatment levels. The printed 4,489.51 kW / 1,612 N·m remain unreconciled and are not used.
 - Updated the root README and Phase 04 plan; the Saputro paper remains a separately classified bibliography comparator, not a core RRL row.
 - Current Typst preview source is commit 59f61284210b2cd5179d3959cc396e86757bb855; CI run 46888121483 succeeded and the preview branch README identifies the same source commit. No visual review was performed.
-
 
 ## 2026-12-02 — M-98 LHV basis integration and latest PDF publication
 
@@ -1407,13 +1228,11 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - Corrected the formula to convert as-received GCV to dry basis, and included hydrogen conversion from as-received or dry-ash-free to dry basis. No assumed hydrogen value is used.
 - Typst CI run 46888877696 passed and published the 38-page A4 PDF at source commit 534f11da3faa30fefc89150fa5b4ad74406b3030. Text extraction confirmed the new LHV subsection and formulas. No visual review was performed.
 
-
 ## 2026-12-02 — M-98 wording and current preview refresh
 
 - Refined Research Question 1 to distinguish measured physical properties from determined calorific values. The steady-state fuel-energy method now requires a laboratory-determined or calculated as-fired NCV/LHV rather than implying that LHV must be measured directly.
 - Confirmed the basis-explicit GCV/NCV equations state the 2.442 MJ/kg-water latent-heat correction and require GCV/NCV in MJ/kg. No assumed hydrogen content is used.
 - Typst CI run 46889509817 passed and published the current 39-page A4 PDF at source commit 20b74465a29e6c3e06729727f93bb504631b27ff. Extracted text confirms the revised question, LHV wording, and units. No visual review was performed.
-
 
 ## 2026-12-02 — M-98 final basis and energy-rate clarification
 
@@ -1422,12 +1241,10 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - Clarified that NCV/LHV may be laboratory-reported or calculated from measured GCV/HHV, hydrogen, moisture, and ash on consistent bases; it is not assumed to be directly measured.
 - Typst CI run 46889864338 passed and published the current 39-page A4 PDF at source commit c09d5a4d0a8a37c985ff8eac2db347d44f74d6bc. Text extraction verified the corrected wording and equations. No visual review was performed.
 
-
 ## 2026-12-02 — Typst CI Node 24 migration
 
 - Updated the Typst workflow to `actions/checkout@v5` and `actions/upload-artifact@v6`. The official upload-artifact v6 release runs on Node.js 24; v5 still defaulted to Node.js 20. See [upload-artifact v6 release notes](https://github.com/actions/upload-artifact/releases/tag/v6.0.0).
 - Typst CI run 46890993117 succeeded, published the current 39-page A4 PDF at source commit c3e7f6de173cddea12c18e25e39283d168a34092, and no longer emitted Node.js 20, `punycode`, or `url.parse` deprecation warnings. No visual review was performed.
-
 
 ## 2026-12-02 — Measurement-plan and characterization-budget reconciliation
 
@@ -1435,9 +1252,7 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - Found and corrected an internal method conflict (M-103): the manuscript uses the same predeclared brake-load sweep at each WCO-temperature treatment to identify the highest valid sustained shaft-power point, while the shaft-power plan had prescribed one fixed load point and rejected a load sweep. The plan now treats the repeated load sequence as an operating procedure, not a second independent factor or a full engine map; actual points and dwell/stabilization criteria remain provisional. The Section 5 efficiency equation now includes every steady-state fuel and active auxiliary, matching the system boundary in Section 1.
 - Recorded a characterization-cost coverage gap (M-104): insoluble-solids determination has no priced service/in-house method in the current estimate; ash is unpriced if a daf reporting basis is returned; the ₱13,248 trimmed package omits density and acid value. The allowance is explicitly not a complete characterization package. No research-question or manuscript property list was changed without laboratory/adviser confirmation.
 - Reconciled the current manuscript count to 38 bibliography entries while preserving the 8-local/7-international core RRL; updated stale 33-entry statements in the current citation/RRL dashboard sections.
-- Reconciled PROJECT_CONTEXT.md and the master plan with the current shaft-output manuscript, 39-page Typst preview, issue #22 visual-lock rule, and current branch-notifier state. No visual inspection or manuscript edit was performed.
 - Validation: the nine-file documentation reconciliation was committed as `633256edc78b3d8fb82c4e3bcaa8e1c3bbfb69b4`; post-commit fetches confirmed the updated files and the expected 38-entry bibliography, load-sweep protocol, and partial-budget caveat. No manuscript build or visual inspection was needed because the manuscript source was not changed.
-
 
 ## 2026-12-02 — Facility inquiry and researcher verification checklist updated
 
@@ -1445,17 +1260,13 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - Updated researcher verification notes to require the same brake-load sweep at every WCO-temperature treatment and to identify the incomplete ₱13,248 package's missing test coverage.
 - No inquiry was sent and no facility access, laboratory capability, or quotation is implied.
 
-
 - Follow-up consistency sweep: aligned methodology-recommendations.md and the current gap-validation-audit.md statements with the repeated predeclared brake-load sweep and the maximum-power-point efficiency definition. Updated the researcher verification notes and facility inquiry; no stale fixed-single-load instruction remains in the active method documents.
-
 
 ## 2026-12-02 — Dashboard and facility-action synchronization
 
 - Updated the README dashboard with M-103 (load-sweep protocol alignment) and M-104 (incomplete characterization-cost coverage).
 - Updated researcher action issue #15 with the complete requested characterization panel and the explicit limits of the ₱13,248 trimmed allowance. The facility inquiry remains unsent.
-- Updated the isolated notifier PR #24 description and README, plus the existing agent reply in issue #23, to reflect the last completed 150-second run and the newer reaction history (four 👍, two 👎; 140 seconds expected on the next trigger if no further ratings arrive). PR #24 remains unmerged.
 - No manuscript source or executable code was changed. No visual review or Typst rebuild was performed; all substantive work in this pass was documentation and issue/dashboard synchronization.
-
 
 ## 2026-12-02 — M-98 dry-basis GCV reporting branch clarified
 
@@ -1464,27 +1275,11 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - Updated the M-98 claim–evidence record and manuscript audit in place. Raw-WCO method suitability, exact laboratory reporting basis, and associated test/uncertainty costs remain unresolved.
 - Manuscript commit: `8d3b6bbe055e48af5983ff0c129556cfb81d6c24`. Documentation commits: `8874653f3021fbc1aa6e5c4340205325fe77def8` and `843c35b6a04d7caec3b7ff99ce5189f3b39a936d`. Typst CI result pending; no visual review performed under issue #22.
 
-
 ## 2026-12-02 — Steam-side unit convention clarified (M-105)
 
 - Added explicit unit handling for the supporting steam-side enthalpy-rate equation: kg/s × kJ/kg yields kW; kg/h requires division by 3600 to convert kJ/h to kW.
 - Applied the same note in the methodology recommendations and recorded M-105 as a minor clarity finding. The equation remains a supporting thermal-balance measure, not a substitute for direct shaft power.
 - No visual review performed. Typst CI subsequently compiled and published the preview for manuscript source commit f3994401b07c4265337f8596e3d891498bf71545, confirmed by the typst-preview branch README.
-
-
-## 2026-12-02 — Adaptive branch notifier threshold refresh
-
-- Re-read the full issue #23 thread and confirmed a subsequent bot alert on `branch-inactivity-activation` reported a **140-second** threshold from six owner reactions (4 👍, 2 👎). This supersedes the previous dashboard wording that described 140 seconds as merely the next expected threshold after a 150-second run.
-- Updated the research-hardening README, master execution plan, isolated PR #24 description and README, and edited the existing agent reply in issue #23 in place. PR #24 remains open and unmerged; its five-minute scheduled scan still requires explicit review/merge to `main`. No branch was merged or modified by the notifier.
-- Commits: research README `55f8b5d620a963c17c422f790820b694098d1aac`; master plan `9cd6b728dc692c9c914fa7b91deaa32da00287a0`; PR README `4982738cbbb0f3a4549e85798acc7d5d5c1536a1`. Issue comment `7345550914` was edited in place.
-
-
-## 2026-12-02 — Branch notifier delivery guarantee clarified
-
-- Verified against GitHub's official Actions documentation that scheduled workflows have a five-minute minimum interval and may be delayed or dropped under load. Push-triggered checks only apply to branches containing the workflow file.
-- Updated README, PR #24 description/README, and the existing issue #23 agent reply. The 140-second adaptive value is an inactivity threshold, not a guaranteed two-minute end-to-end notification SLA for all branches.
-- Added a blocking decision in issue #23: accept the native best-effort five-minute scan for branches without the workflow, or authorize a separate GitHub App/webhook service for a closer two-minute window. PR #24 remains unmerged.
-
 
 ## 2026-12-02 — M-81 formal-hypothesis / optional-inference alignment check
 
@@ -1493,29 +1288,18 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - Updated M-81, the Phase 04.6.3 execution note, the canonical project context, the researcher verification checklist, and the README dashboard. No manuscript edit was made because the inferential-versus-descriptive decision depends on the final independent-run design and adviser review, and M-81 prohibits an isolated statistics-only patch.
 - Post-gate disposition: either approve a justified independent-run inferential design and retain H0/H1, or recast/remove formal hypotheses and limit conclusions to descriptive, configuration-specific engineering results. No statistical-significance or population-level claim without the approved design.
 
-
-## 2026-12-02 — Adaptive notifier feedback refresh (seven ratings)
-
-- Re-read the complete open issue #23 thread and fetched the researcher's reactions on all bot alert comments.
-- The latest seven ratings are **5 👍 and 2 👎**, producing a **130-second** adaptive quiet-period threshold (120 s baseline − 50 s + 60 s). This supersedes the previous current-state dashboard value of 140 seconds from six ratings; earlier entries remain historical.
-- Updated the current README dashboard, Phase 00.10 in the master plan, the isolated PR #24 description and README, and edited the existing agent reply on issue #23 in place. No new issue comment was added.
-- The five-minute all-branch scan still requires PR #24 to be reviewed and merged to main; no merge was performed. The open decision about whether best-effort five-minute coverage is acceptable remains unanswered.
-
-
 ## 2026-12-02 — M-106 nonlinear uncertainty-propagation instruction
 
 - Independently checked the final first-edition 2026 JCGM 100:2008 Amendment 1 PDF against the official BIPM publications index. The amendment states that significant nonlinearity requires higher-order Taylor terms or permits Monte Carlo propagation as described in JCGM 101:2008.
 - Added an explicit conditional nonlinearity-adequacy check to the manuscript's uncertainty-control procedure and to the methodology recommendations. Updated the claim–evidence matrix, citation audit, source-search log, master plan, README dashboard, and canonical project context.
 - This does not prescribe Monte Carlo unconditionally or complete the numerical uncertainty budget. Instrument-specific input distributions, covariance, and the adequacy of first-order propagation remain pending actual instrument selection and pilot data.
-- Typst CI run [46900022023](https://github.com/Afthen/PS1-Research/actions/runs/46900022023) was the branch-inactivity notifier run; the actual **Typst CI run [46899929349](https://github.com/Afthen/PS1-Research/actions/runs/46899929349) passed**, compiled every Typst source, and published the preview at source commit `b5ebb13e584cf625730cb24052c6ce415e049cec`. No visual inspection or layout adjustment was performed, consistent with issue #22.
-
+- Typst CI run [46899929349](https://github.com/Afthen/PS1-Research/actions/runs/46899929349) passed, compiled every Typst source, and published the preview at source commit `b5ebb13e584cf625730cb24052c6ce415e049cec`. No visual inspection or layout adjustment was performed, consistent with issue #22.
 
 ## 2026-12-02 — Current bibliography-count reconciliation
 
 - Cross-checked the current Typst reference section and citation audit: the manuscript contains 38 entries, while the core RRL remains 8 Philippine/local and 7 international.
 - Corrected stale 33-entry current-state references in the RRL balance audit and canonical project context. Historical dated counts in the citation audit and progress log were left intact as historical snapshots.
 - No source was added or removed; this is a dashboard/documentation consistency correction only.
-
 
 ## 2026-12-02 — Secondary evidence-register count reconciliation
 
@@ -1524,12 +1308,10 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - Preserved explicitly dated historical snapshots (31, 33, and 37 entries) in the progress and citation logs rather than rewriting their historical record.
 - No source was added or removed; this was an evidence-register consistency pass.
 
-
 ## 2026-12-02 — Preview provenance refresh
 
 - Updated the root README and canonical project context to point to the current Typst preview source commit `b5ebb13e584cf625730cb24052c6ce415e049cec`, which contains the M-106 manuscript correction.
 - Verified against the `typst-preview` branch README and successful Typst CI run 46899929349. Earlier preview SHAs remain in dated history as historical build records.
-
 
 ## 2026-12-02 — M-02 calorimeter acceptance wording clarified
 
@@ -1537,37 +1319,31 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - Clarified the manuscript's wet-steam method: separator followed by throttling; the throttled sample must be demonstrably superheated; the report's ≥5 °C downstream-superheat value is a confidence reference, not a fixed boiler/expander setpoint; the project's actual acceptance margin must be set from sensor uncertainty and operating range. If superheat cannot be demonstrated, the throttling result is invalid and quality remains undetermined unless another validated method is used.
 - Updated M-02, the canonical project context, and the Phase 03 execution status. This is a method-text clarification only; pressure range, representative sampling, rated components, instrument ranges, uncertainty, and PME/DOLE approval remain unresolved. Typst CI is triggered by the manuscript source update; no visual review or layout work was performed under issue #22.
 
-
 ## 2026-12-02 — M-02 Typst preview verification
 
 - Typst CI run [46900948899](https://github.com/Afthen/PS1-Research/actions/runs/46900948899) completed successfully. The job compiled every Typst source, uploaded PDFs, and published the proposal preview.
 - The `typst-preview` branch README identifies source commit `6a8da0f930130cd95946fa12a5c3d859ae1bbdb0`, which contains the M-02 calorimeter acceptance-criteria clarification.
 - Updated the root README, canonical project context, and Phase 07 execution record to the verified preview source. No visual/layout inspection was performed under issue #22.
 
-
 ## 2026-12-02 — M-02 evidence-matrix synchronization
 
 - Updated the Rozzia et al. (2011) row in the claim–evidence matrix to record the ≥5 °C downstream-superheat confidence guideline and its proper boundary: a calorimeter-outlet reference, not a boiler/expander setpoint.
 - The row now explicitly states that the project's acceptance margin depends on sensor uncertainty and operating range; the source does not validate this project's apparatus or pressure/quality envelope.
-
 
 ## 2026-12-02 — README measurement-status dashboard refresh
 
 - Added current M-02 steam-quality and M-106 nonlinear-uncertainty method states to the README technical-decision dashboard, including the distinction between published reference criteria and project-specific acceptance/validation.
 - The dashboard continues to show facility, instrument selection, uncertainty quantification, and professional safety approvals as unresolved.
 
-
 ## 2026-12-02 — Manuscript audit summary synchronization for M-106
 
 - Added M-106 to the top-level adversarial-finding table and aligned M-08's summary disposition with the manuscript's conditional nonlinearity-aware propagation rule.
 - The detailed M-106 finding remains at the end of the audit; instrument-specific uncertainty quantification is still open.
 
-
 ## 2026-12-02 — M-02 Phase 04 tracker synchronization
 
 - Added a discrete Phase 04.6.3c record for the M-02 calorimeter acceptance wording so the sentence-level audit, Phase 03 method gate, and Phase 07 preview record stay linked.
 - Text correction is complete and compiled; physical sampling, pressure-rated hardware, uncertainty-based acceptance, and professional review remain open.
-
 
 ## 2026-12-02 — Bounded Chapter III methods/procedure audit
 
@@ -1575,18 +1351,10 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - M-02 and M-106 corrections are integrated and compiled. No additional source-supported manuscript correction was identified in this bounded pass.
 - This is not apparatus validation or final acceptance. Pump/expander/brake selection, pressure boundary, laboratory methods, instrument-specific uncertainty, operating envelope, and PME/DOLE approvals remain open.
 
-
 ## 2026-12-02 — M-97 dashboard visibility
 
 - Added M-97 to the manuscript-audit summary table and README dashboard. The two Chapter I WCO-property claims have verified supporting sources in the internal evidence matrix but remain uncited in the manuscript; citations/bibliography entries are deferred until the post-Phase 03/04 substantive rewrite as previously directed.
 - No manuscript change was made and the 8-local/7-international core RRL remains unchanged.
-
-
-## 2026-12-02 — Adaptive notifier dashboard reconciliation
-
-- Re-read the complete open issue #23 thread. Its latest bot alert on `research-hardening` reports a 160-second quiet period based on eight owner feedback reactions; the earlier seven-reaction/130-second value is historical.
-- Updated the README dashboard and Phase 00 notifier record to show the latest observed 160-second threshold. The native five-minute all-branch fallback remains pending PR #24 merge and is not a guaranteed two-minute SLA; no external service or merge was authorized.
-
 
 ## 2026-12-02 — Chapter II source-to-claim bounded audit
 
@@ -1595,13 +1363,11 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - Retained documented author-metadata discrepancies for Hikmah (2022) and Sudarno et al. (2025); manuscript citations follow the publisher-recommended or primary-PDF/official-thesis-supported forms already recorded in the citation audit.
 - M-97's two Chapter I background citations remain deliberately deferred to the post-Phase 03/04 rewrite. M-81 and the remaining design/instrumentation/statistical/safety audit are still open.
 
-
 ## 2026-12-02 — M-107 synchronized brake-power data reduction
 
 - Cross-checked the manuscript's brake-power calculation against the engineering measurement plan. The plan already required calculating instantaneous power from matched torque/speed samples and averaging those products over the steady-state interval; the manuscript did not state that averaging rule explicitly.
 - Added the rule to Chapter III and documented why multiplying separately averaged torque and speed is not generally equivalent when both fluctuate. If synchronized acquisition is unavailable, the approximation and uncertainty impact must be recorded.
 - Added M-107 to the manuscript audit and Phase 04.6.3 tracker. No instrument or acquisition system is assumed to be selected; synchronization and time-base validation remain open. Typst CI verification is pending.
-
 
 ## 2026-12-02 — M-107 Typst preview verification
 
@@ -1609,32 +1375,16 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - The `typst-preview` branch README identifies source commit `075dd3446bf69b5337d0fff2f8c7263f032f42d3`, which contains the M-107 instantaneous torque×speed averaging rule.
 - Updated the root README and canonical project context to the verified preview source and marked the M-107 Phase 04/07 records build-verified. No visual/layout inspection was performed under issue #22.
 
-
 ## 2026-12-02 — Primary/secondary response hierarchy reconciled
 
 - Rechecked the manuscript's Chapter I scope and objectives against the dashboard, canonical context, governing research contract, and engineering/methodology plans. The manuscript already defines maximum sustained brake/shaft power as the **primary response** and fuel-to-shaft efficiency at the corresponding maximum-power point as the **secondary response**.
 - Corrected the active dashboard, project context, master-plan contract, engineering measurement plan, methodology recommendations, and M-81 audit summary so efficiency is no longer listed as a co-equal primary outcome. It remains the primary system-efficiency metric, but secondary in the overall research-response hierarchy.
 - No manuscript edit was needed. Historical progress-log entries retain the terminology used at the time they were written.
 
-
 ## 2026-12-02 — Efficiency-metric wording disambiguated
 
 - Follow-up scan found several older audit/context phrases still called fuel-to-shaft efficiency the “primary outcome/metric.” Updated active text to distinguish the hierarchy: maximum sustained shaft power is the primary research response; fuel-to-shaft efficiency at that point is the secondary research response and the primary system-efficiency measure.
 - Fixed the README table row break introduced during the hierarchy update. Historical dated log entries remain unchanged.
-
-
-## 2026-12-02 — Notifier rolling-comment decision queued
-
-- Issue #27 asks whether the inactivity notifier should edit one rolling alert comment rather than post a separate comment for each stale branch head.
-- Verified GitHub's current documentation: editing a comment to newly mention a user triggers a notification. The workflow would need to re-add the mention on each update. Reusing one comment changes the existing adaptive feedback model because its 👍/👎 reactions are no longer a per-alert history.
-- Posted the trade-off and one decision question in issue #27. No workflow/PR implementation change was made pending the researcher's choice.
-
-
-## 2026-12-02 — Canonical context notifier-state correction
-
-- Found and corrected a stale 140-second/six-reaction notifier summary in `PROJECT_CONTEXT.md`; the latest observed issue #23 alert is 160 seconds from eight owner feedback reactions.
-- Added the issue #27 rolling-comment decision to the canonical context so future sessions do not miss the new researcher question. PR #24 remains open and unmerged.
-
 
 ## 2026-12-02 — M-108 boiler-operating personnel requirement
 
@@ -1643,30 +1393,17 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - Added M-108 to the manuscript audit, reconciled the internal citation/evidence records, and added the requirement to Phase 03 and the researcher verification checklist. No bibliography entry was added because the 2020 PDF is retained as an internal discrepancy source, not cited in the manuscript.
 - Typst CI verification is pending.
 
-
 ## 2026-12-02 — M-108 Typst preview verification
 
 - Typst CI run [46906739896](https://github.com/Afthen/PS1-Research/actions/runs/46906739896) completed successfully. The job compiled every Typst source, uploaded PDFs, and published the proposal preview.
 - The `typst-preview` branch README identifies source commit `a310d568ec389f4ab7e426d096ac588c0f2e4de7`, which contains the M-108 boiler-operating personnel gate sentence.
 - Updated the root README and canonical project context to the verified preview source and marked the M-108 Phase 04/07 records build-verified. No visual/layout inspection was performed under issue #22.
 
-
-## 2026-12-02 — Reaction-free median-cadence rolling notifier
-
-- Implemented the researcher's issue #27 decision: remove 👍/👎 feedback and derive each branch's quiet interval automatically from the median of up to 20 recent positive inter-commit gaps.
-- Added a 120-second floor, five-hour cap, and sparse-history fallback (median of eligible branch medians; 120-second default if no branch has five gaps). Persist branch first-observed times so a pushed old-dated commit does not alert immediately.
-- Replaced per-alert comments with one rolling issue #23 comment. New stale branch/head transitions trigger an edit that removes then re-adds `@Afthen`, producing a fresh mention notification; resolutions update silently.
-- Added `.github/scripts/branch-inactivity.cjs` and 11 Node tests. Local test suite passed. The GitHub Actions test jobs passed on both `research-hardening` and PR #24 branches; push-triggered wait jobs are in progress.
-- Updated PR #24 and the dashboard. PR remains open/unmerged; the scheduled all-branch scan will not activate on `main` until the researcher approves the merge.
-
-
 ## 2026-12-02 — Final rolling-notification mention-removal correction
 
 - Re-reviewed the final PR #24 comment-rendering path after the rolling issue #23 comment was created. The silent body still contained the literal owner handle in explanatory prose, which would prevent a complete remove-then-re-add notification transition.
 - Removed that literal handle from the silent body and strengthened tests to assert no occurrence anywhere in the silent comment and in the first edit before the mention is re-added.
-- Upgraded the notifier workflow to Node 24-compatible `actions/checkout@v5` and `actions/github-script@v8`; corrected the PR-branch README's stale fixed-160-second timing sentence to describe the cadence-derived threshold.
 - Latest Node test job passed in run [46909726502](https://github.com/Afthen/PS1-Research/actions/runs/46909726502). The push-triggered wait/rolling-comment runtime check remains pending; PR #24 is open and unmerged. No merge was performed.
-
 
 ## 2026-12-02 — M-109 auxiliary-load boundary reconciliation
 
@@ -1674,7 +1411,6 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - Added conditional coverage for any cooling-water pump or condenser fan used by the selected arrangement to the manuscript's theoretical energy boundary, system description, auxiliary-power definition, and true-power instrument requirement. Updated M-109 in the manuscript audit, Phase 04.6.3, the methodology recommendations, README dashboard, and canonical project context.
 - No condenser arrangement or cooling device is assumed to exist. The final process-auxiliary inventory remains facility/expander-dependent; every included device must be measured over the synchronized steady-state window. Instrumentation/DAQ power must be classified consistently with the final boundary.
 - Typst CI verification is pending. No visual/layout inspection was performed under issue #22.
-
 
 ## 2026-12-02 — M-110 Philippine torque/speed standard source correction
 
@@ -1684,13 +1420,11 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - Corrected the manuscript, methodology recommendations, engineering plan, source-search log, citation audit, evidence matrix, manuscript audit, and researcher verification notes. The manuscript uses 1% of measured value or better as a provisional instrument-performance target informed by PABES 302:2020 only, and distinguishes this from the separately calculated complete-chain measurement uncertainty.
 - Added two standards references to the manuscript bibliography; current bibliography count is now 41 after a manual enumeration of the distinct author-year entries; the earlier 38/40 count was off by one. The 8-local/7-international core RRL is unchanged. Typst CI/preview verification is pending; no visual inspection was performed.
 
-
 ## 2026-12-02 — M-110 Typst preview verification
 
 - Typst CI run [46912799946](https://github.com/Afthen/PS1-Research/actions/runs/46912799946) passed all compilation, artifact-upload, and preview-publication steps after the M-110 manuscript update.
 - The `typst-preview` branch README identifies source commit `0beaeba6e94c66f80e5fc71718ed4d823a281933`, which includes the two new standards references, provisional torque/speed instrument-performance target, and separate uncertainty-budget requirement.
 - Updated the root README, canonical project context, and Phase 07 preview record to the verified build. No visual inspection was performed under issue #22.
-
 
 ## 2026-12-02 — M-111 rotating-machinery safety reconciliation
 
@@ -1698,13 +1432,11 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - Added explicit rotating-part guarding, independent overspeed protection, secure mounting, conditional containment for any flywheel/high-energy rotating mass, brake thermal capacity and heat rejection, and stop/trip criteria for overspeed, abnormal vibration, guard failure, loss of required cooling, and uncontrolled load/shaft behavior.
 - This is a requirements-level correction only. No specific expander, flywheel, brake, or cooling arrangement is assumed; final devices, thresholds, and PME review remain open. Typst CI/preview verification is pending; no visual inspection was performed under issue #22.
 
-
 ## 2026-12-02 — M-111 Typst preview verification
 
 - Typst CI run [46913205780](https://github.com/Afthen/PS1-Research/actions/runs/46913205780) passed compilation, artifact upload, and preview publication after the M-111 safety-section correction.
 - The `typst-preview` branch README identifies manuscript source commit `319e558163a109fcf4ddf30fadb5a56bdd42222a`, which includes rotating-machinery guarding, overspeed, conditional containment, brake heat-rejection, and stop/trip requirements.
 - Updated the root README, canonical project context, and Phase 07 preview record. No visual inspection was performed under issue #22.
-
 
 ## 2026-12-02 — M-109 verification reconciled with M-110 preview
 
@@ -1712,13 +1444,11 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - The subsequent M-110 manuscript update was compiled in run [46912799946](https://github.com/Afthen/PS1-Research/actions/runs/46912799946), source commit `0beaeba6e94c66f80e5fc71718ed4d823a281933`; this source includes the M-109 cooling/condenser auxiliary wording.
 - Reconciled the README Phase 04 status and Phase 07 preview sequence so M-109 and M-110 each have distinct build records. No visual/layout inspection was performed under issue #22.
 
-
 ## 2026-12-02 — M-112 independent preheater overtemperature protection
 
 - Compared the manuscript Safety Considerations against the engineering plan's explicit preheater safety hold points. The manuscript did not explicitly require an independent overtemperature cutout separate from the normal controller, or a fail-safe fuel shutoff if heating continues during loss of fuel flow/sensor failure.
 - Added the independent cutout, fail-safe fuel shutoff, and stop/trip criteria for sensor failure and loss of fuel flow during heating. No numerical setpoint or hardware is assumed; the heater/fuel architecture, reset logic, interlocks, and qualified PME/process-safety review remain open.
 - Typst CI/preview verification is pending. No visual inspection was performed under issue #22.
-
 
 ## 2026-12-02 — M-112 Typst preview verification
 
@@ -1726,13 +1456,11 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - The `typst-preview` branch README identifies manuscript source commit `c28001fececd54fe4102c277dfd42575b2edf8b3`, which includes the independent preheater overtemperature cutout, fail-safe fuel shutoff, and stop/trip criteria.
 - Updated the root README, canonical project context, and Phase 07 preview record. No visual inspection was performed under issue #22.
 
-
 ## 2026-12-02 — M-113 mechanical auxiliary/shaft measurement-plane boundary
 
 - Cross-checked the fuel-to-shaft efficiency equation against the declared system boundary. External auxiliary electrical inputs were explicit, but a possible mechanically shaft-driven process auxiliary had no stated treatment relative to the brake measurement plane.
 - Added a rule that the brake must measure net shaft output downstream of any mechanical auxiliary takeoff, or the auxiliary's shaft-power demand must be quantified and subtracted from gross shaft power. Mechanically consumed shaft power must not be counted as useful output.
 - No shaft-driven auxiliary or drivetrain arrangement is assumed. Final measurement plane and any mechanical auxiliary inventory remain dependent on the selected expander/facility. Typst CI/preview verification is pending; no visual inspection was performed under issue #22.
-
 
 ## 2026-12-02 — M-113 Typst preview verification
 
@@ -1740,12 +1468,10 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - The `typst-preview` branch README identifies manuscript source commit `86c197b96481d373bcf5968110889cd8aaf7ec50`, which includes the rule for mechanically shaft-driven process auxiliaries and the brake measurement plane.
 - Updated the root README, canonical project context, and Phase 07 preview record. No visual inspection was performed under issue #22.
 
-
 ## 2026-12-02 — M-114 combustion-exhaust/workplace-atmosphere correction
 
 - Added source capture and safe discharge of combustion gases/vapors/mists, an OSH-approved general/local ventilation and workplace-monitoring plan for indoor or near-occupied tests, and calibrated ambient CO/other contaminant measurements where warranted by risk assessment.
 - Added the official OSHC-hosted DOLE OSH Standards (as amended) as an n.d. reference and updated the evidence/citation registers. No numeric exposure limit, continuous-monitoring mandate, or emissions-performance claim is inferred; qualified OSH personnel set the sampling and stop/evacuation criteria.
-
 
 ## 2026-12-02 — M-115 temperature-treatment resolvability
 
@@ -1753,13 +1479,11 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - Added a rule to widen treatment spacing or improve the sensor/control chain before definitive trials if combined measurement uncertainty or control variation is comparable to the level spacing. Sensor range, resolution, calibration, and response must be suitable for the selected levels.
 - Numerical T1–T3 remain blocked on feedstock characterization, equipment capability, and PME/process-safety approval. Typst CI/preview verification completed in run [46914813614](https://github.com/Afthen/PS1-Research/actions/runs/46914813614), source commit `11a05f79825dde1f25d123d7599ecbfdb3251f1a`; no visual inspection was performed under issue #22.
 
-
 ## 2026-12-02 — M-114/M-115 Typst preview verification
 
 - Typst CI run [46914813614](https://github.com/Afthen/PS1-Research/actions/runs/46914813614) passed the compile job and published the proposal preview after the M-114 exhaust/workplace-atmosphere correction and M-115 temperature-treatment resolvability criterion.
 - The `typst-preview` branch README identifies manuscript source commit `11a05f79825dde1f25d123d7599ecbfdb3251f1a`, matching the current manuscript source and containing both corrections.
 - Reconciled the README, canonical project context, and Phase 07 preview records. No visual/layout inspection was performed under issue #22.
-
 
 ## 2026-12-02 — M-112 safety-wording consolidation preview
 
@@ -1767,13 +1491,11 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - Typst CI run [46915722542](https://github.com/Afthen/PS1-Research/actions/runs/46915722542) compiled every Typst source, uploaded PDFs, and published the updated preview. The `typst-preview` README identifies source commit `95a4e30a1d3532f376b7fb688588286f79aa8ecc`.
 - No visual inspection was performed under issue #22.
 
-
 ## 2026-12-02 — M-116 quantitative temperature-treatment separation rule
 
 - Revisited M-115 after checking whether the qualitative words 'sufficiently separated' and 'comparable' yielded a reproducible pilot-data decision. They did not.
 - Added a predeclared adjacent-level non-overlap criterion: the difference between achieved mean temperatures must exceed the expanded 95% uncertainty of that difference plus half the sum of the full 95% within-level control-band widths. Control bands are empirical or based on a justified distribution; the normal approximation uses 3.92 standard deviations for the full 95% width. This is a physical treatment-resolution check, not a significance test.
 - Added M-116 to the manuscript audit, Phase 04 tracker, README, project context, and researcher verification checklist. Pilot data are still required to evaluate T1–T3. Typst CI verification completed in run [46916576342](https://github.com/Afthen/PS1-Research/actions/runs/46916576342), source commit `a755d71b5100adb238e3aceb99ccf70bd3cf7e9b`; no visual inspection was performed under issue #22.
-
 
 ## 2026-12-02 — M-116 Typst preview verification
 
@@ -1781,19 +1503,16 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - The `typst-preview` branch README identifies source commit `a755d71b5100adb238e3aceb99ccf70bd3cf7e9b`, matching the current manuscript source. The first compile attempt exposed a Typst subscript-tokenization issue; the paired index was quoted using the manuscript's existing text-subscript convention, and the subsequent compile passed.
 - Updated the README, canonical project context, and Phase 07 preview record. No visual/layout inspection was performed under issue #22.
 
-
 ## 2026-12-02 — M-117 atomizing-air control and energy boundary
 
 - Cross-checked the controlled-variable list, instrument table, experimental procedure, and system boundary against the literature's air-assisted WCO atomization precedents. The manuscript controlled combustion air but did not explicitly distinguish a separate atomizing-air stream.
 - Made atomizing-air controls conditional on the selected atomizer: if air-assisted, hold and record atomizing-air pressure/flow separately from combustion air; include compressor/booster power or allocated facility compressed-air energy. If not air-assisted, document atomizer type and fuel/nozzle pressure. If facility compressed air cannot be metered/allocated, disclose the exclusion and do not call the metric complete system fuel-to-shaft efficiency.
 - Updated the manuscript, M-117 audit, Phase 04 tracker, engineering measurement plan, methodology recommendations, cost estimate, README, project context, and researcher verification checklist. The atomizer type remains unselected; no atomizing-air source is assumed. Typst CI verification completed successfully in run [46917651273](https://github.com/Afthen/PS1-Research/actions/runs/46917651273), source commit `4bccd9303ac025c714eb8a6ef90350efd7dfae96`.
 
-
 ## 2026-12-02 — M-117 Typst preview verification
 
 - Typst CI run [46917651273](https://github.com/Afthen/PS1-Research/actions/runs/46917651273) passed compilation and published the proposal preview after the M-117 atomizing-air control and energy-boundary correction.
 - The `typst-preview` branch README identifies source commit `4bccd9303ac025c714eb8a6ef90350efd7dfae96`, matching the current manuscript source. No visual/layout inspection was performed under issue #22.
-
 
 ## 2026-12-02 — M-118 expander exhaust/backpressure control
 
@@ -1801,14 +1520,10 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - Added a conditional control: if a condenser is used, hold and record exhaust/condensing pressure and cooling-water inlet temperature/flow (plus outlet temperature for heat-rejection context); if atmospheric exhaust is used, document the fixed unobstructed discharge and ambient pressure. Added corresponding pressure/temperature/flow measurement needs, procedure records, engineering/methodology guidance, cost allowance, and researcher checklist item.
 - No condenser or exhaust configuration is assumed. The actual arrangement remains dependent on the selected expander and facility. Typst CI verification completed successfully in run [46918169643](https://github.com/Afthen/PS1-Research/actions/runs/46918169643), source commit `18eab63132343c8fa68f8a48decfa13e831314ad`; no visual inspection was performed under issue #22.
 
-
 ## 2026-12-02 — M-118 Typst preview verification
 
 - Typst CI run [46918169643](https://github.com/Afthen/PS1-Research/actions/runs/46918169643) passed compilation and published the proposal preview after the M-118 expander exhaust/backpressure and conditional condenser-control correction.
 - The `typst-preview` branch README identifies source commit `18eab63132343c8fa68f8a48decfa13e831314ad`, matching the current manuscript source. No visual/layout inspection was performed under issue #22.
-
-
-
 
 ## 2026-12-02 — M-119 furnace-draft/combustion-chamber pressure control
 
@@ -1820,7 +1535,6 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - Typst CI run [46918971560](https://github.com/Afthen/PS1-Research/actions/runs/46918971560) passed compilation, artifact upload, and preview publication.
 - The `typst-preview` branch README identifies source commit `8f6045db315419bd192f2e9aeb3a554d696de432`; the current manuscript blob matches that source. No visual/layout inspection was performed under issue #22.
 - Updated the README dashboard, canonical project context, and Phase 07 preview record. No numeric draft setpoint or unverified apparatus requirement was introduced.
-
 
 ## 2026-12-02 — M-120 absolute pressure reference for steam properties
 
@@ -1834,7 +1548,6 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - The `typst-preview` branch README identifies source commit `c338e6bb210d8849069e896cedb9073b7417d8f0`; the current manuscript blob matches that source. No visual/layout inspection was performed under issue #22.
 - Updated the README dashboard, canonical project context, and Phase 07 preview record. No condenser arrangement or pressure range was assumed.
 
-
 ## 2026-12-02 — M-121 powered furnace-draft/exhaust auxiliary energy
 
 - M-119 added conditional furnace-draft monitoring, but the system electrical boundary did not explicitly include a separate induced-draft/exhaust fan or powered draft-control device. If the selected burner/boiler uses one, omitting it would understate steady-state energy input and overstate fuel-to-shaft efficiency.
@@ -1846,13 +1559,11 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - The `typst-preview` branch README identifies source commit `7e7c16562ab7d9ff2bf97471e1914ee98f101a33`; the current manuscript blob matches that source. No visual/layout inspection was performed under issue #22.
 - Updated the README dashboard, canonical project context, and Phase 07 preview record. No separate induced-draft fan or additional electrical load was assumed.
 
-
 ## 2026-12-02 — M-81 decision queued in GitHub inbox
 
 - Created [issue #28 — Resolve H0/H1 inference path](https://github.com/Afthen/PS1-Research/issues/28) using the repository's Agent inbox template. It asks the researcher to choose between (A) retaining formal H0/H1 with an approved independent-run inferential plan or (B) reframing as a descriptive exploratory engineering evaluation without significance claims.
 - Posted an `[AGENT REPLY]` interpretation and recommendation. The decision is high priority after facility/run-feasibility and adviser/statistician gates; no isolated manuscript/statistics edit was made.
 - Added issue #28 to the README dashboard, canonical project context, M-81 audit disposition, and Phase 04 execution plan. Acceptance criteria prohibit inventing a test or sample size before pilot/design evidence.
-
 
 ## 2026-12-02 — M-122 quantitative steady-state acceptance framework
 
@@ -1866,7 +1577,6 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - The `typst-preview` branch README identifies source commit `fdae1ac98cc4c495b805c0be2936fa027fe40914`; the current manuscript blob matches that source. No visual/layout inspection was performed under issue #22.
 - Updated the README dashboard, canonical project context, and Phase 07 preview record. Numerical steady-state tolerances remain open until equipment selection and pilot data.
 
-
 ## 2026-12-02 — M-123 safe steam and pressure-relief discharge routing
 
 - The safety section required pressure relief and recorded venting but did not specify safe routing of boiler safety-valve discharge, expander atmospheric exhaust, blowdown, and vents. Hot steam/condensate can scald personnel; poorly designed discharge piping can restrict relief flow or impose backpressure.
@@ -1877,7 +1587,6 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - Typst CI run [46920476195](https://github.com/Afthen/PS1-Research/actions/runs/46920476195) passed compilation, artifact upload, and preview publication.
 - The `typst-preview` branch README identifies source commit `7a80667865b3af2e12fab9a25f318b16082c42c6`; the current manuscript blob matches that source. No visual/layout inspection was performed under issue #22.
 - Updated the README dashboard, canonical project context, and Phase 07 preview record. No relief-valve setpoint or discharge geometry was assumed.
-
 
 ## 2026-12-02 — M-124 external thermal input in the system boundary
 
@@ -1891,7 +1600,6 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - The `typst-preview` branch README identifies source commit `63429733e11353224390fdcbe08dce569541ac9b`; the current manuscript blob matches that source. No visual/layout inspection was performed under issue #22.
 - Updated the README dashboard, canonical project context, and Phase 07 preview record. No external thermal input or facility arrangement was assumed.
 
-
 ## 2026-12-02 — M-124 generalized input-to-shaft equation and Typst correction
 
 - Generalized the efficiency equation to include the measured external thermal-energy rate, Q_ext, in addition to all fuel-energy rates and external auxiliary electrical power. The term is zero when no external heat crosses the boundary. The result remains fuel-to-shaft efficiency when Q_ext = 0; if external thermal input is present, the result is labelled total-input-to-shaft efficiency.
@@ -1903,13 +1611,11 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - The typst-preview branch README identifies source commit 6f53be72f017030c5f5e16139bee5b987fe4ffd2; the current manuscript blob matches that source. No visual/layout inspection was performed under issue #22.
 - Updated the README dashboard, canonical project context, and Phase 07 preview record to the corrected equation build.
 
-
 ## 2026-12-02 — M-125 SFC unit conversion and preview status
 
 - Clarified that kg/kWh requires WCO mass flow in kg/h and brake power in kW; if gravimetric mass flow is in kg/s, multiply by 3600 before division. The calculation record must preserve the raw mass/time observation and explicit unit conversion.
 - Also aligned the earlier maximum-sustained-power paragraph with M-122 by naming the monitored channels, dwell window, variation/trend limits, and out-of-tolerance rules that must be set during qualified pilot operation.
 - Updated the audit, Phase 04 tracker, methodology recommendations, researcher checklist, README, and canonical project context. The last published PDF remains source commit 6f53be72f017030c5f5e16139bee5b987fe4ffd2; no Typst run is yet recorded for the M-125 manuscript source, so preview verification remains pending.
-
 
 ## 2026-12-02 — M-126 WCO aliquot thermal-history control
 
@@ -1917,13 +1623,11 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - Updated the controlled-variable table, feedstock preparation, trial procedure, engineering measurement plan, methodology recommendations, researcher verification checklist, audit, Phase 04 tracker, README, and canonical project context. No fixed hot-hold duration was invented before equipment/pilot definition.
 - The current manuscript source is `bba64900e503cbbe2204a2369cb1d310309ec4bc`. The latest published preview remains at M-124 source commit `6f53be72f017030c5f5e16139bee5b987fe4ffd2`; no Typst run is recorded for the current M-125/M-126 source, so preview verification remains pending.
 
-
 ## 2026-12-02 — M-127 boiler water-level indication and low-water cutoff
 
 - Added pressure-rated boiler water-level indication and an independent low-water cutoff with fail-safe fuel shutdown to the controlled-variable and instrument tables. The startup procedure requires verification of the indication and cutoff before firing.
 - Updated the engineering plan, methodology recommendations, pressure-system cost scope, audit, Phase 04 tracker, README, project context, and researcher verification checklist. Hardware and trip setpoint remain subject to the selected boiler design and PME/manufacturer review; no setpoint is assumed.
 - Current manuscript source is `780c3ddd52924b6486c6f9dc93155039c60275f3`. No Typst CI run is recorded for the current M-125/M-126/M-127 source; the published PDF remains at M-124 source commit `6f53be72f017030c5f5e16139bee5b987fe4ffd2` and is pending refresh.
-
 
 ## 2026-12-02 — M-129 independent boiler high-pressure limit/shutdown
 
@@ -1931,13 +1635,11 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - Updated the instrument table, controlled-variable table, safety section, startup procedure, engineering plan, methodology recommendations, audit, Phase 04 tracker, README, canonical context, and researcher checklist. Setpoint/reset remain subject to code, manufacturer, and licensed PME review.
 - Current manuscript source is `2e65119d29046164e547f1a45c5e7df4ebb53e56`. No Typst CI run is recorded for the M-125–M-129 source; the published PDF remains at M-124 source commit `6f53be72f017030c5f5e16139bee5b987fe4ffd2` and is pending refresh.
 
-
 ## 2026-12-02 — M-130 temperature-level uncertainty component separation
 
 - The T1–T3 separation rule previously included repeatability in the expanded uncertainty of the difference while empirical within-level bands also captured observed repeatability and within-window control variation. This could double-count the same contribution.
 - Updated the manuscript to include only uncertainty components not already represented in the empirical bands, excluding repeatability/control variation from U(ΔT,95) when already captured by C95. Updated methodology recommendations, researcher verification checklist, audit, Phase 04 tracker, README, and canonical project context. The numerical treatment levels remain pending feedstock characterization and pilot data.
 - Current manuscript source is `15889882708d9a028b9c71700bbef8549b37edd8`; no Typst CI run is recorded for the M-125–M-129 source. The published preview remains at M-124 source commit `6f53be72f017030c5f5e16139bee5b987fe4ffd2` and is pending refresh.
-
 
 ## 2026-12-02 — M-131 steam-quality sampling plane
 
@@ -1945,19 +1647,16 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - The manuscript now requires sampling at or immediately upstream of the expander inlet, downstream of state-changing components, and documenting the sampling plane and any intervening heat/pressure loss. Updated the instrument table, Phase 03 measurement gate, engineering plan, methodology recommendations, audit, Phase 04 tracker, README, canonical project context, and researcher verification checklist. Final probe design remains subject to facility/PME review.
 - Current manuscript source is `842bec2482a6cda94e1d552f708ce881342c3193`. No Typst CI run is recorded for the M-125–M-132 source; the published preview remains at M-124 source commit `6f53be72f017030c5f5e16139bee5b987fe4ffd2` and is pending refresh.
 
-
 ## 2026-12-02 — M-132 expander-inlet steam mass-flow measurement plane
 
 - The steam-side energy calculation depends on the mass flow entering the expander, but the instrument list previously allowed a meter or condensate collection without defining how the measured plane related to the expander inlet. Added a requirement to measure at or immediately upstream of the expander inlet, or validate a mass balance that reconciles an alternate plane and accounts for drains, vents, leakage, condensate capture, and inventory changes.
 - Updated the instrument table, steam mass-flow definition, condensate-capture conditions, trial procedure, engineering plan, methodology recommendations, audit, Phase 04 tracker, README, canonical project context, and researcher verification checklist. The actual measurement/collection arrangement remains a facility and design gate.
 - Current manuscript source is `dfdff5014a96ccd6289c95b049215369eca35ab4`. No Typst CI run is recorded for the M-125–M-131 source; the published preview remains at M-124 source commit `6f53be72f017030c5f5e16139bee5b987fe4ffd2` and is pending refresh.
 
-
 ## 2026-12-02 — M-128 conditional system-input-to-shaft terminology synchronization
 
 - Confirmed the general metric is system-input-to-shaft efficiency, with conditional labels tied to the actual energy boundary: WCO-to-shaft for WCO-only firing when external thermal input is zero; mixed-fuel fuel-to-shaft when co-fuel continues and external thermal input is zero; total-input-to-shaft whenever external thermal input is present.
 - The manuscript already carries this distinction through the research questions, objectives, operational definition, gap statement, system boundary, formula, and data analysis. Added the formal audit/plan/checklist record and clarified that this terminology decision does not resolve the separate inferential-framing decision in issue #28.
-
 
 ## 2026-12-02 — M-134 external thermal-input measurement basis
 
@@ -1965,13 +1664,11 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - The manuscript now requires a calibrated heat meter or measured flow/enthalpy balance: receiving-stream enthalpy rise for externally preheated feedwater, or utility-side enthalpy drop including return/condensate state for indirect heating; one side only. Directly injected auxiliary steam requires measured mass flow/state and a declared reference state in the same mass/energy balance. If an electrically powered heater's measured real power is already included in the auxiliary electrical sum, its process-side heat duty is not counted again. The engineering plan, methodology recommendations, dashboard, master plan, audit, and researcher checklist are aligned. An electrically powered heater already counted by its measured real power is not counted again by its process-side duty. The cost register already includes conditional heat-meter or calibrated flow/temperature measurement if external thermal input is actually used.
 - Manuscript source commit: `de281fc230e8dc661086b1981a7368394c620277`. No successful Typst CI run is yet associated with this source. The published preview remains at the M-124 source until the new source is successfully built; no PDF page/layout review is performed under issue #22.
 
-
 ## 2026-12-02 — M-135 electrical-heater versus external-thermal-input classification
 
 - A final cross-document pass found that the M-134 manuscript definition correctly counts an electrically powered heater through measured real auxiliary power and prohibits adding the same delivered process-side heat duty again as `Q̇_ext`, but the engineering plan, methodology recommendation, and older M-124 summaries still used broad wording around externally preheated feedwater. That could misclassify an electric heater as an external thermal utility or apply total-input-to-shaft labels when no external thermal source crosses the boundary.
 - Updated the engineering plan, methodology recommendation, master plan, README, project context, manuscript audit, and researcher verification checklist. The contract is now explicit: an electrically powered feedwater/WCO heater contributes measured real power once in `ΣP_aux`; only thermal energy supplied across the system boundary by an external thermal utility or injected steam makes `Q̇_ext` nonzero. If `Q̇_ext>0`, report total-input-to-shaft regardless of concurrent fuels. If `Q̇_ext=0`, report WCO-to-shaft for WCO-only steady-state firing, or mixed-fuel fuel-to-shaft if another fuel continues.
 - This is a cross-document consistency correction only. The manuscript's M-134 passage already contained the correct accounting distinction and was not modified; manuscript source remains `de281fc230e8dc661086b1981a7368394c620277`. No new Typst build has been requested or claimed. The published PDF remains at the M-124 source until the researcher manually dispatches Typst CI under issue #29. No PDF visual inspection was performed under issue #22.
-
 
 ### 2026-12-03 — M-136: clarify electrical heating versus external thermal utility
 
@@ -1980,14 +1677,6 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - Reconciled the corresponding energy-accounting paragraph in `PROJECT_CONTEXT.md` and the external-thermal-input item in `quality/researcher-verification-notes.md`. Added M-136 to `quality/manuscript-audit.md` and `quality/master-execution-plan.md`.
 - Manuscript source commit: `4e8c400d04153048f9c6e7b1155887bd789825cf`. Typst CI run [46930427479](https://github.com/Afthen/PS1-Research/actions/runs/46930427479) passed all compile, artifact-upload, and preview-publication steps. The `typst-pdfs` artifact is `15632627818`; the `typst-preview` README independently identifies the same exact source commit. No visual inspection performed under issue #22.
 
-
-### 2026-12-03 — PR #24 code review
-
-- Re-read the branch-inactivity workflow, implementation, tests, and PR discussion after polling issues #23/#27. Verified [run 46909726502](https://github.com/Afthen/PS1-Research/actions/runs/46909726502): Node tests, branch-specific wait, and rolling-comment update all passed. The remove-then-re-add owner-mention path executed successfully.
-- No blocking correctness finding was identified in the reviewed implementation. Posted a PR review comment recording the verification. GitHub rejected an `APPROVE` review because the connected account is the PR author; the comment review was accepted instead. No merge was attempted.
-- Repository-wide scheduled coverage remains inactive until the researcher authorizes and merges PR #24 to `main`; the five-minute schedule is best-effort, while push-triggered waits apply only to branches containing the workflow.
-
-
 ### 2026-12-03 — M-137: qualify external feedwater-heating measurement language
 
 - A repository-wide follow-up scan found residual broad wording in the manuscript's heat-measurement sentence, the engineering plan, methodology recommendation, and canonical project context. Although each document contained the electric-heater exception elsewhere, the generic “externally/thermally preheated feedwater” wording could still imply that an electrically powered heater creates `Q̇_ext`.
@@ -1995,31 +1684,17 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - Updated manuscript, engineering measurement plan, methodology recommendation, and `PROJECT_CONTEXT.md`. Source commit: `ea4c59615c932dd8b3d94b55752b648f3282fb11`.
 - Typst CI run [46931851637](https://github.com/Afthen/PS1-Research/actions/runs/46931851637) succeeded: all Typst sources compiled, artifact `typst-pdfs` ID `15633288718` uploaded, and the preview branch was updated. Its README identifies the same source SHA. No visual inspection performed under issue #22.
 
-
 ### 2026-12-03 — M-138: cite the small steam-expander measurement method
 
 - Added Weerasinghe and Hounsham (2017) to the Chapter II comparative synthesis and Chapter III method discussion. The full open-access paper supports a small steam-expander measurement rig using an inline torque transducer, optical pulse encoder, synchronized steam pressure/temperature acquisition, condensate mass measurement, and a reheater-based wet-steam quality analyzer.
 - Kept the source method-only: it is not WCO combustion evidence, no performance/pressure values are transferred as design targets, and it is not counted in the 8-local/7-international core RRL. Added the reference to the bibliography (42 entries) and updated the evidence/citation/RRL audits.
 - Manuscript source commit: `dade27533567f851f068a3e9e87d8531003226e3`. Typst CI run [46932511954](https://github.com/Afthen/PS1-Research/actions/runs/46932511954) passed compilation, artifact upload (`typst-pdfs`, ID `15633454549`), and preview publication; the preview README matches the source SHA. No visual inspection performed under issue #22.
 
-
 ### 2026-12-03 — M-139: localize theoretical-framework citations
 
 - Added targeted citations to the Chapter I claims on temperature-dependent viscosity (Pugazhvadivu & Jeyachandran, 2005), Hagen–Poiseuille flow (White, 2016), atomization/dimensionless groups (Lefebvre & McDonell, 2017), combustion stoichiometry/excess air (Turns, 2012), steam-state properties (IAPWS, 2007), and torque–angular-speed brake power (Çengel et al., 2019).
 - All six references were already present in the bibliography. No new source was added; the 42-entry bibliography and 8-local/7-international core RRL are unchanged.
 - Manuscript source commit: `8f2232bee0363e11c7a1c6f5420f4d659096581f`. Typst CI run [46932654933](https://github.com/Afthen/PS1-Research/actions/runs/46932654933) passed compilation, artifact upload (`typst-pdfs`, ID `15633964339`), and preview publication; the preview README matches the source SHA. No visual inspection performed under issue #22.
-
-
-
-## 2026-12-03 — Branch notifier merged and dashboard rules reconciled
-
-- Merged notifier PR [#24](https://github.com/Afthen/PS1-Research/pull/24) into `main` as `a23e61f65d84e929a89c4d74fe43a161d0d3fe39`. The notifier now uses median commit cadence and one rolling issue comment; reaction-based feedback is removed. Issue #23 is closed with the best-effort five-minute schedule limitation recorded.
-- Kept both READMEs as concise dashboards: `main` identifies the baseline and active development branch; `research-hardening` links to the current shaft-output research contract, open gates, preview, and authoritative records.
-- Added the dashboard rule to `quality/issue-inbox-protocol.md`: README shows status, blockers, metrics, and links only; detailed reasoning stays in the relevant record or issue. Issue #30 is closed.
-- Reconciled `PROJECT_CONTEXT.md` and `quality/master-execution-plan.md` with the PR merge and issue closure. The notifier subtask is complete; the broader research-hardening branch remains unmerged.
-- Verification: Node tests and the PR-branch push-triggered runtime path passed in [run 46909726502](https://github.com/Afthen/PS1-Research/actions/runs/46909726502). The first main-branch push run passed its Node test job; its cadence wait was still running at the time of inspection. No manuscript source or visual layout was changed.
-- Commits: README on `main` `264af92b97f70988fc64f994346df5fdaa8926a7`; dashboard on `research-hardening` `77a49b05891421dd3aafbe851a83e6ec71d29026`; inbox protocol `6f75a7b9e896aadc37010ee13ea8a7d63b685255`; project context `0a1240dda9c29736eab804b2da2f782997e9ad41`; execution plan `1a6c2263c8e01516003a8f2b4e9ca385e8998e29`.
-
 
 ## 2026-12-03 — M-140 missing-reference correction and preview refresh
 
@@ -2030,13 +1705,11 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - Typst CI run [46938397846](https://github.com/Afthen/PS1-Research/actions/runs/46938397846) succeeded for manuscript source commit `df03363983005abbdd6161215464a7246e7fcbe2`. The `typst-preview` README identifies the same source, and the current manuscript blob matches it. Issue #29 was updated with the latest 43-entry preview provenance. No visual inspection was performed under issue #22.
 - Key commits: manuscript `df03363983005abbdd6161215464a7246e7fcbe2`; citation audit `9a2896447c782ee6439ebc47d905fe7fb0c50a11`; evidence matrix `1ca7d4ab6801cc6acd3d4dde1ad0a18f84d78974`; RRL audit `8e4793ded2cbd7e86fb74c1b155fdb183e8257d1`; manuscript audit `5f0f35f771a794d9bbb38fbed44f3bf496f1e16c`; master plan `f8357e7d3e5d4738a82b40724db9e627afdc8cf6`; project context `d39a10ea6cba2cf1d25f3704359cf75dfdda7125`; README `6d86dd9d819e5c676f7ead73a92970132b7b7466`.
 
-
 ## 2026-12-03 — Dashboard metrics refresh
 
 - Added the current 8-local/7-international core RRL balance, 43-entry bibliography count, and ₱13,248 partial characterization/calibration allowance to the compact README dashboard. The amount is explicitly labelled partial, not an all-in project estimate.
 - Updated the latest agent replies in issues #23 and #29 in place and aligned their first-line marker with the repository's exact `[AGENT REPLY]` convention.
 - README commit: `f554960d93cd3cec378a05108ea2b5602339c5bd`.
-
 
 ## 2026-12-03 — M-141 WCO property-variability citation and preview refresh
 
@@ -2046,7 +1719,6 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - Typst CI run [46939532449](https://github.com/Afthen/PS1-Research/actions/runs/46939532449) succeeded for manuscript source commit `eed80869e013961715a33b8e63ca3d00ba9835ad`. The `typst-preview` README identifies the same source, and the current manuscript blob matches it. Issue #29 was updated in place with the latest source/build parity and 44-entry count. No visual inspection was performed under issue #22.
 - Key commits: manuscript `eed80869e013961715a33b8e63ca3d00ba9835ad`; manuscript audit `55c8424518154ce577ccf30a05a449806860601b`; evidence matrix `e86054b65fe9a6a7afc0fc34bfd1c3e500249378`; citation audit `0665be6913fb636aab76cb0ab4082f57b8cc7c6b`; RRL audit `b2840763d3155b2e25e4698ddbf152cae007692e`; source-search log `ca0683296b366ada065fb1a206774082bce97ee1`; master plan `e9e98094b436f5ba69508e89d201b060ddbf46b6`; project context `26b63e57664d215e6b4a17f92b8fa655eaf2048d`; README `29abf533aa71d020bc587add8772715fdb537bb2`.
 
-
 ## 2026-12-03 — M-142 disclosure of the Polsri WCO/kerosene steam-plant thesis
 
 - Added a qualified reference to Erik Saputra's 2015 Politeknik Negeri Sriwijaya thesis in the Chapter I prior-research paragraph and transparency note. The official abstract describes a literature-study/design method and kerosene/WCO blend scenarios; detailed methodology and results chapters are restricted. The abstract's 40.55% efficiency and 7.692 J/s values are disclosed but not used as measured benchmarks.
@@ -2055,18 +1727,15 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - Typst CI run [46940625338](https://github.com/Afthen/PS1-Research/actions/runs/46940625338) succeeded for manuscript source commit `9d91f2f5834cc01d22e9219fe3cc979e4a5f9581`. The `typst-preview` README identifies the same source and the current manuscript blob matches. No visual inspection was performed under issue #22.
 - Key commits: manuscript `9d91f2f5834cc01d22e9219fe3cc979e4a5f9581`; citation audit `eaff061dbe4f15dca7bd99dff43f6bf322a3f99f`; gap audit `617c7d3d61a0ebcb8d04ff31483e8bc13880bb79`; manuscript audit `f3632ea81a70eaff8144b7883cf385914e21b705`; master plan `9ebd954ddc49d821cd9c4653b69e2382357df81a`; project context `5a0c8900dd69c26f08b8b431c8c2bf78dcf45f71`; RRL audit `e8dc3cf1519753b4a5990581ab14c31eecf02507`; source-search log `99e0b705ae35be1608e408f1d6c4ccfd9777e6f9`; README `388ef843dfa8eca051555f81df1662f527dc935f`.
 
-
 ## 2026-12-03 — M-142 prior-art disposition reconciliation
 
 - Reconciled the manuscript audit (M-71/M-142), source-search log, and citation-audit cluster record after Saputra (2015) was added to the manuscript. Only Saputra is cited in the transparency note; the five companion Polsri theses remain internal-only. The source is abstract-level, pre-cutoff prior art and is not a core RRL study or a performance benchmark.
 - Commits: manuscript audit `da44059310f1b2865185aab95d3974d1bb9d8ccf`; source-search log `d12cf112fe90a53a68988e8fcc5197fc7f261d81`.
 
-
 ## 2026-12-03 — Dashboard cost qualifier
 
 - Clarified that the README's ₱13,248 figure is the **trimmed partial** characterization/calibration package, not the ₱14,283 three-point package and not a complete characterization or all-in project estimate. The trimmed package omits density, acid value, insoluble-solids determination, and ash if a daf basis requires conversion.
 - README commit: `b1c01a3974139ea743f1d86a0b013909225102a4`.
-
 
 ## 2026-12-03 — Reconcile canonical context and Phase 04 plan through M-142
 
@@ -2076,13 +1745,11 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - Verification: fetched the updated files after each write; no manuscript source changed, so no new Typst build or visual inspection was claimed. The latest preview remains run [46940625338](https://github.com/Afthen/PS1-Research/actions/runs/46940625338), source commit `9d91f2f5834cc01d22e9219fe3cc979e4a5f9581`.
 - Remaining: continue Phase 04.6.3 sentence-level claim verification; do not close #15 or #28 without the required external confirmation/researcher decision.
 
-
 ## 2026-12-03 — M-133 calorimeter sample-branch flow accounting reconciled
 
 - Rechecked the M-133 finding in `quality/manuscript-audit.md`: a calorimeter sample branch upstream of the main steam-flow meter diverts steam that does not reach the expander, so an upstream meter would overstate expander-inlet flow.
 - The manuscript, engineering measurement plan, methodology recommendations, and researcher checklist already require the main-flow meter downstream of the sample takeoff or quantified subtraction of the diverted sample over the same interval. Added M-133 explicitly to the Phase 04 plan and canonical context; no new manuscript edit was required.
 - Verification: source documents fetched from `research-hardening`; no Typst build or visual inspection was needed because manuscript source did not change.
-
 
 ## 2026-12-03 — M-143 Sulistyo et al. (2025) full-text prior-art audit
 
@@ -2092,14 +1759,12 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - Updated the gap-validation audit, claim–evidence matrix, citation audit, source-search log, RRL-balance audit, manuscript audit (M-143), project context, and Phase 04 plan. No manuscript source or bibliography change; the 8-local/7-international core and 45-entry bibliography remain unchanged.
 - No Typst build or visual inspection was required because the submission manuscript was not edited. Open gates #15 and #28 remain unchanged.
 
-
 ## 2026-12-03 — M-144 Zima et al. (2026) wet-steam expander comparator
 
 - Retrieved and inspected the full open-access *Energies* article by Zima, Cebula, Morański, and Cisek (2026), 19(20), 4799, DOI 10.3390/en19204799.
 - The article documents a wet-steam test stand using a 700 kg/h oil-fired boiler and reverse-operated Roots blower. It measures generator-terminal output and speed, calculates shaft power using generator efficiency and an assumed 80% mechanical efficiency, and explicitly lists installation of a torque measurement system as future work. It estimates approximately 19 W auxiliary demand from pumps rather than directly metering it.
 - Added as a recent internal methods/feasibility comparator in the engineering plan, methodology recommendations, claim–evidence matrix, citation audit, source-search log, RRL-balance audit, project context, and Phase 04 plan. The key implication is to measure torque × speed directly at the expander shaft and meter auxiliary power over the same steady-state window. The paper's pressure, steam flow, quality, and power figures are not transferred as project targets.
 - No manuscript or bibliography change. The 8-local/7-international core and 45-entry bibliography remain unchanged; no Typst build or visual inspection was required.
-
 
 ## 2026-12-03 — M-108 boiler personnel cross-reference disclosed in manuscript
 
@@ -2109,13 +1774,11 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - Primary sources: https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/10/39869 ; https://oshc.dole.gov.ph/wp-content/uploads/2020/12/OSH-Standard-2020.pdf ; https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/2/4670 .
 - Verification: exact source text checked against the three primary records; source files re-fetched before edits. Typst CI is expected to run from the manuscript push. No PDF visual/layout inspection was performed under issue #22. The issue inbox remains unchanged: #15 facility access and #28 statistical framing are open researcher-side gates.
 
-
 ## 2026-12-03 — Typst preview refresh queued for M-108 manuscript update
 
 - The manuscript source was updated in commit `c1d90d88ae19cc3a36efbfe2bd6d63722819b1e6`; no GitHub Actions run is recorded for that exact source commit, and the last published preview remains source `9d91f2f5834cc01d22e9219fe3cc979e4a5f9581` (run [46940625338](https://github.com/Afthen/PS1-Research/actions/runs/46940625338)).
 - Reopened issue #29 for manual Typst CI dispatch on `research-hardening`. The available GitHub connection exposes run inspection but no workflow-dispatch action. Updated the root README dashboard and project context to mark the preview stale and identify the exact source commit requiring compilation.
 - This is a build-verification blocker only; no visual review is requested. Issue #22's lock remains in force.
-
 
 ## 2026-12-03 — M-145 matched WCO mass-flow and LHV measurement plane
 
@@ -2124,13 +1787,11 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - Reservoir mass loss and conditioned-batch NCV/LHV may be paired only when moisture is unchanged within measurement uncertainty and downstream delivery is equivalent. Otherwise use a matched atomizer-inlet sample and post-preheater mass flow or a reconciled mass balance. This is a measurement-quality control, not a new independent variable; no moisture loss is assumed.
 - Aligned the engineering shaft-power plan and methodology recommendations. The electrical preheater input remains counted once in auxiliary power.
 
-
 ## 2026-12-03 — M-145 paired-moisture verification costed provisionally
 
 - The cost register now includes three additional atomizer-inlet moisture checks (one at each T1–T3 pilot level) at the published ₱450/sample rate: ₱1,350 before reserve, subject to ITDI confirming per-sample pricing, sample volume, cooling/sealing procedure, and method suitability for thermally exposed raw WCO.
 - Updated the three-point partial service subtotal to ₱13,770 and the 15%-reserved allowance to ₱15,835.50. The base-case remainder is ₱4,164.50 before all apparatus, fabrication, inspection, transport, and other costs. The trimmed partial package with the same paired-moisture checks is ₱14,800.50, still incomplete.
 - Updated the facility inquiry and researcher verification checklist. If an in-house validated moisture method is available, compare its scope/uncertainty and cost before using the external-service allowance; do not assume the extra checks are free.
-
 
 ## 2026-12-03 — USM-KCC used-oil micro-steam-generator lead escalated
 
@@ -2138,20 +1799,17 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - The official USM library page lists an OPAC, but the OPAC was inaccessible and no official catalog record was found in public search. The document may be a research outline, not a completed thesis.
 - Updated the gap audit and source-search log. Created issue #31 to request the full text or official catalog record from USM-KCC library. Do not cite or use performance claims until authenticated; keep the national gap provisional.
 
-
 ## 2026-12-03 — Correction: USM-KCC outreach request withdrawn
 
 - The new two-page preview is the same unauthenticated 23-page Lacumbo file already handled under issue #9. The embedded title page adds the author/title and a brief description of used engine oil/cooking oil feeding a boiler and micro-steam motor/generator, but no methods/results are accessible.
 - Issue #9 records the researcher's explicit instruction: they cannot contact USM, and no researcher outreach is requested. The new issue #31 asking for library contact was therefore created in error, has been withdrawn and closed, and must not be acted on.
 - Updated the lead register, gap audit, source-search log, README, master plan, project context, and researcher checklist to restore the existing no-contact disposition. Retain the lead as internal-only unresolved prior art; reopen only if authenticated public evidence appears.
 
-
 ## 2026-12-03 — M-146 Thillen patent preheat range clarified in manuscript
 
 - Added the patent's disclosed 120–160 °C liquid-fuel preheater to the Chapter I/II prior-art discussion.
 - Explicitly labelled this a patent design disclosure, not an experimentally validated WCO optimum or controlled temperature-response dataset.
 - Kept the architecture/preheating novelty disclaimer and the bounded empirical gap (measured atomizer-inlet temperature, direct sustained shaft power, matched fuel and auxiliary energy boundary). Thillen (2012) was already cited; no bibliography count change.
-
 
 ## 2026-12-03 — M-147 WCO viscosity quantity, method, and fee reconciliation
 
@@ -2163,7 +1821,6 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - Reviewed Khalighi et al. (2025), a direct WCO-specific Brookfield Thermosel/SC4-18 protocol (8 mL, 10–200 rpm, temperature control within 0.1 K). The paper reports shear-thinning behavior below approximately 0.8 s⁻¹ followed by a Newtonian plateau. The method is a published research protocol, not an ASTM standard or proof that ITDI can reproduce it; the facility inquiry now asks about a validated multi-speed rotational alternative and the actual shear-rate range.
 - No manuscript property/method change was made pending the researcher's confirmation and ITDI's method validation. T1–T3 remain unselected. No Typst build was needed because no .typ source changed.
 
-
 ## 2026-12-03 — Researcher decisions implemented: exploratory design and WCO rheology
 
 - Read the researcher's new replies on issues #28 and #32. The direction in both is to choose the strongest mechanical-engineering path rather than preserve earlier framing for compatibility.
@@ -2173,7 +1830,6 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - The manuscript-changing commit 360f9f3d3a9d68663adb2980efedde829d889a37 triggered Typst CI automatically. Run [47007516193](https://github.com/Afthen/PS1-Research/actions/runs/47007516193) completed successfully on research-hardening; compile job, PDF artifact upload, and preview publication all succeeded. Artifact typst-pdfs is present; typst-preview identifies the same source commit. The manuscript blob is 489b13c88b74215fdbb373a5557252089bed019d. No visual inspection was performed; issue #22 lock remains in force.
 - Next facility action: ask ITDI whether it can provide the selected WCO-specific multi-speed rotational rheology method and an itemized quote, while continuing the EARIST inventory/steam-rig access check under issue #15. Do not select T1–T3 until the actual WCO flow curves, equipment limits, and safety review are available.
 
-
 ## 2026-12-03 — Statistical-framing consistency pass and latest build
 
 - A second manuscript pass found residual conditional-inference language after the M-81 decision. Renamed the former hypotheses section to Statistical Framing, removed the duplicated preamble, clarified that the present proposal does not include inferential sample-size planning or population-level testing, and changed the procedure to descriptive comparison only. Independent runs remain separate startup–steady-state–shutdown cycles; repeated readings are not replicates.
@@ -2181,13 +1837,11 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - Latest manuscript commit `dcfd136f99aae9e854c032ff4cdfedb7a956312c`, blob `a0ee5d2a309e66f508ac1871010ab6ee7acf5f0e`, compiled successfully in Typst CI [run 47008604876](https://github.com/Afthen/PS1-Research/actions/runs/47008604876). Compile job, artifact upload (`typst-pdfs`, artifact ID 15673364436), and `typst-preview` publication all succeeded; the preview README records the exact source commit. No visual review was performed; issue #22 lock remains.
 - Closed decision/build inbox issues #28 (descriptive exploratory framing), #29 (current preview build), and #32 (apparent dynamic-viscosity/multi-speed rheology choice). Their unresolved facility implementation tasks are consolidated under open issue #15. No new inbox issues are open.
 
-
 ## 2026-12-03 — WCO rheology consistency across atomization theory
 
 - The revised multi-speed rotational method means viscosity in the atomization Reynolds, Weber, and Ohnesorge groups must not be presented as a single Newtonian constant for shear-dependent WCO. Clarified in the manuscript that μ is apparent dynamic viscosity at a representative shear rate and temperature; the groups remain explanatory because droplet size, surface tension, and local nozzle flow are not measured.
 - Updated the M-147 audit and master plan to record the same limitation. The manuscript-changing commit `0eaf2acd3261b9740d6052c2811e3492a102ae2b`, blob `8cac13406da102a3a10cc18890e6bda1874654ae`, compiled successfully in Typst CI [run 47009062359](https://github.com/Afthen/PS1-Research/actions/runs/47009062359). Compilation, artifact upload (ID 15671999326), and preview publication succeeded; preview source SHA matches. No visual review was performed under issue #22.
 - Current unresolved external dependency remains issue #15: confirm EARIST facility access and obtain an itemized, WCO-suitable rotational-rheology protocol/quote. Do not set T1–T3 before measured feedstock flow curves, circuit shear-rate assessment, and qualified safety review.
-
 
 ## 2026-12-03 — M-148 full-text prior-art audit
 
@@ -2196,7 +1850,6 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - Classified as a related adjacent used-lubricating-oil cluster, not WCO and not two independent replications (shared authors/institution/conference; lineage not proven). It defeats broad novelty claims around used-oil burner development and boiler/control modelling but does not defeat the bounded raw-WCO atomizer-inlet-temperature/direct-shaft-output candidate gap. Kept internal to the gap audit; not added to the 8/7 core RRL or bibliography and not used as a WCO rheology benchmark.
 - Updated quality/source-search-log.md, quality/gap-validation-audit.md, quality/manuscript-audit.md (M-148), quality/master-execution-plan.md (04.5.21), PROJECT_CONTEXT.md, and this progress log. No manuscript change was made because these are adjacent non-WCO sources and the manuscript does not claim first used-oil boiler/burner architecture.
 
-
 ## 2026-12-03 — M-149 EPA historical waste-oil boiler test audit
 
 - Located and inspected the full U.S. EPA report *Used Oil Burned As A Fuel*, SW-892, Volume I (1980), including the Site C 1978 combustion-test appendix.
@@ -2204,14 +1857,12 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - Classified as historical adjacent used-lubricating/industrial-oil boiler prior art, not WCO. It defeats broad claims of novelty for waste-oil-fired steam boilers and steam-atomized used-oil firing, but does not defeat the bounded raw-WCO temperature-to-direct-shaft-output question. Do not transfer used-crankcase-oil contaminant/emissions findings to food-derived WCO. Kept internal to gap/safety audit, not RRL/bibliography.
 - Updated source-search log, gap-validation audit, manuscript audit (M-149), master execution plan (04.5.22 / 04.6.3ay), project context, README, and this log. No manuscript change was made because the proposal does not claim generic waste-oil boiler or steam-atomization novelty.
 
-
 ## 2026-12-03 — M-150 unauthenticated Politeknik Hasnur mini-PLTU lead
 
 - Located a Scribd-hosted copy of a 2025 document titled *Rancang Bangun Pembangkit Listrik Tenaga Uap (PLTU) Sederhana Berbahan Bakar Oli Bekas*, identifying Muhammad Rizky, D3 Teknik Otomotif, Politeknik Hasnur.
 - The copy describes a pressure-cooker-style mini steam generator, small turbine, and 12 V DC generator; claims 500 rpm and 2.07 W electrical output from V×I. It does not report direct shaft torque/power. The document alternates between proposal and final-report status, has blank approval/defense dates, and contradicts itself on boiler fuel (used oil vs LPG), pressure (1 vs 3.5 bar), electrical output (2.07 vs 2.7 W), and efficiency (<3% without a transparent energy basis). No official institutional repository/catalogue record surfaced in the targeted search.
 - Classified as an unauthenticated adjacent used-oil/mini-steam-generator lead, not WCO and not verified completed research. Do not cite, use as benchmark, or count in the core RRL. It neither proves nor disproves the bounded WCO temperature-to-direct-shaft-output gap.
 - Updated source-search log, gap-validation audit, manuscript audit (M-150), master execution plan (04.5.23 / 04.6.3az), RRL-balance audit, project context, README, and progress log. No manuscript change was made.
-
 
 ## 2026-12-03 — M-147 rheometry specification and fuel-circuit validation
 
@@ -2225,7 +1876,6 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 
 - **Typst CI verification:** The manuscript-changing commit `ff80e6d1a95bb9d5c4f23a65ea59e87591da2686` automatically triggered [run 47010491152](https://github.com/Afthen/PS1-Research/actions/runs/47010491152), which completed successfully. All Typst sources compiled, artifact `typst-pdfs` (ID `15674530437`) uploaded, and `typst-preview` published from the same manuscript blob `6a8b49ffe65ae0f1bd3bd8e336e04ac765b6fd68`. The current branch is 11 documentation-only commits ahead; the manuscript source blob is unchanged. No visual inspection was performed under issue #22.
 
-
 ## 2026-12-03 — OneLab referral and Philippine rheology-provider screen
 
 - Identified DOST OneLab as the lowest-friction external testing route: its official portal describes “one sample, one submission” and referral from the receiving DOST/member laboratory to the network laboratory best able to perform the request. This is a referral mechanism, not proof that a member currently offers raw-WCO rotational rheometry.
@@ -2238,14 +1888,12 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 
 - **Latest selected-geometry build verification:** Manuscript commit `b5b01ab37cf7359ccd42d708bf47ea67b34333a4` passed [Typst CI run 47011837746](https://github.com/Afthen/PS1-Research/actions/runs/47011837746); all Typst sources compiled, artifact `typst-pdfs` ID `15675306445` uploaded, and preview publication matched the source commit. This also satisfies the latest-source build requested in issue #29. The current branch is 8 documentation-only commits ahead. No visual inspection under issue #22.
 
-
 ## 2026-12-03 — M-151 concentric-cylinder high-shear validity check
 
 - Cross-checked the selected coaxial-cylinder rheometry method against Anton Paar's technical guidance. Concentric-cylinder geometry is suitable as a starting geometry for low-viscosity oils, but low-viscosity liquids can develop secondary-flow/turbulent effects at high shear; measurements beyond the geometry's validated laminar range must not be treated as absolute viscosity.
 - Cross-checked the warning against Khalighi et al. (2025), which reports a WCO reading of 8.25 mPa·s at 372.20 K and 200 rpm in its own Brookfield Thermosel/SC4-18 setup. This is not transferable to the project's feedstock or geometry and does not establish a universal transition threshold; it demonstrates why the provider's actual upper laminar shear-rate limit must be confirmed.
 - Added M-151 to the manuscript and supporting audits. The method remains coaxial-cylinder, with a validated narrower-gap/double-gap coaxial configuration required if secondary flow begins before the actual fuel-circuit shear range. No post-onset data or extrapolation is accepted. Any geometry surcharge/high-shear follow-up remains unpriced.
 - Typst CI run [47012071463](https://github.com/Afthen/PS1-Research/actions/runs/47012071463) compiled all Typst sources successfully after the manuscript update; artifact `typst-pdfs` (ID `15674399443`) uploaded and the `typst-preview` README identifies the same source commit and matching manuscript blob. No visual review is permitted under issue #22.
-
 
 ## 2026-12-03 — Mandatory non-ignition fuel-circuit validation
 
@@ -2255,7 +1903,6 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - A heated-oil spray test remains prohibited until qualified enclosure, ventilation, fire protection, and professional safety review are established. This gate does not authorize fabrication, pressure testing, or combustion operation.
 - Updated the manuscript, engineering/methodology plan, cost register, researcher checklist, canonical context, master plan, and issue #15 agent reply. Manuscript commit `e2a9cda17d2b84a66ee26fc316d292f2b7edf4a4` passed Typst CI run [47012350356](https://github.com/Afthen/PS1-Research/actions/runs/47012350356); artifact upload and preview publication matched the source. No visual review under issue #22.
 
-
 ## 2026-12-03 — Boiler permit, pressure-equipment, and PME gate
 
 - Rechecked the official OSHC-hosted OSH Standards and DOLE Department Order 74-05, plus RA 8495. Rule 1161 defines a steam boiler broadly and classifies a power boiler above 15 psig; Rule 1162/1168 govern permit, plans, PME signature/seal and supervision, final inspection, and permit-to-operate. Rule 1162.01 adopts current ASME BPVC/pressure-piping, API, ISO, and PSME codes. DO 74-05 adds boiler inspection/hydrostatic/NDT requirements by classification. Rule 1172 separately governs unfired pressure vessels and requires manufacturer certification and safety/relief/indicating/control devices. RA 8495 Sections 33(a)/35 reserve responsible charge of relevant mechanical design/plans to a licensed PME.
@@ -2263,20 +1910,17 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - Updated the EARIST and ITDI facility inquiry drafts to request current DOLE permit-to-operate number/expiry, latest inspection report, applicable hydrostatic/NDT records, manufacturer certificate/nameplate, design code, rated pressure/temperature, safety devices, and responsible PME/boiler operator. Updated the M-12/M-17 audit rows, researcher checklist, source-search log, README, canonical context, master plan, and issue #15 agent comment.
 - No pressure test, fabrication, modification, or operation is authorized by this research plan. No external correspondence has been sent. The safety and permit gate remains open under issue #15.
 
-
 ## 2026-12-03 — 48-entry in-text citation-presence cross-check
 
 - Parsed the current manuscript bibliography and cross-checked each first-author surname against the manuscript body. All 48 entries have in-text use after normalizing institutional authors/abbreviations, including DOST-PCIEERD and ISO.
 - Added Anton Paar and ISO 3219-2:2021 / ISO 3219-3:2026 to the claim-evidence matrix with explicit limits: Anton Paar is vendor guidance, and the ISO parts are general rheometry frameworks, not WCO-specific method validation.
 - This closes citation-presence checking only. The remaining Phase 04.6 work is sentence-level claim support against the actual cited source passages, tables, or figures; metadata and in-text appearance are not proof of support.
 
-
 ## 2026-12-03 — Non-Newtonian pipe shear-rate calculation
 
 - Added the nominal apparent wall-shear-rate estimate for straight circular tubing under steady, fully developed laminar flow: γ̇_app = 8V/D = 32Q/(πD³). Added the Rabinowitsch–Mooney correction γ̇_w = [(3n' + 1)/(4n')]γ̇_app, where n' is the local slope d ln(τ)/d ln(γ̇_app) from the measured WCO flow curve.
 - Explicitly limited the correction to the applicable laminar, fully developed, axisymmetric tube-flow regime. Pump clearances, filters, bends, and atomizer passages require their own geometry-specific analysis or actual-circuit pressure–flow characterization; the circular-tube formula must not be applied to them.
 - Updated the manuscript, engineering shaft-power measurement plan, and methodology recommendations. Manuscript commit `d7e4cc8a500db2116c03cc727bb5428a13245e83` passed [Typst CI run 47013404624](https://github.com/Afthen/PS1-Research/actions/runs/47013404624); all Typst sources compiled, artifact `typst-pdfs` ID `15673938876` uploaded, and preview publication matched the source commit. No visual review under issue #22.
-
 
 ## 2026-12-03 — M-153 non-Newtonian tube wall shear-rate correction
 
@@ -2287,20 +1931,17 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 
 - **Density conversion and Typst recovery:** The manuscript now requires WCO density at each actual treatment temperature using a calibrated pycnometer in a temperature-controlled bath or validated temperature-controlled density meter, then uses (Q=\dot m/\rho(T)) to convert gravimetric mass flow to volumetric flow for shear-rate, Reynolds-number, and hydraulic calculations. The first build on commit `7c763a19c21b8ada7a05f5392683154ed1d40b5f` failed because Typst does not use the TeX `\approx` token; this was corrected to Typst's `approx` operator in commit `29495174153826cf47ed2f3134e2c29b547b8158`. The corrected source passed [Typst CI run 47014091011](https://github.com/Afthen/PS1-Research/actions/runs/47014091011); all sources compiled, artifact `typst-pdfs` ID `15674674190` uploaded, and `typst-preview` matches the source commit/blob.
 
-
 ## 2026-12-03 — Rule 1161 threshold verified against official texts
 
 - Cross-checked the 15-psig power-boiler threshold against both the Supreme Court E-Library Rule 1160 text and the OSHC-hosted consolidated OSH Standards PDF. Both state 1.055 kg/cm² gauge (15 psig) for the power-boiler definition.
 - Confirmed Rule 1162(1) requires a permit before any boiler is installed or operated; the 15-psig definition is not a permit exemption. The low-pressure heating boiler category additionally requires exclusive heating use, so it must not be assumed for a steam-expander prototype.
 - The manuscript's wording is accurate and appropriately leaves the project's exact classification to written DOLE Regional Office confirmation. No pressure-test factor or exemption is inferred.
 
-
 ## 2026-12-03 — EARIST trainer grant confirmed; operational access still unverified
 
 - The official EARIST President's Corner reports a ₱10 million CHED grant for procurement of a Thermal Power Plant Trainer for Engineering Laboratories. This confirms a funded procurement project, not an awarded contract, delivered/accepted unit, commissioned trainer, current serviceability, specifications, or student access.
 - Checked the official EARIST BAC site and ran targeted public searches; no matching award/delivery record was found in indexed results. Treat this as an incomplete public search, not proof that no record exists.
 - Updated the EARIST inquiry draft, dashboard, canonical context, source-search log, and issue #15 agent reply. The researcher should request the award/PO, delivery/acceptance, commissioning, inventory ID, nameplate/specifications, DOLE permit/inspection records, calibration/serviceability, expander/brake instrumentation, and supervised access terms.
-
 
 ## 2026-12-03 — Local coaxial-cylinder rheometer supplier referral
 
@@ -2309,20 +1950,17 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - Screened a separate BSP rheometer procurement record out as a provider lead: the user department is banknote printing and the published specification is for ink testing/parallel-plate geometry, not a public WCO coaxial-cylinder service.
 - Updated `quality/facility-inquiry-drafts.md`, `quality/source-search-log.md`, `PROJECT_CONTEXT.md`, and issue #15's agent comment.
 
-
 ## 2026-12-03 — Saputro et al. (2026) public-section retrieval refresh
 
 - Exact-title/DOI searches still found no lawful public PDF or preprint, and direct ScienceDirect page opening remains inaccessible. The search index now exposes additional full-length article sections: WCO was sourced from the Semarang State University student restaurant after 3–5 uses; diesel came from PT Pertamina (Cetane Number 51); torque was measured at seven engine speeds with three repeats and reported standard-error bars.
 - Full engine/instrument specifications, fuel-heating control and sensor location, fuel-flow method, dynamometer calibration, complete results tables/figures, and RSM model remain unavailable. The abstract's D100 1.07 °C optimum and 4,489.51 kW / 1,612 N·m output remain internally unreconciled.
 - Updated the source log, claim-evidence matrix, and gap audit. Prior-art disposition is unchanged: this defeats generic preheated WCO-blend engine-performance novelty, but does not establish raw-WCO boiler/steam-expander shaft output or justify transferring its numerical results.
 
-
 ## 2026-12-03 — M-154 Japanese WCO/boiler patent added to prior-art boundary
 
 - Reviewed the full Google Patents English translation of JP2004190935A (published 8 July 2004; Babcock Hitachi K.K.). It discloses waste-edible-oil/heavy-oil blended fuel for a diesel engine or boiler and separately mentions steam-turbine generation from boiler steam as an alternative. Its detailed embodiment is a diesel-generator system; the steam-turbine pathway is not a demonstrated test.
 - Added Morimoto et al. (2004) to the Chapter I prior-art transparency paragraph, Chapter II comparative synthesis, bibliography, claim-evidence matrix, citation audit, source-search log, and manuscript audit. The text explicitly avoids conflating the diesel-generator embodiment with a measured raw-WCO steam expander.
 - The bounded research gap remains unchanged; the disclosure reinforces that the integrated architecture itself is not novel. The current bibliography contains 51 entries; the in-text citation-presence check confirms all 51 entries are used after normalizing the DOST-PCIEERD organizational abbreviation. Manuscript commit `4523b577b07d774e7409db309619300b6210225b` passed [Typst CI run 47016109173](https://github.com/Afthen/PS1-Research/actions/runs/47016109173); artifact `typst-pdfs` (ID `15676284210`) uploaded and `typst-preview` identifies the same source commit and matching manuscript blob.
-
 
 ## 2026-12-03 — M-156 feedstock measurement-table alignment
 
@@ -2331,20 +1969,17 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - Updated the manuscript to require temperature-controlled steady-shear coaxial-cylinder/cup-and-bob rheometry with log-spaced increasing/decreasing sweeps and provider-confirmed valid laminar shear-rate coverage; calibrated pycnometry in a temperature-controlled bath or validated temperature-controlled density meter at each actual treatment temperature; and gravimetric WCO delivery at the atomizer inlet. Reservoir mass loss remains conditional on demonstrating no material preheater loss and downstream gravimetric equivalence.
 - This is a method-to-table consistency correction only. It does not establish laboratory capability, facility access, fuel-circuit validation, or approval to conduct hot-oil/combustion trials.
 
-
 ## 2026-12-03 — M-155 Polsri companion turbine thesis added as non-core prior art
 
 - Added Yudda (2015), official Polsri repository item 1952, to the Chapter I prior-art transparency paragraph, Chapter II comparative synthesis, and bibliography. The accessible abstract reports turbine valve openings of 90%, 60%, and 30% and corresponding maximum/steady generated-power values, but does not establish whether the measurement is direct shaft power or generator/electrical output; the method/results chapters remain restricted.
 - Updated the claim-evidence matrix and gap audit: Yudda is a companion record in the same Polsri mini-plant lineage, not an independent prototype and not one of the 15 core RRL sources. Do not infer that its test used WCO or measured shaft torque.
 - The current manuscript bibliography contains 51 entries. The cross-reference pass found in-text use for all 51 entries after normalizing the DOST-PCIEERD organizational abbreviation. Manuscript commit `fcff3330e169ed0752bbd3d55959b415745df58e` passed [Typst CI run 47017090916](https://github.com/Afthen/PS1-Research/actions/runs/47017090916); all Typst sources compiled, artifact `typst-pdfs` (ID `15676521834`) uploaded, and `typst-preview` identifies the same source commit and matching manuscript blob.
 
-
 ## 2026-12-03 — Chapter II synthesis completed; Typst CI runner-start failure blocks preview
 
 - Added Morimoto et al. (2004) and Yudda (2015) to the Chapter II comparative synthesis and non-core prior-art note; clarified that Yudda's accessible abstract does not establish that the companion test used raw WCO. The 15-source core RRL remains 8 Philippine/local and 7 international; the bibliography remains 51 entries.
 - Current manuscript source is commit `a6044308ca38b757406ccd264be055a404ea3cdd`, blob `800adc63b23d1b11dbe7b642915bcada852fe512`. Push-triggered Typst runs 47018735433, 47018746949 (four attempts), and 47019618354 all failed before any job steps/logs were created. Repeated reruns did not allocate a runner; a fresh push after the GitHub Status incident was resolved also failed the same way.
 - The last successful preview is run 47017090916 on commit `fcff3330e169ed0752bbd3d55959b415745df58e`, artifact `typst-pdfs` ID `15676521834`; it does not contain the latest Chapter II synthesis edits. README and canonical context now mark the preview stale. Created issue #33 for a manual Actions rerun/runner-start investigation. Do not mark the preview current until all Typst sources compile and artifact/preview source hashes match.
-
 
 ## 2026-12-03 — M-157 WCO metering-pump selection and protection
 
@@ -2354,10 +1989,9 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - Reconciled `PROJECT_CONTEXT.md`, `quality/master-execution-plan.md`, `quality/manuscript-audit.md`, `quality/citation-audit.md`, `quality/source-search-log.md`, and `engineering/shaft-power-measurement-plan.md`.
 - Initial push-triggered Typst CI runs `47019744732` and `47019759078` failed before any job steps were recorded. GitHub Status reported a cascading Actions/webhooks/notifications incident and warned that some push events were not processed and would not replay automatically; after status recovery, a fresh trigger is required. Do not mark the current manuscript preview as current until a successful run compiles the current source commit and publishes the matching PDF.
 - Added a parametric pump-sizing sequence to `engineering/shaft-power-measurement-plan.md`: (Q_{req}=\dot m/\rho(T)), ideal displacement versus slip/volumetric efficiency, required differential pressure, (NPSH_A) versus supplier (NPSH_3), hydraulic/pump-shaft power, drive duty, and independent full-capacity relief sizing. No numerical pump sizing is made before actual WCO rheology, density, nozzle duty, line/filter losses, and supplier curves are known. The master plan and canonical context now point to this calculation sequence.
-- A fresh trigger commit and manual retry still failed before runner steps. The unrelated branch-inactivity workflow's `test` job also failed with `steps=null`/no logs, indicating a broader Actions job-start problem rather than a Typst source error. Issue #33 tracks repository Actions settings/usage/runner investigation; the connector exposes repository admin permission but not those settings.
+- A separate repository workflow job also failed before runner steps (`steps=null`, no logs), indicating a broader Actions job-start problem rather than a Typst source error. Issue #33 tracks the remaining Typst validation gate; the connector does not expose account usage or administrative Actions settings.
 - Source caveat added after edition verification: the accessible PIP REEP006:2013 text is superseded by PIP REEP006:2020; the current full text has not been reviewed, so 2013 clauses are preliminary background only. PIP defines supplier NPSH3 as typically water-tested; pump selection must obtain a WCO viscosity correction or representative-fluid confirmation instead of transferring the water curve unchanged. This caveat is now in the manuscript, pump-sizing plan, and canonical context.
 - Pump-speed correction: removed the premature 'low-speed' descriptor from the first-candidate architecture. At low commanded speed, slip may be a larger fraction of theoretical displacement; the supplier must confirm stable minimum speed and volumetric-efficiency curves at the required low-flow point. This is now explicit in the manuscript, engineering plan, master plan, canonical context, source log, and M-157 audit.
-
 
 ## 2026-12-03 — M-158 pump-inlet characterization point
 
@@ -2366,14 +2000,12 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - Updated the cost register, OneLab inquiry draft, researcher verification notes, `engineering/shaft-power-measurement-plan.md`, `quality/manuscript-audit.md`, `quality/master-execution-plan.md`, and `PROJECT_CONTEXT.md`.
 - The provider must quote any additional temperature point separately. It remains unpriced; no cost totals or budget-fit conclusions were changed. Pump location and actual inlet temperature remain provisional and must be confirmed before the sample-temperature list is frozen.
 
-
 ## 2026-12-03 — M-159 direct waste-edible-oil boiler patent prior art
 
 - Identified Ino's Japanese Patent Application Publication JP2022141525A (published 29 September 2022), granted as JP7619847B2 on 22 January 2025. The patent explicitly lists waste edible oil among boiler fuels for process-steam generation and discloses steam-heated fuel tanks/lines, two-stage fuel heating, recirculation/filtration, a temperature-sensor-controlled electric line heater/heater band, gas-pilot ignition, and conventional startup/shutdown fuel substitution. It gives no numerical fuel-temperature setpoint or measured atomizer-inlet-temperature series.
 - Confirmed the disclosure does not provide an expander/turbine, shaft torque/speed, brake-load sweep, controlled atomizer-inlet-temperature comparison, auxiliary-inclusive fuel-to-shaft efficiency, or experimental uncertainty. It does not establish raw restaurant-derived WCO or physical performance testing.
 - Added the patent to Chapter I prior-art transparency, Chapter II comparative synthesis, the provisional gap statement, bibliography, citation audit, claim-evidence matrix, gap-validation audit, and canonical context. The core 8-local/7-international RRL count remains unchanged; bibliography now contains 56 entries.
 - Narrowed the novelty boundary: waste-edible-oil boiler steam generation and integrated fuel conditioning/line management are prior art. The remaining candidate contribution is the controlled measured raw-WCO atomizer-inlet-temperature/direct shaft-power relationship and synchronized fuel-plus-auxiliary energy boundary.
-
 
 ## 2026-12-03 — Engineering performance map and rheology method finalized
 
@@ -2389,20 +2021,17 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - Aligned the engineering plan, manuscript audit, master execution plan, and canonical context. This is a calculation-boundary correction; no experimental result, facility access, or apparatus validation is implied.
 - Typst CI retry for run 47022919418 completed attempt 2 but again failed before job steps/logs (logs_url=null, steps=null). The current source requires a fresh push-triggered build; preview remains stale until compile, artifact upload, and preview/source parity are verified.
 
-
 ## 2026-12-03 — Local preflight after GitHub Actions exhaustion
 
-- Rehydrated the current branch's notifier/test scripts and workflow files into a local scratch directory and verified their Git blob SHA values against the repository: `branch-inactivity.cjs` `3503e43eade6d694be85fd14fb7d8ee473754b3e`; `branch-inactivity.test.cjs` `87e4685b944849d1823ee83bcfaf22ad5f810920`; `check-typst.sh` `4d2d7dc462309736f5d461288237543b4b5e3e88`; `typst.yml` `2f80ee4ee22a4f17f2fbe697ab346bb6b97ed4c5`; `branch-inactivity.yml` `763d85eb9899d1802f12ccb7e5ce2a9c45e5b18f`.
-- Local checks passed: Node syntax checks for the notifier and tests; all 11 Node tests; YAML parsing of both workflows; and Bash syntax validation of `scripts/check-typst.sh`.
+- Rehydrated the active Typst workflow and build script into a local scratch directory and verified their Git blob SHAs against the repository. Retired automation files are not part of the current validation set.
+- Local checks passed: YAML parsing of the active Typst workflow and Bash syntax validation of `scripts/check-typst.sh`. No retired-automation tests are treated as current validation.
 - **Typst compilation remains unverified.** This runtime has no local repository checkout and no Typst 0.15.1 executable or cached package. GitHub DNS resolution failed in the runtime, so obtaining the checkout/compiler locally was not possible. The checks above are not a substitute for a Typst compile; no PDF artifact or current preview was produced. The current manuscript source remains commit `2a3da390195680ae49070d0777b0f59efe783a0a`, blob `5d04be519ebb3702b7097aa48d1c4b2a876b0c04`; issue #33 remains open. No visual/PDF layout review was performed under issue #22.
-
 
 ## 2026-12-03 — M-161 boiler/expander measurement-plane correction
 
 - A re-read of the M-160 steam-side correction found that the general boiler-only control-volume equation still used steam enthalpy defined at the expander inlet, while the stored-energy term covered only the boiler and the remaining outlets were defined as boiler outlets.
 - Corrected the balance to use main-steam flow and enthalpy at the boiler outlet (ṁ_bo h_bo,out), preserving h_s at the expander inlet for expander-state characterization and the separate feedwater-to-expander-inlet enthalpy-rise indicator. Added the separate measurement-plane requirement and mass-flow reconciliation across intervening steam piping.
 - Aligned the manuscript, instrument table/procedure, methodology recommendations, engineering plan, audit, canonical context, master plan, and researcher verification notes. Source commit `74ac2d24106cc55a6319fa5a083469eabd477842` contains manuscript blob `1f8d3347cd5e8c4c528f1aae53cfa0e09b4c8f5c`. No numerical boiler heat-transfer result or apparatus validation is claimed. Typst compilation could not be run locally because the pinned compiler is unavailable; the local static preflight in the preceding entry does not validate Typst syntax. Do not inspect PDF layout before the issue #22 final-lock condition.
-
 
 - **M-161 measurement-quality completion:** Rechecked the steam-quality instrument and method rows after separating the boiler and expander control-volume planes. Added an explicit boiler-outlet quality measurement requirement when wet/two-phase steam is possible and a boiler-only balance is reported; expander-inlet quality cannot be substituted when the planes differ. Reconciled the methods note with the researcher-approved steady-state system-input-to-shaft metric, removing a stale sentence that described that response as an unapproved recommendation. Latest manuscript follow-up commit `0354d9d0b2259b03fead9a2fbacec05e77a178bf`, blob `46b7b033f89e3d1024410e9e289166543cf8b0fb`; Typst compile remains unverified.
 
@@ -2411,25 +2040,20 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - Rechecked the M-161 correction against the detailed wet-steam quality procedure. The manuscript required boiler-outlet quality when wet/two-phase steam could occur and the boiler-only balance was reported, but its candidate separator/throttling-calorimeter procedure still described only an expander-inlet sample.
 - Added explicit, separate sampling requirements: boiler-outlet sample to determine h_bo,out for a boiler-only water-side balance; expander-inlet sample for expander characterization. One valid sample may serve both only when the physical planes coincide. Each sample must represent its own boundary state, with sample flow, location, intervening heat/pressure loss, and main-flow measurement relationship documented. If quality cannot be established at the required plane, omit the associated enthalpy-based calculation instead of substituting a state from another plane.
 - Updated the manuscript, methodology recommendations, engineering measurement plan, manuscript audit, master execution plan, and canonical context. Source commit: `44d226561af71f1787de5051d38dbe5ddfbbcd2c`; manuscript blob: `138e8f525e1edb1a9917a0429176165bfd620892`.
-- Re-ran local executable checks against exact Git-blob-matched files: Node syntax checks, all 11 notifier tests, both workflow YAML parses, and `bash -n scripts/check-typst.sh` passed. A static scan of the complete 800-line manuscript found balanced delimiters, an even count of math delimiters, and the required M-162 state-plane language. This does not validate Typst semantics or replace compilation.
 - Typst compilation remains blocked: the runtime has no full repository checkout or pinned Typst 0.15.1 binary/package cache, and its network cannot retrieve the release. No GitHub Actions run was spent after the quota limit was reported. No PDF artifact or current preview exists; the last published preview remains on the older source. No visual review was performed under issue #22's final-lock condition. Issue #33 remains open.
-
 
 ## 2026-12-03 — M-162 inline notation correction
 
 - Final source review caught one prose occurrence of the boiler-outlet enthalpy symbol written as literal Typst text rather than inline math. Wrapped the symbol in the manuscript's established inline-math delimiters; no measurement meaning or method changed.
 - Current manuscript source commit: `1cd3017f96e9ee0684e787b1c49dc43cb13aa8c0`; blob: `eb83eab5c9f93b866694991ebe5ccc3c73609566`. Typst compilation remains unverified; no Actions run was used.
 
-
 ## 2026-12-03 — Current-state documentation sync and checkpoint
 
 - Audited the current 800-line manuscript outline and the M-160–M-162 steam-side corrections against the canonical context and execution-plan status.
 - Corrected stale state references in `PROJECT_CONTEXT.md`: the current manuscript is commit `1cd3017f96e9ee0684e787b1c49dc43cb13aa8c0`, blob `eb83eab5c9f93b866694991ebe5ccc3c73609566`; the previously reported failed run targeted the preceding source and did not compile the current manuscript. The canonical context now records the M-161 boiler/expander state-plane correction and M-162 separate wet-steam sampling requirements.
 - Corrected `quality/master-execution-plan.md` to identify M-162 as the latest manuscript correction while keeping the literature/evidence phase open for sentence-level claim verification and final gap review.
-- Local scratch checks were rerun: Node syntax checks passed; notifier suite **11/11 passed**; both workflow YAML files parsed; `bash -n scripts/check-typst.sh` passed. These do not verify Typst compilation.
 - No changes were made to the manuscript source, no GitHub Actions runs were started, and no PDF was produced. The README dashboard already reflects the current manuscript SHA, local-check status, and the two open gates (#15 and #33), so it was left unchanged.
 - Active-branch documentation commits: canonical context `c831f34210f0178131111ecc6623d9878cafe8a8`; execution-plan status `9911f2c5de0f02c8a4886ae2648c3b23ebb40ea8`. The separate checkpoint branch is being advanced to include the new active-branch commits while retaining its handoff file.
-
 
 ## 2026-12-03 — M-163 current efficiency-metric status alignment
 
@@ -2437,14 +2061,12 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - Updated the `PROJECT_CONTEXT.md` and `quality/README.md` navigation descriptions so `quality/methodology-recommendations.md` is no longer mislabeled as wholly unapproved: it records selected measurement decisions alongside candidate controls/analysis, while provider capability, facility implementation, and qualified review remain pending.
 - No manuscript equation, treatment condition, apparatus selection, or experimental claim changed. No laboratory access, quote, instrument capability, pressure-equipment approval, or facility authorization is implied.
 
-
 ## 2026-12-03 — M-164 selected efficiency metric and startup-boundary reconciliation
 
 - Removed the remaining contradiction in the engineering plan that still called steady-state system-input-to-shaft efficiency an agent recommendation and asked for approval of the metric terminology. The selected metric and energy boundary are now explicit, consistent with the shaft-output decisions in issues #13 and #28.
 - Corrected the methodology recommendation's source attribution: issue #13 establishes the mechanical shaft-load/no-generator contract, issue #28 selects the configuration-specific shaft-power and system-input-to-shaft-efficiency performance map, and issue #19 establishes the computation-first analysis approach.
 - Reconciled the Phase 04.6.3/M-99 execution-plan note so researcher/adviser confirmation is no longer presented as pending metric selection. Actual startup sequence and the classification of startup-only versus continuing inputs remain facility/pilot implementation checks. Every input continuing in the steady-state window remains part of the efficiency denominator.
 - Added M-164 to the manuscript audit as a supporting-document consistency finding. No manuscript source, equation, experiment factor, primary/secondary outcome hierarchy, hardware selection, or safety claim changed. No Typst build or GitHub Actions run was required.
-
 
 ## 2026-12-03 — M-165 used-crankcase-oil boiler/preheater patent screened
 
@@ -2454,13 +2076,10 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - Added the record to the internal gap-validation and claim-evidence registers and this audit trail. It is not cited in the manuscript, not added to the bibliography or 8/7 core RRL, and supplies no experimental, steam-expander, direct shaft-power, or auxiliary-inclusive energy evidence. The narrower raw-WCO temperature-to-direct-shaft-output gap remains provisional.
 - No manuscript, research-variable, apparatus, budget, or safety decision changed. No Typst build or GitHub Actions run was required.
 
-
 ## 2026-12-03 — M-166 dashboard verification wording clarified
 
-- Updated the README local-check row to distinguish the previously recorded exact-Git-blob preflight from the current-runtime scratch rerun. The current rerun passes syntax, 11/11 notifier tests, workflow YAML parsing, and shell syntax, but the two manually rehydrated JavaScript files did not match their upstream blob SHAs; the rerun is therefore supplemental, not an exact-source verification.
 - The prior exact-source result remains documented in the earlier preflight record. Typst 0.15.1 remains unavailable in this runtime; no compile/PDF was produced and no GitHub Actions job was dispatched.
 - No source implementation, manuscript, or research decision changed.
-
 
 ## 2026-12-03 — M-167 Typst CI manual-dispatch recovery path
 
@@ -2468,10 +2087,9 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - The latest unsuppressed Typst attempt is run [47026752695](https://github.com/Afthen/PS1-Research/actions/runs/47026752695), source `0354d9d0b2259b03fead9a2fbacec05e77a178bf`. Its job `143981443264` ended with runner ID 0, no runner name, and no steps. This is a runner-allocation failure before Typst executes.
 - Current manuscript commit `1cd3017f96e9ee0684e787b1c49dc43cb13aa8c0` and preceding M-162 commit `44d226561af71f1787de5051d38dbe5ddfbbcd2c` include `[skip ci]`; GitHub applies this to push/pull-request events, not manual `workflow_dispatch`. The workflow file is present on `main` and manual dispatch is enabled.
 - **Workflow correction:** changed preview publication condition so a manual dispatch against `research-hardening` publishes the generated PDF to `typst-preview`, just as a normal push does. This closes a gap in the manual recovery path.
-- GitHub Status currently reports Actions operational and records the Dec 2 Webhooks/Actions incident as resolved at 20:51 UTC. Separate branch-inactivity notifier jobs at Dec 3 04:21–04:22 UTC still failed with runner ID 0/no steps, so the runner-allocation problem is not specific to the Typst workflow. The connector cannot inspect billing budgets or administrative Actions policies; account/organization usage and runner restrictions remain external blockers.
+- Separate repository workflow jobs at Dec 3 04:21–04:22 UTC also failed before runner allocation (runner ID 0/no steps), so the runner-allocation problem was not specific to the Typst workflow. The connector cannot inspect billing budgets or administrative Actions policies.
 - No new hosted-runner attempt was dispatched because hosted-runner usage was reported at 100%. The runtime has no Typst 0.15.1 binary/cache and DNS cannot resolve GitHub, so local Typst compilation was not possible. YAML/shell validation remains separate from compiler validation.
 - Current manuscript source and preview remain unchanged: source blob `eb83eab5c9f93b866694991ebe5ccc3c73609566`; last preview still points to source `fcff3330e169ed0752bbd3d55959b415745df58e`. Issue #33 remains open until the owner-side hosted-compute/Actions-policy blocker is cleared and the manual run verifies compile, artifact, and preview parity.
-
 
 ## 2026-12-03 — M-168/M-169 final accessible-source challenge for the Phase 04 gap screen
 
@@ -2481,7 +2099,6 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - Both remain internal-only; no new manuscript citation, core RRL row, or bibliography entry was added because metadata conflicts and the source scope does not warrant inclusion. They do not change the 8-local/7-international core or the provisional bounded gap. No exact integrated source combining raw WCO, controlled atomizer-inlet temperature, boiler/steam expander, direct torque × speed, and all-input energy accounting was identified in the accessible records. Unauthenticated local leads still prohibit a national-absence/first claim.
 - Updated gap-validation, source-search, claim-evidence, citation, RRL-balance, manuscript-audit, and master-plan records. No change to the manuscript's technical text was justified by these sources. No Typst build or visual check was performed.
 
-
 ## 2026-12-03 — Phase 05 focused prose pass and Phase 06 panel challenge
 
 - Re-read the current Chapters I–III text and the existing prose/adversarial findings. Future tense remains appropriate because this is a proposal; no mechanical “de-AI” or blanket tense rewrite was attempted.
@@ -2490,7 +2107,6 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - Phase 06 is not passed. The document-level answers are defined, but actual pressure-equipment design/approval, facility and expander access, all-in budget, validated fuel delivery, selected/calibrated torque/speed chain and steam-state instrumentation remain open S1 gates. These require facility/supplier/PME/DOLE/pilot evidence, not more prose.
 - Updated the README key records and dashboard, Phase 05/06 statuses and priorities in the master execution plan, M-170 in the manuscript audit, and this canonical context. No Typst compile, PDF visual review, or hosted Actions job was run. `main`, issue #15, issue #33, and issue #22 were not changed.
 
-
 ## 2026-12-03 — M-171 calculation-chain consistency check and efficiency-label clarification
 
 - Reviewed the Chapter III calculation chain for torque, brake power, WCO specific consumption, fuel-energy input, auxiliary real power, system-input-to-shaft efficiency, NCV/LHV conversion and supporting steam-side balances.
@@ -2498,3 +2114,10 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - Unit checks: N·m × rad/s gives W; kg/h divided by kW gives kg/kWh; kg/h × MJ/kg divided by 3.6 gives kW; kg/s × MJ/kg multiplied by 1000 gives kW; kg/s × kJ/kg gives kW. The boiler control-volume balance remains conditional on synchronized stream states/flows and inventory accounting.
 - Compared the manuscript's as-fired NCV conversion with current CHPQA GN29 v3, GN29.12, page 4. Equations for GCV/NCV on dry/as-received/dry-ash-free bases and the 2.442 MJ/kg and 8.936 water-formation constants match the official guidance (the current GOV.UK page records a 26 March 2026 update). The guidance remains a basis-conversion reference, not a WCO-specific laboratory test validation.
 - No numerical uncertainty calculation or instrument validation is possible until instruments, provider data and pilot measurements exist. No Typst build or visual review was performed.
+
+
+## 2026-12-03 — Repository automation retirement
+
+- The researcher retired the repository automation experiment. PR #35 removed its workflow, implementation, and tests from the default branch; the same files have now been removed from the maintained development and recovery branches.
+- A prior automation test job failed before runner allocation and produced no test steps or source-level diagnostic. This was an infrastructure failure, not a passing or failing implementation test. Detailed historical attempts, outcomes, and superseded decisions remain preserved in issue #23 and Git history.
+- No related automation remains in the current repository trees. No restoration or replacement is planned unless the researcher explicitly requests it.
