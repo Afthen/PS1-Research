@@ -2238,3 +2238,10 @@ Commits: README `b3d95967055d4b034574dc1243bc68c1bcb8eb0f`; cost register `ebb86
 - Recorded the bounded source/dependency inventory in `quality/manuscript-audit.md` (M-179) and indexed the completed source-inventory subtask as Phase 02.1 in `quality/master-execution-plan.md`.
 - Phase 02 remains open. No parser-level extraction or Typst syntax/build validation is claimed; Phase 02.2–02.6 remain subject to their own acceptance criteria. Issue #33's no-build drafting instruction remains controlling.
 - No manuscript content, citation set, research contract, external inquiry, or apparatus design was changed. No compilation, PDF generation, visual review, or merge to `main` was performed.
+
+## 2026-12-04 — Phase 04 audit-status reconciliation
+
+- Reconciled the Phase 04 task markers with the completed bounded source/evidence artifacts. Closed 04.1 search protocol, 04.3 lineage deduplication, 04.4 source authentication, 04.5 full-text/limitation classification, the M-125–M-144 evidence-integration checkpoints, 04.7 internal comparative synthesis, and 04.8 provisional gap disposition.
+- Updated `quality/source-search-log.md` to state that the bounded accessible-source challenge is complete and should reopen only for a new authenticated lead, newly accessible full text, or explicit researcher/adviser request. The research gap remains provisional; no first-ever or national-absence claim is made.
+- The 8-local/7-international core RRL and 56-entry bibliography remain unchanged. Unauthenticated, catalogue-only, abstract-only, and restricted leads remain explicitly limited. The completed literature audit does not clear the facility, physical engineering, authorship, Typst, or final acceptance gates.
+- Rechecked the open issue inbox after the documentation step; no open `[AGENT INBOX]` issue was present. No manuscript edit, new source addition, external outreach, experiment, fabrication, Typst build, PDF generation, visual review, or merge to `main` was performed.
