@@ -1,16 +1,20 @@
-# Facility inquiry drafts — EARIST first, ITDI CED parallel/fallback
+# External facility and laboratory inquiry drafts — EARIST apparatus unavailable
 
 **Purpose:** Reduce researcher effort at the facility/budget gate (issues #15 and #16). These are ready-to-edit inquiry drafts, not sent correspondence, approvals, quotations, or evidence of facility access. Do not represent that the project has institutional approval.
 
 ## Recommended order
 
-1. **Check EARIST's ME inventory first.** Confirm whether the existing trainer/steam rig and measurement chain are actually operational and available in-kind. This is the only identified route that could avoid a costly external facility arrangement.
+1. **Do not treat EARIST as the test facility.** The researcher confirms EARIST has no apparatus usable for this study. The FY2023 trainer procurement/grant record is not evidence of a usable asset and must not be included as in-kind apparatus. The remaining task is to identify an external host/partner/service arrangement or document infeasibility under the budget ceiling.
 2. **Use DOST OneLab as the first external testing contact.** Its official “one sample, one submission” referral process lets a customer submit to a nearby DOST/member laboratory and routes the request to a lab that can best perform it. Send one clearly specified WCO test request and ask OneLab to identify a capable provider. This is a referral route, not proof that any member currently offers raw-WCO rheometry.
 3. **Contact ITDI CED directly for the boiler/steam-expander feasibility question.** Keep the request to current boiler status, external academic access, expander/brake/measurement availability, minimum pilot scope, MOA/fee, and timeline. Do not prepare a formal MOA before a scoping response.
 4. **Private-laboratory fallback only if OneLab cannot route the test:** D&L Analytical Laboratory publicly lists rheology; SGS Philippines publicly lists viscosity testing. Neither public page confirms raw-WCO rotational rheometry, the selected coaxial-cylinder geometry, the required shear-rate coverage, or an applicable fee. D&L's published ISO/IEC 17025 scope is limited to specified polymer thermal tests; do not describe its rheology service as accredited for WCO.
 5. Do not sign an MOA, commit funds, buy equipment, or schedule a pressure test until the scope, safety responsibilities, access, and complete cost are confirmed. The hard budget is ₱40,000 all-in; apply the 2× safety factor to the complete base-case cost (≤₱20,000) unless the researcher explicitly revises that interpretation.
 
-## A. EARIST ME laboratory inventory/access request
+## A. EARIST record (closed for apparatus planning)
+
+No inquiry is required to establish the current project constraint: the researcher confirms EARIST has no apparatus usable for this study. Do not send the old inventory request as a prerequisite to proceeding. The historical procurement/grant record may remain in the evidence log only, explicitly marked as not available for this project.
+
+## B. External facility capability inquiry
 
 **Suggested subject:** BSME thesis inquiry — availability of thermal power trainer and steam/measurement equipment
 
