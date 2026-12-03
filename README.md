@@ -12,9 +12,9 @@
 | Execution plan | [Master plan](quality/master-execution-plan.md) |
 | Manuscript | [Revised Chapters I–III](manuscript/revised_proposal.typ) |
 | Core RRL | 8 Philippine/local + 7 international; 45 bibliography entries |
-| Costed partial | ₱13,972.50 trimmed / ₱15,007.50 three-point, provisional D445 pricing + M-145 checks; neither all-in |
+| Costed partial | ₱12,937.50 known-price non-rheology services + M-145 checks, with 15% reserve; selected rotational rheology service remains unpriced; not all-in |
 | Latest preview | [Compiled PDF](https://github.com/Afthen/PS1-Research/blob/typst-preview/revised_proposal.pdf) |
-| Preview build | **Stale** — last successful run [46940625338](https://github.com/Afthen/PS1-Research/actions/runs/46940625338); manuscript source `55bed662b63dd69a3b9b7461f83a733d074d4a8b` is not in the PDF. Dispatch current branch head; see [issue #29](https://github.com/Afthen/PS1-Research/issues/29). |
+| Preview build | **Current** — [Typst CI run 47007516193](https://github.com/Afthen/PS1-Research/actions/runs/47007516193) succeeded on manuscript commit `360f9f3d3a9d68663adb2980efedde829d889a37`; PDF artifact uploaded and `typst-preview` published from the same source. |
 | Submission status | **Not ready** — facility, safe apparatus, budget, regulatory route, and adviser approval remain open |
 
 ## Research contract
@@ -29,9 +29,9 @@
 
 ## Open gates
 
-- [ ] **Facility and cost feasibility:** [issue #15](https://github.com/Afthen/PS1-Research/issues/15) — EARIST inventory/access and qualified test route remain unverified.
-- [ ] **WCO viscosity method/basis:** [issue #32](https://github.com/Afthen/PS1-Research/issues/32) — reconcile kinematic versus dynamic/apparent viscosity and confirm a raw-WCO-suitable lab method before setting T1–T3.
-- [ ] **Statistical framing:** [issue #28](https://github.com/Afthen/PS1-Research/issues/28) — H0/H1 inferential design or descriptive exploratory evaluation.
+- [ ] **Facility, rheology quote, and cost feasibility:** [issue #15](https://github.com/Afthen/PS1-Research/issues/15) — EARIST inventory/access, ITDI rheology capability/quote, and qualified test route remain unverified.
+- [ ] **WCO rheology service validation/quote:** [issue #15](https://github.com/Afthen/PS1-Research/issues/15) — selected apparent dynamic-viscosity flow curves via multi-speed rotational rheometry; obtain WCO-suitable method, shear-rate range, and itemized quote before setting T1–T3.
+- [x] **Statistical framing:** [issue #28](https://github.com/Afthen/PS1-Research/issues/28) — descriptive exploratory engineering evaluation; formal H0/H1 and population-level significance claims removed.
 - [ ] **Research gap:** narrowed to controlled raw-WCO atomizer-inlet temperature versus measured shaft power and matched energy accounting; patent architecture/preheating is prior art. ISAT U/USM local leads remain unresolved; no contact requested. See [gap audit](quality/gap-validation-audit.md), [USM issue #9](https://github.com/Afthen/PS1-Research/issues/9), and [ISAT U issue #10](https://github.com/Afthen/PS1-Research/issues/10).
 - [ ] **Manuscript lock:** visual review is deferred until the researcher declares the manuscript final; [issue #22](https://github.com/Afthen/PS1-Research/issues/22) is closed with that instruction.
 
