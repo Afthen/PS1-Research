@@ -17,9 +17,19 @@ Because the GitHub connector may post through the researcher's account, GitHub's
 - Never infer authorship from the GitHub account name, avatar, or displayed author. Read the marker and the full comment thread.
 - Agent replies must not use the `[AGENT INBOX]` prefix, which is reserved for researcher instructions.
 
+## Issue-as-diff rule
+
+Treat each issue as a small, versioned work file rather than an append-only discussion thread.
+
+- The **issue body is the canonical current state**: scope, decisions, requirements, dependencies, acceptance criteria, status, and links to authoritative artifacts. Update it in place when the state changes; do not append another copy of the same information.
+- A researcher-authored comment is an incoming delta against that state. Read the complete thread, identify every unacknowledged researcher instruction/decision, and reconcile it into the issue body and the relevant plan/document. Do not treat the GitHub account identity as authorship evidence: an agent message must carry the exact `[AGENT REPLY]` marker.
+- Acknowledge all newly observed researcher-authored comments. Consolidate acknowledgements and current response into the latest agent-authored top-level comment by editing it in place. Create a comment only if no agent reply exists. Every new agent-authored comment begins with `[AGENT REPLY]` on its first line.
+- Preserve failure history and superseded decisions in the appropriate audit/progress record, with dates and disposition. The issue body should show the current state and link to that record; do not erase failures merely to shorten the thread.
+- Do not rewrite unrelated closed-thread history. When a closed issue receives a new researcher instruction, reopen it only if the requested work remains actionable and is not already superseded; otherwise record the disposition in the current authoritative issue/document.
+
 ## Reply-edit rule
 
-When a researcher adds a message to an issue that already has an `[AGENT REPLY]`, edit the **most recent agent-authored top-level comment** in place instead of posting another comment. Add a new comment only when the issue has no prior agent reply. Keep the edited response consolidated and current; do not create duplicate progress replies. For existing threads with multiple historical agent comments, use the latest agent comment as the editable current response on the next reply; do not rewrite unrelated closed-thread history without a reason.
+When a researcher adds a message to an issue that already has an `[AGENT REPLY]`, edit the **most recent agent-authored top-level comment** in place instead of posting another response. Add a new comment only when the issue has no prior agent reply. Keep the edited response consolidated and current; do not create duplicate progress replies.
 
 ## Communication channel rule
 
