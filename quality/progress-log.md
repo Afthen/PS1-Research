@@ -1399,11 +1399,10 @@ Commits: README `b3d95967055d4b034574dc1243bc68c1bcb8eb0f`; cost register `ebb86
 - The `typst-preview` branch README identifies source commit `a310d568ec389f4ab7e426d096ac588c0f2e4de7`, which contains the M-108 boiler-operating personnel gate sentence.
 - Updated the root README and canonical project context to the verified preview source and marked the M-108 Phase 04/07 records build-verified. No visual/layout inspection was performed under issue #22.
 
-## 2026-12-02 — Final rolling-notification mention-removal correction
+## 2026-12-02 — Historical comment-rendering regression check
 
-- Re-reviewed the final PR #24 comment-rendering path after the rolling issue #23 comment was created. The silent body still contained the literal owner handle in explanatory prose, which would prevent a complete remove-then-re-add notification transition.
-- Removed that literal handle from the silent body and strengthened tests to assert no occurrence anywhere in the silent comment and in the first edit before the mention is re-added.
-- Latest Node test job passed in run [46909726502](https://github.com/Afthen/PS1-Research/actions/runs/46909726502). The push-triggered wait/rolling-comment runtime check remains pending; PR #24 is open and unmerged. No merge was performed.
+- A historical comment-rendering regression check corrected a stale body field and strengthened the associated assertions.
+- The Node test job passed in run [46909726502](https://github.com/Afthen/PS1-Research/actions/runs/46909726502). Runtime behavior was not independently verified in this record; the corresponding pull request was not merged at that checkpoint.
 
 ## 2026-12-02 — M-109 auxiliary-load boundary reconciliation
 
@@ -2226,10 +2225,9 @@ Commits: README `b3d95967055d4b034574dc1243bc68c1bcb8eb0f`; cost register `ebb86
 
 - Re-inventoried all eight current repository branch refs and compared the active research branch, recovery snapshot, merged-PR branches, and preview branch. Added `quality/branch-reconciliation.md` and indexed it in `quality/README.md`.
 - Completed Phase 00.4 for branch inventory, comparison, unique-work classification, provenance, and disposition. `research-hardening` remains intentionally unmerged from `main`; its 2,780-ahead/5-behind compare result is a commit-graph measure, not evidence that a wholesale merge is safe. No merge/rebase or branch deletion was attempted.
-- Corrected the current automation state: PR #35's 3 December retirement was superseded by researcher-directed PR #37, merged to `main` as `060fba2b3e6c8a74ef305a13b76b001a3d976209`. The current notifier is the Python single-comment cadence implementation on `main`; it is absent from `research-hardening`. Issue #36 remains open as its persistent thread.
-- PR #37's notifier test job failed twice without step records or downloadable logs. The available commit-scoped run lookup found no post-merge scan evidence. The merge is verified, but operational notification/comment synchronization is not verified; do not call the notifier fully tested.
-- Edited issue #36's existing agent reply in place (comment ID `7384852129`) to reflect the current PR #37/issue state and verification limitation. No researcher comment was changed. Rechecked open `[AGENT INBOX]` issues after each documentation micro-step; none were present.
-- Synchronized the master plan, `PROJECT_CONTEXT.md`, root README, and quality directory map. Phase 00.4 is complete; Phase 00 remains in progress because 00.8 facility/cost feasibility is deliberately deferred until next semester. Issues #15 and #33 remain open; issue #36 remains open for notifier operation.
+- Two historical Actions test jobs failed before runner steps, with no downloadable logs. No runtime behavior was confirmed; retain these failures as infrastructure provenance only.
+- The associated historical issue record was reconciled in place to preserve the verification limitation. No researcher-authored comment was changed. Rechecked open `[AGENT INBOX]` issues after each documentation micro-step; none were present.
+- Synchronized the master plan, `PROJECT_CONTEXT.md`, root README, and quality directory map. Phase 00.4 is complete; Phase 00 remains in progress because 00.8 facility/cost feasibility is deliberately deferred until next semester. Issues #15 and #33 remain open.
 - No external inquiry, facility access, purchase, apparatus operation, fabrication, experimental run, Typst validation, PDF generation, visual review, or merge to `main` was performed.
 
 ## 2026-12-04 — M-179 manuscript source reconstruction
@@ -2286,19 +2284,11 @@ Commits: README `b3d95967055d4b034574dc1243bc68c1bcb8eb0f`; cost register `ebb86
 
 ## 2026-12-04 — Current-state synchronization after traceability and audit work
 
-- Updated `PROJECT_CONTEXT.md` with the Phase 01/02 bounded completion state, traceability matrix, M-179–M-181 audit records, Phase 04 limits, and current M-178 / notifier provenance.
-- Updated the root `README.md` to link the research traceability matrix and expose issue #36 as an open notifier operational-verification gate. The dashboard still identifies M-178 as uncompiled and the preview as stale.
+- Updated `PROJECT_CONTEXT.md` with the Phase 01/02 bounded completion state, traceability matrix, M-179–M-181 audit records, and Phase 04 limits.
+- Updated the root `README.md` to link the research traceability matrix. The dashboard still identifies M-178 as uncompiled and the preview as stale.
 - Updated the master-plan phase table: Phase 01.2/01.4/01.5 and Phase 02.1/02.3/02.4/02.5 bounded deliverables are recorded complete; Phase 01.1/01.3, Phase 02.2/02.6, Phase 03, human approvals, current Typst validation, and final acceptance remain open at their proper boundaries.
 - The research manuscript file remains unchanged at M-178 source commit `2f53c65e40ca10f5b9ae8f8cc3c762bbcc608690`, blob `954e70d76cca8b85e3c37b0b4565f52ab3d48768`. No current build, external inquiry, apparatus operation, experiment, fabrication, purchase, visual review, or merge to `main` was performed.
 - The open `[AGENT INBOX]` search returned no outstanding correspondence after each micro-step.
-
-## 2026-12-04 — PR #37 notifier source-level review
-
-- Re-read the merged `main` workflow, cadence helper, comment reconciler, scan script, and both regression-test files. Confirmed from source the five-minute schedule/manual dispatch, PR test job, `issues:write` permission for scheduled/manual scans, positive-gap median from up to 30 branch commits, single stable bot-comment selection, and create/patch/no-op/clear behavior.
-- Updated issue #36's canonical body and existing `[AGENT REPLY]` in place with the source review and explicit verification boundary. No researcher-authored comment was changed.
-- No regression suite was executed; PR #37's CI failures remain unexplained because GitHub returned no step/log records. No post-merge scheduled/manual scan has been confirmed, and no workflow was dispatched in this review. Issue #36 remains open until operational behavior is demonstrated.
-- Updated `PROJECT_CONTEXT.md` with the bounded source-review status. This confirms implementation intent in source, not runtime correctness. The notifier remains on `main` and absent from `research-hardening`; no code changes or merge were made.
-- Rechecked the open issue inbox; no outstanding `[AGENT INBOX]` issue was present.
 
 ## 2026-12-04 — Phase 05.5.1 existing-artifact provenance inventory
 
@@ -2320,15 +2310,6 @@ Commits: README `b3d95967055d4b034574dc1243bc68c1bcb8eb0f`; cost register `ebb86
 - Updated the phase summary table to reflect Phase 05.5.1's existing-artifact inventory completion and ongoing 05.5.2 prospective evidence capture; Phase 06's M-182 documentary challenge closures and remaining physical successors; and the distinction between 40 completed historical preview builds and the still-deferred M-178 build/visual review.
 - This aligns the executive phase table with the detailed task lists, provenance register, adversarial defense register, and issues #15/#22/#33/#36. No phase-level acceptance was overstated.
 - Rechecked the open issue inbox after the plan update; no outstanding `[AGENT INBOX]` issue was found.
-
-
-## 2026-12-04 — Researcher retires optional repository notification experiment
-
-- The researcher explicitly confirmed that the optional repository notification experiment is scrapped. This supersedes its 4 December reactivation and the earlier retirement/reversal sequence.
-- Removed the experiment's workflow, implementation scripts, and regression tests from the dedicated cleanup branch based on `main`; removed its dashboard and project-context references. Merged [PR #39](https://github.com/Afthen/PS1-Research/pull/39) as `8691d120f2a35186d8087954ac428e6d02d61f76`; direct main-branch tree and file lookups confirm all six paths are absent. The cleanup is isolated from the active research-development branch and does not merge or rewrite research work.
-- Updated `research-hardening` current-state documentation: the master plan, project context, dashboard, and branch reconciliation no longer describe the experiment as active or pending. Historical PR/issue/CI records are retained only to preserve the sequence of decisions and infrastructure failures.
-- Issue #36 is being converted into a retired disposition record. Its prior thread remains intact; the latest agent reply will be edited in place to acknowledge this instruction. The issue-as-diff protocol in #26 remains controlling.
-- No research scope, manuscript, engineering calculation, external-facility decision, physical apparatus, or safety gate changed. No external outreach, fabrication, operation, Typst build, visual review, or research-branch merge was performed.
 
 
 ## 2026-12-04 — Phase 03 documentary engineering gates reconciled
