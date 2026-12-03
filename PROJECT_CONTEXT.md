@@ -2,7 +2,7 @@
 
 > **Purpose:** This is the repository's maintained working context for future conversations and agents. It is a reconciled project-state document, **not a verbatim chat transcript and not an append-only history**. The latest explicit researcher decisions and verified repository artifacts take precedence over older discussion.
 
-**Last reconciled:** 2026-12-02  
+**Last reconciled:** 2026-12-04  
 **Repository:** [Afthen/PS1-Research](https://github.com/Afthen/PS1-Research)  
 **Active working branch:** `main` (authoritative baseline)  
 **Baseline consolidation PR:** [PR #1 — merged](https://github.com/Afthen/PS1-Research/pull/1)  
@@ -278,6 +278,7 @@ The latest inspected successful Typst CI run on `main` is [run 46717021298](http
 | `.github/workflows/branch-inactivity.yml` | Five-minute/manual branch-inactivity scan; one persistent notification comment on issue #36 |
 | `scripts/branch_commit_cadence.py` | Median positive inter-commit-gap threshold from the latest 30 reachable commits |
 | `scripts/branch_inactivity_comment.py` | Stable single-comment rendering and bot-comment reconciliation |
+| `scripts/scan_branch_inactivity.sh` | Repository-wide scan and in-place GitHub comment synchronization |
 | `tests/test_branch_commit_cadence.py`, `tests/test_branch_inactivity_comment.py` | Regression coverage for cadence and persistent-comment behavior |
 | `scripts/check-typst.sh` | Compiles every tracked Typst source |
 
