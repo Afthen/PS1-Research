@@ -305,7 +305,7 @@ After any manuscript or formatting change:
 | `quality/manuscript-audit.md` | Manuscript, formatting, and adversarial findings |
 | `quality/claim-evidence-matrix.md` | Claim-level boundaries and limitations for cited studies |
 | `quality/unverified-literature-leads.md` | Unauthenticated research leads requiring primary-source verification |
-| `quality/methodology-recommendations.md` | Candidate measurement, control, and analysis methods; not yet approved by the researchers or adviser |
+| `quality/methodology-recommendations.md` | Selected measurement decisions plus candidate control/analysis methods; provider capability, facility-specific implementation, and required qualified review remain pending |
 | `quality/authorship-audit.md` | Text-only prose-quality and authorship-provenance review; not an AI-detector score |
 | `.github/workflows/typst.yml` | Typst CI workflow |
 | `scripts/check-typst.sh` | Compiles every tracked Typst source |
