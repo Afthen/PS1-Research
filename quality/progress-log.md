@@ -2300,3 +2300,11 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - The official EARIST President's Corner reports a ₱10 million CHED grant for procurement of a Thermal Power Plant Trainer for Engineering Laboratories. This confirms a funded procurement project, not an awarded contract, delivered/accepted unit, commissioned trainer, current serviceability, specifications, or student access.
 - Checked the official EARIST BAC site and ran targeted public searches; no matching award/delivery record was found in indexed results. Treat this as an incomplete public search, not proof that no record exists.
 - Updated the EARIST inquiry draft, dashboard, canonical context, source-search log, and issue #15 agent reply. The researcher should request the award/PO, delivery/acceptance, commissioning, inventory ID, nameplate/specifications, DOLE permit/inspection records, calibration/serviceability, expander/brake instrumentation, and supervised access terms.
+
+
+## 2026-12-03 — Local coaxial-cylinder rheometer supplier referral
+
+- Identified Golden Bat (Far East) Inc. in Quezon City as a Philippine equipment-supplier lead: its local product page lists the Brookfield RSX coaxial-cylinder rheometer, controlled shear-stress/shear-rate operation, concentric-cylinder adapter, and −20 to 180 °C temperature control. The manufacturer page provides multiple cup/bob geometries and sample volumes.
+- This is **not** a testing laboratory and does not prove a local unit is installed, a local lab accepts external raw-WCO samples, or the method is suitable/accredited. The facility inquiry now treats Golden Bat only as a final referral path to identify local academic/contract labs that already own an RSX-CC or equivalent. No supplier contact was made.
+- Screened a separate BSP rheometer procurement record out as a provider lead: the user department is banknote printing and the published specification is for ink testing/parallel-plate geometry, not a public WCO coaxial-cylinder service.
+- Updated `quality/facility-inquiry-drafts.md`, `quality/source-search-log.md`, `PROJECT_CONTEXT.md`, and issue #15's agent comment.
