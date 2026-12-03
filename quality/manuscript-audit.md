@@ -1147,3 +1147,14 @@ The manuscript now uses this property and method consistently. It also clarifies
 **Disposition:** Retain as an unverified adjacent lead only; do not cite, add to the bibliography, count as core RRL, or use its values as benchmarks. It is used-oil/mini-steam-generator design material, not restaurant-derived WCO; electrical output is not direct brake/shaft output; and completion, fuel boundary, and operating conditions are unverified. It neither proves nor disproves the bounded WCO temperature-to-direct-shaft-output gap. No manuscript change is required. Revisit only if an official institutional record or authenticated full report is located.
 
 **Evidence:** [Scribd copy](https://id.scribd.com/document/955973024/Proposal-Tugas-Akhir-Iki-2).
+
+
+### M-152 — S2: Chapter I preheating and volumetric-metering claims needed immediate source support
+
+**Location:** Chapter I, Introduction, paragraph beginning “Fuel preheating is one potential means of managing WCO viscosity.”
+
+**Finding:** The paragraph stated that increasing temperature can reduce WCO viscosity and may improve flow/spray formation, and that a fixed volumetric setting does not guarantee fixed mass flow as temperature/density change. These are central premises for the selected independent variable and controlled fuel-mass-flow requirement; leaving them uncited weakened the immediate claim-to-source traceability.
+
+**Disposition:** Added direct citations to Khalighi et al. (2025) for measured temperature-dependent raw-WCO viscosity, Lefebvre and McDonell (2017) and Turns (2012) for liquid-fuel spray/combustion principles, and Çengel et al. (2019) and White (2016) for density/flow and mass-flow relationships. The cited works support the general physical relationships only; they do not establish the selected feedstock's actual viscosity, density, spray quality, or shaft-power response. Those remain measured study variables.
+
+**Status:** Manuscript citation correction complete; claim-by-claim source passage audit remains part of Phase 04.6.
