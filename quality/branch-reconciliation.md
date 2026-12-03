@@ -3,7 +3,7 @@
 **Repository:** Afthen/PS1-Research  
 **Authoritative branch:** `main`  
 **Active research-development branch:** `research-hardening`  
-**Scope:** All eight branch refs returned by GitHub on 4 December 2026, the merged PRs associated with those refs, and the current repository automation/manuscript dispositions.
+**Scope:** All eight branch refs returned by GitHub on 4 December 2026, the merged PRs associated with those refs, and the current repository source/manuscript dispositions.
 
 ## Method and decision rule
 
@@ -15,8 +15,8 @@ The GitHub compare endpoint reports `research-hardening` as diverged from `main`
 
 | Branch | Comparison / linked PR | Unique purpose and disposition |
 |---|---|---|
-| `main` | Default branch; PR #1 and historical cleanup/reversal PRs merged | Authoritative baseline. PR #1 established the consolidated research baseline. The optional repository notification experiment was subsequently discontinued again by researcher direction; its implementation-removal change is tracked separately. Historical PRs and CI failures remain provenance only. |
-| `research-hardening` | Active development branch; diverged from `main` | Contains the current research work: M-178 manuscript source, research contract, engineering plans, cost model, evidence/citation audits, master plan, progress log, and issue protocol. It is not merged. It does not yet contain the later PR #37 main-branch notifier change. Keep it as the research working branch; reconcile current documentation and branch state without merging. |
+| `main` | Default branch; PR #1 and historical cleanup/reversal PRs merged | Authoritative baseline. PR #1 established the consolidated research baseline. The optional repository notification experiment was discontinued again by researcher direction and removed from `main` by PR #39 on 4 December 2026 (`8691d120f2a35186d8087954ac428e6d02d61f76`). Historical PRs and CI failures remain provenance only. |
+| `research-hardening` | Active development branch; diverged from `main` | Contains the current research work: M-178 manuscript source, research contract, engineering plans, cost model, evidence/citation audits, master plan, progress log, and issue protocol. It is not merged. Keep it as the research working branch; reconcile current documentation and branch state without merging. |
 | `checkpoint/2026-12-03-bootstrap` | Recovery snapshot; compared with `research-hardening` | Contains `CHECKPOINT.md` and a recoverable snapshot of an earlier M-162/runner-recovery state. Compared with the active branch it is behind on manuscript and research hardening and ahead only in the checkpoint-specific record and earlier document state. Preserve as a recovery/provenance branch; do not merge wholesale or treat it as current. |
 | Historical PR #24 source ref | Historical PR merged | Retained as provenance for a discontinued repository experiment; not an active source branch. |
 | Historical PR #37 source ref | PR #37 merged | Retained as provenance for a superseded repository experiment; not an active source branch. |
@@ -38,7 +38,7 @@ The current branch comparison also identifies changes to the Typst workflow and 
 
 ## Discontinued repository experiment
 
-The researcher has again discontinued the optional repository notification experiment. Its implementation is being removed from `main`; no related workflow, script, test, or dashboard item is part of the active repository state. Earlier PRs, issue comments, and CI failures remain immutable provenance, not active instructions.
+The researcher has again discontinued the optional repository notification experiment. PR #39 removed its workflow, scripts, tests, and current dashboard references from `main`; the main-branch tree and direct file lookups confirm those paths are absent. Earlier PRs, issue comments, and CI failures remain immutable provenance, not active instructions.
 
 ## Remaining disposition
 
