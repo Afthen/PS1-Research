@@ -2365,3 +2365,11 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - Updated Chapter I RQ1 and Chapter III characterization tables/procedure to include the actual pump-inlet temperature in addition to T1–T3 if distinct; no duplicate point is needed if they coincide.
 - Updated the cost register, OneLab inquiry draft, researcher verification notes, `engineering/shaft-power-measurement-plan.md`, `quality/manuscript-audit.md`, `quality/master-execution-plan.md`, and `PROJECT_CONTEXT.md`.
 - The provider must quote any additional temperature point separately. It remains unpriced; no cost totals or budget-fit conclusions were changed. Pump location and actual inlet temperature remain provisional and must be confirmed before the sample-temperature list is frozen.
+
+
+## 2026-12-03 — M-159 direct waste-edible-oil boiler patent prior art
+
+- Identified Ino's Japanese Patent Application Publication JP2022141525A (published 29 September 2022), granted as JP7619847B2 on 22 January 2025. The patent explicitly lists waste edible oil among boiler fuels for process-steam generation and discloses steam-heated fuel tanks/lines, two-stage fuel heating, recirculation/filtration, gas-pilot ignition, and conventional startup/shutdown fuel substitution.
+- Confirmed the disclosure does not provide an expander/turbine, shaft torque/speed, brake-load sweep, controlled atomizer-inlet-temperature comparison, auxiliary-inclusive fuel-to-shaft efficiency, or experimental uncertainty. It does not establish raw restaurant-derived WCO or physical performance testing.
+- Added the patent to Chapter I prior-art transparency, Chapter II comparative synthesis, the provisional gap statement, bibliography, citation audit, claim-evidence matrix, gap-validation audit, and canonical context. The core 8-local/7-international RRL count remains unchanged; bibliography now contains 56 entries.
+- Narrowed the novelty boundary: waste-edible-oil boiler steam generation and integrated fuel conditioning/line management are prior art. The remaining candidate contribution is the controlled measured raw-WCO atomizer-inlet-temperature/direct shaft-power relationship and synchronized fuel-plus-auxiliary energy boundary.
