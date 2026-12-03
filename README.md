@@ -14,7 +14,7 @@
 | Core RRL | 8 Philippine/local + 7 international; 56 bibliography entries |
 | Costed partial | ₱12,937.50 known-price non-rheology services + M-145 checks, with 15% reserve; same-temperature density, rheometry, and required fuel-circuit validation remain unpriced; not all-in |
 | Latest preview | [Compiled PDF](https://github.com/Afthen/PS1-Research/blob/typst-preview/revised_proposal.pdf) |
-| Preview build | **Stale — current manuscript is not compiled.** Current source commit `9fee0ad0c2d4e2564ce74b61dde6c90b0110c3af`, manuscript blob `1c2b7459ca290febbb462ea3786c534f99aef103`. Last successful Typst build: [run 47017090916](https://github.com/Afthen/PS1-Research/actions/runs/47017090916), source `fcff3330e169ed0752bbd3d55959b415745df58e`. Latest attempt: [run 47042783465](https://github.com/Afthen/PS1-Research/actions/runs/47042783465), on the M-172 manuscript commit; job `144035053260` failed before runner allocation (`logs_url=null`, `steps=null`). No current PDF/artifact or preview publication was produced. Typst 0.15.1 is unavailable in the local runtime. See [issue #33](https://github.com/Afthen/PS1-Research/issues/33). |
+| Preview build | **Stale — current manuscript is not compiled.** Current source commit `4dedcaff75ba56155380f6ae9500baa6dc4d9201`, manuscript blob `b5e9b99c76295afad101d8cb21c17f100231cc01`. Last successful Typst build: [run 47017090916](https://github.com/Afthen/PS1-Research/actions/runs/47017090916), source `fcff3330e169ed0752bbd3d55959b415745df58e`. Latest attempt: [run 47042783465](https://github.com/Afthen/PS1-Research/actions/runs/47042783465), on the M-172 manuscript commit; job `144035053260` failed before runner allocation (`logs_url=null`, `steps=null`). No current PDF/artifact or preview publication was produced. Typst 0.15.1 is unavailable in the local runtime. See [issue #33](https://github.com/Afthen/PS1-Research/issues/33). |
 | Local checks | **Typst compilation unavailable.** Previously recorded exact-blob workflow/shell preflight and notifier checks remain historical; the current M-172 equations received a symbolic sensitivity-coefficient check. The new manuscript source has not been compiled or rendered, and no visual review was performed. Do not treat static or algebraic checks as a Typst build. See [issue #33](https://github.com/Afthen/PS1-Research/issues/33). |
 | Submission status | **Not ready** — facility, safe apparatus, budget, regulatory route, and adviser approval remain open |
 
@@ -40,6 +40,7 @@
 ## Key records
 
 - [Shaft-power measurement plan](engineering/shaft-power-measurement-plan.md)
+- [Boiler and combustion thermal sizing basis](engineering/boiler-thermal-sizing-basis.md)
 - [Research cost estimate](quality/research-cost-estimate.md)
 - [Citation audit](quality/citation-audit.md)
 - [Claim–evidence matrix](quality/claim-evidence-matrix.md)
