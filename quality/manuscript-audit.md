@@ -1400,3 +1400,12 @@ Two current journal records were examined after the previous source screen. DOI 
 **No equation was used to invent an equipment rating or predicted result.** Numerical property values, pump/boiler/expander sizing, actual heat duty, steam flow/state, calibrated sensor performance, uncertainty magnitudes, and operating limits remain unavailable or facility/supplier/PME-dependent. No physical apparatus was inspected or tested. This is a manuscript-level equation/assumption review, not a detailed design review, code compliance determination, commissioning, or experiment.
 
 **Disposition:** Phase 02.4 may be marked complete as a bounded textual engineering review. Phase 03 retains all physical design, measurement-chain, uncertainty-quantification, facility, cost, and safety hold points. No Typst parser/build or PDF/visual review was performed; issues #33 and #22 remain controlling.
+
+
+## M-183 — Targeted stale-scope and placeholder scan (4 December 2026)
+
+**Status: bounded source-level lexical check complete; Phase 02.6 remains a live finding register.** Re-scanned the current M-178 source blob `954e70d76cca8b85e3c37b0b4565f52ab3d48768` (833 lines) for explicit placeholders (`TODO`, `FIXME`, `TBD`, `XXX`), obsolete steam-as-final-output wording, unsupported first-ever/national-absence/novel-architecture claims, claims of external contact or confirmed facility partnership, and stale default inferential-statistics commitments.
+
+**Result:** No explicit placeholder markers or obsolete steam-as-final-useful-output framing were found. No first-ever/national-absence/novel-architecture claim or assertion of completed external contact/access was found. Generator references are confined to prior-art descriptions and the explicit exclusion of an electrical generator as the project's useful output. The only statistical-language match states that inferential statistics do not replace direct engineering calculations; the manuscript does not reinstate default ANOVA, p-values, or population-level inference. The source continues to describe the gap as provisional and limits conclusions to the tested feedstock/apparatus/operating envelope.
+
+**Limits:** This is a targeted text search, not a Typst parser, semantic proof, full citation re-verification, rendered-PDF review, or technical/physical acceptance. It does not close Phase 02.2 or the live Phase 02.6 register. Typst build and visual-review restrictions remain unchanged under issues #33 and #22.
