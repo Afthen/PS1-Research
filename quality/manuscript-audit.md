@@ -1179,3 +1179,14 @@ The manuscript now uses this property and method consistently. It also clarifies
 **Finding:** After M-147 selected apparent dynamic-viscosity flow curves using temperature-controlled steady-shear coaxial-cylinder rheometry, the feedstock table still allowed a generic rotational viscometer/geometry/spindle. The same table allowed a hydrometer at an unspecified temperature even though density at each actual treatment temperature is required for $Q=\dot m/\rho(T)$ and the shear-rate/hydraulic calculations. The operational variable table also described reservoir mass loss without making delivered atomizer-inlet mass flow the governing measurement plane.
 
 **Disposition:** Updated the feedstock table to specify cup-and-bob coaxial-cylinder rheometry, log-spaced increasing/decreasing sweeps, and the provider-established upper valid laminar shear-rate limit. Specified calibrated pycnometry in a temperature-controlled bath or a validated temperature-controlled density meter at each actual treatment temperature. Added the density measurement system to the instrument list and aligned the procedure. Defined WCO mass-consumption rate at the atomizer-inlet measurement plane; reservoir mass loss is a conditional substitute only after no material preheater loss and downstream gravimetric equivalence are demonstrated. This correction aligns the proposal tables with the already selected method; it does not establish provider capability, facility access, or validated circuit performance.
+
+
+### M-154 — S2: Prior-art transparency paragraph omitted a relevant Japanese WCO/boiler patent application
+
+**Location:** Chapter I, Introduction, paragraph beginning “Patent disclosures describe waste-oil-capable external-combustion steam power systems...”
+
+**Finding:** The internal gap audit already identified JP2004190935A (published 2004), whose disclosure covers waste-edible-oil/heavy-oil mixed fuel for a diesel engine or boiler and separately mentions steam-turbine generation from boiler steam. The manuscript's patent-transparency sentence cited only Bassett (2013) and Thillen (2012), leaving this relevant pre-cutoff disclosure out of the submission bibliography.
+
+**Disposition:** Added Morimoto et al. (2004) to the paragraph and bibliography. The wording explicitly distinguishes the detailed diesel-generator embodiment from the steam-turbine alternative, and states that the application is a disclosure—not experimental proof of a raw-WCO boiler/steam-expander with measured shaft output. The research gap remains bounded to the controlled measured WCO burner-inlet-temperature/direct-shaft-output relationship and declared energy boundary. No architecture-novelty claim is made.
+
+**Evidence:** [Google Patents English translation of JP2004190935A](https://patents.google.com/patent/JP2004190935A/en), especially description paragraphs [0001]–[0014] and [0054].
