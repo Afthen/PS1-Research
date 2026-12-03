@@ -2565,3 +2565,11 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - Clarified that the approved expander-inlet pressure/temperature/quality target (where applicable) is held within predeclared tolerances, while steam mass flow is measured as a process response and is not presumed constant. Actual state deviations are recorded; failure to maintain the common state target prevents a like-for-like common-state comparison.
 - Synchronized the introduction, conceptual framework, controlled-conditions table, preliminary procedure, quality-control list, methodology recommendations, defense answer, manuscript audit, and Phase 03.5 plan.
 - This is a textual design clarification only. The actual expander map, target tolerances, steam-flow meter, and pilot acceptance criteria remain unverified and facility-dependent. No Typst build, PDF, or visual review was performed.
+
+
+## 2026-12-03 — M-178 acknowledgment provenance cleanup
+
+- Removed wording that thanked a prospective partner establishment and laboratory personnel before any contribution or facility arrangement had been confirmed.
+- The acknowledgment now credits only guidance/support received during proposal preparation and defers recognition of external contributors until their actual assistance is established.
+- Updated the researcher-verification note; adviser identity and institutional acknowledgment requirements remain for researcher confirmation.
+- No research scope, citations, technical method, or facility status changed. No Typst validation or visual review was performed.
