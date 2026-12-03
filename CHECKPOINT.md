@@ -129,3 +129,13 @@ This branch is a recoverable snapshot of the active development state and sessio
 - Phase 06 register is `quality/adversarial-defense-readiness.md`, containing 27 likely panel questions, defensible answers, and S1/S2 hold requirements. Phase 06 is not passed because actual pressure-equipment design/approval, facility/expander access, complete budget fit, validated fuel delivery, calibrated torque/speed chain and steam-state instrumentation remain unverified.
 - Current plan status is in `quality/master-execution-plan.md`; the research dashboard and canonical context are synchronized. `quality/manuscript-audit.md` records M-170. Phase 04 closed; Phase 05 remains open for coauthor review; Phase 06 remains open for external engineering evidence.
 - No Typst build, PDF visual review, or GitHub Actions run was performed. Issue #15, issue #33 and issue #22 were not changed. Keep `main` unchanged.
+
+
+## 2026-12-03 — M-171 calculation review and efficiency-boundary correction
+
+- Active `research-hardening` is now at `88be77be38c5607d49b167e7fe34fa591788d0b8`; this checkpoint merge includes the full active branch tree.
+- M-171 corrects the efficiency wording: when external thermal input is zero, auxiliary electrical input remains in the denominator. “WCO-to-shaft” and “mixed-fuel fuel-to-shaft” describe the steady-state fuel mix only. The manuscript and defense register use the clarified wording.
+- The Chapter III equations for torque, shaft power, specific WCO consumption, fuel-energy rate, efficiency and supporting steam-side rates were checked for units and their stated assumptions. The as-fired NCV/GCV equations match current CHPQA Guidance Note 29 v3, GN29.12, page 4. This is a text-level audit only; instrument uncertainty, data, and measurement-chain validity remain unverified.
+- Current Phase 04 status: bounded accessible-source audit complete; 8 local / 7 international core RRL, 56 bibliography entries with evidence-matrix records, provisional gap; no first-ever/national-absence claim.
+- Phase 05: selective clarity edits committed; coauthor comprehension and approval remain pending. Phase 06: 27-question panel-defense register recorded; not passed because pressure-equipment design/approval, facility/expander, complete budget, fuel delivery, torque/speed chain, and steam-state measurement remain S1 gates.
+- The manuscript remains uncompiled and unvisually reviewed under the current instruction; Typst work was skipped. Issue #15, issue #33 and issue #22 were not changed. `main` remains unchanged.
