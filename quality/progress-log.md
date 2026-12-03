@@ -2151,3 +2151,13 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - Added the patent's disclosed 120–160 °C liquid-fuel preheater to the Chapter I/II prior-art discussion.
 - Explicitly labelled this a patent design disclosure, not an experimentally validated WCO optimum or controlled temperature-response dataset.
 - Kept the architecture/preheating novelty disclaimer and the bounded empirical gap (measured atomizer-inlet temperature, direct sustained shaft power, matched fuel and auxiliary energy boundary). Thillen (2012) was already cited; no bibliography count change.
+
+
+## 2026-12-03 — M-147 WCO viscosity quantity, method, and fee reconciliation
+
+- Re-read the current manuscript's Research Question 1, feedstock-property table, theoretical viscosity definitions, laboratory inquiry, methodology recommendations, and cost register.
+- Found a mismatch: the manuscript names kinematic viscosity but allows a rotational viscometer, while the cost register had priced ITDI's Brookfield line. ITDI's current fee page lists Cannon-Fenske / ASTM D445 at ₱600 per 200 mL/analyte and Brookfield at ₱840 with ASTM D2564/1084.
+- Checked official ASTM scopes: D445-26 measures kinematic viscosity by calibrated capillary flow and is scoped to liquid petroleum products/primarily Newtonian behavior; D1084 covers adhesives; D2564 covers PVC solvent cement. The Brookfield fee-line references therefore do not establish a raw-WCO method. ITDI must confirm D445 suitability or recommend a validated alternative.
+- Opened [issue #32](https://github.com/Afthen/PS1-Research/issues/32) for researcher confirmation. The provisional default is D445 only if the laboratory validates raw-WCO matrix/temperature/precision suitability; if rotational measurement is selected, report dynamic/apparent viscosity and require same-temperature density for conversion to kinematic viscosity.
+- Updated the cost register to a provisional D445 basis: ₱10,500 one-point baseline; ₱15,007.50 three-point partial allowance including M-145 paired-moisture checks; ₱13,972.50 trimmed partial allowance. These are not quotations and do not make the prototype budget feasible. Updated the ITDI inquiry, methodology recommendations, researcher checklist, README dashboard, project context, and master plan.
+- No manuscript property/method change was made pending the researcher's confirmation and ITDI's method validation. T1–T3 remain unselected. No Typst build was needed because no .typ source changed.
