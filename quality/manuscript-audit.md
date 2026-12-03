@@ -1124,3 +1124,14 @@ The manuscript now uses this property and method consistently. It also clarifies
 **Disposition:** This is strong historical adjacent prior art for used-oil-fired steam boilers and steam-atomized used-oil combustion. It defeats broad novelty claims that waste-oil boiler firing or steam-atomized used-oil burners are novel. It does not establish restaurant-derived WCO, controlled WCO atomizer-inlet temperature, a physically tested steam expander, direct brake/shaft output, or auxiliary-inclusive fuel-to-shaft efficiency. Do not transfer its crankcase-oil contaminant/emissions results to WCO. Keep internal to the gap/safety audit; not part of the 8/7 core RRL or bibliography. No manuscript change is required because the manuscript does not claim novelty for generic waste-oil-fired boilers or steam atomization; the bounded WCO temperature-to-shaft-output gap remains provisional.
 
 **Evidence:** [EPA report SW-892, Volume I (1980)](https://nepis.epa.gov/Exe/ZyPURL.cgi?Dockey=2000KB9H.TXT).
+
+
+### M-150 — S1: unauthenticated Politeknik Hasnur used-oil mini-PLTU lead
+
+**Accessible source:** [Scribd-hosted copy](https://id.scribd.com/document/955973024/Proposal-Tugas-Akhir-Iki-2) titled *Rancang Bangun Pembangkit Listrik Tenaga Uap (PLTU) Sederhana Berbahan Bakar Oli Bekas*. The title pages identify Muhammad Rizky, D3 Teknik Otomotif, Politeknik Hasnur, Barito Kuala, 2025. Targeted public search did not locate an official institutional repository/catalogue record.
+
+**Finding:** The copy describes a pressure-cooker-style mini steam generator, small turbine, and 12 V DC generator and claims 500 rpm and 2.07 W electrical output calculated as V×I. It does not report direct shaft torque/power. The document is internally inconsistent and unauthenticated: it alternates between proposal and final-report status, has blank approval/defense dates, says used oil heats the boiler in the narrative but lists an LPG-heated boiler in the component description, reports 1 bar and 3.5 bar pressure, reports 2.07 W and approximately 2.7 W output, and claims <3% efficiency without a transparent energy-input basis.
+
+**Disposition:** Retain as an unverified adjacent lead only; do not cite, add to the bibliography, count as core RRL, or use its values as benchmarks. It is used-oil/mini-steam-generator design material, not restaurant-derived WCO; electrical output is not direct brake/shaft output; and completion, fuel boundary, and operating conditions are unverified. It neither proves nor disproves the bounded WCO temperature-to-direct-shaft-output gap. No manuscript change is required. Revisit only if an official institutional record or authenticated full report is located.
+
+**Evidence:** [Scribd copy](https://id.scribd.com/document/955973024/Proposal-Tugas-Akhir-Iki-2).
