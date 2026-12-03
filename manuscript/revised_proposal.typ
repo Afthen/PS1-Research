@@ -664,13 +664,16 @@ The final system must include pressure relief devices with independently verifie
 #v(8pt)
 #set text(size: 12pt)
 
+
 Abrajano, R. M. C., Gaspar, L. A. G., Fabro, G. S. R., Ramos, J. N., & Rabago, R. M. A. (2023). Waste cooking oil disposal practices of selected restaurants in Subic Bay, Olongapo and Zambales. *International Journal of Multidisciplinary: Applied Business and Education Research, 4*(4), 1173–1181. https://doi.org/10.11594/ijmaber.04.04.15
 
 Ali, I. F. (2024). *Pengaruh penggunaan filter zeolit pada minyak jelantah terhadap hasil pembakaran* [Undergraduate thesis, Universitas Lampung]. Digital Library Universitas Lampung. https://digilib.unila.ac.id/83292/3/digilib%20ali%20imrhan%20tanpa%20pembahasan%20-%20Ali%20Imrhan.pdf
 
-Awogbemi, O., & Von Kallon, D. V. (2024). Conversion of hazardous waste cooking oil into non-fuel value added products. *International Journal of Ambient Energy, 45*(1), Article 2345253. https://doi.org/10.1080/01430750.2024.2345253
+Anton Paar. (n.d.). *Avoid measurement errors in rheometry*. Anton Paar Wiki. https://wiki.anton-paar.com/us-en/avoid-measurement-errors-in-rheometry/
 
 Asmoro, P. T., Usman, D., Hadisantoso, F. S., Nurcahyo, D., & Sopanji, G. S. (2025). Efficiency and electrical power consumption of Prototype-2 gasification stove fueled by used cooking oil. *R.E.M. (Rekayasa Energi Manufaktur) Jurnal, 10*(2), 187–194. https://doi.org/10.21070/rem.v10i2.1779
+
+Awogbemi, O., & Von Kallon, D. V. (2024). Conversion of hazardous waste cooking oil into non-fuel value added products. *International Journal of Ambient Energy, 45*(1), Article 2345253. https://doi.org/10.1080/01430750.2024.2345253
 
 Balaria, F. E., Pascual, M. P., Crisostomo, V. S., Reyes, C. J., & Cawagas, G. D. (2021). Disposal of waste cooking oil of restaurants and eateries: A potential hazard to the environment. *International Journal of Advanced Engineering, Management and Science, 7*(1), 16–18. https://doi.org/10.22161/ijaems.71.3
 
@@ -706,8 +709,6 @@ Hikmah, N. (2022). Pengolahan minyak jelantah sebagai pengganti bahan bakar miny
 
 Ho, C. K., Ghurri, A., & Parwata, I. M. (2024). Pengaruh penggunaan cerobong pemanas fuel spray terhadap atomisasi minyak jelantah sebagai bahan bakar dengan atomizer berbasis air-assist [Effect of using a fuel-spray heating funnel on waste cooking oil atomization as fuel with an air-assist atomizer]. *Teknik Desain Mekanika, 13*(3). https://ojs.unud.ac.id/index.php/mekanika/article/view/118504
 
-Anton Paar. (n.d.). *Avoid measurement errors in rheometry*. Anton Paar Wiki. https://wiki.anton-paar.com/us-en/avoid-measurement-errors-in-rheometry/
-
 International Association for the Properties of Water and Steam. (2007). *Revised release on the IAPWS industrial formulation 1997 for the thermodynamic properties of water and steam*. https://www.iapws.org/relguide/IF97-Rev.html
 
 International Organization for Standardization. (2021). *Rheology—Part 2: General principles of rotational and oscillatory rheometry* (ISO 3219-2:2021). https://www.iso.org/standard/76033.html
@@ -733,7 +734,6 @@ Magnaye, R. C., Repollo, N. A. M., Manarin, S. M. P., Mendoza, D. M. Z., & Regon
 Marwanto, M. (2025). *Pengujian tungku pembakaran berbahan bakar minyak jelantah dengan sistem pemanas awal* [Other thesis, Universitas 17 Agustus 1945 Cirebon]. Repository UNTAG Cirebon. https://eprints.untagcirebon.ac.id/id/eprint/243/
 
 Namoco, C. S., Jr., Comaling, V. C., & Buna, C. C., Jr. (2017). Utilization of used cooking oil as an alternative cooking fuel resource. *ARPN Journal of Engineering and Applied Sciences, 12*(2), 435–442. https://www.arpnjournals.org/jeas/research_papers/rp_2017/jeas_0117_5637.pdf
-
 
 Pepito, M. L. M. B., Acierto, J. V., Raiz, K. M. S., Sambaan, L. E. J., & Tabasa, A. M. S. (2026). Performance evaluation of ethanol-derived waste cooking oil biodiesel in a forced-draft commercial burner system. *Innovation in Engineering, 3*(1), 55–68. https://doi.org/10.58712/ie.v3i1.44
 
