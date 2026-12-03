@@ -20,7 +20,7 @@ The GitHub compare endpoint reports `research-hardening` as diverged from `main`
 | `checkpoint/2026-12-03-bootstrap` | Recovery snapshot; compared with `research-hardening` | Contains `CHECKPOINT.md` and a recoverable snapshot of an earlier M-162/runner-recovery state. Compared with the active branch it is behind on manuscript and research hardening and ahead only in the checkpoint-specific record and earlier document state. Preserve as a recovery/provenance branch; do not merge wholesale or treat it as current. |
 | Historical PR #24 source ref | Historical PR merged | Retained as repository history only; not an active source branch. |
 | Historical PR #37 source ref | PR #37 merged | Retained as repository history only; not an active source branch. |
-| `retire-repo-notifications` | PR #35 merged | Historical cleanup branch; retain the ref and PR only as repository provenance. |
+| `historical PR #35 branch` | PR #35 merged | Historical cleanup branch; retain the ref and PR only as repository provenance. |
 | `revised-paper-typst` | PR #1 merged | Original consolidated research baseline. Its source material and history are represented in the merged baseline and later research-hardening work. Retain the ref as historical provenance; do not merge it again. |
 | `typst-preview` | No common ancestor with `main` | Separate generated-preview/publication branch, not a source-development branch. The current preview is stale relative to M-178. Preserve its publication role; do not merge it into source branches. Issue #33 controls final validation/publication. |
 
