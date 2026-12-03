@@ -2283,3 +2283,11 @@ Commits: README `b3d95967055d4b034574dc1243bc68c1bcb8eb0f`; cost register `ebb86
 - Kept the current-source reproducible-build task open. The most recent M-178 source remains uncompiled and the preview is stale; issue #33 explicitly defers Typst installation/runner recovery/dispatch/compilation/PDF publication until substantive content is complete. The later blocked preview attempt 07.6.41 remains open/deferred; historical successful builds do not validate M-178.
 - Phase 07 visual verification remains separately locked under issue #22. No current build, PDF, page inspection, typography correction, or preview publication occurred.
 - Rechecked the open issue inbox after the plan update; no outstanding `[AGENT INBOX]` issue was found.
+
+## 2026-12-04 — Current-state synchronization after traceability and audit work
+
+- Updated `PROJECT_CONTEXT.md` with the Phase 01/02 bounded completion state, traceability matrix, M-179–M-181 audit records, Phase 04 limits, and current M-178 / notifier provenance.
+- Updated the root `README.md` to link the research traceability matrix and expose issue #36 as an open notifier operational-verification gate. The dashboard still identifies M-178 as uncompiled and the preview as stale.
+- Updated the master-plan phase table: Phase 01.2/01.4/01.5 and Phase 02.1/02.3/02.4/02.5 bounded deliverables are recorded complete; Phase 01.1/01.3, Phase 02.2/02.6, Phase 03, human approvals, current Typst validation, and final acceptance remain open at their proper boundaries.
+- The research manuscript file remains unchanged at M-178 source commit `2f53c65e40ca10f5b9ae8f8cc3c762bbcc608690`, blob `954e70d76cca8b85e3c37b0b4565f52ab3d48768`. No current build, external inquiry, apparatus operation, experiment, fabrication, purchase, visual review, or merge to `main` was performed.
+- The open `[AGENT INBOX]` search returned no outstanding correspondence after each micro-step.
