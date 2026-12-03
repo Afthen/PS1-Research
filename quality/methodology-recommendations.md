@@ -157,6 +157,14 @@ Prepare an uncertainty budget for WCO mass flow, steam/condensate mass flow, fue
 
 Include calibration traceability, instrument resolution, repeatability, drift, and uncertainty propagation. State the uncertainty method and report no more precision than the uncertainty supports.
 
+
+
+### 7.1 Calculation and reporting model
+
+Use the full measurement model and input covariance matrix for each reported quantity: $u_c^2(y)=J Sigma_x J^T$. For reaction-arm torque, $tau=F r_perp$; for rope-brake torque, $tau=(F_1-F_2)r_eff$. Include force, effective-radius, calibration, resolution, repeatability, drift, alignment, and material covariance. Calculate synchronized instantaneous shaft power as $P_b(t)=tau(t)2 pi N(t)/60$ and average the product over the accepted steady-state interval; do not multiply separately averaged torque and speed unless their covariance is negligible.
+
+For each fuel stream, propagate uncertainty through $dot(E)_(f,j)=dot(m)_(f,j)LHV_j$, including the heating-value basis-conversion inputs and their covariance where applicable. Form the complete input rate from all fuels, active auxiliary electrical loads, and any external thermal input. For $eta=P_b/dot(E)_(in)$, include numerator/denominator covariance in the ratio uncertainty. If the ratio or LHV conversion is materially nonlinear, use Monte Carlo propagation or the higher-order JCGM 100:2008/2026-amendment treatment. State input distributions, correlations, convergence, coverage probability, and justified coverage factor. For treatment differences and candidate load-point maxima, account for shared calibration covariance; if adjacent maximum-power candidates cannot be distinguished within their uncertainty, report the observed maximum as unresolved between them rather than claiming a unique optimum. This remains a model specification: numerical uncertainty values require the selected instruments, calibration certificates, actual operating data, and pilot repeatability.
+
 ## 8. Regulatory and professional gates
 
 - Confirm the apparatus classification and permit pathway with the DOLE Regional Office under Rule 1160 before design finalization or fabrication.
