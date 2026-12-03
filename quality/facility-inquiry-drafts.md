@@ -4,9 +4,11 @@
 
 ## Recommended order
 
-1. **EARIST internal inventory check first.** This is the lowest-friction route because it may identify existing in-kind equipment and avoid an external service/MOA cost. Ask the ME laboratory custodian or department contact for a short inventory/access response. The FY2023 APP is only a procurement plan; the trainer is not assumed to exist or be operational.
-2. **Send the short ITDI CED capability inquiry in parallel or if EARIST cannot support the experiment.** An initial email is simpler than immediately preparing a formal MOA. Request a scoping response and indicative minimum-pilot fee/timeline first. The official ITDI pages list CED at `ced@itdi.dost.gov.ph`, local 2216.
-3. Do not sign an MOA, commit funds, buy equipment, or schedule a pressure test until the scope, safety responsibilities, access, and complete cost are confirmed. The hard budget is ₱40,000 all-in; apply the 2× safety factor to the complete base-case cost (≤₱20,000) unless the researcher explicitly revises that interpretation.
+1. **Check EARIST's ME inventory first.** Confirm whether the existing trainer/steam rig and measurement chain are actually operational and available in-kind. This is the only identified route that could avoid a costly external facility arrangement.
+2. **Use DOST OneLab as the first external testing contact.** Its official “one sample, one submission” referral process lets a customer submit to a nearby DOST/member laboratory and routes the request to a lab that can best perform it. Send one clearly specified WCO test request and ask OneLab to identify a capable provider. This is a referral route, not proof that any member currently offers raw-WCO rheometry.
+3. **Contact ITDI CED directly for the boiler/steam-expander feasibility question.** Keep the request to current boiler status, external academic access, expander/brake/measurement availability, minimum pilot scope, MOA/fee, and timeline. Do not prepare a formal MOA before a scoping response.
+4. **Private-laboratory fallback only if OneLab cannot route the test:** D&L Analytical Laboratory publicly lists rheology; SGS Philippines publicly lists viscosity testing. Neither public page confirms raw-WCO rotational rheometry, the selected coaxial-cylinder geometry, the required shear-rate coverage, or an applicable fee. D&L's published ISO/IEC 17025 scope is limited to specified polymer thermal tests; do not describe its rheology service as accredited for WCO.
+5. Do not sign an MOA, commit funds, buy equipment, or schedule a pressure test until the scope, safety responsibilities, access, and complete cost are confirmed. The hard budget is ₱40,000 all-in; apply the 2× safety factor to the complete base-case cost (≤₱20,000) unless the researcher explicitly revises that interpretation.
 
 ## A. EARIST ME laboratory inventory/access request
 
@@ -37,30 +39,51 @@ BS Mechanical Engineering
 [Section / adviser, if appropriate]  
 [Institutional contact details]
 
-## B. ITDI Chemicals and Energy Division (CED) initial capability inquiry
+## B. DOST OneLab WCO testing/referral request
+
+**Portal:** https://web.onelab.ph/  
+**Suggested subject:** Raw waste-cooking-oil rheology and fuel-characterization test request
+
+We are a four-member Bachelor of Science in Mechanical Engineering thesis group seeking a laboratory to characterize conditioned raw waste cooking oil (WCO) for a controlled burner/steam-expander study.
+
+Our required rheology measurement is **apparent dynamic viscosity as a function of shear rate and temperature**, not a single kinematic-viscosity value. The selected method is temperature-controlled rotational rheometry in steady-shear, controlled-rate mode, using coaxial-cylinder/concentric-cylinder (cup-and-bob) geometry as the starting configuration under ISO 3219-2:2021 and ISO 3219-3:2026 guidance.
+
+Please identify a DOST or OneLab member laboratory that can confirm all of the following:
+
+1. Raw-WCO matrix suitability and sample-preparation requirements.
+2. Coaxial-cylinder geometry, bob/cup dimensions and gap, torque range, temperature range, and calibration.
+3. Log-spaced increasing and decreasing steady-shear-rate sweeps at each requested temperature, with torque, stress, shear rate, apparent dynamic viscosity, and actual sample temperature reported.
+4. Whether the instrument covers the shear-rate range expected in the actual pump, lines, filter, and atomizer; if not, identify a suitable high-shear or actual-circuit pressure–flow alternative. We will not extrapolate beyond the validated range.
+5. Required sample volume, number of samples/temperature points, fee basis, turnaround, and whether the requested work falls within the laboratory's accredited scope.
+
+Please also identify which network laboratory can provide suitable raw-WCO methods and itemized prices for density, moisture, insoluble solids, acid value, flash point, gross calorific value/HHV, CHN hydrogen, and ash if needed for the reporting basis. We understand that each method must be confirmed for this waste-oil matrix and that a listed petroleum/fats-and-oils fee does not automatically establish suitability.
+
+If the receiving laboratory cannot perform the rheology work, please refer the request to the appropriate OneLab member laboratory and tell us where to submit the sample. We are seeking a scoping response and quotation only; no sample or payment is being submitted at this stage.
+
+Our total project budget is capped at **₱40,000 for all four members**, and the complete base-case estimate must remain at or below **₱20,000** under our 2× safety-factor rule. Please identify the minimum technically valid scope and any tests that cannot be offered within this limit.
+
+## C. ITDI Chemicals and Energy Division (CED) boiler/steam-system inquiry
 
 **To:** ced@itdi.dost.gov.ph  
-**Suggested subject:** BSME thesis feasibility inquiry — WCO-fired boiler and measured steam-expander shaft-power test
+**Suggested subject:** BSME thesis feasibility inquiry — ITDI boiler and steam-expander test capability
 
 Dear Chemicals and Energy Division,
 
-We are a four-member Bachelor of Science in Mechanical Engineering thesis group evaluating a proposed controlled experiment using one characterized batch of waste cooking oil (WCO). The intended system is WCO preparation and metered delivery, atomization/combustion, a steam boiler, and a steam expander delivering measured mechanical shaft power to a brake/dynamometer. A generator is excluded.
+We are a four-member BSME thesis group assessing a WCO-fired boiler and steam-expander experiment. The intended useful output is measured mechanical shaft power using a brake/dynamometer; a generator is excluded.
 
-We found ITDI's official procurement/award/notice-to-proceed records for a horizontal fire-tube steam boiler and understand that CED provides external R&D technical services. We are not assuming that the boiler is currently commissioned, available to external students, or suitable for this test. We would appreciate guidance on whether ITDI could support a preliminary feasibility assessment and, if suitable, a tightly scoped pilot test.
+ITDI's official procurement and award/notice-to-proceed records identify a horizontal fire-tube steam boiler. We are not assuming that it is commissioned, operational, available to external students, or integrated with an expander.
 
-Could CED please advise:
+Could CED please confirm:
 
-1. Is the horizontal fire-tube boiler installed, commissioned, operational, and potentially available for an external academic project? If possible, may we receive its rated steam capacity, design/working pressure and temperature, fuel/burner arrangement, and operating/safety limitations?
-2. Can CED host or co-supervise a WCO-fired burner/boiler experiment? What fuel acceptance, sample characterization, ventilation, fire protection, pressure-equipment, and institutional documentation would be required?
-3. Could CED coordinate with the appropriate ITDI fuel-testing laboratory to confirm methods suitable for conditioned raw WCO and provide separate fees for density; apparent dynamic-viscosity flow curves at the selected temperatures and shear-rate range; moisture; insoluble solids; acid value; flash point; gross calorific value/HHV; CHN hydrogen; and ash, if needed? The selected engineering property is apparent dynamic viscosity versus shear rate and temperature. Can ITDI provide a temperature-controlled, WCO-suitable rotational-viscometry/rheometry protocol with increasing/decreasing multi-speed sweeps at each temperature? Please quote a temperature-controlled rotational rheometry service in steady-shear, controlled-rate mode. Our selected starting geometry is a coaxial-cylinder/concentric-cylinder (cup-and-bob) geometry under ISO 3219-2:2021 and ISO 3219-3:2026 guidance. Please confirm whether your instrument can provide this geometry; identify the bob/cup dimensions and gap, torque range, sample volume, temperature control, achievable shear-rate range, calibration, repeatability, wall-slip/end-effect controls, sample conditioning, reporting units/basis, fee per temperature/profile, and turnaround. The gap must be compatible with the residual particle size after our standardized filtration. At each temperature we require an increasing and decreasing steady-shear-rate sweep, not a single-speed spindle reading. We will calculate the operating shear ranges for our pump, lines, filter, and atomizer and need to know whether your instrument can cover them. If not, please identify a validated alternative geometry or high-shear method and state its limits; we will not extrapolate beyond the measured range. A published WCO study (Khalighi et al., 2025, DOI 10.1021/acsomega.4c09412) used a Brookfield Thermosel/SC4-18 with 8 mL samples and 10–200 rpm sweeps; its reported shear-thinning region below approximately 0.8 s⁻¹ is a literature precedent, not a prescribed range for our apparatus. Please state whether your equipment can cover the shear rates expected in our pump, lines, filter, and atomizer, or recommend a suitable rheometry provider. The published ITDI Brookfield fee line references ASTM D2564/1084, which does not establish a raw-WCO rheology method; please clarify the actual service and quote it. D445/Cannon-Fenske should not be substituted unless ITDI can establish that its Newtonian/capillary method is appropriate for the actual fuel-flow regime and the research question. For each test, please identify the method/standard, sample quantity and preparation, matrix suitability, fee, and turnaround time. For calorific-value and elemental results, please state the exact reporting basis (as-received, dry including ash, or dry-ash-free). Can the laboratory determine net calorific value/LHV directly using a validated method, or provide the data needed for a documented conversion? If any result is dry-ash-free, can ash be measured and reported for conversion? Please identify which tests are performed in-house versus externally and which requested properties cannot be quoted. We also need paired moisture/volatile-matter measurements: one conditioned-reservoir sample and one safely collected, cooled/sealed atomizer-inlet sample at each of three pilot temperature treatments. Please confirm whether the ₱450 fee is per sample, the required sample quantity, an acceptable cooling/sealing procedure, and method suitability for thermally exposed raw WCO. We do not assume that a petroleum-fuel method is automatically suitable for conditioned WCO.
-4. Does ITDI have an available steam expander/engine, mechanical brake/dynamometer, calibrated torque and speed measurement, and steam/condensate instrumentation? If not, could a group-provided expander or measurement system be considered, subject to your engineering and safety review?
-5. Is direct measurement of shaft torque and rotational speed within the available test scope? We need measured brake power, not an estimate based only on steam mass flow and enthalpy drop.
-6. Would the work require an MOA, or is there a simpler external technical-service route for an initial scoping assessment? What is the minimum likely fee, student discount, documentation, and realistic timeline for a bounded pilot?
-7. Could you identify the appropriate technical contact or arrange a short preliminary discussion before we prepare a formal letter of intent/MOA?
+1. Whether the boiler is installed, commissioned, operational, and potentially available for an external academic project; if so, its rated steam capacity, design/working pressure and temperature, burner arrangement, and operating/safety limits.
+2. Whether CED can host or co-supervise a WCO-fired burner/boiler pilot, and what PME/DOLE, ventilation, fire-protection, and institutional requirements apply.
+3. Whether ITDI has a steam expander/engine, brake/dynamometer, torque-speed instruments, steam-flow/state instruments, and a suitable test area.
+4. Whether an initial feasibility assessment can be handled as a short technical service or requires an MOA; please provide the minimum scope, fee/student discount, required documents, and realistic timeline.
+5. Whether CED can direct the fuel-characterization request through OneLab or the appropriate ITDI laboratory.
 
-Our total project budget is capped at **₱40,000 for all four members**, and we are applying a conservative **2× budget safety factor**, so the complete base-case estimate must be no more than **₱20,000**. This includes facility/service fees, fuel testing, calibration, transport, fabrication, consumables, inspection, and safety-related costs. We cannot proceed with a service scope that exceeds this limit or requires compromising safety, inspection, or measurement validity.
+Our total project budget is capped at **₱40,000 all-in**, with a conservative **2× safety factor**; the complete base-case estimate must not exceed **₱20,000**. This includes service fees, testing, calibration, transport, fabrication, consumables, inspection, and safety-related costs. We cannot proceed by compromising safety or measurement validity.
 
-This is an initial feasibility inquiry only. We are not requesting permission to modify equipment or conduct a test before ITDI's requirements and the applicable PME/DOLE safety route are established.
+This is an initial capability inquiry only. We are not requesting permission to modify equipment or conduct a test before the applicable professional and regulatory requirements are established.
 
 Thank you for your guidance.
 
@@ -70,6 +93,12 @@ BS Mechanical Engineering
 [Institution / department]  
 [Adviser and institutional contact, if appropriate]
 
+## D. Other publicly identified laboratory leads — not yet validated
+
+- **D&L Analytical Laboratory, Quezon City:** its public service page lists “Rheology” and identifies the laboratory at 65 Calle Industria, Bagumbayan, Quezon City. Its public accreditation statement limits the listed PNS ISO/IEC 17025:2017 scope to specified polymer thermal-property tests (DSC/TGA); it does not establish accredited WCO rheology. Use its website contact form to ask whether raw WCO, temperature-controlled coaxial-cylinder flow curves, and the required shear-rate range are within capability. No fee or sample requirement is published on the page.
+- **SGS Philippines, Makati:** its public pages list viscosity among physical/mechanical laboratory services and describe customized testing; the OneLab portal also lists SGS Philippines as a member. The public pages do not specify a WCO-suitable rotational method, geometry, shear-rate range, or price. Contact only if OneLab cannot identify a suitable provider.
+- **Not selected:** UP Diliman Institute of Chemistry ASL's public service list does not list viscosity/rheology testing; its published services and rates do not establish a suitable rheometer. UP Diliman DMMME lists a Mooney viscometer and rubber process analyzer in its Mechanical Testing Laboratory, which are not evidence of a liquid-WCO rotational rheometer.
+
 ## Evidence and limitations to preserve
 
 - EARIST FY2023 APP, p. 54: https://earist.edu.ph/wp-content/uploads/2023/02/EARIST-APP-FY-2023.pdf — planned ₱12M trainer procurement with ₱10M CHED grant; not proof of delivery or access.
@@ -78,5 +107,10 @@ BS Mechanical Engineering
 - ITDI Notice to Proceed: https://itdi.dost.gov.ph/work-with-us/bids-and-awards/notice-to-proceed/
 - ITDI CED contact: https://itdi.dost.gov.ph/what-we-do/research-and-development-2/chemicals-and-energy-2/cae-contact-us/
 - ITDI Citizen's Charter 2025: https://itdi.dost.gov.ph/images/CitizenCharter/ITDICC03262025.pdf — MOA workflow and fees; published 152-day workflow is a schedule risk, and standardized fees do not list an integrated steam-expander test.
+- DOST OneLab portal: https://web.onelab.ph/ — “one sample, one submission” referral route; the receiving DOST/member lab can refer a sample to the network laboratory best able to process it. This does not prove a WCO-rheology provider is currently available.
+- D&L Analytical Laboratory: https://www.analytical.dnl.com.ph/ — public service list includes rheology; published ISO/IEC 17025 scope is limited to specified polymer thermal tests, not WCO rheology.
+- SGS Philippines laboratory services: https://www.sgs.com/en-ph/services/laboratory-testing-services — broad testing services; SGS Philippines is listed in OneLab and its public services include viscosity, but the exact WCO method and geometry are unconfirmed.
+- UP Diliman Institute of Chemistry ASL: https://chemistry.science.upd.edu.ph/services/analytical-services-laboratory/ — current published service list does not identify viscosity/rheology testing.
+- UP Diliman DMMME services: https://dmmme.coe.upd.edu.ph/services/ — lists Mooney viscometer/RPA in the Mechanical Testing Laboratory; not evidence of a liquid-WCO rotational rheometer.
 
 The ITDI award/NTP records establish procurement progress, not current commissioning, serviceability, external-student access, the boiler's exact pressure/capacity, or availability of a steam expander and brake/dynamometer. A positive response must still be reviewed against the complete budget and safety hold points.
