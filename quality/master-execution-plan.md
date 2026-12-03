@@ -4,9 +4,17 @@
 **Canonical project state:** `PROJECT_CONTEXT.md`  
 **Active development branch:** `research-hardening`  
 **Baseline:** `main`, PR #1 merged  
-**Last reconciled:** 2026-12-03
+**Last reconciled:** 2026-12-04
 
-## Current phase status — 3 December 2026
+## Latest reconciliation — 4 December 2026
+
+The latest researcher deltas in issues #15, #28, and #32 have been acknowledged by editing the existing agent replies in place; their issue bodies remain the canonical resolved/current decisions. DOST is the preferred route for the external test/facility stage, but all outreach and quotation collection remain deliberately deferred until next semester. At restart, begin with a low-friction, non-committal DOST-ITDI CED capability inquiry for the integrated boiler/combustion/steam-expander/shaft test; use OneLab separately for WCO characterization referral and MIRDC for calibration after instrument selection. No facility, access, test service, or price is assumed.
+
+The first-principles engineering direction is controlling: backwards compatibility is not a constraint. Derive the system from verified physical properties, supplier operating maps, and closed mass/energy balances; directly measure loaded-shaft torque and speed; and use configuration-specific performance maps with propagated uncertainty. Rheology method selection is an engineering decision, not a researcher preference: controlled-rate, temperature-controlled coaxial-cylinder rotational rheometry remains selected, with actual-circuit non-ignition validation required.
+
+The retired repository automation remains retired; no replacement or automatic branch-monitoring feature is active or planned. Historical issue comments, commits, and infrastructure failures remain provenance. The maintained project documents contain no active references to that retired feature. No external outreach, fabrication, apparatus operation, Typst validation, visual review, or merge to `main` is authorized by this reconciliation.
+
+## Current phase status — 4 December 2026
 
 | Phase | Status | Current position |
 |---|---|---|
