@@ -2522,3 +2522,11 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - The existing no-rig acquisition scenario (₱150,000–₱300,000+) exceeds the ≤₱20,000 base-case / ₱40,000 risk-adjusted budget rule, but it is a rough planning estimate, not a quote for an external partner arrangement. Obtain a written scope, access, safety, schedule, and cost assessment before concluding feasibility; if no safe valid route fits, document a feasibility/pivot decision.
 - Researcher directs that Typst syntax/build validation be deferred until the manuscript is substantively complete. Continue editing `manuscript/revised_proposal.typ`; do not install Typst, recover CI runners, compile, render, generate PDFs, or publish previews during drafting. The researcher will paste the source into Typst when they want to read it. Perform one deliberate syntax/build validation after content completion. Issue #33 records this as a deferred final validation task.
 - Updated README, canonical context, master plan, facility inquiry drafts, and cost estimate; added researcher-direction comments to issues #15 and #33. No manuscript content, `main`, or issue #15 state was changed. No Typst/Actions run was attempted.
+
+
+## 2026-12-03 — M-174 pump-inlet density table consistency correction
+
+- Corrected the Chapter III feedstock-property table to require density at the actual pump-inlet temperature and each candidate treatment temperature when distinct.
+- Explicitly prohibited duplicate density measurement when the pump-inlet temperature coincides with a treatment temperature; clarified pump-sizing as a use of the property.
+- Cross-checked the research question, Phase 2 procedure, M-158 decision, and researcher verification notes. No density data, pump location, laboratory quote, or method capability is claimed.
+- Typst compilation and visual review were not performed, as directed.

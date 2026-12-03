@@ -1337,3 +1337,14 @@ Two current journal records were examined after the previous source screen. DOI 
 **Correction:** Added an evidence-led parametric thermal-sizing sequence to the manuscript and a supporting engineering basis. The sequence begins with a verified facility/expander and its steam-consumption map, uses boiler-outlet control-volume balances, requires basis-matched measured fuel NCV/LHV and applicable supplier performance data, and iterates the burner/air/heat-transfer system with the WCO delivery train and auxiliaries. Numerical pressure, steam rate, heat duty, burner rating, and dimensions remain deliberately unset.
 
 **Verification:** The manuscript and supporting design basis preserve the no-fixed-power-target contract and distinguish thermal sizing estimates from directly measured shaft power. No boiler efficiency, expander map, equipment rating, or physical design is invented. This closes the textual design-sequence gap only; numerical sizing, PME/DOLE approval, facility access, and complete budget fit remain external/physical gates. The manuscript commit used [skip ci]; no Typst build or visual review was performed.
+
+
+### M-174 — S2: Feedstock density table omitted the distinct pump-inlet measurement point
+
+**Location:** Chapter III, Feedstock Properties to Be Characterized.
+
+**Finding:** The research question, procedure, researcher verification notes, and M-158 decision require density at the actual pump-inlet temperature and each candidate treatment temperature when distinct. The feedstock-property table described density only at treatment temperatures, leaving the table inconsistent with the pump-sizing requirement.
+
+**Correction:** Updated the table row to explicitly include the actual pump-inlet temperature and to prohibit duplicate measurement when it coincides with a treatment temperature. The stated purpose now includes pump sizing as well as shear-rate, Reynolds-number, and hydraulic calculations.
+
+**Verification:** Compared the revised row against the research question, Phase 2 procedure, M-158 decision, and researcher verification notes. This is a text-consistency correction only; pump location, actual temperatures, density results, laboratory method capability, price, and uncertainty remain unverified. No Typst compilation or visual review was performed, consistent with the researcher's deferral.
