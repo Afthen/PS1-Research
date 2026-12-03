@@ -9,7 +9,7 @@
 
 The branch inventory was reconciled against `main` using GitHub branch search, branch-to-main commit comparisons, the available merged PR metadata/diffs, and the authoritative project documents. A branch is not disposable merely because its PR is merged: retain provenance where its purpose is historical or it contains a recovery snapshot. Do not merge a branch just to eliminate divergence. The working rule remains: no development-to-`main` merge until the research acceptance gates pass and the researcher explicitly authorizes it.
 
-The GitHub compare endpoint reports `research-hardening` as diverged from `main`, with 2,780 commits ahead, 5 behind, and 24 changed paths in the returned comparison. The ahead count is a commit-graph result, not a count of unique useful files. The file-level inventory below is the relevant content disposition. A broad merge/rebase would be unsafe without a dedicated review of the actual patch and source parity.
+The GitHub compare endpoint reports `research-hardening` as diverged from `main`, with 27 changed paths in the latest comparison. Ahead/behind commit counters are intentionally not treated as a measure of unique work: they move as documentation commits are added and reflect commit-graph reachability rather than useful file content. The file-level inventory below is the relevant content disposition. A broad merge/rebase would be unsafe without a dedicated review of the actual patch and source parity.
 
 ## Branch disposition
 
