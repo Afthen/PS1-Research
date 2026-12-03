@@ -702,6 +702,8 @@ Bureau of Agriculture and Fisheries Standards. (2024). *Internal combustion engi
 
 Chhabra, R. P., & Richardson, J. F. (1999). *Non-Newtonian flow in the process industries: Fundamentals and engineering applications*. Butterworth-Heinemann. https://doi.org/10.1016/B978-0-7506-3770-1.X5000-3
 
+Danfoss. (n.d.). *Oil pump BFP 11 L3L* (Product No. 071N7141). Danfoss Climate Solutions Design Center. https://designcenter.danfoss.com/products/climate-solutions-for-heating/burner-components/pumps/bfp-10-11/p/071N7141
+
 Department for Energy Security and Net Zero. (2026). *CHPQA Guidance Note 29: Alternative Fuels—Energy Inputs* (Version 3). UK Government. https://assets.publishing.service.gov.uk/media/699f53dd6457311dafbbcd17/chpqa-guidance-note-29-alternative-fuels-energy-inputs.pdf
 
 Department of Labor and Employment. (n.d.). *Occupational Safety and Health Standards (as amended)*. Occupational Safety and Health Center. https://oshc.dole.gov.ph/wp-content/uploads/2020/12/OSH-Standard-2020.pdf
@@ -754,6 +756,8 @@ Namoco, C. S., Jr., Comaling, V. C., & Buna, C. C., Jr. (2017). Utilization of u
 
 Pepito, M. L. M. B., Acierto, J. V., Raiz, K. M. S., Sambaan, L. E. J., & Tabasa, A. M. S. (2026). Performance evaluation of ethanol-derived waste cooking oil biodiesel in a forced-draft commercial burner system. *Innovation in Engineering, 3*(1), 55–68. https://doi.org/10.58712/ie.v3i1.44
 
+Process Industry Practices. (2013). *Pump selection guidelines* (PIP REEP006). Construction Industry Institute, The University of Texas at Austin. https://kh.aquaenergyexpo.com/wp-content/uploads/2024/01/PIP-REEP006-Pump-Selection-Guidelines.pdf
+
 Republic Act No. 8495, Philippine Mechanical Engineering Act of 1998, 10th Cong. (1998). Professional Regulation Commission. https://www.prc.gov.ph/sites/default/files/RA%208495%20Phil%20Mechanical%20Eng%20Act%20of%201998.PDF
 
 Rozzia, D., Toti, A., Tarantino, M., Gramiccia, L., Vitale Di Maio, D., & Giannetti, F. (2011, September). *Double-wall bayonet tube steam generator for LFR application: Preliminary characterization* (Report NNFISS-LP3-032; RdS/2011/50). ENEA/CIRTEN. https://iris.enea.it/retrieve/dd11e37c-d7e6-5d97-e053-d805fe0a6f04/NNFISS-LP3-032.pdf
@@ -771,6 +775,8 @@ Sudarno, S., Wahyuni, N. S., & Rahmatulloh, A. E. (2025). Optimizing used oil st
 Thillen, T. V. (2012). *External combustion steam engine electrical generator* (International patent publication No. WO2012178081A1). World Intellectual Property Organization. https://patents.google.com/patent/WO2012178081A1/en
 
 Turns, S. R. (2012). *An introduction to combustion: Concepts and applications* (3rd ed.). McGraw-Hill.
+
+United States Department of Energy. (1993). *DOE fundamentals handbook: Mechanical science* (DOE-HDBK-1018/1-93, Vol. 1). U.S. Department of Energy. https://www.energy.gov/sites/default/files/2026-04/DOE-HDBK-1018-93_VOL1.pdf
 
 Weerasinghe, R., & Hounsham, S. (2017). Small engines as bottoming cycle steam expanders for internal combustion engines. *Journal of Combustion, 2017*, Article 1742138. https://doi.org/10.1155/2017/1742138
 
