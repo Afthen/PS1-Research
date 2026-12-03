@@ -2507,3 +2507,10 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - Clarified that maximum-power selection uses the highest valid mean among tested load points, but adjacent candidates whose uncertainty overlaps materially must be reported as unresolved rather than a uniquely identified optimum.
 - Synchronized the model in `engineering/shaft-power-measurement-plan.md` and `quality/methodology-recommendations.md`; recorded M-172 in the manuscript audit and canonical context.
 - Symbolic sensitivity-coefficient checks passed. No instrument-specific uncertainty, calibration adequacy, or experimental result is claimed. Typst compilation and PDF/visual review were not performed; issue #22's lock remains respected. The manuscript push automatically triggered Typst CI run [47042783465](https://github.com/Afthen/PS1-Research/actions/runs/47042783465); job `144035053260` failed before runner allocation with no logs or steps, so no current PDF was produced. Dashboard source/blob provenance was updated.
+
+## 2026-12-03 — M-173 evidence-led boiler and combustion thermal sizing
+
+- Added engineering/boiler-thermal-sizing-basis.md with a parametric sequence for expander steam-flow basis, boiler-outlet control-volume duty, fuel/burner input, heat-transfer surface, combustion air, and coupled system checks.
+- Expanded Chapter III Phase 1 to require verified facility/expander data before setting steam flow; a complete boiler water/steam balance before duty claims; measured as-fired WCO NCV/LHV and applicable performance data before fuel-input/burner sizing; and validated supplier/design methods before heat-transfer or combustion-air selection.
+- Explicitly retained the no-fixed-shaft-power-target contract. No generic boiler efficiency, pressure, steam rate, heat duty, burner rating, or dimensions were invented.
+- Added M-173 to the manuscript audit and canonical context. Numerical design remains blocked by facility/expander access, feedstock characterization, supplier data, and qualified PME/DOLE review. The manuscript commit used [skip ci]; no Typst compile or visual review was performed.
