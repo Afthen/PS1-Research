@@ -709,3 +709,16 @@ A focused search for wet-steam expander test stands identified Zima, Cebula, Mor
 | Subagja (2025), *Pembuatan Prototipe Pembangkit Listrik Tenaga Uap Dengan Memanfaatkan Gravitasi Air*, eprint 281: https://eprints.untagcirebon.ac.id/id/eprint/281/ | Official indexed record exposes the abstract only. | Non-WCO mini-PLTU prototype; no accessible detailed instrumentation or test data. |
 
 Direct page-open attempts through the available browser path failed for these repository pages; search-indexed official metadata and exposed file labels remain the evidence. This is not proof that the institution has no copy. No new complete thesis text was recovered, so the gap assessment and prior-art classification do not change. No institutional contact or request for access was made.
+
+
+## 2026-12-03 — Rabinowitsch–Mooney correction for non-Newtonian tube flow
+
+**Question:** The WCO rheology review now calculates the nominal wall shear rate in straight circular fuel lines. Is the non-Newtonian correction and its stated domain technically correct?
+
+**Source verification:** Chhabra and Richardson's *Non-Newtonian Flow in the Process Industries: Fundamentals and Engineering Applications* (1999) is published by Butterworth-Heinemann and explicitly covers non-Newtonian rheometry and flow in pipes/conduits. Publisher record: https://shop.elsevier.com/books/non-newtonian-flow/chhabra/978-0-7506-3770-1. The relation is independently cross-checked in *Perry's Chemical Engineers' Handbook* (7th ed., 1997), Chapter 6, Eqs. 6-63/6-64: https://schneider.cheme.cmu.edu/Files/Perry%27s%20Chemical%20Engineers%27%20Handbook%207th%20Edition/6.%20Fluid%20and%20Particle%20Dynamics.pdf#page=13.
+
+**Verified relation:** For a straight circular tube, the nominal apparent wall shear rate is $\dot{\gamma}_{app}=8V/D=32Q/(\pi D^3)$. The Rabinowitsch–Mooney correction is $\dot{\gamma}_w=((3n'+1)/(4n'))\dot{\gamma}_{app}$, where $n'$ is the local logarithmic slope of wall shear stress versus nominal apparent shear rate. For a Newtonian fluid, $n'=1$ and the correction reduces to $8V/D$; for a power-law fluid, $n'$ equals its flow-behavior index.
+
+**Validity limits:** The relation is for incompressible, time-independent, no-slip, steady, fully developed, laminar, axisymmetric tube flow. It must not be applied to gear-pump clearances, filters, bends, or atomizer passages. If the rheometer's increasing/decreasing sweeps show material hysteresis at the relevant shear range, the time-independent constitutive assumption is not established and the correction must not be used as if the fluid were steady. A Newtonian plateau gives a correction factor near unity. Actual pump/filter/line/nozzle pressure–flow and gravimetric validation remains mandatory before combustion.
+
+**Disposition:** Added Chhabra and Richardson (1999) to the manuscript bibliography and cited it beside the equation; aligned the manuscript, shaft-power plan, methodology recommendations, claim-evidence matrix, canonical context, and master plan. No assumption that the entire WCO circuit is a circular tube or laminar flow was made.
