@@ -117,7 +117,7 @@ For a time-independent shear-dependent fluid, after confirming that the increasi
 
 #align(center)[$dot(gamma)_w = ((3n' + 1)/(4n')) dot(gamma)_("app"), quad n' = d ln(tau)/d ln(dot(gamma)_("app"))$]
 
-This correction is limited to the applicable steady, fully developed, laminar, axisymmetric tube-flow assumptions. It is not a direct shear-rate calculation for gear-pump clearances, filters, bends, or atomizer passages; use their geometry-specific analysis or the actual-circuit pressure–flow test. The resulting tube estimate is a basis for selecting rheometer shear-rate coverage, not permission to extrapolate beyond the instrument's validated laminar range (White, 2016).
+This correction assumes an incompressible, time-independent fluid with no wall slip in steady, fully developed, laminar, axisymmetric tube flow. For a Newtonian plateau, $n'\approx 1$ and the correction reduces to the nominal $8V/D$ value. If the up/down rheometer sweeps show material hysteresis at the relevant shear rate, do not apply this correction as though a time-independent constitutive curve had been established; retain the actual-circuit pressure–flow test as the design validation. It is not a direct shear-rate calculation for gear-pump clearances, filters, bends, or atomizer passages; use their geometry-specific analysis or the actual-circuit pressure–flow test. The resulting tube estimate is a basis for selecting rheometer shear-rate coverage, not permission to extrapolate beyond the instrument's validated laminar range (Chhabra & Richardson, 1999; White, 2016).
 
 === Atomization and Spray Formation
 
