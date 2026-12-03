@@ -17,6 +17,7 @@ on:
       - 'manuscript/**'
       - 'scripts/check-typst.sh'
       - '.github/workflows/typst.yml'
+  # Keep manual dispatch available when GitHub cannot replay a lost push event after an outage.
   workflow_dispatch:
 
 permissions:
