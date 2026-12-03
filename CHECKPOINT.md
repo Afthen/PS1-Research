@@ -149,3 +149,12 @@ This branch is a recoverable snapshot of the active development state and sessio
 - Issue #33 was renamed `[DEFERRED] - Typst validation after manuscript completion` and updated with exact restart criteria. The last successful preview remains stale (run `47017090916`); do not present it as current.
 - M-174 confirmed the manuscript feedstock-property table now includes density at the actual pump-inlet temperature as well as each treatment temperature when distinct. M-175 reconciled the DOST-first deferral across dashboard, context, execution plan, facility drafts, verification notes, and cost register. M-176 closed the obsolete EARIST inventory workstream in the cost register. Progress records are in `quality/progress-log.md`.
 - Continue from the canonical active branch. Next work is non-host-dependent manuscript/evidence/engineering review and Phase 05/06 hardening. Do not claim submission readiness, facility feasibility, design approval, fabrication, testing, or measured performance. Keep `main` unchanged.
+
+
+## 2026-12-03 — M-177 expander-state clarification and current source pointer
+
+- Canonical `research-hardening` head at this checkpoint: `ccb48299c74b582a2a740922e745023e6b3c137a`.
+- Latest manuscript-changing commit: `b5396166648fcdbb6cec49734388e3db11232368`; current manuscript blob: `402daf48f2b028b0c590fd7e479361d54ddac907`.
+- M-177 distinguishes the common approved expander-inlet pressure/temperature/quality target (controlled within predeclared tolerances) from steam mass flow (measured as a process response, not presumed constant). The manuscript, methodology recommendations, defense register, audit, master plan, and progress log are aligned. Actual expander map, target tolerances, steam-flow meter, and pilot acceptance criteria remain unverified.
+- README and PROJECT_CONTEXT now carry current manuscript provenance and M-177. Issue #33 records the same source/blob and remains deferred until substantive content completion. No Typst compile, PDF generation, CI dispatch, preview publication, or visual review was performed.
+- Continue from `research-hardening`; this checkpoint branch is a bootstrap/handoff record, not the canonical working tree. No history rewrite or merge into `main` was performed.
