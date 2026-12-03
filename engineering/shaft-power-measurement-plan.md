@@ -37,7 +37,7 @@ Full oil distillation/refining, deacidification, bleaching, solvent extraction, 
 
 ## 1B. Fuel-pump architecture and selection gate
 
-**Provisional engineering choice:** evaluate a low-speed, variable-speed **external gear positive-displacement pump first** for conditioned and adequately filtered WCO. This is the simplest compact candidate for low-flow fuel delivery with pressure capability and speed control. It is not a final pump specification, model selection, or purchase authorization.
+**Provisional engineering choice:** evaluate an appropriately sized, variable-speed **external gear positive-displacement pump first** for conditioned and adequately filtered WCO. This is the simplest compact candidate for low-flow fuel delivery with pressure capability and speed control. It is not a final pump specification, model selection, or purchase authorization.
 
 | Candidate | Why it fits | Main constraints / rejection gate |
 |---|---|---|
@@ -74,7 +74,7 @@ Do not size the pump from a generic burner rating or a literature viscosity valu
    Use the density at the actual pump-inlet temperature. The target mass flow comes from the selected burner heat duty/nozzle specification and the approved energy balance; neither is currently fixed.
 2. **Positive-displacement capacity:**
    \[Q_{th}=V_d n,\qquad Q_{actual}=Q_{th}-Q_{slip}=\eta_v V_d n\]
-   where (V_d) is displacement per revolution, (n) is revolutions per second, (Q_{slip}) is internal leakage/slip, and (eta_v) is volumetric efficiency. Obtain the supplier's capacity/slip curves at the measured viscosity/temperature and required differential pressure. Verify actual delivery gravimetrically; do not infer (eta_v) from water data or assume it is constant across treatments.
+   where (V_d) is displacement per revolution, (n) is revolutions per second, (Q_{slip}) is internal leakage/slip, and (eta_v) is volumetric efficiency. Obtain the supplier's capacity/slip curves at the measured viscosity/temperature and required differential pressure. At low commanded speeds, slip can become a larger fraction of theoretical displacement; require the supplier to confirm stable minimum speed and volumetric efficiency at the required low-flow point. Verify actual delivery gravimetrically; do not infer (eta_v) from water data or assume it is constant across treatments.
 3. **Required differential pressure:**
    \[\Delta p_{req}=p_{nozzle}-p_{reservoir}+\Delta p_{filter}+\Delta p_{line}+\rho g\Delta z\]
    Use absolute pressures for the reservoir and nozzle terms or a consistent differential-pressure balance. Determine filter and line losses at the actual WCO rheology and flow; use the measured flow curve for non-Newtonian losses and validate the assembled circuit by pressure/flow testing. Include the atomizer's required pressure/air-assist conditions from its manufacturer.
