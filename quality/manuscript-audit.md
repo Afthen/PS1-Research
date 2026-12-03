@@ -17,6 +17,16 @@ This is an initial audit, not final acceptance. No experiment has been conducted
 
 **Verification:** Manuscript, methodology recommendations, and engineering plan are aligned. Typst build is pending; no new experimental data or apparatus validation is implied.
 
+### M-162 — S2: Wet-steam quality method was not explicitly assigned to both required state planes
+
+**Location:** Chapter III, “Steam Mass Flow and Supporting Steam-Side Enthalpy Balance”; quality/methodology-recommendations.md; engineering/shaft-power-measurement-plan.md.
+
+**Finding:** M-161 correctly separated boiler-outlet enthalpy/quality from expander-inlet state when steam piping separates the two planes. However, the detailed candidate separating/throttling-calorimeter procedure still described a sample at the expander inlet only. A boiler-only water-side balance may also require wet-steam quality at the boiler outlet to determine h_bo,out. A generic statement to measure quality at the required plane did not explicitly assign the candidate method and sampling location to both planes, leaving a risk that the expander sample could be reused for the boiler balance.
+
+**Correction:** The manuscript, methodology recommendations, and engineering plan now require a representative sample at the boiler steam-outlet plane when wet/two-phase steam is possible there and a boiler-only water-side balance is reported, plus a separate sample at or immediately upstream of the expander inlet when its state is needed for expander characterization. One valid sample may serve both only where the physical planes coincide. Each sample must represent its own boundary state, with intervening pressure/heat loss, sample flow, and relation to main-flow measurement documented. A separating/throttling calorimeter remains a candidate method only where a qualified facility and responsible PME confirm the arrangement is suitable at the selected plane. If quality cannot be established at the required plane, omit the corresponding enthalpy-based calculation; do not substitute a measurement from another plane.
+
+**Verification:** Textual cross-check completed across the manuscript, engineering plan, and methodology recommendations. This is a measurement-plane specification correction, not evidence that a calorimeter, facility, or approved sample arrangement is available. Typst compilation remains blocked by the unavailable pinned compiler and exhausted Actions quota; no PDF visual review is performed before issue #22's final-lock condition.
+
 ### M-161 — S2: Boiler control-volume equation mixed boiler-outlet and expander-inlet measurement planes
 
 **Location:** Chapter III, Research Instruments and Experimental Procedure; Chapter III, “Steam Mass Flow and Supporting Steam-Side Enthalpy Balance”; quality/methodology-recommendations.md; engineering/shaft-power-measurement-plan.md; researcher verification notes.
