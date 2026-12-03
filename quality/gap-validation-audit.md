@@ -533,6 +533,8 @@ A fresh public-only search of the official UNTAG Cirebon records found no new co
 
 **Related earlier patent:** The same inventor's JP2019190781A (published 31 October 2019; granted as JP7099864B2 on 12 July 2022) discloses a multi-pipe once-through boiler designed to burn regenerated/waste oil and facilitate combustion-chamber and water-tube cleaning. It does not explicitly identify waste edible oil or WCO, so it is general waste-oil boiler prior art rather than a direct WCO comparator. It also contains no steam-expander or shaft-output evidence. [JP2019190781A](https://patents.google.com/patent/JP2019190781A/en).
 
+**Related but excluded patent screen:** JP2023071292A / JP7461327B2 (2023/2024), *Energy generation system and energy generation method using waste cooking oil*, primarily discloses WCO collection/recovery and incentive management using a generic power-generation device (biodiesel is an example fuel). It does not specify a boiler, steam system, expander, or shaft measurement, so it is not treated as mechanical prior art for the proposed test rig. [JP7461327B2](https://patents.google.com/patent/JP7461327B2/en).
+
 **Gap effect:** This is direct prior art for waste-edible-oil-capable boiler steam generation and integrated fuel heating/circulation/line management. The manuscript must not claim novelty for WCO-capable steam generation, boiler fuel preheating, or waste-oil fuel-line management alone. It does not close the narrower empirical question of controlled measured raw-WCO atomizer-inlet temperature versus directly measured steam-expander brake/shaft power and a synchronized fuel-plus-auxiliary energy boundary. It is a patent disclosure, not a core RRL study; retain it in the transparent prior-art count only.
 
 
