@@ -331,8 +331,7 @@ These remain open until confirmed by the researchers, adviser, qualified enginee
 - [ ] Adviser approval of the revised research direction, title, and experimental factor.
 - [ ] Verify the actual safe expander/boiler/brake/instrument inventory and derive the maximum sustained shaft-power operating point that fits the 2× budget rule (issue #15). The working cost rule is a complete base-case estimate ≤₱20,000 and a 2× risk-adjusted total ≤₱40,000.
 - [ ] Confirmed fabrication/testing facility and site constraints.
-- [ ] EARIST ME laboratory/workshop inventory: confirm each required instrument/facility's presence, condition, calibration status, operating limits, booking rules, and permission for this project.
-- [ ] Replace the partial PHP research-cost allowance with a complete, quote-backed budget after apparatus and EARIST resource gaps are known; reconcile the manuscript's required feedstock properties with actual laboratory capability and cost, including insoluble-solids determination and ash if a daf reporting basis is used.
+- [ ] Replace the partial PHP research-cost allowance with a complete, quote-backed budget after the external host, apparatus, and provider scope are known; reconcile the manuscript's required feedstock properties with actual laboratory capability and cost, including insoluble-solids determination and ash if a daf reporting basis is used.
 - [ ] One WCO supplier, permission, adequate quantity, collection traceability, and batch plan.
 - [ ] Laboratory access and final list of fuel characterization tests, including the viscosity quantity/method decision in issue #32.
 - [ ] Numeric treatment temperatures based on measured properties and preliminary safe operation.
