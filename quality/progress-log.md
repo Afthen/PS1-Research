@@ -2320,3 +2320,12 @@ Commits: README `b3d95967055d4b034574dc1243bc68c1bcb8eb0f`; cost register `ebb86
 - Updated the phase summary table to reflect Phase 05.5.1's existing-artifact inventory completion and ongoing 05.5.2 prospective evidence capture; Phase 06's M-182 documentary challenge closures and remaining physical successors; and the distinction between 40 completed historical preview builds and the still-deferred M-178 build/visual review.
 - This aligns the executive phase table with the detailed task lists, provenance register, adversarial defense register, and issues #15/#22/#33/#36. No phase-level acceptance was overstated.
 - Rechecked the open issue inbox after the plan update; no outstanding `[AGENT INBOX]` issue was found.
+
+
+## 2026-12-04 — Researcher retires optional repository notification experiment
+
+- The researcher explicitly confirmed that the optional repository notification experiment is scrapped. This supersedes its 4 December reactivation and the earlier retirement/reversal sequence.
+- Removed the experiment's workflow, implementation scripts, and regression tests from the dedicated cleanup branch based on `main`; removed its dashboard and project-context references. The cleanup is isolated from the active research-development branch and does not merge or rewrite research work.
+- Updated `research-hardening` current-state documentation: the master plan, project context, dashboard, and branch reconciliation no longer describe the experiment as active or pending. Historical PR/issue/CI records are retained only to preserve the sequence of decisions and infrastructure failures.
+- Issue #36 is being converted into a retired disposition record. Its prior thread remains intact; the latest agent reply will be edited in place to acknowledge this instruction. The issue-as-diff protocol in #26 remains controlling.
+- No research scope, manuscript, engineering calculation, external-facility decision, physical apparatus, or safety gate changed. No external outreach, fabrication, operation, Typst build, visual review, or research-branch merge was performed.
