@@ -746,6 +746,8 @@ Magnaye, R. C., Repollo, N. A. M., Manarin, S. M. P., Mendoza, D. M. Z., & Regon
 
 Marwanto, M. (2025). *Pengujian tungku pembakaran berbahan bakar minyak jelantah dengan sistem pemanas awal* [Other thesis, Universitas 17 Agustus 1945 Cirebon]. Repository UNTAG Cirebon. https://eprints.untagcirebon.ac.id/id/eprint/243/
 
+Morimoto, N., Shimizu, N., Nozawa, S., Ishizaka, H., & Kobayashi, K. (2004). *Combustion apparatus and power plant using the same* (Japanese Patent Application Publication No. JP2004190935A). Japan Patent Office. https://patents.google.com/patent/JP2004190935A/en
+
 Namoco, C. S., Jr., Comaling, V. C., & Buna, C. C., Jr. (2017). Utilization of used cooking oil as an alternative cooking fuel resource. *ARPN Journal of Engineering and Applied Sciences, 12*(2), 435–442. https://www.arpnjournals.org/jeas/research_papers/rp_2017/jeas_0117_5637.pdf
 
 Pepito, M. L. M. B., Acierto, J. V., Raiz, K. M. S., Sambaan, L. E. J., & Tabasa, A. M. S. (2026). Performance evaluation of ethanol-derived waste cooking oil biodiesel in a forced-draft commercial burner system. *Innovation in Engineering, 3*(1), 55–68. https://doi.org/10.58712/ie.v3i1.44
