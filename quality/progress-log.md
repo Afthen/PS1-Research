@@ -2276,3 +2276,10 @@ Commits: README `b3d95967055d4b034574dc1243bc68c1bcb8eb0f`; cost register `ebb86
 - Phase 01.1 remains open because the research gap is provisional and adviser approval is pending. Phase 01.3 remains open because final instrument ranges and numeric control/acceptance limits require the chosen facility/equipment and pilot data. Phase 01.5 decision register remains complete as a documented current-state record, not external clearance.
 - Indexed the matrix in `quality/README.md` and updated the master plan. Rechecked open `[AGENT INBOX]` issues after each documentation change; none were present.
 - No manuscript source, source list, apparatus, external inquiry, fabrication, experiment, Typst build, PDF generation, visual review, or merge to `main` occurred.
+
+## 2026-12-04 — Phase 07 historical preview task-marker reconciliation
+
+- Reconciled 40 Phase 07.6.1–07.6.40 historical preview/provenance microtasks whose individual records already documented successful completion but were not struck through in the master plan. Updated their completion markers to match the recorded historical evidence.
+- Kept the current-source reproducible-build task open. The most recent M-178 source remains uncompiled and the preview is stale; issue #33 explicitly defers Typst installation/runner recovery/dispatch/compilation/PDF publication until substantive content is complete. The later blocked preview attempt 07.6.41 remains open/deferred; historical successful builds do not validate M-178.
+- Phase 07 visual verification remains separately locked under issue #22. No current build, PDF, page inspection, typography correction, or preview publication occurred.
+- Rechecked the open issue inbox after the plan update; no outstanding `[AGENT INBOX]` issue was found.
