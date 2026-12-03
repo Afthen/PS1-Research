@@ -218,31 +218,31 @@ Each phase is recursively decomposable. A child task may be decomposed further w
 
 **Objective:** Make the manuscript clear, specific, concise, and genuinely understood by its authors.
 
-- **05.1 Text-only assessment:** Evaluate rendered prose separately from Typst syntax.
-- **05.2 Diagnose:** Identify generic phrasing, repetitive cadence, redundant synthesis, unsupported generalizations, long multi-claim sentences, and inconsistent terminology.
-- **05.3 Revise selectively:** Improve specificity, explanation, source fidelity, and technical reasoning without changing the research scope.
+- ~~**05.1 Text-only assessment:** Evaluate rendered prose separately from Typst syntax.~~
+- ~~**05.2 Diagnose:** Identify generic phrasing, repetitive cadence, redundant synthesis, unsupported generalizations, long multi-claim sentences, and inconsistent terminology.~~
+- ~~**05.3 Revise selectively:** Improve specificity, explanation, source fidelity, and technical reasoning without changing the research scope.~~
 - **05.4 Reassess:** Re-extract the revised PDF and verify that edits did not alter meaning or introduce new claims.
 - **05.5 Provenance:** Preserve drafts, source annotations, adviser comments, calculations, design revisions, instrument records, raw data, and genuine coauthor contributions.
 - **05.6 Author comprehension:** Ensure each named author can explain the methods, equations, limitations, and sources.
-- **05.7 Shaft-output and prior-art reconciliation:** Replace the previous “steam as final useful output” framing with steam as working fluid and measured brake/shaft power as the useful output. Acknowledge the PNJ/Badak LNG 2022 waste-burner/steam-turbine project as essential contextual prior art; distinguish its 421.011 W enthalpy-rate calculation from measured shaft power, and distinguish WCO-derived biodiesel/paper-waste firing from raw WCO direct combustion. Preserve the 8-local/7-international core RRL count unless a source-set change is justified without losing the local majority.
+- ~~**05.7 Shaft-output and prior-art reconciliation:** Replace the previous “steam as final useful output” framing with steam as working fluid and measured brake/shaft power as the useful output. Acknowledge the PNJ/Badak LNG 2022 waste-burner/steam-turbine project as essential contextual prior art; distinguish its 421.011 W enthalpy-rate calculation from measured shaft power, and distinguish WCO-derived biodiesel/paper-waste firing from raw WCO direct combustion. Preserve the 8-local/7-international core RRL count unless a source-set change is justified without losing the local majority.~~
 
 
 **Exit criteria:** The prose is clear and source-faithful, all authors understand and approve the content, and the genuine research trail is preserved. AI-detector percentages are not proof of authorship and are not an optimization target.
 
-**Current status:** The current source has undergone focused text-only reassessment and selective clarity edits, beginning with commit `da5f71f37476732ee234d1e1d46770be1b419d9a`. The overloaded Chapter I prior-art paragraph is separated into readable units; the independent-variable measurement point is named consistently as atomizer-inlet WCO temperature; the facilities placeholder and Chapter III opener are concise. M-177 further distinguishes the common approved expander-inlet state target from steam mass flow as a measured response. M-178 removes acknowledgment of prospective external partners before any contribution is confirmed. These edits preserve proposal tense and do not change the research contract. No revised PDF was extracted because Typst validation is deferred by the researcher; no visual check is authorized before issue #22 lock. Phase 05 remains open until all authors understand and approve the methods/equations/limitations and authorship provenance is confirmed. The adversarial register is `quality/adversarial-defense-readiness.md`; Phase 06 has a documented panel challenge but remains open because the physical and external S1 gates are not verified.
+**Current status:** The current source has undergone focused text-only reassessment and selective clarity edits, beginning with commit `da5f71f37476732ee234d1e1d46770be1b419d9a`. The overloaded Chapter I prior-art paragraph is separated into readable units; the independent-variable measurement point is named consistently as atomizer-inlet WCO temperature; the facilities placeholder and Chapter III opener are concise. M-177 distinguishes the common approved expander-inlet state target from steam mass flow as a measured response; M-178 removes acknowledgment of prospective external partners before any contribution is confirmed. The current M-178 source received a bounded text-only authorship/prose reassessment in `quality/authorship-audit.md`; the old PDF-based counts remain historical because no current PDF may be built during the issue #33 deferral. Phase 05.1–05.3 and 05.7 are complete at the text-only/proposal level. Phase 05 remains open for final rendered-PDF re-extraction after the Typst deferral, genuine research-trail completion, and each author's/adviser's comprehension and approval. The adversarial register is `quality/adversarial-defense-readiness.md`; document-level challenge work is recorded, but Phase 06 remains open because mechanical design, measurement, safety, facility, cost, and author-approval S1 gates are not verified.
 
 ### Phase 06 — Adversarial thesis-panel examination
 
 **Objective:** Attempt to invalidate the research from independent technical and academic perspectives.
 
 - **06.1 Mechanical design challenge:** Originality, component selection, sizing, feasibility, and mechanical-engineering contribution.
-- **06.2 Thermodynamics challenge:** Energy balance, steam properties, efficiency boundary, heat losses, and assumptions.
-- **06.3 Methodology challenge:** Research gap, variable isolation, repeatability, controls, sampling, and statistical inference.
+- ~~**06.2 Thermodynamics challenge:** Energy balance, steam properties, efficiency boundary, heat losses, and assumptions.~~
+- ~~**06.3 Methodology challenge:** Research gap, variable isolation, repeatability, controls, sampling, and statistical inference.~~
 - **06.4 Measurement challenge:** Sensor suitability, calibration, identifiability, uncertainty, and data reduction.
 - **06.5 Safety/regulatory challenge:** Pressure boundary, combustion hazards, legal classification, permits, professional responsibility, and emergency provisions.
-- **06.6 Evidence challenge:** Source authenticity, citation support, local prior art, contradictory results, and overclaimed novelty.
-- **06.7 Scope challenge:** Whether each claim matches what will actually be built, measured, and tested.
-- **06.8 Defense simulation:** Generate difficult questions, evidence-based answers, known unknowns, and required revisions.
+- ~~**06.6 Evidence challenge:** Source authenticity, citation support, local prior art, contradictory results, and overclaimed novelty.~~
+- ~~**06.7 Scope challenge:** Whether each claim matches what will actually be built, measured, and tested.~~
+- ~~**06.8 Defense simulation:** Generate difficult questions, evidence-based answers, known unknowns, and required revisions.~~
 
 **Exit criteria:** No unresolved S0 (fatal) or S1 (major) findings; every remaining weakness has a documented limitation or defensible response; defense answers do not contradict the manuscript.
 
