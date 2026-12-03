@@ -2308,3 +2308,10 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - This is **not** a testing laboratory and does not prove a local unit is installed, a local lab accepts external raw-WCO samples, or the method is suitable/accredited. The facility inquiry now treats Golden Bat only as a final referral path to identify local academic/contract labs that already own an RSX-CC or equivalent. No supplier contact was made.
 - Screened a separate BSP rheometer procurement record out as a provider lead: the user department is banknote printing and the published specification is for ink testing/parallel-plate geometry, not a public WCO coaxial-cylinder service.
 - Updated `quality/facility-inquiry-drafts.md`, `quality/source-search-log.md`, `PROJECT_CONTEXT.md`, and issue #15's agent comment.
+
+
+## 2026-12-03 — Saputro et al. (2026) public-section retrieval refresh
+
+- Exact-title/DOI searches still found no lawful public PDF or preprint, and direct ScienceDirect page opening remains inaccessible. The search index now exposes additional full-length article sections: WCO was sourced from the Semarang State University student restaurant after 3–5 uses; diesel came from PT Pertamina (Cetane Number 51); torque was measured at seven engine speeds with three repeats and reported standard-error bars.
+- Full engine/instrument specifications, fuel-heating control and sensor location, fuel-flow method, dynamometer calibration, complete results tables/figures, and RSM model remain unavailable. The abstract's D100 1.07 °C optimum and 4,489.51 kW / 1,612 N·m output remain internally unreconciled.
+- Updated the source log, claim-evidence matrix, and gap audit. Prior-art disposition is unchanged: this defeats generic preheated WCO-blend engine-performance novelty, but does not establish raw-WCO boiler/steam-expander shaft output or justify transferring its numerical results.
