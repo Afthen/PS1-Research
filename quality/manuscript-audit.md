@@ -1106,6 +1106,16 @@ The manuscript now uses this property and method consistently. It also clarifies
 
 **Evidence:** [ISO 3219-2:2021](https://www.iso.org/standard/76033.html); [ISO 3219-3:2026](https://www.iso.org/standard/88798.html); [Anton Paar rheometer geometry guidance](https://wiki.anton-paar.com/us-en/avoid-measurement-errors-in-rheometry/); [ITDI testing fees](https://itdi.dost.gov.ph/technical-services-fees/testing-and-analysis/); [ASTM D445-26](https://store.astm.org/d0445-26.html); [ASTM D1084](https://store.astm.org/standards/d1084); [ASTM D2564](https://store.astm.org/d2564-20r24.html); [Khalighi et al. (2025), WCO rheology protocol](https://doi.org/10.1021/acsomega.4c09412).
 
+### M-151 — S2: Concentric-cylinder rheometry needs a high-shear validity limit
+
+**Location:** Chapter III “Feedstock Properties to Be Characterized” and rotational-rheometry procedure; quality/methodology-recommendations.md; engineering/shaft-power-measurement-plan.md; OneLab inquiry draft.
+
+**Finding:** The selected coaxial-cylinder geometry is appropriate as the starting geometry for low-viscosity oil, but geometry choice alone does not establish valid measurements across the required shear range. Anton Paar's technical guidance warns that low-viscosity liquids (below 100 mPa·s) can develop secondary-flow/turbulent effects at high shear in concentric-cylinder systems, which can invalidate or inflate measured viscosity; it recommends a narrower gap or double-gap cylinder where needed. Khalighi et al. (2025) reports one WCO sample at 8.25 mPa·s at 372.20 K at the high-speed end of its 10–200 rpm sweep. This is not the project's feedstock or rheometer geometry and does not establish a transferable transition threshold, but it shows that WCO can enter the low-viscosity range where the instrument warning matters. The provider must establish the geometry-specific upper laminar shear-rate limit at each temperature and report any inertial/secondary-flow onset.
+
+**Disposition:** Keep coaxial-cylinder geometry selected. Require the provider to confirm the valid laminar range against the calculated pump/line/filter/atomizer shear range. If onset occurs within the required range, use a validated narrower-gap or double-gap coaxial-cylinder configuration and re-establish torque/rate coverage. Do not use post-onset readings as absolute viscosity or extrapolate through the invalid region. If no validated coaxial configuration covers the required range, record the method as infeasible and reassess the test design before setting T1–T3. Any geometry surcharge or high-shear follow-up remains unpriced. The manuscript and measurement plan now include this hold point.
+
+**Evidence:** [Anton Paar rheometry geometry/error guidance](https://wiki.anton-paar.com/us-en/avoid-measurement-errors-in-rheometry/); [Khalighi et al. (2025), WCO rheology data](https://doi.org/10.1021/acsomega.4c09412).
+
 ### M-148 — S1: Sanata Dharma InCASST used-lubricating-oil boiler/burner prior-art cluster
 
 **Sources:** Suprianto et al. (2024), *E3S Web of Conferences* 475, 05002, DOI 10.1051/e3sconf/202447505002; Pribadi et al. (2024), *E3S Web of Conferences* 475, 05003, DOI 10.1051/e3sconf/202447505003. Both full texts were inspected from the official Sanata Dharma repository/proceedings.
