@@ -1,6 +1,6 @@
 # Source-search log
 
-**Search date:** 2 December 2026  
+**Search dates:** 2–3 December 2026  
 **Purpose:** Phase 04 source verification and gap challenge after the researcher selected mechanical shaft power under a brake/dynamometer load as the useful output.  
 **Status:** Search is active and the gap remains provisional. This log records representative exact queries and the resulting source leads; it is not evidence that every database or repository has been exhausted.
 
