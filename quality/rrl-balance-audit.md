@@ -4,7 +4,7 @@
 **Ten-year cutoff:** 2 December 2016 inclusive  
 **Year-only rule:** Include 2017 onward; exclude 2016 and earlier.  
 **Current Chapter II:** 8 Philippine/local studies or reports and 7 international studies.  
-**Current manuscript bibliography:** 45 entries.  
+**Current manuscript bibliography:** 56 entries.  
 **Status:** Lean-source gate applied. Only sources whose full text or sufficiently detailed technical content was inspected and which materially support the problem, feedstock, design, variables, methods, measurements, performance comparison, or gap remain in the core RRL.
 
 ## Counting and inclusion rules
@@ -64,12 +64,13 @@ These records are retained only in the manuscript's brief transparency note or i
 - **Retained in the core RRL:** Asmoro et al. (2025), because its measured 430.1 W electrical consumption and separation of auxiliary electricity from fuel-only WBT thermal efficiency directly inform the revised auxiliary-inclusive fuel-to-shaft boundary. It is not a steam/shaft study, and its FCR conflicts with timed fuel-volume data; do not use its numerical efficiency/FCR as a system benchmark.
 - **Removed from the manuscript and bibliography:** Bitang et al. (2021) (restricted BSEd thesis), Catao et al. (2023) (full text restricted), Javier et al. (2024) (abstract-only institutional project record), Durante et al. (2023) (abstract-only grey literature), Sabeniano et al. (2018) (adjacent multi-fuel stove without established WCO/steam use), Nur Ichsan (2023) (restricted detailed results), and Fernanda et al. (2026) (adjacent waste-oil steam-assist design with unresolved fuel/geometry calculations).
 - **Internal prior-art audit only:** Sjaffriadi and Sasongko (2011) (pre-cutoff WCO pressure stove), Katekar et al. (2018) patent application, PT Kilang Pertamina International (2025) WCO-vaporization patent application, USM-KCC unverified micro-steam-generator lead, and UNTAG Cirebon thesis/patent cluster. These are not counted as core RRL studies.
+- **Manuscript-cited patent prior art, not core RRL:** Ino (2022), JP2022141525A / JP7619847B2 (granted 2025), directly discloses a boiler using waste edible oil and other waste oils to generate process steam with integrated steam-heated fuel tanks/lines and recirculation. It is cited for transparency, not counted as a peer-reviewed core RRL study or as experimental performance evidence.
 
 ## Recency and bibliography audit
 
 - No core RRL source is dated 2016 or earlier.
 - Older sources retained elsewhere in the manuscript are foundational textbooks, laws, codes, standards, or measurement guidance, not RRL studies.
-- The current manuscript bibliography contains 45 entries; every retained entry must have an in-text use. No screened/excluded source remains in the submission bibliography unless it is explicitly cited in the transparency note.
+- The current manuscript bibliography contains 56 entries; every retained entry must have an in-text use. No screened/excluded source remains in the submission bibliography unless it is explicitly cited in the transparency note.
 - The RRL balance is 8 Philippine/local studies/reports to 7 international studies. This is the actual pursued evidence base, not a target achieved by padding.
 
 ## Remaining verification
