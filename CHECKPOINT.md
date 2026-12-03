@@ -167,3 +167,9 @@ This branch is a recoverable snapshot of the active development state and sessio
 - M-178 removed prospective external partners/laboratory personnel from the acknowledgment until an actual contribution is confirmed. The adviser identity and required institutional wording remain for researcher confirmation.
 - Phase 05 status now records M-177 and M-178. Issue #33 contains the current source/head/blob and remains deferred. No Typst validation, compilation, PDF, CI dispatch, preview publication, or visual review was performed.
 - Continue from `research-hardening`; `main` remains unchanged.
+
+
+## 2026-12-03 — Dashboard provenance recheck
+
+- Active `research-hardening` head: `cb9eb514e6c547d631e90ac37c0ea12ccd5f4918`; current manuscript-changing commit: `2f53c65e40ca10f5b9ae8f8cc3c762bbcc608690`; manuscript blob: `954e70d76cca8b85e3c37b0b4565f52ab3d48768`.
+- README, issue #33, and this checkpoint now point to the same manuscript source/blob. No Typst validation or PDF was produced; the current preview remains stale by design until the researcher-deferred final validation stage.
