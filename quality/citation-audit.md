@@ -13,6 +13,16 @@
 - Pugazhvadivu and Jeyachandran (2005), DOI `10.1016/j.renene.2005.02.001`, is a real, correctly identified paper, but it is not in the current manuscript bibliography and is no longer cited. Do not confuse it with `10.1016/j.renene.2004.09.017`, which is a different article.
 - The Fernanda et al. article is listed as 2026 in the publisher's citation information, although the issue metadata labels the issue as Volume 26, No. 4 (October 2025). The 2026 publication date is retained; confirm the institution's preferred treatment of online publication versus issue date before final submission.
 
+## Added bibliography entries verified — 3 December 2026
+
+| Reference | Verification result | Primary metadata source |
+|---|---|---|
+| Anton Paar. (n.d.). *Avoid measurement errors in rheometry*. | Manufacturer technical guidance. Recommends concentric-cylinder geometry for low-viscosity liquids such as oils; also warns of wall slip and secondary-flow/turbulence effects at high shear in low-viscosity liquids. Use as equipment-selection guidance only, not as a standard or independent WCO validation. | https://wiki.anton-paar.com/us-en/avoid-measurement-errors-in-rheometry/ |
+| International Organization for Standardization. (2021). *Rheology—Part 2: General principles of rotational and oscillatory rheometry* (ISO 3219-2:2021). | Official ISO record confirms title, edition, publication in May 2021, and general principles for rotational and oscillatory rheometry. It does not validate a particular raw-WCO method or laboratory. | https://www.iso.org/standard/76033.html |
+| International Organization for Standardization. (2026). *Rheology—Part 3: Test procedure and examples for the evaluation of results when using rotational and oscillatory rheometry* (ISO 3219-3:2026). | Official ISO record confirms publication on 16 October 2026 and guidance for selecting the measuring device, geometry, temperature-control unit, and evaluating rotational/oscillatory rheometry results. It is a method framework, not proof of raw-WCO laboratory capability. | https://www.iso.org/standard/88798.html |
+
+The three entries are cited in the current manuscript. The citation audit remains a metadata and selected-claim audit, not proof that every sentence-level claim in Chapters I–III has been checked against full text.
+
 ## Reference register
 
 | Reference | Verification result | Primary metadata source |
