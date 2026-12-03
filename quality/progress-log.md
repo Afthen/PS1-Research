@@ -2321,7 +2321,7 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 
 - Reviewed the full Google Patents English translation of JP2004190935A (published 8 July 2004; Babcock Hitachi K.K.). It discloses waste-edible-oil/heavy-oil blended fuel for a diesel engine or boiler and separately mentions steam-turbine generation from boiler steam as an alternative. Its detailed embodiment is a diesel-generator system; the steam-turbine pathway is not a demonstrated test.
 - Added Morimoto et al. (2004) to the Chapter I prior-art transparency paragraph, bibliography, claim-evidence matrix, citation audit, source-search log, and manuscript audit. The text explicitly avoids conflating the diesel-generator embodiment with a measured raw-WCO steam expander.
-- The bounded research gap remains unchanged; the disclosure reinforces that the integrated architecture itself is not novel. The current bibliography now contains 50 entries; re-run the in-text citation-presence check after this addition and verify the push-triggered Typst build/preview.
+- The bounded research gap remains unchanged; the disclosure reinforces that the integrated architecture itself is not novel. The current bibliography now contains 50 entries; the in-text citation-presence check confirms all 50 entries are used after normalizing the DOST-PCIEERD organizational abbreviation. Manuscript commit `4523b577b07d774e7409db309619300b6210225b` passed [Typst CI run 47016109173](https://github.com/Afthen/PS1-Research/actions/runs/47016109173); artifact `typst-pdfs` (ID `15676284210`) uploaded and `typst-preview` identifies the same source commit and matching manuscript blob.
 
 
 ## 2026-12-03 — M-154 feedstock measurement-table alignment
