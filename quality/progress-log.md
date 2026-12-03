@@ -2557,3 +2557,11 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - Replaced the obsolete EARIST-first immediate action list with current-semester desk-work boundaries and the next-semester DOST-ITDI CED → OneLab → MIRDC sequence, followed by comparison of other external hosts.
 - Updated the cost register's remaining update trigger and DOST-ITDI section to state that outreach/quotes are deferred until next semester. The complete base-case budget remains undetermined; the ₱20,000 / ₱40,000 limits and all safety/measurement requirements remain binding.
 - No external inquiry, purchase, apparatus access, fabrication, pressure test, or Typst validation was attempted.
+
+
+## 2026-12-03 — M-177 expander inlet-state / steam-flow control distinction
+
+- Cross-review found an ambiguity between the manuscript's common controlled steam-expander inlet condition and its conceptual description of steam conditions as a response to WCO temperature.
+- Clarified that the approved expander-inlet pressure/temperature/quality target (where applicable) is held within predeclared tolerances, while steam mass flow is measured as a process response and is not presumed constant. Actual state deviations are recorded; failure to maintain the common state target prevents a like-for-like common-state comparison.
+- Synchronized the introduction, conceptual framework, controlled-conditions table, preliminary procedure, quality-control list, methodology recommendations, defense answer, manuscript audit, and Phase 03.5 plan.
+- This is a textual design clarification only. The actual expander map, target tolerances, steam-flow meter, and pilot acceptance criteria remain unverified and facility-dependent. No Typst build, PDF, or visual review was performed.
