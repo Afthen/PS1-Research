@@ -2539,3 +2539,12 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - Researcher direction: defer external facility/provider outreach and quote collection until next semester. This is a schedule deferral only; issue #15 remains open, no host/access/service is assumed, and the ≤₱20,000 base-case / ₱40,000 risk-adjusted budget and all PME/DOLE/safety/calibration/measurement hold points remain unchanged.
 - Updated README, master execution plan, and PROJECT_CONTEXT.md on `research-hardening` to make the DOST-first next-semester restart sequence explicit. Continue non-host-dependent engineering, evidence, manuscript, and defense work in the interim.
 - No facility inquiry was sent, no apparatus was accessed, and no experiment/fabrication was authorized.
+
+
+## 2026-12-03 — M-175 facility-route and deferral consistency reconciliation
+
+- Reconciled the DOST-first, next-semester outreach decision across `PROJECT_CONTEXT.md`, `quality/master-execution-plan.md`, `quality/facility-inquiry-drafts.md`, `quality/researcher-verification-notes.md`, `quality/research-cost-estimate.md`, and `quality/README.md`. Removed the superseded EARIST-inventory-first and DLSU-first execution language; DLSU/UE/TSU/ASCOT remain comparison leads after the DOST response.
+- Replaced the obsolete EARIST in-kind resource category in the Phase 03 cost/resource checklist with a generic confirmed host-provided resource category and an explicit exclusion of EARIST.
+- Updated issue #33: renamed it `[DEFERRED] - Typst validation after manuscript completion` and replaced its stale active-recovery instructions with the researcher's final drafting deferral, exact current source/blob provenance, and final acceptance criteria. No CI or compiler work was attempted.
+- Rechecked the open issue inbox after these edits; no new researcher inbox message was present.
+- No manuscript source, apparatus design, or experiment was changed. External outreach remains parked until next semester; safety, regulatory, measurement, and budget gates remain open.
