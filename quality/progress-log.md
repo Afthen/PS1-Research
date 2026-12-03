@@ -2419,3 +2419,13 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 
 - Final source review caught one prose occurrence of the boiler-outlet enthalpy symbol written as literal Typst text rather than inline math. Wrapped the symbol in the manuscript's established inline-math delimiters; no measurement meaning or method changed.
 - Current manuscript source commit: `1cd3017f96e9ee0684e787b1c49dc43cb13aa8c0`; blob: `eb83eab5c9f93b866694991ebe5ccc3c73609566`. Typst compilation remains unverified; no Actions run was used.
+
+
+## 2026-12-03 — Current-state documentation sync and checkpoint
+
+- Audited the current 800-line manuscript outline and the M-160–M-162 steam-side corrections against the canonical context and execution-plan status.
+- Corrected stale state references in `PROJECT_CONTEXT.md`: the current manuscript is commit `1cd3017f96e9ee0684e787b1c49dc43cb13aa8c0`, blob `eb83eab5c9f93b866694991ebe5ccc3c73609566`; the previously reported failed run targeted the preceding source and did not compile the current manuscript. The canonical context now records the M-161 boiler/expander state-plane correction and M-162 separate wet-steam sampling requirements.
+- Corrected `quality/master-execution-plan.md` to identify M-162 as the latest manuscript correction while keeping the literature/evidence phase open for sentence-level claim verification and final gap review.
+- Local scratch checks were rerun: Node syntax checks passed; notifier suite **11/11 passed**; both workflow YAML files parsed; `bash -n scripts/check-typst.sh` passed. These do not verify Typst compilation.
+- No changes were made to the manuscript source, no GitHub Actions runs were started, and no PDF was produced. The README dashboard already reflects the current manuscript SHA, local-check status, and the two open gates (#15 and #33), so it was left unchanged.
+- Active-branch documentation commits: canonical context `c831f34210f0178131111ecc6623d9878cafe8a8`; execution-plan status `9911f2c5de0f02c8a4886ae2648c3b23ebb40ea8`. The separate checkpoint branch is being advanced to include the new active-branch commits while retaining its handoff file.
