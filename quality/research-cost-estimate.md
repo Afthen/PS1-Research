@@ -151,7 +151,7 @@ Sources:
 
 ## 4. Equipment and fabrication — not yet responsibly priceable
 
-| Work package | Equipment/resources to check at EARIST first | If unavailable, obtain quote for | Current estimate |
+| Work package | Existing resources to verify at the selected external host | If unavailable, obtain quote for | Current estimate |
 |---|---|---|---|
 | Workshop and fabrication | Machine shop access, lathe, milling, drilling, welding processes, cutting, metrology tools, technician supervision | Shop time, machining, welding/fabrication, NDT, material certificates | **TBD — inventory and drawings required** |
 | Boiler and pressure boundary | Existing approved boiler/steam lab rig, test bay, ventilation, water supply, fire protection | PME-reviewed pressure-rated boiler/steam generator, code-appropriate materials, certified fittings, relief devices and safely routed discharge piping, steam-exhaust/blowdown/vent lines, pressure-rated water-level indication, independent low-water cutoff, controls, inspection and testing | **TBD — no improvised-vessel allowance** |
@@ -171,40 +171,22 @@ A steam expander requires a pressure-rated boiler and steam circuit. This is not
 - A miniature boiler is not automatically exempt from boiler rules. The actual classification and permit route must be confirmed with DOLE and the institution's PME.
 - Published RS Philippines catalogue examples for industrial steam safety/relief valves were approximately **₱26,700–₱81,600**, depending on model, size, and set pressure. This is a price reference only; the actual valve must be selected for boiler capacity, steam service, code, and set pressure.
 - Boiler/pressure-vessel fabrication, code-compliant fittings, NDT/hydrostatic testing, installation, inspection, permit fees, and professional sign-off remain **TBD**. Obtain written quotations only after the expander and pressure envelope are selected.
-- Do not use a generic low-cost relief valve or an improvised pressure vessel. If EARIST's thermal-power trainer is unavailable, pause procurement until the PME/vendor/DOLE route is clear.
+- Do not use a generic low-cost relief valve or an improvised pressure vessel. No pressure-equipment procurement is authorized; pause until an external host or approved design route and the PME/vendor/DOLE pathway are established.
 
 Regulatory source: DOLE Occupational Safety and Health Standards 2020, Rule 1160 (Boiler), https://oshc.dole.gov.ph/wp-content/uploads/2020/12/OSH-Standard-2020.pdf#page=74.
 
-## 5. EARIST equipment-availability audit
+## 5. EARIST apparatus disposition — closed for project planning
 
-No current public inventory was found that confirms which specific Mechanical Engineering laboratory instruments are available, serviceable, calibrated, bookable, or accessible to this student group. Therefore, every item in the list below remains **availability unknown** until confirmed by the relevant laboratory custodian.
+The researcher confirms that **EARIST has no apparatus usable for this study**. This explicit project constraint supersedes the earlier public-record/inventory investigation. Do not send an EARIST inventory request, treat the FY2023 trainer as a potential test asset, make procurement contingent on EARIST, or count any EARIST apparatus/instruments as in-kind. No further EARIST inventory search is required unless the researcher explicitly reverses this direction.
 
-Request a written or photographed inventory/availability response for:
+The following public records are retained only as historical provenance; none establishes equipment availability for this project:
 
-1. **Workshop:** lathe, milling machine, drill press, welding equipment, cutting tools, metrology tools, material testing and fabrication support.
-2. **Thermodynamics/power plant:** boiler/steam generator trainer, steam engine/turbine trainer, condenser, feedwater pump, pressure-rated steam test bay, safety devices, fire protection and ventilation.
-3. **Instrumentation:** thermocouples/RTDs and indicators, temperature controller/recorder, pressure gauges/transducers, tachometer/encoder, torque transducer/dynamometer, load cells and calibrated balances.
-4. **Fluid/flow measurement:** fuel-compatible flow meter, air-flow meter, water-flow meter, weighing platform, data logger/DAQ.
-5. **Electrical:** true-power analyzer/wattmeter, clamp meter, electrical protection and isolation.
-6. **Chemical/material characterization:** viscometer, density meter, moisture analyzer/Karl Fischer titrator, flash-point tester, bomb calorimeter, CHN elemental analyzer, fume hood and safe dehydration facility.
-7. **Support:** calibration certificates and dates, operating condition, booking rules, technician availability, consumables, permitted temperature/pressure ranges, and whether external students may use the equipment.
+- FY2023 Annual Procurement Plan, p. 54, listing a Thermal Power Plant Trainer and a CHED grant: https://earist.edu.ph/wp-content/uploads/2023/02/EARIST-APP-FY-2023.pdf
+- EARIST President's Corner: https://www.earist.edu.ph/presidents-corner/
+- EARIST procurement/transparency disclosures: https://www.earist.edu.ph/transparency
+- FY2026 Indicative Annual Procurement Plan, 2020 annual report, and CHED BSME program standards: planned procurements, institutional background, and program-level requirements only; none proves current project-use apparatus.
 
-A tool being present on campus does not automatically mean it is calibrated, operational, rated for the intended service, or authorized for this project.
-
-### What public EARIST documents establish — and do not establish
-
-**Additional 2023 asset lead:** EARIST's FY2023 Annual Procurement Plan, page 54, lists a **Thermal Power Plant Trainer for the Enhancement of Engineering Laboratories** with a total ABC of **₱12,000,000**, including a stated **₱10,000,000 CHED grant**, and schedules the first six procurement milestones in Q2 2023 and the remaining milestones (including delivery and acceptance) in Q3 2023. EARIST's President's Corner also reports securing a ₱10 million CHED grant. However, no publicly accessible award/acceptance/commissioning record or technical specification for this specific trainer was located in the reviewed disclosures. The plan and grant announcement do not prove it was delivered or is accessible to BSME students. Treat it as a **high-priority potential existing asset**, not confirmed equipment.
-
-- FY2023 APP (page 54): https://earist.edu.ph/wp-content/uploads/2023/02/EARIST-APP-FY-2023.pdf
-- President's Corner: https://www.earist.education/presidents-corner
-- Transparency/procurement disclosures reviewed: https://www.earist.education/transparency
-
-
-- EARIST's 2026 Indicative Annual Procurement Plan lists an HVAC 3-in-1 refrigeration/freezer/air-conditioning trainer and an augmented-reality welding simulator. This confirms planned procurement entries, not that either item is already delivered or that the ME department has the instruments needed for this project.
-- An EARIST annual report documents rehabilitation of an Institute Science Laboratory room in 2020. It does not identify the current inventory of the Mechanical Engineering laboratories.
-- The CHED BSME program standards identify expected laboratory areas such as machine shop, ME laboratories, control engineering, machine design, and power plant design. Program requirements are not evidence that a specific item is currently available at EARIST.
-
-**Result:** The inventory audit is open. Do not deduct presumed EARIST equipment from the budget until availability, calibration, permitted use, and operating limits are confirmed.
+The project must identify and verify an external host/partner/service arrangement or document infeasibility. Any equipment offered by a host must still be checked for present serviceability, ratings, calibration, permission, qualified supervision, and applicable regulatory status.
 
 ## 6. Budget update rules
 
@@ -234,15 +216,19 @@ For each new amount, record source URL, quote date, quantity, specification, shi
 - Philippine retail reference for a 5 kg load-cell/HX711 kit: https://www.plusivo.ph/others/963-5-kg-load-cell-with-hx711-amplifier-module.html — low-cost electronics reference only, not an approved torque/force measurement system.
 - Philippine industrial Type-K temperature-probe listing: https://industrialelectricalwarehouse.com/fil-ph/collections/temperature-probe — indicative retail prices vary by probe construction and range; final selection requires a technical specification and quote.
 
-## 8. Immediate next actions
+## 8. Current interim work and next-semester restart
 
-1. Complete the EARIST laboratory inventory check before purchasing instruments.
-2. Ask ITDI to confirm which WCO characterization methods are suitable and obtain a formal quotation for the exact selected tests.
-3. Confirm calibration range and cost for each actual temperature, pressure, force/torque, speed, mass, flow, and power channel.
-4. Complete the PME-reviewed system concept and select the expander/load before pricing pressure equipment and fabrication.
-5. Recalculate the full project budget using actual equipment gaps and dated supplier quotations.
+**During the current semester:** Continue non-host-dependent manuscript, evidence, and parametric engineering work. Do not send facility/provider inquiries, seek quotes, purchase equipment, or initiate pressure-equipment work; the researcher has deferred this stage until next semester.
 
-**Current conclusion under the 2× rule:** The known-price non-rheology services and three paired moisture checks total ₱11,250 before reserve / ₱12,937.50 with a 15% reserve. The required rotational rheology service is unpriced, so the previous D445-based remaining-budget arithmetic is invalid. The complete base-case and risk-adjusted costs cannot yet be compared with the ≤₱20,000 / ≤₱40,000 limits. These service allowances are not mandatory bundles; the laboratory and adviser must determine the minimum valid characterization and calibration set. Use verified calibrated instruments and institutional services in-kind wherever possible. The all-in base cost remains **undetermined** until EARIST facility access, the expander/boiler map, approved WCO-burner integration, and PME/DOLE requirements are confirmed. If no safe configuration fits a ≤₱20,000 base estimate (≤₱40,000 at 2×), stop and return a feasibility/pivot decision rather than exceed the cap or reduce safety.
+**At next-semester restart:**
+
+1. Ask DOST-ITDI CED first for a written technical/facility-host capability, access, service scope, safety responsibility, schedule, and fee assessment.
+2. Submit the consolidated WCO rheology/property request through DOST OneLab; obtain written method suitability, sample requirements, price, and turnaround.
+3. Ask DOST-MIRDC about calibration only after actual instrument types and ranges are selected.
+4. Compare DLSU, UE Caloocan, TSU, and other external hosts after the DOST response.
+5. Complete the PME-reviewed system concept and bill of materials; price the full minimum-valid test package and reconcile it with the ₱20,000 base-case / ₱40,000 risk-adjusted ceiling.
+
+**Current conclusion under the 2× rule:** The known-price non-rheology services and three paired moisture checks total ₱11,250 before reserve / ₱12,937.50 with a 15% reserve. The required rotational rheology service is unpriced, so the previous D445-based remaining-budget arithmetic is invalid. The complete base-case and risk-adjusted costs cannot yet be compared with the ≤₱20,000 / ≤₱40,000 limits. These service allowances are not mandatory bundles; the laboratory and adviser must determine the minimum valid characterization and calibration set. Use verified calibrated instruments and institutional services in-kind wherever possible. The all-in base cost remains **undetermined** until an external host/access arrangement, expander/boiler map, approved WCO-burner integration, WCO laboratory and calibration scope, and PME/DOLE requirements are confirmed. If no safe configuration fits a ≤₱20,000 base estimate (≤₱40,000 at 2×), stop and return a feasibility/pivot decision rather than exceed the cap or reduce safety.
 
 ## 9. Shaft-power optimization under the 2× budget safety factor
 
@@ -289,7 +275,7 @@ Official references:
 
 **Budget decision:** ITDI CED is a high-priority technical contact but not an assumed free facility. The 2× budget rule remains unchanged: total base-case project estimate ≤₱20,000 and risk-adjusted amount ≤₱40,000. A bespoke MOA may exceed that threshold; no cost is assumed until quoted.
 
-**Updated route (issue #15):** EARIST has no apparatus usable for this study; the EARIST inventory/trainer route is no longer pursued as the integrated test-facility solution. Identify an external host/partner/service arrangement and obtain written capability, access, safety, schedule, and cost confirmation. Ready-to-edit external facility, ITDI CED, OneLab and MIRDC inquiry drafts are in `quality/facility-inquiry-drafts.md`. ITDI's award/NTP records strengthen the boiler procurement evidence, but the CED Charter's internal facility-use route is restricted to ITDI staff; external student access must be negotiated through an eligible external-service arrangement. An initial email is only a capability inquiry, not an MOA or approval.
+**Updated route (issue #15):** EARIST has no apparatus usable for this study and is excluded from facility/in-kind planning. External outreach and quote collection are deferred until next semester by researcher direction. At restart, contact DOST-ITDI CED first for facility/technical capability, OneLab separately for WCO laboratory referral, and MIRDC for calibration after instrument selection; compare other hosts after the DOST response. Ready-to-edit inquiries are in `quality/facility-inquiry-drafts.md`. ITDI's award/NTP records strengthen the boiler procurement evidence, but the CED Charter's internal facility-use route is restricted to ITDI staff; external student access must be negotiated through an eligible external-service arrangement. An initial inquiry is not an MOA or approval.
 
 
 
