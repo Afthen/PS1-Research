@@ -620,7 +620,7 @@ The devices included in the boundary will be identified before testing. Real pow
 
 === System-Input-to-Shaft Efficiency
 
-The general system-input-to-shaft efficiency expression includes all steady-state fuel-energy input, external auxiliary electrical input, and any external thermal-energy input crossing the boundary. When no external thermal input is used, the final term is zero and the expression reduces to fuel-to-shaft efficiency:
+The general system-input-to-shaft efficiency expression includes all steady-state fuel-energy input, external auxiliary electrical input, and any external thermal-energy input crossing the boundary. When no external thermal input is used, the thermal-input term is zero, but all active auxiliary electrical inputs remain in the denominator. The fuel-qualified reporting label identifies the steady-state fuel mix; it does not exclude auxiliary electricity from the calculation:
 
 #align(center)[$eta_("input-to-shaft") = (P_b / (dot(E)_("fuel") + dot(E)_("aux") + dot(Q)_("ext"))) times 100%$]
 
