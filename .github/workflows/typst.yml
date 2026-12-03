@@ -61,7 +61,7 @@ jobs:
       # Keep only the latest preview in an orphan branch to avoid polluting
       # manuscript history with generated binaries.
       - name: Publish latest proposal PDF to the GitHub preview branch
-        if: github.event_name == 'push' && github.ref == 'refs/heads/research-hardening'
+        if: github.ref == 'refs/heads/research-hardening' && (github.event_name == 'push' || github.event_name == 'workflow_dispatch')
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           SOURCE_SHA: ${{ github.sha }}
