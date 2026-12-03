@@ -20,6 +20,7 @@
 - **Remaining facility gate:** Verify EARIST equipment/access and obtain ITDI's WCO-suitable multi-speed rheology method, shear-rate coverage, quote, and turnaround. No facility, service, or equipment is assumed available until confirmed.
 - **M-148 adjacent prior art (3 December 2026):** Full-text reviewed two Sanata Dharma InCASST 2024 papers on used-lubricating-oil burner/boiler modelling and burner operation. They do not use WCO or report direct steam-expander shaft output; keep internal to the gap audit, not the 8/7 core RRL or bibliography. They defeat broad used-oil burner/boiler-control novelty but do not defeat the bounded WCO temperature-to-shaft-output gap.
 - **M-149 adjacent prior art (3 December 2026):** The 1980 U.S. EPA SW-892 report documents used crankcase/industrial oil blends fired in a 18,000 lb/h steam boiler with steam atomization. It is historical used-lubricant combustion/emissions evidence, not WCO or turbine/shaft performance. Keep internal to the gap/safety audit, not core RRL/bibliography; it defeats generic waste-oil boiler/steam-atomization novelty, not the bounded WCO temperature-to-shaft-output question.
+- **M-150 unauthenticated lead (3 December 2026):** A Scribd copy of a 2025 Politeknik Hasnur used-oil mini-PLTU proposal/final report describes a small steam generator and claims electrical output, but no direct shaft measurement or official institutional record was found; fuel, pressure, output, and efficiency statements conflict. Keep unverified and internal-only; do not cite or benchmark.
 
 ---
 
