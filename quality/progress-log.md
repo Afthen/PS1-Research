@@ -2260,3 +2260,10 @@ Commits: README `b3d95967055d4b034574dc1243bc68c1bcb8eb0f`; cost register `ebb86
 - Recorded the review in `quality/manuscript-audit.md` (M-180) and marked Phase 02.3 complete in the master plan. No missing major chapter or orphaned subsection was found. RQ5 remains an integrative selection question derived from the power and efficiency maps, not a separate experimental factor. Repeated statements of the main factor/output/boundary are retained where they serve different section functions; future-tense procedural repetition remains an editorial item.
 - Phase 02.2 remains open because no parser-level/syntax-aware extraction was run and Typst validation is deferred under issue #33. Phase 02.4 remains open for full technical review and physical validation; no Typst build, PDF generation, or visual review was performed.
 - Checked the open issue inbox after the documentation micro-step; no open `[AGENT INBOX]` issue was present. No manuscript content, source list, apparatus, or research decision changed.
+
+## 2026-12-04 — M-181 bounded engineering equation review
+
+- Re-inspected the M-178 equation set for rheology/fluid flow, atomization dimensionless groups, stoichiometry, torque and brake power, WCO mass flow/SFC, GCV-to-NCV basis conversions, fuel/auxiliary/external-thermal input, efficiency, steam mass/energy balances, and covariance-aware uncertainty propagation.
+- Recorded M-181 in `quality/manuscript-audit.md` and marked Phase 02.4 complete at the bounded manuscript equation/assumption level. Governing equations are dimensionally consistent under their stated units and limiting assumptions; no predicted apparatus rating or measured result was introduced.
+- Phase 03 remains blocked/in progress for actual properties, supplier maps, numerical sizing, instruments/calibration, physical mass/energy closure, facility/expander access, quantified uncertainty, and PME/DOLE safety approval. A textual equation review is not a design approval or physical validation.
+- Typst syntax/build and visual checks were not performed under issues #33/#22. Open issue-inbox search returned no unacknowledged `[AGENT INBOX]` issue.
