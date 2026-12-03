@@ -68,7 +68,7 @@ Each phase is recursively decomposable. A child task may be decomposed further w
 
 **Exit criteria:** Every relevant file has a known purpose and provenance; all useful branch work is accounted for; no source material is destroyed or silently discarded.
 
-**Current status:** Baseline consolidation PR #1 is merged. The active `research-hardening` branch contains substantial additional work and remains unmerged. The branch inventory and comparison are established; final branch consolidation is pending review and acceptance. Issue #14's requested initial PHP dashboard and partial estimate were delivered and the researcher closed the issue. Rolling cost/resource reconciliation remains part of Phase 03.11; the EARIST inventory and all-in prototype budget remain unverified.
+**Current status:** Baseline consolidation PR #1 is merged. The active `research-hardening` branch contains substantial additional work and remains unmerged. The branch inventory and comparison are established; final branch consolidation is pending review and acceptance. Issue #14's requested initial PHP dashboard and partial estimate were delivered and the researcher closed the issue. Rolling cost/resource reconciliation remains part of Phase 03.11; EARIST has no usable apparatus, and external facility/all-in prototype budget feasibility remain unverified.
 
 ### Phase 01 — Research specification and traceability
 
