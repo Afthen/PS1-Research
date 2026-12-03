@@ -49,3 +49,15 @@ This branch is a recoverable snapshot of the active development state and sessio
 6. Make small, safe commits on `research-hardening`. After each safe commit, advance this checkpoint branch to the corresponding commit (fast-forward only).
 7. Run available checks locally where possible. If Typst 0.15.1 cannot be installed, record the exact blocker and never represent static checks as compilation.
 8. Update the active README dashboard and this checkpoint only when the status materially changes. Do not merge development into `main` or mark the proposal submission-ready while safety, facility, cost, and approval gates remain open.
+
+
+## Revalidation during 2026-12-03 continuation
+
+- The checkpoint branch was compared with `research-hardening`: it is one commit ahead (the checkpoint file itself) and zero commits behind. Its parent is the exact active branch head `692da771933c80c9d0394e5ff5ed9c374fcaded1`; no active-branch commit was omitted.
+- Re-ran local checks against exact Git-blob-matched repository files using Node 22.16.0, npm 10.9.2, PyYAML 6.0.3, and Bash: both JavaScript syntax checks passed; notifier suite passed 11/11; both workflow YAML files parsed; `bash -n scripts/check-typst.sh` passed.
+- Exact local blob matching was confirmed for all five files listed in issue #33: notifier source, notifier tests, both workflow YAML files, and the Typst build script. The individual blob SHAs are preserved in the current agent reply on issue #33.
+- Latest inspected Typst run `47024168159` (attempt 2) failed before allocation: job `143973176956` has runner ID 0, no runner name, and zero steps. No compiler diagnostic exists. No Actions jobs were started or rerun during this session.
+- Typst 0.15.1 remains unavailable locally: no executable or package cache is present, and shell DNS cannot resolve `github.com`, preventing checkout/release retrieval. Static checks are not a substitute for a Typst compile. No PDF was produced, and the last successful preview remains stale (run `47017090916`, source `fcff3330e169ed0752bbd3d55959b415745df58e`).
+- Current active source remains manuscript commit `1cd3017f96e9ee0684e787b1c49dc43cb13aa8c0`, blob `eb83eab5c9f93b866694991ebe5ccc3c73609566`, on branch head `692da771933c80c9d0394e5ff5ed9c374fcaded1`. No manuscript or code changes were made on `research-hardening` in this continuation.
+- Issue #33's existing agent-authored comment was updated in place (comment ID `7365549611`) with the local checks and latest runner evidence. Issue #15 remains blocked on researcher/institutional facility confirmation; no inquiry has been sent. Both remain open.
+- No PDF visual review was performed; issue #22's explicit manuscript-lock gate remains in force.
