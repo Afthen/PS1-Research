@@ -192,7 +192,7 @@ The project must identify and verify an external host/partner/service arrangemen
 
 Update this register whenever any of the following becomes known:
 
-- EARIST confirms an available, serviceable, calibrated instrument or facility.
+- An external host confirms an available, serviceable, calibrated instrument or facility and grants written project access.
 - A laboratory confirms the applicable test method, fee, sample requirement, and turnaround.
 - A supplier provides a dated quotation for a specified model/range.
 - The design fixes the expander, brake/load, boiler pressure/temperature envelope, burner, pump, or instrumentation.
@@ -249,14 +249,14 @@ Power is to be derived from actual measured torque and speed using P = 2πNT/60 
 
 ## 10. DOST-ITDI CED as a potential external technical-service / facility partner
 
-A stronger alternative facility lead was identified on 2 December 2026:
+DOST-ITDI CED is the first government technical/facility inquiry candidate for the next-semester restart. The public evidence below supports asking for a written capability assessment; it does not establish access or current serviceability.
 
 - ITDI's official FY2025 first-semester Procurement Monitoring Report lists a **Horizontal Fire Tube Steam Boiler**, competitive-bidding procurement, ₱1,500,000 ABC and ₱1,075,000 contract cost.
 - ITDI's official Notice of Award page lists the horizontal fire-tube steam boiler awarded to System Processor and Construction Corporation; the official Notice to Proceed page separately lists its supply, delivery, installation, and commissioning. This upgrades the evidence from a procurement-monitoring entry alone to award + NTP records, but neither page proves current installation, acceptance, commissioning, or serviceability.
 - ITDI's Chemicals and Energy Division (CED) works in alternative/renewable fuels, energy systems, and equipment prototypes for scale-up processing/production.
 - ITDI Citizen's Charter 2025 provides external CED R&D technical services through an MOA or standardized fees. The standardized-fee service is available to academe and states “Who may avail: All”, but the published CED standardized-fee list does not include a boiler/steam-expander performance test. The separate CED internal facility/equipment-use service is marked G2G and says only ITDI employees/officials may avail; it is not a direct student access route. The custom external experiment therefore appears to require an MOA or a specifically agreed external service. The MOA requires a letter of intent and six original MOA copies; the Charter lists 152 days total processing time (e-payment/manual), including 132 days for service conduct, which may be modified based on scope/client request. The MOA fee depends on agreed scope, personnel hours, equipment depreciation/maintenance, utilities, supplies, and ITDI remittances. A 20% student discount is listed for basic-education through postgraduate students.
 
-**Budget treatment:** This is a potential institutional resource, not a free or approved facility. No boiler specification, working pressure, steam capacity, commissioning/acceptance certificate, operating manual, external-student access permission, or integrated expander/brake availability has been confirmed. Do not deduct any equipment, operator, fuel, or service cost until CED supplies a written scope and quotation. The standardized CED fee list does not publish a boiler/steam-expander performance-test package; a custom WCO-fired boiler/expander experiment would likely require an MOA and a bespoke cost estimate. The 152-day published workflow is a schedule risk; do not assume a semester-scale pilot can be completed without CED confirming a shorter scope-specific timeline.
+**Budget and timing treatment:** This is a potential external technical-service/facility partner, not a free or approved facility. Per researcher direction, do not contact CED or seek quotes during the current semester; restart the inquiry next semester. No boiler specification, working pressure, steam capacity, commissioning/acceptance certificate, operating manual, external-student access permission, or integrated expander/brake availability has been confirmed. Do not deduct any equipment, operator, fuel, or service cost until CED supplies a written scope and quotation. The standardized CED fee list does not publish a boiler/steam-expander performance-test package; a custom WCO-fired boiler/expander experiment would likely require an MOA and a bespoke cost estimate. The 152-day published workflow is a schedule risk; do not assume a semester-scale pilot can be completed without CED confirming a shorter scope-specific timeline.
 
 **Formal inquiry scope to price:**
 1. Confirm boiler installation/commissioning, current serviceability, rated steam capacity, working/design pressure, burner/fuel arrangement, and permitted operating envelope.
