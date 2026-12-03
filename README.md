@@ -7,7 +7,7 @@
 | Item | Current state |
 |---|---|
 | Working branch | `research-hardening` — development branch; not merged |
-| Baseline | `main`; [PR #1 merged](https://github.com/Afthen/PS1-Research/pull/1); [PR #35](https://github.com/Afthen/PS1-Research/pull/35) merged — repository cleanup complete |
+| Baseline / automation | `main`; [PR #1](https://github.com/Afthen/PS1-Research/pull/1) baseline and [PR #35](https://github.com/Afthen/PS1-Research/pull/35) retirement merged; [PR #37](https://github.com/Afthen/PS1-Research/pull/37) later restored the single-comment notifier on `main` (issue [#36](https://github.com/Afthen/PS1-Research/issues/36)); notifier test/operational verification remains incomplete |
 | Research contract | [PROJECT_CONTEXT.md](PROJECT_CONTEXT.md) |
 | Execution plan | [Master plan](quality/master-execution-plan.md) |
 | Manuscript | [Revised Chapters I–III](manuscript/revised_proposal.typ) |
@@ -47,6 +47,7 @@
 - [Manuscript audit](quality/manuscript-audit.md)
 - [Adversarial defense readiness](quality/adversarial-defense-readiness.md)
 - [Researcher verification notes](quality/researcher-verification-notes.md)
+- [Branch reconciliation](quality/branch-reconciliation.md)
 - [Issue inbox protocol](quality/issue-inbox-protocol.md)
 
 ## Final build validation
