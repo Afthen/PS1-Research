@@ -175,7 +175,7 @@ Primary legal texts: https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/10/
 
 The manuscript uses APA-style author-date citations, but the 39-entry reference list was not alphabetized by first author/organization. The entries were reordered alphabetically, with same-author works ordered chronologically, while preserving the 39 source records.
 
-**Disposition:** Corrected in manuscript commit 63a7ba4f2e7e12e25785f701a3bdff4cb1e9c103. Verify the generated PDF after Typst CI completes. This correction does not close the separate source-to-claim audit or the M-40 author-name metadata conflict.
+**Disposition:** The reference list was rechecked and re-alphabetized after the rheometry additions. The current manuscript has 48 cited entries, including Anton Paar geometry guidance and ISO 3219-2:2021/ISO 3219-3:2026. The current order is alphabetical by author/organization; the intentional page break before Hikmah remains anchored to that entry. Updated manuscript commit `9db5044f8e0f19861ed0c7652ba8df65e7d9f928`; Typst CI and preview verification are pending. No visual review was performed under issue #22. This formatting correction does not close the separate source-to-claim audit or the M-40 author-name metadata conflict.
 
 
 ### M-43 — S1: Fernanda et al. (2026) is a publication from a calculation/CFD design lineage with unresolved internal inconsistencies
