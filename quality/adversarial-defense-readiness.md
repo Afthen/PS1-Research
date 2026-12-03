@@ -60,3 +60,24 @@ This register tests what a skeptical mechanical-engineering panel can reasonably
 The document-level adversarial review is complete for the questions above. The answers are defensible only when the stated limitations are preserved. **Phase 06 is not passed**: unresolved S1 items concern actual pressure-equipment design/approval, facility and expander access, complete cost fit, fuel delivery, direct shaft measurement, and conditional steam-state measurement. These are not prose defects that can be “fixed” by adding more assurances to the manuscript. They require verified physical resources, calculations, supplier/institutional records, qualified review, and/or pilot evidence.
 
 Do not mark the paper submission-ready, claim fabrication/testing, or close the external hold gates on the basis of this register alone.
+
+## M-182 — Bounded documentary challenge coverage and external hold-point split (4 December 2026)
+
+**Purpose:** Separate challenges that can be answered from the current proposal/evidence record from those that require equipment, supplier, facility, professional, or trial evidence. This mapping does not pass Phase 06 as a whole.
+
+| Challenge area | Documentary challenge completed | Acceptance still withheld |
+|---|---|---|
+| Mechanical design (06.1.1) | The current concept is challenged against the narrowed prior art, the positive-displacement fuel-delivery candidate/fallback, independent discharge relief, the evidence-led boiler/burner sizing sequence, direct shaft-output requirement, and prohibition on fixed or literature-copied ratings. The answer is a configuration-specific system sized from verified WCO properties and facility/expander maps, not a preselected rating. | Component/model selection, numerical pump/burner/boiler/expander sizing, supplier duty/material maps, pressure-boundary calculations, and a verified feasible shaft-load configuration remain open under Phase 03 / issue #15. No mechanical design acceptance or fabrication authorization is implied. |
+| Measurement (06.4.1) | The measurement chain is challenged from the defined measurement planes and independent variables through direct synchronized torque × speed, gravimetric atomizer-inlet fuel flow, steam state/flow, auxiliary and external-thermal accounting, and covariance-aware uncertainty equations. The traceability matrix and M-181 audit show which equation/quantity supports each claimed output. | Actual sensor/transducer selection, mounting, range/resolution, traceable calibration, synchronized DAQ, steam-quality sampling validation, actual-circuit verification, and numerical measurement-chain uncertainty require the chosen apparatus and calibration records. No measurement chain is accepted as available or calibrated. |
+| Safety/regulatory (06.5.1) | The proposal is challenged against pressure-equipment classification/permit, qualified PME responsibility, inspection/testing, boiler independent high-pressure and low-water protection, fuel-system relief, combustion exhaust/ventilation, hot-steam discharge, and stop/evacuation controls. The no-fabrication/no-operation holdpoint is explicit. | Site-specific hazard/risk assessment, written DOLE classification and permit determination, current equipment inspection/permit evidence, qualified PME review/sign-off, host/institution permission, operator qualification, and approved commissioning/emergency procedures remain mandatory. No safety or legal clearance is claimed. |
+
+### Phase 06 subtask disposition
+
+- **06.1.1 — bounded mechanical-concept challenge:** complete. The 27-question defense register, source/claim audits, pump/boiler/shaft design bases, and M-182 mapping challenge the concept and record its evidence limits.
+- **06.1.2 — facility-specific design and numerical acceptance:** open. Requires actual equipment/supplier maps, physical properties, calculations, and qualified review.
+- **06.4.1 — measurement-plane and equation identifiability challenge:** complete at documentary level. The research traceability matrix, M-181 equation/assumption review, and shaft-power measurement plan provide the current mapping.
+- **06.4.2 — instrument-chain acceptance:** open. Requires selected instruments, calibration, installation, synchronized acquisition, pilot repeatability, and numerical uncertainty.
+- **06.5.1 — documentary safety/regulatory holdpoint challenge:** complete. The proposal identifies the controls, decision authorities, and no-go conditions.
+- **06.5.2 — site-specific safety and legal acceptance:** open. Requires formal classification, approvals, risk assessment, qualified PME/DOLE and host evidence, and approved commissioning.
+
+**Overall result:** Phase 06 remains **not passed**. The documentary challenge is complete for the subparts above; all S1 physical, measurement, budget, safety, and author-approval holds remain operative. No test, construction, modification, or operation is authorized by this record.
