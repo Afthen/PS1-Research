@@ -94,7 +94,7 @@ Each phase is recursively decomposable. A child task may be decomposed further w
 
 **Objective:** Understand the existing manuscript before revising it.
 
-- **02.1 Source reconstruction:** Identify all Typst entry points, imports, assets, bibliography entries, generated content, and source dependencies.
+- ~~**02.1 Source reconstruction:** Identify all Typst entry points, imports, assets, bibliography entries, generated content, and source dependencies. **Complete (bounded source inventory, M-179):** the current M-178 submission source is a single 833-line Typst file with no `#import`, `#include`, external image/figure directives, or separate bibliography directive; the References section is manually maintained with 56 entries; named font families remain a Phase 07 dependency. See `quality/manuscript-audit.md`. No compilation or parser-level syntax validation is claimed.~~
 - **02.2 Syntax-aware extraction:** Separate prose, headings, tables, captions, equations, citations, and document markup without losing technical meaning.
 - **02.3 Structural review:** Check chapter organization, argument progression, repetition, contradictions, terminology, missing explanations, and unsupported assertions.
 - **02.4 Technical review:** Check physical correctness, dimensional consistency, thermodynamics, mechanical-engineering relevance, units, assumptions, and terminology.
@@ -103,7 +103,7 @@ Each phase is recursively decomposable. A child task may be decomposed further w
 
 **Exit criteria:** All material defects are recorded and prioritized; the manuscript does not promise experiments, results, capabilities, or approvals outside the research contract.
 
-**Current status:** Initial forensic and adversarial audit exists and has been expanded during hardening. Significant methodological and source-verification findings remain open.
+**Current status:** The initial forensic and adversarial audit has been expanded during hardening. Phase 02.1 is complete at the source-inventory level (M-179): one M-178 Typst entry point, no imported content or external image/figure directives, and 56 manually maintained bibliography entries are recorded. Phase 02.2 remains open because a parser-level/syntax-aware extraction has not been performed and Typst validation is deferred under issue #33. Structural, technical, and contract-alignment reviews (02.3–02.5) remain incomplete as full acceptance tasks; issue #34 closed only the bounded M-178 consistency checkpoint. The finding register (02.6) remains live, with methodological and source-verification findings unresolved.
 
 ### Phase 03 — Experimental and engineering defensibility
 
