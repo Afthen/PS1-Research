@@ -2314,3 +2314,9 @@ Commits: README `b3d95967055d4b034574dc1243bc68c1bcb8eb0f`; cost register `ebb86
 - Updated the master plan with explicit subtask splits. The documentary challenges are complete at their stated scope; facility-specific component selection/numerical sizing (06.1.2), actual calibrated instrument chain (06.4.2), and site-specific safety/legal acceptance (06.5.2) remain open. Phase 06 overall remains not passed; no S1 physical hold was cleared.
 - No machine, component, pressure boundary, instrument, test arrangement, or operating point was selected or approved. No fabrication, modification, pressure test, firing, experimental test, or external contact occurred.
 - Rechecked the issue inbox after each coherent edit; no open `[AGENT INBOX]` thread was present.
+
+## 2026-12-04 — Master-plan phase-summary reconciliation
+
+- Updated the phase summary table to reflect Phase 05.5.1's existing-artifact inventory completion and ongoing 05.5.2 prospective evidence capture; Phase 06's M-182 documentary challenge closures and remaining physical successors; and the distinction between 40 completed historical preview builds and the still-deferred M-178 build/visual review.
+- This aligns the executive phase table with the detailed task lists, provenance register, adversarial defense register, and issues #15/#22/#33/#36. No phase-level acceptance was overstated.
+- Rechecked the open issue inbox after the plan update; no outstanding `[AGENT INBOX]` issue was found.
