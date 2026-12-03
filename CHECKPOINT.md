@@ -158,3 +158,12 @@ This branch is a recoverable snapshot of the active development state and sessio
 - M-177 distinguishes the common approved expander-inlet pressure/temperature/quality target (controlled within predeclared tolerances) from steam mass flow (measured as a process response, not presumed constant). The manuscript, methodology recommendations, defense register, audit, master plan, and progress log are aligned. Actual expander map, target tolerances, steam-flow meter, and pilot acceptance criteria remain unverified.
 - README and PROJECT_CONTEXT now carry current manuscript provenance and M-177. Issue #33 records the same source/blob and remains deferred until substantive content completion. No Typst compile, PDF generation, CI dispatch, preview publication, or visual review was performed.
 - Continue from `research-hardening`; this checkpoint branch is a bootstrap/handoff record, not the canonical working tree. No history rewrite or merge into `main` was performed.
+
+
+## 2026-12-03 — M-178 acknowledgment provenance and source pointer
+
+- Canonical active branch `research-hardening` head: `62a4972bcc6ce35d2de2ec83e2cbccffdb263d7d`.
+- Latest manuscript-changing commit: `2f53c65e40ca10f5b9ae8f8cc3c762bbcc608690`; manuscript blob: `954e70d76cca8b85e3c37b0b4565f52ab3d48768`.
+- M-178 removed prospective external partners/laboratory personnel from the acknowledgment until an actual contribution is confirmed. The adviser identity and required institutional wording remain for researcher confirmation.
+- Phase 05 status now records M-177 and M-178. Issue #33 contains the current source/head/blob and remains deferred. No Typst validation, compilation, PDF, CI dispatch, preview publication, or visual review was performed.
+- Continue from `research-hardening`; `main` remains unchanged.
