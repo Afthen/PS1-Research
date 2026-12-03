@@ -658,6 +658,34 @@ For each temperature and load point, report every independent-run observation, a
 
 Engineering calculations and uncertainty propagation are primary. Calculate torque, shaft power, fuel-energy input, auxiliary input, and system-input-to-shaft efficiency directly from synchronized measured quantities; inferential statistics do not replace these physical calculations. For each temperature, construct the empirical shaft-power and system-input-to-shaft response maps over the common predeclared brake-load sequence. Present the full shaft-power-versus-load curve, the maximum valid sustained shaft power under the same load sweep, and the corresponding system-input-to-shaft efficiency. Compare treatment settings at matched measured load points and at each treatment's maximum-power point using absolute and percentage differences, run-to-run spread, repeatability, and propagated measurement uncertainty. Do not fit or extrapolate a response surface beyond the measured operating domain unless the independent-run count and residual diagnostics justify a validated model; physical calculations and measured maps remain primary. Plot measured responses against the achieved atomizer-inlet temperature rather than only nominal setpoints. Do not calculate population-level p-values, claim statistical significance, or interpret nonsignificance as equivalence. If only one independent run per treatment is feasible, report the observations as a three-condition engineering demonstration and do not calculate a sample standard deviation across within-run time samples. Conclusions will be restricted to the tested apparatus, WCO batch, operating envelope, and conditions.
 
+
+
+=== Uncertainty Propagation Models
+
+For each reported measurand $y=f(x_1, x_2, ..., x_n)$, determine the combined standard uncertainty from the measurement model and the covariance of its input quantities. In matrix form, $u_c^2(y)=J Sigma_x J^T$, where $J$ is the row vector of sensitivity coefficients and $Sigma_x$ is the covariance matrix of the input estimates. For independent inputs, this reduces to the sum of squared sensitivity coefficients multiplied by their respective variances. Include covariance when measurements share calibration standards, sensors, reference quantities, or data-processing inputs; do not assume independence merely because readings are recorded in separate channels.
+
+For a reaction-arm arrangement, $tau=F r_("perp")$. Its combined variance is:
+
+#align(center)[$u_c^2(tau)=r_("perp")^2 u^2(F)+F^2 u^2(r_("perp"))+2F r_("perp") cov(F,r_("perp"))$]
+
+For a rope-brake arrangement, first calculate $tau=(F_1-F_2)r_("eff")$ from the two calibrated force measurements and the measured effective radius, then propagate the uncertainty of both force channels, radius, and their material covariances through that model. Include alignment, zero drift, hysteresis, resolution, repeatability, and calibration uncertainty in the applicable force-channel budgets.
+
+Calculate instantaneous shaft power from synchronized measurements, $P_b(t)=tau(t) 2 pi N(t)/60$, and average the product over the accepted steady-state window:
+
+#align(center)[$bar(P)_b=1/Delta t integral_(t_0)^(t_0+Delta t) tau(t) (2 pi N(t)/60) dt$]
+
+Do not substitute the product of separately averaged torque and speed unless their covariance over the window is shown to be negligible for the required uncertainty. Propagate torque and speed uncertainty through the product model, including covariance where material. The same synchronized window must be used for every numerator and denominator input.
+
+For each fuel stream, calculate its chemical-energy input rate as $dot(E)_(f,j)=dot(m)_(f,j) LHV_j$. Propagate the uncertainty of mass flow and as-fired LHV/NCV, including covariance from shared balances, sample preparation, moisture, hydrogen, ash, and basis-conversion inputs where applicable. Form the total input rate $dot(E)_(in)=sum_j dot(E)_(f,j)+sum_k P_(aux,k)+dot(Q)_(ext)$ only after every included stream has been placed on a consistent measurement boundary and synchronized interval. Propagate uncertainty through the complete sum using the covariance matrix; do not omit an active input because its uncertainty is inconvenient.
+
+For the efficiency ratio $eta=bar(P)_b/dot(E)_(in)$, the first-order combined variance, when the ratio model is adequately linear over the input uncertainty range, is:
+
+#align(center)[$u_c^2(eta)=u_c^2(bar(P)_b)/dot(E)_(in)^2+bar(P)_b^2 u_c^2(dot(E)_(in))/dot(E)_(in)^4-2 bar(P)_b cov(bar(P)_b,dot(E)_(in))/dot(E)_(in)^3$]
+
+Multiply the standard uncertainty by 100 when reporting efficiency in percent. If the ratio or any LHV basis-conversion model is materially nonlinear over the input uncertainty range, use Monte Carlo propagation or the higher-order treatment required by JCGM 100:2008 and its 2026 amendment. Report the model, input distributions, correlations, number of trials, convergence check, and resulting coverage interval for a Monte Carlo result. Report expanded uncertainty $U=k u_c$ only with the selected coverage probability and a justified coverage factor; do not assume that $k=2$ automatically gives approximately 95% coverage when the effective degrees of freedom or distribution do not support it.
+
+For two treatment results, calculate the uncertainty of their difference using $u_c^2(Delta P)=u_c^2(P_1)+u_c^2(P_2)-2 cov(P_1,P_2)$, and apply the same covariance-aware approach to efficiency differences. Shared calibration components may correlate the treatment results. For the maximum-power response, identify the highest mean shaft power among the valid tested load points and report the uncertainty of each candidate point. If uncertainty intervals for neighboring candidate points overlap materially, describe the observed maximum as unresolved between those points rather than claiming a uniquely identified optimum. This uncertainty comparison does not replace the predeclared safe operating envelope or justify extrapolation beyond tested loads.
+
 == Reliability, Validity, and Quality Control
 
 - Use the same characterized WCO batch, preparation procedure, burner/atomizer configuration, fuel mass-flow target, combustion-air setting, steam-expander inlet condition, brake-load sequence, and measurement definitions across all temperature treatments.
