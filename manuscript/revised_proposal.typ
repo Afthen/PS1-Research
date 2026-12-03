@@ -113,7 +113,7 @@ For a straight circular tube with steady, fully developed laminar flow, the nomi
 
 #align(center)[$dot(gamma)_("app") = 8V/D = 32Q/(pi D^3)$]
 
-For a shear-thinning fluid, apply the Rabinowitsch–Mooney correction using the local slope of the measured flow curve:
+For a time-independent shear-dependent fluid, after confirming that the increasing/decreasing rheometer sweeps show no material hysteresis over the relevant range, apply the Rabinowitsch–Mooney correction using the local slope of the measured flow curve (Chhabra & Richardson, 1999):
 
 #align(center)[$dot(gamma)_w = ((3n' + 1)/(4n')) dot(gamma)_("app"), quad n' = d ln(tau)/d ln(dot(gamma)_("app"))$]
 
