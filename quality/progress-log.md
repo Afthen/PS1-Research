@@ -2224,3 +2224,12 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - No visual review was performed; issue #22's final-lock requirement remains in force. The manuscript change should trigger the existing push-based Typst CI; verify the exact source commit, compile job, PDF artifact, and preview publication before marking the preview current.
 
 - **Typst CI verification:** The manuscript-changing commit `ff80e6d1a95bb9d5c4f23a65ea59e87591da2686` automatically triggered [run 47010491152](https://github.com/Afthen/PS1-Research/actions/runs/47010491152), which completed successfully. All Typst sources compiled, artifact `typst-pdfs` (ID `15674530437`) uploaded, and `typst-preview` published from the same manuscript blob `6a8b49ffe65ae0f1bd3bd8e336e04ac765b6fd68`. The current branch is 11 documentation-only commits ahead; the manuscript source blob is unchanged. No visual inspection was performed under issue #22.
+
+
+## 2026-12-03 — OneLab referral and Philippine rheology-provider screen
+
+- Identified DOST OneLab as the lowest-friction external testing route: its official portal describes “one sample, one submission” and referral from the receiving DOST/member laboratory to the network laboratory best able to perform the request. This is a referral mechanism, not proof that a member currently offers raw-WCO rotational rheometry.
+- D&L Analytical Laboratory's public page lists rheology; its stated PNS ISO/IEC 17025:2017 scope is limited to specified polymer thermal-property tests, so no accredited WCO rheology claim is made. SGS Philippines lists general viscosity/testing services and appears in the OneLab member list, but its public pages do not specify raw-WCO method, geometry, shear-rate range, or fee.
+- Screened out UP Diliman Institute of Chemistry ASL because its published service list does not include viscosity/rheology; the DMMME Mechanical Testing Laboratory lists Mooney viscometer/RPA equipment, not a liquid-WCO rheometer.
+- Simplified the facility route: EARIST internal inventory first; OneLab single inquiry/referral for the WCO characterization package; direct ITDI CED inquiry for boiler/steam-expander feasibility; D&L/SGS only as unpriced fallbacks. Updated the inquiry draft, source-search log, cost register, README, and canonical context. No external correspondence or sample submission was made.
+- The known-price non-rheology allowance remains ₱11,250 before reserve / ₱12,937.50 with reserve; rotational rheology remains unpriced. No budget-fit claim is made.
