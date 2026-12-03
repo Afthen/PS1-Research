@@ -191,8 +191,6 @@ Specifically, the study will seek to answer the following questions:
 
 The study does not propose formal null/alternative hypotheses or population-level inference. It is an exploratory, configuration-specific engineering evaluation. The responses are compared using measured physical quantities, independent-run observations, complete load-response curves, repeatability, measurement uncertainty, and practical differences.
 
-The study is framed as an exploratory, configuration-specific engineering evaluation rather than a population-level hypothesis test. It will compare the measured shaft-power and system-input-to-shaft efficiency responses across the three tested WCO inlet-temperature settings using independent experimental runs, complete load-response curves, repeatability, measurement uncertainty, and practical differences. No formal null/alternative significance hypotheses or population-level significance claims are proposed. Repeated readings within one run are measurement time-series data, not independent replicates. Any later inferential analysis would require a separately justified independent-run design and prior adviser/statistician approval; it is not part of the present proposal.
-
 == Objectives of the Study
 
 The general objective of this study is to design, fabricate, and experimentally evaluate a small-scale WCO-fired steam-to-shaft power system by determining how measured WCO preheating temperature immediately upstream of the atomizer affects maximum sustained brake/shaft power and system-input-to-shaft performance.
