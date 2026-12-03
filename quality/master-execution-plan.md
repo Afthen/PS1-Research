@@ -16,7 +16,6 @@ The first-principles engineering direction is controlling: backwards compatibili
 
 The proposal-level traceability and current manuscript audit checkpoints are now recorded: Phase 01.2/01.4/01.5 complete; Phase 02.1/02.3/02.4/02.5 complete at bounded document-review level; and the bounded Phase 04 accessible-source audit complete. See `quality/research-traceability-matrix.md` and `quality/manuscript-audit.md` (M-179–M-181). Phase 02.2 remains open because no parser-level extraction/build was performed; Phase 02.6 remains live. Phase 01.1 and 01.3 remain open pending adviser/gap decisions and facility/pilot-derived numeric limits. The M-178 manuscript source itself is unchanged and uncompiled.
 
-The researcher has now discontinued the optional repository notification experiment. PR #39 has removed the implementation from `main`; earlier implementation attempts, superseded decisions, and CI failures remain historical provenance only. No such mechanism is part of the project plan. The research branch remains intentionally unmerged; external outreach, fabrication, apparatus operation, Typst validation, and visual review remain subject to their existing gates.
 
 ## Current phase status — 4 December 2026
 
@@ -80,7 +79,7 @@ Each phase is recursively decomposable. A child task may be decomposed further w
 
 **Exit criteria:** Every relevant file has a known purpose and provenance; all useful branch work is accounted for; no source material is destroyed or silently discarded.
 
-**Current status:** Phase 00.1–00.7 are complete. The eight-ref inventory, branch-to-branch comparisons, unique content classification, merged-PR provenance, recovery snapshot, and generated-preview disposition are recorded in `quality/branch-reconciliation.md`. The active `research-hardening` branch remains intentionally unmerged from `main`; no broad merge/rebase was attempted because the branches have substantial, nontrivial divergence and the research acceptance gates have not passed. the optional repository notification experiment was removed from `main` by PR #39 (`8691d120f2a35186d8087954ac428e6d02d61f76`); its earlier PR/CI records remain provenance only. Phase 00.8 remains open: the initial cost dashboard exists, but rolling cost/resource reconciliation and external facility/all-in prototype feasibility remain unverified. EARIST has no usable apparatus.
+**Current status:** Phase 00.1–00.7 are complete. The eight-ref inventory, branch-to-branch comparisons, unique content classification, merged-PR provenance, recovery snapshot, and generated-preview disposition are recorded in `quality/branch-reconciliation.md`. The active `research-hardening` branch remains intentionally unmerged from `main`; no broad merge/rebase was attempted because the branches have substantial, nontrivial divergence and the research acceptance gates have not passed. Phase 00.8 remains open: the initial cost dashboard exists, but rolling cost/resource reconciliation and external facility/all-in prototype feasibility remain unverified. EARIST has no usable apparatus.
 
 ### Phase 01 — Research specification and traceability
 
