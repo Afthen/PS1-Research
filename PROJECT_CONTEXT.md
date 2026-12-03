@@ -584,3 +584,8 @@ A two-page third-party preview exposes a high-priority local lead: Churchill C. 
 ### 2026-12-03 — M-146 Thillen patent preheat range made explicit
 
 The manuscript now states that Thillen (2012) discloses a 120–160 °C liquid-fuel preheater to assist atomization. This is a design specification, not an experimentally validated WCO optimum or controlled temperature-response result. The thesis continues to disclaim novelty for WCO preheating and the integrated external-combustion steam-power architecture; its bounded contribution remains measured atomizer-inlet temperature versus direct sustained shaft power with matched fuel/auxiliary energy accounting. Thillen was already in the bibliography, so no new reference was added.
+
+
+### 2026-12-03 — M-165 US4392820A used-crankcase-oil boiler/preheater prior art
+
+Niederholtmeyer US4392820A (priority 29 December 1980; published 12 July 1983) discloses a waste-crankcase-oil boiler-feed arrangement with separate conventional and waste-oil paths, recovered-heat or electric-resistance fuel preheating with temperature sensing/control, filtration, pressure relief/return, and conventional fuel for startup/shutdown. The source identifies crankcase/vehicle waste oil, not WCO. The stated 180–230 °F embodiment is not a project operating target or safety limit. This is internal patent prior art only; it narrows generic used-oil boiler/preheater novelty but does not establish raw-WCO combustion, a controlled measured atomizer-inlet temperature, steam-expander shaft output, or a complete energy boundary. No manuscript or bibliography change was made. [Google Patents record](https://patents.google.com/patent/US4392820A/en).

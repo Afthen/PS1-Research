@@ -84,3 +84,12 @@ This branch is a recoverable snapshot of the active development state and sessio
 - The manuscript source was not changed; it remains commit `1cd3017f96e9ee0684e787b1c49dc43cb13aa8c0`, blob `eb83eab5c9f93b866694991ebe5ccc3c73609566`. No Typst compile or PDF was produced, and no GitHub Actions job was dispatched.
 - The local checks remain limited as described in issue #33: Node syntax checks, 11/11 notifier tests, workflow YAML parsing, and shell syntax passed; this runtime's two manually rehydrated JavaScript files did not match the recorded blob SHAs, so the new rerun is supplemental rather than exact-source verification.
 - Open gates remain issue #15 (facility, equipment, laboratory quotes, cost and professional/regulatory clearance) and issue #33 (current-source Typst compile, artifact upload and preview parity). Keep `main` unchanged and do not perform visual PDF review before issue #22's explicit lock condition.
+
+
+## 2026-12-03 — M-165 prior-art screen checkpoint
+
+- Active `research-hardening` is now at `5540bafab8daa67df88ed70ea2cf1e9c257ec1df`. Added M-165 for Niederholtmeyer US4392820A (priority 29 December 1980; published 12 July 1983), an earlier used-crankcase-oil boiler/preheater patent. It discloses separate conventional/waste-oil feeds, recovered-heat or electric fuel preheating, temperature sensing/control, filtration, pressure relief/return, and conventional startup/shutdown fuel.
+- The patent's fuel is vehicle crankcase/lubricating oil, not WCO. The 180–230 °F embodiment is not a WCO setpoint or safety recommendation. It remains internal prior art only; no manuscript/bibliography/core-RRL changes were made. It does not provide WCO atomizer-inlet-temperature testing, steam-expander shaft measurement, or synchronized fuel-plus-auxiliary efficiency evidence.
+- The M-165 updates are in `quality/gap-validation-audit.md`, `quality/source-search-log.md`, `quality/claim-evidence-matrix.md`, `quality/manuscript-audit.md`, `quality/master-execution-plan.md`, `quality/progress-log.md`, and `PROJECT_CONTEXT.md`.
+- The current manuscript source is unchanged at commit `1cd3017f96e9ee0684e787b1c49dc43cb13aa8c0`, blob `eb83eab5c9f93b866694991ebe5ccc3c73609566`. No Typst build or GitHub Actions run was dispatched.
+- Open gates remain issue #15 (facility/equipment/laboratory/budget/professional approval) and issue #33 (current-source Typst compile, artifact and preview parity). Keep `main` unchanged; visual review remains blocked until issue #22's explicit lock.

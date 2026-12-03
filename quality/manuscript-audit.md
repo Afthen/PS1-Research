@@ -1279,3 +1279,14 @@ The manuscript now uses this property and method consistently. It also clarifies
 
 **Disposition:** Rewrote the engineering and methodology passages to identify the metric and energy boundary as selected, corrected the supporting issue references to #13 and #28, and separated implementation checks from metric-selection approval. Reconciled the M-99 execution-plan note. The actual ignition/startup sequence and which fuel/auxiliary inputs continue into the steady-state window still require documentation during facility/pilot planning; all concurrent inputs must be measured and included. No manuscript equation, experimental factor, outcome hierarchy, hardware choice, or safety approval changed. No Typst build or Actions run was required for these non-manuscript documentation edits.
 
+
+
+### M-165 — S1: earlier used-crankcase-oil boiler/preheater patent identified
+
+**Location:** Research-gap validation and internal claim-evidence register; no manuscript section requires amendment.
+
+**Finding:** US4392820A, *Process and apparatus for utilizing waste oil*, by Werner G. Niederholtmeyer (priority 29 December 1980; published 12 July 1983), discloses a boiler feed arrangement for vehicle crankcase waste oil. Its description/claims include separate conventional and waste-oil supplies, recuperative or electric-resistance preheating with temperature sensing/control, filtration, pressure-relief/return arrangements, and conventional fuel for startup/shutdown. The disclosed embodiment gives a waste-oil temperature range of 180–230 °F.
+
+**Evidence limits:** The fuel is used lubricating/crankcase oil, not restaurant-derived WCO. The patent is a design disclosure, not a measured experiment. It does not establish a raw-WCO burner, atomizer-inlet temperature measurements, steam expander, direct shaft torque/speed or brake power, or synchronized fuel-plus-auxiliary energy performance. The patent's stated temperature is not a WCO operating target or safety limit. The full-text page inspected was [Google Patents US4392820A](https://patents.google.com/patent/US4392820A/en); page metadata is not treated as a legal opinion.
+
+**Disposition:** Added to the internal prior-art and evidence registers. No manuscript or bibliography change is justified because the disclosure is generic used-crankcase-oil technology rather than WCO evidence and existing manuscript language does not claim novelty for generic waste-oil preheating. It further defeats broad novelty claims for used-oil boiler fuel-conditioning, while leaving the narrower raw-WCO controlled-temperature/direct-shaft-output gap provisional.
