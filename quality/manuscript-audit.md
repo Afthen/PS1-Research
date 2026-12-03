@@ -1420,3 +1420,12 @@ Two current journal records were examined after the previous source screen. DOI 
 **Verification:** Re-scanned the current 833-line manuscript source for gap-provisional/adviser-gap-approval language. No remaining pre-defense adviser gap gate or provisional-gap status statement was found. This is a wording/decision-consistency correction; no research factor, apparatus rating, operating limit, source set, or experimental result was changed.
 
 **Build status:** Researcher authorized GitHub Actions on 4 December. The M-184 push-triggered Typst CI run [47230565883](https://github.com/Afthen/PS1-Research/actions/runs/47230565883), including failed-job rerun attempt 2, failed before runner allocation (runner ID 0, empty runner name, no steps). No Typst command ran and no compiler diagnostic, PDF, artifact, or current preview was produced. Build validation remains open under issue #33. Visual review remains locked under issue #22.
+
+
+## M-185 — Post-M-184 current-source lexical regression scan (4 December 2026)
+
+**Status: bounded source-text regression scan complete; Phase 02.6.2 remains live.** Re-scanned the current M-184 manuscript blob `ea5193bf167aea10b31e6c265aada94f6dfd789e` (833 lines) after the gap-ownership correction. Checks covered explicit placeholder markers, obsolete steam-as-final-useful-output framing, unsupported first-ever/national-absence or novel-architecture claims, false assertions of external facility access/contact, default inferential-statistics commitments, and stale language that the gap remains provisional or awaits adviser review.
+
+**Result:** No placeholders, obsolete output framing, unsupported novelty/absence claims, false facility-access claims, default ANOVA/p-value/statistical-significance commitments, or stale provisional/adviser-gap gate statements were found. The phrase "not a first-ever or national-absence claim" appears only as an explicit limitation/disclaimer. The gap is described as researcher-established and the execution-feasibility gates are separate.
+
+**Limits:** This is a bounded lexical regression check, not a Typst parser/build, full citation re-verification, complete semantic proof, rendered-PDF review, or physical acceptance. The current Typst CI run and rerun failed before runner allocation; no compiler step or diagnostic exists. Visual review remains locked under issue #22.
