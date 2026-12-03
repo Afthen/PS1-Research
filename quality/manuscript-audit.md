@@ -1186,7 +1186,7 @@ The manuscript now uses this property and method consistently. It also clarifies
 
 ### M-154 — S2: Prior-art transparency paragraph omitted a relevant Japanese WCO/boiler patent application
 
-**Location:** Chapter I, Introduction, paragraph beginning “Patent disclosures describe waste-oil-capable external-combustion steam power systems...”
+**Location:** Chapter I, Introduction, prior-art paragraph; Chapter II, Comparative Synthesis, “Steam-to-mechanical power architecture and shaft measurement.”
 
 **Finding:** The internal gap audit already identified JP2004190935A (published 2004), whose disclosure covers waste-edible-oil/heavy-oil mixed fuel for a diesel engine or boiler and separately mentions steam-turbine generation from boiler steam. The manuscript's patent-transparency sentence cited only Bassett (2013) and Thillen (2012), leaving this relevant pre-cutoff disclosure out of the submission bibliography.
 
