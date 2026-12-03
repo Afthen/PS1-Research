@@ -73,42 +73,27 @@ This is a conditional fee-table calculation, not a quotation. Confirm that the a
 
 ## 3. Partial known-cost baseline
 
+The selected rotational rheology service is unpriced and is excluded from all subtotals below. The previous D445-based one-point and three-point tables are superseded.
+
 | Component | Amount |
 |---|---:|
-| Indicative WCO characterization bundle | ₱7,250 |
+| Indicative WCO characterization entries excluding viscosity/rheology | ₱6,650 |
 | One temperature probe/indicator calibration allowance | ₱3,250 |
-| **Identifiable external-service subtotal** | **₱10,500** |
-| 15% planning reserve on the subtotal only | ₱1,575 |
-| **Partial planning allowance** | **₱12,075** |
+| Three additional atomizer-inlet moisture checks (M-145; provisional) | ₱1,350 |
+| **Known-price service subtotal** | **₱11,250** |
+| 15% planning reserve on the known-price subtotal only | ₱1,687.50 |
+| **Partial known-price allowance, excluding rheology** | **₱12,937.50** |
+| Selected multi-speed rotational rheology service | **TBD — required** |
 
-The reserve is a budgeting allowance, not a supplier quote. The base bundle contains only one measurement per listed test. It does not cover repeatability replicates, additional viscosity-temperature points, multiple WCO batches, or the unpriced machine/equipment categories below.
+The reserve is a budgeting allowance, not a supplier quote. The known-price allowance excludes the selected rheology measurement itself, repeated independent-run characterization if required, insoluble-solids testing, possible ash analysis, facility/MOA costs, apparatus, fabrication, inspection, transport, and other project costs. It cannot be used to claim the project fits the ≤₱20,000 base-case target.
 
-### Three-point viscosity screening scenario (provisional)
+### Three-temperature rheology requirement
 
-| Component | Amount |
-|---|---:|
-| One-point characterization + one temperature-channel calibration baseline | ₱10,500 |
-| Two additional Cannon-Fenske / ASTM D445 points (2 × ₱600, assumed per-point fee) | ₱1,200 |
-| **Three-point service subtotal** | **₱13,050** |
-| 15% planning reserve | ₱1,957.50 |
-| **Partial three-point planning allowance** | **₱15,007.50** |
+Obtain a written quotation for apparent dynamic-viscosity flow curves at the actual characterization temperatures, using multiple shear rates and increasing/decreasing sweeps. Confirm whether the laboratory charges per temperature, per sample, per sweep, or per instrument hour; whether the sample can be reused across temperature points without unacceptable thermal-history effects; and whether the selected geometry/spindle covers the shear-rate range relevant to the fuel circuit. Do not replace the required flow curves with three single-point capillary readings or one arbitrary Brookfield rpm.
 
-This scenario is more appropriate for preliminary viscosity-versus-temperature screening across three candidate treatment levels, but it is not a confirmed ITDI quotation. Ask ITDI whether multiple temperature readings are charged as separate tests, whether a single sample volume is sufficient, and whether a different method/instrument is recommended for WCO. Do not mistake three characterization points for the final experimental replicate count.
+### Expanded calibration and testing
 
-### Expanded three-point characterization + calibration subtotal
-
-| Component | Amount |
-|---|---:|
-| Three-point WCO characterization allowance | ₱10,520 |
-| Temperature probe/indicator calibration | ₱3,250 |
-| Load cell/proving ring below 5 kN (ITDI NMD) | ₱5,800 |
-| Pressure gauge 0–20 bar (ITDI NMD) | ₱975 |
-| Non-contact tachometer (ITDI NMD) | ₱800 |
-| **Partial external-service subtotal** | **₱21,345** |
-| 15% reserve | ₱2,999.25 |
-| **Expanded partial service allowance** | **₱24,546.75** |
-
-This expanded service allowance remains separate from the whole-project scenarios. It should be reduced if EARIST instruments have current traceable calibration certificates, and increased only when actual device types/ranges and additional quotations are known.
+The former ₱24,546.75 expanded allowance depended on the rejected D445-based characterization assumptions. It is not a current quote or valid total. Rebuild the expanded package only after the rotational rheology method, actual force/torque sensor, pressure range, speed sensor, and temperature measurement chain are selected and individually quoted or confirmed in-kind.
 
 ## 3A. Conditional whole-project cost scenarios
 
@@ -306,26 +291,25 @@ Official references:
 
 
 
-## 11. Candidate trimmed characterization package — budget sensitivity, not yet approved
+## 11. Candidate minimum characterization package — budget sensitivity, not yet approved
 
-The ₱7,250 characterization bundle includes density and acid value. Those properties may be useful for broader feedstock description, but neither is automatically necessary to calculate fuel-to-shaft efficiency when WCO is measured gravimetrically and the study does not investigate acidity. A narrower candidate package can be costed without silently removing properties needed for the stated method:
+A reduced test bundle must still include the selected WCO rheology flow curves, a validated fuel-energy basis, and calibrated atomizer-inlet temperature measurement. The previous D445-based trimmed bundle is invalid because it priced the wrong viscosity quantity/method.
 
 | Candidate test/service | Planning amount | Why retained |
 |---|---:|---|
-| Apparent dynamic-viscosity flow curves at three temperatures (multi-speed rotational rheology) | TBD | Required to establish the actual WCO flow curves and select safe, pumpable, distinguishable T1–T3 levels; obtain an itemized WCO-suitable quote from ITDI or another qualified provider. |
-| Moisture/volatile matter | ₱450 | Verify dehydration and support the stated moisture basis for fuel characterization/LHV derivation. |
+| Apparent dynamic-viscosity flow curves at three temperatures (multi-speed rotational rheology) | TBD | Required to establish WCO flow behavior and select safe, pumpable, distinguishable T1–T3 levels. Obtain a WCO-suitable itemized quote. |
+| Moisture/volatile matter plus M-145 paired atomizer-inlet checks | ₱1,800 provisional | Includes one baseline moisture test and three additional pilot checks at the published ₱450/sample listing; confirm sample count, method, and fee. |
 | Flash point | ₱700 | Relevant to safe WCO handling, storage, preheating, and hazard review; not a safe maximum preheat temperature by itself. |
 | Gross/heating value | ₱1,500 | Establish measured HHV using a method the laboratory confirms is suitable for raw WCO. |
 | CHN elemental analysis | ₱3,100 | Hydrogen content is needed, with moisture and the accepted correction method, to derive LHV from HHV. |
 | Temperature probe/wire + indicator calibration allowance | ₱3,250 | Candidate calibration for the actual WCO inlet-temperature measurement chain; exact range and whether the probe/indicator are calibrated together must be confirmed. |
-| **Candidate subtotal** | **₱12,150** | Includes three additional atomizer-inlet moisture checks; excludes density and acid value; no claim that the listed methods have been approved for this sample. |
-| 15% reserve on this partial subtotal | **₱1,822.50** | Reserve applies only to this service allowance, not to the full project. |
-| **Trimmed partial allowance** | **₱13,972.50** | Not a quotation and not a complete research/prototype budget. |
+| Other priced characterization entries if retained (density, acid value) | ₱900 | Keep only if required by the final fuel-delivery and feedstock-acceptance rationale; methods still require matrix suitability. |
+| **Known-price subtotal excluding rheology** | **₱11,250** | Planning subtotal only; includes the three additional M-145 moisture checks and calibration allowance. |
+| 15% reserve on known-price subtotal | **₱1,687.50** | Does not include rheology, facility, apparatus, or fabrication. |
+| **Known-price partial allowance excluding rheology** | **₱12,937.50** | Not a quotation and not a complete research/prototype budget. |
 
-This reduces the provisional three-point partial allowance of ₱15,007.50 by only ₱1,035. It leaves **₱6,027.50** of the ≤₱20,000 base-case limit for every other cost: boiler/pressure boundary, burner, expander, fuel pump/control, brake/dynamometer, force/torque and speed measurement, pressure/steam instrumentation, auxiliary-power measurement, fabrication, inspection, transport, consumables, and any external test/facility fee. Therefore the trimmed laboratory bundle does not make a purchased-apparatus scenario feasible by itself.
+The required rheology quote must be added before comparing this package with the ≤₱20,000 base-case limit. The table is a sensitivity register, not an approved final characterization package; laboratory method suitability and the minimum valid property set remain to be confirmed. Insoluble-solids testing is not currently priced. Ash analysis is also unpriced and is needed if the laboratory reports a dry-ash-free heating-value or hydrogen result that must be converted to a dry basis.
 
-**Do not remove HHV/CHN or the calibrated inlet-temperature channel merely to make the estimate fit.** If the laboratory offers a validated direct-LHV method, a combined probe/indicator calibration, in-kind viscosity measurement, or other lower-cost equivalent, compare its scope and uncertainty before replacing this candidate package. Density may be omitted only if gravimetric fuel delivery is used and no other calculation requires it. Acid value may be omitted only if it is not needed for feedstock acceptance, compatibility, or interpretation.
+**Do not remove HHV/CHN or the calibrated inlet-temperature channel merely to make the estimate fit.** Density may be omitted only if gravimetric fuel delivery is used and no other calculation requires it. Acid value may be omitted only if it is not needed for feedstock acceptance, compatibility, or interpretation. Flash-point testing and actual preheat safety limits require adviser/PME review; flash point is not itself a permissible operating-temperature limit.
 
-**Characterization coverage gap (M-104):** The ₱13,972.50 trimmed allowance is not the cost of the full feedstock-property list in the manuscript. It omits density and acid-value testing; no priced service or validated in-house method is currently recorded for insoluble-solids determination. Ash analysis is also unpriced and is needed if the laboratory reports a dry-ash-free heating-value or hydrogen result that must be converted to a dry basis. Obtain a written quote or document a validated in-house method for insoluble solids and ash-if-needed, and confirm whether density/acid value remain necessary before finalizing the test package. Do not describe the trimmed allowance as complete characterization. Flash-point testing and the actual preheat safety limits require adviser/PME review; flash point is not itself a permissible operating-temperature limit.
-
-The cost optimization remains facility-first: use only confirmed, permitted in-kind equipment; obtain written minimum-scope prices; then maximize power over the verified expander's safe continuous torque-speed envelope. If the complete base-case cannot fit ≤₱20,000, the 2× risk-adjusted design is infeasible under the current ceiling and must pivot rather than compromise safety or data validity.
+The cost optimization remains facility-first: use only confirmed, permitted in-kind equipment; obtain written minimum-scope prices including rheology; then maximize power over the verified expander's safe continuous torque-speed envelope. If the complete base-case cannot fit ≤₱20,000, the 2× risk-adjusted design is infeasible under the current ceiling and must pivot rather than compromise safety or data validity.
