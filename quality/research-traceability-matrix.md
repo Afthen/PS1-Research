@@ -3,7 +3,7 @@
 **Repository:** Afthen/PS1-Research  
 **Working manuscript:** `manuscript/revised_proposal.typ` on `research-hardening` (M-178 source)  
 **Last reconciled:** 4 December 2026  
-**Status:** Document-level traceability complete for the current proposal; physical and external dependencies remain open.
+**Status:** Document-level traceability complete for the current proposal; the bounded research gap is established by the researchers from the prior-art audit and will be challenged at the defense. Physical and external dependencies remain open.
 
 ## 1. Problem, gap, and contract
 
@@ -11,7 +11,7 @@
 |---|---|---|
 | Engineering problem | A characterized WCO feedstock must be conditioned and delivered at controlled mass flow to a burner/boiler, with steam expanded through a mechanical prime mover and useful output measured directly at the shaft. | “WCO can burn” is not the research question. Feed delivery, atomization, combustion, steam generation, expansion, and loaded-shaft measurement form one chain. |
 | Prior-art boundary | WCO preheating/atomization, pressurized WCO combustion, WCO-related steam production, waste-edible-oil boiler/fuel-conditioning systems, preheated diesel/WCO blend engine performance, and the general waste-oil/WCO external-combustion architecture are prior art. | Do not claim novelty for those broad elements, a generic preheating-performance relationship, or a first-ever/national-absence claim. |
-| Candidate empirical gap | For one characterized raw-WCO batch in an external-combustion boiler/steam-expander arrangement, measure the relationship between actual WCO temperature immediately upstream of the atomizer and direct brake/shaft-power response, with a synchronized system-input-to-shaft energy boundary. | Provisional only. It depends on authenticated comparison of inaccessible local leads, a feasible facility/expander chain, safety approval, complete cost fit, and adviser review. |
+| Research gap / empirical contribution | For one characterized raw-WCO batch in an external-combustion boiler/steam-expander arrangement, measure the relationship between actual WCO temperature immediately upstream of the atomizer and direct brake/shaft-power response, with a synchronized system-input-to-shaft energy boundary. | Established as the researchers' bounded working gap from the documented prior-art audit; no first-ever or national-absence claim. Inaccessible local leads are disclosed as evidence limitations and trigger reassessment only if authenticated exact prior art becomes available. Facility, safety, and cost feasibility remain separate execution gates. |
 | Independent variable | Measured bulk WCO temperature immediately upstream of the burner atomizer, at three empirically selected levels (T_1,T_2,T_3). | The levels are not assigned numerically until WCO properties, the actual fuel circuit, qualified preliminary operation, and safety review establish a feasible range and resolvable spacing. |
 | Primary outcome | Maximum sustained mechanical brake/shaft power over the same predeclared brake-load sweep at each temperature. | Directly measured torque and rotational speed; no generator output, steam enthalpy, or nameplate rating is an acceptable substitute. |
 | Secondary outcome | Steady-state system-input-to-shaft efficiency at the corresponding maximum-power point, with supporting efficiency-versus-load maps. | Denominator includes every continuing fuel chemical-energy input, every included external auxiliary electrical input, and any external thermal-energy input crossing the boundary. |
@@ -44,7 +44,7 @@
 
 | Gate | Owner / source | Current disposition |
 |---|---|---|
-| Research contract and scope | Researcher; `PROJECT_CONTEXT.md`; master plan | Defined at proposal level; candidate gap remains provisional. |
+| Research contract and gap | Researcher; `PROJECT_CONTEXT.md`; master plan; gap-validation audit | Defined at proposal level; the bounded gap is researcher-established and defended at the thesis defense. No separate adviser pre-approval gate is assumed. Reopen only on authenticated defeating prior art or material scope change. |
 | Named feedstock source and actual batch | Researcher / selected commercial establishment | To be selected and documented at collection. |
 | External facility and integrated test capability | Researcher; issue #15 | DOST preferred, but external outreach and quote collection deliberately deferred until next semester. No apparatus/access is assumed; EARIST has no usable rig. |
 | Laboratory rheology/property capability and quote | Researcher / OneLab referral; issue #15 | Selected method specified, provider and price unconfirmed. |
@@ -53,8 +53,8 @@
 | Complete budget | Cost register / issue #15 | Known-price non-rheology services are incomplete; required rheology and apparatus/host/safety/calibration costs remain unpriced. No budget-fit conclusion. |
 | Typst validation | Issue #33 | Deferred until substantive manuscript completion; no current M-178 build is claimed. |
 | Final visual review and layout | Issue #22 | Locked until the researcher explicitly declares the manuscript substantively final. |
-| Human author/adviser approval | Researcher, coauthors, adviser | Not evidenced by agent text review; remains pending. |
+| Human authorship and institutional approvals | Researcher, coauthors, adviser, institution | Genuine author contributions/comprehension and any required institutional/adviser approvals remain separately evidenced; these do not constitute a pre-defense adviser check of whether the research gap exists. |
 
 ## 5. Interpretive limit
 
-This matrix establishes document-level traceability from problem and provisional gap through objectives, questions, variables, methods, measurements, calculations, and intended conclusions. It does **not** prove that the apparatus is available, design is safe, laboratory methods are suitable, cost is affordable, instruments are calibrated, trials have been run, or results support the candidate gap. Any substantive change to the research contract or manuscript must be re-traced through this matrix; no external gate is considered passed merely because it is recorded here.
+This matrix establishes document-level traceability from problem and researcher-established bounded gap through objectives, questions, variables, methods, measurements, calculations, and intended conclusions. It does **not** prove that the apparatus is available, design is safe, laboratory methods are suitable, cost is affordable, instruments are calibrated, trials have been run, or results support the candidate gap. Any substantive change to the research contract or manuscript must be re-traced through this matrix; no external gate is considered passed merely because it is recorded here.
