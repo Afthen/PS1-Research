@@ -2355,3 +2355,11 @@ Commits: README `b3d95967055d4b034574dc1243bc68c1bcb8eb0f`; cost register `ebb86
 - Compared the research traceability matrix, M-178, methodology recommendations, shaft-power measurement plan, and M-173 boiler/combustion thermal basis. The physical measurement planes/units/calculation definitions are specified, as are the feedstock preparation/property methods, candidate pump/protection architecture, evidence-led burner/boiler sizing sequence, steam-state measurement planes, and instrumentation requirements.
 - Split Phase 01.3 and Phase 03 tasks into documentary specification deliverables and physical/provider-dependent acceptance gates. Marked 01.3.1, 03.1.1, 03.2.1, 03.3.1, 03.4.1, 03.5.1, and 03.7.1 complete at documentary level only. Their successors remain open for actual WCO characterization, supplier maps, facility/expander selection, instrument calibration, numerical limits, pilot evidence, and PME/DOLE approval.
 - This decomposition does not claim a final design or verified apparatus. No external outreach, purchase, fabrication, pressure test, operation, Typst build, PDF generation, or visual review was performed.
+
+
+## 2026-12-04 — M-183 targeted manuscript source scan
+
+- Re-read the complete issue #34 bounded manuscript checkpoint and its controlling source/blob state. The checkpoint remains closed for text consistency only; issue #33 still defers Typst validation and issue #22 still locks visual review.
+- Scanned all 833 lines of the current M-178 source for explicit placeholder markers, obsolete steam-as-final-output framing, unsupported first/national-absence/novel-architecture claims, false external-contact/access claims, and stale default inferential-statistics commitments.
+- No matches were found for the prohibited placeholder/scope/claim classes. Generator mentions are limited to prior-art descriptions and the explicit project exclusion. Statistical language retains the computation-first distinction and does not reinstate default ANOVA/p-values/population inference. The gap remains explicitly provisional.
+- Added M-183 to `quality/manuscript-audit.md` and split Phase 02.6 into a completed bounded lexical scan (02.6.1) and a live semantic/finding register (02.6.2). This does not constitute parsing, citation verification, compilation, visual review, or physical acceptance.
