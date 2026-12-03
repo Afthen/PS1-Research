@@ -11,7 +11,7 @@
 | Research contract | [PROJECT_CONTEXT.md](PROJECT_CONTEXT.md) |
 | Execution plan | [Master plan](quality/master-execution-plan.md) |
 | Manuscript | [Revised Chapters I–III](manuscript/revised_proposal.typ) |
-| Core RRL | 8 Philippine/local + 7 international; 50 bibliography entries |
+| Core RRL | 8 Philippine/local + 7 international; 51 bibliography entries |
 | Costed partial | ₱12,937.50 known-price non-rheology services + M-145 checks, with 15% reserve; same-temperature density, rheometry, and required fuel-circuit validation remain unpriced; not all-in |
 | Latest preview | [Compiled PDF](https://github.com/Afthen/PS1-Research/blob/typst-preview/revised_proposal.pdf) |
 | Preview build | **Current** — [Typst CI run 47016109173](https://github.com/Afthen/PS1-Research/actions/runs/47016109173) succeeded on manuscript commit `4523b577b07d774e7409db309619300b6210225b`; PDF artifact `typst-pdfs` uploaded and `typst-preview` published from the same source. |
