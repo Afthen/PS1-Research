@@ -2,7 +2,7 @@
 
 > **Purpose:** This is the repository's maintained working context for future conversations and agents. It is a reconciled project-state document, **not a verbatim chat transcript and not an append-only history**. The latest explicit researcher decisions and verified repository artifacts take precedence over older discussion.
 
-**Last reconciled:** 2026-12-02  
+**Last reconciled:** 2026-12-04  
 **Repository:** [Afthen/PS1-Research](https://github.com/Afthen/PS1-Research)  
 **Active working branch:** `main` (authoritative baseline)  
 **Baseline consolidation PR:** [PR #1 — merged](https://github.com/Afthen/PS1-Research/pull/1)  
@@ -275,6 +275,11 @@ The latest inspected successful Typst CI run on `main` is [run 46717021298](http
 | `quality/claim-evidence-matrix.md` | Claim-level boundaries and limitations for cited studies |
 | `quality/unverified-literature-leads.md` | Unauthenticated research leads requiring primary-source verification |
 | `.github/workflows/typst.yml` | Typst CI workflow |
+| `.github/workflows/branch-inactivity.yml` | Five-minute/manual branch-inactivity scan; one persistent notification comment on issue #36 |
+| `scripts/branch_commit_cadence.py` | Median positive inter-commit-gap threshold from the latest 30 reachable commits |
+| `scripts/branch_inactivity_comment.py` | Stable single-comment rendering and bot-comment reconciliation |
+| `scripts/scan_branch_inactivity.sh` | Repository-wide scan and in-place GitHub comment synchronization |
+| `tests/test_branch_commit_cadence.py`, `tests/test_branch_inactivity_comment.py` | Regression coverage for cadence and persistent-comment behavior |
 | `scripts/check-typst.sh` | Compiles every tracked Typst source |
 
 Generated PDFs are CI artifacts rather than committed source files. The original draft and historical discussion files are retained in their dedicated locations; no research history has been discarded.
@@ -313,3 +318,6 @@ As of 2026-12-02, the revised integrated WCO combustion–steam proposal and rep
 The uploaded font archive was inspected but rejected for repository/CI use because it contains only the Bold face and carries a restricted embedding flag. The manuscript formatting requirement is therefore still pending a licensed font solution. The generated PDF was visually inspected: it is A4 and has no obvious clipping in the sampled pages, but the current source still uses Libertinus Serif 11 pt, 200% word spacing, 9 pt references, and smaller headers/footers. It does not meet the stated Arial Narrow 12 pt throughout requirement. The cover page spacing and author-name layout also need refinement.
 
 This document now consolidates the eight archived `model-turn-*.md` source files, the original draft transcription and PDF, the merged `main` baseline, the current manuscript and PR state, and the latest formatting/font decisions. A first citation audit verified the listed publications and identified a wrong author attribution for Gad et al. (2021); the manuscript has been corrected to Ahmed Mahfouz. The Pugazhvadivu and Jeyachandran (2005) DOI already in the manuscript was rechecked and is correct. APA 7 in-text citations for works with three or more authors have also been normalized to et al. The literature audit subsequently identified four close comparators: Wirawan et al. (2017), Sudarno et al. (2024, 2025), and Irawan et al. (2026). The current gap is now narrowly defined around pressurized useful-steam output, burner-inlet temperature as the sole factor, controlled fuel mass-flow, and full auxiliary-energy accounting; it remains provisional pending a broader search. A USeP 2026 WCO/WEO stove paper and an Asmoro 2025 WCO stove/electrical-consumption paper have been added. An unauthenticated third-party copy of a possible USM micro-steam-generator thesis is an unresolved local-literature lead and must be verified before the novelty claim is accepted. Future sessions should reconcile new discussion into these sections instead of appending raw conversation text.
+
+
+A new researcher instruction on 2026-12-04 supersedes the 2026-12-03 retirement of repository inactivity monitoring. The notifier is being restored with the same adaptive cadence contract used in the other active repository: median of positive gaps among the latest 30 reachable commits per branch, with no fabricated threshold for insufficient history. It scans every five minutes (or on manual dispatch) and maintains one bot-authored summary comment on issue #36, creating it only after a branch exceeds its limit and editing it in place only when the summary changes. The prior reaction-based feedback loop and fixed 120-second threshold are not restored.
