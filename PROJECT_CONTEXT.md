@@ -18,6 +18,7 @@
 - **Cost:** Previous D445-based ₱10,500/₱12,075/₱13,050/₱15,007.50/₱13,972.50 figures are superseded. Known-price non-rheology services plus three M-145 paired moisture checks are provisionally ₱11,250 before reserve / ₱12,937.50 with 15% reserve. The required rheology service is unpriced; no all-in budget or budget-fit conclusion is available.
 - **Typst preview:** Manuscript commit `0eaf2acd3261b9740d6052c2811e3492a102ae2b`, manuscript blob `8cac13406da102a3a10cc18890e6bda1874654ae`, compiled successfully in [run 47009062359](https://github.com/Afthen/PS1-Research/actions/runs/47009062359). PDF artifact upload and `typst-preview` publication succeeded from the same source commit. The automatic push trigger made manual dispatch unnecessary. No visual review has been performed; issue #22's final-lock requirement remains in force.
 - **Remaining facility gate:** Verify EARIST equipment/access and obtain ITDI's WCO-suitable multi-speed rheology method, shear-rate coverage, quote, and turnaround. No facility, service, or equipment is assumed available until confirmed.
+- **M-148 adjacent prior art (3 December 2026):** Full-text reviewed two Sanata Dharma InCASST 2024 papers on used-lubricating-oil burner/boiler modelling and burner operation. They do not use WCO or report direct steam-expander shaft output; keep internal to the gap audit, not the 8/7 core RRL or bibliography. They defeat broad used-oil burner/boiler-control novelty but do not defeat the bounded WCO temperature-to-shaft-output gap.
 
 ---
 
