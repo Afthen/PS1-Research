@@ -16,15 +16,15 @@ No inquiry is required to establish the current project constraint: the research
 
 ## B. External facility capability inquiry
 
-**Suggested subject:** BSME thesis inquiry — availability of thermal power trainer and steam/measurement equipment
+**Suggested subject:** External BSME thesis inquiry — boiler/steam-expander test-facility access
 
-Dear Mechanical Engineering Laboratory Custodian,
+Dear [Facility / Laboratory Contact],
 
 We are a four-member BSME thesis group assessing the feasibility of an experimental study on a waste-cooking-oil-fired boiler and steam expander. The intended useful output is measured mechanical shaft power under a brake/dynamometer load; the project does not include an electrical generator.
 
-EARIST's official President's Corner reports a ₱10 million CHED grant for the project “Procurement of Thermal Power Plant Trainer for the Enhancement of Engineering Laboratories” (https://earist.edu.ph/presidents-corner/). We understand that the grant announcement does not establish procurement award, delivery, commissioning, current serviceability, or student access. We would appreciate confirmation of the project's current status and the trainer's inventory/specification details.
+EARIST has no apparatus usable for this study, so we are seeking an external facility or partner able to host or support the integrated experiment. We would appreciate confirmation of whether your institution currently has an operational, permitted boiler/steam-generator and steam-expander test facility that external BSME thesis groups may access under an approved arrangement.
 
-May we ask whether the department or institute currently has an operational thermal power plant trainer or another permitted steam-engine/steam-turbine test rig that student thesis groups may access?
+May we ask whether your facility can host or partner on a controlled WCO-fired boiler/steam-expander experiment, including direct shaft-power measurement under a brake/dynamometer load? If the complete setup is unavailable, please identify which parts of the proposed scope can be supported and which would need to be supplied externally.
 
 If available, could you kindly confirm or share an equipment inventory/specification sheet covering:
 
@@ -45,7 +45,7 @@ BS Mechanical Engineering
 [Section / adviser, if appropriate]  
 [Institutional contact details]
 
-## B. DOST OneLab WCO testing/referral request
+## C. DOST OneLab WCO testing/referral request
 
 **Portal:** https://web.onelab.ph/  
 **Suggested subject:** Raw waste-cooking-oil rheology and fuel-characterization test request
@@ -70,7 +70,7 @@ If the receiving laboratory cannot perform the rheology work, please refer the r
 
 Our total project budget is capped at **₱40,000 for all four members**, and the complete base-case estimate must remain at or below **₱20,000** under our 2× safety-factor rule. Please identify the minimum technically valid scope and any tests that cannot be offered within this limit.
 
-## C. ITDI Chemicals and Energy Division (CED) boiler/steam-system inquiry
+## D. ITDI Chemicals and Energy Division (CED) boiler/steam-system inquiry
 
 **To:** ced@itdi.dost.gov.ph  
 **Suggested subject:** BSME thesis feasibility inquiry — ITDI boiler and steam-expander test capability
