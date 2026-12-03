@@ -35,6 +35,34 @@ Record mass before/after each stage, batch identity, moisture and insoluble soli
 
 Full oil distillation/refining, deacidification, bleaching, solvent extraction, or biodiesel conversion is not included by default. Add a targeted treatment only if a measured contaminant or pilot failure demonstrates the need. Do not confuse controlled water removal (including possible vacuum dehydration) with distilling/fractionating the oil itself.
 
+## 1B. Fuel-pump architecture and selection gate
+
+**Provisional engineering choice:** evaluate a low-speed, variable-speed **external gear positive-displacement pump first** for conditioned and adequately filtered WCO. This is the simplest compact candidate for low-flow fuel delivery with pressure capability and speed control. It is not a final pump specification, model selection, or purchase authorization.
+
+| Candidate | Why it fits | Main constraints / rejection gate |
+|---|---|---|
+| External gear rotary PD pump — first candidate | Compact; commonly used in fuel-oil service; relatively inexpensive; low NPSH demand; can handle a range of oil viscosities when correctly selected. | Internal slip varies with differential pressure, viscosity, clearances, wear, and temperature. Requires filtration and verified particle-size/clearance compatibility. Thermal expansion changes clearances; seals/materials and start-up torque must cover the actual WCO range. |
+| Progressive-cavity rotary PD pump — fallback | Low pulsation; flow is speed-dependent; suitable for high-viscosity or shear-sensitive service and some solids-bearing fluids. | Elastomer stator compatibility and temperature rating, dry-run damage, pressure-per-stage, external relief, footprint, and maintenance may make it impractical for a small student prototype. |
+| Centrifugal pump | Familiar and widely available. | Not the default for viscous, low-flow metering; delivered flow changes with system head and viscosity can sharply reduce performance. Reject unless actual WCO data and a pump curve establish suitability. |
+| Standard domestic light-oil burner pump | Integrated gear set, pressure regulator, filter, solenoid, and nozzle-pressure control are commercially common. | Do not assume WCO compatibility. The EOGB X-series manual lists one Danfoss BFP11 L3 example at 1.3–12.0 cSt, 7–15 bar, and −10 to +70 °C; these are model-specific limits and are not a WCO rating. |
+
+**Placement to evaluate first:** mount the pump upstream of the preheater, on the cooler side, to avoid exposing the pump seals/bearings/motor to the experimental hot-oil temperature. Accept this arrangement only if the coldest-condition WCO viscosity, suction head/NPSH, inlet filling, and start-up torque are within the selected pump's supplier-rated envelope. If a hot-side pump is necessary, require an explicit continuous hot-WCO temperature and material-compatibility rating. The preheater and downstream hot-oil piping then form a pressurized boundary requiring independent pressure/thermal-expansion protection and PME review. Pump placement remains conditional until the actual burner/nozzle pressure and pressure-boundary design are known.
+
+**Required sizing inputs before a model can be selected:**
+
+1. Minimum/normal/maximum WCO mass flow from the burner heat-duty and nozzle requirements; convert to volumetric flow using measured density at the pump inlet temperature.
+2. Apparent viscosity curve at pump-inlet temperature and at the atomizer-inlet treatment temperatures, including the shear-rate range relevant to the pump.
+3. Insoluble-solids concentration and maximum particle size after the proposed filtration train; confirm the pump's clearances and filter rating with the supplier.
+4. Minimum/normal/maximum suction pressure, static head, line losses, NPSH available, discharge/nozzle pressure, filter differential pressure, and required differential pressure.
+5. Cold-start torque, operating-speed range, motor/drive duty, maximum pump temperature, wetted metals, seals/elastomers, and chemical compatibility.
+6. Manufacturer performance data at the actual viscosity, temperature, and differential pressure—not water-only curves—including delivered capacity/slip, allowable speed, power/torque, pressure rating, and relief-valve requirements.
+
+**Control and protection:** use a variable-speed drive with filtered gravimetric mass-slope feedback. Pump speed is a manipulated variable, not a surrogate measurement of fuel flow. The weigh tank must be mechanically isolated with thermal standoff and flexible, low-force connections. No recirculating bypass may operate during a valid steady-state measurement. Provide an independent full-capacity pressure-relief path to a safe return; if it opens, stop and invalidate the run. Any normal return flow, leakage, or changing line inventory must be reconciled. Verify delivered mass flow independently by timed gravimetric collection at or near the atomizer inlet. Log pump speed, discharge pressure, filter differential pressure, atomizer-inlet pressure and temperature, reservoir mass, and delivered mass flow.
+
+**Non-ignition acceptance gate:** at every candidate WCO temperature, the actual pump/filter/line/nozzle assembly must hold the same predeclared target mass flow within the tolerance established from measurement uncertainty and practical effect; show stable pressure, no cavitation/air ingress, no leakage, acceptable filter differential pressure, and no unintended relief opening. Calibrate/verify with the actual conditioned WCO and actual pressure range. A water-only pump test does not validate hot-WCO delivery. No combustion trial is permitted until the enclosed test arrangement, ventilation/fire protection, pressure boundary, and professional/institutional safety approval are in place.
+
+**Decision status:** external gear pump is the first candidate; progressive-cavity is the fallback if the measured fluid/solids/suction duty exceeds the gear-pump envelope. No model, pump location, displacement, speed, motor, nozzle pressure, or numeric flow is frozen. Obtain supplier data/quotation only after WCO characterization and the actual burner/nozzle duty are defined.
+
 ## 2. Primary and secondary response variables
 
 1. **Primary — maximum sustained brake/shaft power**, calculated from measured shaft torque and rotational speed across the same predeclared brake-load sequence at every WCO-temperature treatment. The primary response is the highest valid sustained value among the tested load points within the approved safe continuous operating envelope.
