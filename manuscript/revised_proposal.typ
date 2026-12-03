@@ -63,7 +63,7 @@
 
 #align(center)[#text(size: 12pt, weight: "bold")[ACKNOWLEDGMENT]]
 #v(8pt)
-The researchers gratefully acknowledge the guidance of their project adviser and the support of the College of Engineering faculty and staff throughout the preparation of this proposal. The researchers also thank their families for their encouragement and the prospective partner establishment and laboratory personnel whose cooperation will be important to the eventual conduct of the study. Any individual or organization that provides material, technical, or laboratory assistance will be properly acknowledged in the final manuscript.
+The researchers gratefully acknowledge the guidance of their project adviser and the support of the College of Engineering faculty and staff during the preparation of this proposal. They also thank their families for their encouragement. Any external establishment, laboratory, or personnel who provide material or technical assistance during the study will be acknowledged in the final manuscript after their contributions are confirmed.
 #pagebreak()
 
 #outline(title: [TABLE OF CONTENTS], depth: 3, indent: 1em)
