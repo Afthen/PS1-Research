@@ -8,6 +8,8 @@
 
 ## Latest reconciliation — 4 December 2026
 
+Cross-phase completion status and remaining acceptance gates are consolidated in [issue #40](https://github.com/Afthen/PS1-Research/issues/40); its body is maintained as the current status file rather than an append-only discussion.
+
 The latest researcher deltas in issues #15, #28, and #32 have been acknowledged by editing the existing agent replies in place; their issue bodies remain the canonical resolved/current decisions. DOST is the preferred route for the external test/facility stage, but all outreach and quotation collection remain deliberately deferred until next semester. At restart, begin with a low-friction, non-committal DOST-ITDI CED capability inquiry for the integrated boiler/combustion/steam-expander/shaft test; use OneLab separately for WCO characterization referral and MIRDC for calibration after instrument selection. No facility, access, test service, or price is assumed.
 
 The first-principles engineering direction is controlling: backwards compatibility is not a constraint. Derive the system from verified physical properties, supplier operating maps, and closed mass/energy balances; directly measure loaded-shaft torque and speed; and use configuration-specific performance maps with propagated uncertainty. Rheology method selection is an engineering decision, not a researcher preference: controlled-rate, temperature-controlled coaxial-cylinder rotational rheometry remains selected, with actual-circuit non-ignition validation required.
