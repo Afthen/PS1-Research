@@ -2429,3 +2429,10 @@ GitHub documentation confirms that a push-triggered workflow runs using the work
 - Local scratch checks were rerun: Node syntax checks passed; notifier suite **11/11 passed**; both workflow YAML files parsed; `bash -n scripts/check-typst.sh` passed. These do not verify Typst compilation.
 - No changes were made to the manuscript source, no GitHub Actions runs were started, and no PDF was produced. The README dashboard already reflects the current manuscript SHA, local-check status, and the two open gates (#15 and #33), so it was left unchanged.
 - Active-branch documentation commits: canonical context `c831f34210f0178131111ecc6623d9878cafe8a8`; execution-plan status `9911f2c5de0f02c8a4886ae2648c3b23ebb40ea8`. The separate checkpoint branch is being advanced to include the new active-branch commits while retaining its handoff file.
+
+
+## 2026-12-03 — M-163 current efficiency-metric status alignment
+
+- Reconciled `engineering/shaft-power-measurement-plan.md` with the current researcher-directed shaft-output contract and the engineering performance-map decision in issues #13 and #28. Removed obsolete wording that described steady-state system-input-to-shaft efficiency as still awaiting researcher/adviser selection; retained the facility-specific measurement and energy-boundary conditions.
+- Updated the `PROJECT_CONTEXT.md` and `quality/README.md` navigation descriptions so `quality/methodology-recommendations.md` is no longer mislabeled as wholly unapproved: it records selected measurement decisions alongside candidate controls/analysis, while provider capability, facility implementation, and qualified review remain pending.
+- No manuscript equation, treatment condition, apparatus selection, or experimental claim changed. No laboratory access, quote, instrument capability, pressure-equipment approval, or facility authorization is implied.

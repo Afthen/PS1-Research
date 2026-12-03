@@ -20,7 +20,7 @@ Findings should be updated in place when corrected. Every material finding shoul
 
 - `unverified-literature-leads.md`: potentially relevant grey-literature items that must be authenticated before citation.
 
-- `methodology-recommendations.md`: candidate measurement/control approaches and standards-applicability cautions; proposals only, not approved methods.
+- `methodology-recommendations.md`: selected measurement decisions, candidate control/analysis approaches, and standards-applicability cautions; final facility-specific implementation and qualified review remain pending.
 - `../engineering/shaft-power-measurement-plan.md`: candidate shaft torque/speed measurement, brake-load, fuel-to-shaft energy boundary, expander-selection, and safety plan; not a final apparatus specification.
 - `authorship-audit.md`: text-only prose-quality review and authorship-provenance requirements; it is not an AI-detector score.
 
