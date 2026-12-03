@@ -51,6 +51,7 @@
 - [Researcher verification notes](quality/researcher-verification-notes.md)
 - [Branch reconciliation](quality/branch-reconciliation.md)
 - [Research traceability matrix](quality/research-traceability-matrix.md)
+- [Research provenance register](quality/provenance-register.md)
 - [Issue inbox protocol](quality/issue-inbox-protocol.md)
 
 ## Final build validation
