@@ -6,7 +6,7 @@
 **Repository:** [Afthen/PS1-Research](https://github.com/Afthen/PS1-Research)  
 **Active working branch:** `research-hardening` (created from the merged `main` baseline)  
 **Baseline consolidation PR:** [PR #1 — merged](https://github.com/Afthen/PS1-Research/pull/1)  
-**PR state at last inspection:** PR #1 is the consolidated research baseline; PR #39 removed the discontinued repository experiment from `main`. `research-hardening` remains the active, unmerged development branch.  
+**PR state at last inspection:** PR #1 is the consolidated research baseline. `research-hardening` remains the active, unmerged development branch.  
 **Merged baseline commit:** `55e6ad89fb5f1910f91196f1d268c1bac5e34870`
 
 ---
