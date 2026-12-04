@@ -2371,3 +2371,10 @@ Commits: README `b3d95967055d4b034574dc1243bc68c1bcb8eb0f`; cost register `ebb86
 - No research scope, manuscript source, engineering design, external-facility decision, physical safety gate, or research acceptance criterion changed. The working branch remains intentionally unmerged from `main`.
 - Remaining execution gates depend on external facility/provider evidence deferred until next semester, actual apparatus/instrument selection and calibration, pilot data, prospective human approvals/authorship evidence, successful current-source Typst runner allocation, and the separate manuscript visual lock.
 - No external outreach, purchase, sample submission, fabrication, pressure test, firing, apparatus operation, PDF visual review, or research-development merge to `main` was performed.
+
+
+## 2026-12-04 — Third current-source Typst runner retry
+
+- Re-ran the failed job for current-source Typst CI run [47230565883](https://github.com/Afthen/PS1-Research/actions/runs/47230565883); attempt 3 was accepted and then failed before runner allocation.
+- The job reports runner ID `0`, an empty runner name, and no steps. No checkout, Typst installation, compiler invocation, artifact upload, or preview publication occurred. This is not a Typst compiler diagnostic and does not establish a source failure.
+- Updated issue #33 and the master-plan status. Stop further retries until hosted-runner allocation is restored or the repository/account runner restriction is resolved. Visual review remains separately locked under issue #22.
