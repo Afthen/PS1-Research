@@ -2182,12 +2182,6 @@ Commits: README `b3d95967055d4b034574dc1243bc68c1bcb8eb0f`; cost register `ebb86
 - No research scope, citations, technical method, or facility status changed. No Typst validation or visual review was performed.
 
 
-## 2026-12-03 — Repository automation retirement
-
-- The researcher retired the repository automation experiment. PR #35 removed its workflow, implementation, and tests from the default branch; the same files have now been removed from the maintained development and recovery branches.
-- A prior automation test job failed before runner allocation and produced no test steps or source-level diagnostic. This was an infrastructure failure, not a passing or failing implementation test. Detailed historical attempts, outcomes, and superseded decisions remain preserved in issue #23 and Git history.
-- No related automation remains in the current repository trees. No restoration or replacement is planned unless the researcher explicitly requests it.
-
 ## 2026-12-03 — Issue-file reconciliation and correspondence consolidation
 
 - Re-read the repository rules, current master execution plan, all issue bodies, and complete comment threads across issues #2–#34 before reconciling the inbox. The active inbox remains limited to issues #15 (external facility feasibility) and #33 (deferred final Typst validation).
@@ -2366,3 +2360,11 @@ Commits: README `b3d95967055d4b034574dc1243bc68c1bcb8eb0f`; cost register `ebb86
 - Re-scanned all 833 lines of current M-184 after the gap-status correction for placeholders, obsolete steam-as-final-output framing, unsupported first/national-absence/novel-architecture claims, false facility access/contact claims, default inferential-statistics commitments, and stale provisional/adviser-gap gate wording.
 - No prohibited placeholders, scope framing, unsupported claims, false access statements, default inferential-statistics commitments, or stale gap-approval language were found. The first-ever/national-absence phrase appears only in an explicit disclaimer.
 - Updated quality/manuscript-audit.md and Phase 02.6.1 in quality/master-execution-plan.md. Phase 02.6.2 remains live; this bounded lexical scan is not parser validation, citation verification, visual review, or physical acceptance.
+
+
+## 2026-12-04 — Issue reconciliation and execution boundary
+
+- Re-read the complete current threads for issues #15, #28, and #32 and edited the latest existing agent replies in place to acknowledge the outstanding researcher comments.
+- Reconciled the current project context and master-plan dashboard against the active repository state. The working branch remains intentionally unmerged; no research acceptance gate was passed by documentation changes.
+- Remaining executable work is blocked by external facility/provider evidence deferred until next semester, actual apparatus/instrument selection and calibration, pilot data, prospective human approvals/authorship evidence, the current-source Typst runner allocation, and the separate manuscript visual lock.
+- No external outreach, purchase, fabrication, pressure test, apparatus operation, PDF visual review, or merge to `main` was performed.
