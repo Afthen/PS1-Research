@@ -2364,7 +2364,10 @@ Commits: README `b3d95967055d4b034574dc1243bc68c1bcb8eb0f`; cost register `ebb86
 
 ## 2026-12-04 — Issue reconciliation and execution boundary
 
-- Re-read the complete current threads for issues #15, #28, and #32 and edited the latest existing agent replies in place to acknowledge the outstanding researcher comments.
-- Reconciled the current project context and master-plan dashboard against the active repository state. The working branch remains intentionally unmerged; no research acceptance gate was passed by documentation changes.
-- Remaining executable work is blocked by external facility/provider evidence deferred until next semester, actual apparatus/instrument selection and calibration, pilot data, prospective human approvals/authorship evidence, the current-source Typst runner allocation, and the separate manuscript visual lock.
-- No external outreach, purchase, fabrication, pressure test, apparatus operation, PDF visual review, or merge to `main` was performed.
+- Re-read the complete issue index and all 32 current issue bodies/comment threads. Treated issue bodies as the canonical current state and comments as deltas; the repository's issue-as-diff protocol remains controlling.
+- Edited the latest existing `[AGENT REPLY]` comments in place in issues #15, #25, #27, #28, #29, and #32 to acknowledge the relevant researcher deltas. Other researcher comments were already acknowledged or superseded in their controlling records. No duplicate progress comments were appended.
+- Merged the canonical rules synchronization PR #38 into `main` as `44def78a591027a3fe6931b0d5069bdaa221956f`; the merged rules content matches `Afthen/core-rules/CORE_RULES.md` after removing the derived-file header. This was a rules-only synchronization, not a research-development merge.
+- Reconciled `quality/master-execution-plan.md`, `PROJECT_CONTEXT.md`, and issue #40 in place. PR #39's removal of the optional repository experiment remains the current disposition; prior issue/PR discussion and CI failures remain provenance.
+- No research scope, manuscript source, engineering design, external-facility decision, physical safety gate, or research acceptance criterion changed. The working branch remains intentionally unmerged from `main`.
+- Remaining execution gates depend on external facility/provider evidence deferred until next semester, actual apparatus/instrument selection and calibration, pilot data, prospective human approvals/authorship evidence, successful current-source Typst runner allocation, and the separate manuscript visual lock.
+- No external outreach, purchase, sample submission, fabrication, pressure test, firing, apparatus operation, PDF visual review, or research-development merge to `main` was performed.
