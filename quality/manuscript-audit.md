@@ -1419,7 +1419,7 @@ Two current journal records were examined after the previous source screen. DOI 
 
 **Verification:** Re-scanned the current 833-line manuscript source for gap-provisional/adviser-gap-approval language. No remaining pre-defense adviser gap gate or provisional-gap status statement was found. This is a wording/decision-consistency correction; no research factor, apparatus rating, operating limit, source set, or experimental result was changed.
 
-**Build status:** Researcher authorized GitHub Actions on 4 December. The M-184 push-triggered Typst CI run [47230565883](https://github.com/Afthen/PS1-Research/actions/runs/47230565883), including failed-job rerun attempt 2, failed before runner allocation (runner ID 0, empty runner name, no steps). No Typst command ran and no compiler diagnostic, PDF, artifact, or current preview was produced. Build validation remains open under issue #33. Visual review remains locked under issue #22.
+**Build status:** Researcher authorized GitHub Actions on 4 December. The M-184 push-triggered Typst CI run [47230565883](https://github.com/Afthen/PS1-Research/actions/runs/47230565883), including failed-job rerun attempts 2 and 3, failed before runner allocation (runner ID 0, empty runner name, no steps). No Typst command ran and no compiler diagnostic, PDF, artifact, or current preview was produced. Stop further retries until runner allocation is restored. Build validation remains open under issue #33. Visual review remains locked under issue #22.
 
 
 ## M-185 — Post-M-184 current-source lexical regression scan (4 December 2026)
