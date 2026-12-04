@@ -30,7 +30,7 @@ See the [active branch dashboard](https://github.com/Afthen/PS1-Research/blob/re
 
 ## Working rules
 
-1. Read [PROJECT_CONTEXT.md](PROJECT_CONTEXT.md) before changing research direction or manuscript.
+1. Read [AGENTS.md](AGENTS.md) and [CORE_RULES.md](CORE_RULES.md) before every task. Read [PROJECT_CONTEXT.md](PROJECT_CONTEXT.md) before changing research direction or manuscript.
 2. Preserve provenance and keep unresolved decisions unresolved.
 3. Verify cited sources against the claims they support.
 4. Never present design intent as completed fabrication, testing, certification, or compliance.
