@@ -11,7 +11,8 @@
   header: context align(right)[#text(size: 12pt, fill: luma(100))[PROJECT STUDY 1 | REVISED PROPOSAL]],
   footer: context align(center)[#text(size: 12pt)[#counter(page).display("1")]],
 )
-#set text(font: "Libertinus Serif", size: 12pt, lang: "en", hyphenate: false, spacing: 200%, top-edge: "ascender", bottom-edge: "descender")
+// Typst text.spacing controls word spacing, not line spacing; retain normal word spacing.
+#set text(font: "Libertinus Serif", size: 12pt, lang: "en", hyphenate: false, spacing: 100%, top-edge: "ascender", bottom-edge: "descender")
 // Match the visible equation x-height to 12 pt Libertinus Serif body text.
 // Measured glyph x-heights: Libertinus Serif = 433/1000 em;
 // New Computer Modern Math = 431/1000 em.
