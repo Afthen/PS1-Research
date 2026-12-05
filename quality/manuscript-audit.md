@@ -1478,3 +1478,12 @@ Two current journal records were examined after the previous source screen. DOI 
 - Default inferential-statistics commitments (`ANOVA`, p-value/significance, `H0`, `H1`): none found. One methodology passage explicitly says inferential statistics do not replace physical calculations and rejects population-level significance claims.
 
 **Limit:** This is a lexical regression scan, not a substitute for semantic review, researcher comprehension, source authentication, or technical validation. The manuscript remains a proposal; no fabrication, measurement, facility access, calibration, pilot result, or approval is implied.
+
+
+## M-189 — Remove unreconciled Saputro (2026) numeric outputs from the defense manuscript (5 December 2026)
+
+**Finding:** The manuscript's Chapter II synthesis repeated specific indexed torque/power/optimum values from Saputro et al. (2026), although the full methods, tables, and figures remain inaccessible and the internal claim-evidence matrix explicitly says not to repeat those numeric claims until the source can be checked. The surrounding caveat did not fully resolve that conflict: repeating the values in the proposal could invite them to be mistaken for verified results.
+
+**Correction:** The manuscript now describes the publisher-indexed comparator only at the level supported by accessible abstract/introduction snippets: diesel/WCO blends, preheat and speed variation, torque/power/BSFC responses, reported repeated measurements, and the B25 qualitative comparison. It states that the indexed optimum does not align with the stated preheat range and that output figures cannot be reconciled from accessible method/unit context. It no longer reproduces the specific numerical optimum, torque, or power values, and explicitly says no numeric result from that source is adopted as a benchmark.
+
+**Boundary:** This is an internal-combustion diesel/WCO-blend study, not a raw-WCO external-combustion boiler/steam-expander experiment. It defeats generic claims that WCO-containing fuel preheating has never been linked to torque/power, but it does not answer the project's narrower steam-to-shaft research question. The full source remains inaccessible; do not infer more than the publisher-indexed material supports.
