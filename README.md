@@ -6,7 +6,7 @@
 
 | Item | Current state |
 |---|---|
-| Working branch | `research-hardening` — development branch; not merged |
+| Working branch | `research-hardening` — lifecycle development branch; not merged |\n| December 9 defense candidate | [Master Plan #49](https://github.com/Afthen/PS1-Research/issues/49) — Chapters I–III proposal defense; Sunday 6 Dec, 20:00 PHT handoff |\n| Defense working branch | [`defense-ready-chapters-123`](https://github.com/Afthen/PS1-Research/tree/defense-ready-chapters-123) — separate, focused proposal branch; not merged |
 | Baseline | `main`; [PR #1](https://github.com/Afthen/PS1-Research/pull/1) consolidated baseline |
 | Research contract | [PROJECT_CONTEXT.md](PROJECT_CONTEXT.md) |
 | Execution plan | [Master plan](quality/master-execution-plan.md) |
@@ -15,8 +15,8 @@
 | Core RRL | 8 Philippine/local + 7 international; 56 bibliography entries |
 | Costed partial | ₱12,937.50 known-price non-rheology services + M-145 checks, with 15% reserve; includes only one density sample. Additional pump-inlet/T1–T3 density points, rheometry, and required fuel-circuit validation remain unpriced; not all-in |
 | Latest preview | [Compiled PDF](https://github.com/Afthen/PS1-Research/blob/typst-preview/revised_proposal.pdf) |
-| Preview build | **Stale — current manuscript is not compiled.** Current source commit `b39279ff992a6877a9e500798d324158a9c8cf4f` (M-184), manuscript blob `ea5193bf167aea10b31e6c265aada94f6dfd789e`. Last successful Typst build: [run 47017090916](https://github.com/Afthen/PS1-Research/actions/runs/47017090916), source `fcff3330e169ed0752bbd3d55959b415745df58e`. Researcher authorized GitHub Actions on 4 December. The current-source push run [47230565883](https://github.com/Afthen/PS1-Research/actions/runs/47230565883) and failed-job reruns (attempts 2 and 3) all failed before runner allocation (`runner_id=0`, empty runner name, no steps); no Typst compiler command or diagnostics exist. No current PDF/artifact or preview publication was produced. The current preview remains stale; see [issue #33](https://github.com/Afthen/PS1-Research/issues/33). |
-| Local checks | **Typst build authorized but not yet executed.** The M-184 source push and failed-job reruns (attempts 2 and 3) all failed before runner allocation; no compiler step ran. No visual review was performed. Do not treat static or algebraic checks as a Typst build. See [issue #33](https://github.com/Afthen/PS1-Research/issues/33). |
+| Preview build | The `research-hardening` lifecycle M-184 preview remains stale under [issue #33](https://github.com/Afthen/PS1-Research/issues/33). Separately, the focused defense branch now has a successful current-source build: [run 47465189187](https://github.com/Afthen/PS1-Research/actions/runs/47465189187), source `dc350ce31ab88f59efe1347aad7e9ec358dbe6fa`, 55-page A4 artifact [15909090635](https://github.com/Afthen/PS1-Research/actions/runs/47465189187/artifacts/15909090635). The PDF is not visually reviewed or institutionally format-approved. |
+| Local checks | Defense-branch Typst 0.15.1 compilation passed at exact manuscript commit `dc350ce31ab88f59efe1347aad7e9ec358dbe6fa` (run 47465189187). The build verifies compilation/artifact generation only. Visual review remains locked under issue #22; institutional line spacing, font, margins, and cover rules remain unconfirmed. The separate lifecycle M-184 build remains blocked under issue #33. |
 | Submission status | **Not ready** — no usable EARIST apparatus; external test facility/partner, safe apparatus, all-in budget, regulatory route, and adviser approval remain open |
 
 ## Research contract
