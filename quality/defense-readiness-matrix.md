@@ -5,7 +5,9 @@
 **Purpose:** Track the actual Project Study 1 final-exam deliverable: a coherent, evidence-backed, defensible proposal consisting of Chapters I–III for the 9 December 2026 defense.  
 **Working handoff target:** Sunday, 6 December 2026, 20:00 Asia/Manila.  
 **Proposal source:** `manuscript/revised_proposal.typ` on `defense-ready-chapters-123`.  
-**Manuscript blob after terminology/architecture alignment:** `42e7da44e5fbf8ac465a964e2338d71f6fc9ef06`.  
+**Current compiled source commit:** `289a05c69b74fa62f263bfa75be467ff6f657092`.  
+**Manuscript blob:** `791cdf670cb07130398754c9a02713c4106cf9ca`.  
+**Typst validation:** [run 47463277016](https://github.com/Afthen/PS1-Research/actions/runs/47463277016) passed with Typst 0.15.1; compiled PDF artifact [15907712965](https://github.com/Afthen/PS1-Research/actions/runs/47463277016/artifacts/15907712965). This confirms source compilation and artifact generation only; visual inspection remains locked under issue #22.  
 **Parent:** [Master Plan #49](https://github.com/Afthen/PS1-Research/issues/49).
 
 ## 1. Completion standard
