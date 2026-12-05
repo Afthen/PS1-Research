@@ -1496,3 +1496,18 @@ Two current journal records were examined after the previous source screen. DOI 
 **Observed:** The extracted PDF is 55 pages, A4 (595.28 × 841.89 pt), 626,472 bytes, SHA-256 `c91f13f8caf11fc2d7fada8a51e866b52b765898f3cd481fcc7b0ca53c7f82a4`. PyMuPDF opened all 55 pages and read the table of contents. pypdf opened the document in strict mode and read all pages, but emitted an xref-table normalization warning (“not zero-indexed; ID numbers corrected”). Poppler `pdfinfo` reported page metadata but emitted “Suspects object is wrong type (boolean)”. qpdf and mutool were not installed in the inspection environment, so no independent qpdf structural validation was possible.
 
 **Disposition:** These are parser diagnostics, not a demonstrated Typst compilation failure; the PDF is readable by two independent parsers and the workflow artifact is intact. Do not claim full PDF conformance or visual correctness from this check. No pages were rendered or visually inspected; issue #22's manuscript-lock requirement remains in force. If the institution's submission portal rejects the file or a standards validator reports a defect, investigate the xref/metadata diagnostics before final submission.
+
+
+## M-191 — Bounded sentence-level source-support pass for Chapters I–III (5 December 2026)
+
+**Status:** Complete at the accessible-source/evidence level for the current proposal claims; researchers must still be able to explain the sources and their limitations.
+
+**Checks performed:**
+- Reconciled the 8 Philippine/local and 7 international core RRL table entries against the claim–evidence matrix and source-search/RRL audits. Each table entry states what the source actually studied or reported and the boundary on its relevance to raw-WCO steam-to-shaft performance.
+- Checked the central prior-art boundary against the WCO preheating/atomization, pressurized burner, WCO/steam-production, and external-combustion/patent records. The manuscript does not claim generic preheating, burner, boiler, or waste-oil steam-power architecture as new.
+- Rechecked the method-source scope: ISO 3219 provides rheometry principles/geometry guidance, not proof that a particular laboratory can characterize this WCO; IAPWS supports steam-property calculations; PIP REEP006 (2013) is preliminary background only because the 2020 edition supersedes it and its full text was not reviewed; the Danfoss BFP product is specified for kerosene/light oil, not WCO; BAFS dynamometer standards are adjacent engine-test precedents, not direct steam-expander standards.
+- Rechecked the calorific-value basis: GN29.12 supports the GCV/NCV framework; M-186 corrects the moisture-bound hydrogen conversion and requires the laboratory to declare the actual reporting basis before any numerical LHV is calculated.
+- Rechecked the legal/safety sources: DOLE Rule 1160/1162 and RA 8495 are used as conditional classification/permit/PME holdpoints, with the unresolved Rule 1162(7) section-number discrepancy explicitly disclosed. The proposal does not certify compliance or operation.
+- Applied M-189 to the access-limited Saputro (2026) comparator: no unreconciled numerical optimum/torque/power/efficiency is repeated or used as a benchmark. Saputra/Yudda abstract-only records and Gaitan catalogue-only material are not represented as verified physical results; patents are described as disclosures, not experiments.
+
+**Limit:** This closes the bounded source-support pass for claims actually made in the current Chapters I–III. It does not authenticate inaccessible full texts, prove the selected external laboratory can perform the methods, establish equipment suitability, or replace the team's own source comprehension. No numerical WCO performance claim is created by this audit.
