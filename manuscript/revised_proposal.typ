@@ -42,7 +42,7 @@
   #text(size: 12pt, weight: "bold")[COLLEGE OF ENGINEERING]
   #v(25mm)
   #text(size: 12pt, weight: "bold", hyphenate: false)[
-    DESIGN, FABRICATION, AND EXPERIMENTAL EVALUATION OF AN INTEGRATED WASTE COOKING OIL-FIRED BOILER–STEAM-EXPANDER SYSTEM: EFFECT OF BURNER-INLET FUEL TEMPERATURE ON SHAFT POWER
+    DESIGN, FABRICATION, AND EXPERIMENTAL EVALUATION OF AN INTEGRATED WASTE COOKING OIL-FIRED BOILER–STEAM-EXPANDER SYSTEM: EFFECT OF ATOMIZER-INLET WCO TEMPERATURE ON SHAFT POWER
   ]
   #v(12mm)
   #text(size: 12pt)[A Project Study 1 Proposal]
@@ -251,7 +251,7 @@ The study will not include an electrical generator, grid connection, or electric
   table.header(repeat: true, [*Term*], [*Operational definition in this study*]),
   [Auxiliary power input], [Measured real electrical power consumed by supporting equipment included within the declared system boundary, such as the preheater, blower, fuel/feedwater pumps, cooling-water pump or condenser fan if used, ignition, and controls.],
   [Brake/shaft power], [Mechanical power available at the steam-expander shaft before any electrical generator, calculated from measured torque and rotational speed.],
-  [Burner-inlet preheating temperature], [The bulk temperature of conditioned WCO measured immediately upstream of the atomizer; this is the independent variable and is referred to as atomizer-inlet WCO temperature in the methods.],
+  [Atomizer-inlet WCO temperature], [The bulk temperature of conditioned WCO measured immediately upstream of the atomizer; this is the sole independent variable.],
   [Combustion stability], [Operational continuity assessed using recorded uninterrupted run duration, flameout events, fuel-feed interruptions, and nozzle-clogging events.],
   [System-input-to-shaft efficiency], [The ratio of directly measured brake/shaft power to all steady-state energy-input rates crossing the declared boundary: fuel chemical energy, external auxiliary electrical power, and any external thermal input. When external thermal input is zero, use fuel-to-shaft terminology, with WCO-to-shaft reserved for WCO-only steady-state firing; when external thermal input is nonzero, use total-input-to-shaft terminology.],
   [Maximum sustained shaft power], [The highest valid brake/shaft power maintained during the prescribed load sweep within the approved safe continuous operating envelope; transient peaks and unstable points are excluded.],
@@ -425,6 +425,8 @@ The actual laboratory methods, applicable standards, test temperatures, and inst
 == System Description and Experimental Boundary
 
 The proposed system will comprise the following functional stages: (1) WCO storage and conditioning for settling, filtration, and dehydration; (2) controlled preheating and fuel delivery; (3) a burner and atomizer with controlled combustion-air supply and ignition; (4) a boiler/steam generator that transfers combustion heat to water; (5) a steam expander, either a reciprocating engine or a turbine selected after facility and engineering review; and (6) a brake or dynamometer that applies load and measures shaft torque and speed. The final useful output is mechanical power at the expander shaft. No electrical generator is included.
+
+For proposal-level apparatus planning, the leading candidate is a small single-cylinder reciprocating steam engine coupled to a mechanical reaction-arm brake/dynamometer with a calibrated force sensor and an encoder or tachometer. This is a provisional architecture preference, not a selected or available unit: a reciprocating expander is favored because its comparatively lower speed and higher shaft torque are more amenable to direct mechanical loading and low-range torque measurement than a small high-speed impulse turbine. An impulse turbine remains an alternative only if a verified available unit offers a better documented steam, shaft-load, measurement, safety, and cost envelope. The final expander and brake will be selected from actual facility inventory and supplier data; no pressure, steam rate, speed, torque, shaft-power rating, or dimensional specification is assumed in this proposal. Once a candidate is verified, its continuous operating map will set the allowable load range, and the boiler/burner thermal design will be derived from that steam demand and the characterized WCO rather than from an arbitrary target output.
 
 #table(
   columns: (1fr, 1.35fr, 1.55fr),
