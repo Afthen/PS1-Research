@@ -186,7 +186,7 @@ Unit conversion:
 - kg/h × MJ/kg = MJ/h; divide by 3.6 to obtain kW.
 - kg/s × MJ/kg = MJ/s = MW; multiply by 1000 to obtain kW.
 
-Do not substitute HHV/GCV for LHV/NCV. The LHV basis must be stated and consistent with measured hydrogen/moisture/ash inputs as required by the validated method.
+Do not substitute HHV/GCV for LHV/NCV. The LHV basis must be stated and consistent with measured hydrogen/moisture/ash inputs as required by the validated method. If as-received elemental hydrogen includes hydrogen in the sample moisture, remove it before converting to dry basis: `H_dry = (H_ar,total − 0.1119 × m_ar) × 100/(100 − m_ar)`, where 0.1119 is the hydrogen mass fraction in water. Use the simpler `H_dry = H_ar,comb × 100/(100 − m_ar)` only if the laboratory confirms that moisture-bound hydrogen has already been excluded. For an air-dried/as-analysed result, use that analytical sample's moisture content. Never subtract moisture hydrogen twice; ask the lab to state the exact convention.
 
 ### System-input-to-shaft efficiency
 
