@@ -3,7 +3,7 @@
 # Project Study 1 — Chapters I–III defense study guide
 
 **Prepared for:** 9 December 2026 proposal defense / final examination  
-**Working manuscript:** `manuscript/revised_proposal.typ` on `defense-ready-chapters-123`, source commit `dc350ce31ab88f59efe1347aad7e9ec358dbe6fa`  
+**Working manuscript:** `manuscript/revised_proposal.typ` on `defense-ready-chapters-123`, source commit `b28645eda8768dcca04e081f17e131fcf47d1fda`  
 **Parent plan:** [#49 — December 9 defense readiness](https://github.com/Afthen/PS1-Research/issues/49)
 
 > This is a learning aid, not a script to memorize. The researchers must understand the reasoning, verify every author-specific statement, and explain the proposal in their own words. Do not claim any fabrication, measurement, facility access, calibration, pilot result, or approval that has not occurred.
