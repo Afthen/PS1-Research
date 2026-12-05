@@ -1,8 +1,10 @@
 # Research-gap validation audit
 
-**Proposal reference date:** 3 December 2026  
+**Proposal reference date:** 5 December 2026  
 **Current status:** RESEARCHER-ESTABLISHED BOUNDED GAP — defend the stated distinction using the documented prior-art audit; do not claim first-ever novelty or assert absence of similar Philippine work.  
-**Working branch:** `research-hardening`
+**Working branch:** `research-hardening` (lifecycle source); proposal-defense work is tracked separately under issue #49 on `defense-ready-chapters-123`
+
+**Historical-record note:** Later dated entries may preserve earlier provisional-gap wording or earlier bibliography counts. Those are snapshots of the decision state when written, not the current decision. The current status is researcher-established bounded gap; no first-ever or national-absence claim is permitted. See the 5 December reconciliation in `quality/manuscript-audit.md` and issue #49.
 
 ## 1. Gap hypothesis under test
 
