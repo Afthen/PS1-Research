@@ -9,6 +9,8 @@
 | Branch | `main` — consolidated baseline |
 | Active development | [`research-hardening`](https://github.com/Afthen/PS1-Research/tree/research-hardening) |
 | Current dashboard | [Open development README](https://github.com/Afthen/PS1-Research/blob/research-hardening/README.md) |
+| Live work queue | [Canonical E-12 integration queue (#47)](https://github.com/Afthen/PS1-Research/issues/47) |
+| Candidate plan | [#46 — Repository E-12 integration queue contract](https://github.com/Afthen/PS1-Research/issues/46) |
 | Research contract | [PROJECT_CONTEXT.md](PROJECT_CONTEXT.md) |
 | Manuscript baseline | [Revised proposal](manuscript/revised_proposal.typ) |
 | Status | Development branch remains unmerged; proposal is not ready for submission |
