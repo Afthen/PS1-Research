@@ -675,7 +675,7 @@ For a rope-brake arrangement, first calculate $tau=(F_1-F_2)r_("eff")$ from the 
 
 Calculate instantaneous shaft power from synchronized measurements, $P_b(t)=tau(t) 2 pi N(t)/60$, and average the product over the accepted steady-state window:
 
-#align(center)[$bar(P)_b=1/Delta t integral_(t_0)^(t_0+Delta t) tau(t) (2 pi N(t)/60) dt$]
+#align(center)[$bar(P)_b=1/Delta t integral_(t_0)^(t_0+Delta t) tau(t) (2 pi N(t)/60) d t$]
 
 Do not substitute the product of separately averaged torque and speed unless their covariance over the window is shown to be negligible for the required uncertainty. Propagate torque and speed uncertainty through the product model, including covariance where material. The same synchronized window must be used for every numerator and denominator input.
 
