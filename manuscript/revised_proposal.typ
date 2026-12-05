@@ -58,7 +58,7 @@
   #text(size: 12pt)[Enriquez, Ernest Jan]
   #text(size: 12pt)[Malgapo, Mark Justin]
   #v(16mm)
-  #text(size: 12pt)[December 2, 2026]
+  #text(size: 12pt)[December 2026]
 ]
 #pagebreak()
 
