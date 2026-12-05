@@ -38,7 +38,7 @@ RQ5 uses the RQ2/RQ3 maps; it is not another experimental factor.
 
 ## 4. The bounded research contribution
 
-Do **not** claim that WCO preheating, WCO burners, waste-oil boilers, or external-combustion steam systems are new. Saputro et al. (2026) is an adjacent diesel/WCO-blend internal-combustion comparator; full methods/tables are inaccessible and its indexed numerical outputs are not used as benchmarks.
+Do **not** claim that WCO preheating, WCO burners, waste-oil boilers, or external-combustion steam systems are new. Saputro et al. (2026) is an adjacent diesel/WCO-blend internal-combustion comparator; full methods/tables are inaccessible and its indexed numerical outputs are not used as benchmarks. Saputra/Yudda (2015) are abstract-only design precedents; Gaitan et al. (2024) is catalogue-only. None is evidence of a verified raw-WCO steam-expander test.
 
 The researchers' bounded contribution is the controlled empirical relationship between measured raw-WCO atomizer-inlet temperature and directly measured brake/shaft-power performance in the specified WCO-fired boiler/steam-expander configuration, with synchronized all-input energy accounting. It is limited to one characterized batch, the selected apparatus, and the tested safe operating envelope. No first-ever or national-absence claim is made.
 
