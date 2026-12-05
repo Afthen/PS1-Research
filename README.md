@@ -19,9 +19,9 @@
 | Core RRL | 8 Philippine/local + 7 international; 56 bibliography entries |
 | Costed partial | ₱12,937.50 known-price non-rheology services + M-145 checks, with 15% reserve; includes only one density sample. Additional pump-inlet/T1–T3 density points, rheometry, and required fuel-circuit validation remain unpriced; not all-in |
 | Latest lifecycle preview | [Compiled PDF](https://github.com/Afthen/PS1-Research/blob/typst-preview/revised_proposal.pdf) — stale for `research-hardening`; see issue #33 |
-| Current defense PDF | [Artifact 15909090635](https://github.com/Afthen/PS1-Research/actions/runs/47465189187/artifacts/15909090635) — 55-page A4 build from the corrected Chapters I–III source |
-| Preview build | The `research-hardening` lifecycle M-184 preview remains stale under [issue #33](https://github.com/Afthen/PS1-Research/issues/33). Separately, the focused defense branch now has a successful current-source build: [run 47465189187](https://github.com/Afthen/PS1-Research/actions/runs/47465189187), source `dc350ce31ab88f59efe1347aad7e9ec358dbe6fa`, 55-page A4 artifact [15909090635](https://github.com/Afthen/PS1-Research/actions/runs/47465189187/artifacts/15909090635). The PDF is not visually reviewed or institutionally format-approved. |
-| Local checks | Defense-branch Typst 0.15.1 compilation passed at exact manuscript commit `dc350ce31ab88f59efe1347aad7e9ec358dbe6fa` (run 47465189187). The build verifies compilation/artifact generation only. Visual review remains locked under issue #22; institutional line spacing, font, margins, and cover rules remain unconfirmed. The separate lifecycle M-184 build remains blocked under issue #33. |
+| Current defense PDF | [Artifact 15909167709](https://github.com/Afthen/PS1-Research/actions/runs/47466693507/artifacts/15909167709) — 55-page A4 build from the corrected Chapters I–III source |
+| Preview build | The `research-hardening` lifecycle M-184 preview remains stale under [issue #33](https://github.com/Afthen/PS1-Research/issues/33). Separately, the focused defense branch now has a successful current-source build: [run 47466693507](https://github.com/Afthen/PS1-Research/actions/runs/47466693507), source `b28645eda8768dcca04e081f17e131fcf47d1fda`, 55-page A4 artifact [15909167709](https://github.com/Afthen/PS1-Research/actions/runs/47466693507/artifacts/15909167709). The PDF is not visually reviewed or institutionally format-approved. |
+| Local checks | Defense-branch Typst 0.15.1 compilation passed at exact manuscript commit `b28645eda8768dcca04e081f17e131fcf47d1fda` (run 47466693507). The build verifies compilation/artifact generation only. Visual review remains locked under issue #22; institutional line spacing, font, margins, and cover rules remain unconfirmed. The separate lifecycle M-184 build remains blocked under issue #33. |
 | Final thesis / integrated research status | **Not ready** — no usable EARIST apparatus; external test facility/partner, safe apparatus, all-in budget, regulatory route, and adviser approval remain next-semester gates |
 
 ## Research contract
@@ -61,7 +61,7 @@
 
 ## Final build validation
 
-The separate `research-hardening` M-184 lifecycle source still lacks a successful current-source build; its runner-allocation failure is tracked under issue #33. The focused `defense-ready-chapters-123` proposal source passed Typst 0.15.1 at run 47465189187 (55-page artifact 15909090635). That defense build does not validate the distinct lifecycle M-184 source. Visual review remains locked under issue #22.
+The separate `research-hardening` M-184 lifecycle source still lacks a successful current-source build; its runner-allocation failure is tracked under issue #33. The focused `defense-ready-chapters-123` proposal source passed Typst 0.15.1 at run 47466693507 (55-page artifact 15909167709). That defense build does not validate the distinct lifecycle M-184 source. Visual review remains locked under issue #22.
 
 ## Working rules
 
