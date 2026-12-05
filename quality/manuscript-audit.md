@@ -1464,3 +1464,17 @@ Two current journal records were examined after the previous source screen. DOI 
 **Result:** The current manuscript has 56 bibliography entries: 49 dated entries in simple author-year form plus entries using `n.d.` and full month/day dates. All 56 have in-text use, including corporate-author aliases (DOST-PCIEERD, DOLE, DOE, PIP, ISO, JCGM, IAPWS, and BAFS). Four apparent misses from the initial automated token scan were resolved by direct source inspection: Çengel (2019) is cited in the background/framework/torque explanation; DOLE (n.d.) is cited in the ventilation discussion; DOLE (2005) is cited in the Rule 1162 amendment discussion; and Republic Act No. 8495 (1998) is cited in the mechanical-design responsibility discussion. The evidence-matrix cross-check found a matching author/year record for all 56 bibliography entries.
 
 **Limit:** This is a presence and cross-reference check only. It does not prove that each cited source supports every nearby sentence or numerical claim. The focused source-support pass on central novelty, WCO properties, comparative results, legal interpretation, LHV methodology, and apparatus/measurement methods remains open under Master Plan #49 / issue #50.
+
+
+## M-188 — Current defense-source lexical regression scan (5 December 2026)
+
+**Scope:** Exact compiled defense source commit `dc350ce31ab88f59efe1347aad7e9ec358dbe6fa` (837 lines after M-186).
+
+**Checks and results:**
+- Placeholder markers (`TODO`, `FIXME`, `TBD`, `XXX`): none found.
+- Obsolete framing that steam itself is the final/primary useful output: none found.
+- Unqualified first-ever/national-absence claims: none found. The only “first-ever”/novelty matches occur in explicit prohibitions or denials.
+- Assertions that facility access, partnership, apparatus availability, or approval have already been secured: none found.
+- Default inferential-statistics commitments (`ANOVA`, p-value/significance, `H0`, `H1`): none found. One methodology passage explicitly says inferential statistics do not replace physical calculations and rejects population-level significance claims.
+
+**Limit:** This is a lexical regression scan, not a substitute for semantic review, researcher comprehension, source authentication, or technical validation. The manuscript remains a proposal; no fabrication, measurement, facility access, calibration, pilot result, or approval is implied.
