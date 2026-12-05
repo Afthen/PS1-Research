@@ -66,6 +66,37 @@ These requirements specialize the core rules; the current detailed research deci
 - Describe PRs with the invariant changed, the narrow scope, exact verification, and unresolved limitations. Re-read the relevant documents and inspect the exact PR head before declaring completion.
 - Run targeted checks during iteration and the full relevant verification gate at the phase boundary. Preserve counterexamples and failures; never weaken checks to obtain a pass.
 
+## 7.1 E-12 — Canonical integration work queue
+
+The canonical live work queue is the branch-independent GitHub Issue **[WORK QUEUE] - Canonical E-12 integration slot and candidate register** ([issue #47](https://github.com/Afthen/PS1-Research/issues/47)). It is the sole authority for the repository's active-integration-slot designation and current candidate queue states. Update that issue body in place; do not create a competing queue in a repository file, branch, dashboard, or project-context document. The root `README.md` may link to the queue and candidate `[MASTER PLAN]` roots as a read-only index only. This queue issue is non-owning and is not a parent plan.
+
+### Candidate registration and required fields
+
+- Every independently mergeable candidate gets exactly one `[MASTER PLAN]` issue before implementation, following M-05. Register that root in the queue before implementation proceeds. The candidate root owns its own four-field scope/invariants/dependencies/exit criteria; the queue does not duplicate its plan.
+- Each queue row must identify: Master Plan issue; PR URL/number (or `Not opened yet`); branch and intended target/base; candidate status; exact current branch/PR head SHA (or `Not created yet`); and one concise blocker or next permitted transition. Keep the global slot field separate from the candidate rows.
+- Allowed status values:
+  - `focused` — implementation is underway on an isolated branch; no PR is being finalized.
+  - `draft` — a draft PR exists and is not in the active integration slot.
+  - `queued` — an open non-draft PR exists but has not been selected for final integration.
+  - `blocked` — an identified dependency, decision, failed check, or unavailable prerequisite prevents progress; record the specific unblock condition.
+  - `active-integration` — the sole candidate selected for final integration sequencing and merge preparation.
+  - `merged` — terminal status after its PR is merged.
+  - `withdrawn` — terminal status after the candidate/PR is closed or abandoned. Preserve its row as provenance.
+- New candidates start as `focused`; this does not select or occupy the integration slot. On PR creation, record its actual URL, base, and head SHA and set `draft` or `queued` according to GitHub's actual PR state. Do not infer status from branch naming.
+
+### Single-slot designation and transitions
+
+- The queue has exactly one global field: `Active integration candidate: None` or a single linked candidate/PR identifier. `None` is valid and is the default. Exactly one row may have status `active-integration`, and it must match the global field; every other row must be non-active.
+- An open branch/PR becomes `active-integration` only after deliberate selection for the final-integration slot. Before selection, verify its declared dependencies, compare its branch with the then-current target branch, confirm the PR's actual base, inspect the exact current head SHA, and record those facts in the queue. Confirm the slot is empty. Never promote automatically because a PR was opened, checks passed, review began, a branch name looks ready, or it is next in queue order.
+- To select a successor while another candidate is active, first edit the queue to demote/release the current candidate to the status that reflects its actual state and clear the global slot. Re-fetch the queue. Only then revalidate the successor's dependencies/base/head and make a separate queue edit that designates it active. Never overlap two active designations.
+- While a candidate is active, keep its branch, PR base, and exact head SHA current in the queue as the candidate changes. Recheck dependencies/base and exact head before final integration verification or merge preparation. If readiness is lost, release/demote the candidate before another can be selected.
+- Release the slot when the candidate is merged, closed/withdrawn, or explicitly returned to focused/queued/draft/blocked work. Record `merged` or `withdrawn` when terminal; do not erase historical rows. No successor is promoted automatically.
+- Queue designation is not approval to merge, push to the default branch, enable auto-merge, change workflows/rules/settings/permissions, alter standing approvals, or perform external actions. I-10 remains controlling and requires its own direct owner authorization.
+
+### Verification and maintenance
+
+Before and after each queue transition, fetch the current queue body, apply a minimal in-place edit, then re-fetch and verify that (1) the global field names zero or one candidate, (2) at most one row is `active-integration`, (3) that row matches the global field, and (4) its branch/base/head and status are consistent with the actual GitHub branch and PR. Check for new owner instructions before final integration or merge activity. Do not change the owner-edited-only Standing Approvals section as part of queue maintenance.
+
 ## 8. Standing Approvals (Owner-Edited Only)
 
 No standing approvals are currently recorded. The agent must not add or modify entries in this section.
