@@ -669,7 +669,7 @@ For each reported measurand $y=f(x_1, x_2, ..., x_n)$, determine the combined st
 
 For a reaction-arm arrangement, $tau=F r_("perp")$. Its combined variance is:
 
-#align(center)[$u_c^2(tau)=r_("perp")^2 u^2(F)+F^2 u^2(r_("perp"))+2F r_("perp") cov(F,r_("perp"))$]
+#align(center)[$u_c^2(tau)=r_("perp")^2 u^2(F)+F^2 u^2(r_("perp"))+2F r_("perp") upright("cov")(F,r_("perp"))$]
 
 For a rope-brake arrangement, first calculate $tau=(F_1-F_2)r_("eff")$ from the two calibrated force measurements and the measured effective radius, then propagate the uncertainty of both force channels, radius, and their material covariances through that model. Include alignment, zero drift, hysteresis, resolution, repeatability, and calibration uncertainty in the applicable force-channel budgets.
 
@@ -683,11 +683,11 @@ For each fuel stream, calculate its chemical-energy input rate as $dot(E)_(f,j)=
 
 For the efficiency ratio $eta=bar(P)_b/dot(E)_(in)$, the first-order combined variance, when the ratio model is adequately linear over the input uncertainty range, is:
 
-#align(center)[$u_c^2(eta)=u_c^2(bar(P)_b)/dot(E)_(in)^2+bar(P)_b^2 u_c^2(dot(E)_(in))/dot(E)_(in)^4-2 bar(P)_b cov(bar(P)_b,dot(E)_(in))/dot(E)_(in)^3$]
+#align(center)[$u_c^2(eta)=u_c^2(bar(P)_b)/dot(E)_(in)^2+bar(P)_b^2 u_c^2(dot(E)_(in))/dot(E)_(in)^4-2 bar(P)_b upright("cov")(bar(P)_b,dot(E)_(in))/dot(E)_(in)^3$]
 
 Multiply the standard uncertainty by 100 when reporting efficiency in percent. If the ratio or any LHV basis-conversion model is materially nonlinear over the input uncertainty range, use Monte Carlo propagation or the higher-order treatment required by JCGM 100:2008 and its 2026 amendment. Report the model, input distributions, correlations, number of trials, convergence check, and resulting coverage interval for a Monte Carlo result. Report expanded uncertainty $U=k u_c$ only with the selected coverage probability and a justified coverage factor; do not assume that $k=2$ automatically gives approximately 95% coverage when the effective degrees of freedom or distribution do not support it.
 
-For two treatment results, calculate the uncertainty of their difference using $u_c^2(Delta P)=u_c^2(P_1)+u_c^2(P_2)-2 cov(P_1,P_2)$, and apply the same covariance-aware approach to efficiency differences. Shared calibration components may correlate the treatment results. For the maximum-power response, identify the highest mean shaft power among the valid tested load points and report the uncertainty of each candidate point. If uncertainty intervals for neighboring candidate points overlap materially, describe the observed maximum as unresolved between those points rather than claiming a uniquely identified optimum. This uncertainty comparison does not replace the predeclared safe operating envelope or justify extrapolation beyond tested loads.
+For two treatment results, calculate the uncertainty of their difference using $u_c^2(Delta P)=u_c^2(P_1)+u_c^2(P_2)-2 upright("cov")(P_1,P_2)$, and apply the same covariance-aware approach to efficiency differences. Shared calibration components may correlate the treatment results. For the maximum-power response, identify the highest mean shaft power among the valid tested load points and report the uncertainty of each candidate point. If uncertainty intervals for neighboring candidate points overlap materially, describe the observed maximum as unresolved between those points rather than claiming a uniquely identified optimum. This uncertainty comparison does not replace the predeclared safe operating envelope or justify extrapolation beyond tested loads.
 
 == Reliability, Validity, and Quality Control
 
