@@ -6,7 +6,9 @@
 
 | Item | Current state |
 |---|---|
-| Working branch | `research-hardening` — lifecycle development branch; not merged |\n| December 9 defense candidate | [Master Plan #49](https://github.com/Afthen/PS1-Research/issues/49) — Chapters I–III proposal defense; Sunday 6 Dec, 20:00 PHT handoff |\n| Defense working branch | [`defense-ready-chapters-123`](https://github.com/Afthen/PS1-Research/tree/defense-ready-chapters-123) — separate, focused proposal branch; not merged |
+| Working branch | `research-hardening` — lifecycle development branch; not merged |
+| December 9 defense candidate | [Master Plan #49](https://github.com/Afthen/PS1-Research/issues/49) — Chapters I–III proposal defense; Sunday 6 Dec, 20:00 PHT handoff |
+| Defense working branch | [`defense-ready-chapters-123`](https://github.com/Afthen/PS1-Research/tree/defense-ready-chapters-123) — separate, focused proposal branch; not merged |
 | Baseline | `main`; [PR #1](https://github.com/Afthen/PS1-Research/pull/1) consolidated baseline |
 | Research contract | [PROJECT_CONTEXT.md](PROJECT_CONTEXT.md) |
 | Execution plan | [Master plan](quality/master-execution-plan.md) |
