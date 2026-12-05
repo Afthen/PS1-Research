@@ -8,7 +8,7 @@
 |---|---|
 | Working branch | `research-hardening` — lifecycle development branch; not merged |
 | December 9 defense candidate | [Master Plan #49](https://github.com/Afthen/PS1-Research/issues/49) — Chapters I–III proposal defense; Sunday 6 Dec, 20:00 PHT handoff |
-| Defense readiness | **In progress** — source build and text checks pass; focused source-support, official-format confirmation, and researcher comprehension/review remain before handoff |
+| Defense readiness | **In progress** — bounded source-support and current-source build checks pass; official course-template confirmation, researcher comprehension, and the explicit manuscript-lock decision for visual review remain before handoff |
 | Defense working branch | [`defense-ready-chapters-123`](https://github.com/Afthen/PS1-Research/tree/defense-ready-chapters-123) — separate, focused proposal branch; not merged |
 | Baseline | `main`; [PR #1](https://github.com/Afthen/PS1-Research/pull/1) consolidated baseline |
 | Research contract | [PROJECT_CONTEXT.md](PROJECT_CONTEXT.md) |
