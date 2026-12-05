@@ -8,6 +8,7 @@
 |---|---|
 | Working branch | `research-hardening` — lifecycle development branch; not merged |
 | December 9 defense candidate | [Master Plan #49](https://github.com/Afthen/PS1-Research/issues/49) — Chapters I–III proposal defense; Sunday 6 Dec, 20:00 PHT handoff |
+| Defense readiness | **In progress** — source build and text checks pass; focused source-support, official-format confirmation, and researcher comprehension/review remain before handoff |
 | Defense working branch | [`defense-ready-chapters-123`](https://github.com/Afthen/PS1-Research/tree/defense-ready-chapters-123) — separate, focused proposal branch; not merged |
 | Baseline | `main`; [PR #1](https://github.com/Afthen/PS1-Research/pull/1) consolidated baseline |
 | Research contract | [PROJECT_CONTEXT.md](PROJECT_CONTEXT.md) |
@@ -21,7 +22,7 @@
 | Current defense PDF | [Artifact 15909090635](https://github.com/Afthen/PS1-Research/actions/runs/47465189187/artifacts/15909090635) — 55-page A4 build from the corrected Chapters I–III source |
 | Preview build | The `research-hardening` lifecycle M-184 preview remains stale under [issue #33](https://github.com/Afthen/PS1-Research/issues/33). Separately, the focused defense branch now has a successful current-source build: [run 47465189187](https://github.com/Afthen/PS1-Research/actions/runs/47465189187), source `dc350ce31ab88f59efe1347aad7e9ec358dbe6fa`, 55-page A4 artifact [15909090635](https://github.com/Afthen/PS1-Research/actions/runs/47465189187/artifacts/15909090635). The PDF is not visually reviewed or institutionally format-approved. |
 | Local checks | Defense-branch Typst 0.15.1 compilation passed at exact manuscript commit `dc350ce31ab88f59efe1347aad7e9ec358dbe6fa` (run 47465189187). The build verifies compilation/artifact generation only. Visual review remains locked under issue #22; institutional line spacing, font, margins, and cover rules remain unconfirmed. The separate lifecycle M-184 build remains blocked under issue #33. |
-| Submission status | **Not ready** — no usable EARIST apparatus; external test facility/partner, safe apparatus, all-in budget, regulatory route, and adviser approval remain open |
+| Final thesis / integrated research status | **Not ready** — no usable EARIST apparatus; external test facility/partner, safe apparatus, all-in budget, regulatory route, and adviser approval remain next-semester gates |
 
 ## Research contract
 
