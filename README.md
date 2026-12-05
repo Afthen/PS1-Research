@@ -14,6 +14,7 @@
 | Execution plan | [Master plan](quality/master-execution-plan.md) |
 | Traceability | [Research traceability matrix](quality/research-traceability-matrix.md) — problem/gap to RQs, objectives, measurements, calculations, conclusions, and external gates |
 | Manuscript | [Revised Chapters I–III](manuscript/revised_proposal.typ) |
+| Defense study material | [Quick reference](quality/defense-quick-reference.md) · [Full study guide](quality/defense-study-guide.md) · [27-question adversarial register](quality/adversarial-defense-readiness.md) |
 | Core RRL | 8 Philippine/local + 7 international; 56 bibliography entries |
 | Costed partial | ₱12,937.50 known-price non-rheology services + M-145 checks, with 15% reserve; includes only one density sample. Additional pump-inlet/T1–T3 density points, rheometry, and required fuel-circuit validation remain unpriced; not all-in |
 | Latest lifecycle preview | [Compiled PDF](https://github.com/Afthen/PS1-Research/blob/typst-preview/revised_proposal.pdf) — stale for `research-hardening`; see issue #33 |
