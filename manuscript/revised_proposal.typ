@@ -205,7 +205,7 @@ Specifically, the study will seek to answer the following questions:
 
 == Engineering Performance-Mapping Framework
 
-The study does not propose formal null/alternative hypotheses or population-level inference. It is a configuration-specific experimental engineering performance-mapping study. For the tested WCO batch and validated operating envelope, construct empirical maps $P_b = f(T_(in), L)$ and $eta_("sys") = g(T_(in), L)$ from synchronized measurements, where $T_(in)$ is the achieved bulk WCO temperature immediately upstream of the atomizer and $L$ is the measured brake-load/torque condition. These maps characterize the apparatus response across temperature and load, identify the highest valid sustained shaft-power point and corresponding system-input-to-shaft efficiency, and define the tested safe operating envelope. The analysis is based on thermodynamic and mechanical balances, independent-run observations, repeatability, measurement uncertainty, and practical differences; it does not infer a population-level effect.
+The study does not propose formal null/alternative hypotheses or population-level inference. It is a configuration-specific experimental engineering performance-mapping study. For the tested WCO batch and validated operating envelope, construct empirical maps $P_b = f(T_("in"), L)$ and $eta_("sys") = g(T_("in"), L)$ from synchronized measurements, where $T_("in")$ is the achieved bulk WCO temperature immediately upstream of the atomizer and $L$ is the measured brake-load/torque condition. These maps characterize the apparatus response across temperature and load, identify the highest valid sustained shaft-power point and corresponding system-input-to-shaft efficiency, and define the tested safe operating envelope. The analysis is based on thermodynamic and mechanical balances, independent-run observations, repeatability, measurement uncertainty, and practical differences; it does not infer a population-level effect.
 
 == Objectives of the Study
 
@@ -639,7 +639,7 @@ If steam is fully condensed and weighed after the expander, collected condensate
 
 For a preliminary steam-side enthalpy-rise indicator relative to the boiler-feedwater state, the following may be calculated:
 
-#align(center)[$dot(E)_(s,rel) = dot(m)_s (h_s - h_("fw"))$]
+#align(center)[$dot(E)_("s,rel") = dot(m)_s (h_s - h_("fw"))$]
 
 where $h_s$ is steam specific enthalpy at the measured expander-inlet pressure, temperature, and quality or superheat condition, and $h_("fw")$ is feedwater specific enthalpy immediately before entering the boiler. This is a net feedwater-to-expander-inlet enthalpy-rise indicator; it reflects the measured state after any intervening steam-line pressure drop or heat loss and is not a boiler-only heat-transfer rate. Use steam mass flow in kg/s and enthalpy in kJ/kg to obtain kW; if mass flow is recorded in kg/h, divide kJ/h by 3600.
 
