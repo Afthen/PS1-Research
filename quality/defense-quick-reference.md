@@ -4,7 +4,7 @@
 
 **Defense:** 9 December 2026  
 **Working handoff target:** Sunday, 6 December 2026, 20:00 PHT  
-**Manuscript source:** `manuscript/revised_proposal.typ`, commit `dc350ce31ab88f59efe1347aad7e9ec358dbe6fa`  
+**Manuscript source:** `manuscript/revised_proposal.typ`, commit `b28645eda8768dcca04e081f17e131fcf47d1fda`  
 **Full study guide:** [defense-study-guide.md](defense-study-guide.md)  
 **Master Plan:** [Issue #49](https://github.com/Afthen/PS1-Research/issues/49)
 
