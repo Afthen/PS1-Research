@@ -1,11 +1,11 @@
 # RRL balance and source-pursuit audit
 
-**Proposal reference date:** 3 December 2026  
+**Proposal reference date:** 5 December 2026  
 **Ten-year cutoff:** 2 December 2016 inclusive  
 **Year-only rule:** Include 2017 onward; exclude 2016 and earlier.  
 **Current Chapter II:** 8 Philippine/local studies or reports and 7 international studies.  
 **Current manuscript bibliography:** 56 entries.  
-**Status:** Lean-source gate applied. Only sources whose full text or sufficiently detailed technical content was inspected and which materially support the problem, feedstock, design, variables, methods, measurements, performance comparison, or gap remain in the core RRL.
+**Status:** Lean-source gate applied. Only sources whose full text or sufficiently detailed technical content was inspected and which materially support the problem, feedstock, design, variables, methods, measurements, performance comparison, or gap remain in the core RRL. Historical entries below may record earlier bibliography counts and gap dispositions; use this current header, the current 56-entry manuscript, and the 5 December researcher-established gap decision as the present state.
 
 ## Counting and inclusion rules
 
