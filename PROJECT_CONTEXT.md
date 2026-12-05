@@ -659,3 +659,8 @@ A source-level calculation audit found that the previous as-received hydrogen co
 ### 2026-12-05 — M-187: citation-presence cross-check for defense source
 
 The exact defense-branch manuscript source commit `dc350ce31ab88f59efe1347aad7e9ec358dbe6fa` (blob `f9a4b72b1bc3029dbe26487fbbbecb83cdaa7f6a`) contains 56 bibliography entries. A fresh author/year and institutional-alias scan plus direct resolution of the four apparent automated false negatives (Çengel 2019, DOLE n.d., DOLE 2005, and Republic Act No. 8495 1998) confirms all 56 have in-text use. Every bibliography entry also has a matching record in `quality/claim-evidence-matrix.md`. This closes presence/orphan checking only; it does not prove sentence-level support for every claim. Focused support review remains open under defense issue #50. See M-187 in `quality/manuscript-audit.md` and the 5 December recheck in `quality/citation-audit.md`.
+
+
+### 2026-12-05 — M-188: defense-source lexical regression scan
+
+Re-scanned the exact compiled defense source commit `dc350ce31ab88f59efe1347aad7e9ec358dbe6fa` (837 lines). No TODO/FIXME/TBD/XXX placeholders, obsolete steam-as-final-useful-output framing, unqualified first-ever/national-absence claims, or false assertions of secured facility access/approval were found. No default ANOVA/p-value/statistical-significance/H0/H1 commitment was found; the methodology explicitly rejects population-level inference. This is a lexical check only, not semantic or physical validation. See M-188 in `quality/manuscript-audit.md`.
