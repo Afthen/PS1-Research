@@ -60,7 +60,7 @@
 
 ## Final build validation
 
-Typst 0.15.1 validation is **authorized but not yet passed** (issue #33). The current M-184 run failed before runner allocation; no compiler step ran. Once a hosted runner is available, use `bash scripts/check-typst.sh`, compile every Typst source, and verify exact source/blob parity before publishing a preview. Visual review remains locked under issue #22.
+The separate `research-hardening` M-184 lifecycle source still lacks a successful current-source build; its runner-allocation failure is tracked under issue #33. The focused `defense-ready-chapters-123` proposal source passed Typst 0.15.1 at run 47465189187 (55-page artifact 15909090635). That defense build does not validate the distinct lifecycle M-184 source. Visual review remains locked under issue #22.
 
 ## Working rules
 
