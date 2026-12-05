@@ -1453,3 +1453,14 @@ Two current journal records were examined after the previous source screen. DOI 
 **Verification:** The Chapter III equation and narrative, engineering calculation note, methodology recommendation, source-to-claim limitation, and defense study guide were updated. The manuscript has not yet been rebuilt after this correction; a successful build and exact-source artifact are still required. Laboratory suitability and the actual hydrogen reporting convention remain unverified and must be confirmed before any numeric LHV is calculated.
 
 **Defense consequence:** If asked how LHV will be determined, explain that HHV is measured by a suitable calorimetric method, then converted only after the lab confirms the exact hydrogen/moisture/ash basis. Do not quote a numeric LHV or efficiency before the actual WCO batch is characterized.
+
+
+## M-187 — Current defense-branch citation-presence and evidence-matrix cross-check (5 December 2026)
+
+**Status:** Complete for citation presence and matrix linkage; sentence-level source support remains a separate live task.
+
+**Scope:** Exact Chapters I–III source commit `dc350ce31ab88f59efe1347aad7e9ec358dbe6fa` (manuscript blob `f9a4b72b1bc3029dbe26487fbbbecb83cdaa7f6a`), bibliography, in-text author–date citations, and `quality/claim-evidence-matrix.md`.
+
+**Result:** The current manuscript has 56 bibliography entries: 49 dated entries in simple author-year form plus entries using `n.d.` and full month/day dates. All 56 have in-text use, including corporate-author aliases (DOST-PCIEERD, DOLE, DOE, PIP, ISO, JCGM, IAPWS, and BAFS). Four apparent misses from the initial automated token scan were resolved by direct source inspection: Çengel (2019) is cited in the background/framework/torque explanation; DOLE (n.d.) is cited in the ventilation discussion; DOLE (2005) is cited in the Rule 1162 amendment discussion; and Republic Act No. 8495 (1998) is cited in the mechanical-design responsibility discussion. The evidence-matrix cross-check found a matching author/year record for all 56 bibliography entries.
+
+**Limit:** This is a presence and cross-reference check only. It does not prove that each cited source supports every nearby sentence or numerical claim. The focused source-support pass on central novelty, WCO properties, comparative results, legal interpretation, LHV methodology, and apparatus/measurement methods remains open under Master Plan #49 / issue #50.
