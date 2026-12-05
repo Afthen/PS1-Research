@@ -5,9 +5,9 @@
 **Purpose:** Track the actual Project Study 1 final-exam deliverable: a coherent, evidence-backed, defensible proposal consisting of Chapters I–III for the 9 December 2026 defense.  
 **Working handoff target:** Sunday, 6 December 2026, 20:00 Asia/Manila.  
 **Proposal source:** `manuscript/revised_proposal.typ` on `defense-ready-chapters-123`.  
-**Current compiled source commit:** `7e0b31f8d3864dd62fb012a0d9abf62ee656278a`.  
-**Manuscript blob:** `78c8f62d8571d8c9b14072f56ae96fdbcadc0262`.  
-**Typst validation:** [run 47464349564](https://github.com/Afthen/PS1-Research/actions/runs/47464349564) passed with Typst 0.15.1; compiled PDF artifact [15908417630](https://github.com/Afthen/PS1-Research/actions/runs/47464349564/artifacts/15908417630). This confirms compilation and artifact generation for exact source commit `7e0b31f8d3864dd62fb012a0d9abf62ee656278a` only. The resulting PDF is 55 pages, A4; this is metadata/compile evidence, not a page-by-page visual review. The latest source restores normal Typst word spacing (`text.spacing: 100%`); the official course/institution line-spacing, font, margin, and cover requirements are still unconfirmed. Visual inspection remains locked under issue #22.  
+**Current compiled source commit:** `dc350ce31ab88f59efe1347aad7e9ec358dbe6fa`.  
+**Manuscript blob:** `f9a4b72b1bc3029dbe26487fbbbecb83cdaa7f6a`.  
+**Typst validation:** [run 47465189187](https://github.com/Afthen/PS1-Research/actions/runs/47464349564) passed with Typst 0.15.1; compiled PDF artifact [15909090635](https://github.com/Afthen/PS1-Research/actions/runs/47464349564/artifacts/15908417630). This confirms compilation and artifact generation for exact source commit `7e0b31f8d3864dd62fb012a0d9abf62ee656278a` only. The resulting PDF is 55 pages, A4; this is metadata/compile evidence, not a page-by-page visual review. The latest source restores normal Typst word spacing (`text.spacing: 100%`); the official course/institution line-spacing, font, margin, and cover requirements are still unconfirmed. Visual inspection remains locked under issue #22.  
 **Parent:** [Master Plan #49](https://github.com/Afthen/PS1-Research/issues/49).
 
 ## 1. Completion standard
