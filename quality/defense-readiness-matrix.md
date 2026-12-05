@@ -5,9 +5,9 @@
 **Purpose:** Track the actual Project Study 1 final-exam deliverable: a coherent, evidence-backed, defensible proposal consisting of Chapters I–III for the 9 December 2026 defense.  
 **Working handoff target:** Sunday, 6 December 2026, 20:00 Asia/Manila.  
 **Proposal source:** `manuscript/revised_proposal.typ` on `defense-ready-chapters-123`.  
-**Current compiled source commit:** `289a05c69b74fa62f263bfa75be467ff6f657092`.  
-**Manuscript blob:** `791cdf670cb07130398754c9a02713c4106cf9ca`.  
-**Typst validation:** [run 47463277016](https://github.com/Afthen/PS1-Research/actions/runs/47463277016) passed with Typst 0.15.1; compiled PDF artifact [15907712965](https://github.com/Afthen/PS1-Research/actions/runs/47463277016/artifacts/15907712965). This confirms source compilation and artifact generation only; visual inspection remains locked under issue #22.  
+**Current compiled source commit:** `8f946acb582ec537d1e000cd3fefca23a81ae89f`.  
+**Manuscript blob:** `c28551fb38d9143fe3be19a9e01772ecc657c06a`.  
+**Typst validation:** [run 47463750611](https://github.com/Afthen/PS1-Research/actions/runs/47463277016) passed with Typst 0.15.1; compiled PDF artifact [15908532383](https://github.com/Afthen/PS1-Research/actions/runs/47463277016/artifacts/15907712965). This confirms current-source compilation and artifact generation only. The resulting PDF is 55 pages, A4; this is metadata/compile evidence, not a page-by-page visual review. The latest source restores normal Typst word spacing (`text.spacing: 100%`); the official course/institution line-spacing, font, margin, and cover requirements are still unconfirmed. Visual inspection remains locked under issue #22.  
 **Parent:** [Master Plan #49](https://github.com/Afthen/PS1-Research/issues/49).
 
 ## 1. Completion standard
