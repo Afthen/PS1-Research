@@ -2,7 +2,7 @@
 
 > **Purpose:** This is the repository's maintained working context for future conversations and agents. It is a reconciled project-state document, **not a verbatim chat transcript and not an append-only history**. The latest explicit researcher decisions and verified repository artifacts take precedence over older discussion.
 
-**Last reconciled:** 2026-12-06  
+**Last reconciled:** 2026-12-07  
 **Repository:** [Afthen/PS1-Research](https://github.com/Afthen/PS1-Research)  
 **Active lifecycle development branch:** `research-hardening` at `bc85e7f3611f20f9f66295ac6b399439a309b40b`, based on the shared project history and containing the post-PR-55 defense integration plus PR #58 documentation reconciliation. The defense source branch `defense-ready-chapters-123` is preserved at `e6fdb31e0610ec35c15b8da2c7da17e7a2273405`.  
 **Baseline consolidation PR:** [PR #1 — merged](https://github.com/Afthen/PS1-Research/pull/1)  
@@ -11,7 +11,7 @@
 
 ---
 
-## Latest reconciliation — 6 December 2026
+## Latest reconciliation — 7 December 2026
 
 - **Branch integration:** PR #55 merged `defense-ready-chapters-123` into `research-hardening` at merge commit `ff8a74bdefdde5af478321f7e02559ffa0890d45`. Its first parent is the lifecycle base `4e13e9ab65c36c8d9cc197b97675c9cf47eb0a08`; its second parent is the defense source `e6fdb31e0610ec35c15b8da2c7da17e7a2273405`. PR #58 then merged the dashboard/context/branch-inventory reconciliation into `research-hardening` at `bc85e7f3611f20f9f66295ac6b399439a309b40b`. PR #48 merged the E-12 queue contract into `main` at `90a4cc50397d0f4014da42acab37bdbb829236ca`; this was a documentation-only 2-file diff. The defense and documentation source refs are preserved at their original SHAs. `main` is now at `90a4cc50397d0f4014da42acab37bdbb829236ca`.
 - **Current manuscript/build:** the consolidated source manuscript blob is `07aeacd9431dc54432f56805ab3a38220694cc7b`. Pinned Typst 0.15.1 build [run 47669085327](https://github.com/Afthen/PS1-Research/actions/runs/47669085327) compiled every Typst source with `bash scripts/check-typst.sh`, uploaded artifact [15995509646](https://github.com/Afthen/PS1-Research/actions/runs/47669085327/artifacts/15995509646), and successfully published the generated preview. Artifact ZIP size: 368,199 bytes; digest `sha256:04ed42ba808cb3da003e9025f799af376e4f34fac798f74cbc18c720d391a838`.
@@ -20,7 +20,7 @@
 - **Defense handoff:** [Master Plan #49](https://github.com/Afthen/PS1-Research/issues/49) remains open because the 6 December 20:00 PHT handoff target elapsed without evidence of researcher receipt, manuscript lock, institutional template/rubric confirmation, or team comprehension. Build and study-guide existence do not prove those human gates.
 - **Research lifecycle:** the central paper/machine boundary remains Approach A/Approach B, one traceable characterized WCO batch, atomizer-inlet WCO temperature as the sole candidate independent variable, direct mechanical shaft power as primary outcome, and system-input-to-shaft efficiency as secondary outcome. Facility access, WCO characterization, apparatus selection, calibration, safety review, fabrication, pilot testing, and regulatory approvals remain next-semester gates under issue #15 and the lifecycle plan.
 - **Visual-review boundary:** no PDF page/layout inspection or visual correction was performed. The explicit researcher-controlled manuscript lock under issue #22 remains in force. Compilation and preview publication are not visual review, institutional-format acceptance, technical validation, or physical safety approval.
-- **Branch accounting:** ten long-lived project refs are inventoried in `quality/branch-reconciliation.md`; `docs/post-merge-reconciliation` and `docs/post-integration-branch-audit` are temporary execution refs and are tracked separately. Preserve provenance; no branch deletion/archive is authorized.
+- **Branch accounting and promotion:** the live branch search returned 12 refs: ten retained project/provenance refs and two temporary documentation-execution refs. Exact retained heads and current comparisons are reconciled in `quality/branch-reconciliation.md`. `research-hardening` is at `bc85e7f...` and compares to `main` (`90a4cc5...`) as 3021 ahead / 14 behind across 32 changed paths. Do not merge it wholesale: the delta mixes the proposal manuscript, engineering/quality records, scripts, dashboard/context, and a Typst workflow change. The recommendation is selective reviewed promotion after researcher confirmation of the proposal baseline; workflow changes remain a separate I-10 gate. Preserve all refs; no branch deletion/archive is authorized.
 
 ## Defense-source audit detail — 5 December 2026 (pre-integration snapshot)
 
