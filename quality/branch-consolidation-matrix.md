@@ -2,9 +2,10 @@
 
 **Parent:** [Master Plan #64](https://github.com/Afthen/PS1-Research/issues/64)  
 **Source ref:** `research-hardening` at `753490bb1394fd19476c86b770b9208629811a78`  
-**Target baseline:** `main` at `67b59cc7cb9827fc6123e701d0bba538b72617d7`  
+**Original target baseline:** `main` at `67b59cc7cb9827fc6123e701d0bba538b72617d7`  
+**Post-integration target:** `main` at `58a10fc7be7d7016253acf6f33212377886b48a2`  
 **Integration result:** PR #66 squash-merged to `main` at `58a10fc7be7d7016253acf6f33212377886b48a2`  
-**Comparison:** 3,038 commits ahead / 16 behind / 32 changed paths; merge base `c4e8afa4b15171b5da2e371f9a20043e3a433278`.
+**Commit-graph comparison after squash integration:** 3,038 commits ahead / 17 behind / 32 merge-base paths; merge base `c4e8afa4b15171b5da2e371f9a20043e3a433278`.
 
 ## Disposition rule
 
@@ -24,7 +25,7 @@ The current content tree was transferred by PR #66; do not merge the divergent c
 | 8 | `quality/README.md` | Short index | Current index | **Integrated + reconciled** | Adds current quality records and corrects branch inventory references. |
 | 9 | `quality/adversarial-defense-readiness.md` | Absent | Added | **Integrated** | Defense question register; does not prove researcher comprehension. |
 | 10 | `quality/authorship-audit.md` | Absent | Added | **Integrated** | Text-only prose/authorship audit; not an AI-detector score or authorship certification. |
-| 11 | `quality/branch-reconciliation.md` | Absent | Prior audit | **Integrated + disposition reconciled** | Must reflect current 13-ref inventory, current comparison, and consolidation policy rather than recommending permanent parallel development. |
+| 11 | `quality/branch-reconciliation.md` | Absent | Prior audit | **Integrated + disposition reconciled** | Must reflect 13 pre-existing legacy/provenance refs, current comparison, and consolidation policy rather than recommending permanent parallel development. |
 | 12 | `quality/citation-audit.md` | Older audit | Expanded audit | **Integrated** | Current citation verification and evidence limits. |
 | 13 | `quality/claim-evidence-matrix.md` | Older matrix | Expanded matrix | **Integrated** | Current claim-to-source support and limitations. |
 | 14 | `quality/defense-quick-reference.md` | Absent | Added | **Integrated** | Defense recall sheet; researcher receipt remains unverified. |
@@ -34,7 +35,7 @@ The current content tree was transferred by PR #66; do not merge the divergent c
 | 18 | `quality/gap-validation-audit.md` | Absent | Added | **Integrated** | Bounded gap/prior-art audit with explicit inaccessible-source limitations. |
 | 19 | `quality/issue-inbox-protocol.md` | Absent | Added | **Integrated** | GitHub issue correspondence procedure; local rules remain governed by `AGENTS.md` / `CORE_RULES.md`. |
 | 20 | `quality/manuscript-audit.md` | Earlier audit | Expanded audit | **Integrated** | Current manuscript audit and dated findings; preserves bounded verification claims. |
-| 21 | `quality/master-execution-plan.md` | Absent | Added | **Promote + update branch metadata** | Lifecycle plan remains the detailed execution record; historical branch-specific entries are retained as history. |
+| 21 | `quality/master-execution-plan.md` | Absent | Added | **Integrated + branch metadata updated** | Lifecycle plan remains the detailed execution record; historical branch-specific entries are retained as history. |
 | 22 | `quality/methodology-recommendations.md` | Absent | Added | **Integrated** | Selected methods, candidate approaches, and applicability cautions; final facility-specific validation remains open. |
 | 23 | `quality/progress-log.md` | Absent | Added | **Integrated** | Chronological provenance log; retain as history, do not rewrite dated entries to conceal old branch usage. |
 | 24 | `quality/provenance-register.md` | Absent | Added | **Integrated** | Records original inputs and evidence classes; preserves provenance. |
