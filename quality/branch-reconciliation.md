@@ -36,7 +36,7 @@ No branch is deleted or archived by this audit. Deletion, force-push, or history
 | Branch | Verified state | Purpose | Disposition |
 |---|---|---|---|
 | `docs/post-merge-reconciliation` | `1d158a32620841134e2fce27701493ccf5845108`; exact source head restored | PR #58 source branch for the dashboard/context/branch-inventory reconciliation, merged into `research-hardening` at `bc85e7f...`. | Preserve while audit records refer to it; no deletion approval. |
-| `docs/post-integration-branch-audit` | Eight commits ahead of `research-hardening` at `bc85e7f...`, zero behind at the final audit PR head; exact head is recorded in PR #61. | Executes child plan #60; updates this audit and reconciles the current dashboard/context facts. | Temporary execution ref; preserve until its PR and parent reconciliation are complete. |
+| `docs/post-integration-branch-audit` | Ahead of `research-hardening` at `bc85e7f...` with zero behind; exact head and ahead count are recorded in PR #61. | Executes child plan #60; updates this audit and reconciles the current dashboard/context facts. | Temporary execution ref; preserve until its PR and parent reconciliation are complete. |
 | `docs/main-dashboard-reconcile` | One commit ahead of `main` at `90a4cc5...`, zero behind; exact head `1d8a1b78b58915dc92fa0e02891d72cb02f175d8`. | Executes child plan #62; one-file default-branch README dashboard correction in PR #63. | Temporary execution ref; preserve until its PR and parent reconciliation are complete. |
 
 ## Main-promotion assessment
