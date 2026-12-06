@@ -1,8 +1,8 @@
 # Source-search log
 
-**Search dates:** 2–3 December 2026  
+**Search dates:** 2–5 December 2026  
 **Purpose:** Phase 04 source verification and gap challenge after the researcher selected mechanical shaft power under a brake/dynamometer load as the useful output.  
-**Current status (4 December 2026):** The bounded accessible-source challenge and core-RRL search pass are complete. The researchers establish and own the bounded working gap from the documented prior-art audit; the defense panel challenges it during the thesis defense. No pre-defense adviser gap-acceptance gate is assumed. Inaccessible or unauthenticated records remain disclosed evidence limitations and do not support a national-absence claim. Reopen the gap only if authenticated exact prior art or a material scope change defeats the distinction. This log records representative exact queries and resulting source leads; it is not evidence that every database or repository has been exhausted.
+**Current status (5 December 2026):** The bounded accessible-source challenge and core-RRL search pass are complete. The researchers establish and own the bounded working gap from the documented prior-art audit; the defense panel challenges it during the thesis defense. No pre-defense adviser gap-acceptance gate is assumed. Inaccessible or unauthenticated records remain disclosed evidence limitations and do not support a national-absence claim. Reopen the gap only if authenticated exact prior art or a material scope change defeats the distinction. This log records representative exact queries and resulting source leads; it is not evidence that every database or repository has been exhausted. Older entries below may state that the gap remained provisional at the time of that search snapshot; those statements are historical and superseded by the current researcher-established bounded-gap decision recorded above. No first-ever or national-absence claim is permitted.
 
 ## 1. WCO steam-power / mechanical-output searches
 

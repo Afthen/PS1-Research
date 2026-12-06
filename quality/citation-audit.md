@@ -1,6 +1,6 @@
 # Citation and reference audit
 
-**Audit date:** 2026-12-03  
+**Audit date:** 2026-12-03; defense-branch presence recheck: 2026-12-05  
 **Manuscript:** `manuscript/revised_proposal.typ`  
 **Scope:** Existence and bibliographic metadata of the 56 references currently listed in the manuscript, plus consistency of in-text author citations. The audit register also retains screened/excluded source leads and does not imply that every lead is part of the submitted bibliography. Selected high-risk/closest-comparator claims have been checked against full text; this is not yet a claim-by-claim full-text audit of every statement.
 
@@ -380,3 +380,8 @@ Added a dedicated Chapter I/III source-to-claim section to `quality/claim-eviden
 ## 2026-12-03 — Chapter I/III theory, method, standards and legal citation crosswalk
 
 Added a dedicated Chapter I/III source-to-claim section to `quality/claim-evidence-matrix.md` for the general engineering textbooks, rheometry standards/guidance, non-Newtonian tube-flow relation, steam-property formulation, calorimeter method, LHV basis guidance, JCGM uncertainty guidance, BAFS procedures, PIP/DOE/Danfoss pump references, DOLE/OSH sources, and RA 8495. Each entry states the narrow claim supported and what it does not validate. Important limits retained include: BAFS scopes are tractor/reciprocating-engine procedures rather than steam-expander standards; PIP REEP006:2013 is superseded and the 2020 full text was not reviewed; Danfoss BFP 11 L3L is light-oil/kerosene data only; JCGM supplies a method, not project-specific numerical uncertainty; and laws identify hold points but do not establish actual facility approval or permit classification. This closes the matrix coverage gap for these cited support references; it does not turn unselected instruments/facilities into validated capability.
+
+
+## 5 December 2026 — Defense-branch presence recheck (M-187)
+
+The exact defense manuscript source commit `dc350ce31ab88f59efe1347aad7e9ec358dbe6fa` (blob `f9a4b72b1bc3029dbe26487fbbbecb83cdaa7f6a`) contains 56 bibliography entries. A fresh author/year and corporate-alias check, followed by manual resolution of the apparent Unicode/combined-citation false negatives (Çengel 2019; DOLE n.d.; DOLE 2005; Republic Act No. 8495, 1998), confirms in-text use for all 56. A matching source record was found in `quality/claim-evidence-matrix.md` for all 56. This closes citation-presence/orphan checking for this exact source version. It does not close sentence-level source support; the focused critical-claim review remains open under issue #50.
