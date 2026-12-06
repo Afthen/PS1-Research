@@ -4,7 +4,7 @@
 **Canonical project state:** `PROJECT_CONTEXT.md`  
 **Permanent development branch:** `main` — sole authoritative project source after consolidation. Temporary feature/consolidation branches are isolated review work only.  
 **Baseline:** `main`, PR #1 merged  
-**Last reconciled:** 2026-12-05
+**Last reconciled:** 2026-12-07
 
 ## Current-semester proposal defense milestone — 5 December 2026
 
@@ -12,7 +12,7 @@ The researchers clarified that the Project Study 1 final examination on **9 Dece
 
 The Chapters I–III manuscript is a mature but revisable proposal baseline. Physical fabrication, facility/site access, final equipment selection, commissioning, calibration, pilot runs, measured results, and site-specific safety/regulatory approvals are next-semester execution gates. They must remain honestly identified as future/conditional work; they are not pre-defense prose requirements and must never be presented as completed. Chapters I–III may be revised as the prototype is built and Chapters IV–V are developed.
 
-The dedicated execution root is [Master Plan #49](https://github.com/Afthen/PS1-Research/issues/49), with the section-by-section [defense-readiness matrix](https://github.com/Afthen/PS1-Research/blob/defense-ready-chapters-123/quality/defense-readiness-matrix.md), [study guide](https://github.com/Afthen/PS1-Research/blob/defense-ready-chapters-123/quality/defense-study-guide.md), and focused child work items #50–#52. The isolated branch is `defense-ready-chapters-123`; it does not replace the lifecycle development branch or authorize merging.
+The dedicated execution root is [Master Plan #49](https://github.com/Afthen/PS1-Research/issues/49), with the section-by-section [defense-readiness matrix](https://github.com/Afthen/PS1-Research/blob/main/quality/defense-readiness-matrix.md), [study guide](https://github.com/Afthen/PS1-Research/blob/main/quality/defense-study-guide.md), and focused child work items #50–#52. These materials were integrated into `main` by PR #66; the original `defense-ready-chapters-123` ref remains preserved as provenance pending a separate retirement decision.
 
 **Working handoff target:** Sunday, 6 December 2026, 20:00 Asia/Manila, leaving 7–8 December for the researchers to study and make essential corrections. The current proposal source at commit `b28645eda8768dcca04e081f17e131fcf47d1fda` (manuscript blob `07aeacd9431dc54432f56805ab3a38220694cc7b`) compiled with Typst 0.15.1 in [run 47466693507](https://github.com/Afthen/PS1-Research/actions/runs/47466693507); artifact `typst-pdfs` ID `15909167709` was uploaded. The PDF metadata reports 55 A4 pages. Compilation is not visual/layout review or institutional format approval; issue #22's explicit manuscript-lock rule remains in force.
 
@@ -20,7 +20,9 @@ The dedicated execution root is [Master Plan #49](https://github.com/Afthen/PS1-
 
 ## Latest branch consolidation — 7 December 2026
 
-Master Plan [#64](https://github.com/Afthen/PS1-Research/issues/64) governs the move to one permanent source branch. The current content candidate is built from `main` and reconciles the 32-path delta from legacy `research-hardening` at `753490bb1394fd19476c86b770b9208629811a78`. It transfers the current manuscript, project context, engineering plans, quality evidence, issue template, and scripts without merging the divergent historical commit graph. The Typst workflow remains excluded pending separate I-10 approval. The old branch-specific statements below are retained as historical execution records, not current branch policy. No legacy ref has been deleted.
+Master Plan [#64](https://github.com/Afthen/PS1-Research/issues/64) governs the move to one permanent source branch. PR #66 was squash-merged into `main` at `58a10fc7be7d7016253acf6f33212377886b48a2`. It integrated 31 non-workflow paths from legacy `research-hardening` at `753490bb1394fd19476c86b770b9208629811a78`, including the current manuscript, project context, engineering plans, quality evidence, issue template, and scripts, without importing the divergent historical commit graph. The Typst workflow remains unchanged pending separate I-10 approval.
+
+GitHub's current `main...research-hardening` commit-graph comparison still reports 3,038 commits ahead / 17 behind / 32 merge-base paths because the branches have divergent ancestry and the content PR was squash-merged. This is not a current tree-content diff; the path-by-path disposition and exact blob evidence are recorded in `quality/branch-consolidation-matrix.md`. All thirteen pre-existing non-main refs remain preserved; GitHub automatically removed the temporary `consolidation/main-only` source branch after PR #66 merged. No pre-existing legacy branch or tag has been deleted or rewritten. The old branch-specific statements below are retained as historical execution records, not current branch policy.
 
 ## Historical reconciliation — 4 December 2026 (pre-consolidation)
 
