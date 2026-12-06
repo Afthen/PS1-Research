@@ -64,7 +64,7 @@ No candidate is recommended for deletion or archival. The exact unique history a
 
 ## Integration and acceptance state
 
-- PR #55: merged into `research-hardening` at `ff8a74bdefdde5af478321f7e02559ffa0890d45`; first parent `4e13e9ab65c36c8d9cc197f7e02559ffa0890d45`; second parent `e6fdb31e0610ec35c15b8da2c7da17e7a2273405`.
+- PR #55: merged into `research-hardening` at `ff8a74bdefdde5af478321f7e02559ffa0890d45`; first parent `4e13e9ab65c36c8d9cc197b97675c9cf47eb0a08`; second parent `e6fdb31e0610ec35c15b8da2c7da17e7a2273405`.
 - PR #58: merged into `research-hardening` at `bc85e7f3611f20f9f66295ac6b399439a309b40b`.
 - PR #48: merged into `main` at `90a4cc50397d0f4014da42acab37bdbb829236ca`.
 - The E-12 active integration slot in [#47](https://github.com/Afthen/PS1-Research/issues/47) is `None`.
