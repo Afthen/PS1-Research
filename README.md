@@ -10,10 +10,10 @@
 | Active development | [`research-hardening`](https://github.com/Afthen/PS1-Research/tree/research-hardening) |
 | Current dashboard | [Open development README](https://github.com/Afthen/PS1-Research/blob/research-hardening/README.md) |
 | Live work queue | [Canonical E-12 integration queue (#47)](https://github.com/Afthen/PS1-Research/issues/47) |
-| Candidate plan | [#46 — Repository E-12 integration queue contract](https://github.com/Afthen/PS1-Research/issues/46) |
-| Research contract | [PROJECT_CONTEXT.md](PROJECT_CONTEXT.md) |
-| Manuscript baseline | [Revised proposal](manuscript/revised_proposal.typ) |
-| Status | Development branch remains unmerged; proposal is not ready for submission |
+| Completed governance plan | [#46 — Repository E-12 integration queue contract](https://github.com/Afthen/PS1-Research/issues/46) |
+| Active research context | [PROJECT_CONTEXT.md on `research-hardening`](https://github.com/Afthen/PS1-Research/blob/research-hardening/PROJECT_CONTEXT.md) |
+| Active proposal source | [Revised proposal on `research-hardening`](https://github.com/Afthen/PS1-Research/blob/research-hardening/manuscript/revised_proposal.typ) |
+| Status | Lifecycle development remains separate on `research-hardening`; proposal is revisable and not submission-ready |
 
 ## Current research direction
 
