@@ -61,7 +61,7 @@ The branch is also 14 commits behind `main`; target-branch governance changes mu
 4. Rebase/merge the target changes against the then-current `main` through PRs, inspect each exact diff, and preserve the E-12 governance content already on `main`.
 5. Treat any workflow modification, default-branch merge, or direct push as a separately named I-10 approval gate. This audit does not perform those actions.
 
-No candidate is recommended for deletion or archival. The exact unique history and recovery role of all ten retained refs remains useful; the two temporary documentation refs are still referenced by active audit records. Do not delete any branch merely to reduce the branch count.
+No candidate is recommended for deletion or archival. The exact unique history and recovery role of all ten retained refs remains useful; the three temporary documentation refs are still referenced by active audit records. Do not delete any branch merely to reduce the branch count.
 
 ## Integration and acceptance state
 
