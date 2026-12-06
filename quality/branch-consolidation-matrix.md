@@ -3,27 +3,28 @@
 **Parent:** [Master Plan #64](https://github.com/Afthen/PS1-Research/issues/64)  
 **Source ref:** `research-hardening` at `753490bb1394fd19476c86b770b9208629811a78`  
 **Target baseline:** `main` at `67b59cc7cb9827fc6123e701d0bba538b72617d7`  
+**Integration result:** PR #66 squash-merged to `main` at `58a10fc7be7d7016253acf6f33212377886b48a2`  
 **Comparison:** 3,038 commits ahead / 16 behind / 32 changed paths; merge base `c4e8afa4b15171b5da2e371f9a20043e3a433278`.
 
 ## Disposition rule
 
-Transfer the current content tree, not the divergent commit graph. Preserve existing `main` governance. The workflow is excluded because editing `.github/workflows/` is separately approval-gated. The historical branch inventory and exact SHAs are in [branch-reconciliation.md](branch-reconciliation.md).
+The current content tree was transferred by PR #66; do not merge the divergent commit graph. Preserve existing `main` governance. The workflow is excluded because editing `.github/workflows/` is separately approval-gated. The historical branch inventory and exact SHAs are in [branch-reconciliation.md](branch-reconciliation.md).
 
 ## Path-by-path reconciliation
 
 | # | Path | Main baseline | Legacy source | Disposition | Reason / verification boundary |
 |---:|---|---|---|---|---|
-| 1 | `.github/ISSUE_TEMPLATE/agent-inbox.md` | Absent | Added | **Promote** | Project inbox template; does not alter workflow execution or approval rules. |
+| 1 | `.github/ISSUE_TEMPLATE/agent-inbox.md` | Absent | Added | **Integrated** | Project inbox template; does not alter workflow execution or approval rules. |
 | 2 | `.github/workflows/typst.yml` | Existing workflow | Modified | **Defer — approval required** | Changes trigger/dispatch/publish behavior and targets `research-hardening`; requires explicit I-10 workflow approval and separate review. |
-| 3 | `PROJECT_CONTEXT.md` | Older state | Reconciled current state | **Promote + reconcile** | Current research context is authoritative; branch metadata is updated to the one-permanent-branch model while prior dated entries remain historical. |
-| 4 | `README.md` | Dashboard points to hardening | Current lifecycle dashboard | **Promote + rewrite dashboard** | Root dashboard must point to files on `main`, not a parallel source branch. |
+| 3 | `PROJECT_CONTEXT.md` | Older state | Reconciled current state | **Integrated + reconciled** | Current research context is authoritative; branch metadata is updated to the one-permanent-branch model while prior dated entries remain historical. |
+| 4 | `README.md` | Dashboard points to hardening | Current lifecycle dashboard | **Integrated + dashboard rewritten** | Root dashboard must point to files on `main`, not a parallel source branch. |
 | 5 | `engineering/boiler-thermal-sizing-basis.md` | Absent | Added | **Promote** | Evidence-led thermal sizing method; preserves unselected numerical design decisions as unresolved. |
 | 6 | `engineering/shaft-power-measurement-plan.md` | Absent | Added | **Promote** | Current measurement architecture and validation requirements; not a final apparatus specification. |
 | 7 | `manuscript/revised_proposal.typ` | Older 620-line version | Current 837-line version | **Promote** | Source blob `07aeacd9431dc54432f56805ab3a38220694cc7b` matches the manuscript compiled in Typst run 47669085327. Compilation is not visual review or institutional approval. |
 | 8 | `quality/README.md` | Short index | Current index | **Promote + reconcile** | Adds current quality records and corrects branch inventory references. |
 | 9 | `quality/adversarial-defense-readiness.md` | Absent | Added | **Promote** | Defense question register; does not prove researcher comprehension. |
 | 10 | `quality/authorship-audit.md` | Absent | Added | **Promote** | Text-only prose/authorship audit; not an AI-detector score or authorship certification. |
-| 11 | `quality/branch-reconciliation.md` | Absent | Prior audit | **Promote + replace stale disposition** | Must reflect current 13-ref inventory, current comparison, and consolidation policy rather than recommending permanent parallel development. |
+| 11 | `quality/branch-reconciliation.md` | Absent | Prior audit | **Integrated + disposition reconciled** | Must reflect current 13-ref inventory, current comparison, and consolidation policy rather than recommending permanent parallel development. |
 | 12 | `quality/citation-audit.md` | Older audit | Expanded audit | **Promote** | Current citation verification and evidence limits. |
 | 13 | `quality/claim-evidence-matrix.md` | Older matrix | Expanded matrix | **Promote** | Current claim-to-source support and limitations. |
 | 14 | `quality/defense-quick-reference.md` | Absent | Added | **Promote** | Defense recall sheet; researcher receipt remains unverified. |
@@ -48,8 +49,8 @@ Transfer the current content tree, not the divergent commit graph. Preserve exis
 
 ## Current disposition summary
 
-- 31 paths are transferred or reconciled in the focused content candidate.
-- 1 path (`.github/workflows/typst.yml`) is intentionally excluded pending explicit workflow authorization.
+- 31 non-workflow paths were integrated into `main` by PR #66 at `58a10fc7be7d7016253acf6f33212377886b48a2`.
+- 1 path (`.github/workflows/typst.yml`) remains intentionally unchanged pending explicit workflow authorization.
 - No path is discarded.
 - No divergent historical commits are merged.
 - No branch or tag is deleted or rewritten.
