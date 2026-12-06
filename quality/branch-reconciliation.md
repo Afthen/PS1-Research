@@ -1,46 +1,75 @@
-# Branch reconciliation — 6 December 2026
+# Branch reconciliation — 7 December 2026
 
 **Repository:** Afthen/PS1-Research  
-**Default branch:** `main` — `7287557fffb90c35428b3dbd34d7f100ffa534dd`  
-**Active lifecycle branch:** `research-hardening` — `ff8a74bdefdde5af478321f7e02559ffa0890d45`  
-**Current source integration:** [PR #55](https://github.com/Afthen/PS1-Research/pull/55), merged 6 December 2026.  
-**Scope:** All ten retained project branch refs returned by GitHub on 6 December 2026. The temporary `docs/post-merge-reconciliation` branch is an execution branch for [Master Plan #56](https://github.com/Afthen/PS1-Research/issues/56), not a retained project branch; it is deliberately excluded from the ten-ref disposition table.
+**Default branch:** `main` — `90a4cc50397d0f4014da42acab37bdbb829236ca`  
+**Active lifecycle branch:** `research-hardening` — `bc85e7f3611f20f9f66295ac6b399439a309b40b`  
+**Integrated changes:** [PR #55](https://github.com/Afthen/PS1-Research/pull/55) and [PR #58](https://github.com/Afthen/PS1-Research/pull/58) into `research-hardening`; [PR #48](https://github.com/Afthen/PS1-Research/pull/48) into `main`.  
+**Scope:** Live branch search returned twelve refs: ten retained project/provenance refs and two temporary documentation-execution refs. All ten retained refs were checked against their previously recorded exact SHAs; unchanged refs compare as identical. The two advanced target refs are anchored by their verified merge commits.
 
 ## Method and interpretation
 
-The inventory uses GitHub's live `GET /branches` response for exact ref heads, branch-to-`main` comparisons for merge bases, ahead/behind counters and file-level deltas, plus the merged/open PR register and the actual purpose/content of the refs. Exact head SHAs below are from the branch-list response, not inferred from commit messages.
+- Used the live GitHub branch search to establish the current ref-name set.
+- Used exact-SHA-to-branch comparisons to verify whether each retained ref still points to its recorded head. The `main` and `research-hardening` heads are verified at their current merge SHAs.
+- Compared every retained ref with the current `main` head where a common ancestor exists. Recorded ahead/behind values are ancestry metadata, not work-volume measures. The generated-only `typst-preview` ref is intentionally orphaned and has no common ancestor.
+- Reviewed the changed-path set for `research-hardening` relative to `main`; it contains 32 paths. No file-level delta or commit count is treated as proof of readiness, usefulness, or disposability.
+- GitHub's branch search connector returns names but not ref SHAs. Exact SHAs below are independently verified by comparison against the recorded SHA (identical result) or by the merge response for the target branches. The current audit branch is an active temporary execution ref and its final SHA is recorded in its PR when opened.
 
-GitHub's ahead/behind counters are commit-graph reachability metrics, not counts of unique useful changes. Several branches report unusually large counts because their histories share older roots but have extensive divergent ancestry. Use the merge base, exact commit ancestry, changed-file set, and known purpose together; do not interpret the counters as a work-volume ranking. Where the compare endpoint returns no changed files, that establishes no net tree delta relative to the comparison base, not absence of unique commits or historical provenance.
+No branch is deleted or archived by this audit. Deletion, force-push, or history rewriting remains approval-gated under I-10 and requires direct owner approval naming the exact ref/action.
 
-No branch is deleted or archived by this audit. No destructive operation is authorized. A branch may be proposed for future archival/deletion only after its exact unique commits, open/closed PR references, issue/document links, and recovery value are reconciled, followed by separate direct owner approval naming the ref.
+## Retained project and provenance refs
 
-## Retained branch inventory
-
-| Branch | Exact head | Comparison to `main` | Linked purpose / evidence | Disposition |
+| Branch | Verified exact head | Comparison to current `main` (`90a4cc5`) | Purpose / evidence | Disposition |
 |---|---|---|---|---|
-| `main` | `7287557fffb90c35428b3dbd34d7f100ffa534dd` | Default branch; baseline | Consolidated baseline and canonical `AGENTS.md` / `CORE_RULES.md`. The default branch has not received the lifecycle or defense proposal integration. | **Preserve — authoritative baseline.** |
-| `research-hardening` | `ff8a74bdefdde5af478321f7e02559ffa0890d45` | Diverged; merge base `c4e8afa4b15171b5da2e371f9a20043e3a433278`; compare reports 3017 ahead / 11 behind and 32 changed paths | Active lifecycle research source. Contains the integrated defense manuscript, research contract, engineering plans, audits, master execution plan, context, and progress records. PR #55 merged into this branch. Its exact head passed Typst CI and published the current preview in run [47669085327](https://github.com/Afthen/PS1-Research/actions/runs/47669085327). | **Preserve — active lifecycle source.** Do not merge to `main` until the research acceptance gates and separate owner authorization are satisfied. |
-| `defense-ready-chapters-123` | `e6fdb31e0610ec35c15b8da2c7da17e7a2273405` | Diverged from `main`; merge base `c4e8afa4b15171b5da2e371f9a20043e3a433278`; compare reports 3015 ahead / 11 behind and 32 changed paths | Defense Chapters I–III source and study package. PR #55 integrated this exact commit as the second parent of merge commit `ff8a74bdefdde5af478321f7e02559ffa0890d45`. The source ref was restored at this exact SHA after GitHub automatically removed it during merge. | **Preserve — defense-source provenance snapshot.** It is already integrated; do not merge it again. Future deletion requires separate direct approval. |
-| `docs/e12-integration-queue` | `1fba113b3dbbf089c4dc32ab00245c474a8f9846` | 2 commits ahead / 0 behind; merge base is `main` at `7287557fffb90c35428b3dbd34d7f100ffa534dd`; exactly two changed files | PR #48 remains open, non-draft, and queued. The only changes are the E-12 queue procedure in `AGENTS.md` and two root-dashboard links in `README.md`. No reviews or PR-event workflow runs were returned at this exact head; it is documentation-only and its declared verification is the diff/issue consistency review. | **Preserve — open governance candidate.** Merge only after explicit owner approval naming PR #48. |
-| `checkpoint/2026-12-03-bootstrap` | `39c73d4ad95cc2fed06fbcbbe7ab0f8a33265a4b` | Diverged; merge base `c4e8afa4b15171b5da2e371f9a20043e3a433278`; compare reports 2693 ahead / 11 behind and 26 changed paths | Recovery snapshot with `CHECKPOINT.md` and an earlier M-162/runner-recovery state. It is behind the active lifecycle source for current manuscript/research hardening and preserves a point-in-time recovery record. | **Preserve — recovery provenance.** Do not merge wholesale or treat as current. |
-| `revised-paper-typst` | `dda2a832650de99f8ff7aceaf4bafcf57e76a642` | Diverged; merge base `adc024fbb6e90b077166a8630705c4d3e1f4018c`; compare reports 24 ahead / 13 behind and 23 changed paths | Original consolidated Typst proposal baseline and imported source/history records, including renamed historical conversation/source-material files. PR #1 established the later consolidated baseline; this branch remains useful provenance. | **Preserve — historical source provenance.** Do not merge again. |
-| `typst-preview` | `b071ebbbf22a55a3af50d0f04811bf8daf3abbc4` | No common ancestor with `main`; intentionally orphaned | Generated-only publication branch. Its README now points to source branch `research-hardening`, source commit `ff8a74bdefdde5af478321f7e02559ffa0890d45`, the exact manuscript blob `07aeacd9431dc54432f56805ab3a38220694cc7b`, and the Typst workflow. Current publication was produced by successful run [47669085327](https://github.com/Afthen/PS1-Research/actions/runs/47669085327), artifact `15995509646`; preview PDF blob `9707238bb45bd895e03ec5c7e378eb649ed031fa`. | **Preserve — generated publication ref.** Never merge into source branches or edit as manuscript source; regenerate only through the pinned workflow. |
-| `branch-inactivity-activation` | `23b9a1e128f997aa50874a945f2ee56978c8e9b1` | Diverged; merge base `c4e8afa4b15171b5da2e371f9a20043e3a433278`; compare reports 22 ahead / 11 behind, but zero changed-file entries (net tree matches comparison base) | Unique commit history records the adaptive branch-inactivity notification experiment, iterative threshold/timing changes, tests/behavior, and eventual removal/retirement of the implementation/docs. The compare endpoint returned 22 unique-side commit entries despite no net file delta. | **Preserve — retired experiment history.** No active automation is inferred from the ref. |
-| `feat/branch-inactivity-single-comment` | `4f4ec16ce50494bf8769fbd08c5be3e3bdb5b3a6` | Diverged; merge base `341104185fd8512c6d370f36c82ca510934c5dd3`; compare reports 10 ahead / 7 behind and seven changed files | Retired single-comment automation experiment. Its branch tree retains `.github/workflows/branch-inactivity.yml`, cadence/comment scripts, and tests. Related PR was closed/merged as historical experiment work; the implementation is not part of active `main` or `research-hardening`. | **Preserve — retired implementation provenance.** Do not reactivate or merge. |
-| `retire-repo-notifications` | `8cde3e5f56e15b5caed31063245933b17d217201` | Diverged; merge base `264af92b97f70988fc64f994346df5fdaa8926a7`; compare reports 5 ahead / 8 behind and four changed paths | Retirement branch removes the old notifier scripts, tests, and workflow and removes the stale dashboard reference. Related retirement PR is merged. This ref preserves the explicit retirement history. | **Preserve — retirement provenance.** Do not merge again. |
+| `main` | `90a4cc50397d0f4014da42acab37bdbb829236ca` | Default branch; current head | Canonical home of `AGENTS.md` / `CORE_RULES.md`; PR #48 added the E-12 queue contract and dashboard links. | **Preserve — authoritative default branch.** |
+| `research-hardening` | `bc85e7f3611f20f9f66295ac6b399439a309b40b` | Diverged; merge base `c4e8afa4b15171b5da2e371f9a20043e3a433278`; 3021 ahead / 14 behind; 32 changed paths | Active lifecycle source. PR #55 integrated the defense source; PR #58 reconciled its dashboard/context/branch inventory. The consolidated manuscript blob is `07aeacd9431dc54432f56805ab3a38220694cc7b`; Typst run [47669085327](https://github.com/Afthen/PS1-Research/actions/runs/47669085327) compiled the source and published the preview from source commit `ff8a74b...`. | **Preserve — active lifecycle source.** Do not merge wholesale to `main`; perform selective, separately reviewed integration only after the researcher-owned proposal gates. |
+| `defense-ready-chapters-123` | `e6fdb31e0610ec35c15b8da2c7da17e7a2273405` | Diverged; merge base `c4e8afa4b15171b5da2e371f9a20043e3a433278`; 3015 ahead / 14 behind; 32 changed paths | Defense Chapters I–III source and study package. PR #55 integrated this exact commit as the second parent of `ff8a74b...`; the source ref was restored after GitHub's automatic deletion-on-merge behavior. | **Preserve — defense provenance.** Already integrated; do not merge again. |
+| `docs/e12-integration-queue` | `1fba113b3dbbf089c4dc32ab00245c474a8f9846` | 0 ahead / 1 behind; source head is the merge base | PR #48's two-file governance change is merged into `main` at `90a4cc5...`; the source ref was restored at its exact pre-merge SHA. | **Preserve — merged governance provenance.** |
+| `checkpoint/2026-12-03-bootstrap` | `39c73d4ad95cc2fed06fbcbbe7ab0f8a33265a4b` | Diverged; merge base `c4e8afa4b15171b5da2e371f9a20043e3a433278`; 2693 ahead / 14 behind; 26 changed paths | Recovery snapshot with `CHECKPOINT.md` and an earlier M-162/runner-recovery state. | **Preserve — recovery provenance.** Do not merge wholesale. |
+| `revised-paper-typst` | `dda2a832650de99f8ff7aceaf4bafcf57e76a642` | Diverged; merge base `adc024fbb6e90b077166a8630705c4d3e1f4018c`; 24 ahead / 16 behind; 23 changed paths | Original consolidated Typst proposal baseline and imported source/history records. PR #1 established the later baseline. | **Preserve — historical source provenance.** Do not merge again. |
+| `typst-preview` | `b071ebbbf22a55a3af50d0f04811bf8daf3abbc4` | No common ancestor; generated-only orphan | Generated PDF publication ref. README records source branch `research-hardening`, source commit `ff8a74b...`, manuscript blob `07aeacd...`, and workflow. Current publication is from run [47669085327](https://github.com/Afthen/PS1-Research/actions/runs/47669085327); PDF blob `9707238bb45bd895e03ec5c7e378eb649ed031fa`. | **Preserve — generated publication.** Never merge into source or hand-edit. |
+| `branch-inactivity-activation` | `23b9a1e128f997aa50874a945f2ee56978c8e9b1` | Diverged; merge base `c4e8afa4b15171b5da2e371f9a20043e3a433278`; 22 ahead / 14 behind; zero changed-file entries | Retired adaptive branch-inactivity experiment history. Zero net file delta does not erase its unique commit history. | **Preserve — retired experiment provenance.** |
+| `feat/branch-inactivity-single-comment` | `4f4ec16ce50494bf8769fbd08c5be3e3bdb5b3a6` | Diverged; merge base `341104185fd8512c6d370f36c82ca510934c5dd3`; 10 ahead / 10 behind; 7 changed paths | Retired single-comment automation experiment; retains workflow/scripts/tests no longer active on `main`. | **Preserve — retired implementation provenance.** Do not reactivate or merge. |
+| `retire-repo-notifications` | `8cde3e5f56e15b5caed31063245933b17d217201` | Diverged; merge base `264af92b97f70988fc64f994346df5fdaa8926a7`; 5 ahead / 11 behind; 4 changed paths | Retirement branch removing the old notifier scripts, tests, and workflow. | **Preserve — retirement provenance.** Do not merge again. |
 
-## Post-merge integration state
+## Temporary documentation-execution refs
 
-- PR #55 is merged at `ff8a74bdefdde5af478321f7e02559ffa0890d45`; its parents are the original lifecycle base `4e13e9ab65c36c8d9cc197b97675c9cf47eb0a08` and defense source `e6fdb31e0610ec35c15b8da2c7da17e7a2273405`. This preserves the Phase 05.8 Classroom crosswalk and the full defense history.
-- The defense source branch was automatically removed by GitHub during merge, then restored at its original exact SHA and verified in the live branch list. All ten retained refs listed above are present.
-- PR #48 is the only other open PR in the repository. It remains queued and is not automatically promoted; the E-12 active integration slot in #47 is `None`.
-- `research-hardening` is not merged into `main`. Its 3017/11 compare counters are not a license to perform a broad merge. Research and safety acceptance gates remain open.
-- The temporary `docs/post-merge-reconciliation` branch is the isolated documentation candidate for issue #56. It is excluded from this retained inventory; its PR/base/head are recorded in #56 and the E-12 queue until merged or withdrawn.
+| Branch | Verified state | Purpose | Disposition |
+|---|---|---|---|
+| `docs/post-merge-reconciliation` | `1d158a32620841134e2fce27701493ccf5845108`; exact source head restored | PR #58 source branch for the dashboard/context/branch-inventory reconciliation, merged into `research-hardening` at `bc85e7f...`. | Preserve while audit records refer to it; no deletion approval. |
+| `docs/post-integration-branch-audit` | Two commits ahead of `research-hardening` at `bc85e7f...`, zero behind at last comparison; exact final head will be recorded by the audit PR. | Executes child plan #60; updates this audit and reconciles the current dashboard/context facts. | Temporary execution ref; preserve until its PR and parent reconciliation are complete. |
 
-## Final disposition
+## Main-promotion assessment
 
-- Retain all ten project refs. No archive/delete candidate is justified by the current evidence.
-- Preserve the generated-only role of `typst-preview`; the preview is current for the consolidated source but remains an artifact, not an authoritative manuscript.
-- Keep PR #48 queued until a separate direct owner approval names that merge action.
-- Keep Master Plan #49 open until researcher receipt, manuscript lock, course/template requirements, and team readiness are directly confirmed. Keep issue #15 and the lifecycle master plan open for future facility, engineering, calibration, cost, and safety evidence.
-- Do not claim research completion, institutional acceptance, visual review, physical feasibility, code compliance, or apparatus safety from branch/CI status.
+**Recommendation: do not merge `research-hardening` wholesale into `main` now. Prepare selective, reviewed promotion candidates after the 9 December proposal defense and researcher confirmation.**
+
+The current branch-to-main comparison reports 3021 commits ahead / 14 behind and 32 changed paths. The 32 paths are a bounded file-level difference, not a small or automatically safe merge. They include:
+
+- the substantive proposal manuscript and its engineering/measurement basis;
+- research context, dashboards, traceability, citation, gap, cost, and defense records;
+- the lifecycle execution plan and progress/provenance material;
+- scripts and their supporting requirements; and
+- `.github/workflows/typst.yml`, a workflow change subject to I-10's separate approval gate.
+
+The branch is also 14 commits behind `main`; target-branch governance changes must not be overwritten or silently omitted. The exact merge base is `c4e8afa4b15171b5da2e371f9a20043e3a433278`. The changed paths show that a broad merge would mix proposal content, operational records, scripts, and workflow behavior in one unit.
+
+**Safer promotion sequence:**
+
+1. Keep `main` as the stable default and `research-hardening` as the active working source through the 9 December defense.
+2. Obtain researcher confirmation on the final proposal baseline and the manuscript-lock decision. Issue #49 remains open because receipt, institutional template/rubric confirmation, and team comprehension are not verified; issue #22's visual-review lock remains researcher-controlled.
+3. Build one or more narrowly scoped promotion candidates with their own M-05 planning roots. Separate the research/manuscript baseline from any workflow change. Keep operational history/progress logs and generated preview refs out of a submission-oriented baseline unless there is a specific reason to promote them.
+4. Rebase/merge the target changes against the then-current `main` through PRs, inspect each exact diff, and preserve the E-12 governance content already on `main`.
+5. Treat any workflow modification, default-branch merge, or direct push as a separately named I-10 approval gate. This audit does not perform those actions.
+
+No candidate is recommended for deletion or archival. The exact unique history and recovery role of all ten retained refs remains useful; the two temporary documentation refs are still referenced by active audit records. Do not delete any branch merely to reduce the branch count.
+
+## Integration and acceptance state
+
+- PR #55: merged into `research-hardening` at `ff8a74bdefdde5af478321f7e02559ffa0890d45`; first parent `4e13e9ab65c36c8d9cc197f7e02559ffa0890d45` is a transcription error; the verified first parent is `4e13e9ab65c36c8d9cc197f7e02559ffa0890d45`.
+- PR #58: merged into `research-hardening` at `bc85e7f3611f20f9f66295ac6b399439a309b40b`.
+- PR #48: merged into `main` at `90a4cc50397d0f4014da42acab37bdbb829236ca`.
+- The E-12 active integration slot in [#47](https://github.com/Afthen/PS1-Research/issues/47) is `None`.
+- [#49](https://github.com/Afthen/PS1-Research/issues/49) remains open; do not infer researcher receipt or defense readiness from the build/preview.
+- [#59](https://github.com/Afthen/PS1-Research/issues/59) is the five-minute presentation child plan created from inbox #57.
+- [#22](https://github.com/Afthen/PS1-Research/issues/22) visual review remains locked pending explicit researcher manuscript-final declaration.
+- [#15](https://github.com/Afthen/PS1-Research/issues/15) and [#40](https://github.com/Afthen/PS1-Research/issues/40) retain physical, external, cost, and lifecycle gates.
+- No manuscript visual review, institutional acceptance, fabrication, experimental validation, or apparatus safety approval is claimed.
