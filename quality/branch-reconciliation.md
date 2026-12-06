@@ -32,7 +32,7 @@ Every listed head was checked by comparing its recorded SHA with the live branch
 | Branch | Exact verified head | Role and disposition |
 |---|---|---|
 | `main` | `58a10fc7be7d7016253acf6f33212377886b48a2` | **Permanent authoritative branch.** Contains `AGENTS.md`, derived `CORE_RULES.md`, E-12 governance, and the consolidated current research tree from PR #66. Preserve. |
-| `research-hardening` | `753490bb1394fd19476c86b770b9208629811a78` | **Legacy consolidation source.** Current research tree is being reconciled into `main`; no longer intended as a permanent parallel source. Preserve until content integration and explicit branch-retirement approval. |
+| `research-hardening` | `753490bb1394fd19476c86b770b9208629811a78` | **Legacy consolidation source.** Its 31 non-workflow content paths were integrated into `main` by PR #66; its divergent history and old preview-publishing workflow remain on this ref. It is no longer intended as a permanent parallel source. Preserve until explicit branch-retirement approval. |
 | `defense-ready-chapters-123` | `e6fdb31e0610ec35c15b8da2c7da17e7a2273405` | Defense proposal/study source; integrated into `research-hardening` by PR #55. Retain as provenance until explicit retirement approval. |
 | `docs/e12-integration-queue` | `1fba113b3dbbf089c4dc32ab00245c474a8f9846` | PR #48 source; governance change already integrated into `main`. Retain as merged provenance until explicit retirement approval. |
 | `checkpoint/2026-12-03-bootstrap` | `39c73d4ad95cc2fed06fbcbbe7ab0f8a33265a4b` | Recovery checkpoint with earlier M-162/runner-recovery state. Preserve as a recovery point until a separate retention decision. |
@@ -45,7 +45,7 @@ Every listed head was checked by comparing its recorded SHA with the live branch
 | `docs/post-integration-branch-audit` | `e1ea51d2fb71896ada37226872a67b10e8b8a461` | PR #61 source, merged into `research-hardening`; exact source ref restored. Temporary documentation execution provenance. |
 | `docs/main-dashboard-reconcile` | `1d8a1b78b58915dc92fa0e02891d72cb02f175d8` | PR #63 source, merged into `main`; exact source ref restored. Temporary documentation execution provenance. |
 
-**Live inventory count:** 14 refs at the time of this post-merge audit: 13 pre-existing legacy/provenance refs plus the temporary `consolidation/post-merge-reconcile` execution branch used for this documentation reconciliation. The temporary PR branch is not a permanent source. No pre-existing legacy branch was deleted, force-updated, or rewritten; GitHub automatically removed the temporary PR #66 source branch after merge.
+**Live inventory count:** 14 refs at the time of this post-merge audit: 13 pre-existing legacy/provenance refs plus the temporary `consolidation/post-merge-reconcile` execution branch used to prepare PR #67. The temporary PR branch is not a permanent source and its exact head is recorded in PR #67. No pre-existing legacy branch was deleted, force-updated, or rewritten; GitHub automatically removed the temporary PR #66 source branch after merge.
 
 ## Operating policy
 
