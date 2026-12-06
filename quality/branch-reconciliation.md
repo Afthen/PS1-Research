@@ -36,7 +36,7 @@ No branch is deleted or archived by this audit. Deletion, force-push, or history
 | Branch | Verified state | Purpose | Disposition |
 |---|---|---|---|
 | `docs/post-merge-reconciliation` | `1d158a32620841134e2fce27701493ccf5845108`; exact source head restored | PR #58 source branch for the dashboard/context/branch-inventory reconciliation, merged into `research-hardening` at `bc85e7f...`. | Preserve while audit records refer to it; no deletion approval. |
-| `docs/post-integration-branch-audit` | Two commits ahead of `research-hardening` at `bc85e7f...`, zero behind at last comparison; exact final head will be recorded by the audit PR. | Executes child plan #60; updates this audit and reconciles the current dashboard/context facts. | Temporary execution ref; preserve until its PR and parent reconciliation are complete. |
+| `docs/post-integration-branch-audit` | Three commits ahead of `research-hardening` at `bc85e7f...`, zero behind at the final audit-file update; the PR records the exact head SHA. | Executes child plan #60; updates this audit and reconciles the current dashboard/context facts. | Temporary execution ref; preserve until its PR and parent reconciliation are complete. |
 
 ## Main-promotion assessment
 
@@ -64,7 +64,7 @@ No candidate is recommended for deletion or archival. The exact unique history a
 
 ## Integration and acceptance state
 
-- PR #55: merged into `research-hardening` at `ff8a74bdefdde5af478321f7e02559ffa0890d45`; first parent `4e13e9ab65c36c8d9cc197f7e02559ffa0890d45` is a transcription error; the verified first parent is `4e13e9ab65c36c8d9cc197f7e02559ffa0890d45`.
+- PR #55: merged into `research-hardening` at `ff8a74bdefdde5af478321f7e02559ffa0890d45`; first parent `4e13e9ab65c36c8d9cc197f7e02559ffa0890d45`; second parent `e6fdb31e0610ec35c15b8da2c7da17e7a2273405`.
 - PR #58: merged into `research-hardening` at `bc85e7f3611f20f9f66295ac6b399439a309b40b`.
 - PR #48: merged into `main` at `90a4cc50397d0f4014da42acab37bdbb829236ca`.
 - The E-12 active integration slot in [#47](https://github.com/Afthen/PS1-Research/issues/47) is `None`.
