@@ -1,40 +1,54 @@
 # PS1-Research
 
-**Project Study 1:** mechanical-engineering research on a WCO-fired boiler and steam-expander system.
+**Project Study 1:** controlled waste-cooking-oil combustion, steam expansion, and measured mechanical shaft output.
 
 ## Dashboard
 
-| Item | State |
+| Item | Current state |
 |---|---|
-| Branch | `main` — consolidated baseline |
-| Active development | [`research-hardening`](https://github.com/Afthen/PS1-Research/tree/research-hardening) |
-| Current dashboard | [Open development README](https://github.com/Afthen/PS1-Research/blob/research-hardening/README.md) |
+| Permanent source branch | `main` — sole authoritative development branch |
+| Temporary work | Focused feature/maintenance branches are permitted only for isolated work and review; integrate and retire them after completion |
 | Live work queue | [Canonical E-12 integration queue (#47)](https://github.com/Afthen/PS1-Research/issues/47) |
-| Completed governance plan | [#46 — Repository E-12 integration queue contract](https://github.com/Afthen/PS1-Research/issues/46) |
-| Active research context | [PROJECT_CONTEXT.md on `research-hardening`](https://github.com/Afthen/PS1-Research/blob/research-hardening/PROJECT_CONTEXT.md) |
-| Active proposal source | [Revised proposal on `research-hardening`](https://github.com/Afthen/PS1-Research/blob/research-hardening/manuscript/revised_proposal.typ) |
-| Status | Lifecycle development remains separate on `research-hardening`; proposal is revisable and not submission-ready |
+| Consolidation plan | [#64 — Consolidate onto `main`](https://github.com/Afthen/PS1-Research/issues/64) |
+| Research context | [PROJECT_CONTEXT.md](PROJECT_CONTEXT.md) |
+| Lifecycle plan | [Master execution plan](quality/master-execution-plan.md) |
+| Current proposal | [Revised Chapters I–III](manuscript/revised_proposal.typ) |
+| Defense materials | [Quick reference](quality/defense-quick-reference.md) · [Study guide](quality/defense-study-guide.md) · [Adversarial panel register](quality/adversarial-defense-readiness.md) |
+| Engineering basis | [Shaft-power measurement plan](engineering/shaft-power-measurement-plan.md) · [Boiler thermal-sizing basis](engineering/boiler-thermal-sizing-basis.md) |
+| Status | Chapters I–III proposal is prepared for the 9 December 2026 defense; researcher receipt, comprehension, and institutional-template confirmation remain unverified. The integrated physical research is not complete. |
 
-## Current research direction
+## Current research contract
 
-The active proposal studies one characterized WCO feedstock, with measured burner-inlet WCO temperature as the sole candidate independent variable. Useful output is measured mechanical shaft power under a brake/dynamometer load; no generator is included. The paper follows Approach A, while the prototype follows Approach B.
+- **Paper:** Approach A — one traceable, characterized WCO batch.
+- **Machine:** Approach B — adaptable prototype; untested capabilities remain design intent.
+- **Independent variable:** measured WCO temperature immediately upstream of the atomizer.
+- **Primary outcome:** maximum sustained mechanical shaft power over a common predeclared brake-load sweep.
+- **Secondary outcome:** synchronized system-input-to-shaft efficiency.
+- **Useful output:** mechanical shaft load; no generator.
+- **Budget ceiling:** ₱40,000 total; conservative base-case target ≤₱20,000.
 
-See the [active branch dashboard](https://github.com/Afthen/PS1-Research/blob/research-hardening/README.md) for current blockers, preview provenance, cost limits, and authoritative working documents.
+## Open gates
+
+- [ ] **Defense handoff:** [Master Plan #49](https://github.com/Afthen/PS1-Research/issues/49) — the package exists, but actual researcher receipt, manuscript-lock decision, course-template/rubric confirmation, and team comprehension are not evidenced.
+- [ ] **External facility, apparatus, laboratory, and cost feasibility:** [issue #15](https://github.com/Afthen/PS1-Research/issues/15) — outreach is deferred until next semester; DOST-ITDI CED is the first integrated facility inquiry, OneLab is the separate WCO-characterization route, and MIRDC is the calibration route after instrument selection.
+- [ ] **Manuscript visual review:** [issue #22](https://github.com/Afthen/PS1-Research/issues/22) — remains locked until the researcher declares the manuscript substantively final.
+- [x] **Current-source Typst compilation:** [run 47669085327](https://github.com/Afthen/PS1-Research/actions/runs/47669085327) compiled the exact source manuscript blob `07aeacd9431dc54432f56805ab3a38220694cc7b` with Typst 0.15.1 and published the generated preview. This is compilation/publication evidence only, not visual or institutional approval.
+- [ ] **Physical validation and safety:** facility access, apparatus selection, qualified pressure-equipment review, inspection, calibration, commissioning, and experimental data remain future gates.
 
 ## Repository map
 
-- `manuscript/` — Typst manuscript source
-- `engineering/` — apparatus and measurement plans (expanded on the active branch)
-- `quality/` — research contract, execution plan, audits, evidence, and cost records
+- `manuscript/` — Typst proposal source
+- `engineering/` — apparatus, thermal sizing, and measurement plans
+- `quality/` — research contract, traceability, audits, evidence, cost, and lifecycle records
 - `research/` — original source material and preserved historical discussion
-- `.github/workflows/` — build workflows
-- `scripts/` — local checks
+- `.github/workflows/` — automated build workflow
+- `scripts/` — local validation and document-layout utilities
 
 ## Working rules
 
-1. Read [AGENTS.md](AGENTS.md) and [CORE_RULES.md](CORE_RULES.md) before every task. Read [PROJECT_CONTEXT.md](PROJECT_CONTEXT.md) before changing research direction or manuscript.
-2. Preserve provenance and keep unresolved decisions unresolved.
-3. Verify cited sources against the claims they support.
-4. Never present design intent as completed fabrication, testing, certification, or compliance.
-5. Keep dashboards short: status, blockers, and links only. Put detailed explanations in the relevant document or issue.
-
+1. Read [AGENTS.md](AGENTS.md) and [CORE_RULES.md](CORE_RULES.md) before every task. Read [PROJECT_CONTEXT.md](PROJECT_CONTEXT.md) before changing research direction or manuscript claims.
+2. Treat `main` as the only permanent source of truth. Use temporary branches only for focused, reviewable work; do not maintain a parallel permanent development branch.
+3. Preserve provenance and keep unresolved decisions unresolved.
+4. Verify cited sources against the claims they support.
+5. Never present design intent as completed fabrication, testing, certification, or compliance.
+6. Keep this dashboard short: status, blockers, and links only.
