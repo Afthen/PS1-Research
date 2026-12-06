@@ -1,0 +1,64 @@
+# Branch consolidation matrix — `main` target
+
+**Parent:** [Master Plan #64](https://github.com/Afthen/PS1-Research/issues/64)  
+**Source ref:** `research-hardening` at `753490bb1394fd19476c86b770b9208629811a78`  
+**Target baseline:** `main` at `67b59cc7cb9827fc6123e701d0bba538b72617d7`  
+**Comparison:** 3,038 commits ahead / 16 behind / 32 changed paths; merge base `c4e8afa4b15171b5da2e371f9a20043e3a433278`.
+
+## Disposition rule
+
+Transfer the current content tree, not the divergent commit graph. Preserve existing `main` governance. The workflow is excluded because editing `.github/workflows/` is separately approval-gated. The historical branch inventory and exact SHAs are in [branch-reconciliation.md](branch-reconciliation.md).
+
+## Path-by-path reconciliation
+
+| # | Path | Main baseline | Legacy source | Disposition | Reason / verification boundary |
+|---:|---|---|---|---|---|
+| 1 | `.github/ISSUE_TEMPLATE/agent-inbox.md` | Absent | Added | **Promote** | Project inbox template; does not alter workflow execution or approval rules. |
+| 2 | `.github/workflows/typst.yml` | Existing workflow | Modified | **Defer — approval required** | Changes trigger/dispatch/publish behavior and targets `research-hardening`; requires explicit I-10 workflow approval and separate review. |
+| 3 | `PROJECT_CONTEXT.md` | Older state | Reconciled current state | **Promote + reconcile** | Current research context is authoritative; branch metadata is updated to the one-permanent-branch model while prior dated entries remain historical. |
+| 4 | `README.md` | Dashboard points to hardening | Current lifecycle dashboard | **Promote + rewrite dashboard** | Root dashboard must point to files on `main`, not a parallel source branch. |
+| 5 | `engineering/boiler-thermal-sizing-basis.md` | Absent | Added | **Promote** | Evidence-led thermal sizing method; preserves unselected numerical design decisions as unresolved. |
+| 6 | `engineering/shaft-power-measurement-plan.md` | Absent | Added | **Promote** | Current measurement architecture and validation requirements; not a final apparatus specification. |
+| 7 | `manuscript/revised_proposal.typ` | Older 620-line version | Current 837-line version | **Promote** | Source blob `07aeacd9431dc54432f56805ab3a38220694cc7b` matches the manuscript compiled in Typst run 47669085327. Compilation is not visual review or institutional approval. |
+| 8 | `quality/README.md` | Short index | Current index | **Promote + reconcile** | Adds current quality records and corrects branch inventory references. |
+| 9 | `quality/adversarial-defense-readiness.md` | Absent | Added | **Promote** | Defense question register; does not prove researcher comprehension. |
+| 10 | `quality/authorship-audit.md` | Absent | Added | **Promote** | Text-only prose/authorship audit; not an AI-detector score or authorship certification. |
+| 11 | `quality/branch-reconciliation.md` | Absent | Prior audit | **Promote + replace stale disposition** | Must reflect current 13-ref inventory, current comparison, and consolidation policy rather than recommending permanent parallel development. |
+| 12 | `quality/citation-audit.md` | Older audit | Expanded audit | **Promote** | Current citation verification and evidence limits. |
+| 13 | `quality/claim-evidence-matrix.md` | Older matrix | Expanded matrix | **Promote** | Current claim-to-source support and limitations. |
+| 14 | `quality/defense-quick-reference.md` | Absent | Added | **Promote** | Defense recall sheet; researcher receipt remains unverified. |
+| 15 | `quality/defense-readiness-matrix.md` | Absent | Added | **Promote** | Section-level readiness and evidence map; does not waive unresolved human/institutional gates. |
+| 16 | `quality/defense-study-guide.md` | Absent | Added | **Promote** | Study guide grounded in the proposal; not a substitute for researcher understanding. |
+| 17 | `quality/facility-inquiry-drafts.md` | Absent | Added | **Promote** | Next-semester DOST-first inquiry drafts; drafts are not sent correspondence or proof of access. |
+| 18 | `quality/gap-validation-audit.md` | Absent | Added | **Promote** | Bounded gap/prior-art audit with explicit inaccessible-source limitations. |
+| 19 | `quality/issue-inbox-protocol.md` | Absent | Added | **Promote** | GitHub issue correspondence procedure; local rules remain governed by `AGENTS.md` / `CORE_RULES.md`. |
+| 20 | `quality/manuscript-audit.md` | Earlier audit | Expanded audit | **Promote** | Current manuscript audit and dated findings; preserves bounded verification claims. |
+| 21 | `quality/master-execution-plan.md` | Absent | Added | **Promote + update branch metadata** | Lifecycle plan remains the detailed execution record; historical branch-specific entries are retained as history. |
+| 22 | `quality/methodology-recommendations.md` | Absent | Added | **Promote** | Selected methods, candidate approaches, and applicability cautions; final facility-specific validation remains open. |
+| 23 | `quality/progress-log.md` | Absent | Added | **Promote** | Chronological provenance log; retain as history, do not rewrite dated entries to conceal old branch usage. |
+| 24 | `quality/provenance-register.md` | Absent | Added | **Promote** | Records original inputs and evidence classes; preserves provenance. |
+| 25 | `quality/research-cost-estimate.md` | Absent | Added | **Promote** | Current conditional cost estimate and unpriced items; does not imply budget feasibility. |
+| 26 | `quality/research-traceability-matrix.md` | Absent | Added | **Promote** | Research question/objective/measurement/evidence traceability. |
+| 27 | `quality/researcher-verification-notes.md` | Absent | Added | **Promote** | Internal researcher confirmation checklist; not proof that confirmations occurred. |
+| 28 | `quality/rrl-balance-audit.md` | Absent | Added | **Promote** | RRL balance, recency, and evidence-tier audit. |
+| 29 | `quality/source-search-log.md` | Absent | Added | **Promote** | Search provenance and limitations; retain exact historical search record. |
+| 30 | `quality/unverified-literature-leads.md` | Short list | Expanded list | **Promote** | Preserves unauthenticated leads explicitly as unverified, not as cited evidence. |
+| 31 | `scripts/optimize-rrl-columns.py` | Absent | Added | **Promote** | Supporting PDF-based layout utility; output is only a candidate and must not bypass manuscript-lock/visual-review rules. |
+| 32 | `scripts/requirements-layout.txt` | Absent | Added | **Promote** | Pinned dependency for the layout utility. |
+
+## Current disposition summary
+
+- 31 paths are transferred or reconciled in the focused content candidate.
+- 1 path (`.github/workflows/typst.yml`) is intentionally excluded pending explicit workflow authorization.
+- No path is discarded.
+- No divergent historical commits are merged.
+- No branch or tag is deleted or rewritten.
+- Existing `main` `AGENTS.md` and `CORE_RULES.md` remain unchanged and authoritative.
+
+## Required follow-through
+
+1. Review the exact content PR and all imported source blobs.
+2. Run the pinned Typst compilation on the candidate branch and compare the source manuscript blob to the known successful build source. Do not claim visual review.
+3. Decide separately whether to authorize the Typst workflow update so builds/publishing follow `main`.
+4. After integration, reconcile the root dashboard, context, queue, and branch inventory to the exact new `main` commit.
+5. Preserve exact history and obtain explicit authorization before retiring any legacy branch refs.
