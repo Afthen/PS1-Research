@@ -4,7 +4,7 @@
 
 **Last reconciled:** 2026-12-07  
 **Repository:** [Afthen/PS1-Research](https://github.com/Afthen/PS1-Research)  
-**Permanent development branch:** `main` — sole authoritative research and development source. Temporary work branches are isolated review artifacts, not parallel permanent sources. The legacy `research-hardening` ref is retained as a migration/provenance source pending separately authorized retirement.
+**Permanent development branch:** `main` — sole authoritative research and development source; current head `58a10fc7be7d7016253acf6f33212377886b48a2`. Temporary work branches are isolated review artifacts, not parallel permanent sources. The legacy `research-hardening` ref is retained as a migration/provenance source pending separately authorized retirement.
 **Baseline consolidation PR:** [PR #1 — merged](https://github.com/Afthen/PS1-Research/pull/1)  
 **PR state at last inspection:** PR #66 squash-merged 31 non-workflow content paths into `main` at `58a10fc7be7d7016253acf6f33212377886b48a2`; the divergent historical commit graph was not imported. PRs #48 and #63 previously integrated E-12 governance and dashboard corrections into `main`; PRs #55, #58, and #61 previously integrated defense, context, and branch-audit work into the former `research-hardening` source. The Typst workflow remains a separately approval-gated change.
 **Merged baseline commit:** `55e6ad89fb5f1910f91196f1d268c1bac5e34870`
@@ -13,12 +13,12 @@
 
 ## Current branch consolidation — 7 December 2026
 
-- **Permanent source:** `main` is the sole permanent development and research branch.
+- **Permanent source:** `main` is the sole permanent development and research branch, currently at `58a10fc7be7d7016253acf6f33212377886b48a2`.
 - **Content migration:** PR #66 squash-merged 31 non-workflow paths into `main` at `58a10fc7be7d7016253acf6f33212377886b48a2`. The current manuscript blob `07aeacd9431dc54432f56805ab3a38220694cc7b` is byte-identical to the source compiled in Typst 0.15.1 run [47669085327](https://github.com/Afthen/PS1-Research/actions/runs/47669085327); PR-head CI run [47716297886](https://github.com/Afthen/PS1-Research/actions/runs/47716297886) also passed. The divergent historical commit graph was not merged wholesale.
-- **Commit-graph caveat:** GitHub's current `main...research-hardening` comparison still reports 3,038 commits ahead / 17 behind / 32 paths because the branches have divergent ancestry and the content PR was squash-merged. These values are not a current tree-content diff; see the path-by-path matrix.
+- **Commit-graph caveat:** At PR #67 closeout, GitHub's `main...research-hardening` comparison reported 3,038 commits ahead / 17 behind / 32 merge-base paths because the branches have divergent ancestry and the content PR was squash-merged. These values are a commit-graph snapshot, not a current tree-content diff; see the path-by-path matrix.
 - **Governance:** `AGENTS.md` and derived `CORE_RULES.md` remain unchanged and authoritative on `main`.
 - **Workflow:** `.github/workflows/typst.yml` remains unchanged; its preview-publishing condition still names `research-hardening`. A workflow migration requires separate explicit I-10 approval.
-- **Legacy refs:** all thirteen pre-existing non-main refs remain preserved. GitHub automatically removed the temporary `consolidation/main-only` PR source branch after merge; no pre-existing legacy branch or tag has been deleted, force-updated, or rewritten. Exact refs and dispositions are in `quality/branch-reconciliation.md`.
+- **Legacy refs:** all twelve pre-existing non-main refs remain preserved. GitHub automatically removed the temporary `consolidation/main-only` and `consolidation/post-merge-reconcile` PR source branches after their merges; no pre-existing legacy branch or tag has been deleted, force-updated, or rewritten. Exact refs and dispositions are in `quality/branch-reconciliation.md`.
 - **Research gates:** researcher receipt/comprehension, institutional format approval, manuscript visual review, external facility access, budget feasibility, physical apparatus safety, calibration, fabrication, and experimental validation remain independent and open where not otherwise evidenced.
 
 ## Historical reconciliation — 7 December 2026 (pre-consolidation)
