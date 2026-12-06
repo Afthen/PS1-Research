@@ -45,7 +45,7 @@ Every listed head was checked by comparing its recorded SHA with the live branch
 | `docs/post-integration-branch-audit` | `e1ea51d2fb71896ada37226872a67b10e8b8a461` | PR #61 source, merged into `research-hardening`; exact source ref restored. Temporary documentation execution provenance. |
 | `docs/main-dashboard-reconcile` | `1d8a1b78b58915dc92fa0e02891d72cb02f175d8` | PR #63 source, merged into `main`; exact source ref restored. Temporary documentation execution provenance. |
 
-**Live inventory count:** 14 refs at the time of this post-merge audit: 13 pre-existing legacy/provenance refs plus the temporary `consolidation/post-merge-reconcile` execution branch used to prepare PR #67. The temporary PR branch is not a permanent source and its exact head is recorded in PR #67. No pre-existing legacy branch was deleted, force-updated, or rewritten; GitHub automatically removed the temporary PR #66 source branch after merge.
+**Legacy/provenance inventory:** 13 pre-existing non-main refs remain preserved. The temporary `consolidation/post-merge-reconcile` branch is tracked separately by PR #67 and is not counted as a permanent or legacy source. GitHub automatically removed the temporary PR #66 source branch after merge. No pre-existing legacy branch was deleted, force-updated, or rewritten.
 
 ## Operating policy
 
