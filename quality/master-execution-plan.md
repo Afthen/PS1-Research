@@ -119,6 +119,7 @@ Each phase is recursively decomposable. A child task may be decomposed further w
 
 **Current status:** The governing research contract and working research identity are recorded. Phase 01.1 is established at the researchers' proposal level: the bounded gap is derived from the documented prior-art audit and is the researchers' responsibility to explain and defend; it is not awaiting a separate adviser pre-check. The defense panel is the formal venue for challenging the gap. This does not support a first-ever or national-absence claim, and the gap must be reopened if authenticated exact prior art or a material scope change defeats it. Phase 01.2 scope, 01.4 traceability, and 01.5 decision register are complete at proposal/document level. The researcher selected direct loaded-shaft power and excluded a generator (issue #13); issue #16's maximum-sustained-power objective and 2× budget interpretation are recorded (≤₱20,000 base case / ≤₱40,000 risk-adjusted ceiling). Phase 01.3.2 remains open because numeric instrument ranges, control tolerances, and pilot acceptance values depend on the selected facility and validated equipment. Issue #15 blocks confirmation of facility/expander capability, actual feedstock source, feasible output, operating envelope, and qualified safety route. Phase 01 remains in progress because operationalization is incomplete, not because adviser gap approval is pending.
 
+
 ### Phase 02 — Manuscript forensic and alignment audit
 
 **Objective:** Understand the existing manuscript before revising it.
