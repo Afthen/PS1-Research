@@ -1,11 +1,12 @@
 # Branch reconciliation — consolidation to one permanent source
 
 **Repository:** Afthen/PS1-Research  
-**Permanent branch:** `main` — sole authoritative development and research source; current head `58a10fc7be7d7016253acf6f33212377886b48a2`  
+**Permanent branch:** `main` — sole authoritative development and research source; PR #66 content integration at `58a10fc7be7d7016253acf6f33212377886b48a2`; PR #67 documentation reconciliation at `0d54865d75400691ec589432eb7cfdd535af4a71`  
 **Consolidation source:** `research-hardening` at exact ref `753490bb1394fd19476c86b770b9208629811a78`  
 **Original target baseline:** `main` at `67b59cc7cb9827fc6123e701d0bba538b72617d7`  
-**Post-integration target:** `main` at `58a10fc7be7d7016253acf6f33212377886b48a2`  
-**Current commit-graph comparison:** 3,038 commits ahead / 17 behind / 32 changed paths; merge base `c4e8afa4b15171b5da2e371f9a20043e3a433278`. These are ancestry and changed-path metrics, not a measure of useful work or a merge recommendation.
+**Post-content-integration target:** `main` at `58a10fc7be7d7016253acf6f33212377886b48a2`  
+**Post-reconciliation anchor:** `main` at `0d54865d75400691ec589432eb7cfdd535af4a71`  
+**Comparison snapshot at PR #67 closeout:** 3,038 commits ahead / 17 behind / 32 merge-base paths; merge base `c4e8afa4b15171b5da2e371f9a20043e3a433278`. These are ancestry and changed-path metrics, not a measure of useful work or a merge recommendation.
 
 ## Consolidation method
 
@@ -23,15 +24,15 @@ See [branch-consolidation-matrix.md](branch-consolidation-matrix.md) for the pat
 - PR #66: squash-merged from `consolidation/main-only` into `main` at `58a10fc7be7d7016253acf6f33212377886b48a2`; exact PR head `509a024886623feff69495abf7a632d31804d0a0`.
 - The source manuscript blob `07aeacd9431dc54432f56805ab3a38220694cc7b` is byte-identical to the compiled source. PR CI run [47716297886](https://github.com/Afthen/PS1-Research/actions/runs/47716297886) passed Typst 0.15.1 and uploaded artifact [16015372393](https://github.com/Afthen/PS1-Research/actions/runs/47716297886/artifacts/16015372393).
 - GitHub's commit comparison still reports 32 paths between `main` and `research-hardening` because it compares divergent histories from their merge base. It is not a direct current-tree diff. The path-level matrix records the 31 migrated files and the one excluded workflow; exact blob checks establish which content was copied or intentionally reconciled.
-- GitHub automatically removed the temporary `consolidation/main-only` source branch after PR #66 merged. The 13 pre-existing legacy/provenance refs were not deleted or rewritten.
+- GitHub automatically removed the temporary `consolidation/main-only` source branch after PR #66 merged. The 12 pre-existing non-main legacy/provenance refs were not deleted or rewritten.
 
 ## Live branch inventory
 
-Every listed head was checked by comparing its recorded SHA with the live branch ref; each comparison returned `identical`. The branch-search connector returns names but not SHAs, so exact-head verification used the compare endpoint.
+Every listed legacy head was checked by comparing its recorded SHA with the live branch ref; each comparison returned `identical`. The `main` SHA is a historical anchor at PR #67 closeout, not a claim that a later documentation PR cannot advance it. The branch-search connector returns names but not SHAs, so exact-head verification used the compare endpoint.
 
-| Branch | Exact verified head | Role and disposition |
+| Branch | Verified SHA / historical anchor | Role and disposition |
 |---|---|---|
-| `main` | `58a10fc7be7d7016253acf6f33212377886b48a2` | **Permanent authoritative branch.** Contains `AGENTS.md`, derived `CORE_RULES.md`, E-12 governance, and the consolidated current research tree from PR #66. Preserve. |
+| `main` | `0d54865d75400691ec589432eb7cfdd535af4a71` | **Permanent authoritative branch.** PR #66 integrated the current research tree; PR #67 reconciled context/dashboard/inventory at this closeout anchor. Preserve. |
 | `research-hardening` | `753490bb1394fd19476c86b770b9208629811a78` | **Legacy consolidation source.** Its 31 non-workflow content paths were integrated into `main` by PR #66; its divergent history and old preview-publishing workflow remain on this ref. It is no longer intended as a permanent parallel source. Preserve until explicit branch-retirement approval. |
 | `defense-ready-chapters-123` | `e6fdb31e0610ec35c15b8da2c7da17e7a2273405` | Defense proposal/study source; integrated into `research-hardening` by PR #55. Retain as provenance until explicit retirement approval. |
 | `docs/e12-integration-queue` | `1fba113b3dbbf089c4dc32ab00245c474a8f9846` | PR #48 source; governance change already integrated into `main`. Retain as merged provenance until explicit retirement approval. |
@@ -45,7 +46,7 @@ Every listed head was checked by comparing its recorded SHA with the live branch
 | `docs/post-integration-branch-audit` | `e1ea51d2fb71896ada37226872a67b10e8b8a461` | PR #61 source, merged into `research-hardening`; exact source ref restored. Temporary documentation execution provenance. |
 | `docs/main-dashboard-reconcile` | `1d8a1b78b58915dc92fa0e02891d72cb02f175d8` | PR #63 source, merged into `main`; exact source ref restored. Temporary documentation execution provenance. |
 
-**Legacy/provenance inventory:** 13 pre-existing non-main refs remain preserved. The temporary `consolidation/post-merge-reconcile` branch is tracked separately by PR #67 and is not counted as a permanent or legacy source. GitHub automatically removed the temporary PR #66 source branch after merge. No pre-existing legacy branch was deleted, force-updated, or rewritten.
+**Legacy/provenance inventory:** 12 pre-existing non-main refs remain preserved. GitHub automatically removed the temporary `consolidation/main-only` and `consolidation/post-merge-reconcile` source branches after PRs #66 and #67 merged. The current PR #68 execution branch is tracked by its PR and is not a permanent or legacy source. No pre-existing legacy branch was deleted, force-updated, or rewritten.
 
 ## Operating policy
 
