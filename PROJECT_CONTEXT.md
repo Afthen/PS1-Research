@@ -4,7 +4,7 @@
 
 **Last reconciled:** 2026-12-07  
 **Repository:** [Afthen/PS1-Research](https://github.com/Afthen/PS1-Research)  
-**Permanent development branch:** `main` — sole authoritative research and development source; current head `58a10fc7be7d7016253acf6f33212377886b48a2`. Temporary work branches are isolated review artifacts, not parallel permanent sources. The legacy `research-hardening` ref is retained as a migration/provenance source pending separately authorized retirement.
+**Permanent development branch:** `main` — sole authoritative research and development source. Temporary work branches are isolated review artifacts, not parallel permanent sources. The legacy `research-hardening` ref is retained as a migration/provenance source pending separately authorized retirement.
 **Baseline consolidation PR:** [PR #1 — merged](https://github.com/Afthen/PS1-Research/pull/1)  
 **PR state at last inspection:** PR #66 squash-merged 31 non-workflow content paths into `main` at `58a10fc7be7d7016253acf6f33212377886b48a2`; the divergent historical commit graph was not imported. PRs #48 and #63 previously integrated E-12 governance and dashboard corrections into `main`; PRs #55, #58, and #61 previously integrated defense, context, and branch-audit work into the former `research-hardening` source. The Typst workflow remains a separately approval-gated change.
 **Merged baseline commit:** `55e6ad89fb5f1910f91196f1d268c1bac5e34870`
@@ -13,7 +13,7 @@
 
 ## Current branch consolidation — 7 December 2026
 
-- **Permanent source:** `main` is the sole permanent development and research branch, currently at `58a10fc7be7d7016253acf6f33212377886b48a2`.
+- **Permanent source:** `main` is the sole permanent development and research branch.
 - **Content migration:** PR #66 squash-merged 31 non-workflow paths into `main` at `58a10fc7be7d7016253acf6f33212377886b48a2`. The current manuscript blob `07aeacd9431dc54432f56805ab3a38220694cc7b` is byte-identical to the source compiled in Typst 0.15.1 run [47669085327](https://github.com/Afthen/PS1-Research/actions/runs/47669085327); PR-head CI run [47716297886](https://github.com/Afthen/PS1-Research/actions/runs/47716297886) also passed. The divergent historical commit graph was not merged wholesale.
 - **Commit-graph caveat:** GitHub's current `main...research-hardening` comparison still reports 3,038 commits ahead / 17 behind / 32 paths because the branches have divergent ancestry and the content PR was squash-merged. These values are not a current tree-content diff; see the path-by-path matrix.
 - **Governance:** `AGENTS.md` and derived `CORE_RULES.md` remain unchanged and authoritative on `main`.
@@ -147,7 +147,6 @@ How does the temperature of pretreated WCO immediately upstream of the burner at
 
 **Secondary outcome**
 - Steady-state system-input-to-shaft efficiency at the corresponding maximum-power point, including every steady-state fuel chemical-energy rate, every included external auxiliary electrical input, and any external thermal-energy input crossing the boundary over the same synchronized measurement window. When external thermal input is zero, label WCO-only firing WCO-to-shaft and continued co-firing mixed-fuel fuel-to-shaft; when it is nonzero, label the result total-input-to-shaft regardless of fuel mix.
-
 **Supporting outcomes**
 - Steam-generation/consumption rate and measured steam pressure, temperature, and state.
 - Shaft torque and rotational speed (the measured quantities used to calculate brake power).
@@ -297,7 +296,6 @@ Fractions are forced to display style with math.display; the two calorimeter qua
 The exact Arial Narrow/capital-I-height specification is **still not implemented**. The source still uses spacing: 200%, which doubles normal word-space width rather than setting it to capital-I height. Do not describe the PDF as meeting all institutional typography requirements until the licensed Arial Narrow route and word-spacing requirement are resolved.
 
 ### Uploaded Arial Narrow archive assessment (2026-12-02)
-
 The user uploaded `arial-narrow.zip`. It contains `Arial Narrow/Arial Narrow.ttf` and a generic download-site `readme.html`.
 
 Font metadata inspection found:
@@ -447,7 +445,6 @@ Chapter II must include both Philippine/local and international literature, with
 The local-source search was expanded on 2026-12-02 with Catao et al. (2023), a University of Mindanao Chemical Engineering thesis (abstract only; full text restricted); Durante et al. (2023), a Quezon National Agricultural School WCO-vs-LPG modified-stove report (one-page abstract only, no numerical test data); and the DOST-PCIEERD-funded Xavier University–Ateneo de Cagayan waste-oil porous-media burner project (2023–2025, project objective listing only, no final results). These lower-evidence records were screened but excluded from the lean core RRL. The final pursued core RRL remains 8 local studies/reports to 7 international studies, as recorded in README.md and quality/rrl-balance-audit.md. The DOST-PCIEERD project listing, catalogue-only Gaitan et al. (2024) thesis record, and other abstract/catalogue-only leads are contextual records only and excluded from the completed-study count.
 
 The MSEUF institutional catalogue identifies a 2024 WCO biodiesel conversion-machine project by Javier, Quito, and Tan; its public abstract describes a 30 L prototype and engine combustibility test, but the full report is restricted. This source was removed from the manuscript and bibliography under the lean-source rule and remains an internal lead only. An earlier intermediate count of 15 local records versus 11 international studies was superseded when non-study local records were separated from completed studies; the current substantive balance is 8 local studies/reports versus 7 international studies.
-
 The 2023 Universitas Pancasakti Tegal Mechanical Engineering thesis by Deny Aditya Nur Ichsan was screened but removed from the core RRL because Chapters IV–V are restricted and the accessible abstract reports an efficiency above 100%. It remains an internal lead only; do not rely on its numerical claims.
 
 
@@ -596,7 +593,6 @@ The manuscript safety section now explicitly covers guarding of the expander sha
 ### M-112 — Independent preheater overtemperature protection (2 December 2026)
 
 The manuscript now requires an independent preheater overtemperature cutout separate from the normal controller, a fail-safe fuel shutoff, and stop/trip criteria for sensor failure and loss of fuel flow while heating. This does not set a safe operating temperature. Actual cutout sensor, setpoint, reset logic, interlocks, heater/fuel-delivery architecture, and qualified PME/process-safety review remain open.
-
 
 ### M-113 — Mechanical auxiliary/shaft measurement-plane boundary (2 December 2026)
 
