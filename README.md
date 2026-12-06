@@ -10,6 +10,7 @@
 | Temporary work | Focused feature/maintenance branches are temporary and reviewable; retirement follows integration and I-10 approval |
 | Live work queue | [Canonical E-12 integration queue (#47)](https://github.com/Afthen/PS1-Research/issues/47) |
 | Consolidation | [PR #66](https://github.com/Afthen/PS1-Research/pull/66) merged into `main` at `58a10fc7be7d7016253acf6f33212377886b48a2`; 31 non-workflow paths integrated |
+| Branch policy / inventory | [Branch reconciliation](quality/branch-reconciliation.md) · [Path matrix](quality/branch-consolidation-matrix.md) |
 | Research context | [PROJECT_CONTEXT.md](PROJECT_CONTEXT.md) |
 | Lifecycle plan | [Master execution plan](quality/master-execution-plan.md) |
 | Current proposal | [Revised Chapters I–III](manuscript/revised_proposal.typ) |
