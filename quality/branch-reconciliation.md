@@ -4,7 +4,7 @@
 **Default branch:** `main` — `90a4cc50397d0f4014da42acab37bdbb829236ca`  
 **Active lifecycle branch:** `research-hardening` — `bc85e7f3611f20f9f66295ac6b399439a309b40b`  
 **Integrated changes:** [PR #55](https://github.com/Afthen/PS1-Research/pull/55) and [PR #58](https://github.com/Afthen/PS1-Research/pull/58) into `research-hardening`; [PR #48](https://github.com/Afthen/PS1-Research/pull/48) into `main`.  
-**Scope:** Live branch search returned twelve refs: ten retained project/provenance refs and two temporary documentation-execution refs. All ten retained refs were checked against their previously recorded exact SHAs; unchanged refs compare as identical. The two advanced target refs are anchored by their verified merge commits.
+**Scope:** Live branch search returned thirteen refs: ten retained project/provenance refs and three temporary documentation-execution refs. All ten retained refs were checked against their previously recorded exact SHAs; unchanged refs compare as identical. The two advanced target refs are anchored by their verified merge commits.
 
 ## Method and interpretation
 
@@ -12,7 +12,7 @@
 - Used exact-SHA-to-branch comparisons to verify whether each retained ref still points to its recorded head. The `main` and `research-hardening` heads are verified at their current merge SHAs.
 - Compared every retained ref with the current `main` head where a common ancestor exists. Recorded ahead/behind values are ancestry metadata, not work-volume measures. The generated-only `typst-preview` ref is intentionally orphaned and has no common ancestor.
 - Reviewed the changed-path set for `research-hardening` relative to `main`; it contains 32 paths. No file-level delta or commit count is treated as proof of readiness, usefulness, or disposability.
-- GitHub's branch search connector returns names but not ref SHAs. Exact SHAs below are independently verified by comparison against the recorded SHA (identical result) or by the merge response for the target branches. The current audit branch is an active temporary execution ref and its final SHA is recorded in its PR when opened.
+- GitHub's branch search connector returns names but not ref SHAs. Exact SHAs below are independently verified by comparison against the recorded SHA (identical result) or by the merge response for the target branches. The three temporary refs are `docs/post-merge-reconciliation`, `docs/post-integration-branch-audit`, and `docs/main-dashboard-reconcile`; their exact heads and active PR purposes are recorded below.
 
 No branch is deleted or archived by this audit. Deletion, force-push, or history rewriting remains approval-gated under I-10 and requires direct owner approval naming the exact ref/action.
 
@@ -36,7 +36,8 @@ No branch is deleted or archived by this audit. Deletion, force-push, or history
 | Branch | Verified state | Purpose | Disposition |
 |---|---|---|---|
 | `docs/post-merge-reconciliation` | `1d158a32620841134e2fce27701493ccf5845108`; exact source head restored | PR #58 source branch for the dashboard/context/branch-inventory reconciliation, merged into `research-hardening` at `bc85e7f...`. | Preserve while audit records refer to it; no deletion approval. |
-| `docs/post-integration-branch-audit` | Seven commits ahead of `research-hardening` at `bc85e7f...`, zero behind at the final audit PR head; the exact head SHA is recorded in PR #61. | Executes child plan #60; updates this audit and reconciles the current dashboard/context facts. | Temporary execution ref; preserve until its PR and parent reconciliation are complete. |
+| `docs/post-integration-branch-audit` | Eight commits ahead of `research-hardening` at `bc85e7f...`, zero behind at the final audit PR head; exact head is recorded in PR #61. | Executes child plan #60; updates this audit and reconciles the current dashboard/context facts. | Temporary execution ref; preserve until its PR and parent reconciliation are complete. |
+| `docs/main-dashboard-reconcile` | One commit ahead of `main` at `90a4cc5...`, zero behind; exact head `1d8a1b78b58915dc92fa0e02891d72cb02f175d8`. | Executes child plan #62; one-file default-branch README dashboard correction in PR #63. | Temporary execution ref; preserve until its PR and parent reconciliation are complete. |
 
 ## Main-promotion assessment
 
