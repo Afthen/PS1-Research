@@ -6,8 +6,8 @@
 
 | Item | Current state |
 |---|---|
-| Working branch | `research-hardening` at `ff8a74b...` — active lifecycle branch; defense Chapters I–III integrated through [PR #55](https://github.com/Afthen/PS1-Research/pull/55); still separate from `main` |
-| December 9 defense candidate | [Master Plan #49](https://github.com/Afthen/PS1-Research/issues/49) — Chapters I–III proposal defense; Sunday 6 Dec, 20:00 PHT handoff |
+| Working branch | `research-hardening` at `bc85e7f...` — active lifecycle branch; defense Chapters I–III integrated through [PR #55](https://github.com/Afthen/PS1-Research/pull/55), post-merge records refreshed through [PR #58](https://github.com/Afthen/PS1-Research/pull/58); still separate from `main` |
+| December 9 defense candidate | [Master Plan #49](https://github.com/Afthen/PS1-Research/issues/49) — Chapters I–III proposal defense; includes [#59 five-minute presentation plan](https://github.com/Afthen/PS1-Research/issues/59) |
 | Defense readiness | **In progress** — bounded source-support and current-source build checks pass; official course-template confirmation, researcher comprehension, and the explicit manuscript-lock decision for visual review remain before handoff |
 | Defense source ref | [`defense-ready-chapters-123`](https://github.com/Afthen/PS1-Research/tree/defense-ready-chapters-123) — preserved at `e6fdb31...` as source/provenance after integration via PR #55 |
 | Baseline | `main`; [PR #1](https://github.com/Afthen/PS1-Research/pull/1) consolidated baseline |
