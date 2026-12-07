@@ -12,7 +12,19 @@ from typing import Any
 
 
 def _pointer(*parts: object) -> str:
-    return "/" + "/".join(str(part).replace("~", "~0").replace("/", "~1") for part in parts)
+    """Build an RFC 6901 pointer, preserving an already-encoded parent pointer."""
+    if parts and isinstance(parts[0], str) and parts[0].startswith("/"):
+        prefix = parts[0].rstrip("/")
+        remaining = parts[1:]
+        suffix = "/".join(
+            str(part).replace("~", "~0").replace("/", "~1")
+            for part in remaining
+        )
+        return f"{prefix}/{suffix}" if suffix else (prefix or "/")
+    return "/" + "/".join(
+        str(part).replace("~", "~0").replace("/", "~1")
+        for part in parts
+    )
 
 
 def _diagnostic(code: str, message: str, path: str, entity_id: str | None = None) -> dict[str, Any]:
