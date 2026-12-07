@@ -22,7 +22,6 @@ on:
       - 'presentation/**'
       - 'research/**'
       - 'coursework/**'
-      - 'quality/team-role-charter.md'
       - 'scripts/check-typst.sh'
       - 'scripts/generate-coursework.py'
       - 'scripts/render-preview-readme.sh'
