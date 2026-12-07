@@ -69,7 +69,7 @@
   assert(calc.rem(data.len(), column-count) == 0, message: "Measured table data cells must form complete rows.")
 
   set par(leading: 0.5em, spacing: 0.5em, first-line-indent: 0pt)
-  let total-of = weights => weights.fold(0, (sum, weight) => sum + weight)
+  let total-of = weights => weights.fold(weights.at(0) * 0, (sum, weight) => sum + weight)
   let median = values => {
     let sorted = values.sorted()
     let middle = calc.floor(sorted.len() / 2)
