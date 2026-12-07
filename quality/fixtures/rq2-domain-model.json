@@ -423,7 +423,7 @@
           "kind": "researcher_authored",
           "source_ref": "engineering/shaft-power-measurement-plan.md",
           "source_blob": "0991dffbf0b285f3c96d297e1d5d8d73a7917f07",
-          "access": "available"
+          "access": "internal"
         }
       ],
       "attributes": {
@@ -442,7 +442,7 @@
           "kind": "researcher_authored",
           "source_ref": "research/research-contract.typ",
           "source_blob": "10bfab722e6019435694386a8fcd65259f8b6cee",
-          "access": "available"
+          "access": "internal"
         }
       ],
       "attributes": {
