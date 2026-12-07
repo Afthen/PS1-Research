@@ -722,8 +722,8 @@
       "provenance": [
         {
           "kind": "researcher_authored",
-          "source_ref": "manuscript/revised_proposal.typ",
-          "source_blob": "dbeb8ad54197a5c5f59bc172ea133c504a5dee82"
+          "source_ref": "presentation/defense.typ",
+          "source_blob": "b6ebfa99d3b6ec0df01d466ac89a3375c63b6013"
         }
       ]
     },
@@ -736,8 +736,8 @@
       "provenance": [
         {
           "kind": "researcher_authored",
-          "source_ref": "manuscript/revised_proposal.typ",
-          "source_blob": "dbeb8ad54197a5c5f59bc172ea133c504a5dee82"
+          "source_ref": "presentation/defense.typ",
+          "source_blob": "b6ebfa99d3b6ec0df01d466ac89a3375c63b6013"
         }
       ]
     }
