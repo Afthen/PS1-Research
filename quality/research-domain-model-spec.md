@@ -16,7 +16,7 @@ The model is a semantic layer, not a document format, database, project-manageme
 
 The first pilot models the **proposed** research chain only:
 
-Research question → Objectives 3 and 4 → independent variable and controls → temperature/torque/speed measurement requirements → direct shaft-power calculation → primary outcome. Objective 2 is a dependency; RQ3 / Objective 6 and the secondary efficiency outcome are outside this first pilot.
+Research question → Objectives 3 and 4 → independent variable and controls → temperature/torque/speed measurement requirements → direct shaft-power calculation → primary outcome. Objective 2 is represented as an enabling design/fabrication prerequisite because the test objectives require a system to test; that dependency is an explicit agent-derived modeling relation, remains proposed, and is not presented as a separately approved change to the research scope. RQ3 / Objective 6 and the secondary efficiency outcome are outside this first pilot.
 
 It must not create actual facility, apparatus, instrument, calibration, run, observation, or performance-result records where those things do not yet exist. Unknown and unselected values remain explicit.
 
