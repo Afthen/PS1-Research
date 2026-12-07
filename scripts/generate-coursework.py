@@ -226,10 +226,12 @@ def main() -> None:
             document = section_preamble + chunk + "\n"
         (args.output_dir / f"{name}.typ").write_text(document, encoding="utf-8")
 
+    facts = contract_values(args.research_contract)
     milestone_rows, future_rows = render_schedule(args.schedule)
     gantt = args.gantt_template.read_text(encoding="utf-8")
     for token, value in {
         "__SOURCE_COMMIT__": commit,
+        "__SYSTEM_DESCRIPTION__": typst_cell(facts["system_description"]),
         "__MILESTONE_ROWS__": milestone_rows,
         "__FUTURE_ROWS__": future_rows,
     }.items():
@@ -238,7 +240,6 @@ def main() -> None:
         gantt = gantt.replace(token, value)
     (args.output_dir / "gantt.typ").write_text(gantt, encoding="utf-8")
 
-    facts = contract_values(args.research_contract)
     (args.output_dir / "activity-2-team-roles.md").write_text(render_roles(args.team_roles), encoding="utf-8")
     (args.output_dir / "activity-3-prototype-validation.md").write_text(
         render_activity3(args.activity3_template, facts), encoding="utf-8"
