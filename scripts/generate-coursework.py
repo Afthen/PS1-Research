@@ -132,7 +132,7 @@ def render_schedule(schedule_path: Path) -> str:
         raise SystemExit("The idealized plan must span from Week 1 through Week 4.")
     if not any("proposal defense" in item["title"].lower() and item["end_week"] == 4 for item in tasks):
         raise SystemExit("The final week must include the proposal defense.")
-    return "\\n".join(rows)
+    return "\n".join(rows)
 
 
 def main() -> None:
