@@ -5,7 +5,6 @@ from __future__ import annotations
 import argparse
 import json
 import re
-from datetime import date
 from pathlib import Path
 
 
@@ -98,35 +97,41 @@ def render_activity3(template_path: Path, facts: dict[str, str]) -> str:
     return "\n".join(lines) + "\n"
 
 
-def render_schedule(schedule_path: Path) -> tuple[str, str]:
+def render_schedule(schedule_path: Path) -> str:
+    """Render a four-week idealized plan; it is not a dated progress record."""
     schedule = json.loads(schedule_path.read_text(encoding="utf-8"))
-    dated = schedule.get("dated_milestones")
-    future = schedule.get("future_work")
-    if not isinstance(dated, list) or not dated or not isinstance(future, list):
-        raise SystemExit("Schedule must contain dated_milestones and future_work arrays.")
+    tasks = schedule.get("idealized_tasks")
+    if not isinstance(tasks, list) or len(tasks) < 4:
+        raise SystemExit("Schedule must contain at least four idealized_tasks.")
+    seen_titles: set[str] = set()
+    covered_weeks: set[int] = set()
     rows = []
-    seen = set()
-    for item in dated:
-        when = date.fromisoformat(item["date"])
-        if when.year != 2026 or not item.get("title") or not item.get("source") or not item.get("source_label") or not item.get("basis"):
-            raise SystemExit(f"Incomplete or out-of-scope dated milestone: {item}")
-        if item["date"] in seen:
-            raise SystemExit(f"Duplicate dated milestone: {item['date']}")
-        seen.add(item["date"])
-        month_cells = []
-        for month in range(8, 13):
-            month_cells.append('#circle(radius: 4pt, fill: rgb("#333333"))' if when.month == month else "")
-        evidence = f'{item["date"]} · {item["status"]} · {item["source_label"]}'
-        cells = [typst_cell(item["title"])] + month_cells + [typst_cell(evidence)]
+    for item in tasks:
+        title = item.get("title")
+        start = item.get("start_week")
+        end = item.get("end_week")
+        deliverable = item.get("deliverable")
+        if not isinstance(title, str) or not title.strip() or not isinstance(deliverable, str) or not deliverable.strip():
+            raise SystemExit(f"Every idealized task needs a title and expected deliverable: {item}")
+        if title in seen_titles:
+            raise SystemExit(f"Duplicate idealized task title: {title}")
+        seen_titles.add(title)
+        if type(start) is not int or type(end) is not int or not (1 <= start <= end <= 4):
+            raise SystemExit(f"Task weeks must be an inclusive range within Week 1–Week 4: {item}")
+        covered_weeks.update(range(start, end + 1))
+        week_cells = [
+            '#rect(width: 100%, height: 7pt, fill: rgb("#333333"), radius: 2pt)' if start <= week <= end else ""
+            for week in range(1, 5)
+        ]
+        cells = [typst_cell(title)] + week_cells + [typst_cell(deliverable)]
         rows.append("  [" + "], [".join(cells) + "],")
-    future_rows = []
-    for item in sorted(future, key=lambda x: x["sequence"]):
-        if item.get("date") is not None or not item.get("source") or not item.get("source_label") or not item.get("status"):
-            raise SystemExit(f"Future work must remain explicitly undated and sourced: {item}")
-        title = typst_cell(item["title"])
-        status = typst_cell(item["status"] + " · " + item["source_label"])
-        future_rows.append(f"  [{title}], [{status}],")
-    return "\n".join(rows), "\n".join(future_rows)
+    if covered_weeks != {1, 2, 3, 4}:
+        raise SystemExit("The idealized plan must show active work in every week.")
+    if min(item["start_week"] for item in tasks) != 1 or max(item["end_week"] for item in tasks) != 4:
+        raise SystemExit("The idealized plan must span from Week 1 through Week 4.")
+    if not any("proposal defense" in item["title"].lower() and item["end_week"] == 4 for item in tasks):
+        raise SystemExit("The final week must include the proposal defense.")
+    return "\n".join(rows)
 
 
 def main() -> None:
@@ -231,17 +236,11 @@ def main() -> None:
     activity_preamble = preamble.replace("size: 12pt", "size: 11pt").replace("margin: 18mm", "margin: 20mm")
 
     facts = contract_values(args.research_contract)
-    milestone_rows, future_rows = render_schedule(args.schedule)
+    task_rows = render_schedule(args.schedule)
     gantt = args.gantt_template.read_text(encoding="utf-8")
-    for token, value in {
-        "__SOURCE_COMMIT__": commit,
-        "__SYSTEM_DESCRIPTION__": typst_cell(facts["system_description"]),
-        "__MILESTONE_ROWS__": milestone_rows,
-        "__FUTURE_ROWS__": future_rows,
-    }.items():
-        if gantt.count(token) != 1:
-            raise SystemExit(f"Gantt template must contain exactly one {token} token.")
-        gantt = gantt.replace(token, value)
+    if gantt.count("__TASK_ROWS__") != 1:
+        raise SystemExit("Gantt template must contain exactly one __TASK_ROWS__ token.")
+    gantt = gantt.replace("__TASK_ROWS__", task_rows)
     (args.output_dir / "activity-1-gantt.typ").write_text(gantt, encoding="utf-8")
 
     (args.output_dir / "activity-2-leader-members.typ").write_text(
@@ -276,8 +275,11 @@ def main() -> None:
         raise SystemExit(f"Generated Typst source set mismatch: expected {sorted(expected_typst)}, got {sorted(generated_typst)}")
     for path in args.output_dir.glob("*.typ"):
         generated = path.read_text(encoding="utf-8")
-        if commit not in generated or "__SOURCE_COMMIT__" in generated:
-            raise SystemExit(f"Missing or unresolved source provenance in {path.name}")
+        # The classroom Gantt intentionally omits technical provenance from its visible page.
+        if path.name != "activity-1-gantt.typ" and commit not in generated:
+            raise SystemExit(f"Missing source provenance in {path.name}")
+        if "__TASK_ROWS__" in generated or "__SOURCE_COMMIT__" in generated:
+            raise SystemExit(f"Unresolved generated token in {path.name}")
     print(f"Generated seven grouped coursework PDFs from the manuscript, research contract, and Activity 3 template at {commit}.")
 
 

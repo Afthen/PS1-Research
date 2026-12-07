@@ -1,11 +1,10 @@
-# PS1 Research coursework package
+# Coursework source materials
 
-This directory contains authoritative inputs and layout templates for generated classroom deliverables. Generated Markdown and Typst files are build outputs, not separately maintained sources.
+This folder contains the editable source materials used to prepare the classroom coursework documents.
 
-- `gantt.typ` owns the Activity 1 page layout; `schedule.json` owns traceable dated milestones and explicitly undated future work.
-- Activity 2 is a plain Markdown list of all four members and their first-response paper/defense lead titles, generated from the canonical name-to-role mapping in `quality/team-role-charter.md`. No overall team leader is inferred.
-- Activity 3 is generated from `templates/activity-3-prototype-validation.md.in`; its technical facts are substituted from `research/research-contract.typ`.
-- The Introduction, Theoretical Framework, Conceptual Framework, and Chapters I–III Typst documents are extracted at build time from `manuscript/revised_proposal.typ`.
-- All generated PDFs and Markdown responses are rebuilt by the existing pinned Typst workflow and published together from one source commit to `typst-preview/coursework/`.
+- `gantt.typ` defines the Activity 1 page layout. `schedule.json` defines an idealized four-week plan from initial research planning through proposal defense. The weeks are illustrative work periods, not calendar dates or a record of completed tasks.
+- Activity 2 is prepared from the canonical team-role information and lists all four members with their assigned paper and defense topics. No overall team leader is inferred.
+- Activity 3 is prepared from `templates/activity-3-prototype-validation.md.in`; its technical details are kept consistent with the approved research description.
+- The Introduction, Theoretical Framework, Conceptual Framework, and Chapters I–III are taken from the current research manuscript.
 
-Classroom screenshots establish the course header, assignment titles, and posting dates: Activity 1 and Activity 2 on 28 August, Activity 3 and Activity 4 on 11 September, and Chapter 1–3 cards on 9 October 2026. The screenshots do not establish task durations or full rubrics. The Gantt shows dated milestones only; next-semester facility access, characterization, design review, fabrication, commissioning, calibration, and experiments remain undated until confirmed. Activity 3 is a classroom product-concept exercise, not a change to the approved research methodology.
+The classroom activities are intended to communicate the proposed study and its preparation. They do not establish experimental completion, facility access, fabrication, commissioning, or safety approval. Activity 3 is a product-concept exercise and does not change the approved research methodology.
