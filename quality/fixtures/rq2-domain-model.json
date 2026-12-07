@@ -287,7 +287,8 @@
         "unit": "N·m",
         "measurement_plane": "expander output shaft",
         "numeric_value": null,
-        "value_status": "not measured"
+        "value_status": "not measured",
+        "value_reason": "No measured shaft data exists at the proposal stage; actual values require instrumented experimental runs."
       },
       "lifecycle_status": "proposed",
       "knowledge_status": "known"
@@ -310,7 +311,8 @@
         "unit": "rad/s",
         "measurement_plane": "expander output shaft",
         "numeric_value": null,
-        "value_status": "not measured"
+        "value_status": "not measured",
+        "value_reason": "No measured shaft data exists at the proposal stage; actual values require instrumented experimental runs."
       },
       "lifecycle_status": "proposed",
       "knowledge_status": "known"
