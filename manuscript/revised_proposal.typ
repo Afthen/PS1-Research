@@ -45,9 +45,10 @@
 #set table.cell(breakable: false)
 
 // Select column fractions by measuring complete rendered table height.
-// Exhaustively search the 1%-resolution feasible simplex (each column >= 10%),
-// plus the declared prior-ratio and equal-width baselines. This is the minimum
-// within this finite candidate set, not a claim of a continuous global optimum.
+// First exhaust the feasible 2%-resolution simplex (each column >= 10%),
+// then refine within +/-2 percentage points of the coarse winner at 0.5% steps.
+// This reports the best measured candidate in that explicit two-stage search domain;
+// it is not a proof of a continuous mathematical global optimum.
 #let measured-table(
   column-count: 3,
   baseline: (1, 1, 1),
@@ -76,38 +77,59 @@
       width: size.width,
     ).height,
   ))).height
-  let grid_candidates = if column-count == 2 {
-    range(10, 91).map(first => (weights: (first, 100 - first)))
+  let coarse_candidates = if column-count == 2 {
+    range(5, 46).map(index => index * 2).map(first => (weights: (first, 100 - first)))
   } else {
-    range(10, 81).map(first =>
-      range(10, 101 - first - 10).map(second =>
+    range(5, 41).map(index => index * 2).map(first =>
+      range(5, calc.floor((90 - first) / 2) + 1).map(index => index * 2).map(second =>
         (weights: (first, second, 100 - first - second))
       )
     ).flatten()
   }
   let baseline_candidate = (weights: baseline)
   let equal_candidate = (weights: if column-count == 2 { (1, 1) } else { (1, 1, 1) })
-  let candidates = (baseline_candidate, equal_candidate) + grid_candidates
-  let (best_candidate, best_height) = candidates.fold(
+  let coarse = (baseline_candidate, equal_candidate) + coarse_candidates
+  let (coarse_best, coarse_height) = coarse.fold(
     (baseline_candidate, height-of(baseline)),
     (best, candidate) => {
       let candidate_height = height-of(candidate.weights)
-      if candidate_height < best.at(1) {
-        (candidate, candidate_height)
-      } else {
-        best
-      }
+      if candidate_height < best.at(1) { (candidate, candidate_height) } else { best }
     },
   )
-  let best_weights = best_candidate.weights
+  let fine_candidates = if column-count == 2 {
+    range(-4, 5).map(index => {
+      let first = coarse_best.weights.at(0) + index * 0.5
+      (weights: (first, 100 - first))
+    }).filter(candidate => candidate.weights.at(0) >= 10 and candidate.weights.at(1) >= 10)
+  } else {
+    range(-4, 5).map(first_delta =>
+      range(-4, 5).map(second_delta => {
+        let first = coarse_best.weights.at(0) + first_delta * 0.5
+        let second = coarse_best.weights.at(1) + second_delta * 0.5
+        let third = 100 - first - second
+        (weights: (first, second, third))
+      }).filter(candidate =>
+        candidate.weights.at(0) >= 10 and candidate.weights.at(1) >= 10 and candidate.weights.at(2) >= 10
+      )
+    ).flatten()
+  }
+  let refined_candidates = fine_candidates.fold(
+    (coarse_best, coarse_height),
+    (best, candidate) => {
+      let candidate_height = height-of(candidate.weights)
+      if candidate_height < best.at(1) { (candidate, candidate_height) } else { best }
+    },
+  )
+  let best_weights = refined_candidates.at(0).weights
+  let best_height = refined_candidates.at(1)
   assert(best_height > 0pt, message: "Measured table height must be positive.")
   table(
-      columns: best_weights.map(weight => weight * 1fr),
-      stroke: stroke,
-      column-gutter: column-gutter,
-      row-gutter: row-gutter,
-      inset: inset,
-      align: align,
+    columns: best_weights.map(weight => weight * 1fr),
+    stroke: stroke,
+    column-gutter: column-gutter,
+    row-gutter: row-gutter,
+    inset: inset,
+    align: align,
     ..cells,
   )
 }
