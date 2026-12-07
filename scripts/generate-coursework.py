@@ -37,22 +37,37 @@ def contract_values(path: Path) -> dict[str, str]:
     return values
 
 
-def render_roles(path: Path) -> str:
-    source = path.read_text(encoding="utf-8")
-    marker = "## 10. Name mapping and acceptance"
-    if source.count(marker) != 1:
-        raise SystemExit("Expected exactly one canonical role name-mapping section.")
-    section = source.split(marker, 1)[1].split("## 11.", 1)[0]
-    rows = re.findall(
-        r'^\|\s*([^|]+?)\s*\|\s*Member\s+(\d+)\s+—\s*([^|]+?)\s*\|\s*([^|]+?)\s*\|$',
-        section, re.M
-    )
-    if len(rows) != 4 or {int(row[1]) for row in rows} != {1, 2, 3, 4}:
-        raise SystemExit("Canonical role charter must map exactly four named members to roles 1–4.")
-    return "".join(
-        f"- {name.strip()} — Member {slot}; Lead: {role.strip()}\n"
-        for name, slot, role, _status in sorted(rows, key=lambda row: int(row[1]))
-    )
+def typst_text(value: str) -> str:
+    return value.replace("\\", "\\\\").replace("#", "\\#").replace("[", "\\[").replace("]", "\\]")
+
+
+def render_activity2(cover_blocks: list[tuple[str, str]]) -> str:
+    title = next((raw for options, raw in cover_blocks if "hyphenate: false" in options), None)
+    if title is None:
+        raise SystemExit("Could not derive the project title from the manuscript cover.")
+    submitter_index = next((i for i, (_options, raw) in enumerate(cover_blocks) if " ".join(raw.split()) == "Submitted by:"), None)
+    if submitter_index is None:
+        raise SystemExit("Could not locate the manuscript's Submitted by roster.")
+    names = [" ".join(raw.split()) for _options, raw in cover_blocks[submitter_index + 1:] if " ".join(raw.split()) and not " ".join(raw.split()).startswith("December ")]
+    if len(names) != 4 or not any("Malgapo" in name for name in names):
+        raise SystemExit(f"Expected exactly four manuscript authors including Malgapo; found {names}.")
+    leader = next(name for name in names if "Malgapo" in name)
+    members = [name for name in names if name != leader]
+    lines = [
+        "#align(center)[",
+        '  #text(size: 16pt, weight: "bold")[ACTIVITY 2 — LEADER AND MEMBERS]',
+        "  #v(12pt)",
+        '  #text(weight: "bold")[Project Title]',
+        f"  {typst_text(' '.join(title.split()))}",
+        "  #v(14pt)",
+        '  #text(weight: "bold")[Leader]',
+        f"  {typst_text(leader)}",
+        "  #v(10pt)",
+        '  #text(weight: "bold")[Members]',
+    ]
+    lines.extend(f"  {typst_text(name)}" for name in members)
+    lines.append("]")
+    return "\n".join(lines) + "\n"
 
 
 def render_activity3(template_path: Path, facts: dict[str, str]) -> str:
@@ -62,9 +77,18 @@ def render_activity3(template_path: Path, facts: dict[str, str]) -> str:
     unresolved = re.findall(r"\{\{[^{}]+\}\}", rendered)
     if unresolved:
         raise SystemExit(f"Unresolved Activity 3 research-contract tokens: {unresolved}")
-    if not rendered.startswith("1. ") or "\n2. " not in rendered or "\n3. " not in rendered:
-        raise SystemExit("Activity 3 must remain a plain three-item numbered Markdown list.")
-    return rendered.rstrip() + "\n"
+    paragraphs = [part.strip() for part in re.split(r"\n\s*\n", rendered.strip()) if part.strip()]
+    if len(paragraphs) != 3:
+        raise SystemExit(f"Activity 3 must contain exactly three answer paragraphs; found {len(paragraphs)}.")
+    answers = []
+    for index, paragraph in enumerate(paragraphs, start=1):
+        match = re.match(rf"^{index}\.\s*(.*)$", paragraph, re.S)
+        if not match:
+            raise SystemExit(f"Activity 3 answer {index} is missing its expected numbered prefix.")
+        answers.append(typst_text(" ".join(match.group(1).split())))
+    lines = ['#text(size: 16pt, weight: "bold")[ACTIVITY 3 — ANSWERS]', "#v(8pt)"]
+    lines.extend(f"+ {answer}" for answer in answers)
+    return "\n".join(lines) + "\n"
 
 
 def render_schedule(schedule_path: Path) -> tuple[str, str]:
@@ -102,7 +126,6 @@ def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("--source", type=Path, required=True)
     parser.add_argument("--gantt-template", type=Path, required=True)
-    parser.add_argument("--team-roles", type=Path, required=True)
     parser.add_argument("--activity3-template", type=Path, required=True)
     parser.add_argument("--schedule", type=Path, required=True)
     parser.add_argument("--research-contract", type=Path, required=True)
@@ -132,22 +155,30 @@ def main() -> None:
         return re.sub(r"(?:\s*#pagebreak\(\)\s*)+$", "", chunk).strip()
 
     chunks = {
-        "introduction": clean_chunk(source[introduction:theoretical]),
-        "theoretical-framework": clean_chunk(source[theoretical:conceptual]),
-        "conceptual-framework": clean_chunk(source[conceptual:statement_of_problem]),
-        "chapters-i-iii": clean_chunk(source[chapter_i:]),
+        "activity-4-frameworks": clean_chunk(source[introduction:statement_of_problem]),
+        "chapter-i": clean_chunk(source[chapter_i:chapter_ii]),
+        "chapter-ii": clean_chunk(source[chapter_ii:chapter_iii]),
+        "chapter-iii": clean_chunk(source[chapter_iii:references]),
     }
     if any(not chunk for chunk in chunks.values()):
-        raise SystemExit("One or more manuscript extracts are empty.")
-    if not chunks["chapters-i-iii"].startswith("#align(center)[#heading(level: 1, numbering: none)[CHAPTER I:"):
-        raise SystemExit("Combined chapter extract does not begin at Chapter I.")
-    if "CHAPTER III: METHODOLOGY" not in chunks["chapters-i-iii"] or "REFERENCES" not in chunks["chapters-i-iii"]:
-        raise SystemExit("Combined chapter extract is missing Chapter III or References.")
-    if "Statement of the Problem" in chunks["conceptual-framework"]:
-        raise SystemExit("Conceptual Framework extract crossed into the next Chapter I section.")
-    chunks["conceptual-framework"] = chunks["conceptual-framework"].replace("[*Controlled feedstock and operating conditions*]", "[*Controlled conditions*]")
-    chunks["conceptual-framework"] = chunks["conceptual-framework"].replace("[*System response / dependent variables*]", "[*Measured responses*]")
-    chunks["conceptual-framework"] = chunks["conceptual-framework"].replace("\n#table(", "\n#v(0.5em)\n#table(")
+        raise SystemExit("One or more requested manuscript extracts are empty.")
+    for chapter, marker in (
+        ("chapter-i", "#align(center)[#heading(level: 1, numbering: none)[CHAPTER I:"),
+        ("chapter-ii", "#align(center)[#heading(level: 1, numbering: none)[CHAPTER II:"),
+        ("chapter-iii", "#align(center)[#heading(level: 1, numbering: none)[CHAPTER III:"),
+    ):
+        if not chunks[chapter].startswith(marker):
+            raise SystemExit(f"{chapter} extract does not begin at its chapter boundary.")
+    if "CHAPTER II:" in chunks["chapter-i"] or "CHAPTER III:" in chunks["chapter-ii"] or "REFERENCES" in chunks["chapter-iii"]:
+        raise SystemExit("A chapter extraction crossed into an adjacent chapter or references.")
+    frameworks = chunks["activity-4-frameworks"]
+    if not (frameworks.startswith("== Introduction\n") and "== Theoretical Framework\n" in frameworks and "== Conceptual Framework\n" in frameworks):
+        raise SystemExit("Activity 4 combined extract is missing one of its three required framework sections.")
+    if "Statement of the Problem" in frameworks or "CHAPTER II:" in frameworks:
+        raise SystemExit("Activity 4 combined extract crossed beyond the three requested sections.")
+    chunks["activity-4-frameworks"] = frameworks.replace("[*Controlled feedstock and operating conditions*]", "[*Controlled conditions*]")
+    chunks["activity-4-frameworks"] = chunks["activity-4-frameworks"].replace("[*System response / dependent variables*]", "[*Measured responses*]")
+    chunks["activity-4-frameworks"] = chunks["activity-4-frameworks"].replace("\n#table(", "\n#v(0.5em)\n#table(")
 
     args.output_dir.mkdir(parents=True, exist_ok=True)
     for stale_source in args.output_dir.glob("*.typ"):
@@ -187,44 +218,10 @@ def main() -> None:
     cover_blocks = re.findall(r"#text\(([^)]*)\)\[([\s\S]*?)\]", cover_source)
     if len(cover_blocks) < 10:
         raise SystemExit(f"Manuscript cover extraction found only {len(cover_blocks)} text blocks.")
-    cover_lines = ["#align(center)[", "  #set par(leading: 0.65em)", "  #v(18mm)"]
-    for options, raw_text in cover_blocks:
-        value = " ".join(raw_text.split())
-        if not value:
-            continue
-        if value.startswith("December "):
-            cover_lines.append("  #v(16mm)")
-        for line in textwrap.wrap(value, width=40, break_long_words=False, break_on_hyphens=False):
-            cover_lines.append(f"  #text({options})[{line}]")
-            cover_lines.append("  #v(1mm)")
-        if value == "COLLEGE OF ENGINEERING":
-            cover_lines.append("  #v(24mm)")
-        elif "hyphenate: false" in options:
-            cover_lines.append("  #v(12mm)")
-        elif value.startswith("In Partial Fulfillment"):
-            cover_lines.append("  #v(14mm)")
-        elif value == "Engr. Mark Nino Javier":
-            cover_lines.append("  #v(8mm)")
-    cover_lines.extend(["]", "#pagebreak()"])
-    source_cover = "\n".join(cover_lines) + "\n"
 
     chapter_preamble = preamble.replace("margin: 18mm", "margin: 20mm").replace("leading: 0.12em, spacing: 0.45em", "leading: 0.15em, spacing: 0.65em")
-    for name, chunk in chunks.items():
-        if name == "chapters-i-iii":
-            body = f'''#context {{
-  let cap_i_height = measure(text(top-edge: "cap-height", bottom-edge: "baseline")[I]).height
-  assert(cap_i_height > 0pt, message: "Capital-I word-spacing measurement must be positive.")
-  set text(spacing: cap_i_height)
-  [
-{chunk}
-  ]
-}}
-'''
-            document = chapter_preamble + source_cover + body
-        else:
-            section_preamble = preamble.replace("size: 12pt", "size: 10pt").replace("margin: 18mm", "margin: 15mm").replace("leading: 0.12em, spacing: 0.45em", "leading: 0.1em, spacing: 0.35em")
-            document = section_preamble + chunk + "\n"
-        (args.output_dir / f"{name}.typ").write_text(document, encoding="utf-8")
+    section_preamble = preamble.replace("size: 12pt", "size: 10pt").replace("margin: 18mm", "margin: 15mm").replace("leading: 0.12em, spacing: 0.45em", "leading: 0.1em, spacing: 0.35em")
+    activity_preamble = preamble.replace("size: 12pt", "size: 11pt").replace("margin: 18mm", "margin: 20mm")
 
     facts = contract_values(args.research_contract)
     milestone_rows, future_rows = render_schedule(args.schedule)
@@ -238,14 +235,35 @@ def main() -> None:
         if gantt.count(token) != 1:
             raise SystemExit(f"Gantt template must contain exactly one {token} token.")
         gantt = gantt.replace(token, value)
-    (args.output_dir / "gantt.typ").write_text(gantt, encoding="utf-8")
+    (args.output_dir / "activity-1-gantt.typ").write_text(gantt, encoding="utf-8")
 
-    (args.output_dir / "activity-2-team-roles.md").write_text(render_roles(args.team_roles), encoding="utf-8")
-    (args.output_dir / "activity-3-prototype-validation.md").write_text(
-        render_activity3(args.activity3_template, facts), encoding="utf-8"
+    (args.output_dir / "activity-2-leader-members.typ").write_text(
+        activity_preamble + render_activity2(cover_blocks), encoding="utf-8"
+    )
+    (args.output_dir / "activity-3-answers.typ").write_text(
+        activity_preamble + render_activity3(args.activity3_template, facts), encoding="utf-8"
+    )
+    (args.output_dir / "activity-4-frameworks.typ").write_text(
+        section_preamble + chunks["activity-4-frameworks"] + "\n", encoding="utf-8"
     )
 
-    expected_typst = {"introduction", "theoretical-framework", "conceptual-framework", "chapters-i-iii", "gantt"}
+    for name in ("chapter-i", "chapter-ii", "chapter-iii"):
+        chunk = chunks[name]
+        body = f'''#context {{
+  let cap_i_height = measure(text(top-edge: "cap-height", bottom-edge: "baseline")[I]).height
+  assert(cap_i_height > 0pt, message: "Capital-I word-spacing measurement must be positive.")
+  set text(spacing: cap_i_height)
+  [
+{chunk}
+  ]
+}}
+'''
+        (args.output_dir / f"{name}.typ").write_text(chapter_preamble + body, encoding="utf-8")
+
+    expected_typst = {
+        "activity-1-gantt", "activity-2-leader-members", "activity-3-answers",
+        "activity-4-frameworks", "chapter-i", "chapter-ii", "chapter-iii",
+    }
     generated_typst = {path.stem for path in args.output_dir.glob("*.typ")}
     if generated_typst != expected_typst:
         raise SystemExit(f"Generated Typst source set mismatch: expected {sorted(expected_typst)}, got {sorted(generated_typst)}")
@@ -253,11 +271,7 @@ def main() -> None:
         generated = path.read_text(encoding="utf-8")
         if commit not in generated or "__SOURCE_COMMIT__" in generated:
             raise SystemExit(f"Missing or unresolved source provenance in {path.name}")
-    for path in args.output_dir.glob("*.md"):
-        generated = path.read_text(encoding="utf-8")
-        if "{{" in generated or "}}" in generated:
-            raise SystemExit(f"Unresolved template token in {path.name}")
-    print(f"Generated five Typst documents and two Markdown activity responses from manuscript, research contract, team-role charter, and schedule sources at {commit}.")
+    print(f"Generated seven grouped coursework PDFs from the manuscript, research contract, and Activity 3 template at {commit}.")
 
 
 if __name__ == "__main__":
