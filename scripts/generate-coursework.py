@@ -260,7 +260,9 @@ def main() -> None:
 
     for name in ("chapter-i", "chapter-ii", "chapter-iii"):
         chunk = chunks[name]
+        chapter_optimizer = optimizer_definition.replace("#let measured-table(", "let measured-table(", 1)
         body = f'''#context {{
+{chapter_optimizer}
   let cap_i_height = measure(text(top-edge: "cap-height", bottom-edge: "baseline")[I]).height
   assert(cap_i_height > 0pt, message: "Capital-I word-spacing measurement must be positive.")
   set text(spacing: cap_i_height)
@@ -269,7 +271,7 @@ def main() -> None:
   ]
 }}
 '''
-        (args.output_dir / f"{name}.typ").write_text(chapter_preamble + optimizer_definition + "\n\n" + body, encoding="utf-8")
+        (args.output_dir / f"{name}.typ").write_text(chapter_preamble + body, encoding="utf-8")
 
     expected_typst = {
         "activity-1-gantt", "activity-2-leader-members", "activity-3-answers",
