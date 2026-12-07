@@ -39,7 +39,7 @@
   <path d="M700 552 V585" class="process"/>
   <rect x="100" y="590" width="1200" height="112" rx="14" class="stage"/>
   <text x="145" y="635" class="bold">4. Boiler / steam generator</text>
-  <text x="145" y="678">Feedwater receives heat; measure boiler-outlet steam state and flow</text>
+  <text x="145" y="678">Feedwater in; measure steam state and flow; flue gas exits</text>
 
   <path d="M700 702 V735" class="process"/>
   <rect x="100" y="740" width="1200" height="112" rx="14" class="stage"/>
@@ -51,10 +51,6 @@
   <text x="145" y="935" class="bold">6. Brake / dynamometer</text>
   <text x="145" y="978">Apply load; measure shaft torque and rotational speed directly</text>
 
-  <path d="M70 496 H100" class="air"/>
-  <text x="82" y="475" text-anchor="start">Combustion air</text>
-  <path d="M1330 646 H1300" class="steam"/>
-  <text x="1320" y="625" text-anchor="end">Feedwater</text>
   <text x="700" y="1045" text-anchor="middle" class="bold">MEASUREMENT PLANES</text>
 
   <rect x="55" y="1080" width="405" height="220" rx="12" class="panel"/>
