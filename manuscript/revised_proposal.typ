@@ -13,7 +13,7 @@
   footer: context align(center)[#text(size: 12pt)[#counter(page).display("1")]],
 )
 // Typst text.spacing controls word spacing, not line spacing; retain normal word spacing.
-#set text(font: "Arial Narrow", size: 12pt, lang: "en", hyphenate: false, spacing: 100%, top-edge: "ascender", bottom-edge: "descender")
+#set text(font: "Arial", size: 12pt, lang: "en", hyphenate: false, spacing: 100%, top-edge: "ascender", bottom-edge: "descender")
 // Match the visible equation x-height to 12 pt Libertinus Serif body text.
 // Measured glyph x-heights: Libertinus Serif = 433/1000 em;
 // New Computer Modern Math = 431/1000 em.
