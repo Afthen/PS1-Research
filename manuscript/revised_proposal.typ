@@ -72,10 +72,10 @@
     column-gutter: 0pt,
     row-gutter: 2pt,
     stroke: none,
-    [#align(right)[Barotilla,]], [#align(left)[Mark Neil C.]],
-    [#align(right)[Dangka,]], [#align(left)[Iman E.]],
-    [#align(right)[Enriquez,]], [#align(left)[Ernest Jan]],
-    [#align(right)[Malgapo,]], [#align(left)[Mark Justin]],
+    [#align(right)[#text(size: 12pt)[Barotilla,]]], [#align(left)[#text(size: 12pt)[Mark Neil C.]]],
+    [#align(right)[#text(size: 12pt)[Dangka,]]], [#align(left)[#text(size: 12pt)[Iman E.]]],
+    [#align(right)[#text(size: 12pt)[Enriquez,]]], [#align(left)[#text(size: 12pt)[Ernest Jan]]],
+    [#align(right)[#text(size: 12pt)[Malgapo,]]], [#align(left)[#text(size: 12pt)[Mark Justin]]],
   )
   #v(16mm)
   #text(size: 12pt)[December 2026]
