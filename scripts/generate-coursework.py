@@ -109,8 +109,9 @@ def main() -> None:
             continue
         if value.startswith("December "):
             cover_lines.append("  #v(16mm)")
-        for line in textwrap.wrap(value, width=54, break_long_words=False, break_on_hyphens=False):
-            cover_lines.append(f"  #text({options})[{line}] \\")
+        for line in textwrap.wrap(value, width=40, break_long_words=False, break_on_hyphens=False):
+            cover_lines.append(f"  #text({options})[{line}]")
+            cover_lines.append("  #v(1mm)")
         if value == "COLLEGE OF ENGINEERING":
             cover_lines.append("  #v(24mm)")
         elif "hyphenate: false" in options:
