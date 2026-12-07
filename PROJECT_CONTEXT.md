@@ -4,7 +4,7 @@
 
 **Last reconciled:** 2026-12-07  
 **Repository:** [Afthen/PS1-Research](https://github.com/Afthen/PS1-Research)  
-**Permanent development branch:** `main` — sole authoritative research and development source; current head `abb480a57e7600389f186cf896a0ff5c6add4d15`. Temporary work branches are isolated review artifacts, not parallel permanent sources. Eleven legacy refs have their exact heads preserved in main ancestry by PR #73; deletion is pending a GitHub delete-ref capability. `typst-preview` remains the generated-output branch.
+**Permanent development branch:** `main` — sole authoritative research and development source; main head at the start of the PR #75 documentation-only sync `abb480a57e7600389f186cf896a0ff5c6add4d15`. Temporary work branches are isolated review artifacts, not parallel permanent sources. Eleven legacy refs have their exact heads preserved in main ancestry by PR #73; deletion is pending a GitHub delete-ref capability. `typst-preview` remains the generated-output branch.
 **Baseline consolidation PR:** [PR #1 — merged](https://github.com/Afthen/PS1-Research/pull/1)  
 **PR state at last inspection:** PR #66 integrated 31 non-workflow content paths into `main`; PRs #70 and #72 migrated Typst preview publication and isolated publisher write permission; PR #73 merged a tree-identical history-retention anchor with the eleven legacy heads and the preview snapshot as additional ancestry. PR #73 merge commit: `abb480a57e7600389f186cf896a0ff5c6add4d15`. The old refs remain visible pending ref deletion; no source files changed in PR #73.
 **Merged baseline commit:** `55e6ad89fb5f1910f91196f1d268c1bac5e34870`
