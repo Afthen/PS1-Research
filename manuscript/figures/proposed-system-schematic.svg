@@ -77,6 +77,8 @@
   <text x="808" y="65" class="note">feedwater</text>
   <path d="M790 225 V270" class="flow" stroke="#68727D" marker-end="url(#gas)"/>
   <text x="790" y="294" class="note" text-anchor="middle">flue gas → approved exhaust route</text>
+  <circle cx="790" cy="250" r="7" fill="#B64B55"/>
+  <text x="812" y="256" class="note" fill="#B64B55">T_exhaust</text>
   <path d="M1010 225 V270" class="flow" stroke="#168C9C" marker-end="url(#steam)"/>
   <text x="1010" y="294" class="note" text-anchor="middle">exhaust steam / condensate handling*</text>
 
