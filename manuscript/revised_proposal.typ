@@ -568,6 +568,29 @@ For initial pump selection, compare variable-speed external-gear and progressing
 3. Summarize the individual run values and measurement uncertainty by temperature and load point. Plot shaft power against brake load and system-input-to-shaft efficiency against load; identify the maximum valid sustained power for each temperature.
 4. Compare the three tested temperature conditions descriptively using individual independent-run results, complete shaft-power/load curves, repeatability, measurement uncertainty, and absolute/percentage differences. Do not apply inferential tests or make population-level significance claims under this proposal.
 
+== Proposed Research Implementation Schedule
+
+The following is an indicative, relative 12-week implementation sequence for planning after the required facility and host-access arrangements have been secured. Week 1 is the first authorized week of project execution; it is not tied to a calendar month or a fixed semester date. The sequence is conditional on written facility access, an approved technical-service or host arrangement, a feasible cost within the project ceiling, and the required professional, institutional, and regulatory approvals. The schedule does not authorize outreach, expenditure, fabrication, pressure testing, or operation.
+
+#table(
+  columns: (0.9fr, 2.5fr, 3.8fr),
+  stroke: none,
+  column-gutter: 0.8em,
+  row-gutter: 0.65em,
+  inset: (x: 3pt, y: 4pt),
+  align: left,
+  table.header([*Period*], [*Planned work package*], [*Output / completion gate*]),
+  [Week 1], [Finalize the host-specific test scope under the written access/service agreement; confirm available apparatus, utilities, supervision, operating envelope, and itemized cost.], [Confirmed host-specific test plan and cost baseline within the approved ceiling.],
+  [Weeks 2–3], [Collect the permitted WCO batch, document its provenance, prepare it consistently, and complete the required feedstock characterization.], [Traceable batch record and laboratory results using methods confirmed as suitable for raw WCO.],
+  [Weeks 4–5], [Finalize the detailed apparatus and measurement design using verified facility data and measured feedstock properties; complete qualified PME, institutional, and applicable regulatory review.], [Approved design basis, operating envelope, safety documentation, and required permits/permissions before fabrication or modification.],
+  [Weeks 6–8], [Procure or fabricate only the approved components; complete installation, inspection, pressure-equipment acceptance, and supervised commissioning as applicable to the selected host arrangement.], [Documented inspection/acceptance and commissioning records; unresolved safety or compliance items stop progression.],
+  [Week 9], [Calibrate or verify the selected instruments; validate the fuel circuit in an approved non-ignition arrangement; conduct qualified preliminary operation and establish the final steady-state and trial acceptance criteria.], [Traceable calibration/verification records, validated measurement chain, and predeclared pilot-based trial protocol.],
+  [Weeks 10–11], [Conduct the controlled WCO-temperature trials using the common brake-load sequence and the approved independent-run protocol; record deviations and synchronized measurements.], [Complete raw-data records for every accepted run, with exclusions and deviations documented.],
+  [Week 12], [Screen and reduce the data; calculate shaft power and system-input-to-shaft efficiency; evaluate repeatability and measurement uncertainty; interpret and document the findings.], [Auditable calculations, performance maps, uncertainty summary, limitations, and research report.]
+)
+
+The week ranges are planning estimates, not measured task durations or guaranteed completion dates. The schedule begins only after facility access and the required host arrangement are secured; the external facility/MOA process may extend the pre-start period and is not included in the 12 weeks. The published ITDI MOA processing estimate recorded in the facility-feasibility issue is a schedule risk that must be reconfirmed with the provider. Each phase is a hold point: if access, cost, feedstock characterization, design review, permits, inspection, calibration, or safe operating conditions are not achieved, dependent work must pause and the schedule must be revised rather than compressed or bypassed. The number and duration of definitive experimental runs will be set from pilot repeatability, measurement uncertainty, and practical constraints; Week 11 is therefore provisional.
+
 == Data Reduction and Calculations
 
 === Shaft Torque and Rotational Speed
