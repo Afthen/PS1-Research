@@ -82,21 +82,23 @@
   ))).height
   // Construct the complete finite candidate set without mutable state.
   let grid_candidates = if column-count == 2 {
-    range(10, 91, step: 2).map(first => (first, 100 - first))
+    range(10, 91, step: 2).map(first => (weights: (first, 100 - first)))
   } else {
     range(10, 81, step: 2).map(first =>
       range(10, 91 - first, step: 2).map(second =>
-        (first, second, 100 - first - second)
+        (weights: (first, second, 100 - first - second))
       )
     ).flatten()
   }
   let equal_weights = if column-count == 2 { (1, 1) } else { (1, 1, 1) }
-  let candidates = (baseline, equal_weights) + grid_candidates
+  let baseline_candidate = (weights: baseline)
+  let equal_candidate = (weights: equal_weights)
+  let candidates = (baseline_candidate, equal_candidate) + grid_candidates
   // Fold over candidates, carrying the lowest measured whole-table height.
-  let (best_weights, best_height) = candidates.fold(
-    (baseline, height-of(baseline)),
+  let (best_candidate, best_height) = candidates.fold(
+    (baseline_candidate, height-of(baseline)),
     (best, candidate) => {
-      let candidate_height = height-of(candidate)
+      let candidate_height = height-of(candidate.weights)
       if candidate_height < best.at(1) {
         (candidate, candidate_height)
       } else {
@@ -104,6 +106,7 @@
       }
     },
   )
+  let best_weights = best_candidate.weights
   assert(best_height > 0pt, message: "Measured table height must be positive.")
   table(
     columns: best_weights.map(weight => weight * 1fr),
