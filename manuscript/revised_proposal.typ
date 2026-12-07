@@ -15,7 +15,7 @@
 )
 // Owner typography specification: normal font word spacing, 12 pt throughout,
 // 0.5 em leading and paragraph spacing, 2 em first-line indentation.
-#set text(font: "Arial", size: 12pt, lang: "en", hyphenate: false)
+#set text(font: "Arial", size: 12pt, lang: "en", hyphenate: false, top-edge: "ascender", bottom-edge: "descender")
 #set par(
   justify: false,
   leading: 0.5em,
