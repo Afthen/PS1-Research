@@ -95,12 +95,6 @@
 
   let auto-height = height-of(auto-columns)
   let seed-height = height-of(columns-for(baseline))
-  let initial = if auto-height <= seed-height {
-    (weights: none, height: auto-height)
-  } else {
-    (weights: baseline, height: seed-height)
-  }
-
   // Each scale evaluates every feasible pairwise transfer and accepts the
   // best strict improvement. The step halves from 1 to 1/16 seed-ratio units.
   // Each scale is visited once: at most 5 × 2 × 3 = 30 trial layouts.
