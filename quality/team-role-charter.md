@@ -3,7 +3,7 @@
 # Four-member paper and defense specialization charter
 
 **Project:** Project Study 1 — controlled waste-cooking-oil combustion, steam expansion, and measured mechanical shaft output  
-**Parent:** [Defense Master Plan #49](https://github.com/Afthen/PS1-Research/issues/49) · [Role-division Master Plan #83](https://github.com/Afthen/PS1-Research/issues/83)  
+**Related records:** [Archived role-division candidate plan #83](https://github.com/Afthen/PS1-Research/issues/83) · [Standalone rehearsal task #59](https://github.com/Afthen/PS1-Research/issues/59)  
 **Status:** Four paper/defense specializations mapped to the supplied member names. Individual acceptance, whole-paper comprehension, and rehearsal remain pending.
 
 ## 1. Purpose and governing rule
