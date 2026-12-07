@@ -409,6 +409,13 @@ The actual laboratory methods, applicable standards, test temperatures, and inst
 
 The proposed system will comprise the following functional stages: (1) WCO storage and conditioning for settling, filtration, and dehydration; (2) controlled preheating and fuel delivery; (3) a burner and atomizer with controlled combustion-air supply and ignition; (4) a boiler/steam generator that transfers combustion heat to water; (5) a steam expander, either a reciprocating engine or a turbine selected after facility and engineering review; and (6) a brake or dynamometer that applies load and measures shaft torque and speed. The final useful output is mechanical power at the expander shaft. No electrical generator is included.
 
+Figure 1 presents the original functional synthesis and measurement boundary. The cited literature supplies measurement-method precedents; the schematic does not reproduce a published apparatus drawing and does not imply that the proposed system has been fabricated.
+
+#figure(
+  image("figures/proposed-system-schematic.svg", width: 100%),
+  caption: [Proposed WCO-fired steam-to-shaft system and measurement boundary. Original synthesis informed by Weerasinghe and Hounsham (2017, Figures 3–5) and Louis (2017, Figures 2 and 5). Not to scale; final components, connections, and operating limits remain subject to verification and qualified review.],
+)
+
 For proposal-level apparatus planning, the leading candidate is a #expander_candidate coupled to a mechanical reaction-arm brake/dynamometer with a calibrated force sensor and an encoder or tachometer. This is a provisional architecture preference, not a selected or available unit: a reciprocating expander is favored because its comparatively lower speed and higher shaft torque are more amenable to direct mechanical loading and low-range torque measurement than a small high-speed #expander_alternative. The #expander_alternative remains an alternative only if a verified available unit offers a better documented steam, shaft-load, measurement, safety, and cost envelope. The final expander and brake will be selected from actual facility inventory and supplier data; no pressure, steam rate, speed, torque, shaft-power rating, or dimensional specification is assumed in this proposal. Once a candidate is verified, its continuous operating map will set the allowable load range, and the boiler/burner thermal design will be derived from that steam demand and the characterized WCO rather than from an arbitrary target output.
 
 #table(
