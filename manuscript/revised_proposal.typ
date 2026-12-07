@@ -132,8 +132,6 @@
     let minimum-shares = safe-minimums.map(share => calc.max(floor-share, share))
     assert(total-of(minimum-shares) <= 1, message: "Table is infeasible: measured unbreakable-token widths plus cell insets exceed the available width.")
     let remaining-share = 1 - total-of(minimum-shares)
-    let weights = seed.map(share => minimum-shares.at(seed.position(share) ?? 0) + remaining-share * share / total-of(seed))
-    // Map columns explicitly rather than relying on identity or equal seed values.
     let initial = range(0, column-count).map(column =>
       minimum-shares.at(column) + remaining-share * seed.at(column) / total-of(seed)
     )
