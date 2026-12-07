@@ -680,21 +680,17 @@ Engineering calculations and uncertainty propagation are primary. Calculate torq
 
 For each reported measurand $y=f(x_1, x_2, ..., x_n)$, determine the combined standard uncertainty from the measurement model and the covariance of its input quantities. In matrix form, $u_c^2(y)=J Sigma_x J^T$, where $J$ is the row vector of sensitivity coefficients and $Sigma_x$ is the covariance matrix of the input estimates. For independent inputs, this reduces to the sum of squared sensitivity coefficients multiplied by their respective variances. Include covariance when measurements share calibration standards, sensors, reference quantities, or data-processing inputs; do not assume independence merely because readings are recorded in separate channels.
 
-For a reaction-arm arrangement, $tau=F r_("perp")$. Its combined variance is:
+Propagate torque uncertainty through the measurement model that matches the selected arrangement. For a reaction arm, include force calibration, zero, alignment, perpendicular arm length, and material covariance between force and arm length. For a rope brake, include both calibrated force channels, effective radius, alignment, zero drift, hysteresis, and their material covariances. For a torque transducer, use its calibration, zero, resolution, repeatability, drift, and mounting/alignment contributions. Do not propagate an unselected alternative as though it were installed.
 
-#align(center)[$u_c^2(tau)=r_("perp")^2 u^2(F)+F^2 u^2(r_("perp"))+2F r_("perp") upright("cov")(F,r_("perp"))$]
-
-For a rope-brake arrangement, first calculate $tau=(F_1-F_2)r_("eff")$ from the two calibrated force measurements and the measured effective radius, then propagate the uncertainty of both force channels, radius, and their material covariances through that model. Include alignment, zero drift, hysteresis, resolution, repeatability, and calibration uncertainty in the applicable force-channel budgets.
-
-Calculate instantaneous shaft power from synchronized measurements, $P_b(t)=tau(t) 2 pi N(t)/60$, and average the product over the accepted steady-state window:
+Use the torque–speed relation defined above for synchronized instantaneous measurements, and average the product over the accepted steady-state window:
 
 #align(center)[$bar(P)_b=1/Delta t integral_(t_0)^(t_0+Delta t) tau(t) (2 pi N(t)/60) d t$]
 
 Do not substitute the product of separately averaged torque and speed unless their covariance over the window is shown to be negligible for the required uncertainty. Propagate torque and speed uncertainty through the product model, including covariance where material. The same synchronized window must be used for every numerator and denominator input.
 
-For each fuel stream, calculate its chemical-energy input rate as $dot(E)_(f,j)=dot(m)_(f,j) upright("LHV")_j$. Propagate the uncertainty of mass flow and as-fired LHV/NCV, including covariance from shared balances, sample preparation, moisture, hydrogen, ash, and basis-conversion inputs where applicable. Form the total input rate $dot(E)_("in")=sum_j dot(E)_(f,j)+sum_k P_("aux,k")+dot(Q)_("ext")$ only after every included stream has been placed on a consistent measurement boundary and synchronized interval. Propagate uncertainty through the complete sum using the covariance matrix; do not omit an active input because its uncertainty is inconvenient.
+Propagate uncertainty through the fuel-energy calculation and complete input boundary defined above. Include each fuel mass-flow and as-fired LHV/NCV term, every included auxiliary real-power channel, and any external thermal input. Account for covariance from shared balances, sample preparation, moisture, hydrogen, ash, basis conversions, calibration standards, and reference quantities where material. Use one consistent measurement boundary, power unit, and synchronized interval; do not omit an active input because its uncertainty is inconvenient.
 
-For the efficiency ratio $eta=bar(P)_b/dot(E)_("in")$, the first-order combined variance, when the ratio model is adequately linear over the input uncertainty range, is:
+For the efficiency ratio defined above, the first-order combined variance, when the ratio model is adequately linear over the input uncertainty range, is:
 
 #align(center)[$u_c^2(eta)=u_c^2(bar(P)_b)/dot(E)_("in")^2+bar(P)_b^2 u_c^2(dot(E)_("in"))/dot(E)_("in")^4-2 bar(P)_b upright("cov")(bar(P)_b,dot(E)_("in"))/dot(E)_("in")^3$]
 
