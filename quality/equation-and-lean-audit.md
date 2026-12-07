@@ -142,3 +142,26 @@ This first pass inventories every displayed equation and every material inline m
 - preserve an auditable before/after rationale for each substantive deletion or compression.
 
 This audit is not a claim that the formulas have been independently re-derived against every cited standard or source. It is a complete disposition map for the current manuscript source and the approved research contract. No experimental result, equipment selection, facility access, safety approval, or institutional appendix permission is inferred.
+
+
+## 8. Executed first-pass source reduction
+
+**Commit:** `e7d648b23c5adfaaf201e1d8d0836a389dcb8c5c`  
+**Changed source:** `manuscript/revised_proposal.typ` from blob `dbeb8ad54197a5c5f59bc172ea133c504a5dee82` to `22b3c7d337604746c058358e5954a3c9037cec8f`.  
+**Diff:** 11 additions / 56 deletions in the manuscript; 873 source lines became 828. This is a consequence of removing duplication, not a page-count target.
+
+The entire Chapter I theoretical-framework block was rewritten as a concise physical explanation. It now:
+- explains temperature-dependent apparent viscosity and fuel delivery without displaying the kinematic-viscosity equation;
+- describes Hagen–Poiseuille only as a Newtonian straight-tube limiting model, not a general WCO circuit model;
+- explains atomization forces qualitatively without displaying Re/We/Oh equations or implying droplet-size measurement;
+- explains combustion as oxidation of a variable mixture without an idealized stoichiometric balance unsupported by the planned fuel characterization;
+- describes steam expansion and direct shaft measurement without duplicating the torque/shaft-power equations;
+- explains the full input-to-shaft energy boundary without duplicating the calculation equation.
+
+The corresponding measurement and calculation relations remain in Chapter III. The rewrite did **not** remove the rheology measurement, treatment-level separation check, direct torque/speed measurement, fuel and auxiliary energy accounting, steam-flow/state support, or covariance-aware uncertainty requirements. No research question, independent variable, outcome, feedstock scope, apparatus selection, numerical setpoint, or safety gate was changed.
+
+**Verification:** pinned Typst 0.15.1 workflow [run #47842169909](https://github.com/Afthen/PS1-Research/actions/runs/47842169909) passed at the exact source commit. The run compiled all standalone Typst sources and generated the manuscript, presentation, and seven grouped coursework PDFs; preview publication was correctly skipped for this non-main branch. Artifact [#16069593805](https://github.com/Afthen/PS1-Research/actions/runs/47842169909/artifacts/16069593805), ZIP digest `sha256:dbb7a1ffbd2ee4ad20c320696fc2ef31401b77e0cb4f885a4b566c9bbe50a51b`. The generated manuscript is 46 A4 pages; PDF SHA-256 `904daec46e122043302de77fdef9d9390fb1034272b7780614dc29596cc24af9`.
+
+All 46 pages were reviewed in four contact sheets; the changed theoretical-framework pages (5–6) were additionally inspected at page scale. No clipping, overflow, missing content, or broken page boundaries were observed. A PDF metadata utility emitted a non-fatal `Suspects object is wrong type (boolean)` diagnostic; Typst compilation, artifact generation, page rendering, and text extraction succeeded. This is recorded as a parser warning, not a Typst build failure.
+
+**Remaining:** the Chapter III equation block still contains conditional and duplicated method detail identified in Sections 2–5 above. The next edit must simplify the LHV basis-conversion presentation and condense the long conditional steam/boiler balance without removing measurement validity or uncertainty requirements.
