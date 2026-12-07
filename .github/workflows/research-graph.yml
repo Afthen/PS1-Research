@@ -1,0 +1,52 @@
+name: Research Graph CI
+
+on:
+  pull_request:
+    paths:
+      - 'quality/fixtures/**'
+      - 'quality/research-domain-model-spec.md'
+      - 'scripts/research_graph.py'
+      - 'scripts/validate_research_graph.py'
+      - 'tests/**'
+      - '.github/workflows/research-graph.yml'
+  push:
+    branches:
+      - main
+    paths:
+      - 'quality/fixtures/**'
+      - 'quality/research-domain-model-spec.md'
+      - 'scripts/research_graph.py'
+      - 'scripts/validate_research_graph.py'
+      - 'tests/**'
+      - '.github/workflows/research-graph.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: research-graph-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  validate:
+    name: Validate recursive research graph
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v4
+
+      - name: Report Python version
+        run: python3 --version
+
+      - name: Run independent graph tests
+        run: python3 -m unittest discover -s tests -p 'test_*.py' -v
+
+      - name: Validate the RQ2 pilot fixture
+        run: python3 scripts/validate_research_graph.py validate --json
+
+      - name: Verify deterministic dependency impact report
+        run: python3 scripts/validate_research_graph.py impact --changed-id ps1-objective-0002 --json
