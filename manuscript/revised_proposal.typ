@@ -44,11 +44,10 @@
 // Keep each table row intact across page breaks; repeated headers identify continuations.
 #set table.cell(breakable: false)
 
-// Select column fractions by measuring complete rendered table height.
-// First exhaust the feasible 2%-resolution simplex (each column >= 10%),
-// then refine within +/-2 percentage points of the coarse winner at 0.5% steps.
-// This reports the best measured candidate in that explicit two-stage search domain;
-// it is not a proof of a continuous mathematical global optimum.
+// Compare Typst-native intrinsic auto tracks with a bounded adaptive fr search.
+// The auto candidate is the native content-aware baseline. Fractional candidates
+// preserve the declared per-table seed ratio and are refined by pairwise transfers;
+// every trial is measured as a complete table at the actual parent width.
 #let measured-table(
   column-count: 3,
   baseline: (1, 1, 1),
@@ -62,11 +61,25 @@
   assert(column-count == 2 or column-count == 3, message: "Measured table optimizer supports two or three columns.")
   assert(baseline.len() == column-count, message: "Baseline fraction count must match table columns.")
   set par(leading: 0.5em, spacing: 0.5em, first-line-indent: 0pt)
-  let height-of = weights => measure(layout(size => rect(
-    width: 0pt,
-    height: measure(
+
+  let total-of = weights => if column-count == 2 {
+    weights.at(0) + weights.at(1)
+  } else {
+    weights.at(0) + weights.at(1) + weights.at(2)
+  }
+  let minimum-share = 0.1
+  let valid-weights = weights => {
+    let total = total-of(weights)
+    weights.all(weight => weight > 0 and weight >= minimum-share * total)
+  }
+  assert(valid-weights(baseline), message: "Every seed column must meet the 10% minimum fractional-track share.")
+
+  let columns-for = weights => weights.map(weight => weight * 1fr)
+  let auto-columns = if column-count == 2 { (auto, auto) } else { (auto, auto, auto) }
+  let height-of = columns => measure(layout(size => {
+    let result = measure(
       table(
-        columns: weights.map(weight => weight * 1fr),
+        columns: columns,
         stroke: stroke,
         column-gutter: column-gutter,
         row-gutter: row-gutter,
@@ -75,56 +88,58 @@
         ..cells,
       ),
       width: size.width,
-    ).height,
-  ))).height
-  let coarse_candidates = if column-count == 2 {
-    range(5, 46).map(index => index * 2).map(first => (weights: (first, 100 - first)))
+    )
+    assert(result.width <= size.width, message: "Measured table exceeds the available text width.")
+    rect(width: 0pt, height: result.height)
+  })).height
+
+  let auto-height = height-of(auto-columns)
+  let seed-height = height-of(columns-for(baseline))
+  let initial = if auto-height <= seed-height {
+    (weights: none, height: auto-height)
   } else {
-    range(5, 41).map(index => index * 2).map(first =>
-      range(5, calc.floor((90 - first) / 2) + 1).map(index => index * 2).map(second =>
-        (weights: (first, second, 100 - first - second))
-      )
-    ).flatten()
+    (weights: baseline, height: seed-height)
   }
-  let baseline_candidate = (weights: baseline)
-  let equal_candidate = (weights: if column-count == 2 { (1, 1) } else { (1, 1, 1) })
-  let coarse = (baseline_candidate, equal_candidate) + coarse_candidates
-  let (coarse_best, coarse_height) = coarse.fold(
-    (baseline_candidate, height-of(baseline)),
-    (best, candidate) => {
-      let candidate_height = height-of(candidate.weights)
-      if candidate_height < best.at(1) { (candidate, candidate_height) } else { best }
+
+  // Each scale evaluates every feasible pairwise transfer and accepts the
+  // best strict improvement. The step halves from 1 to 1/16 seed-ratio units.
+  // Each scale is visited once: at most 5 × 2 × 3 = 30 trial layouts.
+  let steps = (1, 0.5, 0.25, 0.125, 0.0625)
+  let refined = steps.fold(
+    (weights: baseline, height: seed-height),
+    (best, step) => {
+      let w = best.weights
+      let neighbors = if column-count == 2 {
+        (
+          (w.at(0) + step, w.at(1) - step),
+          (w.at(0) - step, w.at(1) + step),
+        )
+      } else {
+        (
+          (w.at(0) + step, w.at(1) - step, w.at(2)),
+          (w.at(0) - step, w.at(1) + step, w.at(2)),
+          (w.at(0) + step, w.at(1), w.at(2) - step),
+          (w.at(0) - step, w.at(1), w.at(2) + step),
+          (w.at(0), w.at(1) + step, w.at(2) - step),
+          (w.at(0), w.at(1) - step, w.at(2) + step),
+        )
+      }
+      let trials = neighbors.filter(valid-weights).map(weights => (
+        weights: weights,
+        height: height-of(columns-for(weights)),
+      ))
+      trials.fold(best, (winner, trial) =>
+        if trial.height < winner.height { trial } else { winner }
+      )
     },
   )
-  let fine_candidates = if column-count == 2 {
-    range(-4, 5).map(index => {
-      let first = coarse_best.weights.at(0) + index * 0.5
-      (weights: (first, 100 - first))
-    }).filter(candidate => candidate.weights.at(0) >= 10 and candidate.weights.at(1) >= 10)
-  } else {
-    range(-4, 5).map(first_delta =>
-      range(-4, 5).map(second_delta => {
-        let first = coarse_best.weights.at(0) + first_delta * 0.5
-        let second = coarse_best.weights.at(1) + second_delta * 0.5
-        let third = 100 - first - second
-        (weights: (first, second, third))
-      }).filter(candidate =>
-        candidate.weights.at(0) >= 10 and candidate.weights.at(1) >= 10 and candidate.weights.at(2) >= 10
-      )
-    ).flatten()
-  }
-  let refined_candidates = fine_candidates.fold(
-    (coarse_best, coarse_height),
-    (best, candidate) => {
-      let candidate_height = height-of(candidate.weights)
-      if candidate_height < best.at(1) { (candidate, candidate_height) } else { best }
-    },
-  )
-  let best_weights = refined_candidates.at(0).weights
-  let best_height = refined_candidates.at(1)
-  assert(best_height > 0pt, message: "Measured table height must be positive.")
+
+  let use-auto = auto-height <= refined.height
+  let selected-columns = if use-auto { auto-columns } else { columns-for(refined.weights) }
+  let selected-height = if use-auto { auto-height } else { refined.height }
+  assert(selected-height > 0pt, message: "Measured table height must be positive.")
   table(
-    columns: best_weights.map(weight => weight * 1fr),
+    columns: selected-columns,
     stroke: stroke,
     column-gutter: column-gutter,
     row-gutter: row-gutter,
