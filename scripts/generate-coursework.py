@@ -4,7 +4,6 @@ from __future__ import annotations
 
 import argparse
 import re
-import textwrap
 from pathlib import Path
 
 
@@ -90,38 +89,6 @@ def main() -> None:
 #set list(marker: "–", indent: 1.2em, body-indent: 0.45em)
 #set enum(numbering: "1.")
 '''
-    cover_match = re.search(r"#align\(center\)\[\s*#v\(18mm\)", source[:chapter_i])
-    cover_start = cover_match.start() if cover_match else -1
-    if cover_start < 0 or cover_start >= chapter_i:
-        raise SystemExit("Could not locate the manuscript cover before Chapter I.")
-    cover_break = source.find("#pagebreak()", cover_start)
-    if cover_break < 0:
-        raise SystemExit("The manuscript cover page has no terminating page break.")
-    cover_source = source[cover_start:cover_break]
-    cover_blocks = re.findall(r"#text\(([^)]*)\)\[([\s\S]*?)\]", cover_source)
-    if len(cover_blocks) < 10:
-        raise SystemExit(f"Manuscript cover extraction found only {len(cover_blocks)} text blocks.")
-
-    cover_lines = ["#align(center)[", "  #set text(spacing: 100%)", "  #v(18mm)"]
-    for options, raw_text in cover_blocks:
-        value = " ".join(raw_text.split())
-        if not value:
-            continue
-        if value.startswith("December "):
-            cover_lines.append("  #v(16mm)")
-        for line in textwrap.wrap(value, width=54, break_long_words=False, break_on_hyphens=False):
-            cover_lines.append(f"  #text({options})[{line}] \\")
-        if value == "COLLEGE OF ENGINEERING":
-            cover_lines.append("  #v(24mm)")
-        elif "hyphenate: false" in options:
-            cover_lines.append("  #v(12mm)")
-        elif value.startswith("In Partial Fulfillment"):
-            cover_lines.append("  #v(14mm)")
-        elif value == "Engr. Mark Nino Javier":
-            cover_lines.append("  #v(8mm)")
-    cover_lines.extend(["]", "#pagebreak()"])
-    source_cover = "\n".join(cover_lines) + "\n"
-
     chapter_preamble = preamble.replace("margin: 18mm", "margin: 20mm").replace("leading: 0.12em, spacing: 0.45em", "leading: 0.15em, spacing: 0.65em")
     chapter_preamble = chapter_preamble.replace(
         'spacing: 100%, top-edge: "ascender", bottom-edge: "descender"',
@@ -137,9 +104,8 @@ def main() -> None:
 '''
     for name, chunk in chunks.items():
         if name == "chapters-i-iii":
-            # Reuse the manuscript's exact layout preamble and cover so the extracted
-            # submission PDF retains the same typography and title-page composition.
-            document = chapter_preamble + source_cover + chunk + "\n"
+            # Extract only the requested Chapters I–III body; the manuscript cover is separate.
+            document = chapter_preamble + chunk + "\n"
         else:
             section_preamble = preamble.replace("size: 12pt", "size: 10pt").replace("margin: 18mm", "margin: 15mm").replace("leading: 0.12em, spacing: 0.45em", "leading: 0.1em, spacing: 0.35em")
             document = section_preamble + chunk + "\n"
