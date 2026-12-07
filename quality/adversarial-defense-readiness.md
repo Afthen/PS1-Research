@@ -81,3 +81,45 @@ Do not mark the paper submission-ready, claim fabrication/testing, or close the 
 - **06.5.2 — site-specific safety and legal acceptance:** open. Requires formal classification, approvals, risk assessment, qualified PME/DOLE and host evidence, and approved commissioning.
 
 **Overall result:** Phase 06 remains **not passed**. The documentary challenge is complete for the subparts above; all S1 physical, measurement, budget, safety, and author-approval holds remain operative. No test, construction, modification, or operation is authorized by this record.
+
+
+## M-193 — Independent adversarial re-challenge of the lean manuscript and four-member deck (7 December 2026)
+
+**Exact candidate:** branch `defense/lean-manuscript-four-member`, manuscript source commit `7c9acd9b3dcf851db060245375936c953698d2d8`, manuscript blob `c71410fed12b75b4835d7e0f9abfda2d1ac5f076`. Pinned Typst 0.15.1 [run #47845961008](https://github.com/Afthen/PS1-Research/actions/runs/47845961008) passed; artifact [16072035803](https://github.com/Afthen/PS1-Research/actions/runs/47845961008/artifacts/16072035803).
+
+### Re-challenge result
+
+The 27 existing questions were checked against the revised manuscript, research contract, original SVG/source map, study guide, quick reference, and four-member speaker notes. The lean pass has not removed the answers to the original engineering questions. It has moved theory-only relationships out of displayed equation form while retaining the calculations needed for measurements and outcomes.
+
+| Area | Re-challenge result | Remaining condition |
+|---|---|---|
+| Novelty and prior art | Still bounded to a one-batch, raw-WCO atomizer-inlet-temperature / direct shaft-power relationship with all-input accounting. No first-ever or integrated-architecture novelty claim is introduced. | Researchers must defend the documented synthesis and disclose inaccessible leads honestly. |
+| Independent variable and controls | Still one measured bulk WCO temperature immediately upstream of the atomizer; common load sweep remains a measurement sequence, not a second factor. | Final sensor placement, T1–T3, mass-flow controller, and achieved-band separation need selected equipment, pilot data, and approved limits. |
+| Rheology and fuel delivery | Apparent dynamic viscosity versus shear rate and temperature remains a measured feedstock property; no unmeasured kinematic-viscosity, droplet-size, or atomization-efficiency result is implied. | Laboratory geometry/range, actual circuit, density, pump, atomizer, and gravimetric reconciliation remain unverified. |
+| Mechanical output | Direct synchronized torque × angular speed remains the primary shaft-power calculation; steam enthalpy remains supporting, not useful output. | Brake/torque geometry, encoder, mounting, calibration, and safe continuous load map remain unselected. |
+| Fuel heating value | The as-received NCV relation is now compact, but explicitly conditional on GCV, combustible hydrogen, moisture, and a justified reporting basis. | Laboratory must confirm method suitability for WCO and whether reported hydrogen includes moisture-bound hydrogen. Do not report a numeric LHV before this is resolved. |
+| Complete energy boundary | Continuing fuel, all included auxiliary real power, and optional external thermal input remain in the denominator; electric heat is counted once; injected steam and facility air cannot be omitted or double-counted. | Actual utility inventory and meters must be confirmed. If a material input cannot be quantified, no complete-efficiency claim. |
+| Steam balance and quality | Expander-inlet and boiler-outlet planes remain distinct; mass balance and quality conditions are explicit; incomplete boiler duty is to be omitted. | Actual steam-flow meter, representative sample arrangement, quality method, and all required outlet streams remain unvalidated. |
+| Safety and feasibility | No new language implies a selected or approved boiler, burner, pressure rating, facility, or prototype. No fabrication/operation gate is weakened. | PME/DOLE/host/institution approvals, facility inventory, relief/protection, exhaust/ventilation, calibration, and full budget remain open. |
+| Four-member defense | Slides and notes now allocate first-response domains and explicit handoffs; the deck remains under five minutes. | Repository evidence cannot establish acceptance, full-paper comprehension, natural speaking pace, or rehearsal. Each member must confirm and perform the rehearsal. |
+
+### Additional questions introduced by the lean pass and original schematic
+
+| No. | Likely panel question | Defensible answer | Status |
+|---:|---|---|---|
+| 28 | **Is Figure 1 a published apparatus drawing, and does it show a machine that already exists?** | No. It is an original editable SVG showing the proposed functional process and measurement boundary. It is not to scale, does not reproduce a published figure, and does not claim fabrication or equipment selection. | **Documented.** Caption and source map explicitly state this. |
+| 29 | **Which parts of the schematic are supported by research, and which are your own decisions?** | Weerasinghe and Hounsham (2017, Figs. 2–5) support steam-expander, dynamometer, torque/speed, steam-state, and synchronized-acquisition method precedents. Louis (2017, Figs. 2 and 5) supports a small boiler–expander–rope-brake precedent. Neither source demonstrates the integrated WCO process drawn. WCO conditioning, atomizer-inlet measurement, complete energy boundary, and exact component arrangement follow the research contract or remain unresolved choices. | **Documented** in `quality/system-schematic-source-map.md`. |
+| 30 | **Why are the Reynolds, Weber, Ohnesorge, and idealized stoichiometric equations no longer displayed in the theoretical framework?** | They are useful explanatory concepts, but the study does not directly measure droplet size, surface tension, or a complete elemental fuel composition and does not claim combustion optimization. The physical principles remain explained in prose; no required measured outcome or calculation was removed. | **Documented** in the equation audit; do not infer atomization or complete-combustion performance from these groups. |
+| 31 | **Does the shorter LHV equation hide a different assumption or a different heating-value basis?** | No. It is the algebraic consolidation of the earlier dry-basis relationships into an as-received expression. It requires as-received GCV, combustible hydrogen excluding moisture-bound hydrogen, and as-received moisture percentages. If the laboratory reports another basis, convert that result using the applicable documented method first. | **Conditional.** Verify laboratory basis and WCO method suitability before using a numerical value. |
+| 32 | **What does the efficiency diagram count, and what happens if the host supplies compressed air or heat?** | All continuing fuel chemical energy, included auxiliary real electrical power, and any external thermal input crossing the boundary are counted once over the same accepted interval. Facility compressed air must be metered or allocated by a documented energy basis; external heat must be measured; an unquantified material input prevents a complete-efficiency claim. | **Boundary rule documented; actual utility inventory pending.** |
+
+### Independent-challenge disposition
+
+- No research question, independent variable, primary/secondary outcome, one-batch scope, or proposal-versus-execution distinction was weakened by the lean edit.
+- The original schematic is supported as a method-informed functional proposal, not as a copied or validated apparatus layout.
+- The LHV consolidation is algebraically equivalent to the preceding basis-conversion sequence under its stated as-received assumptions; laboratory reporting-basis confirmation remains a hard prerequisite.
+- The simplified steam/boiler balance retains the conditions under which each supporting calculation is valid and explicitly requires omission when required streams or states are unavailable.
+- The original S1/S2 hold register remains operative. No facility, pressure-equipment, fuel-circuit, shaft-measurement, steam-quality, cost, or safety gate is passed by documentary revision.
+- The four-member presentation plan is complete as a source artifact, but member acceptance, comprehension, and rehearsal remain unverified.
+
+**Result:** the independent documentary challenge is complete for the current candidate. Phase 06 remains **not passed**. The remaining blockers are physical, institutional, laboratory, budgetary, and human—not missing prose that can responsibly be replaced with stronger assurances.
