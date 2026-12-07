@@ -197,7 +197,7 @@ Expected failures must be specified independently of the parser/validator implem
 
 The pilot passes only when:
 
-- the same semantic fixture can be represented in candidate formats and the tradeoffs are recorded;
+- candidate representations are assessed against the same semantic requirements, and the selected pilot representation preserves the fixture's meaning and reviewable diffs;
 - the chosen representation is consumed by the pinned Typst renderer and independently parsed/validated by the local Python toolchain without network services;
 - valid and invalid fixtures demonstrate the required invariants;
 - one controlled source change yields an exact, bounded impact report and updates only declared dependent projections;
