@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import argparse
 import re
+import textwrap
 from pathlib import Path
 
 
@@ -61,10 +62,6 @@ def main() -> None:
     # Shorten standalone table headers while retaining the full original labels in a nearby note.
     chunks["conceptual-framework"] = chunks["conceptual-framework"].replace("[*Controlled feedstock and operating conditions*]", "[*Controlled conditions*]")
     chunks["conceptual-framework"] = chunks["conceptual-framework"].replace("[*System response / dependent variables*]", "[*Measured responses*]")
-    chunks["conceptual-framework"] = chunks["conceptual-framework"].replace(
-        "#table(\n  columns:",
-        '#text(size: 8pt, style: "italic")[Original table column labels: Controlled feedstock and operating conditions; Independent variable; System response / dependent variables.]\n#table(\n  columns:'
-    )
 
     args.output_dir.mkdir(parents=True, exist_ok=True)
     for stale_source in args.output_dir.glob("*.typ"):
@@ -100,14 +97,30 @@ def main() -> None:
     cover_break = source.find("#pagebreak()", cover_start)
     if cover_break < 0:
         raise SystemExit("The manuscript cover page has no terminating page break.")
-    source_prefix = source[:cover_start].replace('"../research/research-contract.typ"', '"../../research/research-contract.typ"')
-    if '#import "../research/research-contract.typ"' in source_prefix:
-        raise SystemExit("Could not rebase the manuscript's shared-contract import for the generated chapter PDF.")
-    source_cover = source[cover_start:cover_break + len("#pagebreak()")] + "\n"
-    chapter_prefix = source_prefix + f'''
-#let source_commit = "{commit}"
-#set page(footer: context align(center)[#text(size: 8pt)[Source commit: #source_commit · Page #counter(page).display("1")]])
-'''
+    cover_source = source[cover_start:cover_break]
+    cover_blocks = re.findall(r"#text\(([^)]*)\)\[([\s\S]*?)\]", cover_source)
+    if len(cover_blocks) < 10:
+        raise SystemExit(f"Manuscript cover extraction found only {len(cover_blocks)} text blocks.")
+
+    cover_lines = ["#align(center)[", "  #v(18mm)"]
+    for options, raw_text in cover_blocks:
+        value = " ".join(raw_text.split())
+        if not value:
+            continue
+        if value.startswith("December "):
+            cover_lines.append("  #v(16mm)")
+        for line in textwrap.wrap(value, width=66, break_long_words=False, break_on_hyphens=False):
+            cover_lines.append(f"  #text({options})[{line}] \\")
+        if value == "COLLEGE OF ENGINEERING":
+            cover_lines.append("  #v(24mm)")
+        elif "hyphenate: false" in options:
+            cover_lines.append("  #v(12mm)")
+        elif value.startswith("In Partial Fulfillment"):
+            cover_lines.append("  #v(14mm)")
+        elif value == "Engr. Mark Nino Javier":
+            cover_lines.append("  #v(8mm)")
+    cover_lines.extend(["]", "#pagebreak()"])
+    source_cover = "\n".join(cover_lines) + "\n"
 
     for name, chunk in chunks.items():
         if name == "chapters-i-iii":
