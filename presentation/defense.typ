@@ -217,18 +217,8 @@
 #pagebreak()
 
 // 06 — 0:35
-#slide-head("05  /  MEASUREMENT", "Measure output; account for every input.")
+#slide-head("05  /  MEASUREMENT", "Measure mechanical output directly.")
 #v(25pt)
-#align(center)[
-  #kicker("DIRECT MECHANICAL OUTPUT")
-  #v(10pt)
-  $P_b = tau omega$
-  #v(6pt)
-  #text(size: 13pt)[Measured torque × rotational speed]
-]
-#v(24pt)
-#rule()
-#v(20pt)
 #align(center)[
   #kicker("ERNEST  /  SHAFT-POWER MEASUREMENT")
   #v(10pt)
