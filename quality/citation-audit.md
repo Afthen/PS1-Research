@@ -387,11 +387,11 @@ Added a dedicated Chapter I/III source-to-claim section to `quality/claim-eviden
 The exact defense manuscript source commit `dc350ce31ab88f59efe1347aad7e9ec358dbe6fa` (blob `f9a4b72b1bc3029dbe26487fbbbecb83cdaa7f6a`) contains 56 bibliography entries. A fresh author/year and corporate-alias check, followed by manual resolution of the apparent Unicode/combined-citation false negatives (Çengel 2019; DOLE n.d.; DOLE 2005; Republic Act No. 8495, 1998), confirms in-text use for all 56. A matching source record was found in `quality/claim-evidence-matrix.md` for all 56. This closes citation-presence/orphan checking for this exact source version. It does not close sentence-level source support; the focused critical-claim review remains open under issue #50.
 
 
-## 2026-12-07 — Owner-confirmed 2017+ reference cutoff reconciliation
+## 2026-12-07 — Owner-confirmed 2016+ reference cutoff reconciliation
 
-The owner accepted the recommended scope: apply the 2017+ cutoff to scholarly studies, textbooks, and technical/method references; retain only indispensable legal authorities and original patent records as explicitly identified primary-source exceptions. This does not authorize false publication dates or removal of prior art that would broaden the novelty claim.
+The owner clarified the cutoff as 2016+ inclusive: scholarly studies, textbooks, and technical/method references are eligible when published in 2016 or later. The ten-year window is calculated by publication-year number (2026 minus 10 = 2016), not by month/day. Retain only indispensable legal authorities and original patent records from before 2016 as explicitly identified primary-source exceptions. This does not authorize false publication dates or removal of prior art that would broaden the novelty claim.
 
-**Current submission bibliography:** 49 entries. A source-only citation scan and author/year reconciliation must be completed against the exact branch head before PR. The Chapter II ten-year window remains 2 December 2016 onward, with year-only records limited to 2017 onward.
+**Current submission bibliography:** 49 entries. A source-only citation scan and author/year reconciliation must be completed against the exact branch head before PR. The Chapter II ten-year window is publication years 2016–2026 inclusive; month/day is not used, and year-only records dated 2016 are eligible.
 
 ### Replacements and removals
 
