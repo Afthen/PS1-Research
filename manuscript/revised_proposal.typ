@@ -90,8 +90,9 @@
   )
   let normalized-seed = seed.map(share => share / total-of(seed))
   let minimum-share = 0.06
-  let valid-weights = weights =>
+  let valid-weights = weights => {
     weights.all(weight => weight > 0 and weight >= minimum-share)
+  }
 
   assert(valid-weights(normalized-seed), message: "Content-derived seed produced a column below the 6% safety floor.")
   let columns-for = weights => weights.map(weight => weight * 1fr)
