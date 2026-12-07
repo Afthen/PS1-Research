@@ -27,6 +27,11 @@
   assert(capital_o_height > small_o_height, message: "Uppercase-O glyph bounds must exceed lowercase-o glyph bounds.")
   set text(spacing: small_o_width)
   set par(justify: false, leading: small_o_height, spacing: capital_o_height, first-line-indent: 1.15em)
+  show table.header: it => {
+    set text(top-edge: "ascender", bottom-edge: "descender")
+    set par(leading: small_o_height)
+    it
+  }
   document
 }
 // Keep equation text at the same nominal 12 pt size as the body font.
@@ -47,8 +52,6 @@
 )
 // Keep each table row intact across page breaks; repeated headers identify continuations.
 #set table.cell(breakable: false)
-// Repeated header cells need explicit font line edges so wrapped labels do not collapse.
-#show table.header: set text(top-edge: "ascender", bottom-edge: "descender")
 
 // Select each table's column fractions by measuring complete table height, not by guessing.
 // The exhaustive search covers the feasible 2%-resolution simplex with every column >= 10%,
