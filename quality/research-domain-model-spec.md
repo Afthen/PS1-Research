@@ -94,22 +94,22 @@ Relationships are explicit records with their own identity, provenance, and stat
 
 | Relationship | Allowed source → target | Directional meaning |
 |---|---|---|
-| `supports` | source/evidence_item → claim, objective, requirement, parameter, method, outcome, or design decision | Evidence/source supports the target within stated scope and limitations |
+| `supports` | source/evidence_item → claim, objective, variable, measurement_requirement, parameter, method, outcome, or design_candidate | Evidence/source supports the target within stated scope and limitations |
 | `contradicts` | source/evidence_item/claim/evidence_item → claim/evidence_item | Evidence or a claim conflicts with the target; preserve the exact scope of contradiction |
 | `derived_from` | derived node → one or more input nodes | The source node is the derived entity/value; targets are its identified inputs |
 | `measures` | measurement_requirement/instrument → variable/parameter | A measurement requirement or instrument measures a defined quantity at a defined plane |
-| `constrains` | requirement/control_condition → parameter/design_candidate/method | Requirement or condition limits a parameter, design, method, or operating domain |
-| `implements` | component/procedure → function/method/design requirement | Component or procedure realizes a specified function or method |
+| `constrains` | constraint/control_condition/measurement_requirement → parameter/design_candidate/method | Requirement or condition limits a parameter, design, method, or operating domain |
+| `implements` | component/procedure → subsystem/interface/method/design_candidate | Component or procedure realizes a specified function or method |
 | `cites` | claim/document_fragment → source/citation | Authored passage or claim cites a source |
 | `appears_in` | entity → document_fragment/figure/table/presentation_slide | Entity is represented in an authored document fragment or output |
-| `generated_from` | generated_artifact/projection → source entity/document/toolchain record | Projection/artifact is generated from identified source entities and toolchain |
+| `generated_from` | generated_artifact → source entity/document_fragment | Projection/artifact is generated from identified source entities and toolchain |
 | `depends_on` | node → prerequisite node; type-specific rules apply | A node requires another node for its validity or execution |
 | `supersedes` | new node → superseded node of the same semantic family | New node replaces an older meaning/version without erasing history |
 | `answers` | objective/method/result → research_question | Objective, method, or result addresses a research question |
 | `varies` | method → variable | A controlled experimental factor is deliberately varied by a method |
 | `controls` | method → control_condition | A condition is held within a declared target/band or monitored as a control |
 | `calculates` | equation/calculation → parameter/metric/outcome | An equation/calculation produces a derived quantity or metric |
-| `validates` | independent evidence_item/test → requirement/claim/design_candidate | Independent evidence/test checks a specified requirement or claim |
+| `validates` | evidence_item/run/observation/result → measurement_requirement/claim/design_candidate | Independent evidence/test checks a specified requirement or claim |
 
 Unknown relationship types, invalid endpoint types, missing endpoints, and structurally misused edges are validation errors. The edge vocabulary is extensible only through a reviewed type definition that states domain, direction, endpoint constraints, and cycle semantics.
 
