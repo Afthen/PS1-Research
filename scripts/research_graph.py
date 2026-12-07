@@ -92,23 +92,50 @@ def _check_provenance(
 
 
 def _cycle_nodes(adjacency: dict[str, set[str]]) -> list[str]:
-    """Return sorted vertices remaining after Kahn elimination (cycle members plus downstream vertices)."""
-    indegree = {node: 0 for node in adjacency}
-    for targets in adjacency.values():
+    """Return only vertices that belong to a directed cycle (iterative Kosaraju SCC)."""
+    reverse: dict[str, set[str]] = {node: set() for node in adjacency}
+    for source, targets in adjacency.items():
         for target in targets:
-            if target in indegree:
-                indegree[target] += 1
-    ready = deque(sorted(node for node, degree in indegree.items() if degree == 0))
-    removed = set()
-    while ready:
-        node = ready.popleft()
-        removed.add(node)
-        for target in sorted(adjacency[node]):
-            if target in indegree:
-                indegree[target] -= 1
-                if indegree[target] == 0:
-                    ready.append(target)
-    return sorted(set(adjacency) - removed)
+            if target in reverse:
+                reverse[target].add(source)
+
+    visited: set[str] = set()
+    finish_order: list[str] = []
+    for start in sorted(adjacency):
+        if start in visited:
+            continue
+        stack: list[tuple[str, bool]] = [(start, False)]
+        while stack:
+            node, expanded = stack.pop()
+            if expanded:
+                finish_order.append(node)
+                continue
+            if node in visited:
+                continue
+            visited.add(node)
+            stack.append((node, True))
+            for target in sorted(adjacency[node], reverse=True):
+                if target not in visited:
+                    stack.append((target, False))
+
+    visited.clear()
+    cyclic: set[str] = set()
+    for start in reversed(finish_order):
+        if start in visited:
+            continue
+        component: set[str] = set()
+        stack = [start]
+        visited.add(start)
+        while stack:
+            node = stack.pop()
+            component.add(node)
+            for target in sorted(reverse[node], reverse=True):
+                if target not in visited:
+                    visited.add(target)
+                    stack.append(target)
+        if len(component) > 1 or start in adjacency[start]:
+            cyclic.update(component)
+    return sorted(cyclic)
 
 
 def validate_graph(
@@ -119,7 +146,9 @@ def validate_graph(
     """Validate graph records against the machine-readable Phase 1 contract."""
     diagnostics: list[dict[str, Any]] = []
     if not isinstance(graph, dict):
-        return [_diagnostic("invalid_document", "The graph document must be a JSON object.", "/")]
+        diagnostic = _diagnostic("invalid_document", "The graph document must be a JSON object.", "/")
+        diagnostic["source"] = source_path
+        return [diagnostic]
 
     if graph.get("schema_version") != schema.get("schema_version"):
         diagnostics.append(_diagnostic(
@@ -362,93 +391,58 @@ def impact_report(
     schema: dict[str, Any],
     changed_ids: list[str],
 ) -> dict[str, Any]:
-    """Return deterministic dependents and the declared edge path for each impact."""
-    if not isinstance(graph, dict):
-        raise ValueError("Graph document must be an object.")
-    nodes = graph.get("nodes")
-    edges = graph.get("edges")
-    if not isinstance(nodes, list) or not isinstance(edges, list):
-        raise ValueError("Graph nodes and edges must both be arrays.")
-    if not isinstance(changed_ids, list) or any(not _is_nonempty_string(item) for item in changed_ids):
-        raise ValueError("changed_ids must be a list of non-empty node IDs.")
-
-    node_ids = {
-        node.get("id") for node in nodes
-        if isinstance(node, dict) and _is_nonempty_string(node.get("id"))
-    }
+    """Return deterministic dependents and edge paths through declared impact relationships."""
+    nodes = graph.get("nodes", [])
+    edges = graph.get("edges", [])
+    node_ids = {node.get("id") for node in nodes if isinstance(node, dict)}
     missing = sorted(set(changed_ids) - node_ids)
     if missing:
         raise ValueError("Unknown changed node ID(s): " + ", ".join(missing))
 
-    adjacency: dict[str, list[tuple[str, dict[str, Any]]]] = {
-        node_id: [] for node_id in node_ids
-    }
+    adjacency: dict[str, set[tuple[str, str]]] = {node_id: set() for node_id in node_ids}
     rules = schema.get("relationship_types", {})
-    if not isinstance(rules, dict):
-        raise ValueError("Schema relationship_types must be an object.")
-
     for edge in edges:
         if not isinstance(edge, dict):
             continue
         relation = edge.get("type")
         rule = rules.get(relation, {}) if isinstance(relation, str) else {}
-        if not isinstance(rule, dict) or not rule.get("impact"):
+        if not rule.get("impact"):
             continue
         dependent = edge.get("from")
         prerequisite = edge.get("to")
         if dependent in node_ids and prerequisite in node_ids:
-            adjacency[prerequisite].append((dependent, edge))
+            adjacency[prerequisite].add((dependent, relation))
 
-    for items in adjacency.values():
-        items.sort(key=lambda item: (
-            item[0],
-            str(item[1].get("type", "")),
-            str(item[1].get("id", "")),
-        ))
-
-    roots = sorted(set(changed_ids))
-    queue = deque(roots)
-    routes: dict[str, dict[str, Any]] = {
-        node_id: {"root_id": node_id, "path": []} for node_id in roots
+    starts = sorted(set(changed_ids))
+    paths: dict[str, tuple[list[str], list[str]]] = {
+        node_id: ([node_id], []) for node_id in starts
     }
+    queue = deque(starts)
     while queue:
         current = queue.popleft()
-        current_route = routes[current]
-        for dependent, edge in adjacency[current]:
-            if dependent in routes:
-                continue
-            step = {
-                "edge_id": edge.get("id"),
-                "relationship_type": edge.get("type"),
-                "edge_from": edge.get("from"),
-                "edge_to": edge.get("to"),
-                "traversal_from": current,
-                "traversal_to": dependent,
-            }
-            routes[dependent] = {
-                "root_id": current_route["root_id"],
-                "path": [*current_route["path"], step],
-            }
-            queue.append(dependent)
+        current_path, current_relationships = paths[current]
+        for dependent, relation in sorted(adjacency[current]):
+            if dependent not in paths:
+                paths[dependent] = (
+                    current_path + [dependent],
+                    current_relationships + [relation],
+                )
+                queue.append(dependent)
 
     dependents = []
-    for node_id in sorted(
-        (item for item in routes if item not in roots),
-        key=lambda item: (len(routes[item]["path"]), item),
-    ):
-        route = routes[node_id]
-        dependents.append({
-            "id": node_id,
-            "depth": len(route["path"]),
-            "root_id": route["root_id"],
-            "path": route["path"],
-        })
-
+    for node_id, (path, relationships) in paths.items():
+        if len(path) > 1:
+            dependents.append({
+                "id": node_id,
+                "depth": len(path) - 1,
+                "path": path,
+                "relationships": relationships,
+            })
+    dependents.sort(key=lambda item: (item["depth"], item["id"], item["path"], item["relationships"]))
     return {
-        "changed_ids": roots,
+        "changed_ids": starts,
         "dependents": dependents,
         "relationship_types": sorted(
-            name for name, rule in rules.items()
-            if isinstance(rule, dict) and rule.get("impact")
+            name for name, rule in rules.items() if rule.get("impact")
         ),
     }
