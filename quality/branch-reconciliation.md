@@ -18,7 +18,7 @@
 | Branch | Exact preserved head | Current disposition |
 |---|---|---|
 | `main` | `a7bdfcb376465ea35161c6505d8e20ac2b06d8bc` | Sole permanent development source; current head at this audit. |
-| `docs/reconcile-current-master-plan-state` | `72640583b1e7e8b570787f798948bc1d4726e0ba` | Temporary documentation-review branch registered under Master Plan #81; not a permanent source. |
+| `docs/reconcile-current-master-plan-state` | See exact current head in canonical queue [#47](https://github.com/Afthen/PS1-Research/issues/47) | Temporary documentation-review branch registered under Master Plan #81; not a permanent source. |
 | `research-hardening` | `753490bb1394fd19476c86b770b9208629811a78` | Legacy consolidation source; content migrated by PR #66; history retained in PR #73. Ref retired; exact head remains reachable in main ancestry. |
 | `defense-ready-chapters-123` | `e6fdb31e0610ec35c15b8da2c7da17e7a2273405` | Defense source integrated into prior lineage; history retained in PR #73. Ref retired; exact head remains reachable in main ancestry. |
 | `docs/e12-integration-queue` | `1fba113b3dbbf089c4dc32ab00245c474a8f9846` | PR #48 source; governance is on main; history retained. Ref retired; exact head remains reachable in main ancestry. |
