@@ -66,7 +66,7 @@
   assert(positional.len() > 1, message: "Measured table requires a header and at least one data row.")
   // All measured-table call sites begin with one table.header(...) argument.
   let data = positional.slice(1)
-  assert(data.len() % column-count == 0, message: "Measured table data cells must form complete rows.")
+  assert(calc.rem(data.len(), column-count) == 0, message: "Measured table data cells must form complete rows.")
 
   set par(leading: 0.5em, spacing: 0.5em, first-line-indent: 0pt)
   let total-of = weights => weights.fold(0, (sum, weight) => sum + weight)
