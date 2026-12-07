@@ -165,3 +165,22 @@ The corresponding measurement and calculation relations remain in Chapter III. T
 All 46 pages were reviewed in four contact sheets; the changed theoretical-framework pages (5–6) were additionally inspected at page scale. No clipping, overflow, missing content, or broken page boundaries were observed. A PDF metadata utility emitted a non-fatal `Suspects object is wrong type (boolean)` diagnostic; Typst compilation, artifact generation, page rendering, and text extraction succeeded. This is recorded as a parser warning, not a Typst build failure.
 
 **Remaining:** the Chapter III equation block still contains conditional and duplicated method detail identified in Sections 2–5 above. The next edit must simplify the LHV basis-conversion presentation and condense the long conditional steam/boiler balance without removing measurement validity or uncertainty requirements.
+
+
+## 9. Executed Chapter III simplification pass
+
+**Current manuscript source:** `manuscript/revised_proposal.typ`, blob `b4d321c5b1f8f1e6271f8069f6226fcbef94c564` (826 lines; 159,337 characters).
+
+Changes since the first theory rewrite:
+
+- **Calorific-value basis:** replaced seven displayed basis-conversion alternatives and their repeated conditional explanation with one as-received NCV relation using as-received GCV, combustible hydrogen, and moisture. The text now explicitly requires the laboratory's exact basis, subtracts moisture-bound hydrogen only when it is included in the reported hydrogen, and requires any dry/air-dried/daf conversion to be documented using the applicable cited method. The conversion remains conditional; it is not represented as a WCO-specific standard. This is an algebraic consolidation of the prior dry-basis relations, not a new measured value or assumed hydrogen content.
+- **Steam/boiler balance:** retained expander-inlet steam mass flow, the feedwater-to-expander enthalpy-rise indicator, and the complete boiler control-volume balance as distinct conditional calculations. Condensed the surrounding prose while preserving mass-balance reconciliation, all material outlets/inventory, state-plane distinctions, steam-quality requirements, and the rule to omit a derived duty when required inputs cannot be measured.
+- **Pressure basis:** retained the gauge-to-absolute conversion once in the steam calculation section; the instrumentation table now states the measurement requirement without repeating the equation.
+- **Uncertainty:** removed the explicit reaction-arm variance display because the final torque arrangement is not selected. The general covariance model remains, with geometry-specific uncertainty contributions described conditionally for reaction arm, rope brake, or torque transducer. Removed repeated fuel-input and instantaneous-power equations from the uncertainty prose; the calculation is referenced to the canonical equations above.
+- **Performance maps/statistics:** consolidated repeated instructions into one sequence covering trial-level data, independent runs, means/spread, uncertainty, full maps, matched-load comparisons, maximum-power identification, and the no-inference/no-extrapolation boundary.
+
+The changes preserve the one-feedstock, one-independent-variable research contract, direct shaft-power primary outcome, full input-to-shaft secondary outcome, and the requirement to report steam-side quantities only as supporting measures. No physical apparatus, torque geometry, laboratory reporting basis, or external thermal-input arrangement has been selected.
+
+**Technical basis check:** the as-received GCV/NCV relationships and constants were checked against the current official CHPQA Guidance Note 29 Version 3, GN29.11–GN29.12 (Department for Energy Security and Net Zero, 2026). Its stated conversions cover dry/as-received/daf bases and the latent-heat/hydrogen terms. Applicability to the selected liquid WCO still requires confirmation; the manuscript therefore treats it as a candidate conversion reference, not a WCO-specific testing standard.
+
+**Build status:** the exact source commit above is awaiting its own pinned Typst 0.15.1 CI result. Do not treat the earlier successful run #47842169909 as verification of this later source revision.
