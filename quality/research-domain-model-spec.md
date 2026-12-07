@@ -157,7 +157,11 @@ Equations are entities with named variables, dimensional expectations, assumptio
 - Migrations are deterministic, reversible where practical, and accompanied by old/new reconciliation.
 - Human-readable diffs are a requirement, not an optional convenience.
 - The model is local and version-controlled. No hosted database or external runtime is assumed.
-- Exact serialization is selected by the representative pilot, not by preference. Compare JSON, TOML, and Typst-native records against the same fixture, including Python standard-library validation and Typst 0.15.1 consumption. Markdown remains the narrative/evidence explanation layer, not the sole graph store.
+- **Pilot serialization decision: JSON.** The same RQ2 fixture is parsed by Python's standard-library `json.tool` in `scripts/check-typst.sh` and loaded by the pinned Typst renderer through `json()` in `quality/fixtures/rq2-domain-model-probe.typ`. Both checks passed in exact-head Typst CI run [#47817077602](https://github.com/Afthen/PS1-Research/actions/runs/47817077602) at head `4c18dfde33e0fa411b720c212dc34deb0f1e50d8`. This is a pilot-level choice, not a universal lock-in.
+- **TOML alternative:** Python 3.11+ provides standard-library parsing, and TOML comments improve hand-authored files, but the pinned Typst renderer has no matching native TOML reader; a converter would add a second projection/parser boundary.
+- **Typst-native alternative:** direct import and rendering are natural, but independent Python validation would require a Typst parser or a second exported representation, reintroducing source-text coupling.
+- **JSON tradeoff:** no comments and comparatively verbose nested records; keep explanatory prose in this specification and split future model data by bounded domain. In exchange, the same file is directly consumable by both current toolchains without a custom parser or runtime dependency.
+- Markdown remains the narrative/evidence explanation layer, not the sole graph store. No hosted database or external runtime is assumed.
 
 ## 9. Pilot fixture contract
 
