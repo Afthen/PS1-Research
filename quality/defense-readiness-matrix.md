@@ -16,7 +16,7 @@
 - **System diagram:** original editable `manuscript/figures/proposed-system-schematic.svg`, with literature figure audit and source-to-feature traceability in `quality/system-schematic-source-map.md`. No published figure was copied.
 - **Equation record:** `quality/equation-and-lean-audit.md` inventories the original mathematical content and records dispositions and changes.
 - **Presentation:** seven slides assign first-response speaking roles to Iman (Member 1), Neil (Member 2), Ernest (Member 3), and Malgapo (Member 4). Timing and explicit handoffs are in `quality/defense-presentation-notes.md`; the role charter is aligned.
-- **Build support:** `scripts/generate-coursework.py` copies local image assets referenced by extracted Typst sections, keeping the Chapter III coursework PDF synchronized with the manuscript diagram.
+- **Build support:** the manuscript uses a project-root-anchored SVG path, so the main source and generated Chapter III extract resolve the same asset. The coursework generator and workflow remain unchanged.
 - **Remaining human gates:** all four members must individually understand the entire proposal, confirm their role, and rehearse the 4:55 sequence. The official PS1 template/rubric remains unprovided. Laboratory suitability, hydrogen reporting basis, facility, expander, boiler, burner/atomizer, brake, instrument/calibration, costs, and all site-specific safety/permit approvals remain unresolved.
 - **Scope boundary:** no equipment is selected, fabricated, tested, or commissioned. No numerical T1–T3, operating pressure, steam rate, output power, or experimental uncertainty is asserted. This is a proposal, not a validated prototype.
 
