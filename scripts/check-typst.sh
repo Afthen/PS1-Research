@@ -9,6 +9,12 @@ python3 "$repo_root/scripts/generate-coursework.py" --source "$repo_root/manuscr
 mkdir -p "$output_root/coursework"
 cp "$repo_root/build/coursework/"*.md "$output_root/coursework/"
 
+# Fail if the generated Gantt still contains an unresolved source/template token.
+if grep -Eq '__[A-Z_]+__' "$repo_root/build/coursework/gantt.typ"; then
+  echo "::error::Generated Gantt contains an unresolved template token."
+  exit 1
+fi
+
 # Enforce the classroom's plain-list response format and canonical member count.
 roles_file="$output_root/coursework/activity-2-team-roles.md"
 activity3_file="$output_root/coursework/activity-3-prototype-validation.md"
