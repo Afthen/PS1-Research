@@ -109,7 +109,7 @@ def main() -> None:
             continue
         if value.startswith("December "):
             cover_lines.append("  #v(16mm)")
-        for line in textwrap.wrap(value, width=66, break_long_words=False, break_on_hyphens=False):
+        for line in textwrap.wrap(value, width=54, break_long_words=False, break_on_hyphens=False):
             cover_lines.append(f"  #text({options})[{line}] \\")
         if value == "COLLEGE OF ENGINEERING":
             cover_lines.append("  #v(24mm)")
@@ -122,11 +122,24 @@ def main() -> None:
     cover_lines.extend(["]", "#pagebreak()"])
     source_cover = "\n".join(cover_lines) + "\n"
 
+    chapter_preamble = preamble.replace("margin: 18mm", "margin: 20mm").replace("leading: 0.12em, spacing: 0.45em", "leading: 0.15em, spacing: 0.65em")
+    chapter_preamble = chapter_preamble.replace(
+        'spacing: 100%, top-edge: "ascender", bottom-edge: "descender"',
+        'top-edge: "ascender", bottom-edge: "descender"'
+    )
+    chapter_preamble += '''
+#show: document => context {
+  let cap_i_height = measure(text(top-edge: "cap-height", bottom-edge: "baseline")[I]).height
+  assert(cap_i_height > 0pt, message: "Capital-I word-spacing measurement must be positive.")
+  set text(spacing: cap_i_height)
+  document
+}
+'''
     for name, chunk in chunks.items():
         if name == "chapters-i-iii":
             # Reuse the manuscript's exact layout preamble and cover so the extracted
             # submission PDF retains the same typography and title-page composition.
-            document = preamble + source_cover + chunk + "\n"
+            document = chapter_preamble + source_cover + chunk + "\n"
         else:
             section_preamble = preamble.replace("size: 12pt", "size: 10pt").replace("margin: 18mm", "margin: 15mm").replace("leading: 0.12em, spacing: 0.45em", "leading: 0.1em, spacing: 0.35em")
             document = section_preamble + chunk + "\n"
