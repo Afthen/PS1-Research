@@ -29,7 +29,7 @@
 // Keep equation text at the same nominal 12 pt size as the body font.
 #show math.equation: set text(font: "New Computer Modern Math", size: 12pt)
 #set heading(numbering: none)
-#show figure.where(kind: table): set block(breakable: true, below: 2em)
+#show figure.where(kind: table): set block(above: 0.75em, breakable: true, below: 2em)
 #show heading.where(level: 1): set text(size: 12pt, weight: "bold")
 #show heading.where(level: 2): set text(size: 12pt, weight: "bold")
 #show heading.where(level: 3): set text(size: 12pt, weight: "bold", style: "italic")
@@ -44,10 +44,11 @@
 // Keep each table row intact across page breaks; repeated headers identify continuations.
 #set table.cell(breakable: false)
 
-// Compare Typst-native intrinsic auto tracks with a bounded adaptive fr search.
-// The auto candidate is the native content-aware baseline. Fractional candidates
-// preserve the declared per-table seed ratio and are refined by pairwise transfers;
-// every trial is measured as a complete table at the actual parent width.
+// Derive an initial fractional allocation from the actual content of every row.
+// Each cell is measured unwrapped at the active 12 pt text style. Within each row,
+// its cell widths are normalized to a row share; the median share per column is
+// the robust central estimate across rows. Typst's complete-table measurement
+// remains the objective oracle during bounded refinement.
 #let measured-table(
   column-count: 3,
   baseline: (1, 1, 1),
@@ -59,21 +60,40 @@
   ..cells,
 ) = context {
   assert(column-count == 2 or column-count == 3, message: "Measured table optimizer supports two or three columns.")
-  assert(baseline.len() == column-count, message: "Baseline fraction count must match table columns.")
+  assert(baseline.len() == column-count, message: "Legacy baseline must match the table column count.")
+
+  let positional = cells.pos()
+  assert(positional.len() > 1, message: "Measured table requires a header and at least one data row.")
+  // All measured-table call sites begin with one table.header(...) argument.
+  let data = positional.slice(1)
+  assert(data.len() % column-count == 0, message: "Measured table data cells must form complete rows.")
+
   set par(leading: 0.5em, spacing: 0.5em, first-line-indent: 0pt)
-
-  let total-of = weights => if column-count == 2 {
-    weights.at(0) + weights.at(1)
-  } else {
-    weights.at(0) + weights.at(1) + weights.at(2)
+  let total-of = weights => weights.fold(0, (sum, weight) => sum + weight)
+  let median = values => {
+    let sorted = values.sorted()
+    let middle = calc.floor(sorted.len() / 2)
+    if calc.even(sorted.len()) {
+      (sorted.at(middle - 1) + sorted.at(middle)) / 2
+    } else {
+      sorted.at(middle)
+    }
   }
-  let minimum-share = 0.1
-  let valid-weights = weights => {
-    let total = total-of(weights)
-    weights.all(weight => weight > 0 and weight >= minimum-share * total)
-  }
-  assert(valid-weights(baseline), message: "Every seed column must meet the 10% minimum fractional-track share.")
+  let row-shares = range(0, data.len(), column-count).map(start => {
+    let widths = data.slice(start, start + column-count).map(cell => measure(cell).width)
+    let row-width = total-of(widths)
+    assert(row-width > 0pt, message: "Every measured table row must contain measurable content.")
+    widths.map(width => width / row-width)
+  })
+  let seed = range(0, column-count).map(column =>
+    median(row-shares.map(row => row.at(column)))
+  )
+  let normalized-seed = seed.map(share => share / total-of(seed))
+  let minimum-share = 0.06
+  let valid-weights = weights =>
+    weights.all(weight => weight > 0 and weight >= minimum-share)
 
+  assert(valid-weights(normalized-seed), message: "Content-derived seed produced a column below the 6% safety floor.")
   let columns-for = weights => weights.map(weight => weight * 1fr)
   let auto-columns = if column-count == 2 { (auto, auto) } else { (auto, auto, auto) }
   let height-of = columns => measure(layout(size => {
@@ -94,13 +114,14 @@
   })).height
 
   let auto-height = height-of(auto-columns)
-  let seed-height = height-of(columns-for(baseline))
-  // Each scale evaluates every feasible pairwise transfer and accepts the
-  // best strict improvement. The step halves from 1 to 1/16 seed-ratio units.
-  // Each scale is visited once: at most 5 × 2 × 3 = 30 trial layouts.
-  let steps = (1, 0.5, 0.25, 0.125, 0.0625)
+  let seed-height = height-of(columns-for(normalized-seed))
+  // Refine the row-median seed by measuring the complete table. Each iteration
+  // tests all feasible pairwise reallocations at a halving step. Stop when no
+  // candidate strictly lowers actual table height; this is a local, not global,
+  // optimum. The iteration bound is explicit and deterministic.
+  let steps = (0.08, 0.04, 0.02, 0.01, 0.005, 0.0025)
   let refined = steps.fold(
-    (weights: baseline, height: seed-height),
+    (weights: normalized-seed, height: seed-height),
     (best, step) => {
       let w = best.weights
       let neighbors = if column-count == 2 {
