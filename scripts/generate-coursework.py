@@ -62,6 +62,10 @@ def main() -> None:
     # Shorten standalone table headers while retaining the full original labels in a nearby note.
     chunks["conceptual-framework"] = chunks["conceptual-framework"].replace("[*Controlled feedstock and operating conditions*]", "[*Controlled conditions*]")
     chunks["conceptual-framework"] = chunks["conceptual-framework"].replace("[*System response / dependent variables*]", "[*Measured responses*]")
+    chunks["conceptual-framework"] = chunks["conceptual-framework"].replace(
+        "\n#table(",
+        "\n#v(0.5em)\n#table("
+    )
 
     args.output_dir.mkdir(parents=True, exist_ok=True)
     for stale_source in args.output_dir.glob("*.typ"):
