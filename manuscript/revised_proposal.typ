@@ -37,7 +37,7 @@
 #set table(
   stroke: none,
   column-gutter: 1em,
-  row-gutter: 1em,
+  row-gutter: 0.5em,
   inset: (x: 2pt, y: 1pt),
   align: left,
 )
