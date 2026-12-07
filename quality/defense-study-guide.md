@@ -186,7 +186,13 @@ Unit conversion:
 - kg/h × MJ/kg = MJ/h; divide by 3.6 to obtain kW.
 - kg/s × MJ/kg = MJ/s = MW; multiply by 1000 to obtain kW.
 
-Do not substitute HHV/GCV for LHV/NCV. The LHV basis must be stated and consistent with measured hydrogen/moisture/ash inputs as required by the validated method. If as-received elemental hydrogen includes hydrogen in the sample moisture, remove it before converting to dry basis: `H_dry = (H_ar,total − 0.1119 × m_ar) × 100/(100 − m_ar)`, where 0.1119 is the hydrogen mass fraction in water. Use the simpler `H_dry = H_ar,comb × 100/(100 − m_ar)` only if the laboratory confirms that moisture-bound hydrogen has already been excluded. For an air-dried/as-analysed result, use that analytical sample's moisture content. Never subtract moisture hydrogen twice; ask the lab to state the exact convention.
+Do not substitute HHV/GCV for LHV/NCV. The current manuscript consolidates the as-received conversion to:
+
+\[
+NCV_{ar}=GCV_{ar}-\frac{2.442\left(8.936H_{ar,comb}+m_{ar}\right)}{100}
+\]
+
+Use mass percentages for $H_{ar,comb}$ and $m_{ar}$, and MJ/kg for the heating values. $H_{ar,comb}$ is as-received combustible hydrogen, excluding hydrogen in sample moisture. If the laboratory reports total as-received hydrogen including moisture-bound hydrogen, calculate $H_{ar,comb}=H_{ar,total}-0.1119m_{ar}$; do not subtract it again if the laboratory has already excluded it. If GCV or hydrogen is reported on dry, air-dried, or dry-ash-free basis, convert using the applicable documented relationship and measured moisture/ash data before applying the as-received equation. Record the actual conversion path, not every possible branch. CHPQA Guidance Note 29 Version 3 (2026) is a candidate conversion reference, not a WCO-specific test standard. The laboratory must confirm method suitability and the exact reporting basis before any numerical LHV is used.
 
 ### System-input-to-shaft efficiency
 
