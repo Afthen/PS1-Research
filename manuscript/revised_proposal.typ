@@ -26,9 +26,12 @@
 #show heading.where(level: 1): set text(size: 12pt, weight: "bold")
 #show heading.where(level: 2): set text(size: 12pt, weight: "bold")
 #show heading.where(level: 3): set text(size: 12pt, weight: "bold", style: "italic")
+// Borderless Swiss-style tables: whitespace defines the cell grid.
 #set table(
-  stroke: 0.5pt + luma(175),
-  inset: (x: 4pt, y: 2.5pt),
+  stroke: none,
+  column-gutter: 1em,
+  row-gutter: 0.5em,
+  inset: (x: 2pt, y: 1pt),
   align: left,
 )
 // Keep each table row intact across page breaks; repeated headers identify continuations.
