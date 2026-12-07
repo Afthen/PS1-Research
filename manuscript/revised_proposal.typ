@@ -65,18 +65,21 @@
 ) = context {
   assert(column-count == 2 or column-count == 3, message: "Measured table optimizer supports two or three columns.")
   assert(baseline.len() == column-count, message: "Baseline fraction count must match table columns.")
-  let height-of = weights => layout(size => measure(
-    table(
-      columns: weights.map(weight => weight * 1fr),
-      stroke: stroke,
-      column-gutter: column-gutter,
-      row-gutter: row-gutter,
-      inset: inset,
-      align: align,
-      ..cells,
-    ),
-    width: size.width,
-  ).height)
+  let height-of = weights => measure(layout(size => rect(
+    width: 0pt,
+    height: measure(
+      table(
+        columns: weights.map(weight => weight * 1fr),
+        stroke: stroke,
+        column-gutter: column-gutter,
+        row-gutter: row-gutter,
+        inset: inset,
+        align: align,
+        ..cells,
+      ),
+      width: size.width,
+    ).height,
+  )).height
   // Construct the complete finite candidate set without mutable state.
   let grid_candidates = if column-count == 2 {
     range(10, 91, step: 2).map(first => (first, 100 - first))
