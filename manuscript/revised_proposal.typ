@@ -83,7 +83,7 @@ The researchers gratefully acknowledge the guidance of their project adviser and
 #outline(title: [TABLE OF CONTENTS], depth: 3, indent: 1em)
 #pagebreak()
 #set page(numbering: "1", footer: context align(center)[#text(size: 12pt)[#counter(page).display("1")]])
-#counter(page).update(2)
+#counter(page).update(1)
 
 #align(center)[#heading(level: 1, numbering: none)[CHAPTER I: THE PROBLEM AND ITS BACKGROUND]]
 
