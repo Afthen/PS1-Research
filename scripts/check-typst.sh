@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Compile every Typst source in the repository. Any compiler diagnostic fails the check.
+# Compile every standalone Typst document in the repository. Imported research-contract modules are not PDFs.
 set -euo pipefail
 
 repo_root="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
@@ -9,6 +9,7 @@ mapfile -d '' sources < <(
   find "$repo_root" -type f -name '*.typ' \
     -not -path "$repo_root/.git/*" \
     -not -path "$repo_root/build/*" \
+    -not -path "$repo_root/research/research-contract.typ" \
     -print0 | sort -z
 )
 
@@ -18,6 +19,22 @@ if (( ${#sources[@]} == 0 )); then
 fi
 
 printf 'Found %d Typst source file(s).\n' "${#sources[@]}"
+
+# Both public-facing documents must import the same canonical research contract.
+for document in manuscript/revised_proposal.typ presentation/defense.typ; do
+  if ! grep -Fq '#import "../research/research-contract.typ"' "$repo_root/$document"; then
+    echo "::error::$document must import research/research-contract.typ."
+    exit 1
+  fi
+done
+
+contract_file="$repo_root/research/research-contract.typ"
+for required_fact in feedstock_scope independent_variable primary_outcome secondary_outcome input_boundary budget_ceiling base_case_target; do
+  if ! grep -Eq "^#let $required_fact =" "$contract_file"; then
+    echo "::error::Shared research contract is missing $required_fact."
+    exit 1
+  fi
+done
 
 for source in "${sources[@]}"; do
   relative="${source#"$repo_root"/}"
