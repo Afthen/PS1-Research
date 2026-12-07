@@ -19,11 +19,16 @@
 #let heading(value) = text(size: 31pt, weight: "bold", fill: ink)[#value]
 #let sub(value) = text(size: 14pt, fill: ink)[#value]
 #let rule() = line(length: 100%, stroke: 1pt + ink)
-#let foot(n) = [
+#let foot(n, speaker) = [
   #v(1fr)
   #rule()
   #v(5pt)
-  #align(right)[#text(size: 9pt, fill: ink)[PROJECT STUDY 1  ·  PROPOSAL DEFENSE  ·  #n / 07]]
+  #grid(
+    columns: (1fr, auto),
+    gutter: 12pt,
+    [#text(size: 8pt, fill: ink)[#speaker]],
+    [#align(right)[#text(size: 9pt, fill: ink)[PROJECT STUDY 1  ·  PROPOSAL DEFENSE  ·  #n / 07]]],
+  )
 ]
 #let slide-head(section, title) = [
   #kicker(section)
@@ -51,7 +56,7 @@
   #v(38pt)
   #text(size: 13pt, fill: ink)[Barotilla  ·  Dangka  ·  Enriquez  ·  Malgapo]
 ]
-#foot("01")
+#foot("01", "IMAN · MEMBER 1")
 
 #pagebreak()
 
@@ -81,7 +86,7 @@
     #text(size: 15pt)[#independent_variable_label → #primary_outcome_label]
   ],
 )
-#foot("02")
+#foot("02", "NEIL · MEMBER 2")
 
 #pagebreak()
 
@@ -127,7 +132,7 @@
 #align(center)[#text(size: 14pt, weight: "bold")[WCO → Fuel → Burner → Boiler → Expander → Shaft]]
 #v(12pt)
 #align(center)[#text(size: 11pt)[Functional proposal only · equipment and ratings remain unselected · #no_generator_scope]]
-#foot("03")
+#foot("03", "ERNEST · MEMBER 3")
 
 #pagebreak()
 
@@ -174,7 +179,7 @@
 )
 #v(12pt)
 #align(center)[#text(size: 10pt)[Feasible levels follow characterization, circuit validation, uncertainty review, and safety approval.]]
-#foot("04")
+#foot("04", "MALGAPO · MEMBER 4")
 
 #pagebreak()
 
@@ -200,7 +205,7 @@
 ]
 #v(17pt)
 #align(center)[#text(size: 11pt)[Synchronized over the same accepted steady-state interval · count each input once]]
-#foot("05")
+#foot("05", "ERNEST → MALGAPO · MEMBERS 3–4")
 
 #pagebreak()
 
@@ -236,7 +241,7 @@
 #v(12pt)
 #align(center)[#text(size: 12pt)[No fabrication or firing before qualified clearance.]]
 #align(center)[#text(size: 11pt)[Budget ceiling: #budget_ceiling  ·  base-case target: #base_case_target]]
-#foot("06")
+#foot("06", "IMAN · MEMBER 1")
 
 #pagebreak()
 
@@ -255,4 +260,4 @@
   #v(18pt)
   #text(size: 11pt)[Proposal only · not yet commissioned or experimentally validated]
 ]
-#foot("07")
+#foot("07", "IMAN · MEMBER 1")
