@@ -1,0 +1,338 @@
+{
+  "schema_version": "0.1.0",
+  "node_types": [
+    "project",
+    "chapter",
+    "section",
+    "research_question",
+    "objective",
+    "scope_item",
+    "claim",
+    "source",
+    "evidence_item",
+    "citation",
+    "assumption",
+    "decision",
+    "subsystem",
+    "component",
+    "interface",
+    "parameter",
+    "equation",
+    "constraint",
+    "design_candidate",
+    "method",
+    "procedure",
+    "variable",
+    "control_condition",
+    "measurement_requirement",
+    "instrument",
+    "calibration",
+    "feedstock_batch",
+    "sample",
+    "run",
+    "observation",
+    "deviation",
+    "calculation",
+    "analysis",
+    "metric",
+    "outcome",
+    "result",
+    "document",
+    "document_fragment",
+    "figure",
+    "table",
+    "presentation_slide",
+    "coursework_output",
+    "generated_artifact"
+  ],
+  "node_families": {
+    "project": "research_structure",
+    "chapter": "research_structure",
+    "section": "research_structure",
+    "research_question": "research_structure",
+    "objective": "research_structure",
+    "scope_item": "research_structure",
+    "claim": "knowledge_evidence",
+    "source": "knowledge_evidence",
+    "evidence_item": "knowledge_evidence",
+    "citation": "knowledge_evidence",
+    "assumption": "knowledge_evidence",
+    "decision": "knowledge_evidence",
+    "subsystem": "engineering",
+    "component": "engineering",
+    "interface": "engineering",
+    "parameter": "engineering",
+    "equation": "engineering",
+    "constraint": "engineering",
+    "design_candidate": "engineering",
+    "method": "method_experiment",
+    "procedure": "method_experiment",
+    "variable": "method_experiment",
+    "control_condition": "method_experiment",
+    "measurement_requirement": "method_experiment",
+    "instrument": "method_experiment",
+    "calibration": "method_experiment",
+    "feedstock_batch": "method_experiment",
+    "sample": "method_experiment",
+    "run": "method_experiment",
+    "observation": "method_experiment",
+    "deviation": "method_experiment",
+    "calculation": "analysis_outcomes",
+    "analysis": "analysis_outcomes",
+    "metric": "analysis_outcomes",
+    "outcome": "analysis_outcomes",
+    "result": "analysis_outcomes",
+    "document": "deliverables",
+    "document_fragment": "deliverables",
+    "figure": "deliverables",
+    "table": "deliverables",
+    "presentation_slide": "deliverables",
+    "coursework_output": "deliverables",
+    "generated_artifact": "deliverables"
+  },
+  "lifecycle_statuses": [
+    "draft",
+    "proposed",
+    "approved",
+    "active",
+    "completed",
+    "superseded",
+    "withdrawn"
+  ],
+  "knowledge_statuses": [
+    "known",
+    "assumed",
+    "unresolved",
+    "unknown",
+    "inaccessible",
+    "derived",
+    "measured",
+    "verified",
+    "contradicted",
+    "not_applicable"
+  ],
+  "provenance_kinds": [
+    "owner_decision",
+    "researcher_authored",
+    "external_source",
+    "measurement",
+    "calculation",
+    "agent_proposal",
+    "derived_projection"
+  ],
+  "access_states": [
+    "full_text",
+    "abstract_only",
+    "catalogue_only",
+    "inaccessible",
+    "internal",
+    "not_applicable",
+    "available"
+  ],
+  "quantity_node_types": [
+    "parameter"
+  ],
+  "required_quantity_attributes": [
+    "quantity_kind",
+    "symbol",
+    "unit",
+    "measurement_plane"
+  ],
+  "nullable_quantity_value_field": "numeric_value",
+  "quantity_value_state_field": "value_status",
+  "quantity_value_reason_field": "value_reason",
+  "unresolved_quantity_states": [
+    "not measured",
+    "unresolved",
+    "unknown",
+    "not established"
+  ],
+  "node_required_fields": [
+    "id",
+    "type",
+    "parent_id",
+    "provenance",
+    "attributes",
+    "lifecycle_status",
+    "knowledge_status"
+  ],
+  "edge_required_fields": [
+    "id",
+    "type",
+    "from",
+    "to",
+    "lifecycle_status",
+    "provenance"
+  ],
+  "relationship_types": {
+    "supports": {
+      "source_types": [
+        "source",
+        "evidence_item"
+      ],
+      "target_types": [
+        "claim",
+        "objective",
+        "variable",
+        "measurement_requirement",
+        "parameter",
+        "method",
+        "outcome",
+        "design_candidate"
+      ]
+    },
+    "contradicts": {
+      "source_types": [
+        "source",
+        "evidence_item",
+        "claim"
+      ],
+      "target_types": [
+        "claim",
+        "evidence_item"
+      ]
+    },
+    "derived_from": {
+      "source_types": [
+        "*"
+      ],
+      "target_types": [
+        "*"
+      ]
+    },
+    "measures": {
+      "source_types": [
+        "measurement_requirement",
+        "instrument"
+      ],
+      "target_types": [
+        "variable",
+        "parameter"
+      ]
+    },
+    "constrains": {
+      "source_types": [
+        "constraint",
+        "control_condition",
+        "measurement_requirement"
+      ],
+      "target_types": [
+        "parameter",
+        "design_candidate",
+        "method"
+      ]
+    },
+    "implements": {
+      "source_types": [
+        "component",
+        "procedure"
+      ],
+      "target_types": [
+        "subsystem",
+        "interface",
+        "method",
+        "design_candidate"
+      ]
+    },
+    "cites": {
+      "source_types": [
+        "claim",
+        "document_fragment"
+      ],
+      "target_types": [
+        "source",
+        "citation"
+      ]
+    },
+    "appears_in": {
+      "source_types": [
+        "*"
+      ],
+      "target_types": [
+        "document_fragment",
+        "figure",
+        "table",
+        "presentation_slide"
+      ]
+    },
+    "generated_from": {
+      "source_types": [
+        "generated_artifact"
+      ],
+      "target_types": [
+        "*"
+      ],
+      "acyclic": true,
+      "impact": true
+    },
+    "depends_on": {
+      "source_types": [
+        "*"
+      ],
+      "target_types": [
+        "*"
+      ],
+      "acyclic": true,
+      "impact": true
+    },
+    "supersedes": {
+      "source_types": [
+        "*"
+      ],
+      "target_types": [
+        "*"
+      ],
+      "same_family": true
+    },
+    "answers": {
+      "source_types": [
+        "objective",
+        "method",
+        "result"
+      ],
+      "target_types": [
+        "research_question"
+      ]
+    },
+    "varies": {
+      "source_types": [
+        "method"
+      ],
+      "target_types": [
+        "variable"
+      ]
+    },
+    "controls": {
+      "source_types": [
+        "method"
+      ],
+      "target_types": [
+        "control_condition"
+      ]
+    },
+    "calculates": {
+      "source_types": [
+        "equation",
+        "calculation"
+      ],
+      "target_types": [
+        "parameter",
+        "metric",
+        "outcome"
+      ]
+    },
+    "validates": {
+      "source_types": [
+        "evidence_item",
+        "run",
+        "observation",
+        "result"
+      ],
+      "target_types": [
+        "measurement_requirement",
+        "claim",
+        "design_candidate"
+      ]
+    }
+  }
+}
