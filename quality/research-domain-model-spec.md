@@ -92,24 +92,24 @@ This list is a type vocabulary proposal, not a requirement to instantiate every 
 
 Relationships are explicit records with their own identity, provenance, and status where the relation itself is uncertain or time-bounded.
 
-| Relationship | Directional meaning |
-|---|---|
-| `supports` | An evidence/source node supports a claim, requirement, entity, or design decision within stated scope and limitations |
-| `contradicts` | Evidence/source conflicts with a claim or another evidence item |
-| `derived_from` | Entity/value was derived from one or more identified inputs |
-| `measures` | A measurement requirement or instrument measures a defined quantity at a defined plane |
-| `constrains` | Requirement/condition limits a parameter, design, method, or operating domain |
-| `implements` | Component/procedure realizes a specified function or method |
-| `cites` | Authored passage or claim cites a source |
-| `appears_in` | Entity is represented in an authored document fragment or output |
-| `generated_from` | Projection/artifact is generated from identified source entities and toolchain |
-| `depends_on` | A node requires another node for its validity or execution |
-| `supersedes` | New node replaces an older meaning/version without erasing history |
-| `answers` | Objective/method/result addresses a research question |
-| `varies` | A controlled experimental factor is deliberately varied by a method |
-| `controls` | A condition is held within a declared target/band or monitored as a control |
-| `calculates` | An equation/calculation produces a derived quantity or metric |
-| `validates` | Independent evidence/test checks a specified requirement or claim |
+| Relationship | Allowed source → target | Directional meaning |
+|---|---|---|
+| `supports` | source/evidence_item → claim, objective, requirement, parameter, method, outcome, or design decision | Evidence/source supports the target within stated scope and limitations |
+| `contradicts` | source/evidence_item/claim/evidence_item → claim/evidence_item | Evidence or a claim conflicts with the target; preserve the exact scope of contradiction |
+| `derived_from` | derived node → one or more input nodes | The source node is the derived entity/value; targets are its identified inputs |
+| `measures` | measurement_requirement/instrument → variable/parameter | A measurement requirement or instrument measures a defined quantity at a defined plane |
+| `constrains` | requirement/control_condition → parameter/design_candidate/method | Requirement or condition limits a parameter, design, method, or operating domain |
+| `implements` | component/procedure → function/method/design requirement | Component or procedure realizes a specified function or method |
+| `cites` | claim/document_fragment → source/citation | Authored passage or claim cites a source |
+| `appears_in` | entity → document_fragment/figure/table/presentation_slide | Entity is represented in an authored document fragment or output |
+| `generated_from` | generated_artifact/projection → source entity/document/toolchain record | Projection/artifact is generated from identified source entities and toolchain |
+| `depends_on` | node → prerequisite node; type-specific rules apply | A node requires another node for its validity or execution |
+| `supersedes` | new node → superseded node of the same semantic family | New node replaces an older meaning/version without erasing history |
+| `answers` | objective/method/result → research_question | Objective, method, or result addresses a research question |
+| `varies` | method → variable | A controlled experimental factor is deliberately varied by a method |
+| `controls` | method → control_condition | A condition is held within a declared target/band or monitored as a control |
+| `calculates` | equation/calculation → parameter/metric/outcome | An equation/calculation produces a derived quantity or metric |
+| `validates` | independent evidence_item/test → requirement/claim/design_candidate | Independent evidence/test checks a specified requirement or claim |
 
 Unknown relationship types, invalid endpoint types, missing endpoints, and structurally misused edges are validation errors. The edge vocabulary is extensible only through a reviewed type definition that states domain, direction, endpoint constraints, and cycle semantics.
 
