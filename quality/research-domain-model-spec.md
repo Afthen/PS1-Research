@@ -2,7 +2,7 @@
 
 # PS1 Research domain model and information contract
 
-**Status:** Phase 1 specification candidate; not yet an approved production migration.  
+**Status:** Approved Phase 1 domain-model contract; Phase 2 graph-kernel implementation is tracked in [#124](https://github.com/Afthen/PS1-Research/issues/124). This approval does not authorize production migration or manuscript decomposition.  
 **Workstream:** [#109](https://github.com/Afthen/PS1-Research/issues/109)  
 **Candidate plan:** [#118](https://github.com/Afthen/PS1-Research/issues/118)  
 **Phase 0 audit / ADR-001:** [#117](https://github.com/Afthen/PS1-Research/issues/117)  
@@ -95,7 +95,7 @@ Relationships are explicit records with their own identity, provenance, and stat
 | Relationship | Allowed source → target | Directional meaning |
 |---|---|---|
 | `supports` | source/evidence_item → claim, objective, variable, measurement_requirement, parameter, method, outcome, or design_candidate | Evidence/source supports the target within stated scope and limitations |
-| `contradicts` | source/evidence_item/claim/evidence_item → claim/evidence_item | Evidence or a claim conflicts with the target; preserve the exact scope of contradiction |
+| `contradicts` | source/evidence_item/claim → claim/evidence_item | Evidence or a claim conflicts with the target; preserve the exact scope of contradiction |
 | `derived_from` | derived node → one or more input nodes | The source node is the derived entity/value; targets are its identified inputs |
 | `measures` | measurement_requirement/instrument → variable/parameter | A measurement requirement or instrument measures a defined quantity at a defined plane |
 | `constrains` | constraint/control_condition/measurement_requirement → parameter/design_candidate/method | Requirement or condition limits a parameter, design, method, or operating domain |
@@ -160,6 +160,7 @@ Equations are entities with named variables, dimensional expectations, assumptio
 - **Pilot serialization decision: JSON.** The same RQ2 fixture is parsed by Python's standard-library `json.tool` in `scripts/check-typst.sh` and loaded by the pinned Typst renderer through `json()` in `quality/fixtures/rq2-domain-model-probe.typ`. Both checks passed in exact-head Typst CI run [#47818321301](https://github.com/Afthen/PS1-Research/actions/runs/47818321301) at exact candidate head `96265d95fde783b2b0638b9c6393343ed9164a5f`; the probe also confirms JSON `null` maps to Typst `none` for root/unresolved values. This is a pilot-level choice, not a universal lock-in.
 - **TOML alternative:** Typst 0.15.1 also has a native `toml()` data loader ([Typst data-loading reference](https://typst.app/docs/reference/data-loading/toml/)); Python's `tomllib` is standard-library support from Python 3.11 onward. TOML comments improve hand-authored files, but TOML has no null value: root parents and unresolved quantities must be represented through omitted keys plus explicit state fields. The workflow does not pin Python's minor version, so relying on `tomllib` would also make the parser baseline less explicit.
 - **Typst-native alternative:** direct import and rendering are natural, but independent Python validation would require a Typst parser or a second exported representation, reintroducing source-text coupling.
+- **Machine-readable type/relationship registry:** `quality/fixtures/domain-model-contract.json` records the node vocabulary, endpoint constraints, status/provenance enums, quantity requirements, and explicitly acyclic/impact-propagating relationship types used by the Phase 2 validator. Its definitions must remain semantically aligned with Sections 3–7 of this specification; update both in the same reviewed change when the contract evolves.
 - **JSON tradeoff:** no comments and comparatively verbose nested records; keep explanatory prose in this specification and split future model data by bounded domain. JSON preserves explicit nulls and is supported by Python's standard-library parser across the workflow's possible Python versions; the same file is consumed directly by the pinned Typst renderer.
 - Markdown remains the narrative/evidence explanation layer, not the sole graph store. No hosted database or external runtime is assumed.
 
@@ -173,7 +174,7 @@ The RQ2 / Objectives 3–4 fixture must represent:
 4. The temperature measurement requirement at the actual atomizer-inlet plane, while leaving sensor selection and treatment levels unresolved.
 5. Torque and rotational-speed measurement requirements at the shaft, with actual instrument selection/calibration unresolved.
 6. The derived relation (P_b = \tau \omega) and the primary outcome: maximum sustained measured shaft power over the common brake-load sweep. RQ3 / Objective 6 and the secondary system-input-to-shaft efficiency outcome are deliberately excluded from this first bounded pilot.
-8. Evidence/source links and the intended manuscript/traceability/presentation projections.
+7. Evidence/source links and the intended manuscript/traceability/presentation projections.
 
 The fixture is proposal-level. It must not contain invented temperature setpoints, pressure/steam ratings, instrument models, facility access, calibration results, measured observations, or performance values.
 
