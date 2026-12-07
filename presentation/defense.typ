@@ -153,6 +153,7 @@
     #heading[
       #independent_variable_label#linebreak()↓#linebreak()#primary_outcome_label
     ]
+    #v(14pt)
     Synchronized all-input energy accounting
   ],
 )
