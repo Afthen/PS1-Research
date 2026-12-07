@@ -7,16 +7,16 @@
 | Item | Current state |
 |---|---|
 | Permanent source branch | `main` — sole authoritative development branch |
-| Temporary work | Focused feature/maintenance branches are temporary and reviewable; retirement follows integration and I-10 approval |
+| Branch cleanup | PR #73 preserved eleven legacy heads in main ancestry; deletion of the eleven refs remains pending a GitHub delete-ref capability. `typst-preview` remains the generated-output target |
 | Live work queue | [Canonical E-12 integration queue (#47)](https://github.com/Afthen/PS1-Research/issues/47) |
-| Consolidation | [PR #66](https://github.com/Afthen/PS1-Research/pull/66) merged into `main` at `58a10fc7be7d7016253acf6f33212377886b48a2`; 31 non-workflow paths integrated |
+| Consolidation | [PR #66](https://github.com/Afthen/PS1-Research/pull/66) integrated 31 non-workflow paths; [PR #73](https://github.com/Afthen/PS1-Research/pull/73) retained legacy history without changing the main tree |
 | Branch policy / inventory | [Branch reconciliation](quality/branch-reconciliation.md) · [Path matrix](quality/branch-consolidation-matrix.md) |
 | Research context | [PROJECT_CONTEXT.md](PROJECT_CONTEXT.md) |
 | Lifecycle plan | [Master execution plan](quality/master-execution-plan.md) |
 | Current proposal | [Revised Chapters I–III](manuscript/revised_proposal.typ) |
 | Defense materials | [Quick reference](quality/defense-quick-reference.md) · [Study guide](quality/defense-study-guide.md) · [Adversarial panel register](quality/adversarial-defense-readiness.md) |
 | Engineering basis | [Shaft-power measurement plan](engineering/shaft-power-measurement-plan.md) · [Boiler thermal-sizing basis](engineering/boiler-thermal-sizing-basis.md) |
-| Status | Chapters I–III proposal is prepared for the 9 December 2026 defense; researcher receipt, comprehension, and institutional-template confirmation remain unverified. The integrated physical research is not complete. |
+| Status | Chapters I–III proposal package is prepared; researcher receipt/comprehension and institutional-template confirmation remain unverified. Physical research remains incomplete. |
 
 ## Current research contract
 
