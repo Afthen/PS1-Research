@@ -2,6 +2,8 @@
 // Keep research decisions here; keep document-specific narrative and layout in their own sources.
 // Update this module only when the underlying research contract is explicitly revised.
 
+#let system_description = "small-scale integrated waste-cooking-oil-fired boiler–steam-expander system"
+#let system_path = "characterized WCO → controlled fuel delivery and atomization → combustion → steam generation → steam expansion → directly measured mechanical shaft output"
 #let feedstock_scope = "one traceable, characterized raw-WCO batch"
 #let independent_variable_label = "WCO temperature"
 #let independent_variable = "measured bulk WCO temperature immediately upstream of the atomizer"
