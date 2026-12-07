@@ -100,17 +100,24 @@ def main() -> None:
     cover_break = source.find("#pagebreak()", cover_start)
     if cover_break < 0:
         raise SystemExit("The manuscript cover page has no terminating page break.")
-    source_cover = source[cover_start:cover_break + len("#pagebreak()")] + "\\n"
+    source_prefix = source[:cover_start].replace('"../research/research-contract.typ"', '"../../research/research-contract.typ"')
+    if "../research/research-contract.typ" in source_prefix:
+        raise SystemExit("Could not rebase the manuscript's shared-contract import for the generated chapter PDF.")
+    source_cover = source[cover_start:cover_break + len("#pagebreak()")] + "\n"
+    chapter_prefix = source_prefix + f'''
+#let source_commit = "{commit}"
+#set page(footer: context align(center)[#text(size: 8pt)[Source commit: #source_commit · Page #counter(page).display("1")]])
+'''
 
     for name, chunk in chunks.items():
-        # Reuse the manuscript's own cover verbatim so title, adviser, authors, and date
-        # remain synchronized instead of being duplicated in this generator.
-        cover = source_cover if name == "chapters-i-iii" else ""
         if name == "chapters-i-iii":
-            section_preamble = preamble.replace("margin: 18mm", "margin: 20mm").replace("leading: 0.12em, spacing: 0.45em", "leading: 0.15em, spacing: 0.65em")
+            # Reuse the manuscript's exact layout preamble and cover so the extracted
+            # submission PDF retains the same typography and title-page composition.
+            document = chapter_prefix + source_cover + chunk + "\n"
         else:
             section_preamble = preamble.replace("size: 12pt", "size: 10pt").replace("margin: 18mm", "margin: 15mm").replace("leading: 0.12em, spacing: 0.45em", "leading: 0.1em, spacing: 0.35em")
-        (args.output_dir / f"{name}.typ").write_text(section_preamble + cover + chunk + "\\n", encoding="utf-8")
+            document = section_preamble + chunk + "\n"
+        (args.output_dir / f"{name}.typ").write_text(document, encoding="utf-8")
 
     gantt = args.gantt_template.read_text(encoding="utf-8")
     if gantt.count("__SOURCE_COMMIT__") != 1:
