@@ -3,10 +3,15 @@
 # Five-minute defense presentation — presenter notes
 
 **Presentation source:** `presentation/defense.typ`  
+**Shared research definitions:** `research/research-contract.typ` (imported by both the manuscript and deck)  
 **Defense:** 9 December 2026  
 **Hard ceiling:** 5:00. Planned delivery: approximately 4:55, leaving a small transition margin.  
 **Audience:** Project Study 1 proposal-defense panel.  
 **Use:** Presenter cues and challenge navigation; do not read verbatim or claim author comprehension on behalf of the team.
+
+## Source synchronization
+
+The manuscript and presentation import the same canonical Typst definitions from `research/research-contract.typ` for the proposal-level facts that must not drift: feedstock scope, independent variable, primary/secondary outcomes, energy-input boundary, expander candidate wording, and budget bounds. Change those shared definitions when the approved research contract changes; both PDFs then recompile from the same commit. Narrative explanations, citations, slide layout, and presenter cues remain separately authored and still require editorial review. Editing an arbitrary manuscript paragraph does not automatically rewrite slide narrative.
 
 ## Timing and delivery
 
