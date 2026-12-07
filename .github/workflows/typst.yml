@@ -60,7 +60,7 @@ jobs:
       - name: Upload compiled PDFs
         uses: actions/upload-artifact@v4
         with:
-          name: typst-pdfs
+          name: typst-documents
           path: ${{ runner.temp }}/ps1-research-typst/
           if-no-files-found: error
           retention-days: 14
@@ -83,7 +83,7 @@ jobs:
           name: typst-pdfs
           path: ${{ runner.temp }}/ps1-research-typst/
 
-      - name: Publish manuscript, defense, and coursework PDFs to the GitHub preview branch
+      - name: Publish manuscript, defense, and coursework outputs to the GitHub preview branch
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           SOURCE_SHA: ${{ github.sha }}
