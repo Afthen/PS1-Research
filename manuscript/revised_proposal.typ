@@ -90,8 +90,7 @@
     median(row-shares.map(row => row.at(column)))
   )
   let minimum-share = 0.06
-  let bounded-seed = seed.map(share => calc.max(share, minimum-share))
-  let normalized-seed = bounded-seed.map(share => share / total-of(bounded-seed))
+  let normalized-seed = seed.map(share => minimum-share + (1 - column-count * minimum-share) * share / total-of(seed))
   let valid-weights = weights => {
     weights.all(weight => weight > 0 and weight >= minimum-share)
   }
