@@ -77,38 +77,30 @@
     ),
     width: 100%,
   ).height
-  let mut best_weights = baseline
-  let mut best_height = height-of(baseline)
-  let equal_weights = if column-count == 2 { (1, 1) } else { (1, 1, 1) }
-  let equal_height = height-of(equal_weights)
-  if equal_height < best_height {
-    best_weights = equal_weights
-    best_height = equal_height
-  }
-  if column-count == 2 {
-    for first in range(10, 91, 2) {
-      let candidate = (first, 100 - first)
-      let candidate_height = height-of(candidate)
-      if candidate_height < best_height {
-        best_weights = candidate
-        best_height = candidate_height
-      }
-    }
+  // Construct the complete finite candidate set without mutable state.
+  let grid_candidates = if column-count == 2 {
+    range(10, 91, 2).map(first => (first, 100 - first))
   } else {
-    for first in range(10, 81, 2) {
-      for second in range(10, 91 - first, 2) {
-        let third = 100 - first - second
-        if third >= 10 {
-          let candidate = (first, second, third)
-          let candidate_height = height-of(candidate)
-          if candidate_height < best_height {
-            best_weights = candidate
-            best_height = candidate_height
-          }
-        }
-      }
-    }
+    range(10, 81, 2).map(first =>
+      range(10, 91 - first, 2).map(second =>
+        (first, second, 100 - first - second)
+      )
+    ).flatten()
   }
+  let equal_weights = if column-count == 2 { (1, 1) } else { (1, 1, 1) }
+  let candidates = (baseline, equal_weights) + grid_candidates
+  // Fold over candidates, carrying the lowest measured whole-table height.
+  let (best_weights, best_height) = candidates.fold(
+    (baseline, height-of(baseline)),
+    (best, candidate) => {
+      let candidate_height = height-of(candidate)
+      if candidate_height < best.1 {
+        (candidate, candidate_height)
+      } else {
+        best
+      }
+    },
+  )
   assert(best_height > 0pt, message: "Measured table height must be positive.")
   table(
     columns: best_weights.map(weight => weight * 1fr),
