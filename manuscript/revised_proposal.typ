@@ -94,7 +94,7 @@
     (baseline, height-of(baseline)),
     (best, candidate) => {
       let candidate_height = height-of(candidate)
-      if candidate_height < best.1 {
+      if candidate_height < best.at(1) {
         (candidate, candidate_height)
       } else {
         best
