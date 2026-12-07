@@ -24,11 +24,13 @@ def typst_cell(value: str) -> str:
 def contract_values(path: Path) -> dict[str, str]:
     source = path.read_text(encoding="utf-8")
     values: dict[str, str] = {}
-    names = ("system_description", "system_path", "feedstock_scope",
-             "independent_variable", "primary_outcome", "secondary_outcome",
-             "no_generator_scope")
+    names = ("feedstock_scope", "independent_variable", "primary_outcome",
+             "secondary_outcome", "no_generator_scope")
     for name in names:
-        match = re.search(rf'^#let {name} = "([^"]*)"\s*
+        definitions = [line.partition("=")[2].strip() for line in source.splitlines() if line.startswith(f"#let {name} =")]
+        if len(definitions) != 1:
+            raise SystemExit(f"Research contract must define {name} exactly once.")
+        values[name] = json.loads(definitions[0])
         if not match:
             raise SystemExit(f"Research contract is missing a string definition for {name}.")
         values[name] = json.loads(match.group(1))
