@@ -1,13 +1,13 @@
 # Citation and reference audit
 
-**Audit date:** 2026-12-03; defense-branch presence recheck: 2026-12-05  
+**Audit date:** 2026-12-07; defense-branch presence recheck: 2026-12-05  
 **Manuscript:** `manuscript/revised_proposal.typ`  
-**Scope:** Existence and bibliographic metadata of the 56 references currently listed in the manuscript, plus consistency of in-text author citations. The audit register also retains screened/excluded source leads and does not imply that every lead is part of the submitted bibliography. Selected high-risk/closest-comparator claims have been checked against full text; this is not yet a claim-by-claim full-text audit of every statement.
+**Scope:** Existence and bibliographic metadata of the 49 references currently listed in the manuscript after the 7 December 2026 cutoff reconciliation, plus consistency of in-text author citations. The audit register also retains screened/excluded source leads and does not imply that every lead is part of the submitted bibliography. Selected high-risk/closest-comparator claims have been checked against full text; this is not yet a claim-by-claim full-text audit of every statement.
 
 ## Findings
 
-- The current manuscript bibliography contains 56 cited entries. Eleven entries added on 3 December include rheometry guidance/standards, non-Newtonian pipe-flow references, pump-selection/protection references, and the Morimoto/Yudda prior-art records. The source register also retains screened/excluded leads for audit traceability; those are not all in the submission bibliography. Each has a located publisher, official institutional, journal, legal, library, or other primary metadata record, but verification depth differs: some are full-text inspected, some are abstract/catalogue-only, and some still require full-text claim checks. This is an existence/metadata audit, not proof that every manuscript claim is supported.
-- A cross-reference pass found in-text use for all 56 bibliography entries after normalizing first-author surnames and institutional abbreviations (including DOST-PCIEERD and ISO). This confirms citation presence only; sentence-level support for each substantive claim remains open and must be checked against the cited passage/table/figure.
+- The current manuscript bibliography contained 56 cited entries before the 7 December 2026 cutoff reconciliation; the reconciled manuscript now contains 49 entries. Eleven entries added on 3 December include rheometry guidance/standards, non-Newtonian pipe-flow references, pump-selection/protection references, and the Morimoto/Yudda prior-art records. The source register also retains screened/excluded leads for audit traceability; those are not all in the submission bibliography. Each has a located publisher, official institutional, journal, legal, library, or other primary metadata record, but verification depth differs: some are full-text inspected, some are abstract/catalogue-only, and some still require full-text claim checks. This is an existence/metadata audit, not proof that every manuscript claim is supported.
+- The 5 December 2026 cross-reference pass found in-text use for all 56 entries in the then-current bibliography after normalizing first-author surnames and institutional abbreviations (including DOST-PCIEERD and ISO). A fresh 7 December 2026 author/year and corporate-alias scan found in-text use for all 49 current bibliography entries; no uncited bibliography entry was detected. This is a citation-presence check, not proof of claim-level support. This confirms citation presence only; sentence-level support for each substantive claim remains open and must be checked against the cited passage/table/figure.
 - One material bibliographic error was found: the manuscript attributed the second author of Gad et al. (2021) as Abd-Elgawad. The publisher identifies the authors as M. S. Gad, Ahmed Mahfouz, and Ahmed Emara.
 - The manuscript's in-text citation for that work also named the wrong author. Both have been corrected.
 - In-text citations for works with three or more authors have been normalized to APA 7's `et al.` form.
@@ -385,3 +385,40 @@ Added a dedicated Chapter I/III source-to-claim section to `quality/claim-eviden
 ## 5 December 2026 — Defense-branch presence recheck (M-187)
 
 The exact defense manuscript source commit `dc350ce31ab88f59efe1347aad7e9ec358dbe6fa` (blob `f9a4b72b1bc3029dbe26487fbbbecb83cdaa7f6a`) contains 56 bibliography entries. A fresh author/year and corporate-alias check, followed by manual resolution of the apparent Unicode/combined-citation false negatives (Çengel 2019; DOLE n.d.; DOLE 2005; Republic Act No. 8495, 1998), confirms in-text use for all 56. A matching source record was found in `quality/claim-evidence-matrix.md` for all 56. This closes citation-presence/orphan checking for this exact source version. It does not close sentence-level source support; the focused critical-claim review remains open under issue #50.
+
+
+## 2026-12-07 — Owner-confirmed 2016+ reference cutoff reconciliation
+
+The owner clarified the cutoff as 2016+ inclusive: scholarly studies, textbooks, and technical/method references published in 2016 or later are eligible. No 2016 source is disqualified merely for being dated only by year. The ten-year window is calculated by publication-year number (2026 minus 10 = 2016), not by month/day. Retain only indispensable legal authorities and original patent records from before 2016 as explicitly identified primary-source exceptions. This does not authorize false publication dates or removal of prior art that would broaden the novelty claim.
+
+**Current submission bibliography:** 49 entries. The exact branch-head source-only citation scan and author/year reconciliation are complete; all 49 current bibliography entries have in-text author/year or institutional-alias matches. The Chapter II ten-year window is publication years 2016–2026 inclusive; month/day is not used, and year-only records dated 2016 are eligible.
+
+### Replacements and removals
+
+| Source reviewed during cutoff reconciliation | Disposition in submission manuscript | Replacement / reason |
+|---|---|---|
+| Turns (2012), *An Introduction to Combustion*, 3rd ed. | Removed. | Replaced by Turns and Haworth (2021), 4th ed.; McGraw Hill confirms the edition, authors, and 2021 copyright. |
+| White (2016), *Fluid Mechanics*, 8th ed. | Replaced, but **not because it falls outside the corrected cutoff**; 2016 is eligible. | Used the newer Gerhart, Hochstein, and Gerhart (2020), *Fundamentals of Fluid Mechanics*, 9th ed. as the current edition; Wiley confirms publication and edition. |
+| Chhabra and Richardson (1999), *Non-Newtonian Flow in the Process Industries*. | Removed. | Replaced by Chhabra and Patel (2025), *Non-Newtonian Flow and Applied Rheology*, 3rd ed.; Elsevier confirms it is the latest edition and covers rheometry and pipe/conduit flow. |
+| IAPWS-IF97 reference dated 2007. | Removed from the bibliography and in-text citations. | The manuscript now cites Çengel et al. (2019) for steam-table/property use; it no longer names IAPWS-IF97 as the selected property source. |
+| JCGM 100:2008 standalone GUM reference. | Removed. | Replaced with the current BIPM/JCGM GUMsuite:2026 publication listing, which includes the 2026 amendment addressing nonlinearity in measurement models. |
+| PIP REEP006:2013. | Removed. | The manuscript now identifies PIP REEP006:2020 as the current edition using Intertek's edition-status metadata only. The 2020 full text was not accessed; no clause-level requirements are attributed to it. |
+| DOE-HDBK-1018/1-93. | Removed. | Pump-selection claims were narrowed. The manuscript now requires supplier curves, written compatibility confirmation, gravimetric flow measurement, and an independently sized manufacturer-approved relief path rather than attributing detailed pump-slip/relief claims to the old handbook. |
+| Rozzia et al. (2011) ENEA/CIRTEN report. | Removed. | The report's fixed 5 °C calorimeter-outlet superheat guideline was removed. The manuscript requires the acceptance criterion to be established from the selected calorimeter configuration, sensor uncertainty, and operating range. |
+| Saputra (2015) and Yudda (2015) Polsri thesis records. | Removed from the submission manuscript and bibliography. | These are non-patent pre-cutoff thesis records with restricted full-text methods/results. They remain documented as internal prior-art leads only; no reported power/efficiency figures or unsupported shaft-output claims are carried into the manuscript. |
+
+### Explicit primary-source exceptions retained
+
+- **Statutes/regulations:** Republic Act No. 8495 (1998), DOLE Rule 1160 (2001), and DOLE Department Order No. 74-05 (2005). Their enactment/publication dates are intrinsic legal facts; substituting a newer secondary source would not replace the legal authority.
+- **Original patent disclosures:** Bassett (2013), Thillen (2012), and Morimoto et al. (2004). These are retained as dated prior-art records because the original disclosures are the evidence for the novelty limitations. Their dates are not represented as current technical guidance or experimental validation.
+- **Post-2016 patent:** Ino (2022), granted in 2025, remains an ordinary in-window patent source.
+
+### Verification sources and limits
+
+- Turns and Haworth, 4th edition / 2021: https://www.mheducation.com/highered/product/An-Introduction-to-Combustion-Concepts-and-Applications-Turns.html
+- Gerhart et al., 9th edition / 2020: https://www.wiley.com/en-us/Munson%2C%2BYoung%2Band%2BOkiishi%27s%2BFundamentals%2Bof%2BFluid%2BMechanics%2C%2B9th%2BEdition-p-9781119597308
+- Chhabra and Patel, 3rd edition / 2025: https://shop.elsevier.com/books/non-newtonian-flow-and-applied-rheology/chhabra/978-0-443-19243-2
+- BIPM/JCGM GUMsuite and 2026 amendment listing: https://www.bipm.org/en/committees/jc/jcgm/publications/
+- PIP REEP006:2020 current-edition metadata (not full-text technical verification): https://www.intertekinform.com/en-us/standards/pip-reep006-2020-920116_saig_pip_pip_2840516/
+
+**Remaining control:** issue #22 still locks manuscript compilation and visual inspection. The cutoff work is source/content-only; do not compile or visually review the manuscript until the owner unlocks that issue.
