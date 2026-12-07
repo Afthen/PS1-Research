@@ -22,16 +22,20 @@
   let small_o_width = measure(text()[o]).width
   let small_o_height = measure({ set text(top-edge: "bounds", bottom-edge: "bounds"); [o] }).height
   let capital_o_height = measure({ set text(top-edge: "bounds", bottom-edge: "bounds"); [O] }).height
+  let regular_ascender = measure({ set text(weight: "regular", top-edge: "ascender", bottom-edge: "baseline"); [H] }).height
+  let regular_descender = measure({ set text(weight: "regular", top-edge: "baseline", bottom-edge: "descender"); [g] }).height
   assert(small_o_width > 0pt, message: "Lowercase-o word spacing must be positive.")
   assert(small_o_height > 0pt, message: "Lowercase-o glyph height must be positive.")
   assert(capital_o_height > small_o_height, message: "Uppercase-O glyph bounds must exceed lowercase-o glyph bounds.")
-  set text(spacing: small_o_width)
+  assert(regular_ascender > 0pt and regular_descender > 0pt, message: "Regular-font line edges must be positive.")
+  // Pin every weight to the regular face's measured line edges so bold table headings
+  // cannot collapse wrapped lines when the bold font file reports different metrics.
+  set text(
+    spacing: small_o_width,
+    top-edge: regular_ascender,
+    bottom-edge: -regular_descender,
+  )
   set par(justify: false, leading: small_o_height, spacing: capital_o_height, first-line-indent: 1.15em)
-  show table.cell: it => {
-    set text(top-edge: "ascender", bottom-edge: "descender")
-    set par(leading: small_o_height)
-    it
-  }
   document
 }
 // Keep equation text at the same nominal 12 pt size as the body font.
