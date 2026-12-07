@@ -113,6 +113,8 @@
   )
   let best_weights = best_candidate.weights
   assert(best_height > 0pt, message: "Measured table height must be positive.")
+  // Table headers and cells use the same measured x-height leading as body prose.
+  set par(leading: measure({ set text(top-edge: "bounds", bottom-edge: "bounds"); [o] }).height)
   table(
     columns: best_weights.map(weight => weight * 1fr),
     stroke: stroke,
