@@ -265,7 +265,7 @@
     #card("Complete input boundary", [
       #strong[System-input-to-shaft efficiency]
 
-      $eta_"sys" = P_b / (sum_j dot(m)_(f,j) "LHV"_j + sum_k P_(aux,k) + dot(Q)_ext)$
+      $eta_"sys" = P_b / (sum_j dot(m)_(f,j) "LHV"_j + sum_k P_("aux,k") + dot(Q)_"ext")$
 
       Include every steady-state fuel, included auxiliary real electrical power, and external thermal input crossing the boundary.
     ])
