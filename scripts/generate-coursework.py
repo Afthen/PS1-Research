@@ -126,7 +126,7 @@ def main() -> None:
         if name == "chapters-i-iii":
             # Reuse the manuscript's exact layout preamble and cover so the extracted
             # submission PDF retains the same typography and title-page composition.
-            document = chapter_prefix + source_cover + chunk + "\n"
+            document = preamble + source_cover + chunk + "\n"
         else:
             section_preamble = preamble.replace("size: 12pt", "size: 10pt").replace("margin: 18mm", "margin: 15mm").replace("leading: 0.12em, spacing: 0.45em", "leading: 0.1em, spacing: 0.35em")
             document = section_preamble + chunk + "\n"
