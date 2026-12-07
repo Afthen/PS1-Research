@@ -74,7 +74,7 @@
     stroke: none,
     [#align(right)[#text(size: 12pt)[Barotilla,]]], [#align(left)[#text(size: 12pt)[Mark Neil C.]]],
     [#align(right)[#text(size: 12pt)[Dangka,]]], [#align(left)[#text(size: 12pt)[Iman E.]]],
-    [#align(right)[#text(size: 12pt)[Enriquez,]]], [#align(left)[#text(size: 12pt)[Ernest Jan]]],
+    [#align(right)[#text(size: 12pt)[Enriquez,]]], [#align(left)[#text(size: 12pt)[Ernest Jan G.]]],
     [#align(right)[#text(size: 12pt)[Malgapo,]]], [#align(left)[#text(size: 12pt)[Mark Justin]]],
   )
   #v(16mm)
