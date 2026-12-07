@@ -20,11 +20,11 @@
 // embedded font. Explicit text edges avoid using the full line box as a glyph-height proxy.
 #show: document => context {
   let small_o_width = measure(text()[o]).width
-  let small_o_height = measure({ set text(top-edge: "x-height", bottom-edge: "baseline"); [o] }).height
-  let capital_o_height = measure({ set text(top-edge: "cap-height", bottom-edge: "baseline"); [O] }).height
+  let small_o_height = measure({ set text(top-edge: "bounds", bottom-edge: "bounds"); [o] }).height
+  let capital_o_height = measure({ set text(top-edge: "bounds", bottom-edge: "bounds"); [O] }).height
   assert(small_o_width > 0pt, message: "Lowercase-o word spacing must be positive.")
   assert(small_o_height > 0pt, message: "Lowercase-o x-height must be positive.")
-  assert(capital_o_height > small_o_height, message: "Font metric comparison failed: x-height=" + repr(small_o_height) + ", cap-height=" + repr(capital_o_height) + ".")
+  assert(capital_o_height > small_o_height, message: "Uppercase-O glyph bounds must exceed lowercase-o glyph bounds.")
   set text(spacing: small_o_width)
   set par(justify: false, leading: small_o_height, spacing: capital_o_height, first-line-indent: 1.15em)
   document
@@ -161,8 +161,8 @@ The researchers gratefully acknowledge the guidance of their project adviser and
 
 #context {
   let toc_word_space = measure(text(size: 10pt)[o]).width
-  let toc_x_height = measure({ set text(size: 10pt, top-edge: "x-height", bottom-edge: "baseline"); [o] }).height
-  let toc_cap_height = measure({ set text(size: 10pt, top-edge: "cap-height", bottom-edge: "baseline"); [O] }).height
+  let toc_x_height = measure({ set text(size: 10pt, top-edge: "bounds", bottom-edge: "bounds"); [o] }).height
+  let toc_cap_height = measure({ set text(size: 10pt, top-edge: "bounds", bottom-edge: "bounds"); [O] }).height
   assert(toc_word_space > 0pt and toc_x_height > 0pt and toc_cap_height > toc_x_height,
     message: "TOC optical spacing metrics must be positive and correctly ordered.")
   set text(size: 10pt, spacing: toc_word_space)
