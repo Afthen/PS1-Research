@@ -125,7 +125,8 @@
   })
 
   layout(size => {
-    let track-space = size.width - (column-count - 1) * column-gutter
+    let resolved-gutter = measure(rect(width: column-gutter, height: 0pt)).width
+    let track-space = size.width - (column-count - 1) * resolved-gutter
     assert(track-space > 0pt, message: "Table gutters consume the available width.")
     let safe-minimums = token-widths.map(width => (width + 2 * inset.x + 1pt) / track-space)
     let floor-share = 0.06
