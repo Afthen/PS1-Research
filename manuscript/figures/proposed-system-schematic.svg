@@ -1,131 +1,93 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="900" viewBox="0 0 1400 900" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1850" viewBox="0 0 1400 1850" role="img" aria-labelledby="title desc">
   <title id="title">Proposed WCO-fired steam-to-shaft system and measurement boundary</title>
-  <desc id="desc">Original functional schematic of six proposed process stages, three measurement planes, synchronized data acquisition, and the complete system energy boundary.</desc>
+  <desc id="desc">Monochrome functional schematic showing six process stages, external streams, three measurement planes, synchronized data acquisition, and the complete system energy boundary.</desc>
   <defs>
-    <marker id="wco" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0 0 L9 4 L0 8 Z" fill="#000000"/></marker>
-    <marker id="air" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0 0 L9 4 L0 8 Z" fill="#000000"/></marker>
-    <marker id="gas" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0 0 L9 4 L0 8 Z" fill="#000000"/></marker>
-    <marker id="steam" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0 0 L9 4 L0 8 Z" fill="#000000"/></marker>
-    <marker id="shaft" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0 0 L9 4 L0 8 Z" fill="#000000"/></marker>
-    <marker id="signal" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0 0 L9 4 L0 8 Z" fill="#000000"/></marker>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0 0 L11 6 L0 12 Z" fill="#000"/></marker>
     <style>
-      .stage{stroke:#000000;stroke-width:2;rx:13}
-      .st{font:700 25px Arial,sans-serif;fill:#000000;text-anchor:middle}
-      .st-left{font:700 25px Arial,sans-serif;fill:#000000;text-anchor:start}
-      .ss{font:19px Arial,sans-serif;fill:#000000;text-anchor:middle}
-      .head{font:700 22px Arial,sans-serif;fill:#000000}
-      .body{font:19px Arial,sans-serif;fill:#000000}
-      .note{font:17px Arial,sans-serif;fill:#000000}
-      .flow{fill:none;stroke-width:5;stroke-linecap:round;stroke-linejoin:round}
-      .sig{fill:none;stroke:#000000;stroke-width:2.4;stroke-dasharray:8 6}
-      .card{fill:#FFFFFF;stroke:#000000;stroke-width:1.8;rx:12}
-      .neutral{fill:#FFFFFF;stroke:#000000;stroke-width:1.6;rx:12}
-      .boundary{fill:none;stroke:#000000;stroke-width:2.4;stroke-dasharray:12 8}
-      .legend{font:16px Arial,sans-serif;fill:#000000}
+      text{font-family:Arial,sans-serif;font-size:35px;fill:#000}
+      .bold{font-weight:700}
+      .stage{fill:#fff;stroke:#000;stroke-width:3}
+      .panel{fill:#fff;stroke:#000;stroke-width:2.5}
+      .boundary{fill:none;stroke:#000;stroke-width:3;stroke-dasharray:16 10}
+      .process{fill:none;stroke:#000;stroke-width:6;marker-end:url(#arrow)}
+      .signal{fill:none;stroke:#000;stroke-width:4;stroke-dasharray:14 10;marker-end:url(#arrow)}
+      .air{fill:none;stroke:#000;stroke-width:5;stroke-dasharray:4 10;marker-end:url(#arrow)}
+      .steam{fill:none;stroke:#000;stroke-width:5;stroke-dasharray:18 8 4 8;marker-end:url(#arrow)}
     </style>
   </defs>
+  <rect x="20" y="20" width="1360" height="1810" rx="18" class="boundary"/>
+  <rect x="45" y="0" width="590" height="58" fill="#fff"/>
+  <text x="55" y="42" class="bold">DECLARED SYSTEM BOUNDARY</text>
 
-  <rect x="18" y="18" width="1364" height="864" rx="18" class="boundary"/>
-  <rect x="34" y="5" width="272" height="30" fill="#FFFFFF"/>
-  <text x="44" y="27" class="note" font-weight="700">DECLARED SYSTEM BOUNDARY</text>
+  <text x="700" y="105" text-anchor="middle" class="bold">PROPOSED PROCESS SEQUENCE</text>
 
-  <!-- Six functional process stages -->
-  <rect x="40" y="100" width="180" height="125" fill="#FFFFFF" class="stage"/>
-  <text x="130" y="139" class="st">1. WCO</text>
-  <text x="130" y="168" class="st">conditioning</text>
-  <text x="130" y="199" class="ss">one batch • prepare</text>
+  <rect x="100" y="140" width="1200" height="112" rx="14" class="stage"/>
+  <text x="145" y="185" class="bold">1. WCO conditioning</text>
+  <text x="145" y="228">One traceable batch; characterize, dewater, homogenize, and store</text>
 
-  <rect x="260" y="100" width="180" height="125" fill="#FFFFFF" class="stage"/>
-  <text x="350" y="139" class="st">2. Preheat</text>
-  <text x="350" y="168" class="st">and deliver</text>
-  <text x="350" y="199" class="ss">pump • control • meter</text>
+  <path d="M700 252 V285" class="process"/>
+  <rect x="100" y="290" width="1200" height="112" rx="14" class="stage"/>
+  <text x="145" y="335" class="bold">2. Preheat and fuel delivery</text>
+  <text x="145" y="378">Condition to the test temperature; pump, meter, and verify mass flow</text>
 
-  <rect x="480" y="100" width="180" height="125" fill="#FFFFFF" class="stage"/>
-  <text x="570" y="139" class="st">3. Burner</text>
-  <text x="570" y="168" class="st">and atomizer</text>
-  <text x="570" y="199" class="ss">air • ignition</text>
+  <path d="M700 402 V435" class="process"/>
+  <rect x="100" y="440" width="1200" height="112" rx="14" class="stage"/>
+  <text x="145" y="485" class="bold">3. Burner and atomizer</text>
+  <text x="145" y="528">Combustion air, ignition, and atomization; monitor flame and fuel stability</text>
 
-  <rect x="700" y="100" width="180" height="125" fill="#FFFFFF" class="stage"/>
-  <text x="790" y="139" class="st">4. Boiler /</text>
-  <text x="790" y="168" class="st">steam generator</text>
-  <text x="790" y="199" class="ss">feedwater → steam</text>
+  <path d="M700 552 V585" class="process"/>
+  <rect x="100" y="590" width="1200" height="112" rx="14" class="stage"/>
+  <text x="145" y="635" class="bold">4. Boiler / steam generator</text>
+  <text x="145" y="678">Feedwater receives heat; measure boiler-outlet steam state and flow</text>
 
-  <rect x="920" y="100" width="180" height="125" fill="#FFFFFF" class="stage"/>
-  <text x="1010" y="139" class="st">5. Steam</text>
-  <text x="1010" y="168" class="st">expander</text>
-  <text x="1010" y="199" class="ss">candidate only*</text>
+  <path d="M700 702 V735" class="process"/>
+  <rect x="100" y="740" width="1200" height="112" rx="14" class="stage"/>
+  <text x="145" y="785" class="bold">5. Steam expander</text>
+  <text x="145" y="828">Candidate equipment only; verify inlet state and exhaust conditions</text>
 
-  <rect x="1140" y="100" width="220" height="125" fill="#FFFFFF" class="stage"/>
-  <text x="1250" y="139" class="st">6. Brake /</text>
-  <text x="1250" y="168" class="st">dynamometer</text>
-  <text x="1250" y="199" class="ss">load • torque • speed</text>
+  <path d="M700 852 V885" class="process"/>
+  <rect x="100" y="890" width="1200" height="112" rx="14" class="stage"/>
+  <text x="145" y="935" class="bold">6. Brake / dynamometer</text>
+  <text x="145" y="978">Apply load; measure shaft torque and rotational speed directly</text>
 
-  <!-- Process flow -->
-  <path d="M0 162 H40" class="flow" stroke="#000000" marker-end="url(#wco)"/>
-  <text x="42" y="83" class="note">WCO fuel input</text>
-  <path d="M220 162 H260" class="flow" stroke="#000000" marker-end="url(#wco)"/>
-  <path d="M440 162 H480" class="flow" stroke="#000000" marker-end="url(#wco)"/>
-  <text x="350" y="83" class="note" text-anchor="middle">WCO fuel path</text>
-  <path d="M660 162 H700" class="flow" stroke="#000000" marker-end="url(#gas)"/>
-  <path d="M880 162 H920" class="flow" stroke="#000000" marker-end="url(#steam)"/>
-  <path d="M1100 162 H1140" class="flow" stroke="#000000" marker-end="url(#shaft)"/>
+  <path d="M70 496 H100" class="air"/>
+  <text x="82" y="475" text-anchor="start">Combustion air</text>
+  <path d="M1330 646 H1300" class="steam"/>
+  <text x="1320" y="625" text-anchor="end">Feedwater</text>
+  <text x="700" y="1045" text-anchor="middle" class="bold">MEASUREMENT PLANES</text>
 
-  <!-- External process streams -->
-  <path d="M570 42 V100" class="flow" stroke="#000000" marker-end="url(#air)"/>
-  <text x="588" y="65" class="note">combustion air</text>
-  <path d="M790 42 V100" class="flow" stroke="#000000" marker-end="url(#steam)"/>
-  <text x="808" y="65" class="note">feedwater</text>
-  <path d="M790 225 V270" class="flow" stroke="#000000" marker-end="url(#gas)"/>
-  <text x="720" y="294" class="note" text-anchor="middle">flue-gas outlet</text>
-  <circle cx="790" cy="250" r="7" fill="#000000"/>
-  <text x="812" y="256" class="note" fill="#000000">T_exhaust</text>
-  <path d="M1010 225 V270" class="flow" stroke="#000000" marker-end="url(#steam)"/>
-  <text x="1090" y="294" class="note" text-anchor="middle">exhaust / condensate handling*</text>
+  <rect x="55" y="1080" width="405" height="220" rx="12" class="panel"/>
+  <text x="80" y="1125" class="bold">FUEL PLANE</text>
+  <text x="80" y="1170">Immediately upstream</text>
+  <text x="80" y="1215">of atomizer:</text>
+  <text x="80" y="1260">WCO temperature, mass flow</text>
 
-  <!-- Measurement planes -->
-  <rect x="40" y="335" width="400" height="132" class="card"/>
-  <text x="62" y="368" class="head">FUEL MEASUREMENT PLANE</text>
-  <text x="62" y="402" class="body">Immediately upstream of atomizer:</text>
-  <text x="62" y="435" class="body">T_in • delivered WCO mass flow</text>
-  <path d="M570 225 V310 H440 V335" class="sig" marker-end="url(#signal)"/>
+  <rect x="498" y="1080" width="405" height="220" rx="12" class="panel"/>
+  <text x="523" y="1125" class="bold">STEAM PLANES</text>
+  <text x="523" y="1170">Boiler outlet and expander</text>
+  <text x="523" y="1215">inlet: flow, pressure,</text>
+  <text x="523" y="1260">temperature, quality if wet</text>
 
-  <rect x="500" y="335" width="400" height="132" class="card"/>
-  <text x="522" y="368" class="head">STEAM MEASUREMENT PLANES</text>
-  <text x="522" y="402" class="body">Boiler outlet and expander inlet:</text>
-  <text x="522" y="435" class="body">mass flow • pressure • temperature</text>
-  <text x="522" y="458" class="body">quality if wet; keep planes distinct</text>
-  <path d="M790 225 V310 H700 V335" class="sig" marker-end="url(#signal)"/>
-  <path d="M1010 225 V310 H700" class="sig"/>
+  <rect x="940" y="1080" width="405" height="220" rx="12" class="panel"/>
+  <text x="965" y="1125" class="bold">SHAFT PLANE</text>
+  <text x="965" y="1170">Torque and speed</text>
+  <text x="965" y="1215">measured synchronously</text>
+  <text x="965" y="1260">P_b = τω; net shaft output</text>
 
-  <rect x="960" y="335" width="400" height="132" class="card"/>
-  <text x="982" y="368" class="head">SHAFT MEASUREMENT PLANE</text>
-  <text x="982" y="402" class="body">Measured torque τ and speed N</text>
-  <text x="982" y="435" class="body">P_b = τω</text>
-  <text x="982" y="458" class="body">net output before generator</text>
-  <path d="M1250 225 V335" class="sig" marker-end="url(#signal)"/>
+  <rect x="100" y="1340" width="1200" height="155" rx="14" class="panel"/>
+  <text x="700" y="1395" text-anchor="middle" class="bold">SYNCHRONIZED MEASUREMENT AND RAW-DATA RECORD</text>
+  <text x="700" y="1450" text-anchor="middle">T_in • WCO mass • steam flow/state • torque • speed • P_aux • exhaust temperature</text>
+  <path d="M250 1300 V1340" class="signal"/>
+  <path d="M700 1300 V1340" class="signal"/>
+  <path d="M1145 1300 V1340" class="signal"/>
 
-  <!-- Synchronized measurement and raw-data record -->
-  <rect x="200" y="525" width="1000" height="100" fill="#FFFFFF" stroke="#000000" stroke-width="1.8" rx="12"/>
-  <text x="700" y="563" class="st">Synchronized measurement and raw-data record</text>
-  <text x="700" y="597" class="body" text-anchor="middle">T_in • WCO mass • steam flow/state • torque • speed • P_aux • exhaust temperature • stability events</text>
-  <path d="M240 467 V525" class="sig" marker-end="url(#signal)"/>
-  <path d="M700 467 V525" class="sig" marker-end="url(#signal)"/>
-  <path d="M1160 467 V525" class="sig" marker-end="url(#signal)"/>
+  <rect x="100" y="1535" width="1200" height="230" rx="14" class="panel"/>
+  <text x="140" y="1590" class="bold">SYSTEM-INPUT-TO-SHAFT ENERGY BOUNDARY</text>
+  <text x="140" y="1645">Inputs: fuel chemical energy + auxiliary real power (P_aux)</text>
+  <text x="140" y="1695">+ optional measured external thermal input (Q_ext).</text>
+  <text x="140" y="1745">Output: directly measured net shaft power (P_b); count each input once.</text>
+  <path d="M700 1495 V1535" class="signal"/>
 
-  <!-- Energy boundary -->
-  <rect x="40" y="665" width="1320" height="140" class="neutral"/>
-  <text x="64" y="701" class="st-left">SYSTEM-INPUT-TO-SHAFT ENERGY BOUNDARY</text>
-  <text x="64" y="737" class="body">Inputs: all continuing fuel chemical energy + measured auxiliary real power (P_aux) + optional measured external thermal input (Q_ext).</text>
-  <text x="64" y="771" class="body">Output: directly measured net shaft power (P_b). Count each input once over the same accepted steady-state interval.</text>
-  <text x="64" y="795" class="note">Meter powered auxiliaries as fitted: preheater • fuel/feedwater pumps • blower • ignition • controls • cooling/draft devices.</text>
-  <path d="M700 625 V665" class="sig" marker-end="url(#signal)"/>
-
-  <!-- Footer -->
-  <text x="42" y="855" class="note">* Conditional features. Proposed concept only; not to scale; not yet fabricated or approved.</text>
-  <line x1="690" y1="850" x2="725" y2="850" stroke="#000000" stroke-width="5"/><text x="732" y="856" class="legend">WCO</text>
-  <line x1="790" y1="850" x2="825" y2="850" stroke="#000000" stroke-width="5"/><text x="832" y="856" class="legend">air</text>
-  <line x1="880" y1="850" x2="915" y2="850" stroke="#000000" stroke-width="5"/><text x="922" y="856" class="legend">water / steam</text>
-  <line x1="1065" y1="850" x2="1100" y2="850" stroke="#000000" stroke-width="5"/><text x="1107" y="856" class="legend">flue gas / heat</text>
-  <line x1="1245" y1="850" x2="1280" y2="850" stroke="#000000" stroke-width="5"/><text x="1287" y="856" class="legend">shaft</text>
+  <text x="700" y="1805" text-anchor="middle">Concept only; not to scale; candidate equipment and operating limits remain subject to verification.</text>
 </svg>
