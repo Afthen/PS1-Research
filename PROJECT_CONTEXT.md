@@ -2,7 +2,10 @@
 
 > **Purpose:** This is the repository's maintained working context for future conversations and agents. It is a reconciled project-state document, **not a verbatim chat transcript and not an append-only history**. The latest explicit researcher decisions and verified repository artifacts take precedence over older discussion.
 
-**Last reconciled:** 2026-12-07  
+**Last reconciled:** 2026-12-07
+
+**Four-member team structure:** The role architecture is defined in [quality/team-role-charter.md](quality/team-role-charter.md) and tracked by [Master Plan #83](https://github.com/Afthen/PS1-Research/issues/83). Four accountable workstreams are research integration/project coordination (Member 1), literature/research rationale/documentation (Member 2), mechanical/thermal design (Member 3), and experimental methodology/instrumentation/data quality/feasibility (Member 4). Actual names have not been supplied; no personal assignments or individual competencies are inferred. All four must understand the complete proposal. The charter separates the 9 December proposal defense from next-semester physical execution.
+  
 **Repository:** [Afthen/PS1-Research](https://github.com/Afthen/PS1-Research)  
 **Permanent development branch:** `main` — sole authoritative research and development source; main head at the start of the PR #75 documentation-only sync `abb480a57e7600389f186cf896a0ff5c6add4d15`. Temporary work branches are isolated review artifacts, not parallel permanent sources. Eleven legacy refs have their exact heads preserved in main ancestry by PR #73; deletion is pending a GitHub delete-ref capability. `typst-preview` remains the generated-output branch.
 **Baseline consolidation PR:** [PR #1 — merged](https://github.com/Afthen/PS1-Research/pull/1)  
