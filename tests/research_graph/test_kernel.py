@@ -216,6 +216,22 @@ class ResearchGraphTests(unittest.TestCase):
         self.assertEqual("/nodes/7/parent_id", diagnostic["path"])
         self.assertEqual("ps1-variable-0001", diagnostic["entity_id"])
 
+        source_index = next(
+            index for index, node in enumerate(self.base["nodes"])
+            if node["id"] == "ps1-source-0002"
+        )
+        malformed_access = copy.deepcopy(self.base)
+        malformed_source = malformed_access["nodes"][source_index]
+        malformed_source["provenance"][0]["access"] = "not-a-declared-state"
+        access_diagnostic = next(
+            item for item in validate_graph(malformed_access, self.contract)
+            if item["code"] == "unknown_provenance_access"
+        )
+        self.assertEqual(
+            f"/nodes/{source_index}/provenance/0/access",
+            access_diagnostic["path"],
+        )
+
 
 if __name__ == "__main__":
     unittest.main()
