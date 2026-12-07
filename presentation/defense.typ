@@ -6,15 +6,15 @@
   width: 13.333in,
   height: 7.5in,
   margin: (x: 0.72in, y: 0.56in),
-  fill: rgb("#FFFFFF"),
+  fill: rgb("#000000"),
 )
-#set text(font: "Libertinus Serif", size: 18pt, fill: rgb("#000000"), lang: "en")
+#set text(font: "Libertinus Serif", size: 18pt, fill: rgb("#FFFFFF"), lang: "en")
 #set par(leading: 0.82em, spacing: 0.35em)
 #set heading(numbering: none)
 #show math.equation: set text(size: 25pt)
 
-#let ink = rgb("#000000")
-#let paper = rgb("#FFFFFF")
+#let ink = rgb("#FFFFFF")
+#let paper = rgb("#000000")
 #let kicker(value) = text(size: 10pt, weight: "bold", fill: ink)[#value]
 #let heading(value) = text(size: 31pt, weight: "bold", fill: ink)[#value]
 #let sub(value) = text(size: 14pt, fill: ink)[#value]
