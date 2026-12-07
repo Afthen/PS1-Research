@@ -19,6 +19,14 @@ fi
 
 printf 'Found %d Typst source file(s).\n' "${#sources[@]}"
 
+# Both public-facing documents must import the same canonical research contract.
+for document in manuscript/revised_proposal.typ presentation/defense.typ; do
+  if ! grep -Fq '#import "../research/research-contract.typ"' "$repo_root/$document"; then
+    echo "::error::$document must import research/research-contract.typ."
+    exit 1
+  fi
+done
+
 for source in "${sources[@]}"; do
   relative="${source#"$repo_root"/}"
   output="$output_root/${relative%.typ}.pdf"
