@@ -30,7 +30,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     permissions:
-      contents: write
+      contents: read
     steps:
       - name: Check out repository
         uses: actions/checkout@v4
@@ -54,10 +54,25 @@ jobs:
           if-no-files-found: error
           retention-days: 14
 
-      # Publish only the successful main-branch source build. PRs and
-      # temporary-branch/manual runs compile and upload artifacts but never publish.
+  publish-preview:
+    name: Publish Typst preview
+    needs: compile
+    if: github.ref == 'refs/heads/main' && (github.event_name == 'push' || github.event_name == 'workflow_dispatch')
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - name: Check out source commit
+        uses: actions/checkout@v4
+
+      - name: Download compiled PDFs
+        uses: actions/download-artifact@v4
+        with:
+          name: typst-pdfs
+          path: ${{ runner.temp }}/ps1-research-typst/
+
       - name: Publish latest proposal PDF to the GitHub preview branch
-        if: github.ref == 'refs/heads/main' && (github.event_name == 'push' || github.event_name == 'workflow_dispatch')
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           SOURCE_SHA: ${{ github.sha }}
