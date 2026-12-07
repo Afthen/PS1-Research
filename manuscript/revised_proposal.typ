@@ -53,14 +53,14 @@
   baseline: (1, 1, 1),
   stroke: none,
   column-gutter: 1em,
-  row-gutter: 1em,
+  row-gutter: 0.5em,
   inset: (x: 2pt, y: 1pt),
   align: left,
   ..cells,
 ) = context {
   assert(column-count == 2 or column-count == 3, message: "Measured table optimizer supports two or three columns.")
   assert(baseline.len() == column-count, message: "Baseline fraction count must match table columns.")
-  set par(leading: 0.5em, spacing: 0.5em)
+  set par(leading: 0.5em, spacing: 0.5em, first-line-indent: 0pt)
   let height-of = weights => measure(layout(size => rect(
     width: 0pt,
     height: measure(
@@ -662,7 +662,7 @@ The following is an indicative, relative 12-week implementation sequence for pla
   baseline: (0.9, 2.5, 3.8),
   stroke: none,
   column-gutter: 0.8em,
-  row-gutter: 0.65em,
+  row-gutter: 0.5em,
   inset: (x: 3pt, y: 4pt),
   align: left,
   table.header([*Period*], [*Planned work package*], [*Output / completion gate*]),
