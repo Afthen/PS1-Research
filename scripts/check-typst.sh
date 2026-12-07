@@ -5,25 +5,14 @@ set -euo pipefail
 repo_root="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 output_root="${TYPST_OUTPUT_DIR:-${RUNNER_TEMP:-${TMPDIR:-/tmp}}/ps1-research-typst}"
 
-python3 "$repo_root/scripts/generate-coursework.py" --source "$repo_root/manuscript/revised_proposal.typ" --gantt-template "$repo_root/coursework/gantt.typ" --team-roles "$repo_root/quality/team-role-charter.md" --activity3-template "$repo_root/coursework/templates/activity-3-prototype-validation.md.in" --schedule "$repo_root/coursework/schedule.json" --research-contract "$repo_root/research/research-contract.typ" --output-dir "$repo_root/build/coursework" --source-commit "${GITHUB_SHA:-local}"
-mkdir -p "$output_root/coursework"
-cp "$repo_root/build/coursework/"*.md "$output_root/coursework/"
-
+python3 "$repo_root/scripts/generate-coursework.py" --source "$repo_root/manuscript/revised_proposal.typ" --gantt-template "$repo_root/coursework/gantt.typ" --activity3-template "$repo_root/coursework/templates/activity-3-prototype-validation.md.in" --schedule "$repo_root/coursework/schedule.json" --research-contract "$repo_root/research/research-contract.typ" --output-dir "$repo_root/build/coursework" --source-commit "${GITHUB_SHA:-local}"
 # Fail if the generated Gantt still contains an unresolved source/template token.
-if grep -Eq '__[A-Z_]+__' "$repo_root/build/coursework/gantt.typ"; then
+if grep -Eq '__[A-Z_]+__' "$repo_root/build/coursework/activity-1-gantt.typ"; then
   echo "::error::Generated Gantt contains an unresolved template token."
   exit 1
 fi
-
-# Enforce the classroom's plain-list response format and canonical member count.
-roles_file="$output_root/coursework/activity-2-team-roles.md"
-activity3_file="$output_root/coursework/activity-3-prototype-validation.md"
-test "$(grep -c '^- ' "$roles_file")" -eq 4 || { echo "::error::Activity 2 must contain exactly four plain member-role list items."; exit 1; }
-test "$(grep -cE '^[123][.] ' "$activity3_file")" -eq 3 || { echo "::error::Activity 3 must contain exactly three numbered answers."; exit 1; }
-if grep -Eq '^(#{1,6} |[*][*]|> )' "$roles_file" "$activity3_file"; then
-  echo "::error::Generated classroom answers must not contain headings, bold styling, or blockquotes."
-  exit 1
-fi
+rm -rf "$output_root/coursework"
+mkdir -p "$output_root/coursework"
 
 mapfile -d '' sources < <(
   find "$repo_root" -type f -name '*.typ' \
@@ -61,7 +50,7 @@ done
 
 contract_file="$repo_root/research/research-contract.typ"
 for required_fact in feedstock_scope independent_variable primary_outcome secondary_outcome input_boundary budget_ceiling base_case_target; do
-if grep -Eq '^(#{1,6} |[*][*]|> )' "$roles_file" "$activity3_file"; then
+  if ! grep -Eq "^#let $required_fact = " "$contract_file"; then
     echo "::error::Shared research contract is missing $required_fact."
     exit 1
   fi
@@ -93,14 +82,21 @@ done
 for required in \
   manuscript/revised_proposal.pdf \
   presentation/defense.pdf \
-  coursework/gantt.pdf \
-  coursework/chapters-i-iii.pdf \
-  coursework/introduction.pdf \
-  coursework/theoretical-framework.pdf \
-  coursework/conceptual-framework.pdf \
-  coursework/activity-2-team-roles.md \
-  coursework/activity-3-prototype-validation.md; do
+  coursework/activity-1-gantt.pdf \
+  coursework/activity-2-leader-members.pdf \
+  coursework/activity-3-answers.pdf \
+  coursework/activity-4-frameworks.pdf \
+  coursework/chapter-i.pdf \
+  coursework/chapter-ii.pdf \
+  coursework/chapter-iii.pdf; do
   test -s "$output_root/$required" || { echo "::error::Missing or empty required build output: $required"; exit 1; }
 done
 
-echo "All manuscript, presentation, source-extracted PDFs, and source-generated Markdown activities were produced successfully."
+actual_coursework_pdfs="$(find "$output_root/coursework" -maxdepth 1 -type f -name '*.pdf' | wc -l)"
+test "$actual_coursework_pdfs" -eq 7 || { echo "::error::Expected exactly seven grouped coursework PDFs, found $actual_coursework_pdfs."; exit 1; }
+if find "$output_root/coursework" -maxdepth 1 -type f -name '*.md' | grep -q .; then
+  echo "::error::Markdown-only coursework deliverables are no longer part of the submission package."
+  exit 1
+fi
+
+echo "All manuscript, presentation, and seven grouped source-derived coursework PDFs were produced successfully."
