@@ -76,13 +76,13 @@ Verify that the mass flow represents fuel delivered at the atomizer inlet. Reser
 
 Include every fuel continuing during steady state, all included external auxiliary real electrical power, and any external thermal input crossing the boundary. Do not double-count an electrically powered heater as both electricity and delivered heat.
 
-**LHV basis warning:** HHV/GCV is measured calorimetrically; LHV/NCV is derived only through a validated method with the exact hydrogen, moisture, and ash reporting bases known. If total as-received hydrogen includes hydrogen in moisture, subtract the water contribution before converting to dry basis:
+**LHV basis warning:** HHV/GCV is measured calorimetrically; LHV/NCV is derived only through a validated method with the exact reporting basis known. For as-received GCV and combustible hydrogen:
 
 [
-H_{dry}=(H_{ar,total}-0.1119m_{ar})\frac{100}{100-m_{ar}}
+NCV_{ar}=GCV_{ar}-\frac{2.442(8.936H_{ar,comb}+m_{ar})}{100}
 ]
 
-The laboratory must confirm whether its hydrogen result includes moisture-bound hydrogen. Never subtract it twice. Do not report a numerical LHV until the selected laboratory method and reporting basis are confirmed.
+Use mass percentages for hydrogen and moisture, and MJ/kg for heating values. If total as-received hydrogen includes moisture-bound hydrogen, use $H_{ar,comb}=H_{ar,total}-0.1119m_{ar}$; never subtract twice. Convert dry/daf results using the applicable documented basis relationship and measured moisture/ash. The laboratory must confirm method suitability for raw WCO and the exact basis before any numerical LHV is reported.
 
 ## 6. Why some numbers are deliberately absent
 
