@@ -11,6 +11,7 @@ on:
       - 'scripts/check-typst.sh'
       - 'scripts/generate-coursework.py'
       - 'coursework/**'
+      - 'quality/team-role-charter.md'
       - '.github/workflows/typst.yml'
   push:
     branches:
@@ -21,6 +22,7 @@ on:
       - 'presentation/**'
       - 'research/**'
       - 'coursework/**'
+      - 'quality/team-role-charter.md'
       - 'scripts/check-typst.sh'
       - 'scripts/generate-coursework.py'
       - '.github/workflows/typst.yml'
@@ -103,6 +105,8 @@ jobs:
           cp "$presentation_pdf" "$preview_dir/defense.pdf"
           mkdir -p "$preview_dir/coursework"
           cp "$coursework_dir/"*.pdf "$preview_dir/coursework/"
+          cp "$coursework_dir/activity-2-team-roles.md" "$preview_dir/coursework/"
+          cp "$coursework_dir/activity-3-prototype-validation.md" "$preview_dir/coursework/"
           cat > "$preview_dir/README.md" <<EOF
           # Latest Typst document previews
 
@@ -112,8 +116,9 @@ jobs:
           - Source commit: $SOURCE_SHA
           - Manuscript source: [manuscript/revised_proposal.typ](https://github.com/$GITHUB_REPOSITORY/blob/$SOURCE_SHA/manuscript/revised_proposal.typ)
           - Presentation source: [presentation/defense.typ](https://github.com/$GITHUB_REPOSITORY/blob/$SOURCE_SHA/presentation/defense.typ)
-          - Coursework source: [coursework/gantt.typ](https://github.com/$GITHUB_REPOSITORY/blob/$SOURCE_SHA/coursework/gantt.typ), [Activity 2](https://github.com/$GITHUB_REPOSITORY/blob/$SOURCE_SHA/coursework/activity-2-team-roles.md), and [Activity 3](https://github.com/$GITHUB_REPOSITORY/blob/$SOURCE_SHA/coursework/activity-3-prototype-validation.md)
+          - Coursework sources: [Gantt layout](https://github.com/$GITHUB_REPOSITORY/blob/$SOURCE_SHA/coursework/gantt.typ), [dated schedule](https://github.com/$GITHUB_REPOSITORY/blob/$SOURCE_SHA/coursework/schedule.json), [team-role charter](https://github.com/$GITHUB_REPOSITORY/blob/$SOURCE_SHA/quality/team-role-charter.md), [Activity 3 template](https://github.com/$GITHUB_REPOSITORY/blob/$SOURCE_SHA/coursework/templates/activity-3-prototype-validation.md.in), and [research contract](https://github.com/$GITHUB_REPOSITORY/blob/$SOURCE_SHA/research/research-contract.typ)
           - Source-synchronized coursework PDFs: `coursework/gantt.pdf`, `coursework/chapters-i-iii.pdf`, `coursework/introduction.pdf`, `coursework/theoretical-framework.pdf`, and `coursework/conceptual-framework.pdf`
+          - Generated classroom responses: `coursework/activity-2-team-roles.md` and `coursework/activity-3-prototype-validation.md`
           - Shared research contract: [research/research-contract.typ](https://github.com/$GITHUB_REPOSITORY/blob/$SOURCE_SHA/research/research-contract.typ)
           - Build workflow: [Typst CI](https://github.com/$GITHUB_REPOSITORY/actions/workflows/typst.yml)
           EOF
