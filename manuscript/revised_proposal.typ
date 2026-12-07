@@ -17,14 +17,14 @@
 // 0.5 em leading and paragraph spacing, 2 em first-line indentation.
 #set text(font: "Arial", size: 12pt, lang: "en", hyphenate: false, top-edge: "ascender", bottom-edge: "descender")
 #set par(
-  justify: false,
+  justify: true,
   leading: 0.5em,
   spacing: 0.5em,
   first-line-indent: 2em,
 )
 // Paragraph-to-heading spacing is 2 em; heading-to-paragraph spacing is 0.5 em.
 // Chapter headings leave 1 em before their first section heading.
-#show heading: set block(above: 2em, below: 0.5em)
+#show heading: set block(above: 2em, below: 0.75em)
 #show heading.where(level: 1): set block(above: 2em, below: 1em)
 // Keep equation text at the same nominal 12 pt size as the body font.
 #show math.equation: set text(font: "New Computer Modern Math", size: 12pt)
