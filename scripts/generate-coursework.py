@@ -5,6 +5,7 @@ from __future__ import annotations
 import argparse
 import json
 import re
+import shutil
 from datetime import date
 from pathlib import Path
 
@@ -38,6 +39,24 @@ def contract_values(path: Path) -> dict[str, str]:
 
 def typst_text(value: str) -> str:
     return value.replace("\\", "\\\\").replace("#", "\\#").replace("[", "\\[").replace("]", "\\]")
+
+
+def copy_referenced_assets(chunks: dict[str, str], source_dir: Path, output_dir: Path) -> list[Path]:
+    """Copy local image assets referenced by extracted Typst sections beside generated sources."""
+    copied: dict[str, Path] = {}
+    for chunk_name, chunk in chunks.items():
+        for match in re.finditer(r'\\bimage\\(\\s*"([^"]+)"', chunk):
+            relative = Path(match.group(1))
+            if relative.is_absolute() or ".." in relative.parts:
+                raise SystemExit(f"{chunk_name} references an unsafe or non-relative image path: {relative}")
+            source_asset = source_dir / relative
+            if not source_asset.is_file():
+                raise SystemExit(f"{chunk_name} references a missing image asset: {source_asset}")
+            destination = output_dir / relative
+            destination.parent.mkdir(parents=True, exist_ok=True)
+            shutil.copy2(source_asset, destination)
+            copied[relative.as_posix()] = destination
+    return list(copied.values())
 
 
 def render_activity2(cover_blocks: list[tuple[str, str]]) -> str:
@@ -190,6 +209,10 @@ def main() -> None:
     args.output_dir.mkdir(parents=True, exist_ok=True)
     for stale_source in args.output_dir.glob("*.typ"):
         stale_source.unlink()
+
+    copied_assets = copy_referenced_assets(chunks, args.source.parent, args.output_dir)
+    if copied_assets:
+        print("Copied referenced Typst assets: " + ", ".join(path.relative_to(args.output_dir).as_posix() for path in copied_assets))
 
     preamble = f'''// Generated from manuscript/revised_proposal.typ. Do not edit this build output.
 #import "../../research/research-contract.typ": *
