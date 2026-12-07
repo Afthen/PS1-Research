@@ -7,7 +7,7 @@
 | Item | Current state |
 |---|---|
 | Permanent source branch | `main` — sole authoritative development branch |
-| Branch cleanup | Permanent refs are `main` and `typst-preview`; eleven legacy refs are retired with heads preserved by PR #73. Temporary review branch `docs/reconcile-current-master-plan-state` is registered under Master Plan #81 |
+| Branch cleanup | Permanent refs are `main` and `typst-preview`; eleven legacy refs are retired with heads preserved by PR #73. Two temporary review branches are open: `docs/reconcile-current-master-plan-state` (PR #82 / Master Plan #81) and `docs/four-member-role-division` (PR #84 / Master Plan #83) |
 | Live work queue | [Canonical E-12 integration queue (#47)](https://github.com/Afthen/PS1-Research/issues/47) |
 | Consolidation | [PR #66](https://github.com/Afthen/PS1-Research/pull/66) integrated 31 non-workflow paths; [PR #73](https://github.com/Afthen/PS1-Research/pull/73) retained legacy history without changing the main tree |
 | Branch policy / inventory | [Branch reconciliation](quality/branch-reconciliation.md) · [Path matrix](quality/branch-consolidation-matrix.md) |
