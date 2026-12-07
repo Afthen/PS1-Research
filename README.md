@@ -14,11 +14,15 @@
 | Research context | [PROJECT_CONTEXT.md](PROJECT_CONTEXT.md) |
 | Lifecycle plan | [Master execution plan](quality/master-execution-plan.md) |
 | Current proposal | [Revised Chapters I–III](manuscript/revised_proposal.typ) |
+| Defense presentation | [Five-minute deck](presentation/defense.typ) · [Presenter notes](quality/defense-presentation-notes.md) |
+| Shared research contract | [Canonical Typst definitions](research/research-contract.typ) |
 | Defense materials | [Quick reference](quality/defense-quick-reference.md) · [Study guide](quality/defense-study-guide.md) · [Adversarial panel register](quality/adversarial-defense-readiness.md) |
 | Engineering basis | [Shaft-power measurement plan](engineering/shaft-power-measurement-plan.md) · [Boiler thermal-sizing basis](engineering/boiler-thermal-sizing-basis.md) |
 | Status | Chapters I–III proposal package is prepared; researcher receipt/comprehension and institutional-template confirmation remain unverified. Physical research remains incomplete. |
 
 ## Current research contract
+
+The manuscript and defense deck import shared proposal-level definitions from `research/research-contract.typ`. Their narrative and layouts remain independently authored; changing a shared definition updates both compiled documents. The Typst workflow compiles both from one commit and publishes `revised_proposal.pdf` and `defense.pdf` together to `typst-preview`.
 
 - **Paper:** Approach A — one traceable, characterized WCO batch.
 - **Machine:** Approach B — adaptable prototype; untested capabilities remain design intent.
