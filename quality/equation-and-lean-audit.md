@@ -204,3 +204,27 @@ The changes preserve the one-feedstock, one-independent-variable research contra
 **Visual review:** authorized by owner record #94, which supersedes historical issue #22. All 46 manuscript pages were inspected in contact sheets; pages 5–6, 21–22, and the Chapter III coursework extract's schematic page were additionally inspected at page scale. All seven defense slides were inspected; slides 5 and 7 were additionally inspected at page scale. No clipping, overflow, missing SVG asset, or broken page boundary was observed. The PDF metadata utility still emits a non-fatal `Suspects object is wrong type (boolean)` diagnostic; Typst compilation, artifact generation, PDF rendering, and text extraction succeed. No institutional-format compliance is inferred.
 
 **Remaining gates:** each member's personal comprehension, role confirmation, and rehearsal; institutional template/rubric; laboratory suitability and exact hydrogen reporting basis; actual facility/equipment, calibration, cost, and safety/permit decisions. The documentary adversarial re-challenge is complete in M-193, but Phase 06 remains not passed. No physical apparatus or experimental result is established.
+
+
+## 11. Research-question and objective linkage index
+
+The manuscript's five research questions and seven specific objectives are the authoritative linkage labels. This index closes the first-pass audit's objective/RQ traceability requirement; it does not introduce new outcomes.
+
+| Equation / relation group | Research-question linkage | Objective linkage | Why the relation is needed |
+|---|---|---|---|
+| Density, apparent dynamic viscosity, shear-rate range, and conditional Rabinowitsch correction | **RQ1** | **Objective 1**; informs **Objective 3** temperature selection | Characterizes the actual WCO batch and determines whether the selected rheometer range covers the relevant fuel-circuit shear regime. |
+| Hagen–Poiseuille limiting model | Indirectly supports **RQ1** only as a stated ideal-flow limitation | **Objective 1** method context | Not a project calculation or a general WCO circuit prediction; it is retained only as a boundary explanation for a Newtonian straight tube. |
+| Reynolds, Weber, Ohnesorge, and idealized stoichiometric relations | No direct RQ or objective | None | Theory-only concepts not measured or calculated; their physical meaning remains in prose, without implied droplet-size, atomization-efficiency, or complete-combustion results. |
+| Nominal tube shear-rate relation and density conversion | **RQ1** | **Objectives 1 and 3** | Selects rheometer coverage from actual temperature-dependent density and the proposed fuel-circuit geometry; it is not a pump/nozzle performance result. |
+| Selected torque measurement model and (P_b=\tau\omega) | **RQ2 and RQ5** | **Objectives 4 and 7** | Converts calibrated force/torque and synchronized rotational speed into the primary measured shaft-power response and identifies the maximum sustained point. |
+| Gravimetric WCO mass flow and (SFC_{WCO}) | **RQ4** | **Objective 5** | Reports fuel consumption and WCO-specific consumption; the delivery-plane reconciliation prevents reservoir loss from being mistaken for atomizer flow. |
+| Fuel-energy input and as-received NCV/LHV | **RQ1, RQ3, and RQ5** | **Objectives 1, 6, and 7** | Characterizes the feedstock's energy basis and calculates the chemical-energy input required for complete system-input-to-shaft efficiency. |
+| Auxiliary real-power sum and optional external thermal input | **RQ3 and RQ4**; efficiency at the selected maximum-power point in **RQ5** | **Objectives 5, 6, and 7** | Completes the energy denominator and records auxiliary power as a supporting performance indicator. |
+| System-input-to-shaft efficiency ratio | **RQ3 and RQ5** | **Objectives 6 and 7** | Calculates the secondary outcome across load and at each treatment's maximum-power point using all boundary inputs once. |
+| Steam mass flow, state, enthalpy-rise indicator, and conditional boiler water-side balance | **RQ4** | **Objective 5** | Provides supporting steam-system characterization and conditional energy-balance checks; none replaces direct shaft output. |
+| Absolute-pressure conversion | **RQ4** | **Objective 5** | Ensures steam properties are evaluated at absolute pressure when the selected instrument reports gauge pressure. |
+| Temperature-band separation and uncertainty propagation for torque, power, fuel input, efficiency, and treatment differences | **RQ2, RQ3, and RQ5** | **Objectives 4, 6, and 7** | Determines whether treatment levels and practical response differences are resolvable and reports uncertainty without unsupported population inference. |
+| Empirical power/load and efficiency/load maps | **RQ2, RQ3, and RQ5** | **Objectives 4, 6, and 7** | Organizes the measured response and identifies the highest valid sustained shaft-power point and corresponding efficiency. |
+
+**No direct objective/RQ linkage:** theory-only Re/We/Oh and stoichiometric equations were removed as displayed calculations because the current research questions do not ask for droplet size, surface-tension effects, complete elemental combustion balance, or combustion optimization. Their qualitative explanatory role remains in the theoretical framework. The symbol (lambda) is not a separate outcome; retain it only if the final method defines and actually measures/uses excess-air ratio.
+
