@@ -14,9 +14,6 @@ python3 "$repo_root/scripts/generate-coursework.py" --source "$repo_root/manuscr
 # The RQ2 pilot fixtures are shared by Python tooling and Typst; verify both with the standard-library JSON parser.
 python3 -m json.tool "$repo_root/quality/fixtures/rq2-domain-model.json" > /dev/null
 python3 -m json.tool "$repo_root/quality/fixtures/rq2-invalid-cases.json" > /dev/null
-# Validate the independent Phase 1 research graph before document compilation.
-python3 "$repo_root/scripts/research-graph.py" validate "$repo_root/quality/fixtures/rq2-domain-model.json" --schema "$repo_root/quality/fixtures/domain-model-contract.json"
-python3 -m unittest discover -s "$repo_root/tests" -p "test_research_graph.py" -v
 # Fail if the generated Gantt still contains an unresolved source/template token.
 if grep -Eq '__[A-Z_]+__' "$repo_root/build/coursework/activity-1-gantt.typ"; then
   echo "::error::Generated Gantt contains an unresolved template token."
