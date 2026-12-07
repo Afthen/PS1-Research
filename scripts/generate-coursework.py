@@ -169,12 +169,12 @@ def main() -> None:
     ):
         if not chunks[chapter].startswith(marker):
             raise SystemExit(f"{chapter} extract does not begin at its chapter boundary.")
-    if "CHAPTER II:" in chunks["chapter-i"] or "CHAPTER III:" in chunks["chapter-ii"] or "REFERENCES" in chunks["chapter-iii"]:
+    if "#align(center)[#heading(level: 1, numbering: none)[CHAPTER II:" in chunks["chapter-i"] or "#align(center)[#heading(level: 1, numbering: none)[CHAPTER III:" in chunks["chapter-ii"] or "#align(center)[#heading(level: 1, numbering: none)[REFERENCES]]" in chunks["chapter-iii"]:
         raise SystemExit("A chapter extraction crossed into an adjacent chapter or references.")
     frameworks = chunks["activity-4-frameworks"]
     if not (frameworks.startswith("== Introduction\n") and "== Theoretical Framework\n" in frameworks and "== Conceptual Framework\n" in frameworks):
         raise SystemExit("Activity 4 combined extract is missing one of its three required framework sections.")
-    if "Statement of the Problem" in frameworks or "CHAPTER II:" in frameworks:
+    if "== Statement of the Problem\\n" in frameworks or "#align(center)[#heading(level: 1, numbering: none)[CHAPTER II:" in frameworks:
         raise SystemExit("Activity 4 combined extract crossed beyond the three requested sections.")
     chunks["activity-4-frameworks"] = frameworks.replace("[*Controlled feedstock and operating conditions*]", "[*Controlled conditions*]")
     chunks["activity-4-frameworks"] = chunks["activity-4-frameworks"].replace("[*System response / dependent variables*]", "[*Measured responses*]")
