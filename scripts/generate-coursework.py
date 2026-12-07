@@ -102,7 +102,7 @@ def main() -> None:
     if len(cover_blocks) < 10:
         raise SystemExit(f"Manuscript cover extraction found only {len(cover_blocks)} text blocks.")
 
-    cover_lines = ["#align(center)[", "  #v(18mm)"]
+    cover_lines = ["#align(center)[", "  #set text(spacing: 100%)", "  #v(18mm)"]
     for options, raw_text in cover_blocks:
         value = " ".join(raw_text.split())
         if not value:
