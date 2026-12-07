@@ -2,7 +2,8 @@
 // Source hierarchy: original Draft 0 paper; current verified research direction; source and method audits.
 // Content is synchronized incrementally as evidence and decisions are verified.
 // Unresolved apparatus/laboratory/adviser-dependent details remain explicitly provisional.
-// Visual/layout review remains locked until the researcher explicitly authorizes final Phase 07 review.
+// Visual/layout review authorized by the researcher on 7 December 2026; keep subsequent edits typographic and evidence-based.
+// Owner typography direction (7 December 2026): 12 pt Arial Narrow, non-justified paragraphs, and borderless Swiss-style tables with 1 em row/column gutters.
 #import "../research/research-contract.typ": feedstock_scope, independent_variable, primary_outcome, secondary_outcome, input_boundary, no_generator_scope, expander_candidate, expander_alternative
 
 #set page(
@@ -12,23 +13,31 @@
   header: context align(right)[#text(size: 12pt, fill: luma(100))[PROJECT STUDY 1 | REVISED PROPOSAL]],
   footer: context align(center)[#text(size: 12pt)[#counter(page).display("1")]],
 )
-// Typst text.spacing controls word spacing, not line spacing; retain normal word spacing.
-#set text(font: "Libertinus Serif", size: 12pt, lang: "en", hyphenate: false, spacing: 100%, top-edge: "ascender", bottom-edge: "descender")
-// Match the visible equation x-height to 12 pt Libertinus Serif body text.
-// Measured glyph x-heights: Libertinus Serif = 433/1000 em;
-// New Computer Modern Math = 431/1000 em.
-// 12 pt * 433/431 = 12.055684 pt, rounded to 12.056 pt.
+// Establish the intended face and size before measuring its capital-I cap height.
+#set text(font: "Arial", size: 12pt, lang: "en", hyphenate: false, top-edge: "ascender", bottom-edge: "descender")
+// Typst set-rule arguments cannot consume contextual content directly. Measure in the
+// document show-rule context, then apply the resulting absolute length to the document.
+#show: document => context {
+  let cap_i_height = measure(text(top-edge: "cap-height", bottom-edge: "baseline")[I]).height
+  assert(cap_i_height > 0pt, message: "Capital-I word-spacing measurement must be positive.")
+  set text(spacing: cap_i_height)
+  document
+}
+// Keep equation text at the same nominal 12 pt size as the Arial Narrow body font.
 // Fractions are forced to display style so numerator and denominator are not compressed.
-#show math.equation: set text(font: "New Computer Modern Math", size: 12.056pt)
+#show math.equation: set text(font: "New Computer Modern Math", size: 12pt)
 #show math.frac: it => math.display(it)
-#set par(justify: true, leading: 0em, spacing: 0.65em, first-line-indent: 1.15em)
+#set par(justify: false, leading: 0.15em, spacing: 0.65em, first-line-indent: 1.15em)
 #set heading(numbering: none)
 #show heading.where(level: 1): set text(size: 12pt, weight: "bold")
 #show heading.where(level: 2): set text(size: 12pt, weight: "bold")
 #show heading.where(level: 3): set text(size: 12pt, weight: "bold", style: "italic")
+// Borderless Swiss-style tables: whitespace defines the cell grid.
 #set table(
-  stroke: 0.5pt + luma(175),
-  inset: 5pt,
+  stroke: none,
+  column-gutter: 1em,
+  row-gutter: 1em,
+  inset: (x: 2pt, y: 1pt),
   align: left,
 )
 // Keep each table row intact across page breaks; repeated headers identify continuations.
@@ -177,7 +186,7 @@ The auxiliary boundary will include the external electrical input to the WCO pre
 The conceptual framework treats measured WCO temperature immediately upstream of the atomizer as the independent variable. The system response is the mechanical output of a steam expander measured directly at its shaft. The feedstock source and preparation, fuel mass-flow target, combustion-air condition, burner/atomizer, target steam-expander inlet state, applied load sequence, and measurement interval are controlled conditions. Actual steam mass flow is a measured process response; actual inlet pressure, temperature, and quality are recorded to verify the common approved state target. The framework represents the proposed causal sequence; it does not claim that the apparatus has already been fabricated or that results have already been obtained.
 
 #table(
-  columns: (1.15fr, 1fr, 1.25fr),
+  columns: (1.2fr, 0.7fr, 1.5fr),
   table.header(repeat: true, [*Controlled feedstock and operating conditions*], [*Independent variable*], [*System response / dependent variables*]),
   [One traceable WCO source and standardized preparation; fixed burner/atomizer; controlled WCO mass flow and combustion-air setting; common approved steam-expander inlet-state target; identical brake-load sequence and measurement interval. Steam mass flow is measured as a process response.],
   [WCO temperature measured immediately upstream of the burner atomizer at three empirically selected levels: $T_1$, $T_2$, and $T_3$.],
@@ -249,7 +258,7 @@ The study will not include an electrical generator, grid connection, or electric
 == Definition of Terms
 
 #table(
-  columns: (1.1fr, 2.7fr),
+  columns: (0.8fr, 3fr),
   table.header(repeat: true, [*Term*], [*Operational definition in this study*]),
   [Auxiliary power input], [Measured real electrical power consumed by supporting equipment included within the declared system boundary, such as the preheater, blower, fuel/feedwater pumps, cooling-water pump or condenser fan if used, ignition, and controls.],
   [Brake/shaft power], [Mechanical power available at the steam-expander shaft before any electrical generator, calculated from measured torque and rotational speed.],
@@ -280,7 +289,7 @@ The Philippine studies below are grouped by their contribution to the proposed w
   set text(size: 12pt)
   set table.cell(breakable: false)
   table(
-    columns: (1.22fr, 2.565fr, 2.215fr),
+    columns: (1.35fr, 2.25fr, 2.6fr),
   table.header(repeat: true, [*Study / setting*], [*Method or reported evidence*], [*Relevance and limitation*]),
   [Abrajano et al. (2023), Subic Bay, Olongapo, and Zambales], [Surveyed WCO disposal practices among 78 restaurants; reported collection routes and disposal behaviour.], [Supports Philippine commercial-WCO supply context; does not characterize fuel or test combustion.],
   [Balaria et al. (2021), Cabanatuan City], [Used interviews and observations to examine restaurant and eatery cooking-oil/grease disposal.], [Shows local disposal-practice variation; does not establish a specific supplier's volume or fuel quality.],
@@ -301,7 +310,7 @@ The Philippine studies below are grouped by their contribution to the proposed w
   set text(size: 12pt)
   set table.cell(breakable: false)
   table(
-    columns: (1.22fr, 2.565fr, 2.215fr),
+    columns: (1.35fr, 2.25fr, 2.6fr),
   table.header(repeat: true, [*Study / setting*], [*Method or reported evidence*], [*Relevance and limitation*]),
   [Namoco et al. (2017), Cagayan de Oro], [Modified a commercial pressurized kerosene stove for restaurant-derived WCO; tested kerosene/WCO blends at a stated 30 psi fuel-tank pressure.], [Direct local WCO-stove precedent; 30 psi is fuel pressure, not boiler pressure; no useful-steam measurement.],
   
@@ -323,7 +332,7 @@ International studies provide additional detail on atomization, burner design, s
   set text(size: 12pt)
   set table.cell(breakable: false)
   table(
-    columns: (1.22fr, 2.565fr, 2.215fr),
+    columns: (1.35fr, 2.25fr, 2.6fr),
   table.header(repeat: true, [*Study*], [*Method or reported evidence*], [*Relevance and limitation*]),
   
   
@@ -343,7 +352,7 @@ International studies provide additional detail on atomization, burner design, s
   set text(size: 12pt)
   set table.cell(breakable: false)
   table(
-    columns: (1.22fr, 2.565fr, 2.215fr),
+    columns: (1.35fr, 2.25fr, 2.6fr),
   table.header(repeat: true, [*Study*], [*Method or reported evidence*], [*Relevance and limitation*]),
   
   [Sudarno et al. (2025)], [Tested a preheated WCO stove; reported 1.697 g/s steam production, 0.213 g/s fuel use, and 54.51% thermal efficiency using an open-vessel water-boiling test.], [Closest WCO/steam-output comparator; compares fuel types, not inlet temperature, and does not establish pressurized delivery or auxiliary-power-inclusive efficiency.],
@@ -407,9 +416,10 @@ Oil from households, unrelated restaurants, engine-oil sources, mineral-oil sour
 6. *Characterization.* Determine the properties listed below before the experimental temperature levels are finalized.
 
 === Feedstock Properties to Be Characterized
+#v(0.5em)
 
 #table(
-  columns: (1.1fr, 1.35fr, 1.55fr),
+  columns: (0.9fr, 1.3fr, 1.8fr),
   table.header(repeat: true, [*Property*], [*Purpose in the experiment*], [*Proposed measurement approach*]),
   [Density at the actual pump-inlet temperature and each candidate treatment temperature (if distinct)], [Converts gravimetric fuel mass flow to volumetric flow for pump sizing and actual-temperature shear-rate, Reynolds-number, and hydraulic calculations.], [Use a calibrated pycnometer in a temperature-controlled bath or a validated temperature-controlled density meter at the actual pump-inlet temperature and each candidate treatment temperature. If the pump-inlet temperature coincides with a treatment temperature, do not duplicate the point. Record sample temperature, calibration, repeatability, and uncertainty; do not substitute ambient-temperature density.],
   [Apparent dynamic viscosity versus shear rate at T1–T3 and actual pump-inlet temperature if distinct], [Establishes the WCO flow curve and temperature dependence relevant to pump, line, filter, and atomizer operation; the pump-inlet point supports pump sizing while T1–T3 inform feasible treatment levels.], [Use temperature-controlled steady-shear rotational rheometry in controlled-rate mode with coaxial-cylinder/concentric-cylinder (cup-and-bob) geometry under ISO 3219-2:2021 and ISO 3219-3:2026 guidance. After a documented pre-shear/rest sequence, run log-spaced increasing/decreasing shear-rate sweeps. Record torque, stress, geometry/gap, rpm, shear rate, apparent viscosity, actual sample temperature, conditioning, repeatability, and calibration. The provider must establish the upper valid laminar shear-rate limit at each temperature; do not substitute a single-speed spindle or unvalidated geometry.],
@@ -431,7 +441,7 @@ The proposed system will comprise the following functional stages: (1) WCO stora
 For proposal-level apparatus planning, the leading candidate is a #expander_candidate coupled to a mechanical reaction-arm brake/dynamometer with a calibrated force sensor and an encoder or tachometer. This is a provisional architecture preference, not a selected or available unit: a reciprocating expander is favored because its comparatively lower speed and higher shaft torque are more amenable to direct mechanical loading and low-range torque measurement than a small high-speed #expander_alternative. The #expander_alternative remains an alternative only if a verified available unit offers a better documented steam, shaft-load, measurement, safety, and cost envelope. The final expander and brake will be selected from actual facility inventory and supplier data; no pressure, steam rate, speed, torque, shaft-power rating, or dimensional specification is assumed in this proposal. Once a candidate is verified, its continuous operating map will set the allowable load range, and the boiler/burner thermal design will be derived from that steam demand and the characterized WCO rather than from an arbitrary target output.
 
 #table(
-  columns: (1fr, 1.35fr, 1.55fr),
+  columns: (0.85fr, 1.15fr, 1.9fr),
   table.header(repeat: true, [*Stage*], [*Function*], [*Key measurements or controls*]),
   [Fuel conditioning], [Prepare one traceable WCO batch using standardized settling, filtration, and dehydration.], [Batch ID, density, viscosity, moisture, solids, acid value, HHV/LHV, flash point.],
   [Preheating and delivery], [Bring WCO to the treatment temperature and deliver it to the atomizer at controlled mass flow.], [Measured atomizer-inlet temperature, WCO mass-flow rate, auxiliary electrical input.],
@@ -445,9 +455,10 @@ The fuel-energy boundary will include the measured WCO chemical-energy input and
 For any external thermal source, quantify the net energy transferred across the boundary rather than relying on supply temperature or equipment rating alone. For feedwater heated by an external thermal utility, use a calibrated heat meter or calculate the heat delivered from the measured feedwater mass flow and enthalpy rise across the external heater, with synchronized pressure/temperature measurements and the feedwater state measured immediately before heating: $dot(Q)_("ext") = dot(m)_("fw") (h_("after") - h_("before"))$. For an indirect steam/thermal-utility heater, the utility-side balance may instead be used: $dot(Q)_("ext") = dot(m)_("u") (h_("supply") - h_("return"))$, with the return/condensate state measured. Use only one side of a given heat transfer; do not add both the receiving-stream enthalpy rise and the utility-side enthalpy drop. If the external heater is electrically powered and its measured real electrical consumption is already included in the external auxiliary-power sum, count that electrical input once and do not also add the same heater's process-side heat duty to $dot(Q)_("ext")$. For auxiliary steam injected directly into the process, measure its incoming mass flow and thermodynamic state and include its mass and enthalpy consistently in the same boundary balance relative to a declared reference state; do not count the same stream again as a separate heat rate. Synchronize this measurement with the brake-power, fuel, and auxiliary-power window. If the net thermal input cannot be quantified by a suitable heat meter or measured flow/state data, do not use that configuration when reporting total-input-to-shaft efficiency.
 
 == Variables and Operational Measurements
+#v(0.5em)
 
 #table(
-  columns: (0.85fr, 1.1fr, 2.05fr),
+  columns: (0.7fr, 0.9fr, 2.4fr),
   table.header(repeat: true, [*Variable role*], [*Variable*], [*Operational definition / treatment*]),
   [Independent], [Atomizer-inlet WCO temperature], [Three measured levels ($T_1$, $T_2$, $T_3$) measured immediately upstream of the atomizer; selected from feedstock characterization and qualified preliminary operation.],
   [Primary dependent], [Maximum sustained brake/shaft power], [Highest valid torque-times-speed power maintained over the prescribed brake-load sweep within the approved safe continuous operating envelope.],
@@ -473,9 +484,10 @@ For any external thermal source, quantify the net energy transferred across the 
 )
 
 == Research Instruments
+#v(0.5em)
 
 #table(
-  columns: (1.25fr, 1.35fr, 1.4fr),
+  columns: (1fr, 1.1fr, 1.9fr),
   table.header(repeat: true, [*Instrument / equipment*], [*Measurement or function*], [*Minimum requirement*]),
   [Calibrated temperature sensors (e.g., thermocouples or RTDs)], [WCO immediately upstream of the atomizer, heater outlet, exhaust gas, feedwater, boiler steam outlet, expander inlet, and condenser cooling-water inlet/outlet if a condenser is used.], [Range and accuracy suitable for the application; where boiler outlet and expander inlet are separate planes, provide separate calibrated measurements; one set may serve both only when the same physical plane is established. Document sensor location and response time.],
   [Calibrated pressure gauges/transducers and barometer (as required)], [Boiler steam-outlet and steam-expander inlet pressure (separately if distinct), expander exhaust/condenser backpressure, furnace draft/combustion-chamber pressure if draft-controlled, relevant fuel/air pressures, atomizing-air pressure if selected, and local atmospheric pressure for gauge-to-absolute conversion.], [Use absolute pressure for steam-property calculations; if gauge pressure is used, record simultaneous local atmospheric pressure and convert using $p_("abs") = p_g + p_("atm")$. If a condenser produces subatmospheric exhaust pressure, use an absolute-pressure or suitably ranged vacuum transducer. When boiler outlet and expander inlet are separate planes, measure both; one sensor set may serve both only if the same physical plane is established. Retain independent rated pressure indication and overpressure protection.],
