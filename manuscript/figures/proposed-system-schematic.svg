@@ -20,43 +20,43 @@
       .flow{fill:none;stroke-width:5;stroke-linecap:round;stroke-linejoin:round}
       .sig{fill:none;stroke:#000000;stroke-width:2.4;stroke-dasharray:8 6}
       .card{fill:#FFFFFF;stroke:#000000;stroke-width:1.8;rx:12}
-      .neutral{fill:#FFFFFFFFF;stroke:#000000;stroke-width:1.6;rx:12}
+      .neutral{fill:#FFFFFF;stroke:#000000;stroke-width:1.6;rx:12}
       .boundary{fill:none;stroke:#000000;stroke-width:2.4;stroke-dasharray:12 8}
       .legend{font:16px Arial,sans-serif;fill:#000000}
     </style>
   </defs>
 
   <rect x="18" y="18" width="1364" height="864" rx="18" class="boundary"/>
-  <rect x="34" y="5" width="272" height="30" fill="#FFFFFFFFF"/>
+  <rect x="34" y="5" width="272" height="30" fill="#FFFFFF"/>
   <text x="44" y="27" class="note" font-weight="700">DECLARED SYSTEM BOUNDARY</text>
 
   <!-- Six functional process stages -->
-  <rect x="40" y="100" width="180" height="125" fill="#FFFFFFFFF" class="stage"/>
+  <rect x="40" y="100" width="180" height="125" fill="#FFFFFF" class="stage"/>
   <text x="130" y="139" class="st">1. WCO</text>
   <text x="130" y="168" class="st">conditioning</text>
   <text x="130" y="199" class="ss">one batch • prepare</text>
 
-  <rect x="260" y="100" width="180" height="125" fill="#FFFFFFFFF" class="stage"/>
+  <rect x="260" y="100" width="180" height="125" fill="#FFFFFF" class="stage"/>
   <text x="350" y="139" class="st">2. Preheat</text>
   <text x="350" y="168" class="st">and deliver</text>
   <text x="350" y="199" class="ss">pump • control • meter</text>
 
-  <rect x="480" y="100" width="180" height="125" fill="#FFFFFFFFF" class="stage"/>
+  <rect x="480" y="100" width="180" height="125" fill="#FFFFFF" class="stage"/>
   <text x="570" y="139" class="st">3. Burner</text>
   <text x="570" y="168" class="st">and atomizer</text>
   <text x="570" y="199" class="ss">air • ignition</text>
 
-  <rect x="700" y="100" width="180" height="125" fill="#FFFFFFFFF" class="stage"/>
+  <rect x="700" y="100" width="180" height="125" fill="#FFFFFF" class="stage"/>
   <text x="790" y="139" class="st">4. Boiler /</text>
   <text x="790" y="168" class="st">steam generator</text>
   <text x="790" y="199" class="ss">feedwater → steam</text>
 
-  <rect x="920" y="100" width="180" height="125" fill="#FFFFFFFFF" class="stage"/>
+  <rect x="920" y="100" width="180" height="125" fill="#FFFFFF" class="stage"/>
   <text x="1010" y="139" class="st">5. Steam</text>
   <text x="1010" y="168" class="st">expander</text>
   <text x="1010" y="199" class="ss">candidate only*</text>
 
-  <rect x="1140" y="100" width="220" height="125" fill="#FFFFFFFFF" class="stage"/>
+  <rect x="1140" y="100" width="220" height="125" fill="#FFFFFF" class="stage"/>
   <text x="1250" y="139" class="st">6. Brake /</text>
   <text x="1250" y="168" class="st">dynamometer</text>
   <text x="1250" y="199" class="ss">load • torque • speed</text>
@@ -106,7 +106,7 @@
   <path d="M1250 225 V335" class="sig" marker-end="url(#signal)"/>
 
   <!-- Synchronized measurement and raw-data record -->
-  <rect x="200" y="525" width="1000" height="100" fill="#FFFFFFFFF" stroke="#000000" stroke-width="1.8" rx="12"/>
+  <rect x="200" y="525" width="1000" height="100" fill="#FFFFFF" stroke="#000000" stroke-width="1.8" rx="12"/>
   <text x="700" y="563" class="st">Synchronized measurement and raw-data record</text>
   <text x="700" y="597" class="body" text-anchor="middle">T_in • WCO mass • steam flow/state • torque • speed • P_aux • exhaust temperature • stability events</text>
   <path d="M240 467 V525" class="sig" marker-end="url(#signal)"/>
