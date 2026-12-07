@@ -79,7 +79,8 @@
       sorted.at(middle)
     }
   }
-  let row-shares = range(0, calc.quo(data.len(), column-count)).map(row-index => {\n    let start = row-index * column-count
+  let row-shares = range(0, calc.quo(data.len(), column-count)).map(row-index => {
+    let start = row-index * column-count
     let widths = data.slice(start, start + column-count).map(cell => measure(cell).width)
     let row-width = total-of(widths)
     assert(row-width > 0pt, message: "Every measured table row must contain measurable content.")
