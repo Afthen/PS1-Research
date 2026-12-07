@@ -9,6 +9,8 @@
 **Audience:** Project Study 1 proposal-defense panel.  
 **Use:** Presenter cues and challenge navigation; do not read verbatim or claim author comprehension on behalf of the team.
 
+**Visual direction:** The revised deck is black-on-white with minimal text. Slides are visual anchors, not a script; the presenter supplies the explanation. Keep the full technical reasoning and caveats in these notes.
+
 ## Source synchronization
 
 The manuscript and presentation import the same canonical Typst definitions from `research/research-contract.typ` for the proposal-level facts that must not drift: feedstock scope, independent variable, primary/secondary outcomes, energy-input boundary, expander candidate wording, and budget bounds. Change those shared definitions when the approved research contract changes; both PDFs then recompile from the same commit. Narrative explanations, citations, slide layout, and presenter cues remain separately authored and still require editorial review. Editing an arbitrary manuscript paragraph does not automatically rewrite slide narrative.
@@ -36,7 +38,7 @@ Say that the project asks whether the actual WCO temperature immediately before 
 Acknowledge that WCO preheating, atomization, waste-oil boiler operation, and steam-power architectures are prior art. The contribution is the controlled raw-WCO atomizer-inlet-temperature / directly measured shaft-power relationship in the specific proposed configuration, with synchronized all-input energy accounting. Do not claim first-ever, national absence, or novelty of the integrated architecture. Restricted or inaccessible prior-art records remain limitations, not proof of absence.
 
 ### 3 — Follow the energy conversion to the shaft (0:55)
-Walk left-to-right through feedstock preparation, fuel conditioning/metering, atomization/combustion, boiler, expander, and mechanical brake. Clarify that this is a functional proposal, not a purchased or available apparatus. A small single-cylinder reciprocating steam engine with reaction-arm brake/dynamometer is the leading candidate in the proposal; an impulse turbine remains conditional. Do not freeze a model or rating.
+Walk through the six-stage sequence shown on the slide: WCO → fuel conditioning/metering → burner/atomization → boiler → expander → mechanical shaft. Clarify that this is a functional proposal, not a purchased or available apparatus. A small single-cylinder reciprocating steam engine with reaction-arm brake/dynamometer is the leading candidate in the proposal; an impulse turbine remains conditional. Do not freeze a model or rating.
 
 ### 4 — Change one factor; map the response (1:00)
 The sole independent variable is measured bulk WCO temperature immediately upstream of the atomizer. T1–T3 are not numerical setpoints yet: select feasible levels after characterization, non-ignition circuit validation, sensor uncertainty, and safety review. Keep the same traceable batch, target mass flow, combustion-air condition, burner/atomizer arrangement, approved expander-inlet state target, common brake-load sequence, and steady-state rules. The brake-load sequence is a common operating map, not a second independent factor. Independent runs are separate startup–steady-state–shutdown cycles after documented reset; time samples within a run are not replicates.
