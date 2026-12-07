@@ -38,7 +38,7 @@
   #v(15pt)
 ]
 
-// 01 — 0:10
+// 01 — 0:05
 #align(center)[
   #v(48pt)
   #kicker("PROJECT STUDY 1  ·  9 DECEMBER 2026")
@@ -101,7 +101,7 @@
 
 #pagebreak()
 
-// 03 — 0:45
+// 03 — 0:30
 #slide-head("02  /  PRIOR ART & GAP", "The gap is narrower than “can WCO burn?”")
 #v(20pt)
 #align(center)[
@@ -130,11 +130,11 @@
 )
 #v(12pt)
 #align(center)[#text(size: 11pt)[No first-ever or integrated-architecture novelty claim.]]
-#foot("03", "NEIL · MEMBER 2")
+#foot("03", "IMAN · MEMBER 1")
 
 #pagebreak()
 
-// 04 — 0:50
+// 04 — 0:45
 #slide-head("03  /  THE SYSTEM", "Follow the energy to the shaft.")
 #v(36pt)
 #v(36pt)
@@ -180,7 +180,7 @@
 
 #pagebreak()
 
-// 05 — 0:55
+// 05 — 0:50
 #slide-head("04  /  EXPERIMENTAL LOGIC", "Change one factor. Measure the response.")
 #v(20pt)
 #align(center)[
@@ -223,15 +223,15 @@
 )
 #v(12pt)
 #align(center)[#text(size: 10pt)[Feasible levels follow characterization, circuit validation, uncertainty review, and safety approval.]]
-#foot("05", "MALGAPO · MEMBER 4")
+#foot("05", "ERNEST · MEMBER 3")
 
 #pagebreak()
 
-// 06 — 0:55
+// 06 — 0:35
 #slide-head("05  /  MEASUREMENT", "Measure output; account for every input.")
 #v(25pt)
 #align(center)[
-  #kicker("ERNEST  /  MECHANICAL SHAFT POWER")
+  #kicker("DIRECT MECHANICAL OUTPUT")
   #v(10pt)
   $P_b = tau omega$
   #v(6pt)
@@ -241,19 +241,19 @@
 #rule()
 #v(20pt)
 #align(center)[
-  #kicker("MALGAPO  /  SYSTEM-INPUT-TO-SHAFT EFFICIENCY")
+  #kicker("ERNEST  /  SHAFT-POWER MEASUREMENT")
   #v(10pt)
-  $eta_"sys" = P_b / dot(E)_"in"$
+  $P_b = tau omega$
   #v(8pt)
-  #text(size: 13pt)[Fuel · auxiliary electricity · external heat]
+  #text(size: 13pt)[Calibrated torque × measured rotational speed]
 ]
 #v(17pt)
-#align(center)[#text(size: 11pt)[Synchronized over the same accepted steady-state interval · count each input once]]
-#foot("06", "ERNEST → MALGAPO · MEMBERS 3–4")
+#align(center)[#text(size: 11pt)[Direct shaft output · measured at the expander brake/dynamometer]]
+#foot("06", "ERNEST · MEMBER 3")
 
 #pagebreak()
 
-// 07 — 0:30
+// 07 — 0:55
 #slide-head("06  /  LIMITS & HOLDPOINTS", "What remains to be established.")
 #v(15pt)
 #grid(
@@ -285,23 +285,26 @@
 #v(12pt)
 #align(center)[#text(size: 12pt)[No fabrication or firing before qualified clearance.]]
 #align(center)[#text(size: 11pt)[Budget ceiling: #budget_ceiling · base-case target: #base_case_target]]
-#foot("07", "IMAN · MEMBER 1")
+#foot("07", "MALGAPO · MEMBER 4")
 
 #pagebreak()
 
-// 08 — 0:15
+// 08 — 0:40
 #align(center)[
   #v(68pt)
-  #text(size: 31pt, weight: "bold")[
-    One WCO batch.\
-    One temperature variable.\
-    Measured shaft-power maps.
+  #text(size: 29pt, weight: "bold")[
+    Count every input once.\
+    Compare synchronized output.\
+    Report the measured boundary.
   ]
   #v(30pt)
   #rule()
   #v(22pt)
-  #text(size: 25pt, weight: "bold")[Questions?]
+  #text(size: 22pt, weight: "bold")[$eta_"sys" = P_b / dot(E)_"in"$]
   #v(18pt)
-  #text(size: 11pt)[Proposal only · not yet commissioned or experimentally validated]
+  #text(size: 11pt)[Fuel · auxiliary electricity · external heat · each counted once]\
+  #v(8pt)
+  #text(size: 17pt, weight: "bold")[Questions?]\
+  #text(size: 10pt)[Proposal only · not yet commissioned or experimentally validated]
 ]
-#foot("08", "IMAN · MEMBER 1")
+#foot("08", "MALGAPO · MEMBER 4")
