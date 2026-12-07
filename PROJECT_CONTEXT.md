@@ -4,21 +4,21 @@
 
 **Last reconciled:** 2026-12-07  
 **Repository:** [Afthen/PS1-Research](https://github.com/Afthen/PS1-Research)  
-**Permanent development branch:** `main` — sole authoritative research and development source; current head `58a10fc7be7d7016253acf6f33212377886b48a2`. Temporary work branches are isolated review artifacts, not parallel permanent sources. The legacy `research-hardening` ref is retained as a migration/provenance source pending separately authorized retirement.
+**Permanent development branch:** `main` — sole authoritative research and development source; current head `0e9c88699286b556d32f9c0c3c4cd6e62dcbe321`. Temporary work branches are isolated review artifacts, not parallel permanent sources. Eleven legacy refs have their exact heads preserved in main ancestry by PR #73; deletion is pending a GitHub delete-ref capability. `typst-preview` remains the generated-output branch.
 **Baseline consolidation PR:** [PR #1 — merged](https://github.com/Afthen/PS1-Research/pull/1)  
-**PR state at last inspection:** PR #66 squash-merged 31 non-workflow content paths into `main` at `58a10fc7be7d7016253acf6f33212377886b48a2`; the divergent historical commit graph was not imported. PRs #48 and #63 previously integrated E-12 governance and dashboard corrections into `main`; PRs #55, #58, and #61 previously integrated defense, context, and branch-audit work into the former `research-hardening` source. The Typst workflow remains a separately approval-gated change.
+**PR state at last inspection:** PR #66 integrated 31 non-workflow content paths into `main`; PRs #70 and #72 migrated Typst preview publication and isolated publisher write permission; PR #73 merged a tree-identical history-retention anchor with the eleven legacy heads and the preview snapshot as additional ancestry. PR #73 merge commit: `0e9c88699286b556d32f9c0c3c4cd6e62dcbe321`. The old refs remain visible pending ref deletion; no source files changed in PR #73.
 **Merged baseline commit:** `55e6ad89fb5f1910f91196f1d268c1bac5e34870`
 
 ---
 
 ## Current branch consolidation — 7 December 2026
 
-- **Permanent source:** `main` is the sole permanent development and research branch, currently at `58a10fc7be7d7016253acf6f33212377886b48a2`.
-- **Content migration:** PR #66 squash-merged 31 non-workflow paths into `main` at `58a10fc7be7d7016253acf6f33212377886b48a2`. The current manuscript blob `07aeacd9431dc54432f56805ab3a38220694cc7b` is byte-identical to the source compiled in Typst 0.15.1 run [47669085327](https://github.com/Afthen/PS1-Research/actions/runs/47669085327); PR-head CI run [47716297886](https://github.com/Afthen/PS1-Research/actions/runs/47716297886) also passed. The divergent historical commit graph was not merged wholesale.
-- **Commit-graph caveat:** At PR #67 closeout, GitHub's `main...research-hardening` comparison reported 3,038 commits ahead / 17 behind / 32 merge-base paths because the branches have divergent ancestry and the content PR was squash-merged. These values are a commit-graph snapshot, not a current tree-content diff; see the path-by-path matrix.
-- **Governance:** `AGENTS.md` and derived `CORE_RULES.md` remain unchanged and authoritative on `main`.
-- **Workflow:** `.github/workflows/typst.yml` remains unchanged; its preview-publishing condition still names `research-hardening`. A workflow migration requires separate explicit I-10 approval.
-- **Legacy refs:** all twelve pre-existing non-main refs remain preserved. GitHub automatically removed the temporary `consolidation/main-only` and `consolidation/post-merge-reconcile` PR source branches after their merges; no pre-existing legacy branch or tag has been deleted, force-updated, or rewritten. Exact refs and dispositions are in `quality/branch-reconciliation.md`.
+- **Permanent source:** `main` is the sole permanent development and research branch, currently at `0e9c88699286b556d32f9c0c3c4cd6e62dcbe321`.
+- **Content migration:** PR #66 integrated 31 non-workflow paths into main. PRs #70 and #72 moved Typst preview publishing to main and isolated write permission to the main-only publisher job.
+- **History retention:** PR #73 merged a tree-identical archive anchor at `8b1f77c7771f1ab250cd19e38dffc6bead0f09a2` through merge commit `0e9c88699286b556d32f9c0c3c4cd6e62dcbe321`. The archive anchor retains the exact heads of the eleven legacy refs plus `typst-preview` as additional parents. All twelve heads compare as ancestors of main (`ahead_by=0`, zero file changes).
+- **Remaining refs:** the eleven legacy branch names still exist because the available GitHub connection has no branch-ref deletion operation. Their history is safely retained; delete the refs when an interface with delete-ref capability is available. `typst-preview` remains intentionally live as generated output and is not a source branch.
+- **Generated PDF:** [preview PDF](https://github.com/Afthen/PS1-Research/blob/typst-preview/revised_proposal.pdf) is produced by the main-only publisher from the exact main source SHA. Do not merge the PDF into the source tree or hand-edit the output branch.
+- **Governance:** `AGENTS.md` and derived `CORE_RULES.md` remain unchanged and authoritative on main.
 - **Research gates:** researcher receipt/comprehension, institutional format approval, manuscript visual review, external facility access, budget feasibility, physical apparatus safety, calibration, fabrication, and experimental validation remain independent and open where not otherwise evidenced.
 
 ## Historical reconciliation — 7 December 2026 (pre-consolidation)
