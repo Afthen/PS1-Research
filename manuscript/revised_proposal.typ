@@ -409,7 +409,7 @@ The actual laboratory methods, applicable standards, test temperatures, and inst
 
 The proposed system will comprise the following functional stages: (1) WCO storage and conditioning for settling, filtration, and dehydration; (2) controlled preheating and fuel delivery; (3) a burner and atomizer with controlled combustion-air supply and ignition; (4) a boiler/steam generator that transfers combustion heat to water; (5) a steam expander, either a reciprocating engine or a turbine selected after facility and engineering review; and (6) a brake or dynamometer that applies load and measures shaft torque and speed. The final useful output is mechanical power at the expander shaft. No electrical generator is included.
 
-Figure 1 presents the original functional synthesis and measurement boundary. The cited literature supplies measurement-method precedents; the schematic does not reproduce a published apparatus drawing and does not imply that the proposed system has been fabricated.
+Figure 1 presents the original functional synthesis of the process flow and measurement boundary. The cited literature supplies measurement-method precedents; the schematic does not reproduce a published apparatus drawing and does not imply that the proposed system has been fabricated.
 
 #figure(
   image("/manuscript/figures/proposed-system-schematic.svg", width: 100%),
