@@ -13,8 +13,14 @@
   header: context align(right)[#text(size: 12pt, fill: luma(100))[PROJECT STUDY 1 | REVISED PROPOSAL]],
   footer: context align(center)[#text(size: 12pt)[#counter(page).display("1")]],
 )
-// Typst text.spacing controls word spacing, not line spacing; retain normal word spacing.
-#set text(font: "Arial", size: 12pt, lang: "en", hyphenate: false, spacing: 100%, top-edge: "ascender", bottom-edge: "descender")
+// Measure the actual capital-I cap-height in the active Arial Narrow 12 pt style.
+// Use that measured length as the absolute word-space width; do not approximate it with em.
+#let cap_i_word_spacing = context {
+  let cap_i = measure(text(top-edge: "cap-height", bottom-edge: "baseline")[I]).height
+  assert(cap_i > 0pt, message: "Capital-I word-spacing measurement must be positive.")
+  cap_i
+}
+#set text(font: "Arial", size: 12pt, lang: "en", hyphenate: false, spacing: cap_i_word_spacing, top-edge: "ascender", bottom-edge: "descender")
 // Keep equation text at the same nominal 12 pt size as the Arial Narrow body font.
 // Fractions are forced to display style so numerator and denominator are not compressed.
 #show math.equation: set text(font: "New Computer Modern Math", size: 12pt)
