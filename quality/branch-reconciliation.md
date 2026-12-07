@@ -2,32 +2,33 @@
 
 **Repository:** Afthen/PS1-Research  
 **Permanent development branch:** `main`  
-**Current main head at this inventory snapshot:** `c0b10cc7b8d5c9a67e8ec21d0a1bd6ea42f434f0`  
+**Main head at the start of this post-retirement inventory reconciliation:** `f268a77e16f9a20e37f66f0153ab59aef77882f4`  
 **History-retention PR:** [#73](https://github.com/Afthen/PS1-Research/pull/73), merged with a merge commit at `abb480a57e7600389f186cf896a0ff5c6add4d15`.  
 **Archive anchor:** `8b1f77c7771f1ab250cd19e38dffc6bead0f09a2`, whose tree is identical to the pre-merge main tree `d26a262efca33a72b2b23e259df8758976445f37`.
 
 ## Current disposition
 
-- `main` is the sole permanent development and research source. Its current exact head is `c0b10cc7b8d5c9a67e8ec21d0a1bd6ea42f434f0`.
+- `main` is the sole permanent development and research source. It was at `f268a77e16f9a20e37f66f0153ab59aef77882f4` when the post-retirement inventory reconciliation began.
 - `typst-preview` is the generated-output branch, not a development source; its current exact head is `c88fd877f3cea94b2049ae77a31fc799b669960b`.
 - Eleven legacy development/documentation refs were retired after their heads were preserved through PR #73; their historical heads remain reachable in main ancestry. PRs #82, #84, #87, and #89 are merged. The temporary refs associated with #87/#89 are no longer live.
-- Two other temporary refs remain live and are not permanent development sources: `coursework/grouped-pdf-submissions` at `be2e727ceb06099a431b6e5bbf484b595b613e9c`, and `docs/recursive-plan-hierarchy` at `1e3ebd484a77f8258d12c00feb3791c9b06f7481`. Their work is superseded/integrated; deletion remains a separate I-10 owner-approval action and neither ref is deleted by this candidate.
-- PR #107 merged at `1bb3cd5c7cdbee5c23d889563025cb6b70322bf0`; PR #112 merged at `c0b10cc7b8d5c9a67e8ec21d0a1bd6ea42f434f0`. Draft PR [#114](https://github.com/Afthen/PS1-Research/pull/114) is the only open PR; queue #47 has no active integration candidate.
+- The superseded temporary refs `coursework/grouped-pdf-submissions` (`be2e727ceb06099a431b6e5bbf484b595b613e9c`) and `docs/recursive-plan-hierarchy` (`1e3ebd484a77f8258d12c00feb3791c9b06f7481`) were deleted by the owner after direct authorization. A fresh GitHub branch listing confirms neither ref remains live; their exact former heads are retained here as historical provenance.
+- PR #107 merged at `1bb3cd5c7cdbee5c23d889563025cb6b70322bf0`; PR #112 merged at `c0b10cc7b8d5c9a67e8ec21d0a1bd6ea42f434f0`; PR #114 merged at `f268a77e16f9a20e37f66f0153ab59aef77882f4`. The post-retirement reconciliation is tracked by candidate [#115](https://github.com/Afthen/PS1-Research/issues/115).
 - `typst-preview` remains output-only and must not be merged into `main`. Main publication run [#47805499298](https://github.com/Afthen/PS1-Research/actions/runs/47805499298) compiled and published from source commit `1bb3cd5c7cdbee5c23d889563025cb6b70322bf0`; the later PR #112 change was Markdown-only and did not trigger Typst publication.
 
-## Live ref inventory at this snapshot
+## Live ref inventory after owner-authorized retirement
 
 | Branch | Exact current head | Role / disposition |
 |---|---|---|
-| `main` | `c0b10cc7b8d5c9a67e8ec21d0a1bd6ea42f434f0` | Sole permanent development and research source. |
+| `main` | `f268a77e16f9a20e37f66f0153ab59aef77882f4` | Sole permanent development and research source at the start of this reconciliation. |
 | `typst-preview` | `c88fd877f3cea94b2049ae77a31fc799b669960b` | Generated PDF publication output; never a source branch. |
-| `coursework/grouped-pdf-submissions` | `be2e727ceb06099a431b6e5bbf484b595b613e9c` | Superseded temporary work ref associated with closed PR #102; retained pending separate owner authorization for deletion. |
-| `docs/recursive-plan-hierarchy` | `1e3ebd484a77f8258d12c00feb3791c9b06f7481` | Superseded temporary documentation ref with no open PR; retained pending separate owner authorization for deletion. |
+
 
 ## Historical branch-head inventory (preserved heads and dated dispositions)
 
 | Branch | Exact preserved head | Current disposition |
 |---|---|---|
+| `coursework/grouped-pdf-submissions` | `be2e727ceb06099a431b6e5bbf484b595b613e9c` | Superseded temporary work ref associated with closed PR #102; deleted by the owner after direct authorization, following PR #114 integration. No longer live. |
+| `docs/recursive-plan-hierarchy` | `1e3ebd484a77f8258d12c00feb3791c9b06f7481` | Superseded temporary documentation ref; deleted by the owner after direct authorization, following PR #114 integration. No longer live. |
 | `main` | `b3a46f75c77530e7f9a0d4a174b2974be8d7b4b7` | Main head at the earlier branch audit; subsequently advanced through later integrations. See the live-ref inventory above for the current head. |
 | `docs/post-merge-state-reconciliation` | `f16d718b26aa4f96097f8560854a62b5f0f3edfd` | Merged via PR #87 at `d382a8c491cf84136964bede4b8c5ef992ec073b`; its temporary ref has since been retired. |
 
@@ -64,5 +65,5 @@ PR #66 integrated 31 non-workflow paths from `research-hardening` into `main` at
 - [x] Publisher write permission isolated; PR #72.
 - [x] Eleven legacy branch heads and the preview snapshot retained in main ancestry; PR #73.
 - [x] Retire the eleven legacy branch refs; their heads remain preserved in main ancestry.
-- [ ] Retire the two remaining superseded temporary refs (`coursework/grouped-pdf-submissions`, `docs/recursive-plan-hierarchy`) only after separate direct owner authorization under I-10.
+- [x] Retire the two superseded temporary refs (`coursework/grouped-pdf-submissions`, `docs/recursive-plan-hierarchy`) after direct owner authorization; a fresh GitHub branch listing confirms both refs are absent.
 - [x] Retain `typst-preview` as the live generated-PDF publication target.

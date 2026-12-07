@@ -7,7 +7,7 @@
 | Item | Current state |
 |---|---|
 | Permanent source branch | `main` — sole authoritative development branch |
-| Branch/ref inventory | `main` is the sole permanent source; `typst-preview` is generated output. Two additional temporary refs remain live pending separate owner authorization: `coursework/grouped-pdf-submissions` and `docs/recursive-plan-hierarchy`. Eleven legacy refs are retired with heads preserved by PR #73. Current exact heads and dispositions are recorded in [branch reconciliation](quality/branch-reconciliation.md) and candidate [#113](https://github.com/Afthen/PS1-Research/issues/113). |
+| Branch/ref inventory | `main` is the sole permanent source; `typst-preview` is generated output. These are the only two live refs. The superseded temporary refs `coursework/grouped-pdf-submissions` and `docs/recursive-plan-hierarchy` were deleted by the owner after authorization; their exact former heads remain recorded as historical provenance. Eleven earlier legacy refs are also retired with heads preserved by PR #73. See [branch reconciliation](quality/branch-reconciliation.md) and post-retirement candidate [#115](https://github.com/Afthen/PS1-Research/issues/115). |
 | Live work queue | [Canonical E-12 integration queue (#47)](https://github.com/Afthen/PS1-Research/issues/47) |
 | Consolidation | [PR #66](https://github.com/Afthen/PS1-Research/pull/66) integrated 31 non-workflow paths; [PR #73](https://github.com/Afthen/PS1-Research/pull/73) retained legacy history without changing the main tree |
 | Branch policy / inventory | [Branch reconciliation](quality/branch-reconciliation.md) · [Path matrix](quality/branch-consolidation-matrix.md) |
