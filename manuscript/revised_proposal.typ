@@ -24,7 +24,7 @@
   let capital_o_height = measure(text(top-edge: "cap-height", bottom-edge: "baseline")[O]).height
   assert(small_o_width > 0pt, message: "Lowercase-o word spacing must be positive.")
   assert(small_o_height > 0pt, message: "Lowercase-o x-height must be positive.")
-  assert(capital_o_height > small_o_height, message: "Capital-O cap height must exceed lowercase-o x-height.")
+  assert(capital_o_height > small_o_height, message: "Font metric comparison failed: x-height=" + repr(small_o_height) + ", cap-height=" + repr(capital_o_height) + ".")
   set text(spacing: small_o_width)
   set par(justify: false, leading: small_o_height, spacing: capital_o_height, first-line-indent: 1.15em)
   document
