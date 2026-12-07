@@ -9,13 +9,20 @@ on:
       - 'presentation/**'
       - 'research/**'
       - 'scripts/check-typst.sh'
+      - 'scripts/generate-coursework.py'
+      - 'coursework/**'
       - '.github/workflows/typst.yml'
   push:
     branches:
       - '**'
     paths:
       - '**.typ'
+      - 'manuscript/**'
+      - 'presentation/**'
+      - 'research/**'
+      - 'coursework/**'
       - 'scripts/check-typst.sh'
+      - 'scripts/generate-coursework.py'
       - '.github/workflows/typst.yml'
   workflow_dispatch:
 
@@ -74,7 +81,7 @@ jobs:
           name: typst-pdfs
           path: ${{ runner.temp }}/ps1-research-typst/
 
-      - name: Publish manuscript and defense PDFs to the GitHub preview branch
+      - name: Publish manuscript, defense, and coursework PDFs to the GitHub preview branch
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           SOURCE_SHA: ${{ github.sha }}
@@ -83,13 +90,19 @@ jobs:
           preview_dir="${RUNNER_TEMP}/typst-preview"
           manuscript_pdf="${RUNNER_TEMP}/ps1-research-typst/manuscript/revised_proposal.pdf"
           presentation_pdf="${RUNNER_TEMP}/ps1-research-typst/presentation/defense.pdf"
+          coursework_dir="${RUNNER_TEMP}/ps1-research-typst/coursework"
           test -s "$manuscript_pdf"
           test -s "$presentation_pdf"
+          for pdf in gantt chapters-i-iii introduction theoretical-framework conceptual-framework; do
+            test -s "$coursework_dir/$pdf.pdf"
+          done
           git worktree add --detach "$preview_dir" HEAD
           git -C "$preview_dir" switch --orphan typst-preview
           git -C "$preview_dir" clean -fdx
           cp "$manuscript_pdf" "$preview_dir/revised_proposal.pdf"
           cp "$presentation_pdf" "$preview_dir/defense.pdf"
+          mkdir -p "$preview_dir/coursework"
+          cp "$coursework_dir/"*.pdf "$preview_dir/coursework/"
           cat > "$preview_dir/README.md" <<EOF
           # Latest Typst document previews
 
@@ -99,10 +112,12 @@ jobs:
           - Source commit: $SOURCE_SHA
           - Manuscript source: [manuscript/revised_proposal.typ](https://github.com/$GITHUB_REPOSITORY/blob/$SOURCE_SHA/manuscript/revised_proposal.typ)
           - Presentation source: [presentation/defense.typ](https://github.com/$GITHUB_REPOSITORY/blob/$SOURCE_SHA/presentation/defense.typ)
+          - Coursework source: [coursework/gantt.typ](https://github.com/$GITHUB_REPOSITORY/blob/$SOURCE_SHA/coursework/gantt.typ), [Activity 2](https://github.com/$GITHUB_REPOSITORY/blob/$SOURCE_SHA/coursework/activity-2-team-roles.md), and [Activity 3](https://github.com/$GITHUB_REPOSITORY/blob/$SOURCE_SHA/coursework/activity-3-prototype-validation.md)
+          - Source-synchronized coursework PDFs: `coursework/gantt.pdf`, `coursework/chapters-i-iii.pdf`, `coursework/introduction.pdf`, `coursework/theoretical-framework.pdf`, and `coursework/conceptual-framework.pdf`
           - Shared research contract: [research/research-contract.typ](https://github.com/$GITHUB_REPOSITORY/blob/$SOURCE_SHA/research/research-contract.typ)
           - Build workflow: [Typst CI](https://github.com/$GITHUB_REPOSITORY/actions/workflows/typst.yml)
           EOF
-          git -C "$preview_dir" add README.md revised_proposal.pdf defense.pdf
+          git -C "$preview_dir" add README.md revised_proposal.pdf defense.pdf coursework
           git -C "$preview_dir" -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -m "Publish proposal PDF for in-GitHub preview"
           git -C "$preview_dir" push "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" HEAD:refs/heads/typst-preview --force
           echo "Manuscript preview: https://github.com/${GITHUB_REPOSITORY}/blob/typst-preview/revised_proposal.pdf" >> "$GITHUB_STEP_SUMMARY"

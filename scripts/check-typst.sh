@@ -5,6 +5,12 @@ set -euo pipefail
 repo_root="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 output_root="${TYPST_OUTPUT_DIR:-${RUNNER_TEMP:-${TMPDIR:-/tmp}}/ps1-research-typst}"
 
+python3 "$repo_root/scripts/generate-coursework.py" \\
+  --source "$repo_root/manuscript/revised_proposal.typ" \\
+  --gantt-template "$repo_root/coursework/gantt.typ" \\
+  --output-dir "$repo_root/build/coursework" \\
+  --source-commit "${GITHUB_SHA:-local}"
+
 mapfile -d '' sources < <(
   find "$repo_root" -type f -name '*.typ' \
     -not -path "$repo_root/.git/*" \
@@ -14,7 +20,7 @@ mapfile -d '' sources < <(
 )
 
 if (( ${#sources[@]} == 0 )); then
-  echo "::error::No .typ source files found."
+  echo "::error::No standalone .typ source files found."
   exit 1
 fi
 
@@ -53,8 +59,31 @@ for source in "${sources[@]}"; do
 
   echo "::group::Compile $relative"
   typst compile --font-path "$repo_root/fonts/Arial Narrow" --root "$repo_root" "$source" "$output"
+  test -s "$output"
   echo "Compiled: $output"
   echo "::endgroup::"
 done
 
-echo "All Typst sources compiled successfully."
+for source in "$repo_root"/build/coursework/*.typ; do
+  name="$(basename "$source" .typ)"
+  output="$output_root/coursework/$name.pdf"
+  mkdir -p "$(dirname "$output")"
+  echo "::group::Compile generated coursework/$name.typ"
+  typst compile --font-path "$repo_root/fonts/Arial Narrow" --root "$repo_root" "$source" "$output"
+  test -s "$output"
+  echo "Compiled: $output"
+  echo "::endgroup::"
+done
+
+for required in \
+  manuscript/revised_proposal.pdf \
+  presentation/defense.pdf \
+  coursework/gantt.pdf \
+  coursework/chapters-i-iii.pdf \
+  coursework/introduction.pdf \
+  coursework/theoretical-framework.pdf \
+  coursework/conceptual-framework.pdf; do
+  test -s "$output_root/$required" || { echo "::error::Missing or empty required PDF: $required"; exit 1; }
+done
+
+echo "All manuscript, presentation, Gantt, and source-synchronized coursework PDFs compiled successfully."
