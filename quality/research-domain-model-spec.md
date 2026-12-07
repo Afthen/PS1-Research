@@ -94,7 +94,7 @@ Relationships are explicit records with their own identity, provenance, and stat
 
 | Relationship | Directional meaning |
 |---|---|
-| `supports` | Evidence/source supports a claim within stated scope and limitations |
+| `supports` | An evidence/source node supports a claim, requirement, entity, or design decision within stated scope and limitations |
 | `contradicts` | Evidence/source conflicts with a claim or another evidence item |
 | `derived_from` | Entity/value was derived from one or more identified inputs |
 | `measures` | A measurement requirement or instrument measures a defined quantity at a defined plane |
@@ -129,7 +129,7 @@ Keep lifecycle and epistemic state in separate fields; never overload one status
 - **Lifecycle:** draft, proposed, approved, active, completed, superseded, withdrawn.
 - **Knowledge/evidence:** known, assumed, unresolved, unknown, inaccessible, derived, measured, verified, contradicted, not_applicable.
 
-A node can be proposed but unresolved, or measured but not independently verified. These are not contradictions. Domain-specific state transitions must be explicit; for example, an instrument requirement does not become an actual selected instrument merely because it has a model field.
+A node can be proposed but unresolved, or measured but not independently verified. These are not contradictions. A node cannot be marked verified when every supporting provenance record is inaccessible or otherwise incapable of substantiating the assertion. Domain-specific state transitions must be explicit; for example, an instrument requirement does not become an actual selected instrument merely because it has a model field.
 
 ## 7. Quantities, equations, and engineering semantics
 
