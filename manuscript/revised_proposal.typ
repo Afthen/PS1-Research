@@ -22,7 +22,7 @@
 #show math.equation: set text(font: "New Computer Modern Math", size: 12.056pt)
 #show math.frac: it => math.display(it)
 #set par(justify: false, leading: 0.15em, spacing: 0.65em, first-line-indent: 1.15em)
-#set heading(numbering: none, above: 0.7em, below: 0.5em)
+#set heading(numbering: none)
 #show heading.where(level: 1): set text(size: 12pt, weight: "bold")
 #show heading.where(level: 2): set text(size: 12pt, weight: "bold")
 #show heading.where(level: 3): set text(size: 12pt, weight: "bold", style: "italic")
@@ -411,6 +411,7 @@ Oil from households, unrelated restaurants, engine-oil sources, mineral-oil sour
 6. *Characterization.* Determine the properties listed below before the experimental temperature levels are finalized.
 
 === Feedstock Properties to Be Characterized
+#v(0.5em)
 
 #table(
   columns: (0.9fr, 1.3fr, 1.8fr),
@@ -449,6 +450,7 @@ The fuel-energy boundary will include the measured WCO chemical-energy input and
 For any external thermal source, quantify the net energy transferred across the boundary rather than relying on supply temperature or equipment rating alone. For feedwater heated by an external thermal utility, use a calibrated heat meter or calculate the heat delivered from the measured feedwater mass flow and enthalpy rise across the external heater, with synchronized pressure/temperature measurements and the feedwater state measured immediately before heating: $dot(Q)_("ext") = dot(m)_("fw") (h_("after") - h_("before"))$. For an indirect steam/thermal-utility heater, the utility-side balance may instead be used: $dot(Q)_("ext") = dot(m)_("u") (h_("supply") - h_("return"))$, with the return/condensate state measured. Use only one side of a given heat transfer; do not add both the receiving-stream enthalpy rise and the utility-side enthalpy drop. If the external heater is electrically powered and its measured real electrical consumption is already included in the external auxiliary-power sum, count that electrical input once and do not also add the same heater's process-side heat duty to $dot(Q)_("ext")$. For auxiliary steam injected directly into the process, measure its incoming mass flow and thermodynamic state and include its mass and enthalpy consistently in the same boundary balance relative to a declared reference state; do not count the same stream again as a separate heat rate. Synchronize this measurement with the brake-power, fuel, and auxiliary-power window. If the net thermal input cannot be quantified by a suitable heat meter or measured flow/state data, do not use that configuration when reporting total-input-to-shaft efficiency.
 
 == Variables and Operational Measurements
+#v(0.5em)
 
 #table(
   columns: (0.7fr, 0.9fr, 2.4fr),
@@ -477,6 +479,7 @@ For any external thermal source, quantify the net energy transferred across the 
 )
 
 == Research Instruments
+#v(0.5em)
 
 #table(
   columns: (1fr, 1.1fr, 1.9fr),
