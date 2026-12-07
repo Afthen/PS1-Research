@@ -10,7 +10,7 @@
 
 - `main` is the sole permanent development and research source; its base at the start of this reconciliation PR was `b3a46f75c77530e7f9a0d4a174b2974be8d7b4b7`.
 - PR #73 preserved the eleven legacy development/documentation heads and the then-current `typst-preview` snapshot as additional parents of the archive anchor. All twelve preserved heads remain reachable from `main`.
-- **Legacy ref retirement is complete:** the eleven legacy refs no longer appear. PR #82 and PR #84 were merged at `b3a46f75c77530e7f9a0d4a174b2974be8d7b4b7` and `03ca67c6d35feb69ed2e5220b9f65198f5985c4d`, respectively; their temporary review refs are no longer live. The current temporary review branches are `docs/post-merge-state-reconciliation` (Master Plan #85; [PR #87](https://github.com/Afthen/PS1-Research/pull/87) open) and `presentation/minimal-monochrome-defense-deck` (Master Plan #88; [PR #89](https://github.com/Afthen/PS1-Research/pull/89) open, stacked on PR #87), both tracked in canonical queue #47. They are focused review refs, not permanent development sources. PR #89 targets the PR #87 branch as a stacked child and must be integrated after its parent.
+- **Legacy ref retirement is complete:** the eleven legacy refs no longer appear. PR #82 and PR #84 were merged at `b3a46f75c77530e7f9a0d4a174b2974be8d7b4b7` and `03ca67c6d35feb69ed2e5220b9f65198f5985c4d`. PR #87 then merged at `d382a8c491cf84136964bede4b8c5ef992ec073b`, followed by its stacked child PR #89 at `4edc157ab37fd60789c67738bbf419f1db7f71ae`. Both temporary review refs remain present as merged refs pending separate cleanup. They are not permanent development sources.
 - `typst-preview` remains the only generated-output branch. It is not a development source and must not be merged into `main`. Main push run [47731148615](https://github.com/Afthen/PS1-Research/actions/runs/47731148615) published both PDFs from source commit `f959b8de3f620f04de24e9ce65ffd95f6ddc5f8f`; the preview README and both PDF objects were fetched and verified.
 
 ## Historical branch-head inventory (refs retired unless marked live)
@@ -18,7 +18,7 @@
 | Branch | Exact preserved head | Current disposition |
 |---|---|---|
 | `main` | `b3a46f75c77530e7f9a0d4a174b2974be8d7b4b7` | Sole permanent development source; current head at this audit. |
-| `docs/post-merge-state-reconciliation` | See exact current head in canonical queue [#47](https://github.com/Afthen/PS1-Research/issues/47) | Temporary documentation-review branch for Master Plan #85; PR not yet opened. |
+| `docs/post-merge-state-reconciliation` | `f16d718b26aa4f96097f8560854a62b5f0f3edfd` | Merged via PR #87 at `d382a8c491cf84136964bede4b8c5ef992ec073b`; temporary ref retained pending cleanup. |
 
 | `research-hardening` | `753490bb1394fd19476c86b770b9208629811a78` | Legacy consolidation source; content migrated by PR #66; history retained in PR #73. Ref retired; exact head remains reachable in main ancestry. |
 | `defense-ready-chapters-123` | `e6fdb31e0610ec35c15b8da2c7da17e7a2273405` | Defense source integrated into prior lineage; history retained in PR #73. Ref retired; exact head remains reachable in main ancestry. |
