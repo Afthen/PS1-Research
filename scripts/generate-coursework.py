@@ -142,11 +142,9 @@ def main() -> None:
     parser.add_argument("--schedule", type=Path, required=True)
     parser.add_argument("--research-contract", type=Path, required=True)
     parser.add_argument("--output-dir", type=Path, required=True)
-    parser.add_argument("--source-commit", default="local")
     args = parser.parse_args()
 
     source = args.source.read_text(encoding="utf-8")
-    commit = args.source_commit if re.fullmatch(r"[0-9a-f]{40}", args.source_commit) else "uncommitted-local-build"
 
     chapter_i = unique_index(source, "#align(center)[#heading(level: 1, numbering: none)[CHAPTER I:", "Chapter I")
     chapter_ii = unique_index(source, "#align(center)[#heading(level: 1, numbering: none)[CHAPTER II:", "Chapter II")
@@ -196,15 +194,13 @@ def main() -> None:
     for stale_source in args.output_dir.glob("*.typ"):
         stale_source.unlink()
 
-    preamble = f'''// Generated from manuscript/revised_proposal.typ. Do not edit this build output.
+    preamble = '''// Generated classroom document layout.
 #import "../../research/research-contract.typ": *
-#let source_commit = "{commit}"
 #set page(
   paper: "a4",
   margin: 18mm,
   numbering: "1",
-  header: context align(right)[#text(size: 8pt, fill: luma(90))[PROJECT STUDY 1 | SOURCE-SYNCHRONIZED EXTRACT]],
-  footer: context align(center)[#text(size: 8pt)[Source commit: #source_commit · Page #counter(page).display("1")]],
+  footer: context align(center)[#text(size: 8pt)[Page #counter(page).display("1")]],
 )
 #set text(font: "Arial", size: 12pt, lang: "en", hyphenate: false, top-edge: "ascender", bottom-edge: "descender")
 #show math.equation: set text(font: "New Computer Modern Math", size: 12pt)
@@ -275,12 +271,11 @@ def main() -> None:
         raise SystemExit(f"Generated Typst source set mismatch: expected {sorted(expected_typst)}, got {sorted(generated_typst)}")
     for path in args.output_dir.glob("*.typ"):
         generated = path.read_text(encoding="utf-8")
-        # The classroom Gantt intentionally omits technical provenance from its visible page.
-        if path.name != "activity-1-gantt.typ" and commit not in generated:
-            raise SystemExit(f"Missing source provenance in {path.name}")
+        if "SOURCE-SYNCHRONIZED EXTRACT" in generated or "Source commit:" in generated or ("source" + "_commit") in generated:
+            raise SystemExit(f"Internal build metadata leaked into classroom output {path.name}")
         if "__TASK_ROWS__" in generated or "__SOURCE_COMMIT__" in generated:
             raise SystemExit(f"Unresolved generated token in {path.name}")
-    print(f"Generated seven grouped coursework PDFs from the manuscript, research contract, and Activity 3 template at {commit}.")
+    print("Generated seven classroom coursework documents.")
 
 
 if __name__ == "__main__":
