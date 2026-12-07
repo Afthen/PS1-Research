@@ -13,21 +13,35 @@
   header: context align(right)[#text(size: 12pt, fill: luma(100))[PROJECT STUDY 1 | REVISED PROPOSAL]],
   footer: none,
 )
-// Establish the intended face and size before measuring the capital-O word-space width.
+// Establish the intended face and size before measuring optical spacing.
 #set text(font: "Arial", size: 12pt, lang: "en", hyphenate: false, top-edge: "ascender", bottom-edge: "descender")
-// Typst set-rule arguments cannot consume contextual content directly. Measure in the
-// document show-rule context, then apply the resulting absolute length to the document.
+// Typst leading is the extra gap between line boxes, not the complete baseline distance.
+// Measure the actual lowercase-o and uppercase-O glyph bounds and lowercase-o advance in
+// the active embedded font. Explicit glyph bounds avoid using the full line box as a proxy.
 #show: document => context {
-  let capital_o_width = measure(text()[O]).width
-  assert(capital_o_width > 0pt, message: "Capital-O word-spacing measurement must be positive.")
-  set text(spacing: capital_o_width)
+  let small_o_width = measure(text()[o]).width
+  let small_o_height = measure({ set text(top-edge: "bounds", bottom-edge: "bounds"); [o] }).height
+  let capital_o_height = measure({ set text(top-edge: "bounds", bottom-edge: "bounds"); [O] }).height
+  let regular_ascender = measure({ set text(weight: "regular", top-edge: "ascender", bottom-edge: "baseline"); [H] }).height
+  let regular_descender = measure({ set text(weight: "regular", top-edge: "baseline", bottom-edge: "descender"); [g] }).height
+  assert(small_o_width > 0pt, message: "Lowercase-o word spacing must be positive.")
+  assert(small_o_height > 0pt, message: "Lowercase-o glyph height must be positive.")
+  assert(capital_o_height > small_o_height, message: "Uppercase-O glyph bounds must exceed lowercase-o glyph bounds.")
+  assert(regular_ascender > 0pt and regular_descender > 0pt, message: "Regular-font line edges must be positive.")
+  // Pin every weight to the regular face's measured line edges so bold table headings
+  // cannot collapse wrapped lines when the bold font file reports different metrics.
+  set text(
+    spacing: small_o_width,
+    top-edge: regular_ascender,
+    bottom-edge: -regular_descender,
+  )
+  set par(justify: false, leading: small_o_height, spacing: capital_o_height, first-line-indent: 1.15em)
   document
 }
-// Keep equation text at the same nominal 12 pt size as the Arial Narrow body font.
+// Keep equation text at the same nominal 12 pt size as the body font.
 // Fractions are forced to display style so numerator and denominator are not compressed.
 #show math.equation: set text(font: "New Computer Modern Math", size: 12pt)
 #show math.frac: it => math.display(it)
-#set par(justify: false, leading: 0.15em, spacing: 0.65em, first-line-indent: 1.15em)
 #set heading(numbering: none)
 #show heading.where(level: 1): set text(size: 12pt, weight: "bold")
 #show heading.where(level: 2): set text(size: 12pt, weight: "bold")
@@ -42,6 +56,90 @@
 )
 // Keep each table row intact across page breaks; repeated headers identify continuations.
 #set table.cell(breakable: false)
+
+// Select each table's column fractions by measuring complete table height, not by guessing.
+// The exhaustive search covers the feasible 2%-resolution simplex with every column >= 10%,
+// and includes both the prior ratio and equal-width baseline. This is the global minimum over
+// that declared finite candidate set, not a claim of a continuous mathematical optimum.
+// Row heights are measured directly; equal line counts are not assumed to minimize table height.
+#let measured-table(
+  column-count: 3,
+  baseline: (1, 1, 1),
+  stroke: none,
+  column-gutter: 1em,
+  row-gutter: 1em,
+  inset: (x: 2pt, y: 1pt),
+  align: left,
+  ..cells,
+) = context {
+  assert(column-count == 2 or column-count == 3, message: "Measured table optimizer supports two or three columns.")
+  assert(baseline.len() == column-count, message: "Baseline fraction count must match table columns.")
+  // Reapply the complete optical text metrics before measuring so the selected
+  // fractions minimize the actual final table in both the manuscript and generated extracts.
+  let small_o_width = measure(text()[o]).width
+  let small_o_height = measure({ set text(top-edge: "bounds", bottom-edge: "bounds"); [o] }).height
+  let capital_o_height = measure({ set text(top-edge: "bounds", bottom-edge: "bounds"); [O] }).height
+  let regular_ascender = measure({ set text(weight: "regular", top-edge: "ascender", bottom-edge: "baseline"); [H] }).height
+  let regular_descender = measure({ set text(weight: "regular", top-edge: "baseline", bottom-edge: "descender"); [g] }).height
+  assert(small_o_width > 0pt and small_o_height > 0pt and capital_o_height > small_o_height,
+    message: "Measured table optical metrics must be positive and correctly ordered.")
+  assert(regular_ascender > 0pt and regular_descender > 0pt,
+    message: "Measured table font line edges must be positive.")
+  set text(spacing: small_o_width, top-edge: regular_ascender, bottom-edge: -regular_descender)
+  set par(leading: small_o_height, spacing: capital_o_height)
+  let height-of = weights => measure(layout(size => rect(
+    width: 0pt,
+    height: measure(
+      table(
+        columns: weights.map(weight => weight * 1fr),
+        stroke: stroke,
+        column-gutter: column-gutter,
+        row-gutter: row-gutter,
+        inset: inset,
+        align: align,
+        ..cells,
+      ),
+      width: size.width,
+    ).height,
+  ))).height
+  // Construct the complete finite candidate set without mutable state.
+  let grid_candidates = if column-count == 2 {
+    range(5, 46).map(index => index * 2).map(first => (weights: (first, 100 - first)))
+  } else {
+    range(5, 41).map(index => index * 2).map(first =>
+      range(5, calc.floor((90 - first) / 2) + 1).map(index => index * 2).map(second =>
+        (weights: (first, second, 100 - first - second))
+      )
+    ).flatten()
+  }
+  let equal_weights = if column-count == 2 { (1, 1) } else { (1, 1, 1) }
+  let baseline_candidate = (weights: baseline)
+  let equal_candidate = (weights: equal_weights)
+  let candidates = (baseline_candidate, equal_candidate) + grid_candidates
+  // Fold over candidates, carrying the lowest measured whole-table height.
+  let (best_candidate, best_height) = candidates.fold(
+    (baseline_candidate, height-of(baseline)),
+    (best, candidate) => {
+      let candidate_height = height-of(candidate.weights)
+      if candidate_height < best.at(1) {
+        (candidate, candidate_height)
+      } else {
+        best
+      }
+    },
+  )
+  let best_weights = best_candidate.weights
+  assert(best_height > 0pt, message: "Measured table height must be positive.")
+  table(
+    columns: best_weights.map(weight => weight * 1fr),
+    stroke: stroke,
+    column-gutter: column-gutter,
+    row-gutter: row-gutter,
+    inset: inset,
+    align: align,
+    ..cells,
+  )
+}
 #set list(marker: "–", indent: 1.2em, body-indent: 0.45em)
 #set enum(numbering: "1.")
 
@@ -90,8 +188,13 @@ The researchers gratefully acknowledge the guidance of their project adviser and
 #pagebreak()
 
 #context {
-  let toc_word_space = measure(text(size: 10pt)[O]).width
+  let toc_word_space = measure(text(size: 10pt)[o]).width
+  let toc_o_height = measure({ set text(size: 10pt, top-edge: "bounds", bottom-edge: "bounds"); [o] }).height
+  let toc_O_height = measure({ set text(size: 10pt, top-edge: "bounds", bottom-edge: "bounds"); [O] }).height
+  assert(toc_word_space > 0pt and toc_o_height > 0pt and toc_O_height > toc_o_height,
+    message: "TOC optical spacing metrics must be positive and correctly ordered.")
   set text(size: 10pt, spacing: toc_word_space)
+  set par(leading: toc_o_height, spacing: toc_O_height)
   outline(title: [TABLE OF CONTENTS], depth: 3, indent: 1em)
 }
 #pagebreak()
@@ -158,9 +261,10 @@ The measurement boundary must prevent double counting. If an auxiliary is mechan
 
 The conceptual framework treats measured WCO temperature immediately upstream of the atomizer as the independent variable. The system response is the mechanical output of a steam expander measured directly at its shaft. The feedstock source and preparation, fuel mass-flow target, combustion-air condition, burner/atomizer, target steam-expander inlet state, applied load sequence, and measurement interval are controlled conditions. Actual steam mass flow is a measured process response; actual inlet pressure, temperature, and quality are recorded to verify the common approved state target. The framework represents the proposed causal sequence; it does not claim that the apparatus has already been fabricated or that results have already been obtained.
 
-#table(
-  columns: (1.2fr, 0.7fr, 1.5fr),
-  table.header(repeat: true, [*Controlled feedstock and operating conditions*], [*Independent variable*], [*System response / dependent variables*]),
+#measured-table(
+  column-count: 3,
+  baseline: (1.2, 0.7, 1.5),
+  table.header(repeat: true, [*Controlled conditions*], [*WCO temperature*], [*Measured responses*]),
   [One traceable WCO source and standardized preparation; fixed burner/atomizer; controlled WCO mass flow and combustion-air setting; common approved steam-expander inlet-state target; identical brake-load sequence and measurement interval. Steam mass flow is measured as a process response.],
   [WCO temperature measured immediately upstream of the burner atomizer at three empirically selected levels: $T_1$, $T_2$, and $T_3$.],
   [*Primary:* maximum sustained brake/shaft power over the safe load sweep. *Secondary:* system-input-to-shaft-efficiency-versus-load map and efficiency at the corresponding maximum-power operating point. *Supporting:* steam mass flow/state, WCO and any co-fuel consumption, specific WCO consumption, auxiliary electrical power, uninterrupted operating duration, flameouts, fuel-feed interruptions, nozzle-clogging events, and exhaust-gas temperature.],
@@ -229,8 +333,9 @@ The study will not include an electrical generator, grid connection, or electric
 
 == Definition of Terms
 
-#table(
-  columns: (0.8fr, 3fr),
+#measured-table(
+  column-count: 2,
+  baseline: (0.8, 3),
   table.header(repeat: true, [*Term*], [*Operational definition in this study*]),
   [Auxiliary power input], [Measured real electrical power consumed by supporting equipment included within the declared system boundary, such as the preheater, blower, fuel/feedwater pumps, cooling-water pump or condenser fan if used, ignition, and controls.],
   [Brake/shaft power], [Mechanical power available at the steam-expander shaft before any electrical generator, calculated from measured torque and rotational speed.],
@@ -389,8 +494,9 @@ Oil from households, unrelated restaurants, engine-oil sources, mineral-oil sour
 === Feedstock Properties to Be Characterized
 #v(0.5em)
 
-#table(
-  columns: (0.9fr, 1.3fr, 1.8fr),
+#measured-table(
+  column-count: 3,
+  baseline: (0.9, 1.3, 1.8),
   table.header(repeat: true, [*Property*], [*Purpose in the experiment*], [*Proposed measurement approach*]),
   [Density at the actual pump-inlet temperature and each candidate treatment temperature (if distinct)], [Converts gravimetric fuel mass flow to volumetric flow for pump sizing and actual-temperature shear-rate, Reynolds-number, and hydraulic calculations.], [Use a calibrated pycnometer in a temperature-controlled bath or a validated temperature-controlled density meter at the actual pump-inlet temperature and each candidate treatment temperature. If the pump-inlet temperature coincides with a treatment temperature, do not duplicate the point. Record sample temperature, calibration, repeatability, and uncertainty; do not substitute ambient-temperature density.],
   [Apparent dynamic viscosity versus shear rate at T1–T3 and actual pump-inlet temperature if distinct], [Establishes the WCO flow curve and temperature dependence relevant to pump, line, filter, and atomizer operation; the pump-inlet point supports pump sizing while T1–T3 inform feasible treatment levels.], [Use temperature-controlled steady-shear rotational rheometry in controlled-rate mode with coaxial-cylinder/concentric-cylinder (cup-and-bob) geometry under ISO 3219-2:2021 and ISO 3219-3:2026 guidance. After a documented pre-shear/rest sequence, run log-spaced increasing/decreasing shear-rate sweeps. Record torque, stress, geometry/gap, rpm, shear rate, apparent viscosity, actual sample temperature, conditioning, repeatability, and calibration. The provider must establish the upper valid laminar shear-rate limit at each temperature; do not substitute a single-speed spindle or unvalidated geometry.],
@@ -418,8 +524,9 @@ Figure 1 presents the original functional synthesis of the process flow and meas
 
 For proposal-level apparatus planning, the leading candidate is a #expander_candidate coupled to a mechanical reaction-arm brake/dynamometer with a calibrated force sensor and an encoder or tachometer. This is a provisional architecture preference, not a selected or available unit: a reciprocating expander is favored because its comparatively lower speed and higher shaft torque are more amenable to direct mechanical loading and low-range torque measurement than a small high-speed #expander_alternative. The #expander_alternative remains an alternative only if a verified available unit offers a better documented steam, shaft-load, measurement, safety, and cost envelope. The final expander and brake will be selected from actual facility inventory and supplier data; no pressure, steam rate, speed, torque, shaft-power rating, or dimensional specification is assumed in this proposal. Once a candidate is verified, its continuous operating map will set the allowable load range, and the boiler/burner thermal design will be derived from that steam demand and the characterized WCO rather than from an arbitrary target output.
 
-#table(
-  columns: (0.85fr, 1.15fr, 1.9fr),
+#measured-table(
+  column-count: 3,
+  baseline: (0.85, 1.15, 1.9),
   table.header(repeat: true, [*Stage*], [*Function*], [*Key measurements or controls*]),
   [Fuel conditioning], [Prepare one traceable WCO batch using standardized settling, filtration, and dehydration.], [Batch ID, density, viscosity, moisture, solids, acid value, HHV/LHV, flash point.],
   [Preheating and delivery], [Bring WCO to the treatment temperature and deliver it to the atomizer at controlled mass flow.], [Measured atomizer-inlet temperature, WCO mass-flow rate, auxiliary electrical input.],
@@ -436,8 +543,9 @@ Any thermal stream crossing the declared boundary must be quantified over the sa
 == Variables and Operational Measurements
 #v(0.5em)
 
-#table(
-  columns: (0.7fr, 0.9fr, 2.4fr),
+#measured-table(
+  column-count: 3,
+  baseline: (0.7, 0.9, 2.4),
   table.header(repeat: true, [*Variable role*], [*Variable*], [*Operational definition / treatment*]),
   [Independent], [Atomizer-inlet WCO temperature], [Three measured levels ($T_1$, $T_2$, $T_3$) measured immediately upstream of the atomizer; selected from feedstock characterization and qualified preliminary operation.],
   [Primary dependent], [Maximum sustained brake/shaft power], [Highest valid torque-times-speed power maintained over the prescribed brake-load sweep within the approved safe continuous operating envelope.],
@@ -465,8 +573,9 @@ Any thermal stream crossing the declared boundary must be quantified over the sa
 == Research Instruments
 #v(0.5em)
 
-#table(
-  columns: (1fr, 1.1fr, 1.9fr),
+#measured-table(
+  column-count: 3,
+  baseline: (1, 1.1, 1.9),
   table.header(repeat: true, [*Instrument / equipment*], [*Measurement or function*], [*Minimum requirement*]),
   [Calibrated temperature sensors (e.g., thermocouples or RTDs)], [WCO immediately upstream of the atomizer, heater outlet, exhaust gas, feedwater, boiler steam outlet, expander inlet, and condenser cooling-water inlet/outlet if a condenser is used.], [Range and accuracy suitable for the application; where boiler outlet and expander inlet are separate planes, provide separate calibrated measurements; one set may serve both only when the same physical plane is established. Document sensor location and response time.],
   [Calibrated pressure gauges/transducers and barometer (as required)], [Boiler steam-outlet and steam-expander inlet pressure (separately if distinct), expander exhaust/condenser backpressure, furnace draft/combustion-chamber pressure if draft-controlled, relevant fuel/air pressures, atomizing-air pressure if selected, and local atmospheric pressure for gauge-to-absolute conversion.], [Use absolute pressure for steam-property calculations; if gauge pressure is used, record simultaneous local atmospheric pressure and convert using $p_("abs") = p_g + p_("atm")$. If a condenser produces subatmospheric exhaust pressure, use an absolute-pressure or suitably ranged vacuum transducer. When boiler outlet and expander inlet are separate planes, measure both; one sensor set may serve both only if the same physical plane is established. Retain independent rated pressure indication and overpressure protection.],
@@ -513,7 +622,7 @@ Louis (2017) documents a small reciprocating steam engine tested with a rope-bra
 2. Record source information and collection history. Assign a batch identifier to each collection.
 3. Apply the same settling, filtration, dehydration, homogenization, and storage procedure to the experimental batch.
 4. Measure WCO density at the actual pump-inlet temperature and each candidate treatment temperature using a calibrated pycnometer in a temperature-controlled bath or a validated temperature-controlled density meter; record the actual sample temperature, calibration, repeatability, and uncertainty. Also measure apparent dynamic-viscosity flow curves at T1–T3 and the actual pump-inlet temperature if distinct, moisture, insoluble solids, acid value, GCV/HHV, elemental hydrogen, and flash point using documented laboratory methods. For rheology, use a temperature-controlled rotational rheometer in steady-shear controlled-rate mode, with coaxial-cylinder (cup-and-bob) geometry as the selected measurement geometry under ISO 3219-2:2021 and ISO 3219-3:2026. At each characterization temperature (T1–T3 plus the actual pump-inlet temperature if distinct), equilibrate the sample, apply a consistent documented pre-shear/rest protocol, and run log-spaced increasing/decreasing shear-rate sweeps. Record torque, shear stress, rotational speed, shear rate, geometry/gap, actual sample temperature, sample conditioning, repeatability, and calibration. Confirm the gap against measured residual particle size and check for wall slip, end effects, evaporation, and thermal degradation. The selected protocol requires valid coaxial-cylinder measurement across the required range. If the laboratory cannot provide it, do not book that service or substitute a single-speed viscosity number. Consider another geometry only after a separate engineering review validates its shear field, torque/rate range, sample compatibility, and equivalence, and the protocol is revised before testing. Determine GCV/HHV calorimetrically and derive as-fired NCV/LHV from measured hydrogen and moisture on consistent bases, with measured ash if a dry-ash-free result must be converted; use direct NCV only if the laboratory confirms a validated raw-WCO method. Record exact reporting bases and method suitability.
-5. Calculate the expected shear-rate ranges in the candidate pump passages and circular fuel lines from their dimensions and expected flow rates. For a straight circular tube under steady, fully developed laminar flow, calculate the nominal apparent wall shear rate as $dot(gamma)_("app") = 8V/D = 32Q/(pi D^3)$ and apply the Rabinowitsch–Mooney correction $dot(gamma)_w = ((3n' + 1)/(4n')) dot(gamma)_("app")$, where $n' = d ln(tau)/d ln(dot(gamma)_("app"))$ is the local slope of the measured flow curve. Use this only while the assumptions of steady, fully developed, laminar, axisymmetric tube flow hold. Determine pump-clearance, filter, and atomizer ranges from manufacturer geometry, suitable geometry-specific analysis, or direct pressure–flow characterization; do not assign the tube formula to those components. Compare these ranges with the measured rheometer flow curves. Fit a Cross or Carreau–Yasuda generalized-Newtonian model only when residuals and parameter identifiability support it; otherwise use interpolation only within the measured range. If the nozzle range exceeds the rheometer's validated range, do not extrapolate the laboratory curve; use a suitable high-shear method or use the actual-circuit test to establish the high-shear pressure–flow response. #strong[Regardless of rheometer coverage, validate the assembled pump/filter/line/nozzle circuit at each candidate treatment temperature before combustion trials.] In an approved, enclosed non-ignition test arrangement, measure WCO density at the actual pump-inlet temperature and each test temperature using a calibrated pycnometer or validated density meter, then measure nozzle-inlet WCO temperature, pump speed, pump-discharge and nozzle-inlet pressure, filter pressure drop, and gravimetric WCO mass flow over a timed interval. Use one predeclared pump-speed control rule to maintain the same target WCO mass flow within tolerance; record the pump speed and pressure required to achieve it. If air-assisted atomization is used, hold and record atomizing-air pressure/flow separately. Reconcile reservoir mass loss with any return/leak/catch flow so the measured mass rate represents fuel delivered to the nozzle. Do not conduct a heated-oil spray test without a qualified enclosure, ventilation, fire-protection, and professional safety review. Use the measured rheology and circuit results to select pump capacity, pressure margin, and three feasible atomizer-inlet WCO temperatures. Apply a predeclared separation rule to each adjacent pair of achieved treatment levels:
+5. Calculate the expected shear-rate ranges in the candidate pump passages and circular fuel lines from their dimensions and expected flow rates. For a straight circular tube under steady, fully developed laminar flow, calculate the nominal apparent wall shear rate as $dot(gamma)_(text("app")) = 8V/D = 32Q/(pi D^3)$. Treat this as a screening estimate for that ideal tube geometry only; do not apply a local logarithmic-slope correction. Compare the estimated range with the measured rheometer flow curves, and rely on the required direct pressure–flow and gravimetric validation of the assembled circuit at each candidate treatment temperature. Determine pump-clearance, filter, and atomizer ranges from manufacturer geometry, suitable geometry-specific analysis, or direct pressure–flow characterization; do not assign the tube formula to those components. Compare these ranges with the measured rheometer flow curves. Fit a Cross or Carreau–Yasuda generalized-Newtonian model only when residuals and parameter identifiability support it; otherwise use interpolation only within the measured range. If the nozzle range exceeds the rheometer's validated range, do not extrapolate the laboratory curve; use a suitable high-shear method or use the actual-circuit test to establish the high-shear pressure–flow response. #strong[Regardless of rheometer coverage, validate the assembled pump/filter/line/nozzle circuit at each candidate treatment temperature before combustion trials.] In an approved, enclosed non-ignition test arrangement, measure WCO density at the actual pump-inlet temperature and each test temperature using a calibrated pycnometer or validated density meter, then measure nozzle-inlet WCO temperature, pump speed, pump-discharge and nozzle-inlet pressure, filter pressure drop, and gravimetric WCO mass flow over a timed interval. Use one predeclared pump-speed control rule to maintain the same target WCO mass flow within tolerance; record the pump speed and pressure required to achieve it. If air-assisted atomization is used, hold and record atomizing-air pressure/flow separately. Reconcile reservoir mass loss with any return/leak/catch flow so the measured mass rate represents fuel delivered to the nozzle. Do not conduct a heated-oil spray test without a qualified enclosure, ventilation, fire-protection, and professional safety review. Use the measured rheology and circuit results to select pump capacity, pressure margin, and three feasible atomizer-inlet WCO temperatures. Apply a predeclared separation rule to each adjacent pair of achieved treatment levels:
    #align(center)[$Delta T_("ij") > U_(Delta T,95) + (C_(95,i) + C_(95,j))/2$]
    where $Delta T_("ij")$ is the absolute difference between the measured mean atomizer-inlet temperatures for adjacent levels $i$ and $j$; $U_(Delta T,95)$ is the expanded 95% uncertainty of that difference from measurement components not already represented in the within-level bands, such as residual calibration, resolution, drift, and covariance terms; and $C_(95,i)$ is the full width of the 95% within-level band of achieved steady-state temperature for level $i$. Exclude repeatability and within-window control variation from $U_(Delta T,95)$ when those components are already represented in $C_(95,i)$; do not count any uncertainty component twice (use an empirical 2.5th–97.5th percentile band or a justified distribution model; for an approximately normal distribution, this is $3.92 s_i$). The rule requires the adjacent treatment bands to remain separated after measurement uncertainty is accounted for; it is an operational resolution check, not an inferential significance test. If the criterion is not met, widen the treatment spacing or improve the measurement/control system before definitive trials. Calculate the bands from the same stable operating windows used for the outcomes, excluding startup and transitions. Select a temperature sensor with suitable range, resolution, calibration, and response for the chosen levels. Flash point alone must not be treated as the maximum safe preheat temperature; the final operating envelope must be established through the qualified PME/process-safety review, considering vapor generation, hot surfaces, oxygen ingress, ignition sources, pressure, and material compatibility.
 
@@ -551,8 +660,9 @@ For initial pump selection, compare variable-speed external-gear and progressing
 
 The following is an indicative, relative 12-week implementation sequence for planning after the required facility and host-access arrangements have been secured. Week 1 is the first authorized week of project execution; it is not tied to a calendar month or a fixed semester date. The sequence is conditional on written facility access, an approved technical-service or host arrangement, a feasible cost within the project ceiling, and the required professional, institutional, and regulatory approvals. The schedule does not authorize outreach, expenditure, fabrication, pressure testing, or operation.
 
-#table(
-  columns: (0.9fr, 2.5fr, 3.8fr),
+#measured-table(
+  column-count: 3,
+  baseline: (0.9, 2.5, 3.8),
   stroke: none,
   column-gutter: 0.8em,
   row-gutter: 0.65em,
@@ -684,25 +794,21 @@ Engineering calculations and measurement uncertainty take precedence over infere
 
 === Uncertainty Propagation Models
 
-For each reported measurand $y=f(x_1, x_2, ..., x_n)$, determine the combined standard uncertainty from the measurement model and the covariance of its input quantities. In matrix form, $u_c^2(y)=J Sigma_x J^T$, where $J$ is the row vector of sensitivity coefficients and $Sigma_x$ is the covariance matrix of the input estimates. For independent inputs, this reduces to the sum of squared sensitivity coefficients multiplied by their respective variances. Include covariance when measurements share calibration standards, sensors, reference quantities, or data-processing inputs; do not assume independence merely because readings are recorded in separate channels.
+For every reported quantity, list the measured inputs, each input's standard uncertainty, and any shared calibration or reference source. Estimate the influence of each input numerically: recalculate the result once with that input increased by one standard uncertainty and once decreased by one standard uncertainty, while holding the other inputs fixed. Half the absolute difference between those two results is the approximate contribution from that input. This finite-change check gives a practical sensitivity estimate without requiring a symbolic derivative.
 
-Propagate torque uncertainty through the measurement model that matches the selected arrangement. For a reaction arm, include force calibration, zero, alignment, perpendicular arm length, and material covariance between force and arm length. For a rope brake, include both calibrated force channels, effective radius, alignment, zero drift, hysteresis, and their material covariances. For a torque transducer, use its calibration, zero, resolution, repeatability, drift, and mounting/alignment contributions. Do not propagate an unselected alternative as though it were installed.
+When inputs share a calibration standard, sensor, balance, reference quantity, or data-processing input, preserve their covariance by evaluating the affected inputs jointly. Do not assume independence merely because readings are recorded on separate channels. Combine independent contributions by root-sum-square and include the covariance contribution for correlated inputs. Apply the measurement model that matches the selected torque arrangement; include force calibration, zero, alignment, effective arm length or brake radius, hysteresis, repeatability, drift, and material covariance as applicable. Do not propagate an unselected alternative as though it were installed.
 
-Use the torque–speed relation defined above for synchronized instantaneous measurements, and average the product over the accepted steady-state window:
+Use synchronized, equally spaced torque and rotational-speed samples. At each sample, calculate shaft power from the matched torque and speed, then take the arithmetic mean of those paired power values over the accepted steady-state window:
 
-#align(center)[$bar(P)_b=1/Delta t integral_(t_0)^(t_0+Delta t) tau(t) (2 pi N(t)/60) d t$]
+#align(center)[$bar(P)_b = (1/n) sum_(k=1)^n tau_k (2 pi N_k / 60)$]
 
-Do not substitute the product of separately averaged torque and speed unless their covariance over the window is shown to be negligible for the required uncertainty. Propagate torque and speed uncertainty through the product model, including covariance where material. The same synchronized window must be used for every numerator and denominator input.
+Here $n$ is the number of accepted synchronized samples, $tau_k$ is torque at sample $k$, and $N_k$ is the matching rotational speed in rev/min. Do not multiply separately averaged torque and speed when both fluctuate. If timestamps are irregular or samples are missing, do not treat all observations as equally weighted; use a documented time-weighted reduction or reject the affected window. Use the same accepted time window for every numerator and denominator input.
 
-Propagate uncertainty through the fuel-energy calculation and complete input boundary defined above. Include each fuel mass-flow and as-fired LHV/NCV term, every included auxiliary real-power channel, and any external thermal input. Account for covariance from shared balances, sample preparation, moisture, hydrogen, ash, basis conversions, calibration standards, and reference quantities where material. Use one consistent measurement boundary, power unit, and synchronized interval; do not omit an active input because its uncertainty is inconvenient.
+Propagate uncertainty through every fuel mass-flow and as-fired LHV/NCV term, each included auxiliary real-power channel, and any external thermal input. Preserve shared uncertainties from balances, sample preparation, moisture, hydrogen, ash, basis conversions, calibration standards, and reference quantities where material. Keep one consistent measurement boundary and power unit; do not omit an active input because its uncertainty is inconvenient.
 
-For the efficiency ratio defined above, the first-order combined variance, when the ratio model is adequately linear over the input uncertainty range, is:
+Apply the same numerical sensitivity procedure to the complete input-to-shaft efficiency ratio. If the ratio or an LHV basis-conversion model changes nonlinearly over the input uncertainty ranges, use Monte Carlo propagation: assign justified input distributions, include material correlations, repeatedly sample complete input sets, recalculate the output, and check convergence. Report the distributions, correlation model, number of trials, convergence check, and resulting coverage interval. If reporting expanded uncertainty, use a coverage factor justified by the selected probability, effective degrees of freedom, and distribution; do not assume that a factor of two automatically gives approximately 95% coverage.
 
-#align(center)[$u_c^2(eta)=u_c^2(bar(P)_b)/dot(E)_("in")^2+bar(P)_b^2 u_c^2(dot(E)_("in"))/dot(E)_("in")^4-2 bar(P)_b upright("cov")(bar(P)_b,dot(E)_("in"))/dot(E)_("in")^3$]
-
-Multiply the standard uncertainty by 100 when reporting efficiency in percent. If the ratio or any LHV basis-conversion model is materially nonlinear over the input uncertainty range, use Monte Carlo propagation or the higher-order treatment required by the 2026 GUMsuite and its guidance on nonlinear measurement models. Report the model, input distributions, correlations, number of trials, convergence check, and resulting coverage interval for a Monte Carlo result. Report expanded uncertainty $U=k u_c$ only with the selected coverage probability and a justified coverage factor; do not assume that $k=2$ automatically gives approximately 95% coverage when the effective degrees of freedom or distribution do not support it.
-
-For two treatment results, calculate the uncertainty of their difference using $u_c^2(Delta P)=u_c^2(P_1)+u_c^2(P_2)-2 upright("cov")(P_1,P_2)$, and apply the same covariance-aware approach to efficiency differences. Shared calibration components may correlate the treatment results. For the maximum-power response, identify the highest mean shaft power among the valid tested load points and report the uncertainty of each candidate point. If uncertainty intervals for neighboring candidate points overlap materially, describe the observed maximum as unresolved between those points rather than claiming a uniquely identified optimum. This uncertainty comparison does not replace the predeclared safe operating envelope or justify extrapolation beyond tested loads.
+When comparing two treatment results, combine the uncertainty contributions for each result and account for covariance from shared calibration and reference sources. Apply the same approach to shaft-power and efficiency differences. If neighboring candidate maximum-power points have materially overlapping uncertainty intervals, report the maximum as unresolved between those points rather than claiming a uniquely identified optimum. This comparison is not an inferential significance test and does not justify extrapolation beyond tested loads.
 
 == Reliability, Validity, and Quality Control
 

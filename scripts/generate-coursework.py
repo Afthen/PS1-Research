@@ -145,6 +145,10 @@ def main() -> None:
     args = parser.parse_args()
 
     source = args.source.read_text(encoding="utf-8")
+    optimizer_start = unique_index(source, "#let measured-table(", "measured-table optimizer")
+    optimizer_end = unique_index(source, "#set list(", "post-optimizer list configuration")
+    optimizer_definition = source[optimizer_start:optimizer_end].strip()
+
 
     chapter_i = unique_index(source, "#align(center)[#heading(level: 1, numbering: none)[CHAPTER I:", "Chapter I")
     chapter_ii = unique_index(source, "#align(center)[#heading(level: 1, numbering: none)[CHAPTER II:", "Chapter II")
@@ -246,20 +250,30 @@ def main() -> None:
         activity_preamble + render_activity3(args.activity3_template, facts), encoding="utf-8"
     )
     (args.output_dir / "activity-4-frameworks.typ").write_text(
-        section_preamble + chunks["activity-4-frameworks"] + "\n", encoding="utf-8"
+        section_preamble + optimizer_definition + "\n\n" + chunks["activity-4-frameworks"] + "\n",
+        encoding="utf-8",
     )
 
     for name in ("chapter-i", "chapter-ii", "chapter-iii"):
         chunk = chunks[name]
+        chapter_optimizer = optimizer_definition.replace("#let measured-table(", "let measured-table(", 1)
         body = f'''#context {{
-  let cap_i_height = measure(text(top-edge: "cap-height", bottom-edge: "baseline")[I]).height
-  assert(cap_i_height > 0pt, message: "Capital-I word-spacing measurement must be positive.")
-  set text(spacing: cap_i_height)
+{chapter_optimizer}
+  let small_o_width = measure(text()[o]).width
+  let small_o_height = measure({{ set text(top-edge: "bounds", bottom-edge: "bounds"); [o] }}).height
+  let capital_o_height = measure({{ set text(top-edge: "bounds", bottom-edge: "bounds"); [O] }}).height
+  let regular_ascender = measure({{ set text(weight: "regular", top-edge: "ascender", bottom-edge: "baseline"); [H] }}).height
+  let regular_descender = measure({{ set text(weight: "regular", top-edge: "baseline", bottom-edge: "descender"); [g] }}).height
+  assert(small_o_width > 0pt and small_o_height > 0pt and capital_o_height > small_o_height,
+    message: "Measured chapter optical metrics must be positive and correctly ordered.")
+  assert(regular_ascender > 0pt and regular_descender > 0pt,
+    message: "Measured chapter font line edges must be positive.")
+  set text(spacing: small_o_width, top-edge: regular_ascender, bottom-edge: -regular_descender)
+  set par(justify: false, leading: small_o_height, spacing: capital_o_height, first-line-indent: 1.15em)
   [
 {chunk}
   ]
-}}
-'''
+}}'''
         (args.output_dir / f"{name}.typ").write_text(chapter_preamble + body, encoding="utf-8")
 
     expected_typst = {
