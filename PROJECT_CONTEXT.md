@@ -373,7 +373,7 @@ These remain open until confirmed by the researchers, relevant institutional aut
 - [ ] Exhaustive Philippine and international literature search, novelty validation, and source-by-source reference checking.
 - [ ] Confirmation of institutional manuscript template and final front matter/acknowledgment details.
 - [x] Owner-provided Arial Narrow regular/bold/italic/bold-italic faces embedded in PR #96; OpenType `fsType=0` confirms the installable-embedding flag, while copyright/redistribution permission remains unverified.
-- [ ] Implement and verify the capital-I-height base word-space requirement. Current source uses normal 100% word spacing. Global paragraph alignment is non-justified per the 7 December owner instruction; paragraph leading is 0.15 em.
+- [x] Implemented and CI-verified the capital-I-height base word-space requirement: Typst measures the 12 pt Arial Narrow capital-I cap height in document context and applies it as absolute `text.spacing`. Global paragraph alignment is non-justified; paragraph leading is 0.15 em.
 - [ ] Remove researcher-verification notes from the submission copy only after each item is resolved and the manuscript is updated.
 
 ---
@@ -464,7 +464,7 @@ The researcher requires an at-a-glance RRL rather than long prose blocks. Chapte
 
 ### 2026-12-02 — Uniform 12 pt visual-equivalence typography
 
-Issue #3 is implemented for the current fallback font: all ordinary manuscript text is 12 pt, with headings differentiated by weight/style. Main equation glyphs use 12.056 pt New Computer Modern Math to match the actual x-height of 12 pt Libertinus Serif (433/431 glyph-height ratio). Fractions use full display style; fractional calorimeter equations are separate centered display blocks. Typst CI run 46803350850 passed for commit 66ef0fe303b21ba60d04a39b161a00a4c85bfbcb and generated a 32-page A4 PDF. Pages 5–7 and 24–25 were visually inspected. Arial Narrow licensing and capital-I-height word spacing remain separate open requirements.
+Issue #3 is implemented for the current fallback font: all ordinary manuscript text is 12 pt, with headings differentiated by weight/style. Main equation glyphs use 12.056 pt New Computer Modern Math to match the actual x-height of 12 pt Libertinus Serif (433/431 glyph-height ratio). Fractions use full display style; fractional calorimeter equations are separate centered display blocks. Typst CI run 46803350850 passed for commit 66ef0fe303b21ba60d04a39b161a00a4c85bfbcb and generated a 32-page A4 PDF. Pages 5–7 and 24–25 were visually inspected. Arial Narrow copyright/redistribution permission remains unverified; capital-I-height word spacing is implemented with Typst `measure()`.
 
 ### 2026-12-02 — Research-content priority and formatting pause
 
