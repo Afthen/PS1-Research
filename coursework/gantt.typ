@@ -15,7 +15,7 @@
 #align(center)[
   #text(size: 18pt, weight: "bold")[PROJECT STUDY 1 — RESEARCH GANTT CHART]
   #v(2pt)
-  #text(size: 11pt)[Design, fabrication, and experimental evaluation of an integrated WCO-fired boiler–steam-expander system]
+  #text(size: 11pt)[Design, fabrication, and experimental evaluation of a __SYSTEM_DESCRIPTION__]
 ]
 #v(5pt)
 #text(size: 11pt, weight: "bold")[Dated course and proposal milestones]
