@@ -256,7 +256,7 @@ def main() -> None:
 
     for name in ("chapter-i", "chapter-ii", "chapter-iii"):
         chunk = chunks[name]
-        chapter_optimizer = optimizer_definition.replace("#let measured-table(", "let measured-table(", 1)
+        chapter_optimizer = optimizer_definition.replace("#let cell-tokens(", "let cell-tokens(", 1).replace("#let measured-table(", "let measured-table(", 1)
         body = f'''#context {{
 {chapter_optimizer}
   let small_o_width = measure(text()[o]).width
