@@ -27,7 +27,6 @@
 #show heading: set block(above: 2em, below: 0.5em)
 #show heading.where(level: 1): set block(above: 2em, below: 1em)
 // Keep equation text at the same nominal 12 pt size as the body font.
-// Fractions are forced to display style so numerator and denominator are not compressed.
 #show math.equation: set text(font: "New Computer Modern Math", size: 12pt)
 #set heading(numbering: none)
 #show figure.where(kind: table): set block(below: 2em)
@@ -102,24 +101,21 @@
   )
   let best_weights = best_candidate.weights
   assert(best_height > 0pt, message: "Measured table height must be positive.")
-  block(below: 2em)[
-    #table(
+  table(
       columns: best_weights.map(weight => weight * 1fr),
       stroke: stroke,
       column-gutter: column-gutter,
       row-gutter: row-gutter,
       inset: inset,
       align: align,
-      ..cells,
-    )
-  ]
+    ..cells,
+  )
 }
 #set list(marker: "–", indent: 2em, body-indent: 0.5em)
 #set enum(numbering: "1.", indent: 2em, body-indent: 0.5em)
 
 #align(center)[
   #v(18mm)
-  #set par(leading: 1em)
   #text(size: 12pt, weight: "bold")[REPUBLIC OF THE PHILIPPINES] \
   #text(size: 12pt, weight: "bold")[EULOGIO “AMANG” RODRIGUEZ INSTITUTE OF SCIENCE AND TECHNOLOGY] \
   #text(size: 12pt)[Nagtahan, Sampaloc, Manila 1008] \
@@ -130,6 +126,7 @@
   ]
   #v(12mm)
   #text(size: 12pt)[A Project Study 1 Proposal]
+  #parbreak()
   #text(size: 12pt)[In Partial Fulfillment of the Requirements for the Course Project Study 1]
   #v(16mm)
   #text(size: 12pt, weight: "bold")[Submitted to:]
@@ -141,7 +138,7 @@
   #table(
     columns: (auto, auto),
     align: (right, left),
-    column-gutter: 0pt,
+    column-gutter: 0.5em,
     row-gutter: 2pt,
     stroke: none,
     [#align(right)[#text(size: 12pt)[Barotilla,]]], [#align(left)[#text(size: 12pt)[Mark Neil C.]]],
