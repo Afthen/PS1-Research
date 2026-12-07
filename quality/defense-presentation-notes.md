@@ -9,7 +9,7 @@
 **Audience:** Project Study 1 proposal-defense panel.  
 **Use:** Presenter cues and challenge navigation; do not read verbatim or claim author comprehension on behalf of the team.
 
-**Visual direction:** The revised deck is black-on-white with minimal text. Slides are visual anchors, not a script; the presenter supplies the explanation. Keep the full technical reasoning and caveats in these notes.
+**Visual direction:** The revised deck is white-on-black with minimal text. Slides are visual anchors, not a script; the presenter supplies the explanation. Keep the full technical reasoning and caveats in these notes.
 
 ## Source synchronization
 
