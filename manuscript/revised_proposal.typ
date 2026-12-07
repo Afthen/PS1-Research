@@ -46,6 +46,7 @@
 #set enum(numbering: "1.")
 
 #align(center)[
+  #set par(leading: 1em)
   #v(18mm)
   #text(size: 12pt, weight: "bold")[REPUBLIC OF THE PHILIPPINES] \
   #text(size: 12pt, weight: "bold")[EULOGIO “AMANG” RODRIGUEZ INSTITUTE OF SCIENCE AND TECHNOLOGY] \
@@ -72,7 +73,7 @@
 ]
 #pagebreak()
 #set page(numbering: "i", footer: context align(center)[#text(size: 12pt)[#counter(page).display("i")]])
-#counter(page).update(0)
+#counter(page).update(1)
 
 #align(center)[#text(size: 12pt, weight: "bold")[ACKNOWLEDGMENT]]
 #v(8pt)
