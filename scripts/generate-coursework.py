@@ -58,6 +58,10 @@ def main() -> None:
         raise SystemExit("Combined chapter extract is missing Chapter III or References.")
     if "Statement of the Problem" in chunks["conceptual-framework"]:
         raise SystemExit("Conceptual Framework extract crossed into the next Chapter I section.")
+    # Explicit header line breaks preserve the original wording while preventing narrow-column overlap.
+    chunks["conceptual-framework"] = chunks["conceptual-framework"].replace("[*Controlled feedstock and operating conditions*]", "[*Controlled feedstock and operating* #linebreak() *conditions*]")
+    chunks["conceptual-framework"] = chunks["conceptual-framework"].replace("[*Independent variable*]", "[*Independent* #linebreak() *variable*]")
+    chunks["conceptual-framework"] = chunks["conceptual-framework"].replace("[*System response / dependent variables*]", "[*System response / dependent* #linebreak() *variables*]")
 
     args.output_dir.mkdir(parents=True, exist_ok=True)
     for stale_source in args.output_dir.glob("*.typ"):
@@ -99,9 +103,18 @@ def main() -> None:
   #v(2mm)
   #text(size: 12pt, weight: "bold")[COLLEGE OF ENGINEERING]
   #v(24mm)
-  #text(size: 12pt, weight: "bold")[DESIGN, FABRICATION, AND EXPERIMENTAL EVALUATION OF AN INTEGRATED WASTE COOKING OIL-FIRED BOILER–STEAM-EXPANDER SYSTEM: EFFECT OF ATOMIZER-INLET WCO TEMPERATURE ON SHAFT POWER]
-  #v(12mm)
+  #block(width: 100%)[
+    #align(center)[
+      #text(size: 11pt, weight: "bold")[DESIGN, FABRICATION, AND EXPERIMENTAL EVALUATION OF AN INTEGRATED]
+      #v(1mm)
+      #text(size: 11pt, weight: "bold")[WASTE COOKING OIL-FIRED BOILER–STEAM-EXPANDER SYSTEM:]
+      #v(1mm)
+      #text(size: 11pt, weight: "bold")[EFFECT OF ATOMIZER-INLET WCO TEMPERATURE ON SHAFT POWER]
+    ]
+  ]
+  #v(10mm)
   #text(size: 12pt, weight: "bold")[CHAPTERS I–III]
+  #v(3mm)
   #text(size: 12pt)[A Project Study 1 Proposal]
   #v(14mm)
   #text(size: 12pt, weight: "bold")[Submitted by:]
