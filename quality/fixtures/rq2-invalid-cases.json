@@ -86,7 +86,7 @@
         "value": "ps1-objective-0004",
         "also_mutate": {
           "target": "nodes",
-          "match_id": "ps1-objective-0002-04",
+          "match_id": "ps1-objective-0004",
           "field": "parent_id",
           "value": "ps1-project-0001"
         }
