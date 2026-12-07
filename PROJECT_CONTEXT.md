@@ -275,22 +275,23 @@ Testing must not proceed with missing, bypassed, or unverified safety devices. N
 - Paper: A4.
 - Margins: 2 cm on all sides.
 - Typeface: **Arial Narrow**.
-- Size: **12 pt throughout**.
-- Line spacing: single.
+- Size: **12 pt throughout** for ordinary manuscript text; the table of contents uses 10 pt.
 - Paragraph alignment: non-justified (owner direction, 7 December 2026; supersedes the earlier justified-text preference).
-- Base word-space width: equal to the measured height of the capital letter `I` at the specified font and size. This is a glyph-height requirement, not “200% word spacing.”
-
-The base word-space requirement is implemented: Typst measures the capital-I cap height in the active 12 pt Arial Narrow style and uses that measured length as absolute `text.spacing`. The measurement asserts a positive height and is recomputed contextually by Typst. Paragraph justification is not used, per the later owner instruction.
+- Word spacing: measured lowercase-`o` advance width in the active font and size.
+- Ordinary paragraph leading: measured lowercase-`o` glyph-bounds height (x-height), applied as Typst's extra inter-line leading.
+- Paragraph separation: measured uppercase-`O` glyph-bounds height (cap height).
+- Text line-box edges: measure the regular Arial Narrow ascender and descender, then apply those common edges across weights so bold headings do not collapse wrapped lines.
+- Tables: select fractional column widths by measuring complete table height over the declared 2%-resolution candidate grid, with every column at least 10% of usable width; include the prior and equal-width baselines. This is a finite-grid minimum, not a continuous optimum.
 
 ### Current implementation status
 
-The current manuscript source has A4 paper, 20 mm margins, and globally non-justified paragraphs. Body text, headings, tables, captions, references, running headers, and footers use 12 pt Arial Narrow from the owner-provided TTF family on `typst-preview`; the exact PDF embeds ArialNarrow regular, bold, italic, and bold-italic faces. Paragraph leading is 0.15 em to avoid cramped multi-line text, and heading-to-table spacing is explicit where needed. Heading hierarchy is expressed through bold/italic weight and paragraph structure rather than larger point sizes.
+The owner-directed optical-spacing and table-sizing candidate is implemented on branch `typography/optical-spacing-table-measure` in draft PR #135; it has not been merged to `main`. The main manuscript source measures lowercase-`o` word spacing, x-height leading, and uppercase-`O` cap-height paragraph separation from the embedded Arial Narrow font. The TOC measures the corresponding glyph metrics independently at 10 pt. Common regular-face ascender/descender edges are applied across weights. Seven manuscript tables use the complete-height optimizer; generated coursework extracts also compile with the shared table helper.
 
-The main equation font is New Computer Modern Math at 12 pt, matching the nominal body point size. The earlier 12.056 pt x-height calibration was specific to Libertinus Serif and was removed when the body font changed to Arial Narrow. Subscripts and nested subscripts retain normal mathematical script sizing.
+Pinned Typst 0.15.1 compilation passed at manuscript source commit `5dcb84cd2bb9b48727c505ae5df7fa5bbf46bc73`, manuscript blob `d725674e10a4f61bc981f2a9687049c684c19e15`, in [push run 47862798807](https://github.com/Afthen/PS1-Research/actions/runs/47862798807) and [PR run 47862817667](https://github.com/Afthen/PS1-Research/actions/runs/47862817667). Artifact [16077674316](https://github.com/Afthen/PS1-Research/actions/runs/47862798807/artifacts/16077674316) contains the compiled outputs. The manuscript PDF is 56 A4 pages (SHA-256 `a43d2f046a7738451f5880bc6a40a540bd0572c0f157922d3e61eaf9b0aee430`). All 56 pages were rendered and reviewed in a contact sheet, and dense table pages 14–18, 24, 27–34, 41–44, 47–48 were additionally inspected at page scale. No overlapping wrapped lines, clipping, overflow, or broken page boundaries were observed. Institutional-format acceptance remains unverified because the full course rubric and authoritative PS1 template are still unavailable.
 
-Fractions are forced to display style with math.display; the two calorimeter quality fractions that were embedded in prose have been moved into centered display equations so their full height does not disrupt paragraph line spacing. The researcher explicitly authorized visual inspection on 7 December 2026, superseding the historical lock in issue #22. The current 45-page Arial Narrow PDF (SHA-256 `24313e09b87fabf37f6fa05cec13581d377a57b7ebb4f66272a26618213325cf`) has been reviewed in contact sheets, with all dense table pages checked at page scale.
+The main equation font remains New Computer Modern Math at 12 pt. Fractions are forced to display style with `math.display`; the two calorimeter quality fractions that were embedded in prose remain centered display equations. The researcher explicitly authorized visual inspection on 7 December 2026, superseding the historical lock in issue #22.
 
-Arial Narrow is now implemented from the four owner-provided TTF files copied from `typst-preview`; the exact PDF embeds the regular, bold, italic, and bold-italic ArialNarrow faces. The files' OpenType `OS/2.fsType` field is 0 (installable embedding flag), but this flag alone is not independent proof of copyright or redistribution permission. Word spacing is set to the measured capital-I cap height in the active 12 pt Arial Narrow style through Typst `measure()`; no fixed numeric approximation or `200%` relative-space setting is used. Do not describe the PDF as meeting all institutional typography requirements.
+Arial Narrow is implemented from the four owner-provided TTF files copied from `typst-preview`; the exact PDF embeds the regular, bold, italic, and bold-italic ArialNarrow faces. The files' OpenType `OS/2.fsType` field is 0 (installable embedding flag), but this flag alone is not independent proof of copyright or redistribution permission. Do not describe the PDF as meeting all institutional typography requirements.
 
 ### Uploaded Arial Narrow archive assessment (2026-12-02)
 
