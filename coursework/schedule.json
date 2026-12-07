@@ -1,97 +1,64 @@
 {
-  "timezone": "Asia/Manila",
-  "dated_milestones": [
+  "idealized_tasks": [
     {
-      "date": "2026-08-28",
-      "title": "Activity 1: Gantt Chart and Activity 2: List of Leaders and Members (Titles Approved) posted",
-      "status": "coursework posting date",
-      "source": "https://github.com/Afthen/PS1-Research/issues/97#issuecomment-7472957766",
-      "basis": "Classroom screenshot shows both assignment titles and the 28 Aug posting date; this is a posting date, not task duration.",
-      "source_label": "Classroom screenshots · #97"
+      "title": "Select topic and frame the research problem",
+      "start_week": 1,
+      "end_week": 1,
+      "deliverable": "Defined problem, rationale, and initial scope"
     },
     {
-      "date": "2026-09-11",
-      "title": "Activity 3 and Activity 4 posted",
-      "status": "coursework posting date",
-      "source": "https://github.com/Afthen/PS1-Research/issues/97#issuecomment-7472957766",
-      "basis": "Classroom screenshots show the three Activity 3 questions, Activity 4 title, and 11 Sept posting date; this is a posting date, not task duration.",
-      "source_label": "Classroom screenshots · #97"
+      "title": "Review literature and establish the research gap",
+      "start_week": 1,
+      "end_week": 3,
+      "deliverable": "Synthesized related studies and defensible gap"
     },
     {
-      "date": "2026-10-09",
-      "title": "Chapter 1, Chapter 2, and Chapter 3 assignment cards posted",
-      "status": "coursework posting date",
-      "source": "https://github.com/Afthen/PS1-Research/issues/97#issuecomment-7472957766",
-      "basis": "Classroom screenshots show Chapter 1, Chapter 2, and Chapter 3 assignment cards and the 9 Oct posting date; card posting date only.",
-      "source_label": "Classroom screenshots · #97"
+      "title": "Set objectives, questions, and study boundaries",
+      "start_week": 1,
+      "end_week": 2,
+      "deliverable": "Aligned objectives, questions, and limitations"
     },
     {
-      "date": "2026-12-06",
-      "title": "Chapters I–III proposal handoff target",
-      "status": "target",
-      "source": "https://github.com/Afthen/PS1-Research/issues/49",
-      "basis": "Target time 20:00 Asia/Manila; not evidence of actual receipt.",
-      "source_label": "Master Plan · #49"
+      "title": "Develop theoretical and conceptual frameworks",
+      "start_week": 1,
+      "end_week": 2,
+      "deliverable": "Connected principles, variables, and study model"
     },
     {
-      "date": "2026-12-07",
-      "title": "Classroom submission package deadline",
-      "status": "reported deadline",
-      "source": "https://github.com/Afthen/PS1-Research/issues/97",
-      "basis": "Date reported by the researcher; exact evening time is not visible in available evidence.",
-      "source_label": "Master Plan · #97"
+      "title": "Develop the proposed system concept and engineering basis",
+      "start_week": 2,
+      "end_week": 3,
+      "deliverable": "System description, process flow, and preliminary design basis"
     },
     {
-      "date": "2026-12-09",
-      "title": "Project Study 1 final examination / proposal defense",
-      "status": "scheduled examination",
-      "source": "https://github.com/Afthen/PS1-Research/issues/49",
-      "basis": "Semester proposal-defense milestone; not final thesis or physical-project acceptance.",
-      "source_label": "Master Plan · #49"
-    }
-  ],
-  "future_work": [
-    {
-      "sequence": 1,
-      "title": "External facility/provider access and cost feasibility",
-      "status": "date pending; external outreach deferred until next semester",
-      "source": "https://github.com/Afthen/PS1-Research/issues/15",
-      "source_label": "Facility feasibility · #15"
+      "title": "Plan methodology, measurements, and data analysis",
+      "start_week": 2,
+      "end_week": 3,
+      "deliverable": "Experimental plan, measurement chain, and analysis approach"
     },
     {
-      "sequence": 2,
-      "title": "Waste-cooking-oil characterization and feedstock preparation",
-      "status": "date pending; depends on facility/provider capability and sample protocol",
-      "source": "https://github.com/Afthen/PS1-Research/issues/15",
-      "source_label": "Facility feasibility · #15"
+      "title": "Draft and integrate Chapters I–III",
+      "start_week": 1,
+      "end_week": 3,
+      "deliverable": "Complete working proposal draft"
     },
     {
-      "sequence": 3,
-      "title": "Final apparatus design and qualified engineering/safety review",
-      "status": "date pending; depends on actual facility, equipment, fuel properties, and review",
-      "source": "https://github.com/Afthen/PS1-Research/issues/15",
-      "source_label": "Facility feasibility · #15"
+      "title": "Review, revise, and check technical consistency",
+      "start_week": 2,
+      "end_week": 4,
+      "deliverable": "Revised and internally consistent proposal"
     },
     {
-      "sequence": 4,
-      "title": "Fabrication, inspection, and commissioning",
-      "status": "date pending; no fabrication or approval is claimed",
-      "source": "https://github.com/Afthen/PS1-Research/issues/15",
-      "source_label": "Facility feasibility · #15"
+      "title": "Prepare presentation and practice delivery",
+      "start_week": 3,
+      "end_week": 4,
+      "deliverable": "Defense slides, speaking points, and rehearsal"
     },
     {
-      "sequence": 5,
-      "title": "Instrument calibration, pilot runs, and controlled experiments",
-      "status": "date pending; depends on selected instruments, calibration, and safe operating envelope",
-      "source": "https://github.com/Afthen/PS1-Research/issues/15",
-      "source_label": "Facility feasibility · #15"
-    },
-    {
-      "sequence": 6,
-      "title": "Data reduction, uncertainty analysis, and final report",
-      "status": "date pending; depends on valid experimental records",
-      "source": "https://github.com/Afthen/PS1-Research/issues/15",
-      "source_label": "Facility feasibility · #15"
+      "title": "Finalize proposal and conduct proposal defense",
+      "start_week": 4,
+      "end_week": 4,
+      "deliverable": "Final defense-ready proposal and presentation"
     }
   ]
-}
+}\n
