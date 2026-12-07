@@ -115,12 +115,12 @@
   [
     #align(center)[#text(size: 17pt, weight: "bold")[05]]
     #align(center)[#text(size: 14pt, weight: "bold")[Expander]]
-    #align(center)[#text(size: 10pt)[#expander_candidate]]
+    #align(center)[#text(size: 10pt)[Candidate only]]
   ],
   [
     #align(center)[#text(size: 17pt, weight: "bold")[06]]
     #align(center)[#text(size: 14pt, weight: "bold")[Shaft]]
-    #align(center)[#text(size: 10pt)[#primary_outcome_label]]
+    #align(center)[#text(size: 10pt)[Shaft power]]
   ],
 )
 #v(28pt)
@@ -196,7 +196,7 @@
   #v(10pt)
   $eta_"sys" = P_b / dot(E)_"in"$
   #v(8pt)
-  #text(size: 13pt)[#input_boundary]
+  #text(size: 13pt)[Fuel · auxiliary electricity · external heat]
 ]
 #v(17pt)
 #align(center)[#text(size: 11pt)[Synchronized over the same accepted steady-state interval · count each input once]]
