@@ -3,14 +3,16 @@ from __future__ import annotations
 
 import copy
 import json
+import subprocess
 import sys
+import tempfile
 import unittest
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "scripts"))
 
-from research_graph import impact_report, validate_graph  # noqa: E402
+from research_graph import impact_report, load_json, validate_graph  # noqa: E402
 
 FIXTURES = ROOT / "quality" / "fixtures"
 
@@ -64,7 +66,39 @@ class ResearchGraphTests(unittest.TestCase):
                 apply_mutation(graph, case["mutation"])
                 diagnostics = validate_graph(graph, self.contract)
                 codes = {item["code"] for item in diagnostics}
-                self.assertIn(case["expected_failure"], codes, diagnostics)
+                self.assertEqual({case["expected_failure"]}, codes, diagnostics)
+
+
+    def test_strict_json_loader_rejects_duplicate_keys_and_nonstandard_constants(self):
+        with tempfile.TemporaryDirectory() as directory:
+            path = Path(directory) / "invalid.json"
+            path.write_text('{"schema_version":"0.1.0","schema_version":"99.0.0"}', encoding="utf-8")
+            with self.assertRaisesRegex(ValueError, "Duplicate JSON object key"):
+                load_json(path)
+            path.write_text('{"numeric_value":NaN}', encoding="utf-8")
+            with self.assertRaisesRegex(ValueError, "Non-standard JSON constant"):
+                load_json(path)
+
+    def test_human_impact_report_includes_relationship_path(self):
+        completed = subprocess.run(
+            [
+                sys.executable,
+                str(ROOT / "scripts" / "research-graph.py"),
+                "impact",
+                "--changed-id",
+                "ps1-objective-0002",
+            ],
+            cwd=ROOT,
+            text=True,
+            capture_output=True,
+            check=False,
+        )
+        self.assertEqual(0, completed.returncode, completed.stderr)
+        self.assertIn(
+            "ps1-objective-0002 -> ps1-objective-0003",
+            completed.stdout,
+        )
+        self.assertIn("(depends_on)", completed.stdout)
 
     def test_missing_ids_and_malformed_types_are_reported_without_crashing(self):
         graph = copy.deepcopy(self.base)
