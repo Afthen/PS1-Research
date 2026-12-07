@@ -18,7 +18,7 @@
 | Branch | Exact preserved head | Current disposition |
 |---|---|---|
 | `main` | `b3a46f75c77530e7f9a0d4a174b2974be8d7b4b7` | Sole permanent development source; current head at this audit. |
-| `docs/post-merge-state-reconciliation` | See exact current head in canonical queue [#47](https://github.com/Afthen/PS1-Research/issues/47) | Temporary documentation-review branch for Master Plan #85; PR not yet opened. |
+| `docs/post-merge-state-reconciliation` | `f16d718b26aa4f96097f8560854a62b5f0f3edfd` | Merged via PR #87 at `d382a8c491cf84136964bede4b8c5ef992ec073b`; temporary ref retained pending cleanup. |
 
 | `research-hardening` | `753490bb1394fd19476c86b770b9208629811a78` | Legacy consolidation source; content migrated by PR #66; history retained in PR #73. Ref retired; exact head remains reachable in main ancestry. |
 | `defense-ready-chapters-123` | `e6fdb31e0610ec35c15b8da2c7da17e7a2273405` | Defense source integrated into prior lineage; history retained in PR #73. Ref retired; exact head remains reachable in main ancestry. |
