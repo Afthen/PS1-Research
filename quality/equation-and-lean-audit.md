@@ -188,7 +188,7 @@ The changes preserve the one-feedstock, one-independent-variable research contra
 
 ## 10. Integrated candidate verification — 7 December 2026
 
-**Current candidate source:** `defense/lean-manuscript-four-member`; manuscript source commit `54d0630e37ff51ac50f67c25a8b354d199a4e529`; manuscript blob `7039ee0faa243be80f1fb0906ba240c09d5bd87f` (834 lines, 157,994 characters). The current branch head is later because it contains documentation-only updates; no Typst source changed after the build commit.
+**Current candidate source:** `defense/lean-manuscript-four-member`; manuscript source commit `7c9acd9b3dcf851db060245375936c953698d2d8`; manuscript blob `c71410fed12b75b4835d7e0f9abfda2d1ac5f076` (834 lines, 157,994 characters). The current branch head is later because it contains documentation-only updates; no Typst source changed after the build commit.
 
 **Final content state:**
 - Theoretical framework is now explanatory prose; calculation equations live in the method section.
@@ -199,7 +199,7 @@ The changes preserve the one-feedstock, one-independent-variable research contra
 - The role charter, study guide, and quick reference have been synchronized with the four-member speaking plan and the consolidated LHV equation.
 - The SVG uses a project-root-anchored Typst asset path; the generated Chapter III PDF contains the same SVG without any coursework-generator or workflow change.
 
-**Exact build:** pinned Typst 0.15.1 [workflow run #47844997202](https://github.com/Afthen/PS1-Research/actions/runs/47844997202) passed on the exact manuscript source commit. Artifact [#16070778624](https://github.com/Afthen/PS1-Research/actions/runs/47844997202/artifacts/16070778624), SHA-256 `92d40b4232ea4a50e8e2def1a208368f22e598aee07971dd32aafcac3ccb5734`. It contains the 46-page A4 manuscript (PDF SHA-256 `451e98d68d41054fa35188d1c710458a5db7375637e0b51d9514b0feb2b049c1`), seven-slide widescreen deck (PDF SHA-256 `b9d2a3d2e47a93c82bcd95352eeeca3d088c3cb72cc009562cd90a63a7c622e8`), and all seven grouped coursework PDFs.
+**Exact build:** pinned Typst 0.15.1 [workflow run #47845961008](https://github.com/Afthen/PS1-Research/actions/runs/47845961008) passed on the exact manuscript source commit. Artifact [#16072035803](https://github.com/Afthen/PS1-Research/actions/runs/47845961008/artifacts/16072035803), SHA-256 `e918cbf8fb6f36773fa781712187be85c32dd04583d072999268fa1f4a77b924`. It contains the 46-page A4 manuscript (PDF SHA-256 `7172bd07957522f3ec5d3477f0ffdd4d5471ba2cab42af1c30242d671c3f6ca0`), seven-slide widescreen deck (PDF SHA-256 `c40b3ae29a44444cfd75599f02cf9aba4bc5acd668b4d298670eca812f40e7ec`), and all seven grouped coursework PDFs.
 
 **Visual review:** authorized by owner record #94, which supersedes historical issue #22. All 46 manuscript pages were inspected in contact sheets; pages 5–6, 21–22, and the Chapter III coursework extract's schematic page were additionally inspected at page scale. All seven defense slides were inspected; slides 5 and 7 were additionally inspected at page scale. No clipping, overflow, missing SVG asset, or broken page boundary was observed. The PDF metadata utility still emits a non-fatal `Suspects object is wrong type (boolean)` diagnostic; Typst compilation, artifact generation, PDF rendering, and text extraction succeed. No institutional-format compliance is inferred.
 
