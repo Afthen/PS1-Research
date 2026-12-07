@@ -74,9 +74,19 @@
 ) = context {
   assert(column-count == 2 or column-count == 3, message: "Measured table optimizer supports two or three columns.")
   assert(baseline.len() == column-count, message: "Baseline fraction count must match table columns.")
-  // Apply the measured x-height leading before measuring candidates so the optimizer
-  // minimizes the actual rendered table, including wrapped cell and header lines.
-  set par(leading: measure({ set text(top-edge: "bounds", bottom-edge: "bounds"); [o] }).height)
+  // Reapply the complete optical text metrics before measuring so the selected
+  // fractions minimize the actual final table in both the manuscript and generated extracts.
+  let small_o_width = measure(text()[o]).width
+  let small_o_height = measure({ set text(top-edge: "bounds", bottom-edge: "bounds"); [o] }).height
+  let capital_o_height = measure({ set text(top-edge: "bounds", bottom-edge: "bounds"); [O] }).height
+  let regular_ascender = measure({ set text(weight: "regular", top-edge: "ascender", bottom-edge: "baseline"); [H] }).height
+  let regular_descender = measure({ set text(weight: "regular", top-edge: "baseline", bottom-edge: "descender"); [g] }).height
+  assert(small_o_width > 0pt and small_o_height > 0pt and capital_o_height > small_o_height,
+    message: "Measured table optical metrics must be positive and correctly ordered.")
+  assert(regular_ascender > 0pt and regular_descender > 0pt,
+    message: "Measured table font line edges must be positive.")
+  set text(spacing: small_o_width, top-edge: regular_ascender, bottom-edge: -regular_descender)
+  set par(leading: small_o_height, spacing: capital_o_height)
   let height-of = weights => measure(layout(size => rect(
     width: 0pt,
     height: measure(
