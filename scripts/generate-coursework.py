@@ -1,10 +1,12 @@
 #!/usr/bin/env python3
-"""Generate source-synchronized PS1 classroom extracts from the authoritative manuscript."""
+"""Generate source-linked PS1 coursework outputs from authoritative project records."""
 from __future__ import annotations
 
 import argparse
+import json
 import re
 import textwrap
+from datetime import date
 from pathlib import Path
 
 
@@ -15,10 +17,93 @@ def unique_index(source: str, marker: str, label: str) -> int:
     return first
 
 
+def typst_cell(value: str) -> str:
+    return value.replace("\\", "\\\\").replace("]", "\\]")
+
+
+def contract_values(path: Path) -> dict[str, str]:
+    source = path.read_text(encoding="utf-8")
+    values: dict[str, str] = {}
+    names = ("system_description", "system_path", "feedstock_scope",
+             "independent_variable", "primary_outcome", "secondary_outcome",
+             "no_generator_scope")
+    for name in names:
+        match = re.search(rf'^#let {name} = ("(?:\\\\.|[^"\\\\])*")\s*$', source, re.M)
+        if not match:
+            raise SystemExit(f"Research contract is missing a string definition for {name}.")
+        values[name] = json.loads(match.group(1))
+    return values
+
+
+def render_roles(path: Path) -> str:
+    source = path.read_text(encoding="utf-8")
+    marker = "## 10. Name mapping and acceptance"
+    if source.count(marker) != 1:
+        raise SystemExit("Expected exactly one canonical role name-mapping section.")
+    section = source.split(marker, 1)[1].split("## 11.", 1)[0]
+    rows = re.findall(
+        r'^\|\s*([^|]+?)\s*\|\s*Member\s+(\d+)\s+—\s*([^|]+?)\s*\|\s*([^|]+?)\s*\|$',
+        section, re.M
+    )
+    if len(rows) != 4 or {int(row[1]) for row in rows} != {1, 2, 3, 4}:
+        raise SystemExit("Canonical role charter must map exactly four named members to roles 1–4.")
+    return "".join(
+        f"- {name.strip()} — {role.strip()} (Member {slot})\n"
+        for name, slot, role, _status in sorted(rows, key=lambda row: int(row[1]))
+    )
+
+
+def render_activity3(template_path: Path, facts: dict[str, str]) -> str:
+    rendered = template_path.read_text(encoding="utf-8")
+    for key, value in facts.items():
+        rendered = rendered.replace("{{" + key + "}}", value)
+    unresolved = re.findall(r"\{\{[^{}]+\}\}", rendered)
+    if unresolved:
+        raise SystemExit(f"Unresolved Activity 3 research-contract tokens: {unresolved}")
+    if not rendered.startswith("1. ") or "\n2. " not in rendered or "\n3. " not in rendered:
+        raise SystemExit("Activity 3 must remain a plain three-item numbered Markdown list.")
+    return rendered.rstrip() + "\n"
+
+
+def render_schedule(schedule_path: Path) -> tuple[str, str]:
+    schedule = json.loads(schedule_path.read_text(encoding="utf-8"))
+    dated = schedule.get("dated_milestones")
+    future = schedule.get("future_work")
+    if not isinstance(dated, list) or not dated or not isinstance(future, list):
+        raise SystemExit("Schedule must contain dated_milestones and future_work arrays.")
+    rows = []
+    seen = set()
+    for item in dated:
+        when = date.fromisoformat(item["date"])
+        if when.year != 2026 or not item.get("title") or not item.get("source") or not item.get("basis"):
+            raise SystemExit(f"Incomplete or out-of-scope dated milestone: {item}")
+        if item["date"] in seen:
+            raise SystemExit(f"Duplicate dated milestone: {item['date']}")
+        seen.add(item["date"])
+        month_cells = []
+        for month in range(8, 13):
+            month_cells.append('[#circle(radius: 4pt, fill: rgb("#333333"))]' if when.month == month else "[]")
+        evidence = f'{item["date"]} · {item["status"]} · {item["source"]}'
+        cells = [typst_cell(item["title"])] + month_cells + [typst_cell(evidence)]
+        rows.append("  [" + "], [".join(cells) + "],")
+    future_rows = []
+    for item in sorted(future, key=lambda x: x["sequence"]):
+        if item.get("date") is not None or not item.get("source") or not item.get("status"):
+            raise SystemExit(f"Future work must remain explicitly undated and sourced: {item}")
+        title = typst_cell(item["title"])
+        status = typst_cell(item["status"] + " · " + item["source"])
+        future_rows.append(f"  [{title}], [{status}],")
+    return "\n".join(rows), "\n".join(future_rows)
+
+
 def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("--source", type=Path, required=True)
     parser.add_argument("--gantt-template", type=Path, required=True)
+    parser.add_argument("--team-roles", type=Path, required=True)
+    parser.add_argument("--activity3-template", type=Path, required=True)
+    parser.add_argument("--schedule", type=Path, required=True)
+    parser.add_argument("--research-contract", type=Path, required=True)
     parser.add_argument("--output-dir", type=Path, required=True)
     parser.add_argument("--source-commit", default="local")
     args = parser.parse_args()
@@ -42,7 +127,6 @@ def main() -> None:
         raise SystemExit("Extraction boundaries overlap or are out of order.")
 
     def clean_chunk(chunk: str) -> str:
-        # Remove a trailing manuscript page break when the extracted section becomes standalone.
         return re.sub(r"(?:\s*#pagebreak\(\)\s*)+$", "", chunk).strip()
 
     chunks = {
@@ -59,13 +143,9 @@ def main() -> None:
         raise SystemExit("Combined chapter extract is missing Chapter III or References.")
     if "Statement of the Problem" in chunks["conceptual-framework"]:
         raise SystemExit("Conceptual Framework extract crossed into the next Chapter I section.")
-    # Shorten standalone table headers while retaining the full original labels in a nearby note.
     chunks["conceptual-framework"] = chunks["conceptual-framework"].replace("[*Controlled feedstock and operating conditions*]", "[*Controlled conditions*]")
     chunks["conceptual-framework"] = chunks["conceptual-framework"].replace("[*System response / dependent variables*]", "[*Measured responses*]")
-    chunks["conceptual-framework"] = chunks["conceptual-framework"].replace(
-        "\n#table(",
-        "\n#v(0.5em)\n#table("
-    )
+    chunks["conceptual-framework"] = chunks["conceptual-framework"].replace("\n#table(", "\n#v(0.5em)\n#table(")
 
     args.output_dir.mkdir(parents=True, exist_ok=True)
     for stale_source in args.output_dir.glob("*.typ"):
@@ -105,7 +185,6 @@ def main() -> None:
     cover_blocks = re.findall(r"#text\(([^)]*)\)\[([\s\S]*?)\]", cover_source)
     if len(cover_blocks) < 10:
         raise SystemExit(f"Manuscript cover extraction found only {len(cover_blocks)} text blocks.")
-
     cover_lines = ["#align(center)[", "  #set par(leading: 0.65em)", "  #v(18mm)"]
     for options, raw_text in cover_blocks:
         value = " ".join(raw_text.split())
@@ -130,8 +209,7 @@ def main() -> None:
     chapter_preamble = preamble.replace("margin: 18mm", "margin: 20mm").replace("leading: 0.12em, spacing: 0.45em", "leading: 0.15em, spacing: 0.65em")
     for name, chunk in chunks.items():
         if name == "chapters-i-iii":
-            # Extract only the requested Chapters I–III body; the manuscript cover is separate.
-            body = f"""#context {{
+            body = f'''#context {{
   let cap_i_height = measure(text(top-edge: "cap-height", bottom-edge: "baseline")[I]).height
   assert(cap_i_height > 0pt, message: "Capital-I word-spacing measurement must be positive.")
   set text(spacing: cap_i_height)
@@ -139,27 +217,44 @@ def main() -> None:
 {chunk}
   ]
 }}
-"""
+'''
             document = chapter_preamble + source_cover + body
         else:
             section_preamble = preamble.replace("size: 12pt", "size: 10pt").replace("margin: 18mm", "margin: 15mm").replace("leading: 0.12em, spacing: 0.45em", "leading: 0.1em, spacing: 0.35em")
             document = section_preamble + chunk + "\n"
         (args.output_dir / f"{name}.typ").write_text(document, encoding="utf-8")
 
+    milestone_rows, future_rows = render_schedule(args.schedule)
     gantt = args.gantt_template.read_text(encoding="utf-8")
-    if gantt.count("__SOURCE_COMMIT__") != 1:
-        raise SystemExit("Gantt source must contain exactly one __SOURCE_COMMIT__ provenance token.")
-    (args.output_dir / "gantt.typ").write_text(gantt.replace("__SOURCE_COMMIT__", commit), encoding="utf-8")
+    for token, value in {
+        "__SOURCE_COMMIT__": commit,
+        "__MILESTONE_ROWS__": milestone_rows,
+        "__FUTURE_ROWS__": future_rows,
+    }.items():
+        if gantt.count(token) != 1:
+            raise SystemExit(f"Gantt template must contain exactly one {token} token.")
+        gantt = gantt.replace(token, value)
+    (args.output_dir / "gantt.typ").write_text(gantt, encoding="utf-8")
 
-    expected = {"introduction", "theoretical-framework", "conceptual-framework", "chapters-i-iii", "gantt"}
-    generated = {path.stem for path in args.output_dir.glob("*.typ")}
-    if generated != expected:
-        raise SystemExit(f"Generated source set mismatch: expected {sorted(expected)}, got {sorted(generated)}")
+    facts = contract_values(args.research_contract)
+    (args.output_dir / "activity-2-team-roles.md").write_text(render_roles(args.team_roles), encoding="utf-8")
+    (args.output_dir / "activity-3-prototype-validation.md").write_text(
+        render_activity3(args.activity3_template, facts), encoding="utf-8"
+    )
+
+    expected_typst = {"introduction", "theoretical-framework", "conceptual-framework", "chapters-i-iii", "gantt"}
+    generated_typst = {path.stem for path in args.output_dir.glob("*.typ")}
+    if generated_typst != expected_typst:
+        raise SystemExit(f"Generated Typst source set mismatch: expected {sorted(expected_typst)}, got {sorted(generated_typst)}")
     for path in args.output_dir.glob("*.typ"):
-        text = path.read_text(encoding="utf-8")
-        if commit not in text or "__SOURCE_COMMIT__" in text:
-            raise SystemExit(f"Missing or unresolved provenance in {path.name}")
-    print(f"Generated {len(expected)} source-synchronized Typst documents from {args.source}; source commit {commit}.")
+        generated = path.read_text(encoding="utf-8")
+        if commit not in generated or "__SOURCE_COMMIT__" in generated:
+            raise SystemExit(f"Missing or unresolved source provenance in {path.name}")
+    for path in args.output_dir.glob("*.md"):
+        generated = path.read_text(encoding="utf-8")
+        if "{{" in generated or "}}" in generated:
+            raise SystemExit(f"Unresolved template token in {path.name}")
+    print(f"Generated five Typst documents and two Markdown activity responses from manuscript, research contract, team-role charter, and schedule sources at {commit}.")
 
 
 if __name__ == "__main__":
