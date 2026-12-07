@@ -19,7 +19,6 @@
 #let kicker(value) = text(size: 10pt, weight: "bold", fill: muted)[#value]
 #let slide-title(value) = text(size: 30pt, weight: "bold", fill: ink)[#value]
 #let card-title(value) = text(size: 17pt, weight: "bold", fill: ink)[#value]
-#let callout(value) = text(size: 24pt, weight: "bold", fill: ink)[#value]
 #let sub(value) = text(size: 19pt, fill: ink)[#value]
 #let stage-number(value) = text(size: 17pt, weight: "bold", fill: ink)[#value]
 #let stage-title(value) = text(size: 14pt, weight: "bold", fill: ink)[#value]
@@ -163,7 +162,7 @@
   ],
 )
 #v(18pt)
-#align(center)[No first-ever or integrated-architecture novelty claim.]
+#align(center)[#text(size: 11pt)[No first-ever or integrated-architecture novelty claim.]]
 #foot("04", "NEIL")
 
 #pagebreak()
