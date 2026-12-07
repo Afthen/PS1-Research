@@ -7,6 +7,8 @@
 #assert(model.edges.len() == 18)
 #assert(model.nodes.at(0).parent_id == none)
 #assert(model.nodes.at(4).attributes.role == "independent_variable")
+#assert(model.nodes.at(4).attributes.unit == none)
+#assert(model.nodes.at(4).attributes.treatment_levels == none)
 #assert(model.nodes.at(9).attributes.plane == "immediately upstream of the burner atomizer")
 #assert(model.edges.at(0).type == "answers")
 
