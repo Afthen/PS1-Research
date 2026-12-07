@@ -123,7 +123,7 @@ Each member prepares a compact personal defense sheet for their domain containin
 - Likely challenges and the evidence that supports the answer.
 - Any inconsistency or unresolved issue that must be raised with the team rather than concealed.
 
-The team then conducts a mock defense in which members question one another outside their assigned domains. The single five-minute opening presenter is selected separately by the team; the role allocation does not automatically appoint the presenter.
+The team then conducts a mock defense in which members question one another outside their assigned domains. The five-minute opening is delivered by all four members in the sequence defined in `quality/defense-presentation-notes.md`; the role allocation defines first-response domains, while the speaking handoffs are the separate delivery plan.
 
 ## 10. Name mapping and acceptance
 
@@ -142,7 +142,7 @@ Do not infer identities, skills, or personal preferences. The researcher supplie
 - [x] Primary manuscript territories and first-response defense domains defined.
 - [x] Engineering-design and experimental-methodology responsibilities distinguished.
 - [x] Cross-review and whole-paper comprehension requirements defined.
-- [x] Single presenter kept as a separate team decision.
+- [x] Four-member speaking sequence and handoffs defined in the defense presentation notes.
 - [x] Actual names mapped to the four roles in the supplied order.
 - [ ] Each member confirms their assignment.
 - [ ] Four members complete a whole-paper mock defense and record weak areas.
