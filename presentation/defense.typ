@@ -44,7 +44,7 @@
   #kicker("PROJECT STUDY 1  ·  9 DECEMBER 2026")
   #v(30pt)
   #heading[
-    From waste cooking oil    to measured shaft power
+    From waste cooking oil#linebreak()to measured shaft power
   ]
   #v(22pt)
   #rule()
@@ -108,13 +108,13 @@
   [
     #kicker("TO BE VERIFIED")
     #v(14pt)
-    Host + expander    WCO properties    Fuel circuit + atomizer    Calibration + total cost
+    Host + expander#linebreak()WCO properties#linebreak()Fuel circuit + atomizer#linebreak()Calibration + total cost
   ],
   [
     #kicker("BEFORE ANY BUILD OR FIRING")
     #v(14pt)
     #heading[
-      Qualified review      Required approvals      Inspection + protection      Approved commissioning
+      Qualified review#linebreak()Required approvals#linebreak()Inspection + protection#linebreak()Approved commissioning
     ]
   ],
 )
@@ -145,13 +145,13 @@
   [
     #kicker("PRIOR ART")
     #v(12pt)
-    WCO preheating    Atomization    Waste-oil boilers    Steam-power architectures
+    WCO preheating#linebreak()Atomization#linebreak()Waste-oil boilers#linebreak()Steam-power architectures
   ],
   [
     #kicker("BOUNDED CONTRIBUTION")
     #v(12pt)
     #heading[
-      #independent_variable_label      ↓      #primary_outcome_label
+      #independent_variable_label#linebreak()↓#linebreak()#primary_outcome_label
     ]
     Synchronized all-input energy accounting
   ],
@@ -292,7 +292,7 @@
 #align(center)[
   #v(58pt)
   #heading[
-    Count every input once.    Compare synchronized output.    Report the measured boundary.
+    Count every input once.#linebreak()Compare synchronized output.#linebreak()Report the measured boundary.
   ]
   #v(32pt)
   #rule()
