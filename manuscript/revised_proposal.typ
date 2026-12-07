@@ -3,46 +3,33 @@
 // Content is synchronized incrementally as evidence and decisions are verified.
 // Unresolved apparatus/laboratory/adviser-dependent details remain explicitly provisional.
 // Visual/layout review authorized by the researcher on 7 December 2026; keep subsequent edits typographic and evidence-based.
-// Owner typography direction (7 December 2026): 12 pt Arial Narrow, non-justified paragraphs, and borderless Swiss-style tables with 1 em row/column gutters.
+// Owner typography direction (8 December 2026): 12 pt throughout; default word spacing; 0.5 em leading and paragraph spacing; 2 em first-line indent and post-table spacing.
 #import "../research/research-contract.typ": feedstock_scope, independent_variable, primary_outcome, secondary_outcome, input_boundary, no_generator_scope, expander_candidate, expander_alternative
 
 #set page(
   paper: "a4",
   margin: 20mm,
   numbering: none,
-  header: context align(right)[#text(size: 12pt, fill: luma(100))[PROJECT STUDY 1 | REVISED PROPOSAL]],
+  header: none,
   footer: none,
 )
-// Establish the intended face and size before measuring optical spacing.
+// Owner typography specification: normal font word spacing, 12 pt throughout,
+// 0.5 em leading and paragraph spacing, 2 em first-line indentation.
 #set text(font: "Arial", size: 12pt, lang: "en", hyphenate: false, top-edge: "ascender", bottom-edge: "descender")
-// Typst leading is the extra gap between line boxes, not the complete baseline distance.
-// Measure the actual lowercase-o and uppercase-O glyph bounds and lowercase-o advance in
-// the active embedded font. Explicit glyph bounds avoid using the full line box as a proxy.
-#show: document => context {
-  let small_o_width = measure(text()[o]).width
-  let small_o_height = measure({ set text(top-edge: "bounds", bottom-edge: "bounds"); [o] }).height
-  let capital_o_height = measure({ set text(top-edge: "bounds", bottom-edge: "bounds"); [O] }).height
-  let regular_ascender = measure({ set text(weight: "regular", top-edge: "ascender", bottom-edge: "baseline"); [H] }).height
-  let regular_descender = measure({ set text(weight: "regular", top-edge: "baseline", bottom-edge: "descender"); [g] }).height
-  assert(small_o_width > 0pt, message: "Lowercase-o word spacing must be positive.")
-  assert(small_o_height > 0pt, message: "Lowercase-o glyph height must be positive.")
-  assert(capital_o_height > small_o_height, message: "Uppercase-O glyph bounds must exceed lowercase-o glyph bounds.")
-  assert(regular_ascender > 0pt and regular_descender > 0pt, message: "Regular-font line edges must be positive.")
-  // Pin every weight to the regular face's measured line edges so bold table headings
-  // cannot collapse wrapped lines when the bold font file reports different metrics.
-  set text(
-    spacing: small_o_width,
-    top-edge: regular_ascender,
-    bottom-edge: -regular_descender,
-  )
-  set par(justify: false, leading: small_o_height, spacing: capital_o_height, first-line-indent: 1.15em)
-  document
-}
+#set par(
+  justify: false,
+  leading: 0.5em,
+  spacing: 0.5em,
+  first-line-indent: 2em,
+)
+// Paragraph-to-heading spacing is 2 em; heading-to-paragraph spacing is 0.5 em.
+// Chapter headings leave 1 em before their first section heading.
+#show heading: set block(above: 2em, below: 0.5em)
+#show heading.where(level: 1): set block(above: 2em, below: 1em)
 // Keep equation text at the same nominal 12 pt size as the body font.
-// Fractions are forced to display style so numerator and denominator are not compressed.
 #show math.equation: set text(font: "New Computer Modern Math", size: 12pt)
-#show math.frac: it => math.display(it)
 #set heading(numbering: none)
+#show figure.where(kind: table): set block(breakable: true, below: 2em)
 #show heading.where(level: 1): set text(size: 12pt, weight: "bold")
 #show heading.where(level: 2): set text(size: 12pt, weight: "bold")
 #show heading.where(level: 3): set text(size: 12pt, weight: "bold", style: "italic")
@@ -50,48 +37,49 @@
 #set table(
   stroke: none,
   column-gutter: 1em,
-  row-gutter: 1em,
+  row-gutter: 0.5em,
   inset: (x: 2pt, y: 1pt),
   align: left,
 )
 // Keep each table row intact across page breaks; repeated headers identify continuations.
 #set table.cell(breakable: false)
 
-// Select each table's column fractions by measuring complete table height, not by guessing.
-// The exhaustive search covers the feasible 2%-resolution simplex with every column >= 10%,
-// and includes both the prior ratio and equal-width baseline. This is the global minimum over
-// that declared finite candidate set, not a claim of a continuous mathematical optimum.
-// Row heights are measured directly; equal line counts are not assumed to minimize table height.
+// Compare Typst-native intrinsic auto tracks with a bounded adaptive fr search.
+// The auto candidate is the native content-aware baseline. Fractional candidates
+// preserve the declared per-table seed ratio and are refined by pairwise transfers;
+// every trial is measured as a complete table at the actual parent width.
 #let measured-table(
   column-count: 3,
   baseline: (1, 1, 1),
   stroke: none,
   column-gutter: 1em,
-  row-gutter: 1em,
+  row-gutter: 0.5em,
   inset: (x: 2pt, y: 1pt),
   align: left,
   ..cells,
 ) = context {
   assert(column-count == 2 or column-count == 3, message: "Measured table optimizer supports two or three columns.")
   assert(baseline.len() == column-count, message: "Baseline fraction count must match table columns.")
-  // Reapply the complete optical text metrics before measuring so the selected
-  // fractions minimize the actual final table in both the manuscript and generated extracts.
-  let small_o_width = measure(text()[o]).width
-  let small_o_height = measure({ set text(top-edge: "bounds", bottom-edge: "bounds"); [o] }).height
-  let capital_o_height = measure({ set text(top-edge: "bounds", bottom-edge: "bounds"); [O] }).height
-  let regular_ascender = measure({ set text(weight: "regular", top-edge: "ascender", bottom-edge: "baseline"); [H] }).height
-  let regular_descender = measure({ set text(weight: "regular", top-edge: "baseline", bottom-edge: "descender"); [g] }).height
-  assert(small_o_width > 0pt and small_o_height > 0pt and capital_o_height > small_o_height,
-    message: "Measured table optical metrics must be positive and correctly ordered.")
-  assert(regular_ascender > 0pt and regular_descender > 0pt,
-    message: "Measured table font line edges must be positive.")
-  set text(spacing: small_o_width, top-edge: regular_ascender, bottom-edge: -regular_descender)
-  set par(leading: small_o_height, spacing: capital_o_height)
-  let height-of = weights => measure(layout(size => rect(
-    width: 0pt,
-    height: measure(
+  set par(leading: 0.5em, spacing: 0.5em, first-line-indent: 0pt)
+
+  let total-of = weights => if column-count == 2 {
+    weights.at(0) + weights.at(1)
+  } else {
+    weights.at(0) + weights.at(1) + weights.at(2)
+  }
+  let minimum-share = 0.1
+  let valid-weights = weights => {
+    let total = total-of(weights)
+    weights.all(weight => weight > 0 and weight >= minimum-share * total)
+  }
+  assert(valid-weights(baseline), message: "Every seed column must meet the 10% minimum fractional-track share.")
+
+  let columns-for = weights => weights.map(weight => weight * 1fr)
+  let auto-columns = if column-count == 2 { (auto, auto) } else { (auto, auto, auto) }
+  let height-of = columns => measure(layout(size => {
+    let result = measure(
       table(
-        columns: weights.map(weight => weight * 1fr),
+        columns: columns,
         stroke: stroke,
         column-gutter: column-gutter,
         row-gutter: row-gutter,
@@ -100,38 +88,52 @@
         ..cells,
       ),
       width: size.width,
-    ).height,
-  ))).height
-  // Construct the complete finite candidate set without mutable state.
-  let grid_candidates = if column-count == 2 {
-    range(5, 46).map(index => index * 2).map(first => (weights: (first, 100 - first)))
-  } else {
-    range(5, 41).map(index => index * 2).map(first =>
-      range(5, calc.floor((90 - first) / 2) + 1).map(index => index * 2).map(second =>
-        (weights: (first, second, 100 - first - second))
-      )
-    ).flatten()
-  }
-  let equal_weights = if column-count == 2 { (1, 1) } else { (1, 1, 1) }
-  let baseline_candidate = (weights: baseline)
-  let equal_candidate = (weights: equal_weights)
-  let candidates = (baseline_candidate, equal_candidate) + grid_candidates
-  // Fold over candidates, carrying the lowest measured whole-table height.
-  let (best_candidate, best_height) = candidates.fold(
-    (baseline_candidate, height-of(baseline)),
-    (best, candidate) => {
-      let candidate_height = height-of(candidate.weights)
-      if candidate_height < best.at(1) {
-        (candidate, candidate_height)
+    )
+    assert(result.width <= size.width, message: "Measured table exceeds the available text width.")
+    rect(width: 0pt, height: result.height)
+  })).height
+
+  let auto-height = height-of(auto-columns)
+  let seed-height = height-of(columns-for(baseline))
+  // Each scale evaluates every feasible pairwise transfer and accepts the
+  // best strict improvement. The step halves from 1 to 1/16 seed-ratio units.
+  // Each scale is visited once: at most 5 × 2 × 3 = 30 trial layouts.
+  let steps = (1, 0.5, 0.25, 0.125, 0.0625)
+  let refined = steps.fold(
+    (weights: baseline, height: seed-height),
+    (best, step) => {
+      let w = best.weights
+      let neighbors = if column-count == 2 {
+        (
+          (w.at(0) + step, w.at(1) - step),
+          (w.at(0) - step, w.at(1) + step),
+        )
       } else {
-        best
+        (
+          (w.at(0) + step, w.at(1) - step, w.at(2)),
+          (w.at(0) - step, w.at(1) + step, w.at(2)),
+          (w.at(0) + step, w.at(1), w.at(2) - step),
+          (w.at(0) - step, w.at(1), w.at(2) + step),
+          (w.at(0), w.at(1) + step, w.at(2) - step),
+          (w.at(0), w.at(1) - step, w.at(2) + step),
+        )
       }
+      let trials = neighbors.filter(valid-weights).map(weights => (
+        weights: weights,
+        height: height-of(columns-for(weights)),
+      ))
+      trials.fold(best, (winner, trial) =>
+        if trial.height < winner.height { trial } else { winner }
+      )
     },
   )
-  let best_weights = best_candidate.weights
-  assert(best_height > 0pt, message: "Measured table height must be positive.")
+
+  let use-auto = auto-height <= refined.height
+  let selected-columns = if use-auto { auto-columns } else { columns-for(refined.weights) }
+  let selected-height = if use-auto { auto-height } else { refined.height }
+  assert(selected-height > 0pt, message: "Measured table height must be positive.")
   table(
-    columns: best_weights.map(weight => weight * 1fr),
+    columns: selected-columns,
     stroke: stroke,
     column-gutter: column-gutter,
     row-gutter: row-gutter,
@@ -140,11 +142,13 @@
     ..cells,
   )
 }
-#set list(marker: "–", indent: 1.2em, body-indent: 0.45em)
-#set enum(numbering: "1.")
+#set list(marker: "–", indent: 2em, body-indent: 0.5em)
+#set enum(numbering: "1.", indent: 2em, body-indent: 0.5em)
 
 #align(center)[
   #v(18mm)
+  // The title-page masthead and long title contain explicit stacked lines;
+  // use a 1 em baseline gap here to prevent the font's multi-line boxes colliding.
   #set par(leading: 1em)
   #text(size: 12pt, weight: "bold")[REPUBLIC OF THE PHILIPPINES] \
   #text(size: 12pt, weight: "bold")[EULOGIO “AMANG” RODRIGUEZ INSTITUTE OF SCIENCE AND TECHNOLOGY] \
@@ -156,6 +160,7 @@
   ]
   #v(12mm)
   #text(size: 12pt)[A Project Study 1 Proposal]
+  #parbreak()
   #text(size: 12pt)[In Partial Fulfillment of the Requirements for the Course Project Study 1]
   #v(16mm)
   #text(size: 12pt, weight: "bold")[Submitted to:]
@@ -167,7 +172,7 @@
   #table(
     columns: (auto, auto),
     align: (right, left),
-    column-gutter: 0pt,
+    column-gutter: 0.5em,
     row-gutter: 2pt,
     stroke: none,
     [#align(right)[#text(size: 12pt)[Barotilla,]]], [#align(left)[#text(size: 12pt)[Mark Neil C.]]],
@@ -187,16 +192,11 @@
 The researchers gratefully acknowledge the guidance of their project adviser and the support of the College of Engineering faculty and staff during the preparation of this proposal. They also thank their families for their encouragement. Any external establishment, laboratory, or personnel who provide material or technical assistance during the study will be acknowledged in the final manuscript after their contributions are confirmed.
 #pagebreak()
 
-#context {
-  let toc_word_space = measure(text(size: 10pt)[o]).width
-  let toc_o_height = measure({ set text(size: 10pt, top-edge: "bounds", bottom-edge: "bounds"); [o] }).height
-  let toc_O_height = measure({ set text(size: 10pt, top-edge: "bounds", bottom-edge: "bounds"); [O] }).height
-  assert(toc_word_space > 0pt and toc_o_height > 0pt and toc_O_height > toc_o_height,
-    message: "TOC optical spacing metrics must be positive and correctly ordered.")
-  set text(size: 10pt, spacing: toc_word_space)
-  set par(leading: toc_o_height, spacing: toc_O_height)
-  outline(title: [TABLE OF CONTENTS], depth: 3, indent: 1em)
-}
+#outline(title: [TABLE OF CONTENTS], depth: 3, indent: 1em)
+#pagebreak()
+#outline(target: figure.where(kind: image), title: [LIST OF FIGURES], indent: 1em)
+#pagebreak()
+#outline(target: figure.where(kind: table), title: [LIST OF TABLES], indent: 1em)
 #pagebreak()
 #set page(numbering: "1", footer: context align(center)[#text(size: 12pt)[#counter(page).display("1")]])
 #counter(page).update(1)
@@ -261,15 +261,20 @@ The measurement boundary must prevent double counting. If an auxiliary is mechan
 
 The conceptual framework treats measured WCO temperature immediately upstream of the atomizer as the independent variable. The system response is the mechanical output of a steam expander measured directly at its shaft. The feedstock source and preparation, fuel mass-flow target, combustion-air condition, burner/atomizer, target steam-expander inlet state, applied load sequence, and measurement interval are controlled conditions. Actual steam mass flow is a measured process response; actual inlet pressure, temperature, and quality are recorded to verify the common approved state target. The framework represents the proposed causal sequence; it does not claim that the apparatus has already been fabricated or that results have already been obtained.
 
-#measured-table(
+#figure(
+  measured-table(
   column-count: 3,
   baseline: (1.2, 0.7, 1.5),
   table.header(repeat: true, [*Controlled conditions*], [*WCO temperature*], [*Measured responses*]),
   [One traceable WCO source and standardized preparation; fixed burner/atomizer; controlled WCO mass flow and combustion-air setting; common approved steam-expander inlet-state target; identical brake-load sequence and measurement interval. Steam mass flow is measured as a process response.],
   [WCO temperature measured immediately upstream of the burner atomizer at three empirically selected levels: $T_1$, $T_2$, and $T_3$.],
   [*Primary:* maximum sustained brake/shaft power over the safe load sweep. *Secondary:* system-input-to-shaft-efficiency-versus-load map and efficiency at the corresponding maximum-power operating point. *Supporting:* steam mass flow/state, WCO and any co-fuel consumption, specific WCO consumption, auxiliary electrical power, uninterrupted operating duration, flameouts, fuel-feed interruptions, nozzle-clogging events, and exhaust-gas temperature.],
+  ),
+  kind: table,
+  placement: none,
+  caption: [Relationship among controlled conditions, the independent variable, and measured responses.],
 )
-#align(center)[#text(size: 12pt, style: "italic")[Table 1. Relationship among controlled conditions, the independent variable, and measured responses.]]
+
 
 The expected mechanism is that changing atomizer-inlet WCO temperature changes viscosity and may alter fuel delivery and atomization. These changes can influence combustion and heat transfer to the boiler, changing the steam mass flow available at the common approved expander-inlet state target and therefore the torque and speed available at the shaft under an applied load. Actual inlet pressure, temperature, and quality are monitored; they are not treated as independent responses when the run is accepted within the common target tolerance. The net effect on maximum sustained shaft power and system-input-to-shaft efficiency remains an empirical question. The applied brake load is used to map the operating response at each temperature; the same load sequence will be used for all temperature treatments.
 
@@ -333,7 +338,8 @@ The study will not include an electrical generator, grid connection, or electric
 
 == Definition of Terms
 
-#measured-table(
+#figure(
+  measured-table(
   column-count: 2,
   baseline: (0.8, 3),
   table.header(repeat: true, [*Term*], [*Operational definition in this study*]),
@@ -348,6 +354,10 @@ The study will not include an electrical generator, grid connection, or electric
   [Steam expander], [A reciprocating steam engine or turbine that converts the energy of generated steam into mechanical shaft work; the final type is subject to facility and engineering review.],
   [Steam-generation rate], [The mass of steam generated per unit time, recorded as a supporting thermal-system measurement rather than the final useful output.],
   [Waste cooking oil (WCO)], [Used edible vegetable oil collected after food preparation and selected as the experimental fuel; it excludes engine oil, mineral oil, and unrelated industrial waste oils.],
+  ),
+  kind: table,
+  placement: none,
+  caption: [Operational definitions of key terms used in the study.],
 )
 
 
@@ -494,10 +504,11 @@ Oil from households, unrelated restaurants, engine-oil sources, mineral-oil sour
 === Feedstock Properties to Be Characterized
 #v(0.5em)
 
-#measured-table(
+#figure(
+  measured-table(
   column-count: 3,
   baseline: (0.9, 1.3, 1.8),
-  table.header(repeat: true, [*Property*], [*Purpose in the experiment*], [*Proposed measurement approach*]),
+  table.header(repeat: true, [*Property*], [*Purpose in the experiment*], [*Proposed method*]),
   [Density at the actual pump-inlet temperature and each candidate treatment temperature (if distinct)], [Converts gravimetric fuel mass flow to volumetric flow for pump sizing and actual-temperature shear-rate, Reynolds-number, and hydraulic calculations.], [Use a calibrated pycnometer in a temperature-controlled bath or a validated temperature-controlled density meter at the actual pump-inlet temperature and each candidate treatment temperature. If the pump-inlet temperature coincides with a treatment temperature, do not duplicate the point. Record sample temperature, calibration, repeatability, and uncertainty; do not substitute ambient-temperature density.],
   [Apparent dynamic viscosity versus shear rate at T1–T3 and actual pump-inlet temperature if distinct], [Establishes the WCO flow curve and temperature dependence relevant to pump, line, filter, and atomizer operation; the pump-inlet point supports pump sizing while T1–T3 inform feasible treatment levels.], [Use temperature-controlled steady-shear rotational rheometry in controlled-rate mode with coaxial-cylinder/concentric-cylinder (cup-and-bob) geometry under ISO 3219-2:2021 and ISO 3219-3:2026 guidance. After a documented pre-shear/rest sequence, run log-spaced increasing/decreasing shear-rate sweeps. Record torque, stress, geometry/gap, rpm, shear rate, apparent viscosity, actual sample temperature, conditioning, repeatability, and calibration. The provider must establish the upper valid laminar shear-rate limit at each temperature; do not substitute a single-speed spindle or unvalidated geometry.],
   [Moisture content], [Checks dehydration effectiveness and identifies water contamination.], [Use Karl Fischer or another validated fats/oils moisture method; confirm sample compatibility with the laboratory.],
@@ -507,6 +518,10 @@ Oil from households, unrelated restaurants, engine-oil sources, mineral-oil sour
   [Net calorific value (NCV/LHV)], [Provides the as-fired fuel chemical-energy input used in the steady-state system-input-to-shaft calculation.], [Determine directly only if the laboratory has a validated method suitable for raw WCO. Otherwise calculate from measured GCV/HHV, hydrogen, and moisture on consistent bases; if any result is dry-ash-free, obtain measured ash and convert to dry basis. Record the exact basis, equation, uncertainty, sample preparation, and laboratory method suitability. UK CHPQA Guidance Note 29 v3 is a documented alternative-fuel basis-conversion reference, not a WCO-specific test standard (Department for Energy Security and Net Zero, 2026). Do not label HHV as LHV.],
   [Flash point], [Informs fuel storage/handling risk and the preheating hazard assessment.], [Use a closed-cup method accepted by a qualified laboratory for fats/oils; document its range and applicability. Flash point alone is not a safe maximum operating temperature.],
   [Elemental hydrogen content], [Required with GCV/HHV and moisture to determine NCV/LHV on a consistent basis.], [Use CHN/CHNS/O elemental analysis or another validated method appropriate to WCO; record exact reporting basis and uncertainty. Convert as-received hydrogen to dry basis using measured moisture; if hydrogen is dry-ash-free, obtain measured ash for conversion to dry basis.],
+  ),
+  kind: table,
+  placement: none,
+  caption: [Properties of the selected WCO feedstock and proposed characterization methods.],
 )
 
 The actual laboratory methods, applicable standards, test temperatures, and instrument models will be entered in the final protocol after consultation with laboratory personnel. A literature value for a different WCO sample will not be substituted for a measurement of the study feedstock. During preliminary operation, verify whether preheating changes moisture content or causes measurable mass loss between the supply reservoir and the atomizer. Compare representative moisture measurements of the conditioned reservoir fuel and a safely collected, cooled atomizer-inlet sample at each proposed temperature treatment. The WCO mass-flow rate and NCV/LHV used together in the energy-input calculation must represent the same fuel stream and measurement plane. If moisture is unchanged within measurement uncertainty and downstream gravimetric verification confirms delivery equivalence, the conditioned-batch NCV/LHV may be paired with the reservoir mass-loss rate. If moisture changes materially, use the atomizer-inlet sample to determine the matching as-fired NCV/LHV and use the post-preheater mass-flow rate or a reconciled mass balance that accounts for removed water. Do not pair reservoir mass loss with a different downstream fuel basis without correction. This moisture check is a measurement-quality control, not an additional independent variable.
@@ -524,7 +539,8 @@ Figure 1 presents the original functional synthesis of the process flow and meas
 
 For proposal-level apparatus planning, the leading candidate is a #expander_candidate coupled to a mechanical reaction-arm brake/dynamometer with a calibrated force sensor and an encoder or tachometer. This is a provisional architecture preference, not a selected or available unit: a reciprocating expander is favored because its comparatively lower speed and higher shaft torque are more amenable to direct mechanical loading and low-range torque measurement than a small high-speed #expander_alternative. The #expander_alternative remains an alternative only if a verified available unit offers a better documented steam, shaft-load, measurement, safety, and cost envelope. The final expander and brake will be selected from actual facility inventory and supplier data; no pressure, steam rate, speed, torque, shaft-power rating, or dimensional specification is assumed in this proposal. Once a candidate is verified, its continuous operating map will set the allowable load range, and the boiler/burner thermal design will be derived from that steam demand and the characterized WCO rather than from an arbitrary target output.
 
-#measured-table(
+#figure(
+  measured-table(
   column-count: 3,
   baseline: (0.85, 1.15, 1.9),
   table.header(repeat: true, [*Stage*], [*Function*], [*Key measurements or controls*]),
@@ -534,6 +550,10 @@ For proposal-level apparatus planning, the leading candidate is a #expander_cand
   [Boiler/steam generation], [Transfer combustion heat to feedwater and supply steam to the expander.], [Feedwater condition, boiler pressure/temperature, steam mass flow and state.],
   [Steam expansion], [Convert steam energy into mechanical work at the output shaft.], [Expander inlet condition, rotational speed, shaft torque, applied brake load.],
   [Brake and data system], [Apply repeatable load and record operating variables for performance calculation.], [Calibrated torque/force and speed measurements, time base, fuel mass, auxiliary real power.],
+  ),
+  kind: table,
+  placement: none,
+  caption: [Functional stages, process roles, and key measurements of the proposed system.],
 )
 
 The fuel-energy boundary includes every fuel stream that continues during the accepted steady-state interval. Startup-only pilot fuel is quantified separately; any pilot or co-fuel that continues during measurement is included. The auxiliary-power sum includes the measured real power of every powered process device used in the selected arrangement: preheater, fuel and feedwater pumps, combustion-air blower, ignition and controls, cooling/draft fans, and any atomizing-air compressor or booster. Meter each load at its actual supply and do not double-count a shared fan. If compressed air is supplied by a facility utility, meter it or allocate its energy using documented compressor energy per delivered volume and measured air flow; otherwise disclose the exclusion and do not claim complete system-input-to-shaft efficiency. Useful output is measured shaft power before any generator. Steam mass flow and state are supporting measurements, not substitutes for shaft output. Document recovered-heat arrangements so internal heat is not counted as an external input.
@@ -543,7 +563,8 @@ Any thermal stream crossing the declared boundary must be quantified over the sa
 == Variables and Operational Measurements
 #v(0.5em)
 
-#measured-table(
+#figure(
+  measured-table(
   column-count: 3,
   baseline: (0.7, 0.9, 2.4),
   table.header(repeat: true, [*Variable role*], [*Variable*], [*Operational definition / treatment*]),
@@ -568,12 +589,17 @@ Any thermal stream crossing the declared boundary must be quantified over the sa
   [Controlled], [Expander exhaust/backpressure condition], [If a condenser is used, hold and record exhaust/condensing pressure and cooling-water inlet temperature/flow; if atmospheric exhaust is used, document the fixed unobstructed discharge arrangement and ambient pressure.],
   [Controlled], [Brake-load sequence], [Same predeclared sequence of load points and stabilization criteria at each temperature.],
   [Controlled], [Measurement interval], [Same steady-state measurement duration and trial procedure for all treatments.],
+  ),
+  kind: table,
+  placement: none,
+  caption: [Independent, dependent, supporting, and controlled variables and their operational definitions.],
 )
 
 == Research Instruments
 #v(0.5em)
 
-#measured-table(
+#figure(
+  measured-table(
   column-count: 3,
   baseline: (1, 1.1, 1.9),
   table.header(repeat: true, [*Instrument / equipment*], [*Measurement or function*], [*Minimum requirement*]),
@@ -600,6 +626,10 @@ Any thermal stream crossing the declared boundary must be quantified over the sa
   [Exhaust temperature sensor], [Supporting exhaust temperature.], [Fixed and documented measurement location.],
   [Calibrated ambient CO monitor or qualified work-environment measurement service], [Safety monitoring of combustion-related workplace exposure during indoor or near-occupied commissioning/testing where warranted by the risk assessment.], [Use a calibrated instrument and an OSH-approved sampling plan; compare results with applicable exposure limits. This is a safety control, not an emissions-performance outcome.],
   [Gas analyzer (only if emissions are added as an approved outcome)], [Concentrations of specified exhaust species.], [Calibrated analyzer and sampling protocol; not assumed available or included in the core study.],
+  ),
+  kind: table,
+  placement: none,
+  caption: [Research instruments and minimum measurement requirements.],
 )
 
 Provisional measurement-performance targets are a scale/accuracy of 1% of measured value or better for both torque and rotational speed. PNS/BAFS PABES 302:2020 lists a 1% minimum scale of accuracy for torque and rotational speed in four-wheel-tractor testing and includes a Prony brake among its dynamometer options. PNS/BAFS 397:2024 provides an adjacent method precedent for calibrated dynamometer testing under stabilized conditions, but its scope is agricultural/biosystems reciprocating internal-combustion engines and it does not prescribe torque or speed accuracy values (Bureau of Agriculture and Fisheries Standards [BAFS], 2020, 2024). Neither standard is directly applicable to a steam expander; these are provisional project targets, not compliance claims. Instrument accuracy is not the same as combined measurement uncertainty. Prepare a separate uncertainty budget for the complete torque/speed chain, including calibration, resolution, repeatability, drift, alignment, effective-arm geometry, and synchronization, and propagate it through brake power and efficiency. If the selected instruments cannot meet the provisional target, report their actual performance and determine whether the smallest practically meaningful treatment effect remains resolvable before finalizing the trials.
@@ -660,12 +690,13 @@ For initial pump selection, compare variable-speed external-gear and progressing
 
 The following is an indicative, relative 12-week implementation sequence for planning after the required facility and host-access arrangements have been secured. Week 1 is the first authorized week of project execution; it is not tied to a calendar month or a fixed semester date. The sequence is conditional on written facility access, an approved technical-service or host arrangement, a feasible cost within the project ceiling, and the required professional, institutional, and regulatory approvals. The schedule does not authorize outreach, expenditure, fabrication, pressure testing, or operation.
 
-#measured-table(
+#figure(
+  measured-table(
   column-count: 3,
   baseline: (0.9, 2.5, 3.8),
   stroke: none,
   column-gutter: 0.8em,
-  row-gutter: 0.65em,
+  row-gutter: 0.5em,
   inset: (x: 3pt, y: 4pt),
   align: left,
   table.header([*Period*], [*Planned work package*], [*Output / completion gate*]),
@@ -676,6 +707,10 @@ The following is an indicative, relative 12-week implementation sequence for pla
   [Week 9], [Calibrate or verify the selected instruments; validate the fuel circuit in an approved non-ignition arrangement; conduct qualified preliminary operation and establish the final steady-state and trial acceptance criteria.], [Traceable calibration/verification records, validated measurement chain, and predeclared pilot-based trial protocol.],
   [Weeks 10–11], [Conduct the controlled WCO-temperature trials using the common brake-load sequence and the approved independent-run protocol; record deviations and synchronized measurements.], [Complete raw-data records for every accepted run, with exclusions and deviations documented.],
   [Week 12], [Screen and reduce the data; calculate shaft power and system-input-to-shaft efficiency; evaluate repeatability and measurement uncertainty; interpret and document the findings.], [Auditable calculations, performance maps, uncertainty summary, limitations, and research report.]
+  ),
+  kind: table,
+  placement: none,
+  caption: [Proposed 12-week implementation sequence and completion gates.],
 )
 
 The week ranges are planning estimates, not measured task durations or guaranteed completion dates. The schedule begins only after facility access and the required host arrangement are secured; the external facility/MOA process may extend the pre-start period and is not included in the 12 weeks. The published ITDI MOA processing estimate recorded in the facility-feasibility issue is a schedule risk that must be reconfirmed with the provider. Each phase is a hold point: if access, cost, feedstock characterization, design review, permits, inspection, calibration, or safe operating conditions are not achieved, dependent work must pause and the schedule must be revised rather than compressed or bypassed. The number and duration of definitive experimental runs will be set from pilot repeatability, measurement uncertainty, and practical constraints; Week 11 is therefore provisional.
@@ -837,7 +872,7 @@ The final system must include pressure relief devices with independently verifie
 #pagebreak()
 #align(center)[#heading(level: 1, numbering: none)[REFERENCES]]
 #v(8pt)
-#set text(size: 12pt)
+#set par(first-line-indent: 0pt, hanging-indent: 2em, leading: 0.5em, spacing: 0.5em)
 
 Abrajano, R. M. C., Gaspar, L. A. G., Fabro, G. S. R., Ramos, J. N., & Rabago, R. M. A. (2023). Waste cooking oil disposal practices of selected restaurants in Subic Bay, Olongapo and Zambales. *International Journal of Multidisciplinary: Applied Business and Education Research, 4*(4), 1173–1181. https://doi.org/10.11594/ijmaber.04.04.15
 
