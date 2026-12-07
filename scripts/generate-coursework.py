@@ -174,7 +174,7 @@ def main() -> None:
     frameworks = chunks["activity-4-frameworks"]
     if not (frameworks.startswith("== Introduction\n") and "== Theoretical Framework\n" in frameworks and "== Conceptual Framework\n" in frameworks):
         raise SystemExit("Activity 4 combined extract is missing one of its three required framework sections.")
-    if "== Statement of the Problem\\n" in frameworks or "#align(center)[#heading(level: 1, numbering: none)[CHAPTER II:" in frameworks:
+    if "== Statement of the Problem\n" in frameworks or "#align(center)[#heading(level: 1, numbering: none)[CHAPTER II:" in frameworks:
         raise SystemExit("Activity 4 combined extract crossed beyond the three requested sections.")
     chunks["activity-4-frameworks"] = frameworks.replace("[*Controlled feedstock and operating conditions*]", "[*Controlled conditions*]")
     chunks["activity-4-frameworks"] = chunks["activity-4-frameworks"].replace("[*System response / dependent variables*]", "[*Measured responses*]")
