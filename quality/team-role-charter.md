@@ -1,196 +1,150 @@
 <!-- authored-by:assistant -->
 
-# Four-member team role charter
+# Four-member paper and defense specialization charter
 
 **Project:** Project Study 1 — controlled waste-cooking-oil combustion, steam expansion, and measured mechanical shaft output  
-**Parent:** [Defense Master Plan #49](https://github.com/Afthen/PS1-Research/issues/49) · [Role-division plan #83](https://github.com/Afthen/PS1-Research/issues/83)  
-**Status:** Four role slots defined. Actual name-to-role mapping is pending researcher input.
+**Parent:** [Defense Master Plan #49](https://github.com/Afthen/PS1-Research/issues/49) · [Role-division Master Plan #83](https://github.com/Afthen/PS1-Research/issues/83)  
+**Status:** Four paper/defense specializations defined. Actual name-to-role mapping and member acceptance remain pending.
 
-## 1. Operating rules
+## 1. Purpose and governing rule
 
-Each member has one primary workstream and is accountable for its completeness, evidence, handoffs, and status. Accountability is not exclusive authorship or permission to self-approve. Each critical work product has a separate reviewer. All four researchers remain co-authors and must understand the entire proposal, not only their assigned chapter.
+These are **paper-content and oral-defense specializations**, not general project-management or next-semester execution jobs. Each member is the first-response lead and deepest prepared explainer for one defined domain of the Chapters I–III proposal. This gives every major part of the paper a clear defense owner.
 
-This charter separates the **9 December 2026 Chapters I–III proposal defense** from **next-semester physical execution**. External outreach and quotations remain deferred until next semester. Nothing here authorizes spending, external commitments, facility use, fabrication, firing, pressure testing, or operation.
+**All four members must read, understand, and be able to defend the entire manuscript.** A member's assigned domain determines who prepares the deepest explanation and answers first; it does not excuse anyone from questions about another chapter. Every member remains a co-author and must understand how the chapters connect.
 
-Preserve the approved research contract: Approach A paper / Approach B machine; one traceable, characterized WCO batch; measured WCO temperature immediately upstream of the atomizer as the sole candidate independent variable; direct mechanical shaft power as primary outcome; synchronized system-input-to-shaft efficiency as secondary outcome; no generator. Preserve the ₱40,000 hard all-in ceiling and conservative ≤₱20,000 base-case planning rule. Four stated ₱10,000 contributions do not prove that anyone has paid or authorize expenditure.
+The division must preserve the approved research contract: Approach A paper / Approach B machine; one traceable, characterized WCO batch; measured WCO temperature immediately upstream of the atomizer as the sole candidate independent variable; direct mechanical shaft power as the primary outcome; synchronized system-input-to-shaft efficiency as the secondary outcome; and no generator. Do not present provisional design intent as selected, fabricated, tested, or approved equipment.
 
-## 2. Assignment register
+## 2. Assignment overview
 
-| Slot | Role | Single-point accountability |
-|---|---|---|
-| Member 1 | Research integration and project coordination | Coherent, controlled, traceable project and defense handoff |
-| Member 2 | Literature, research rationale, and academic documentation | Defensible prior-art boundary and source-supported academic claims |
-| Member 3 | Mechanical/thermal system design and engineering | Physically coherent apparatus concept and checked engineering basis |
-| Member 4 | Experimental methodology, instrumentation, data quality, and feasibility | Reproducible measurement/analysis plan and evidence-based feasibility |
-
-One person must be assigned to each slot. A member may assist another role, but assistance does not transfer accountability. Names and personal capabilities must not be inferred.
-
-## 3. Role 1 — Member 1: Research integration and project coordination
-
-**Owns**
-- Master task register, schedule, meeting agenda, decision log, and action follow-up.
-- Cross-chapter alignment among problem, objectives, research questions, scope, framework, methods, and expected outputs.
-- Integration of approved contributions into one consistent manuscript and defense narrative.
-- Tracking assumptions, evidence gaps, unresolved decisions, owner, reviewer, and next action.
-- Coordination of the five-minute opening presentation, transitions, timekeeping, and panel-question handoff. The team selects the actual presenter; this role does not automatically become presenter.
-
-**Before the defense**
-1. Maintain a tracker showing task, owner, due date, evidence link, reviewer, and status.
-2. Produce the consolidated cross-chapter correction list.
-3. Coordinate a single coherent presentation rehearsal and record timing/weak points.
-4. Maintain the list of complete, provisional, deferred, and institution-dependent items.
-
-**Next semester**
-- Coordinate project schedule, document control, approvals register, procurement/quote register, design-review gates, and integration milestones.
-- Ensure required approval gates precede purchases, fabrication, and tests.
-
-**Boundary:** Member 1 does not independently decide technical calculations, certify sources, approve apparatus safety, or claim adviser/institutional acceptance. Technical changes return to the relevant owner and reviewer.
-
-## 4. Role 2 — Member 2: Literature, research rationale, and academic documentation
-
-**Owns**
-- Literature search log, source library, citation metadata, claim–evidence traceability, and reference-list consistency.
-- Synthesis of local/international studies, prior-art comparisons, limitations, and the bounded research gap.
-- Screening claims for overstatement of novelty, performance, safety, access, or national absence.
-- Academic prose, terminology, and citation-style implementation once official course requirements are confirmed.
-
-**Before the defense**
-1. Maintain a source-to-claim matrix for key Chapters I–II statements.
-2. Prepare a concise explanation of what prior work has already demonstrated and what this study actually investigates.
-3. Flag claims requiring qualification, stronger support, or removal.
-4. Verify metadata and in-text citation consistency for any new sources.
-
-**Next semester**
-- Maintain literature/standards records for detailed design, WCO characterization, combustion, steam machinery, instrumentation, and analysis.
-- Document decisions with traceable sources; distinguish published specifications from measured project data.
-
-**Boundary:** Member 2 does not choose apparatus dimensions/setpoints or convert inaccessible/unauthenticated sources into established evidence. The researchers must defend the bounded gap; the panel challenges it.
-
-## 5. Role 3 — Member 3: Mechanical/thermal system design and engineering
-
-**Owns**
-- System architecture and interfaces: WCO storage/conditioning, fuel delivery/atomization, combustion, boiler/steam path, expander, brake/load, and auxiliaries.
-- Engineering calculations, dimensional consistency, unit basis, assumptions, sizing logic, and technical drawings/schematics.
-- Clear distinction among proposal-level calculations, provisional candidates, selected hardware, fabricated apparatus, and demonstrated performance.
-- Identification of dependencies on supplier maps, measured fuel properties, facility capability, and qualified review.
-
-**Before the defense**
-1. Explain the proposed machine and mass/energy-flow path using the approved research contract.
-2. Maintain a calculation register: equation, inputs, units, assumptions, source, and status (measured/sourced/calculated/provisional).
-3. Maintain a system-boundary diagram for fuel, combustion, steam, mechanical output, and auxiliaries.
-4. List unselected components and evidence needed before selection or final sizing.
-
-**Next semester**
-- Develop detailed mechanical/thermal design from verified facility capability, expander maps, WCO properties, supplier data, and closed mass/energy balances.
-- Prepare component specifications, drawings, interfaces, design reviews, and fabrication documentation.
-- Coordinate with qualified PME/competent authorities for pressure boundary, combustion, rotating machinery, guarding, relief, inspection, and statutory reviews.
-
-**Boundary:** Member 3 cannot invent pressure, steam rate, power rating, dimensions, or supplier performance. No member self-certifies a pressure vessel, combustion system, rotating equipment, legal compliance, inspection, or commissioning. A calculation/software check is not physical safety approval.
-
-## 6. Role 4 — Member 4: Experimental methodology, instrumentation, data quality, and feasibility
-
-**Owns**
-- Experimental procedure, run sequence, treatment definitions, controls, data sheets, and run traceability.
-- Measurement chain: sensor locations/ranges, calibration requirements, synchronization, uncertainty, repeatability, and data-quality acceptance.
-- Data reduction and analysis: torque × speed, fuel-energy input, auxiliary inputs, system-input-to-shaft efficiency, and uncertainty.
-- Cost register and feasibility evidence, distinguishing published prices, quotations, estimates, and unknown costs.
-- Next-semester coordination of facility/laboratory/calibration referrals following the timing and order in issue #15.
-
-**Before the defense**
-1. Produce the variable/outcome/control table preserving one candidate independent variable and the approved outcomes.
-2. Explain the proposed procedure and measurement points.
-3. Maintain an instrumentation, calibration, and uncertainty checklist; mark unselected/unverified items honestly.
-4. Maintain cost/feasibility summary with known prices, unpriced requirements, exclusions, and current budget status.
-5. Prepare a data-record template and analysis sequence, including invalid-run/deviation rules.
-
-**Next semester**
-- Finalize test matrix only after WCO characterization, equipment limits, rheology, and qualified safety review.
-- Coordinate instrument selection, calibration, data acquisition, sample/run traceability, pilot validation, and reproducible data processing.
-- Verify complete cost before commitments against the approved budget rule.
-
-**Boundary:** Member 4 cannot choose treatment setpoints before characterization/safety gates, treat repeated readings as independent trials, claim calibration/access without written evidence, or waive safety requirements to meet budget/schedule.
-
-## 7. Accountability and independent review
-
-| Deliverable | Accountable owner | Independent reviewer | Final authority / constraint |
+| Slot | Paper/defense specialization | Primary manuscript territory | First-response defense domain |
 |---|---|---|---|
-| Scope, schedule, integrated manuscript, action register | Member 1 | Member 2 | All researchers; adviser/institution where required |
-| Literature synthesis, gap, references, source claims | Member 2 | Member 1 | All researchers defend; panel challenges |
-| Mechanical/thermal architecture and calculations | Member 3 | Member 4 | All researchers; qualified PME/authority for regulated safety matters |
-| Experimental design, measurement, uncertainty, data plan | Member 4 | Member 3 | All researchers; provider/institution/qualified personnel for methods/calibration |
-| Cost/feasibility register | Member 4 | Member 1 | Team approval for commitments; written provider/institution terms govern |
-| Final cross-chapter consistency | Member 1 | Members 2–4 review their domains | All four researchers |
-| Researcher comprehension | Each member individually | Peer questioning by the other three | Each researcher must demonstrate personal understanding |
+| Member 1 | Introduction and research rationale | Chapter I | Problem, rationale, objectives, significance, scope, and limitations |
+| Member 2 | Review of literature and research gap | Chapter II | Prior art, synthesis, research gap, theoretical/conceptual basis, and citations |
+| Member 3 | Engineering and system-design basis | Technical content spanning Chapters II–III | Machine architecture, operating principles, mechanical/thermal basis, equations, and design assumptions |
+| Member 4 | Research methodology and performance evaluation | Chapter III | Research design, variables, procedure, instrumentation, measurements, data reduction, and uncertainty |
 
-Owner prepares and maintains the work product; reviewer checks and records findings. The reviewer must not silently take over authorship or approve unsupported claims.
+These are lead domains, not isolated chapter silos. In particular, Member 3 owns the explanation of **how the proposed machine works and why its engineering basis is coherent**; Member 4 owns **how the proposed study will test it and determine whether its performance claims are supported**.
 
-## 8. Handoffs
+## 3. Member 1 — Introduction and research rationale
 
-1. **Member 2 → Member 1:** submit sourced claims, prior-art synthesis, and reference corrections with evidence links. Member 1 integrates only after checking scope alignment.
-2. **Member 3 → Member 4:** provide system architecture, proposed measurement interfaces, operating variables, and unresolved component-data needs. Member 4 checks whether the proposed experiment can measure the claimed outcomes.
-3. **Member 4 → Member 3:** return instrument limits, uncertainty, fuel-property requirements, test constraints, and feasibility findings affecting design. Member 3 reconciles the engineering basis.
-4. **Members 2–4 → Member 1:** submit reviewed/versioned contributions and identify assumptions or decisions needing team resolution.
-5. **Member 1 → all:** circulate integrated revision and concise change log. Each domain owner verifies that integration preserved technical meaning.
-6. No silent handoff: every deliverable states status, evidence location, unresolved issue, next action, and receiving reviewer.
+**Primary territory:** Chapter I — Introduction.
 
-## 9. Immediate defense division — 7–9 December 2026
+**Owns the deepest preparation for:**
+- Background and context of the research problem.
+- Problem statement and research questions.
+- General and specific objectives.
+- Significance and intended contribution.
+- Scope, delimitations, and limitations.
+- The logical chain from the problem to the objectives and proposed investigation.
 
-| Domain | First-response lead | Required preparation |
+**Defense preparation:** Be able to explain why the problem matters, what exactly the study seeks to determine, why the objectives follow from the problem, what the study deliberately excludes, and what conclusions the proposal does not promise.
+
+**Boundary:** Do not claim novelty, environmental benefit, national absence, technical performance, or feasibility beyond what the literature and research design support. Member 2 leads detailed prior-art evidence; Member 3 leads engineering claims; Member 4 leads methodological validity.
+
+## 4. Member 2 — Review of literature and research gap
+
+**Primary territory:** Chapter II — Review of Related Literature and Studies.
+
+**Owns the deepest preparation for:**
+- Local and international literature and related studies.
+- Source quality, citation accuracy, and claim-to-source traceability.
+- Comparison and synthesis of what prior work has and has not established.
+- The bounded research gap and defensible contribution.
+- The theoretical/conceptual basis as supported by the reviewed literature.
+
+**Defense preparation:** Be able to identify the strongest relevant prior work, compare its fuel/system/method/outcomes with this study, explain why the gap remains meaningful but narrow, and distinguish experimental studies from patents, abstracts, catalogues, or other limited sources.
+
+**Boundary:** Do not claim that the entire architecture is novel if prior art already demonstrates components or integrated systems. Member 1 leads the problem/objective narrative; Member 3 explains the engineering implications of the literature.
+
+## 5. Member 3 — Engineering and system-design basis
+
+**Primary territory:** Technical descriptions and engineering reasoning that support the proposed system, especially the system/apparatus portions of Chapters II–III.
+
+**Owns the deepest preparation for:**
+- The complete WCO-to-combustion-to-boiler-to-steam-expander-to-mechanical-shaft path.
+- Functional purpose and interfaces of storage/conditioning, fuel delivery/atomization, burner, boiler, expander, brake/load, and auxiliaries.
+- Mechanical and thermal principles, governing equations, dimensional consistency, units, and proposal-level calculations.
+- The declared system and energy boundaries and the distinction between shaft output and steam-side supporting quantities.
+- Why components remain candidates or unselected where supplier maps, facility capability, measured fuel properties, or qualified review are not yet available.
+
+**Defense preparation:** Be able to draw and explain the system, derive and interpret the important engineering relations, state assumptions and units, explain why final ratings/setpoints are not guessed, and identify what must be verified before detailed design or operation.
+
+**Boundary:** Owns how the proposed apparatus works, not the experimental protocol. Member 4 leads variable control, test sequence, measurement validity, and data treatment. No member self-certifies pressure-equipment safety, statutory compliance, inspection, or commissioning.
+
+## 6. Member 4 — Research methodology and performance evaluation
+
+**Primary territory:** Chapter III — Methodology, including the experimental and analytical plan.
+
+**Owns the deepest preparation for:**
+- Research design and rationale for the chosen experimental approach.
+- Independent variable, dependent outcomes, controlled conditions, and the role of the common brake-load sweep.
+- Materials/feedstock preparation, experimental sequence, operating/run definitions, and data-recording plan.
+- Measurement locations, instruments and ranges, calibration requirements, synchronization, and data quality.
+- Data reduction and performance evaluation, including torque/speed-derived shaft power, fuel and auxiliary inputs, system-input-to-shaft efficiency, repeatability, and uncertainty.
+- Invalid-run/deviation handling and methodological limitations.
+
+**Defense preparation:** Be able to walk the panel through a complete proposed run, explain what is changed and held constant, show how each outcome is measured/calculated, distinguish independent runs from repeated time samples, and explain what evidence is required before a valid performance or efficiency claim can be made.
+
+**Boundary:** Owns how the study tests and evaluates the machine, not the machine's detailed engineering design. Member 3 leads apparatus function and engineering calculations. Do not invent treatment setpoints, instrument models, calibration results, run counts, or uncertainty values that remain dependent on characterization, equipment selection, pilot evidence, or qualified review.
+
+## 7. Cross-review and handoffs
+
+| Primary work product | Lead | Cross-review |
 |---|---|---|
-| Scope, objectives, chapter alignment, project status | Member 1 | Explain the whole project and why proposal readiness differs from completed research |
-| Literature, prior art, research gap, citations | Member 2 | Explain strongest prior art, exact bounded gap, and evidence limits |
-| Machine concept, thermal/combustion path, engineering calculations | Member 3 | Explain system, calculations, provisional assumptions, and safety holdpoints |
-| Variables, method, measurements, energy boundary, uncertainty, cost | Member 4 | Explain experimental logic, measurement chain, data analysis, and feasibility limits |
-| Whole proposal | All four | Each must explain every chapter and answer questions outside their role |
+| Chapter I problem, objectives, significance, scope | Member 1 | Member 2 checks literature-supported claims; Member 4 checks objective/method alignment |
+| Chapter II literature, synthesis, gap, framework | Member 2 | Member 1 checks problem alignment; Member 3 checks technical interpretation |
+| Engineering/system explanation and calculations | Member 3 | Member 4 checks measurability and consistency with the proposed method |
+| Chapter III methodology and performance analysis | Member 4 | Member 3 checks physical/system compatibility; Member 2 checks method/source support |
+| Whole-paper coherence and final defense narrative | All four | Each member checks their domain and challenges at least one other domain |
 
-The current deck is a single-presenter, five-minute opening. The team chooses and rehearses the presenter; role assignment does not select the presenter automatically. During panel questioning, the domain lead answers first, another member may support with evidence, and any member may be asked any question.
+A lead must be able to point to the relevant manuscript section, source, diagram, equation, or method supporting an answer. Reviewers identify issues; the lead resolves them with the team. No member may silently change another domain's technical meaning.
 
-**Individual readiness test:** each member can (a) summarize the whole study in their own words; (b) explain the independent variable and primary/secondary outcomes; (c) describe the complete energy boundary; (d) explain key prior art and the bounded gap; (e) distinguish proposal from completed physical work; and (f) identify unresolved safety/feasibility gates.
+## 8. Whole-paper comprehension requirement
 
-## 10. Next-semester division
+Before the defense, **each member individually** must be able to:
 
-| Work package | Lead | Required collaborators / gates |
+1. Summarize the entire study in their own words without reading a script.
+2. Explain how the problem, literature gap, objectives, engineering concept, and methodology form one coherent argument.
+3. Identify the independent variable, primary outcome, secondary outcome, and controlled conditions.
+4. Trace the complete WCO-to-shaft system and explain the declared energy boundary.
+5. Explain the essential equations, variables, units, measurement points, and data-reduction path.
+6. Distinguish literature-supported facts, proposal-level calculations, provisional assumptions, and future work.
+7. State the study's scope, limitations, unresolved feasibility questions, and safety/approval holdpoints.
+8. Answer at least one challenging question from each of the other three members' domains.
+
+The assigned lead answers first when a question falls within that domain. Other members may add evidence or correct an incomplete answer. The panel may direct any question to any member.
+
+## 9. Immediate defense preparation
+
+Each member prepares a compact personal defense sheet for their domain containing:
+- The exact manuscript sections covered.
+- Five to ten likely panel questions with reasoned answers.
+- The key sources, figures, equations, assumptions, and limitations they must be able to explain.
+- Likely challenges and the evidence that supports the answer.
+- Any inconsistency or unresolved issue that must be raised with the team rather than concealed.
+
+The team then conducts a mock defense in which members question one another outside their assigned domains. The single five-minute opening presenter is selected separately by the team; the role allocation does not automatically appoint the presenter.
+
+## 10. Name mapping and acceptance
+
+| Actual member | Specialization | Acceptance |
 |---|---|---|
-| Facility inquiry and integrated schedule | Member 1 coordinates | Member 3 defines equipment questions; Member 4 defines measurement/facility needs; do not outreach before researcher-directed restart |
-| WCO literature, source records, property-method evidence | Member 2 | Member 4 defines required properties/methods; provider confirms capability |
-| Detailed apparatus and mechanical/thermal design | Member 3 | Member 4 supplies measurement interfaces; qualified PME/authority reviews regulated/safety design |
-| WCO characterization, instruments, calibration, test protocol | Member 4 | Member 2 checks method/source basis; Member 3 checks physical compatibility; providers issue written scope |
-| Fabrication/commissioning readiness | Member 3 coordinates technical package | All support; institution, qualified personnel, inspection, and statutory approvals are prerequisites |
-| Test execution and raw-data custody | Member 4 coordinates protocol/data chain | All support/rotate supervised logging; trained/authorized personnel control equipment |
-| Results and Chapters IV–V | Member 4 owns data reduction; Member 2 source comparison; Member 3 engineering interpretation; Member 1 integration | All four review conclusions and limitations |
+| Not supplied | Member 1 — Introduction and research rationale | Pending |
+| Not supplied | Member 2 — Review of literature and research gap | Pending |
+| Not supplied | Member 3 — Engineering and system-design basis | Pending |
+| Not supplied | Member 4 — Research methodology and performance evaluation | Pending |
 
-This division does not authorize external contact, facility use, spending, fabrication, firing, pressure testing, or operation. Issue #15 and all qualified safety/approval gates remain controlling.
+Do not infer identities, skills, or personal preferences. The researcher supplies the names and may specify strengths/preferences before the assignments are finalized.
 
-## 11. Team operating cadence
+## 11. Completion status
 
-- One short weekly meeting during active work. Member 1 circulates agenda and action list.
-- Every owner reports completed evidence, next deliverable, blocker/decision needed, and effort spent.
-- Every task has one owner, one reviewer, due date, and evidence link.
-- A member flags a missed commitment before the due date and proposes a handoff; accountability remains with the owner until explicitly reassigned.
-- Review workload by actual effort and dependencies, not an assumption that four roles automatically require identical hours. Redistribute supporting tasks when one role is a bottleneck while preserving one accountable owner.
-- Record decisions in the project decision log. Do not settle technical, dimensional, measurement-validity, or safety questions by majority vote when evidence or qualified authority governs.
-- Before irreversible purchases, external commitments, fabrication, or tests, obtain the required researcher and external/institutional/qualified authorization.
+- [x] Four distinct paper/defense specializations defined.
+- [x] Primary manuscript territories and first-response defense domains defined.
+- [x] Engineering-design and experimental-methodology responsibilities distinguished.
+- [x] Cross-review and whole-paper comprehension requirements defined.
+- [x] Single presenter kept as a separate team decision.
+- [ ] Actual names mapped to the four roles.
+- [ ] Each member confirms their assignment.
+- [ ] Four members complete a whole-paper mock defense and record weak areas.
 
-## 12. Name mapping — pending researcher input
-
-| Actual member | Role | Acceptance |
-|---|---|---|
-| Not supplied | Member 1 — Research integration and project coordination | Pending |
-| Not supplied | Member 2 — Literature, research rationale, and academic documentation | Pending |
-| Not supplied | Member 3 — Mechanical/thermal system design and engineering | Pending |
-| Not supplied | Member 4 — Experimental methodology, instrumentation, data quality, and feasibility | Pending |
-
-Do not infer assignments from name order, prior contribution, personality, academic standing, or assumed skill. The researcher supplies the four names and any known constraints/preferences before mapping is finalized.
-
-## 13. Acceptance
-
-- [x] Four distinct primary roles and accountability boundaries defined.
-- [x] Deliverables, handoffs, independent review, and next-semester extensions defined.
-- [x] Immediate defense tasks separated from future physical execution.
-- [x] Whole-project comprehension required of all four members.
-- [ ] Actual names mapped to role slots.
-- [ ] Each member acknowledges role and deliverables.
-- [ ] Team completes mock defense and records weak areas.
-- [ ] Member 1 publishes agreed task tracker and meeting cadence.
-
-**Current disposition:** the division is defined at role level. Personal assignments and acceptance remain unconfirmed until the researcher supplies the four names and the team agrees.
+**Current disposition:** The role structure is defined for the paper and its defense. Names, member acceptance, comprehension, and rehearsal remain unverified.
