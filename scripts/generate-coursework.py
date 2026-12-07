@@ -77,7 +77,7 @@ def main() -> None:
   header: context align(right)[#text(size: 8pt, fill: luma(90))[PROJECT STUDY 1 | SOURCE-SYNCHRONIZED EXTRACT]],
   footer: context align(center)[#text(size: 8pt)[Source commit: #source_commit · Page #counter(page).display("1")]],
 )
-#set text(font: "Arial", size: 12pt, lang: "en", hyphenate: false, spacing: 100%, top-edge: "ascender", bottom-edge: "descender")
+#set text(font: "Arial", size: 12pt, lang: "en", hyphenate: false, top-edge: "ascender", bottom-edge: "descender")
 #show math.equation: set text(font: "New Computer Modern Math", size: 12pt)
 #show math.frac: it => math.display(it)
 #set par(justify: false, leading: 0.12em, spacing: 0.45em, first-line-indent: 1em)
@@ -102,7 +102,7 @@ def main() -> None:
     if len(cover_blocks) < 10:
         raise SystemExit(f"Manuscript cover extraction found only {len(cover_blocks)} text blocks.")
 
-    cover_lines = ["#align(center)[", "  #set text(spacing: 100%)", "  #v(18mm)"]
+    cover_lines = ["#align(center)[", "  #v(18mm)"]
     for options, raw_text in cover_blocks:
         value = " ".join(raw_text.split())
         if not value:
