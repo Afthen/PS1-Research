@@ -269,7 +269,7 @@ def main() -> None:
   ]
 }}
 '''
-        (args.output_dir / f"{name}.typ").write_text(chapter_preamble + body, encoding="utf-8")
+        (args.output_dir / f"{name}.typ").write_text(chapter_preamble + optimizer_definition + "\n\n" + body, encoding="utf-8")
 
     expected_typst = {
         "activity-1-gantt", "activity-2-leader-members", "activity-3-answers",
