@@ -80,7 +80,11 @@
 The researchers gratefully acknowledge the guidance of their project adviser and the support of the College of Engineering faculty and staff during the preparation of this proposal. They also thank their families for their encouragement. Any external establishment, laboratory, or personnel who provide material or technical assistance during the study will be acknowledged in the final manuscript after their contributions are confirmed.
 #pagebreak()
 
-#outline(title: [TABLE OF CONTENTS], depth: 3, indent: 1em)
+#context {
+  let toc_word_space = measure(text(size: 10pt)[O]).width
+  set text(size: 10pt, spacing: toc_word_space)
+  outline(title: [TABLE OF CONTENTS], depth: 3, indent: 1em)
+}
 #pagebreak()
 #set page(numbering: "1", footer: context align(center)[#text(size: 12pt)[#counter(page).display("1")]])
 #counter(page).update(1)
