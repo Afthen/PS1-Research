@@ -74,6 +74,7 @@ The canonical live work queue is the branch-independent GitHub Issue **[WORK QUE
 ### Candidate registration and required fields
 
 - Every independently mergeable candidate gets exactly one `[MASTER PLAN]` issue before implementation, following M-05. Register that root in the queue before implementation proceeds. The candidate root owns its own four-field scope/invariants/dependencies/exit criteria; the queue does not duplicate its plan.
+- **One merge candidate at a time:** keep at most one non-draft, independently mergeable candidate PR open. Other work remains in task/workstream issues or focused branches; a draft PR may be retained for review preparation but is not a merge candidate. Do not mark a second PR ready until the current non-draft candidate is merged or withdrawn and its Master Plan is closed. This local sequencing rule strengthens E-12 and does not change its single active-integration slot.
 - Each queue row must identify: Master Plan issue; PR URL/number (or `Not opened yet`); branch and intended target/base; candidate status; exact current branch/PR head SHA (or `Not created yet`); and one concise blocker or next permitted transition. Keep the global slot field separate from the candidate rows.
 - Allowed status values:
   - `focused` — implementation is underway on an isolated branch; no PR is being finalized.
