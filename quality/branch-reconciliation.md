@@ -2,18 +2,29 @@
 
 **Repository:** Afthen/PS1-Research  
 **Permanent development branch:** `main`  
-**Main base at the start of this reconciliation PR:** `b3a46f75c77530e7f9a0d4a174b2974be8d7b4b7`  
+**Current main head at this inventory snapshot:** `c0b10cc7b8d5c9a67e8ec21d0a1bd6ea42f434f0`  
 **History-retention PR:** [#73](https://github.com/Afthen/PS1-Research/pull/73), merged with a merge commit at `abb480a57e7600389f186cf896a0ff5c6add4d15`.  
 **Archive anchor:** `8b1f77c7771f1ab250cd19e38dffc6bead0f09a2`, whose tree is identical to the pre-merge main tree `d26a262efca33a72b2b23e259df8758976445f37`.
 
 ## Current disposition
 
-- `main` is the sole permanent development and research source; its base at the start of this reconciliation PR was `b3a46f75c77530e7f9a0d4a174b2974be8d7b4b7`.
-- PR #73 preserved the eleven legacy development/documentation heads and the then-current `typst-preview` snapshot as additional parents of the archive anchor. All twelve preserved heads remain reachable from `main`.
-- **Legacy ref retirement is complete:** the eleven legacy refs no longer appear. PR #82 and PR #84 were merged at `b3a46f75c77530e7f9a0d4a174b2974be8d7b4b7` and `03ca67c6d35feb69ed2e5220b9f65198f5985c4d`. PR #87 then merged at `d382a8c491cf84136964bede4b8c5ef992ec073b`, followed by its stacked child PR #89 at `4edc157ab37fd60789c67738bbf419f1db7f71ae`. Both temporary review refs remain present as merged refs pending separate cleanup. They are not permanent development sources.
-- `typst-preview` remains the only generated-output branch. It is not a development source and must not be merged into `main`. Main push run [47731148615](https://github.com/Afthen/PS1-Research/actions/runs/47731148615) published both PDFs from source commit `f959b8de3f620f04de24e9ce65ffd95f6ddc5f8f`; the preview README and both PDF objects were fetched and verified.
+- `main` is the sole permanent development and research source. Its current exact head is `c0b10cc7b8d5c9a67e8ec21d0a1bd6ea42f434f0`.
+- `typst-preview` is the generated-output branch, not a development source; its current exact head is `c88fd877f3cea94b2049ae77a31fc799b669960b`.
+- Eleven legacy development/documentation refs were retired after their heads were preserved through PR #73; their historical heads remain reachable in main ancestry. PRs #82, #84, #87, and #89 are merged. The temporary refs associated with #87/#89 are no longer live.
+- Two other temporary refs remain live and are not permanent development sources: `coursework/grouped-pdf-submissions` at `be2e727ceb06099a431b6e5bbf484b595b613e9c`, and `docs/recursive-plan-hierarchy` at `1e3ebd484a77f8258d12c00feb3791c9b06f7481`. Their work is superseded/integrated; deletion remains a separate I-10 owner-approval action and neither ref is deleted by this candidate.
+- PR #107 merged at `1bb3cd5c7cdbee5c23d889563025cb6b70322bf0`; PR #112 merged at `c0b10cc7b8d5c9a67e8ec21d0a1bd6ea42f434f0`. There are currently no open PRs, and queue #47 has no active integration candidate.
+- `typst-preview` remains output-only and must not be merged into `main`. Main publication run [#47805499298](https://github.com/Afthen/PS1-Research/actions/runs/47805499298) compiled and published from source commit `1bb3cd5c7cdbee5c23d889563025cb6b70322bf0`; the later PR #112 change was Markdown-only and did not trigger Typst publication.
 
-## Historical branch-head inventory (refs retired unless marked live)
+## Live ref inventory at this snapshot
+
+| Branch | Exact current head | Role / disposition |
+|---|---|---|
+| `main` | `c0b10cc7b8d5c9a67e8ec21d0a1bd6ea42f434f0` | Sole permanent development and research source. |
+| `typst-preview` | `c88fd877f3cea94b2049ae77a31fc799b669960b` | Generated PDF publication output; never a source branch. |
+| `coursework/grouped-pdf-submissions` | `be2e727ceb06099a431b6e5bbf484b595b613e9c` | Superseded temporary work ref associated with closed PR #102; retained pending separate owner authorization for deletion. |
+| `docs/recursive-plan-hierarchy` | `1e3ebd484a77f8258d12c00feb3791c9b06f7481` | Superseded temporary documentation ref with no open PR; retained pending separate owner authorization for deletion. |
+
+## Historical branch-head inventory (preserved heads and dated dispositions)
 
 | Branch | Exact preserved head | Current disposition |
 |---|---|---|
@@ -52,5 +63,6 @@ PR #66 integrated 31 non-workflow paths from `research-hardening` into `main` at
 - [x] Typst preview publishing targets main; PR #70.
 - [x] Publisher write permission isolated; PR #72.
 - [x] Eleven legacy branch heads and the preview snapshot retained in main ancestry; PR #73.
-- [x] Retire the eleven legacy branch refs; after PRs #82 and #84 merged, the live inventory contains only the two long-lived refs `main` and `typst-preview`, plus the current temporary review branch tracked under #85.
+- [x] Retire the eleven legacy branch refs; their heads remain preserved in main ancestry.
+- [ ] Retire the two remaining superseded temporary refs (`coursework/grouped-pdf-submissions`, `docs/recursive-plan-hierarchy`) only after separate direct owner authorization under I-10.
 - [x] Retain `typst-preview` as the live generated-PDF publication target.
