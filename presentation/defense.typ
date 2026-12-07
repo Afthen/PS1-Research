@@ -102,7 +102,43 @@
 #pagebreak()
 
 // 03 — 0:30
-#slide-head("02  /  PRIOR ART & GAP", "The gap is narrower than “can WCO burn?”")
+#slide-head("02  /  SCOPE & HOLDPOINTS", "What remains to be established.")
+#v(15pt)
+#grid(
+  columns: (1fr, 1fr),
+  gutter: 25pt,
+  [
+    #kicker("TO BE VERIFIED")
+    #v(10pt)
+    #text(size: 18pt)[
+      Host + expander\
+      WCO properties\
+      Fuel circuit + atomizer\
+      Calibration + total cost
+    ]
+  ],
+  [
+    #kicker("BEFORE ANY BUILD OR FIRING")
+    #v(10pt)
+    #text(size: 18pt, weight: "bold")[
+      Qualified review\
+      Required approvals\
+      Inspection + protection\
+      Approved commissioning
+    ]
+  ],
+)
+#v(22pt)
+#rule()
+#v(12pt)
+#align(center)[#text(size: 12pt)[No fabrication or firing before qualified clearance.]]
+#align(center)[#text(size: 11pt)[Budget ceiling: #budget_ceiling · base-case target: #base_case_target]]
+#foot("03", "IMAN · MEMBER 1")
+
+#pagebreak()
+
+// 04 — 0:45
+#slide-head("03  /  PRIOR ART & GAP", "The gap is narrower than “can WCO burn?”")
 #v(20pt)
 #align(center)[
   #text(size: 28pt, weight: "bold", fill: ink)[
@@ -130,12 +166,12 @@
 )
 #v(12pt)
 #align(center)[#text(size: 11pt)[No first-ever or integrated-architecture novelty claim.]]
-#foot("03", "IMAN · MEMBER 1")
+#foot("04", "NEIL · MEMBER 2")
 
 #pagebreak()
 
-// 04 — 0:45
-#slide-head("03  /  THE SYSTEM", "Follow the energy to the shaft.")
+// 05 — 0:50
+#slide-head("04  /  THE SYSTEM", "Follow the energy to the shaft.")
 #v(36pt)
 #v(36pt)
 #grid(
@@ -176,12 +212,38 @@
 #align(center)[#text(size: 14pt, weight: "bold")[WCO → Fuel → Burner → Boiler → Expander → Shaft]]
 #v(12pt)
 #align(center)[#text(size: 11pt)[Functional proposal only · equipment and ratings remain unselected · #no_generator_scope]]
-#foot("04", "ERNEST · MEMBER 3")
+#foot("05", "ERNEST · MEMBER 3")
 
 #pagebreak()
 
-// 05 — 0:50
-#slide-head("04  /  EXPERIMENTAL LOGIC", "Change one factor. Measure the response.")
+// 06 — 0:35
+#slide-head("05  /  MEASUREMENT", "Measure output; account for every input.")
+#v(25pt)
+#align(center)[
+  #kicker("DIRECT MECHANICAL OUTPUT")
+  #v(10pt)
+  $P_b = tau omega$
+  #v(6pt)
+  #text(size: 13pt)[Measured torque × rotational speed]
+]
+#v(24pt)
+#rule()
+#v(20pt)
+#align(center)[
+  #kicker("ERNEST  /  SHAFT-POWER MEASUREMENT")
+  #v(10pt)
+  $P_b = tau omega$
+  #v(8pt)
+  #text(size: 13pt)[Calibrated torque × measured rotational speed]
+]
+#v(17pt)
+#align(center)[#text(size: 11pt)[Direct shaft output · measured at the expander brake/dynamometer]]
+#foot("06", "ERNEST · MEMBER 3")
+
+#pagebreak()
+
+// 07 — 0:55
+#slide-head("06  /  EXPERIMENTAL LOGIC", "Change one factor. Measure the response.")
 #v(20pt)
 #align(center)[
   #kicker("MEASURED IMMEDIATELY UPSTREAM OF THE ATOMIZER")
@@ -223,68 +285,6 @@
 )
 #v(12pt)
 #align(center)[#text(size: 10pt)[Feasible levels follow characterization, circuit validation, uncertainty review, and safety approval.]]
-#foot("05", "ERNEST · MEMBER 3")
-
-#pagebreak()
-
-// 06 — 0:35
-#slide-head("05  /  MEASUREMENT", "Measure output; account for every input.")
-#v(25pt)
-#align(center)[
-  #kicker("DIRECT MECHANICAL OUTPUT")
-  #v(10pt)
-  $P_b = tau omega$
-  #v(6pt)
-  #text(size: 13pt)[Measured torque × rotational speed]
-]
-#v(24pt)
-#rule()
-#v(20pt)
-#align(center)[
-  #kicker("ERNEST  /  SHAFT-POWER MEASUREMENT")
-  #v(10pt)
-  $P_b = tau omega$
-  #v(8pt)
-  #text(size: 13pt)[Calibrated torque × measured rotational speed]
-]
-#v(17pt)
-#align(center)[#text(size: 11pt)[Direct shaft output · measured at the expander brake/dynamometer]]
-#foot("06", "ERNEST · MEMBER 3")
-
-#pagebreak()
-
-// 07 — 0:55
-#slide-head("06  /  LIMITS & HOLDPOINTS", "What remains to be established.")
-#v(15pt)
-#grid(
-  columns: (1fr, 1fr),
-  gutter: 25pt,
-  [
-    #kicker("TO BE VERIFIED")
-    #v(10pt)
-    #text(size: 18pt)[
-      Host + expander\
-      WCO properties\
-      Fuel circuit + atomizer\
-      Calibration + total cost
-    ]
-  ],
-  [
-    #kicker("BEFORE ANY BUILD OR FIRING")
-    #v(10pt)
-    #text(size: 18pt, weight: "bold")[
-      Qualified review\
-      Required approvals\
-      Inspection + protection\
-      Approved commissioning
-    ]
-  ],
-)
-#v(22pt)
-#rule()
-#v(12pt)
-#align(center)[#text(size: 12pt)[No fabrication or firing before qualified clearance.]]
-#align(center)[#text(size: 11pt)[Budget ceiling: #budget_ceiling · base-case target: #base_case_target]]
 #foot("07", "MALGAPO · MEMBER 4")
 
 #pagebreak()
