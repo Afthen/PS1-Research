@@ -1,0 +1,144 @@
+<!-- authored-by:assistant -->
+
+# Equation inventory and lean-manuscript audit
+
+**Candidate:** [Master Plan #129](https://github.com/Afthen/PS1-Research/issues/129)  
+**Source:** `manuscript/revised_proposal.typ`, branch `defense/lean-manuscript-four-member`  
+**Audited source blob:** `dbeb8ad54197a5c5f59bc172ea133c504a5dee82` (873 lines)  
+**Research contract:** `research/research-contract.typ`, blob `10bfab722e6019435694386a8fcd65259f8b6cee`  
+**Audit status:** complete first-pass inventory; no manuscript equations or prose have yet been deleted or changed.
+
+## 1. Governing decision
+
+The manuscript contains a sound engineering chain, but its mathematical presentation is denser than the approved experiment requires. The correct reduction is not “remove difficult equations.” It is to distinguish:
+
+1. equations directly needed to calculate the primary/secondary outcomes or validate a required measurement;
+2. conditional calculations needed only if a particular apparatus, instrument, or data-reporting basis is selected;
+3. theory equations that explain mechanisms but are not measured or used;
+4. repeated equations and explanations that should have one canonical home.
+
+The manuscript should retain the direct shaft-power calculation, complete energy-input boundary, measured mass-flow basis, required steam measurements, and uncertainty treatment. It should not imply that unmeasured spray, combustion, or boiler quantities are calculated merely because their equations appear in Chapter II.
+
+**No arbitrary page target is used.** First compress duplication and prose; retain substantive method in the main text unless the institution confirms appendices/supporting notes are permitted.
+
+## 2. Equation and mathematical-expression inventory
+
+Disposition labels:
+- **CORE — retain:** directly supports an objective, required measurement, data reduction, or validity check.
+- **CONDITIONAL — retain only with a stated trigger:** valid only for a selected measurement geometry, available input data, or a specific operating condition.
+- **EXPLAIN — prose only:** useful physical background but not a calculation performed by this study.
+- **CONSOLIDATE — one canonical location:** duplicated or repeated mathematical content.
+- **REVIEW — technical/source check required before final wording:** do not silently preserve a questionable or unverified assumption.
+
+| Source location | Relation / group | Role and required inputs | Preliminary disposition |
+|---|---|---|---|
+| 131 | \\(\\nu=\\mu/\\rho\\) | Converts dynamic to kinematic viscosity using same-temperature density. The actual protocol measures apparent dynamic viscosity versus shear rate and temperature; no kinematic-viscosity outcome is required. | **EXPLAIN / remove equation.** State the relationship in a short sentence only if it helps distinguish the properties. |
+| 135 | \\(\\mu_{app}=\\tau/\\dot\\gamma\\) | Definition used to derive the measured apparent-viscosity flow curve from shear stress and shear rate. | **CORE — retain once.** Define stress and shear rate, and explain that the result is a curve, not one assumed constant. |
+| 141 | Hagen–Poiseuille \\(Q=\\pi D^4\\Delta P/(128\\mu L)\\) | Newtonian, steady, fully developed, laminar flow in a straight circular tube; needs geometry, viscosity, and pressure drop. It is explicitly not a general WCO circuit model. | **CONDITIONAL / compress.** Keep only as a clearly labelled limiting case if needed to explain the tube calculation. Do not use it to size the unselected pump/filter/nozzle circuit. |
+| 147; 553 | \\(\\dot\\gamma_{app}=8V/D=32Q/(\\pi D^3)\\); \\(Q=\\dot m/\\rho(T)\\) | Estimates nominal tube wall shear-rate coverage for choosing rheometer range; requires tube geometry, actual volumetric flow, and density at the actual temperature. Repeated in theory and method. | **CORE method, CONSOLIDATE.** Keep once in Chapter III; remove the duplicate theoretical-framework formula. State its laminar/fully-developed/straight-tube limits. |
+| 151; 553 | Rabinowitsch–Mooney correction, \\(\\dot\\gamma_w=((3n'+1)/(4n'))\\dot\\gamma_{app}\\), with local log-slope \\(n'\\) | Conditional correction for time-independent non-Newtonian flow in steady, fully developed, laminar, axisymmetric tube flow; requires a valid measured flow curve and no material hysteresis between up/down sweeps. | **CONDITIONAL / CONSOLIDATE.** Keep one compact conditional method note only if the measured curve warrants it. Do not apply to pump clearances, filters, bends, or atomizer passages. |
+| 160–162 | Reynolds, Weber, and Ohnesorge numbers | Explain competing inertial, surface-tension, and viscous effects in atomization. The study does not directly measure droplet size, surface tension, or the nozzle flow field. | **EXPLAIN / remove displayed equations.** Retain a concise qualitative explanation and explicit limitation; do not calculate or imply measured atomization performance. |
+| 171 | Idealized complete-oxidation balance for \\(C_xH_yO_z\\) | Theoretical stoichiometry; requires a defensible elemental/empirical fuel composition. The proposal does not establish complete C/H/O analysis or a fuel-air optimization objective. | **EXPLAIN / remove displayed equation.** State that theoretical air depends on characterized elemental composition; no stoichiometric calculation or complete-combustion claim is part of the current test. |
+| 181; 628 | \\(P_b=\\tau\\omega=\\tau(2\\pi N/60)\\) | Primary outcome: directly measured shaft torque and rotational speed, with unit conversion from rpm to rad/s. Duplicated between theory and data reduction. | **CORE — retain once in Chapter III; CONSOLIDATE.** In Chapter II use a verbal pointer, not a second display. |
+| 185; 616 | Reaction-arm torque \\(\\tau=Fr_{perp}\\) | Conditional torque derivation from calibrated perpendicular force and measured lever arm. | **CONDITIONAL — retain only if this geometry is selected.** Keep alongside the alternative only as a selection-dependent branch; do not present both as simultaneously used. |
+| 187; 620 | Rope-brake torque \\(\\tau=(F_1-F_2)r\\) | Alternative torque derivation from two calibrated rope-side forces and effective radius; cited method precedent is Louis (2017). | **CONDITIONAL — retain only if rope brake is selected.** Use a consistent effective-radius definition and force directions. |
+| 195; 668 | \\(\\dot E_{fuel}=\\sum_j\\dot m_{f,j}LHV_j\\) | Includes every fuel stream continuing during the synchronized steady-state window; mass flow and as-fired LHV must refer to the same fuel condition and boundary. Duplicated. | **CORE — retain once in Chapter III; CONSOLIDATE.** |
+| 196; 682 | \\(\\eta_{input-to-shaft}=P_b/(\\dot E_{fuel}+\\dot E_{aux}+\\dot Q_{ext})\\times100\\%\\) | Secondary outcome; includes all steady-state fuel, measured auxiliary real power, and external thermal input crossing the declared boundary. Duplicated. | **CORE — retain once in Chapter III; CONSOLIDATE.** Define every term and synchronized interval next to it. |
+| 237 | Empirical maps \\(P_b=f(T_{in},L)\\), \\(\\eta_{sys}=g(T_{in},L)\\) | Describes observed shaft-power and efficiency maps against achieved inlet temperature and measured brake load. | **EXPLAIN / simplify notation.** A short sentence and labelled axes are sufficient; avoid suggesting a fitted response surface or inferential model. |
+| 471 | External thermal input by stream enthalpy difference: \\(\\dot Q_{ext}=\\dot m_{fw}(h_{after}-h_{before})\\) or \\(\\dot m_u(h_{supply}-h_{return})\\) | Conditional measurement of external thermal energy crossing the boundary; only needed if such a utility is actually supplied. | **CONDITIONAL — retain one generic stream-energy relation.** Explain the applicable measurement planes; never infer heat from supply temperature or equipment rating. |
+| 509; 704 | Absolute pressure conversion \\(p_{abs}=p_g+p_{atm}\\) | Needed only when the selected pressure instrument reports gauge pressure; steam properties require absolute pressure. Duplicated. | **CONDITIONAL / CONSOLIDATE.** State once in the instrumentation/data-reduction section. |
+| 553–555 | Treatment-level separation rule \\(\\Delta T_{ij}>U_{\\Delta T,95}+(C_{95,i}+C_{95,j})/2\\) | Operational check that adjacent achieved temperature bands remain separated after accounting for uncertainty without double-counting within-level variation. | **CORE validity check — retain once.** Keep definitions of each term and the non-inferential interpretation; verify the band-width convention and uncertainty components before finalizing. |
+| 640 | Gravimetric WCO rate \\(\\dot m_{WCO}=(m_{initial}-m_{final})/t\\) | Reservoir mass loss over a timed interval. It equals nozzle-delivered mass flow only after return, leakage, catch flow, evaporation/volatile loss, and measurement-plane reconciliation. | **CORE measurement model — retain with qualification.** Keep the reconciliation condition adjacent; do not equate reservoir loss automatically with atomizer-inlet flow. |
+| 646 | \\(SFC_{WCO}=\\dot m_{WCO}/P_b\\) | Supporting specific WCO consumption, with units determined by the selected mass-flow and power units. | **CORE supporting outcome — retain.** State units and ensure power and fuel rate use the same accepted interval. |
+| 654–660 | GCV, hydrogen, and NCV/LHV basis conversions (seven displayed alternatives) | Convert laboratory results among as-received, dry, and dry-ash-free bases; includes moisture-bound hydrogen correction and latent-heat term. Only the path matching the laboratory's exact reporting basis is valid. | **CONDITIONAL / restructure.** Replace the seven consecutive equations and long repeated prose with a compact basis-selection table or decision sequence. Retain only the applicable conversion path in any reported calculation. Preserve the 0.1119 moisture-hydrogen correction and unit/basis checks; never double-correct hydrogen or mix bases. |
+| 668; 674; 682 | Fuel input sum, auxiliary real-power sum \\(\\dot E_{aux}=\\sum_iP_{aux,i}\\), and complete efficiency ratio | Core energy accounting; auxiliary devices must be measured by real power over the same interval. | **CORE — retain once as a compact linked calculation block.** Avoid restating the same denominator and device list in multiple sections. |
+| 690 | Steam mass flow \\(\\dot m_s=m_s/t\\) | Mass collected over time, or an equivalent validated mass-flow measurement at/reconciled to the expander inlet. | **CORE supporting measurement — retain.** Make the selected measurement plane and mass-balance conditions explicit. |
+| 696 | Steam-side enthalpy-rise indicator \\(\\dot E_{s,rel}=\\dot m_s(h_s-h_{fw})\\) | Supporting feedwater-to-expander-inlet enthalpy-rise rate; needs synchronized mass flow and state at the correct planes. Not shaft power or boiler-only heat transfer. | **CONDITIONAL — retain in compressed form only if the needed states and mass balance are measurable.** Label it as a supporting indicator. |
+| 702 | Full boiler water/steam control-volume balance, including outlets and inventory accumulation | Conditional water-side boiler heat-duty estimate; needs boiler-outlet state, feedwater state, all material outlet streams, and inventory change. | **CONDITIONAL / compress substantially.** Keep the full balance only if the proposal truly commits to measuring all terms. Otherwise state the validity condition and omit the calculated duty. Do not let this replace shaft-power measurement. |
+| 722 | General uncertainty model \\(u_c^2(y)=J\\Sigma_xJ^T\\) | General covariance-aware propagation for every reported measurand. | **CORE — retain.** Define sensitivity vector and covariance matrix once; avoid repeating the same principle in prose. |
+| 726 | Reaction-arm torque variance | Explicit uncertainty propagation for the reaction-arm geometry, including covariance of force and perpendicular arm. | **CONDITIONAL.** Retain only if reaction arm is selected; otherwise use the general model with the actual torque transducer/brake measurement model. |
+| 730–732 | Synchronized instantaneous shaft power and time-average of the torque-speed product | Ensures power is calculated from matched torque and speed samples and averaged as a product, not as the product of separate averages. | **CORE — retain.** This is important to measurement validity; concise discrete-data form may be clearer than a continuous integral if sampling is digital. |
+| 736 | Fuel-input uncertainty and total input \\(\\dot E_{in}=\\sum_j\\dot E_{f,j}+\\sum_kP_{aux,k}+\\dot Q_{ext}\\) | Uncertainty and boundary-complete energy sum; duplicates the definition already given with the efficiency equation. | **CORE / CONSOLIDATE.** Keep the total-input definition adjacent to the efficiency equation and describe covariance-aware propagation once. |
+| 740 | Efficiency-ratio variance with covariance | First-order uncertainty for \\(\\eta=\\bar P_b/\\dot E_{in}\\), valid when the ratio model is sufficiently linear over the input uncertainty range. | **CORE — retain in concise form.** Keep the nonlinear/Monte Carlo trigger, but shorten the surrounding procedural exposition. |
+| 742 | Expanded uncertainty \\(U=ku_c\\), with coverage-factor warning | Reporting convention; (k) depends on coverage probability and effective degrees of freedom/distribution. | **CORE method note — retain as prose plus compact relation.** Do not hard-code (k=2) as universally 95%. |
+| 744 | Difference uncertainty for two treatment results | Compares measured response differences while accounting for shared calibration covariance. | **CORE — retain.** Apply consistently to shaft power and efficiency; avoid presenting it as an inferential significance test. |
+
+### Other mathematical notation that is not a separate calculation
+
+- (T_1,T_2,T_3): labels for the three empirically selected achieved temperature levels; keep.
+- (lambda): excess-air ratio terminology; no calculation is specified. Keep only if the term is explained and actually measured/used; otherwise remove the symbol.
+- (p_{abs}): absolute pressure conversion is conditional as above.
+- (dot Q_{ext}=0): boundary condition when no external thermal input is supplied; keep as prose, not a separate displayed equation.
+- The (3.92s_i) expression in the temperature-band discussion is a normal-distribution illustration for a 95% full-width band, not a universal factor. Keep only with its distribution assumption.
+- Unit conversions (MJ/h to kW; MJ/s to kW; kg/h enthalpy-rate conversion) are calculation instructions, not independent governing equations. Consolidate into one unit-consistency note/table and use one consistent internal power unit.
+
+## 3. Recommended canonical equation set
+
+The final main-text calculation sequence should be organized around the experiment, not around a textbook survey:
+
+1. **Feedstock/rheology:** \\(\\mu_{app}=\\tau/\\dot\\gamma\\); one tube shear-rate estimate and its conditional correction only where valid.
+2. **Fuel delivery:** \\(Q=\\dot m/\\rho(T)\\) and gravimetric \\(\\dot m_{WCO}\\), with explicit measurement-plane reconciliation.
+3. **Mechanical output:** selected torque model, then \\(P_b(t)=\\tau(t)2\\pi N(t)/60\\), followed by the synchronized time average.
+4. **Energy input:** fuel-energy sum, measured auxiliary real-power sum, and any measured external thermal input.
+5. **Primary/secondary outcomes:** maximum sustained shaft power and the complete input-to-shaft efficiency ratio.
+6. **Supporting quantities:** specific WCO consumption, steam mass flow, and—only where measurable—steam/boiler energy balance.
+7. **Uncertainty and comparison:** general covariance model, relevant torque/power/input/efficiency propagation, treatment-difference uncertainty, and the temperature-band validity check.
+
+All theory-only groups should become explanatory prose. Geometry-specific and laboratory-basis-specific equations should be conditional, not presented as if every branch will be used.
+
+## 4. Section-by-section lean-manuscript pass
+
+This is a source-level edit map. It does not authorize changes to research scope or claims.
+
+| Manuscript section | Keep in main text | Compression / consolidation target | Do not remove |
+|---|---|---|---|
+| Front matter and preliminary pages | Required institutional cover, acknowledgment, contents | Avoid duplicating document metadata or long acknowledgments. | Required author/title details and current page-numbering scheme. |
+| Chapter I — Introduction | WCO problem, why fuel properties matter, complete WCO-to-shaft chain, bounded gap, exact independent variable/outcomes, limitations | State the system chain once. Reduce repeated restatement of one-batch scope, three temperature levels, load sweep, shaft power, and efficiency where the same information is repeated in introduction, objectives, and scope. Keep each section's distinct function. | Research question, objective alignment, one-batch boundary, atomizer-inlet temperature location, measured shaft output, complete energy boundary, no-generator and no unsupported novelty/performance claims. |
+| Chapter I — Theoretical Framework | Short causal explanation linking temperature/viscosity/fuel delivery, atomization, combustion, steam generation, and shaft output | Remove displayed Re/We/Oh and stoichiometric equations if they are neither measured nor calculated. Compress textbook-style definitions. Remove duplicate shaft-power and efficiency equations here; refer to the calculation section. | The physical rationale for why temperature may affect fuel delivery and why the effect must be measured rather than assumed. |
+| Chapter I — Conceptual Framework | Independent variable, controlled conditions, measured responses, and causal sequence | Avoid re-narrating the full system and method in prose if a clear original diagram and variable table carry the same information. | Distinction between controlled conditions and measured steam-flow response; one independent variable; primary and secondary outcomes. |
+| Chapter I — Research Questions/Objectives/Scope | Each question and objective should be distinct and measurable | Remove duplicate sentences across RQs, objectives, significance, and scope. Use parallel, concise wording; do not turn objectives into procedural paragraphs. | All approved outcomes and the limits of the one-feedstock, three-temperature, common-load experiment. |
+| Chapter I — Significance | Specific value to engineering education/research and relevant users | Shorten generic claims and avoid repeating the introduction. | No claims of commercial readiness, community deployment, environmental benefit, or proven performance. |
+| Chapter II — RRL | Source-specific findings, comparator limitations, synthesis, and bounded gap | Shorten article-by-article narration where it repeats the same method/result/limitation; use a compact comparison table for fuel, system, method, measured outcome, and limitation, then synthesize across sources. Avoid repeating each paper's complete bibliography details in prose. | Exact source-supported values/conditions where used; distinctions among experimental studies, patents, inaccessible sources, and method precedents; the narrow researcher-established gap. |
+| Chapter II — Theoretical/conceptual support | Only theory that directly explains the selected system and variables | Avoid duplicating Chapter I theoretical explanations. Keep one canonical explanation per concept and cross-reference it. | Any theory needed to understand the design logic and why the proposed measurement method is valid. |
+| Chapter III — Research design and variables | Single-factor design, one WCO batch, T1–T3, load sweep as operating sequence, primary/secondary outcomes | Convert repeated prose into one concise variable/measurement table. State the common load sweep once. | Brake-load sweep is not a second independent variable; actual steam flow is measured, not assumed constant. |
+| Chapter III — Apparatus/system and instrumentation | Six functional stages, measurement planes, instruments and synchronized channels, safety/approval hold points | Use one original editable system schematic plus one compact instrument/measurement table. Remove repeated component descriptions that the schematic and table already show. | Every measurement required for torque, speed, fuel input, auxiliary power, steam state/flow, uncertainty, and safety. Preserve unselected equipment as candidate/conditional. |
+| Chapter III — Feedstock characterization | Source/batch traceability, standardized preparation, density at actual temperatures, rheology flow curves, moisture/solids/acid value/GCV/H/LHV/flash point | Put properties, method, temperature/basis, and purpose in one table. Replace long repeated instructions with a numbered sequence. Compress the LHV basis branches into a decision table. | Actual pump-inlet density; rheology validity and no extrapolation; laboratory reporting basis; mass-flow control and independent gravimetric verification. |
+| Chapter III — Procedure | Hold points and sequence from preparation through independent runs | Remove duplicated safety/feasibility statements only where the same gate is already explicit in a dedicated section/table. Use concise phases and numbered steps. | Qualified review, facility access, permits, inspection, calibration, approved commissioning, stable-run criteria, independent startup–steady-state–shutdown cycles, and invalid-run handling. |
+| Chapter III — Data reduction | One canonical calculation chain for torque → power → fuel/auxiliary inputs → efficiency → supporting outputs | Eliminate repeated equations and definitions from theory. Consolidate units and symbols. Keep alternative torque and calorific-value conversions conditional. | Same synchronized measurement window, all boundary inputs counted once, consistent units, actual delivered mass flow, direct shaft power, steam measurement-plane reconciliation. |
+| Chapter III — Uncertainty | General covariance framework and only the propagation models needed for actual measured quantities | Remove duplicate derivations for unselected torque geometry. Reduce repeated explanations of covariance and expanded uncertainty. | Calibration, resolution, repeatability, drift, covariance where material, uncertainty in power and efficiency, treatment-difference uncertainty, and treatment-band separation. |
+| Performance-map/statistical treatment | Trial-level results, maps, means/spread where replicate count permits, uncertainty, bounded interpretation | Avoid repeating the same comparison instructions in both data reduction and statistics. Use one concise sequence. | No population-level p-values or unsupported significance claims; no treating time samples within one run as independent replicates; no extrapolation beyond measured domain. |
+| Reliability/validity/quality control | Shared conditions, synchronization, calibration, stable-state acceptance, raw-data retention | Consolidate repeated instrument lists and safety reminders into one hold-point table while preserving their applicability. | All material controls, actual sensor location, common time base, raw observations, exclusion reasons, brake heat rejection, and safe envelope. |
+| References | Complete cited-source traceability | Remove only genuinely unused entries after verifying all in-text citations and claim dependencies. | Do not drop a source that supports a retained method, limitation, or comparator. |
+
+## 5. High-priority technical checks before source edits
+
+1. **Choose the actual torque measurement model only after the apparatus/facility is verified.** The manuscript may present a direct torque transducer as a candidate and reaction-arm/rope-brake equations as alternatives; it must not imply all alternatives are installed.
+2. **Resolve the LHV reporting pathway.** The current text allows a laboratory-reported validated as-fired NCV/LHV or a basis conversion from measured values. Confirm which exact laboratory outputs and reporting bases are available before retaining a particular conversion branch. Do not silently assume elemental C/O or a generic WCO hydrogen value.
+3. **Check the external thermal-input path.** If no external thermal energy is supplied, the term is zero. If it is supplied, define a real measurement plane and calculate its energy rate; do not infer it from heater nameplate or supply temperature.
+4. **Keep the boiler water-side balance conditional.** The full balance requires every material outlet stream and inventory term. If those cannot be measured, omit the derived boiler heat rate rather than reporting an incomplete balance.
+5. **Keep steam state planes distinct.** Boiler outlet and expander inlet enthalpy/quality are not interchangeable when pressure drop, heat loss, drains, or sampling branches intervene.
+6. **Verify the temperature-separation equation's interval convention.** Confirm that (C_{95,i}) is a full band width, that (U_{ΔT,95}) excludes within-band repeatability already counted, and that the uncertainty construction is consistent across all three treatment levels.
+7. **Do not make the explanatory dimensionless groups look like measured results.** No droplet-size or atomization-efficiency inference is justified from Re/We/Oh alone without the relevant properties, geometry, and flow-field measurements.
+8. **Retain the direct shaft measurement plane and net useful output.** If shaft-driven auxiliaries are present, measure net shaft output after their takeoff or account for their mechanical demand; do not count consumed shaft power as useful output.
+
+## 6. Defense comprehension map
+
+| Member | Must be able to explain | Core equations/ideas |
+|---|---|---|
+| Iman — Member 1 | Why the problem matters, exact questions/objectives, scope and limits | One-feedstock boundary; sole independent variable; primary and secondary outcomes. |
+| Neil — Member 2 | What prior studies/patents actually established, what they did not establish, and the bounded gap | Comparator conditions and limitations; why the proposed question is narrow rather than a first-ever claim. |
+| Ernest — Member 3 | How the proposed machine converts WCO to steam and shaft output; why the main mechanical/thermal relations apply | Torque model; (P_b=\\tau\\omega); fuel/energy boundary; steam-side support; design assumptions and candidate status. |
+| Malgapo — Member 4 | How the study will control, measure, synchronize, calculate, and compare the three temperature treatments | \\(\\dot m_{WCO}\\); (P_b); \\(\\eta_{input-to-shaft}\\); uncertainty; independent runs; validity limits. |
+
+Every member must still understand the whole proposal and be prepared outside their first-response domain.
+
+## 7. Audit completion boundary
+
+This first pass inventories every displayed equation and every material inline mathematical relation found in the 873-line source. The next source-edit pass must:
+- verify each formula's cited method/source and dimensional consistency;
+- confirm exact measurement dependencies and whether the proposal commits to collecting each input;
+- make the conditional branches visibly conditional;
+- consolidate duplicate displays and prose;
+- preserve an auditable before/after rationale for each substantive deletion or compression.
+
+This audit is not a claim that the formulas have been independently re-derived against every cited standard or source. It is a complete disposition map for the current manuscript source and the approved research contract. No experimental result, equipment selection, facility access, safety approval, or institutional appendix permission is inferred.
