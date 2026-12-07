@@ -14,7 +14,7 @@
 | Research context | [PROJECT_CONTEXT.md](PROJECT_CONTEXT.md) |
 | Lifecycle plan | [Master execution plan](quality/master-execution-plan.md) |
 | Current proposal | [Revised Chapters I–III](manuscript/revised_proposal.typ) |
-| Coursework package | [Activity 1 Gantt source](coursework/gantt.typ) · [Activity 2 team roles](coursework/activity-2-team-roles.md) · [Activity 3 prototype response](coursework/activity-3-prototype-validation.md) · [Master Plan #97](https://github.com/Afthen/PS1-Research/issues/97) |
+| Coursework package | [Gantt layout](coursework/gantt.typ) · [Dated schedule](coursework/schedule.json) · [Canonical team-role charter](quality/team-role-charter.md) · [Activity 3 response template](coursework/templates/activity-3-prototype-validation.md.in) · [Master Plan #97](https://github.com/Afthen/PS1-Research/issues/97) |
 | Defense presentation | [Five-minute deck](presentation/defense.typ) · [Presenter notes](quality/defense-presentation-notes.md) |
 | Shared research contract | [Canonical Typst definitions](research/research-contract.typ) |
 | Generated previews | The current `typst-preview` contains the manuscript and defense PDFs. [Master Plan #97](https://github.com/Afthen/PS1-Research/issues/97) and [E-12 queue #47](https://github.com/Afthen/PS1-Research/issues/47) track PR #98, which adds five source-synchronized coursework PDFs to the existing main-only publisher after owner-approved merge. |
@@ -24,7 +24,7 @@
 
 ## Current research contract
 
-The manuscript and defense deck import shared proposal-level definitions from `research/research-contract.typ`. Their narrative and layouts remain independently authored; changing a shared definition updates both compiled documents. PR #77 merged the paired publisher workflow, and PR #80 reconciled the bibliography to the owner-confirmed 2016–2026 inclusive publication-year window. Main push run [47731148615](https://github.com/Afthen/PS1-Research/actions/runs/47731148615) compiled every Typst source and published both PDFs from the same source commit. This is compilation/publication evidence, not manuscript visual review or institutional-format acceptance.
+The manuscript, defense deck, and generated Activity 3 response consume shared proposal-level definitions from `research/research-contract.typ`. Their narrative and layouts remain independently authored; changing a shared definition updates each dependent build output. PR #77 merged the paired publisher workflow, and PR #80 reconciled the bibliography to the owner-confirmed 2016–2026 inclusive publication-year window. Main push run [47731148615](https://github.com/Afthen/PS1-Research/actions/runs/47731148615) compiled every Typst source and published both PDFs from the same source commit. This is compilation/publication evidence, not manuscript visual review or institutional-format acceptance.
 
 - **Paper:** Approach A — one traceable, characterized WCO batch.
 - **Machine:** Approach B — adaptable prototype; untested capabilities remain design intent.
