@@ -72,7 +72,12 @@ def main(argv: list[str] | None = None) -> int:
         if not report["dependents"]:
             print("No declared dependents.")
         for item in report["dependents"]:
-            print(f"depth={item['depth']}  {item['id']}")
+            path = " -> ".join(item["path"])
+            relationships = " -> ".join(item["relationships"])
+            print(
+                f"depth={item['depth']}  {item['id']}  "
+                f"via {path} ({relationships})"
+            )
     return 0
 
 
