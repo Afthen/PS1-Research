@@ -252,7 +252,7 @@
     #card("Direct mechanical output", [
       #strong[Reaction-arm torque]
 
-      $tau = F r_perp$
+      $tau = F r_"perp"$
 
       #strong[Brake / shaft power]
 
