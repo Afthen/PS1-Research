@@ -138,6 +138,9 @@
 
 #align(center)[
   #v(18mm)
+  // The title-page masthead and long title contain explicit stacked lines;
+  // use a 1 em baseline gap here to prevent the font's multi-line boxes colliding.
+  #set par(leading: 1em)
   #text(size: 12pt, weight: "bold")[REPUBLIC OF THE PHILIPPINES] \
   #text(size: 12pt, weight: "bold")[EULOGIO “AMANG” RODRIGUEZ INSTITUTE OF SCIENCE AND TECHNOLOGY] \
   #text(size: 12pt)[Nagtahan, Sampaloc, Manila 1008] \
