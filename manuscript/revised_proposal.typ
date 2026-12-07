@@ -320,7 +320,6 @@ The Philippine studies below are grouped by their contribution to the proposed w
 
 International studies provide additional detail on atomization, burner design, steam production, and system energy boundaries.
 
-#pagebreak()
 === Fuel Conditioning, Atomization, and Burner Design
 
 #{
