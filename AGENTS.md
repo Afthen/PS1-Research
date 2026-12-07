@@ -67,36 +67,48 @@ These requirements specialize the core rules; the current detailed research deci
 - Describe PRs with the invariant changed, the narrow scope, exact verification, and unresolved limitations. Re-read the relevant documents and inspect the exact PR head before declaring completion.
 - Run targeted checks during iteration and the full relevant verification gate at the phase boundary. Preserve counterexamples and failures; never weaken checks to obtain a pass.
 
-## 7.1 E-12 — Canonical integration work queue
+## 7.1 E-12 — One candidate, one recursive plan hierarchy
 
-The canonical live work queue is the branch-independent GitHub Issue **[WORK QUEUE] - Canonical E-12 integration slot and candidate register** ([issue #47](https://github.com/Afthen/PS1-Research/issues/47)). It is the sole authority for the repository's active-integration-slot designation and current candidate queue states. Update that issue body in place; do not create a competing queue in a repository file, branch, dashboard, or project-context document. The root `README.md` may link to the queue and candidate `[MASTER PLAN]` roots as a read-only index only. This queue issue is non-owning and is not a parent plan.
+The project has exactly one canonical root `[MASTER PLAN]` issue. It is the structural root for all project work. It may spawn multiple child `[SUBPLAN]` issues, and every subplan may recursively spawn further subplans. This is a tree of plans, not a flat collection of competing roots. The canonical root currently is [issue #49](https://github.com/Afthen/PS1-Research/issues/49).
 
-### Candidate registration and required fields
+### Plan hierarchy
 
-- Every independently mergeable candidate gets exactly one `[MASTER PLAN]` issue before implementation, following M-05. Register that root in the queue before implementation proceeds. The candidate root owns its own four-field scope/invariants/dependencies/exit criteria; the queue does not duplicate its plan.
-- Each queue row must identify: Master Plan issue; PR URL/number (or `Not opened yet`); branch and intended target/base; candidate status; exact current branch/PR head SHA (or `Not created yet`); and one concise blocker or next permitted transition. Keep the global slot field separate from the candidate rows.
-- Allowed status values:
-  - `focused` — implementation is underway on an isolated branch; no PR is being finalized.
-  - `draft` — a draft PR exists and is not in the active integration slot.
-  - `queued` — an open non-draft PR exists but has not been selected for final integration.
-  - `blocked` — an identified dependency, decision, failed check, or unavailable prerequisite prevents progress; record the specific unblock condition.
-  - `active-integration` — the sole candidate selected for final integration sequencing and merge preparation.
-  - `merged` — terminal status after its PR is merged.
-  - `withdrawn` — terminal status after the candidate/PR is closed or abandoned. Preserve its row as provenance.
-- New candidates start as `focused`; this does not select or occupy the integration slot. On PR creation, record its actual URL, base, and head SHA and set `draft` or `queued` according to GitHub's actual PR state. Do not infer status from branch naming.
+- The root Master Plan owns the project-wide objective, global invariants, top-level domains, cross-domain dependencies, and project-level exit criteria.
+- A subplan owns one bounded domain, phase, deliverable, or decision with the same four-field schema: Scope; Governing invariants; Dependencies / interfaces; Exit criteria & evidence.
+- Any subplan may spawn multiple subplans when decomposition improves ownership, sequencing, or verification. Apply the same recursive rules at every depth; do not impose an arbitrary maximum depth or create children that add no independent responsibility.
+- Every child names exactly one structural parent; the parent lists its children. Structural parent links form an acyclic tree. Cross-links to dependencies, evidence, or related domains are typed references, not additional parents.
+- Children inherit parent invariants. A child may specialize but never weaken them. Parent exit criteria are satisfied only when the required descendant evidence is reconciled upward.
+- Keep completed descendants as historical records, clearly marked complete/archived. Do not retain multiple active root Master Plans. Closed historical Master Plans remain recoverable provenance and are not current roots.
+- The root issue is body-only and receives no comments. Keep correspondence in the appropriate inbox/task issue. Re-fetch a plan body immediately before any structural edit.
+- Create child plans before implementation when a workstream needs independent scope/verification. Do not create a new root Master Plan for a PR, phase, or workstream.
 
-### Single-slot designation and transitions
+### Single merge-candidate rule
 
-- The queue has exactly one global field: `Active integration candidate: None` or a single linked candidate/PR identifier. `None` is valid and is the default. Exactly one row may have status `active-integration`, and it must match the global field; every other row must be non-active.
-- An open branch/PR becomes `active-integration` only after deliberate selection for the final-integration slot. Before selection, verify its declared dependencies, compare its branch with the then-current target branch, confirm the PR's actual base, inspect the exact current head SHA, and record those facts in the queue. Confirm the slot is empty. Never promote automatically because a PR was opened, checks passed, review began, a branch name looks ready, or it is next in queue order.
-- To select a successor while another candidate is active, first edit the queue to demote/release the current candidate to the status that reflects its actual state and clear the global slot. Re-fetch the queue. Only then revalidate the successor's dependencies/base/head and make a separate queue edit that designates it active. Never overlap two active designations.
-- While a candidate is active, keep its branch, PR base, and exact head SHA current in the queue as the candidate changes. Recheck dependencies/base and exact head before final integration verification or merge preparation. If readiness is lost, release/demote the candidate before another can be selected.
-- Release the slot when the candidate is merged, closed/withdrawn, or explicitly returned to focused/queued/draft/blocked work. Record `merged` or `withdrawn` when terminal; do not erase historical rows. No successor is promoted automatically.
-- Queue designation is not approval to merge, push to the default branch, enable auto-merge, change workflows/rules/settings/permissions, alter standing approvals, or perform external actions. I-10 remains controlling and requires its own direct owner authorization.
+- At most one independently mergeable candidate may be open/in progress at a time. The one candidate may be implemented through a focused branch and one PR. Other planned work remains in the recursive plan hierarchy; it must not open parallel candidate PRs.
+- A candidate is attached to the relevant leaf subplan. It does not receive a separate root Master Plan. The root plan and nested subplans are the durable scope hierarchy; the queue is only the integration-state projection.
+- When the current candidate merges, is closed, or is explicitly abandoned, reconcile its leaf subplan and release the slot. Only then may the next subplan be selected as the sole candidate.
+- Do not treat unrelated unfinished subplans as candidates. Do not create speculative branches/PRs to reserve a place in line.
 
-### Verification and maintenance
+### Canonical integration queue
 
-Before and after each queue transition, fetch the current queue body, apply a minimal in-place edit, then re-fetch and verify that (1) the global field names zero or one candidate, (2) at most one row is `active-integration`, (3) that row matches the global field, and (4) its branch/base/head and status are consistent with the actual GitHub branch and PR. Check for new owner instructions before final integration or merge activity. Do not change the owner-edited-only Standing Approvals section as part of queue maintenance.
+The branch-independent GitHub issue [#47](https://github.com/Afthen/PS1-Research/issues/47) is the sole authority for candidate and integration-slot state. It is a flat, non-owning queue record and is not a plan parent. It must contain one current candidate row at most, with: leaf subplan; PR URL/number (or not opened); branch and base; status; exact head SHA; and one concise blocker/next transition. Preserve historical merged rows for provenance, but do not list future subplans as candidates.
+
+Allowed live statuses: `focused` (sole candidate implementation on branch, no PR), `draft`, `queued`, `blocked`, and `active-integration`. Terminal historical statuses are `merged` and `withdrawn`. The global field is exactly `Active integration candidate: None` or one candidate/PR identifier. Only the sole current candidate may occupy it; queue registration does not authorize merge.
+
+### Candidate transitions and verification
+
+1. Select the next ready leaf subplan only after the previous candidate reaches a terminal state.
+2. Register that one candidate in #47 before implementation; verify the queue currently has no live candidate.
+3. Implement on one isolated branch. When a PR opens, record actual URL, base, and exact head; use `draft` or `queued` according to GitHub's actual state.
+4. Promote to `active-integration` only by explicit queue-body edit after checking dependencies, base, exact head, and readiness. Keep the global slot and candidate row consistent.
+5. Revalidate exact head, base, checks, and relevant issue/PR conversations before merge preparation. On loss of readiness, mark the candidate blocked and release the slot.
+6. After merge/withdrawal, record terminal state and reconcile evidence/exit criteria into its parent chain before selecting another leaf.
+
+Queue designation never authorizes merge, default-branch writes, auto-merge, workflow/rules/settings/permissions changes, standing-approval changes, or external actions. I-10 remains controlling.
+
+### Stacked pull requests
+
+Do not use parallel PR stacks under the one-candidate rule. A single candidate may contain a small, coherent set of commits on its one branch. If genuine technical dependencies require staged integration, represent them as sequential phases of the same candidate and merge them in one PR where practical; otherwise finish/close the current candidate before opening the next. Never open a second candidate PR merely because it depends on the first.
 
 ## 8. Standing Approvals (Owner-Edited Only)
 
