@@ -197,7 +197,7 @@ The changes preserve the one-feedstock, one-independent-variable research contra
 - The original editable SVG is `manuscript/figures/proposed-system-schematic.svg` (blob `fca2245b8e640c3f392f2f35143eeac659f978ad`). Its figure audit and source-to-feature map are `quality/system-schematic-source-map.md` (blob `6e93ecb371549c33bab9608782a8dcefb9e23fca`).
 - The deck source `presentation/defense.typ` (blob `b4aa5defd8011e9f8b2d7505892a98887c99c28b`) labels all four speakers; presenter notes `quality/defense-presentation-notes.md` (blob `061204a9fa38fb8b2d37b4b1fb96453182a399ee`) contain the 4:55 timing and explicit handoffs.
 - The role charter, study guide, and quick reference have been synchronized with the four-member speaking plan and the consolidated LHV equation.
-- `scripts/generate-coursework.py` (blob `8cfe50d9420f9569882150fe491d95574534f2ed`) copies referenced local images into generated Typst extracts; the generated Chapter III PDF contains the SVG.
+- The SVG uses a project-root-anchored Typst asset path; the generated Chapter III PDF contains the same SVG without any coursework-generator or workflow change.
 
 **Exact build:** pinned Typst 0.15.1 [workflow run #47844997202](https://github.com/Afthen/PS1-Research/actions/runs/47844997202) passed on the exact manuscript source commit. Artifact [#16070778624](https://github.com/Afthen/PS1-Research/actions/runs/47844997202/artifacts/16070778624), SHA-256 `92d40b4232ea4a50e8e2def1a208368f22e598aee07971dd32aafcac3ccb5734`. It contains the 46-page A4 manuscript (PDF SHA-256 `451e98d68d41054fa35188d1c710458a5db7375637e0b51d9514b0feb2b049c1`), seven-slide widescreen deck (PDF SHA-256 `b9d2a3d2e47a93c82bcd95352eeeca3d088c3cb72cc009562cd90a63a7c622e8`), and all seven grouped coursework PDFs.
 
