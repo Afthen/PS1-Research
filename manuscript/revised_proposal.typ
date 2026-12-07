@@ -3,6 +3,7 @@
 // Content is synchronized incrementally as evidence and decisions are verified.
 // Unresolved apparatus/laboratory/adviser-dependent details remain explicitly provisional.
 // Visual/layout review authorized by the researcher on 7 December 2026; keep subsequent edits typographic and evidence-based.
+// Owner typography direction (7 December 2026): 12 pt Arial Narrow, non-justified paragraphs, and borderless Swiss-style tables with 1 em row/column gutters.
 #import "../research/research-contract.typ": feedstock_scope, independent_variable, primary_outcome, secondary_outcome, input_boundary, no_generator_scope, expander_candidate, expander_alternative
 
 #set page(
