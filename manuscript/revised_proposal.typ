@@ -177,7 +177,7 @@ The auxiliary boundary will include the external electrical input to the WCO pre
 The conceptual framework treats measured WCO temperature immediately upstream of the atomizer as the independent variable. The system response is the mechanical output of a steam expander measured directly at its shaft. The feedstock source and preparation, fuel mass-flow target, combustion-air condition, burner/atomizer, target steam-expander inlet state, applied load sequence, and measurement interval are controlled conditions. Actual steam mass flow is a measured process response; actual inlet pressure, temperature, and quality are recorded to verify the common approved state target. The framework represents the proposed causal sequence; it does not claim that the apparatus has already been fabricated or that results have already been obtained.
 
 #table(
-  columns: (1.05fr, 0.85fr, 1.5fr),
+  columns: (1.2fr, 0.7fr, 1.5fr),
   table.header(repeat: true, [*Controlled feedstock and operating conditions*], [*Independent variable*], [*System response / dependent variables*]),
   [One traceable WCO source and standardized preparation; fixed burner/atomizer; controlled WCO mass flow and combustion-air setting; common approved steam-expander inlet-state target; identical brake-load sequence and measurement interval. Steam mass flow is measured as a process response.],
   [WCO temperature measured immediately upstream of the burner atomizer at three empirically selected levels: $T_1$, $T_2$, and $T_3$.],
@@ -280,7 +280,7 @@ The Philippine studies below are grouped by their contribution to the proposed w
   set text(size: 12pt)
   set table.cell(breakable: false)
   table(
-    columns: (1.1fr, 2.35fr, 2.55fr),
+    columns: (1.35fr, 2.25fr, 2.6fr),
   table.header(repeat: true, [*Study / setting*], [*Method or reported evidence*], [*Relevance and limitation*]),
   [Abrajano et al. (2023), Subic Bay, Olongapo, and Zambales], [Surveyed WCO disposal practices among 78 restaurants; reported collection routes and disposal behaviour.], [Supports Philippine commercial-WCO supply context; does not characterize fuel or test combustion.],
   [Balaria et al. (2021), Cabanatuan City], [Used interviews and observations to examine restaurant and eatery cooking-oil/grease disposal.], [Shows local disposal-practice variation; does not establish a specific supplier's volume or fuel quality.],
@@ -301,7 +301,7 @@ The Philippine studies below are grouped by their contribution to the proposed w
   set text(size: 12pt)
   set table.cell(breakable: false)
   table(
-    columns: (1.1fr, 2.35fr, 2.55fr),
+    columns: (1.35fr, 2.25fr, 2.6fr),
   table.header(repeat: true, [*Study / setting*], [*Method or reported evidence*], [*Relevance and limitation*]),
   [Namoco et al. (2017), Cagayan de Oro], [Modified a commercial pressurized kerosene stove for restaurant-derived WCO; tested kerosene/WCO blends at a stated 30 psi fuel-tank pressure.], [Direct local WCO-stove precedent; 30 psi is fuel pressure, not boiler pressure; no useful-steam measurement.],
   
@@ -317,13 +317,14 @@ The Philippine studies below are grouped by their contribution to the proposed w
 
 International studies provide additional detail on atomization, burner design, steam production, and system energy boundaries.
 
+#pagebreak()
 === Fuel Conditioning, Atomization, and Burner Design
 
 #{
   set text(size: 12pt)
   set table.cell(breakable: false)
   table(
-    columns: (1.1fr, 2.35fr, 2.55fr),
+    columns: (1.35fr, 2.25fr, 2.6fr),
   table.header(repeat: true, [*Study*], [*Method or reported evidence*], [*Relevance and limitation*]),
   
   
@@ -343,7 +344,7 @@ International studies provide additional detail on atomization, burner design, s
   set text(size: 12pt)
   set table.cell(breakable: false)
   table(
-    columns: (1.1fr, 2.35fr, 2.55fr),
+    columns: (1.35fr, 2.25fr, 2.6fr),
   table.header(repeat: true, [*Study*], [*Method or reported evidence*], [*Relevance and limitation*]),
   
   [Sudarno et al. (2025)], [Tested a preheated WCO stove; reported 1.697 g/s steam production, 0.213 g/s fuel use, and 54.51% thermal efficiency using an open-vessel water-boiling test.], [Closest WCO/steam-output comparator; compares fuel types, not inlet temperature, and does not establish pressurized delivery or auxiliary-power-inclusive efficiency.],
