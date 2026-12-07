@@ -61,13 +61,22 @@
   #text(size: 12pt)[In Partial Fulfillment of the Requirements for the Course Project Study 1]
   #v(16mm)
   #text(size: 12pt, weight: "bold")[Submitted to:]
+  #v(2mm)
   #text(size: 12pt)[Engr. Mark Nino Javier]
   #v(8mm)
   #text(size: 12pt, weight: "bold")[Submitted by:]
-  #text(size: 12pt)[Barotilla, Mark Neil C.]
-  #text(size: 12pt)[Dangka, Iman E.]
-  #text(size: 12pt)[Enriquez, Ernest Jan]
-  #text(size: 12pt)[Malgapo, Mark Justin]
+  #v(2mm)
+  #table(
+    columns: (auto, auto),
+    align: (right, left),
+    column-gutter: 0pt,
+    row-gutter: 2pt,
+    stroke: none,
+    [#align(right)[Barotilla,]], [#align(left)[Mark Neil C.]],
+    [#align(right)[Dangka,]], [#align(left)[Iman E.]],
+    [#align(right)[Enriquez,]], [#align(left)[Ernest Jan]],
+    [#align(right)[Malgapo,]], [#align(left)[Mark Justin]],
+  )
   #v(16mm)
   #text(size: 12pt)[December 2026]
 ]
