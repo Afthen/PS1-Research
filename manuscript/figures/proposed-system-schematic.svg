@@ -53,7 +53,7 @@
   <rect x="920" y="100" width="180" height="125" fill="#E5F2F7" class="stage"/>
   <text x="1010" y="139" class="st">5. Steam</text>
   <text x="1010" y="168" class="st">expander</text>
-  <text x="1010" y="199" class="ss">reciprocating / turbine*</text>
+  <text x="1010" y="199" class="ss">candidate only*</text>
 
   <rect x="1140" y="100" width="220" height="125" fill="#EDF0F3" class="stage"/>
   <text x="1250" y="139" class="st">6. Brake /</text>
@@ -93,34 +93,36 @@
   <rect x="500" y="335" width="400" height="132" class="card"/>
   <text x="522" y="368" class="head">STEAM MEASUREMENT PLANES</text>
   <text x="522" y="402" class="body">Boiler outlet and expander inlet:</text>
-  <text x="522" y="435" class="body">mass flow • pressure • temperature • quality if wet</text>
+  <text x="522" y="435" class="body">mass flow • pressure • temperature</text>
+  <text x="522" y="458" class="body">quality if wet; keep planes distinct</text>
   <path d="M790 225 V310 H700 V335" class="sig" marker-end="url(#signal)"/>
   <path d="M1010 225 V310 H700" class="sig"/>
 
   <rect x="960" y="335" width="400" height="132" class="card"/>
   <text x="982" y="368" class="head">SHAFT MEASUREMENT PLANE</text>
   <text x="982" y="402" class="body">Measured torque τ and speed N</text>
-  <text x="982" y="435" class="body">P_b = τω • useful output before generator</text>
+  <text x="982" y="435" class="body">P_b = τω</text>
+  <text x="982" y="458" class="body">net output before generator</text>
   <path d="M1250 225 V335" class="sig" marker-end="url(#signal)"/>
 
-  <!-- Energy boundary -->
-  <rect x="40" y="515" width="1320" height="130" class="neutral"/>
-  <text x="64" y="550" class="st" text-anchor="start">COMPLETE SYSTEM-INPUT-TO-SHAFT ENERGY BOUNDARY</text>
-  <text x="64" y="585" class="body">Inputs: all continuing fuel chemical energy + measured auxiliary real power (P_aux) + optional measured external thermal input (Q_ext).</text>
-  <text x="64" y="617" class="body">Output: directly measured net shaft power (P_b). Count each input once over the same accepted steady-state interval.</text>
-  <text x="64" y="640" class="note">Meter powered auxiliaries as fitted: preheater • fuel/feedwater pumps • blower • ignition • controls • cooling/draft devices.</text>
+  <!-- Synchronized measurement and raw-data record -->
+  <rect x="200" y="525" width="1000" height="100" fill="#FCEDEF" stroke="#B64B55" stroke-width="1.8" rx="12"/>
+  <text x="700" y="563" class="st">Synchronized measurement and raw-data record</text>
+  <text x="700" y="597" class="body" text-anchor="middle">T_in • WCO mass • steam flow/state • torque • speed • P_aux • exhaust temperature • stability events</text>
+  <path d="M240 467 V525" class="sig" marker-end="url(#signal)"/>
+  <path d="M700 467 V525" class="sig" marker-end="url(#signal)"/>
+  <path d="M1160 467 V525" class="sig" marker-end="url(#signal)"/>
 
-  <!-- Synchronized data record -->
-  <rect x="250" y="705" width="900" height="112" fill="#FCEDEF" stroke="#B64B55" stroke-width="1.8" rx="12"/>
-  <text x="700" y="745" class="st">Synchronized measurement and raw-data record</text>
-  <text x="700" y="780" class="body" text-anchor="middle">T_in • WCO mass • steam flow/state • torque • speed • P_aux • exhaust temperature • stability events</text>
-  <path d="M240 467 V680 H470 V705" class="sig" marker-end="url(#signal)"/>
-  <path d="M700 467 V705" class="sig" marker-end="url(#signal)"/>
-  <path d="M1160 467 V680 H930 V705" class="sig" marker-end="url(#signal)"/>
-  <path d="M700 645 V705" class="sig" marker-end="url(#signal)"/>
+  <!-- Energy boundary -->
+  <rect x="40" y="665" width="1320" height="140" class="neutral"/>
+  <text x="64" y="701" class="st" text-anchor="start">COMPLETE SYSTEM-INPUT-TO-SHAFT ENERGY BOUNDARY</text>
+  <text x="64" y="737" class="body">Inputs: all continuing fuel chemical energy + measured auxiliary real power (P_aux) + optional measured external thermal input (Q_ext).</text>
+  <text x="64" y="771" class="body">Output: directly measured net shaft power (P_b). Count each input once over the same accepted steady-state interval.</text>
+  <text x="64" y="795" class="note">Meter powered auxiliaries as fitted: preheater • fuel/feedwater pumps • blower • ignition • controls • cooling/draft devices.</text>
+  <path d="M700 625 V665" class="sig" marker-end="url(#signal)"/>
 
   <!-- Footer -->
-  <text x="42" y="855" class="note">* Conditional features. Proposed functional arrangement only; not to scale. Final components, paths, and operating limits require verification and qualified review.</text>
+  <text x="42" y="855" class="note">* Conditional features. Proposed concept only; not to scale; not yet fabricated or approved.</text>
   <line x1="800" y1="850" x2="850" y2="850" stroke="#B66B16" stroke-width="5"/><text x="858" y="856" class="legend">WCO</text>
   <line x1="930" y1="850" x2="980" y2="850" stroke="#3978A8" stroke-width="5"/><text x="988" y="856" class="legend">air</text>
   <line x1="1040" y1="850" x2="1090" y2="850" stroke="#168C9C" stroke-width="5"/><text x="1098" y="856" class="legend">water / steam</text>
