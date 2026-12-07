@@ -48,7 +48,8 @@ Every modeled entity is a node. Common fields are deliberately small:
 | `type` | Required, from a declared type registry | Domain meaning and type-specific validation |
 | `title` | Required where a human-readable label is useful | Mutable display label; never identity |
 | `parent_id` | Required field; nullable only for a root | Exactly one structural parent, or explicit root; never encode cross-links here |
-| `lifecycle_status` | Required | Draft/proposed/approved/active/completed/superseded/withdrawn state |\n| `knowledge_status` | Required | Known/assumed/unresolved/unknown/inaccessible/derived/measured/verified/contradicted/not-applicable state |
+| `lifecycle_status` | Required | Draft/proposed/approved/active/completed/superseded/withdrawn state |
+| `knowledge_status` | Required | Known/assumed/unresolved/unknown/inaccessible/derived/measured/verified/contradicted/not-applicable state |
 | `provenance` | Required, one or more records | Where the node came from, who/what authored it, when, and with what limitations |
 | `attributes` | Type-specific object | Typed domain fields; units and reference conditions travel with quantities |
 | `notes` | Optional | Human explanation that does not replace typed fields |
@@ -112,6 +113,8 @@ Relationships are explicit records with their own identity, provenance, and stat
 | `validates` | evidence_item/run/observation/result → measurement_requirement/claim/design_candidate | Independent evidence/test checks a specified requirement or claim |
 
 Unknown relationship types, invalid endpoint types, missing endpoints, and structurally misused edges are validation errors. The edge vocabulary is extensible only through a reviewed type definition that states domain, direction, endpoint constraints, and cycle semantics.
+
+For the Phase 2 pilot registry, `depends_on` and `generated_from` are explicitly acyclic and participate in change-impact traversal. A `depends_on` edge runs from dependent to prerequisite; impact from a changed prerequisite follows the reverse edge to its dependents. A `generated_from` edge runs from generated artifact to source; impact from a changed source follows the reverse edge to the generated artifact. Other relationship types do not propagate impact and are not assumed acyclic unless a reviewed contract entry says otherwise.
 
 ## 6. Provenance and state
 
