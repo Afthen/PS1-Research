@@ -58,10 +58,13 @@ def main() -> None:
         raise SystemExit("Combined chapter extract is missing Chapter III or References.")
     if "Statement of the Problem" in chunks["conceptual-framework"]:
         raise SystemExit("Conceptual Framework extract crossed into the next Chapter I section.")
-    # Explicit header line breaks preserve the original wording while preventing narrow-column overlap.
-    chunks["conceptual-framework"] = chunks["conceptual-framework"].replace("[*Controlled feedstock and operating conditions*]", "[*Controlled feedstock and operating* #linebreak() *conditions*]")
-    chunks["conceptual-framework"] = chunks["conceptual-framework"].replace("[*Independent variable*]", "[*Independent* #linebreak() *variable*]")
-    chunks["conceptual-framework"] = chunks["conceptual-framework"].replace("[*System response / dependent variables*]", "[*System response / dependent* #linebreak() *variables*]")
+    # Shorten standalone table headers while retaining the full original labels in a nearby note.
+    chunks["conceptual-framework"] = chunks["conceptual-framework"].replace("[*Controlled feedstock and operating conditions*]", "[*Controlled conditions*]")
+    chunks["conceptual-framework"] = chunks["conceptual-framework"].replace("[*System response / dependent variables*]", "[*Measured responses*]")
+    chunks["conceptual-framework"] = chunks["conceptual-framework"].replace(
+        "#table(\n  columns:",
+        '#text(size: 8pt, style: "italic")[Original table column labels: Controlled feedstock and operating conditions; Independent variable; System response / dependent variables.]\n#table(\n  columns:'
+    )
 
     args.output_dir.mkdir(parents=True, exist_ok=True)
     for stale_source in args.output_dir.glob("*.typ"):
@@ -90,8 +93,8 @@ def main() -> None:
 #set list(marker: "–", indent: 1.2em, body-indent: 0.45em)
 #set enum(numbering: "1.")
 '''
-    cover_marker = "#align(center)[\\n  #v(18mm)"
-    cover_start = source.find(cover_marker)
+    cover_match = re.search(r"#align\(center\)\[\s*#v\(18mm\)", source[:chapter_i])
+    cover_start = cover_match.start() if cover_match else -1
     if cover_start < 0 or cover_start >= chapter_i:
         raise SystemExit("Could not locate the manuscript cover before Chapter I.")
     cover_break = source.find("#pagebreak()", cover_start)
