@@ -1,0 +1,123 @@
+{
+  "schema_version": "0.1.0",
+  "base_fixture": "rq2-domain-model.json",
+  "purpose": "Independent counterexample catalog for the Phase 1 RQ2 pilot. Each case is applied to a fresh copy of the valid base fixture by a future independent validator/test harness.",
+  "cases": [
+    {
+      "id": "invalid-duplicate-node-id",
+      "invariant": "node_identity_unique",
+      "mutation": {
+        "target": "nodes",
+        "match_id": "ps1-rq-0002",
+        "field": "id",
+        "value": "ps1-project-0001"
+      },
+      "expected_failure": "duplicate_id"
+    },
+    {
+      "id": "invalid-dangling-parent",
+      "invariant": "parent_reference_resolves",
+      "mutation": {
+        "target": "nodes",
+        "match_id": "ps1-variable-0001",
+        "field": "parent_id",
+        "value": "ps1-objective-does-not-exist"
+      },
+      "expected_failure": "dangling_parent"
+    },
+    {
+      "id": "invalid-dangling-edge",
+      "invariant": "relationship_endpoints_resolve",
+      "mutation": {
+        "target": "edges",
+        "match_id": "ps1-edge-0001",
+        "field": "to",
+        "value": "ps1-missing-node"
+      },
+      "expected_failure": "dangling_edge"
+    },
+    {
+      "id": "invalid-relationship-type",
+      "invariant": "relationship_type_declared",
+      "mutation": {
+        "target": "edges",
+        "match_id": "ps1-edge-0001",
+        "field": "type",
+        "value": "teleports_to"
+      },
+      "expected_failure": "unknown_relationship_type"
+    },
+    {
+      "id": "invalid-endpoint-types",
+      "invariant": "relationship_endpoint_types_valid",
+      "mutation": {
+        "target": "edges",
+        "match_id": "ps1-edge-0012",
+        "field": "from",
+        "value": "ps1-method-0001",
+        "also_set": {
+          "field": "type",
+          "value": "supports"
+        }
+      },
+      "expected_failure": "invalid_relationship_endpoints"
+    },
+    {
+      "id": "invalid-multiple-structural-parents",
+      "invariant": "one_structural_parent",
+      "mutation": {
+        "target": "nodes",
+        "match_id": "ps1-variable-0001",
+        "field": "parent_id",
+        "value": [
+          "ps1-project-0001",
+          "ps1-objective-0002-04"
+        ]
+      },
+      "expected_failure": "invalid_parent_cardinality"
+    },
+    {
+      "id": "invalid-structural-cycle",
+      "invariant": "structural_acyclicity",
+      "mutation": {
+        "target": "nodes",
+        "match_id": "ps1-project-0001",
+        "field": "parent_id",
+        "value": "ps1-objective-0002-04",
+        "also_mutate": {
+          "target": "nodes",
+          "match_id": "ps1-objective-0002-04",
+          "field": "parent_id",
+          "value": "ps1-project-0001"
+        }
+      },
+      "expected_failure": "structural_cycle"
+    },
+    {
+      "id": "invalid-provenance-promotion",
+      "invariant": "knowledge_state_supported_by_provenance",
+      "mutation": {
+        "target": "nodes",
+        "match_id": "ps1-source-0001",
+        "field": "knowledge_status",
+        "value": "verified",
+        "also_set": {
+          "field": "attributes.access",
+          "value": "inaccessible"
+        }
+      },
+      "expected_failure": "unsupported_verified_state"
+    },
+    {
+      "id": "invalid-quantity-unit",
+      "invariant": "required_quantity_unit_and_plane",
+      "mutation": {
+        "target": "nodes",
+        "match_id": "ps1-quantity-0001",
+        "field": "attributes.unit",
+        "value": null
+      },
+      "expected_failure": "missing_required_unit"
+    }
+  ]
+}
