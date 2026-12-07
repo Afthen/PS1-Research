@@ -6,7 +6,7 @@
   margin: (x: 0.62in, y: 0.48in),
   fill: rgb("#0B1220"),
 )
-#set text(font: "Libertinus Sans", size: 15pt, fill: rgb("#E8EEF7"), lang: "en")
+#set text(font: "Libertinus Serif", size: 15pt, fill: rgb("#E8EEF7"), lang: "en")
 #set par(leading: 0.78em, spacing: 0.5em)
 #set heading(numbering: none)
 
@@ -69,7 +69,7 @@
   #v(22pt)
   #box(width: 78%, fill: panel, stroke: 0.8pt + edge, radius: 10pt, inset: 15pt)[
     #text(size: 12pt, fill: rgb("#E2EAF4"))[
-      **Project Study 1 · Chapters I–III**
+      #strong[Project Study 1 · Chapters I–III]
 
       Barotilla · Dangka · Enriquez · Malgapo
     ]
@@ -129,21 +129,21 @@
   gutter: 10pt,
   [
     #card("1 · Feedstock", [
-      **One WCO batch**
+      #strong[One WCO batch]
 
       Traceable source; characterize, settle, filter, and prepare consistently.
     ])
   ],
   [
     #card("2 · Fuel delivery", [
-      **Condition + meter**
+      #strong[Condition + meter]
 
       Control mass flow; measure temperature immediately before the atomizer.
     ])
   ],
   [
     #card("3 · Combustion", [
-      **Atomize + burn**
+      #strong[Atomize + burn]
 
       Fuel and air release heat to the boiler within approved limits.
     ])
@@ -155,21 +155,21 @@
   gutter: 10pt,
   [
     #card("4 · Boiler", [
-      **Generate steam**
+      #strong[Generate steam]
 
       Measure the required water/steam states at defined planes.
     ])
   ],
   [
     #card("5 · Expander", [
-      **Convert steam energy**
+      #strong[Convert steam energy]
 
       Candidate mechanical expander; actual unit depends on facility evidence.
     ])
   ],
   [
     #card("6 · Brake", [
-      **Measure shaft output**
+      #strong[Measure shaft output]
 
       Torque and rotational speed under a mechanical load. No generator.
     ])
@@ -226,12 +226,12 @@
   gutter: 10pt,
   [
     #card("Primary response", [
-      **Maximum sustained shaft power** over the valid load sweep.
+      #strong[Maximum sustained shaft power] over the valid load sweep.
     ])
   ],
   [
     #card("Secondary response", [
-      **System-input-to-shaft efficiency** at the corresponding maximum-power point; map also reported across load.
+      #strong[System-input-to-shaft efficiency] at the corresponding maximum-power point; map also reported across load.
     ])
   ],
 )
@@ -250,11 +250,11 @@
   gutter: 13pt,
   [
     #card("Direct mechanical output", [
-      **Reaction-arm torque**
+      #strong[Reaction-arm torque]
 
       $tau = F r_perp$
 
-      **Brake / shaft power**
+      #strong[Brake / shaft power]
 
       $P_b = tau omega = tau (2 pi N / 60)$
 
@@ -263,9 +263,9 @@
   ],
   [
     #card("Complete input boundary", [
-      **System-input-to-shaft efficiency**
+      #strong[System-input-to-shaft efficiency]
 
-      $eta_"sys" = P_b / (sum_j dot(m)_(f,j) LHV_j + sum_k P_(aux,k) + dot(Q)_ext)$
+      $eta_"sys" = P_b / (sum_j dot(m)_(f,j) "LHV"_j + sum_k P_(aux,k) + dot(Q)_ext)$
 
       Include every steady-state fuel, included auxiliary real electrical power, and external thermal input crossing the boundary.
     ])
@@ -274,7 +274,7 @@
 #v(12pt)
 #box(width: 100%, fill: panel2, stroke: 0.8pt + edge, radius: 9pt, inset: 12pt)[
   #text(size: 11pt, fill: rgb("#E2EAF4"))[
-    **No double counting:** an electrically powered heater is counted once as electrical input—not again as delivered process heat. If a utility input cannot be quantified, complete efficiency cannot be claimed.
+    #strong[No double counting:] an electrically powered heater is counted once as electrical input—not again as delivered process heat. If a utility input cannot be quantified, complete efficiency cannot be claimed.
   ]
 ]
 #slide-foot("05")
