@@ -1,4 +1,0 @@
-- Dangka, Iman E. — Introduction and research rationale (Member 1)
-- Barotilla, Mark Neil C. — Review of literature and research gap (Member 2)
-- Enriquez, Ernest Jan — Engineering and system-design basis (Member 3)
-- Malgapo, Mark Justin — Research methodology and performance evaluation (Member 4)
