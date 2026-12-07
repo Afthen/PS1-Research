@@ -8,7 +8,7 @@
 **Current compiled source commit:** `b28645eda8768dcca04e081f17e131fcf47d1fda`.  
 **Manuscript blob:** `07aeacd9431dc54432f56805ab3a38220694cc7b`.  
 **Typst validation:** [run 47466693507](https://github.com/Afthen/PS1-Research/actions/runs/47466693507) passed with Typst 0.15.1; compiled PDF artifact [15909167709](https://github.com/Afthen/PS1-Research/actions/runs/47466693507/artifacts/15909167709). This confirms compilation and artifact generation for exact source commit `b28645eda8768dcca04e081f17e131fcf47d1fda` only. The PDF is 55 pages, A4, SHA-256 `3f4d252c7bfecfa6253de6ffa017e59d716241d8cdbe4384316134daf533fa5d`; text extraction confirms the chapters, references, and M-186 and M-189 corrections are present. This is compile and text-extraction evidence, not page-by-page visual review or institutional format approval. The latest source restores normal Typst word spacing (`text.spacing: 100%`); the official course/institution line-spacing, font, margin, and cover requirements are still unconfirmed. Visual inspection remains locked under issue #22.  
-**Parent:** [Master Plan #49](https://github.com/Afthen/PS1-Research/issues/49).
+**Planning references:** archived former umbrella record [#49](https://github.com/Afthen/PS1-Research/issues/49); standalone rehearsal task [#59](https://github.com/Afthen/PS1-Research/issues/59); course-evidence record [#53](https://github.com/Afthen/PS1-Research/issues/53).
 
 ## 1. Completion standard
 
@@ -109,4 +109,4 @@ Chapters I–III are a mature, revisable baseline. Next-semester facility select
 - That the study proves broad environmental benefit, emissions reduction, population-level significance, or performance for all WCO.
 - That a bibliography/reference count proves every claim is supported or that team comprehension is established by the written document.
 
-**Completion rule:** Only the final defense-readiness report under Master Plan #49 may state whether the current Chapters I–III package meets the professor's stated final-exam deliverable. The lifecycle research can remain incomplete while the proposal is ready for this defense; those are different acceptance questions.
+**Completion rule:** A defense-readiness conclusion must be grounded in researcher/team confirmation and institutional requirements actually supplied; document it in `PROJECT_CONTEXT.md` with evidence links. Rehearsal and delivery feedback remain tracked in standalone task #59. The lifecycle research can remain incomplete while the proposal is ready for this defense; those are different acceptance questions.
