@@ -74,6 +74,9 @@
 ) = context {
   assert(column-count == 2 or column-count == 3, message: "Measured table optimizer supports two or three columns.")
   assert(baseline.len() == column-count, message: "Baseline fraction count must match table columns.")
+  // Apply the measured x-height leading before measuring candidates so the optimizer
+  // minimizes the actual rendered table, including wrapped cell and header lines.
+  set par(leading: measure({ set text(top-edge: "bounds", bottom-edge: "bounds"); [o] }).height)
   let height-of = weights => measure(layout(size => rect(
     width: 0pt,
     height: measure(
@@ -117,8 +120,6 @@
   )
   let best_weights = best_candidate.weights
   assert(best_height > 0pt, message: "Measured table height must be positive.")
-  // Table headers and cells use the same measured x-height leading as body prose.
-  set par(leading: measure({ set text(top-edge: "bounds", bottom-edge: "bounds"); [o] }).height)
   table(
     columns: best_weights.map(weight => weight * 1fr),
     stroke: stroke,
