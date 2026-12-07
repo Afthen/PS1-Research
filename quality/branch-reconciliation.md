@@ -2,8 +2,8 @@
 
 **Repository:** Afthen/PS1-Research  
 **Permanent development branch:** `main`  
-**Current main head at this reconciliation:** `0e9c88699286b556d32f9c0c3c4cd6e62dcbe321`  
-**History-retention PR:** [#73](https://github.com/Afthen/PS1-Research/pull/73), merged with a merge commit at `0e9c88699286b556d32f9c0c3c4cd6e62dcbe321`.  
+**Current main head at this reconciliation:** `abb480a57e7600389f186cf896a0ff5c6add4d15`  
+**History-retention PR:** [#73](https://github.com/Afthen/PS1-Research/pull/73), merged with a merge commit at `abb480a57e7600389f186cf896a0ff5c6add4d15`.  
 **Archive anchor:** `8b1f77c7771f1ab250cd19e38dffc6bead0f09a2`, whose tree is identical to the pre-merge main tree `d26a262efca33a72b2b23e259df8758976445f37`.
 
 ## Current disposition
@@ -18,7 +18,7 @@
 
 | Branch | Exact preserved head | Current disposition |
 |---|---|---|
-| `main` | `0e9c88699286b556d32f9c0c3c4cd6e62dcbe321` | Sole permanent development source. |
+| `main` | `abb480a57e7600389f186cf896a0ff5c6add4d15` | Sole permanent development source. |
 | `research-hardening` | `753490bb1394fd19476c86b770b9208629811a78` | Legacy consolidation source; content migrated by PR #66; history retained in PR #73. Delete ref when GitHub delete-ref capability is available. |
 | `defense-ready-chapters-123` | `e6fdb31e0610ec35c15b8da2c7da17e7a2273405` | Defense source integrated into prior lineage; history retained in PR #73. Delete ref when possible. |
 | `docs/e12-integration-queue` | `1fba113b3dbbf089c4dc32ab00245c474a8f9846` | PR #48 source; governance is on main; history retained. Delete ref when possible. |

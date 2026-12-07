@@ -4,18 +4,18 @@
 
 **Last reconciled:** 2026-12-07  
 **Repository:** [Afthen/PS1-Research](https://github.com/Afthen/PS1-Research)  
-**Permanent development branch:** `main` — sole authoritative research and development source; current head `0e9c88699286b556d32f9c0c3c4cd6e62dcbe321`. Temporary work branches are isolated review artifacts, not parallel permanent sources. Eleven legacy refs have their exact heads preserved in main ancestry by PR #73; deletion is pending a GitHub delete-ref capability. `typst-preview` remains the generated-output branch.
+**Permanent development branch:** `main` — sole authoritative research and development source; current head `abb480a57e7600389f186cf896a0ff5c6add4d15`. Temporary work branches are isolated review artifacts, not parallel permanent sources. Eleven legacy refs have their exact heads preserved in main ancestry by PR #73; deletion is pending a GitHub delete-ref capability. `typst-preview` remains the generated-output branch.
 **Baseline consolidation PR:** [PR #1 — merged](https://github.com/Afthen/PS1-Research/pull/1)  
-**PR state at last inspection:** PR #66 integrated 31 non-workflow content paths into `main`; PRs #70 and #72 migrated Typst preview publication and isolated publisher write permission; PR #73 merged a tree-identical history-retention anchor with the eleven legacy heads and the preview snapshot as additional ancestry. PR #73 merge commit: `0e9c88699286b556d32f9c0c3c4cd6e62dcbe321`. The old refs remain visible pending ref deletion; no source files changed in PR #73.
+**PR state at last inspection:** PR #66 integrated 31 non-workflow content paths into `main`; PRs #70 and #72 migrated Typst preview publication and isolated publisher write permission; PR #73 merged a tree-identical history-retention anchor with the eleven legacy heads and the preview snapshot as additional ancestry. PR #73 merge commit: `abb480a57e7600389f186cf896a0ff5c6add4d15`. The old refs remain visible pending ref deletion; no source files changed in PR #73.
 **Merged baseline commit:** `55e6ad89fb5f1910f91196f1d268c1bac5e34870`
 
 ---
 
 ## Current branch consolidation — 7 December 2026
 
-- **Permanent source:** `main` is the sole permanent development and research branch, currently at `0e9c88699286b556d32f9c0c3c4cd6e62dcbe321`.
+- **Permanent source:** `main` is the sole permanent development and research branch, currently at `abb480a57e7600389f186cf896a0ff5c6add4d15`.
 - **Content migration:** PR #66 integrated 31 non-workflow paths into main. PRs #70 and #72 moved Typst preview publishing to main and isolated write permission to the main-only publisher job.
-- **History retention:** PR #73 merged a tree-identical archive anchor at `8b1f77c7771f1ab250cd19e38dffc6bead0f09a2` through merge commit `0e9c88699286b556d32f9c0c3c4cd6e62dcbe321`. The archive anchor retains the exact heads of the eleven legacy refs plus `typst-preview` as additional parents. All twelve heads compare as ancestors of main (`ahead_by=0`, zero file changes).
+- **History retention:** PR #73 merged a tree-identical archive anchor at `8b1f77c7771f1ab250cd19e38dffc6bead0f09a2` through merge commit `abb480a57e7600389f186cf896a0ff5c6add4d15`. The archive anchor retains the exact heads of the eleven legacy refs plus `typst-preview` as additional parents. All twelve heads compare as ancestors of main (`ahead_by=0`, zero file changes).
 - **Remaining refs:** the eleven legacy branch names still exist because the available GitHub connection has no branch-ref deletion operation. Their history is safely retained; delete the refs when an interface with delete-ref capability is available. `typst-preview` remains intentionally live as generated output and is not a source branch.
 - **Generated PDF:** [preview PDF](https://github.com/Afthen/PS1-Research/blob/typst-preview/revised_proposal.pdf) is produced by the main-only publisher from the exact main source SHA. Do not merge the PDF into the source tree or hand-edit the output branch.
 - **Governance:** `AGENTS.md` and derived `CORE_RULES.md` remain unchanged and authoritative on main.
