@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Compile every Typst source in the repository. Any compiler diagnostic fails the check.
+# Compile every standalone Typst document in the repository. Imported research-contract modules are not PDFs.
 set -euo pipefail
 
 repo_root="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
@@ -9,6 +9,7 @@ mapfile -d '' sources < <(
   find "$repo_root" -type f -name '*.typ' \
     -not -path "$repo_root/.git/*" \
     -not -path "$repo_root/build/*" \
+    -not -path "$repo_root/research/research-contract.typ" \
     -print0 | sort -z
 )
 
