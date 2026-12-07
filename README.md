@@ -17,7 +17,6 @@
 | Defense presentation | [Five-minute deck](presentation/defense.typ) · [Presenter notes](quality/defense-presentation-notes.md) |
 | Shared research contract | [Canonical Typst definitions](research/research-contract.typ) |
 | Generated previews | `typst-preview` will contain both the manuscript and defense PDFs after the paired publisher passes on `main` |
-| Team responsibilities | [Four-member role charter](quality/team-role-charter.md) · actual name mapping pending |
 | Defense materials | [Quick reference](quality/defense-quick-reference.md) · [Study guide](quality/defense-study-guide.md) · [Adversarial panel register](quality/adversarial-defense-readiness.md) |
 | Engineering basis | [Shaft-power measurement plan](engineering/shaft-power-measurement-plan.md) · [Boiler thermal-sizing basis](engineering/boiler-thermal-sizing-basis.md) |
 | Status | Chapters I–III proposal package is prepared; researcher receipt/comprehension and institutional-template confirmation remain unverified. Physical research remains incomplete. |
