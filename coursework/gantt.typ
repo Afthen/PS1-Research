@@ -1,4 +1,4 @@
-// Classroom-facing idealized Gantt chart; no dated progress or source-control metadata.
+// Classroom-facing idealized Gantt chart.
 #set page(
   paper: "a4",
   flipped: true,
