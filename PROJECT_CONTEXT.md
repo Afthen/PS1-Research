@@ -275,20 +275,20 @@ Testing must not proceed with missing, bypassed, or unverified safety devices. N
 - Typeface: **Arial Narrow**.
 - Size: **12 pt throughout**.
 - Line spacing: single.
-- Paragraph alignment: justified.
+- Paragraph alignment: non-justified (owner direction, 7 December 2026; supersedes the earlier justified-text preference).
 - Base word-space width: equal to the measured height of the capital letter `I` at the specified font and size. This is a glyph-height requirement, not “200% word spacing.”
 
-Justification may expand spaces to fill a line. Any implementation must distinguish the requested base inter-word spacing from additional spacing introduced by full justification. Measure the actual capital-I glyph in the final font/style; do not approximate it as a percentage of a normal space.
+The base word-space requirement remains tied to the measured capital-I glyph height in the final font/style; do not approximate it as a percentage of a normal space. The current source uses Typst's normal 100% word spacing, so this micro-typography requirement remains unresolved. Paragraph justification is not used, per the later owner instruction.
 
 ### Current implementation status
 
-The current manuscript source has A4 paper, 20 mm margins, and justified paragraphs. Body text, headings, tables, captions, references, running headers, and footers now use 12 pt Libertinus Serif. Heading hierarchy is expressed through bold/italic weight and paragraph structure rather than larger point sizes.
+The current manuscript source has A4 paper, 20 mm margins, and globally non-justified paragraphs. Body text, headings, tables, captions, references, running headers, and footers use 12 pt Arial Narrow from the owner-provided TTF family on `typst-preview`; the exact PDF embeds ArialNarrow regular, bold, italic, and bold-italic faces. Paragraph leading is 0.15 em to avoid cramped multi-line text, and heading-to-table spacing is explicit where needed. Heading hierarchy is expressed through bold/italic weight and paragraph structure rather than larger point sizes.
 
-The main equation font is explicitly set to New Computer Modern Math at 12.056 pt to match the visible lowercase x-height of 12 pt Libertinus Serif. The measured glyph bounds are 433/1000 em for Libertinus Serif and 431/1000 em for New Computer Modern Math; the scale is therefore 12 × 433/431 = 12.0557 pt. This is a visual-height match, not a claim that the math font's nominal point size is exactly 12.000 pt. Subscripts and nested subscripts retain normal mathematical script sizing.
+The main equation font is New Computer Modern Math at 12 pt, matching the nominal body point size. The earlier 12.056 pt x-height calibration was specific to Libertinus Serif and was removed when the body font changed to Arial Narrow. Subscripts and nested subscripts retain normal mathematical script sizing.
 
-Fractions are forced to display style with math.display; the two calorimeter quality fractions that were embedded in prose have been moved into centered display equations so their full height does not disrupt paragraph line spacing. A prior build and representative equation pages were visually checked before the current visual lock. No visual inspection has been performed since issue #22; defer all further page/layout inspection until the researcher declares the substantive manuscript final and explicitly locks it.
+Fractions are forced to display style with math.display; the two calorimeter quality fractions that were embedded in prose have been moved into centered display equations so their full height does not disrupt paragraph line spacing. The researcher explicitly authorized visual inspection on 7 December 2026, superseding the historical lock in issue #22. The current 44-page Arial Narrow PDF has been reviewed in contact sheets, with all dense table pages checked at page scale.
 
-The exact Arial Narrow/capital-I-height specification is **still not implemented**. The source still uses spacing: 200%, which doubles normal word-space width rather than setting it to capital-I height. Do not describe the PDF as meeting all institutional typography requirements until the licensed Arial Narrow route and word-spacing requirement are resolved.
+Arial Narrow is now implemented from the four owner-provided TTF files copied from `typst-preview`; the exact PDF embeds the regular, bold, italic, and bold-italic ArialNarrow faces. The files' OpenType `OS/2.fsType` field is 0 (installable embedding flag), but this flag alone is not independent proof of copyright or redistribution permission. The current source uses normal 100% word spacing; the capital-I-height base word-space requirement remains unresolved. Do not describe the PDF as meeting all institutional typography requirements.
 
 ### Uploaded Arial Narrow archive assessment (2026-12-02)
 
@@ -300,7 +300,7 @@ Font metadata inspection found:
 - OpenType `OS/2.fsType = 8`, indicating restricted-license embedding.
 - The archive does not establish a Microsoft distribution licence or permission to redistribute/embed the font in the repository/CI.
 
-**Decision:** do not commit this font asset, redistribute it, or embed it in the generated PDF. Obtain a properly licensed, embeddable font file/route for Arial Narrow before implementing it in CI. The Microsoft font-list page identifies the family but does not itself provide the font file. Do not substitute a visually similar condensed font without the user's approval.
+**Historical decision (2 December 2026):** do not commit or embed the separate uploaded `arial-narrow.zip` archive because its Bold face had restricted-license embedding flags and no redistribution permission was established. This decision was superseded on 7 December by the researcher's direct instruction to use the four font files already present on `typst-preview`. Those branch files have `OS/2.fsType = 0` and are now embedded in PR #96; this technical flag does not independently establish copyright ownership or redistribution rights. Do not substitute a visually similar condensed font.
 ### Typst build
 
 - Manuscript: `manuscript/revised_proposal.typ`
@@ -372,8 +372,8 @@ These remain open until confirmed by the researchers, relevant institutional aut
 - [ ] Decision on whether emissions measurement is feasible; otherwise retain the current no-emissions-claim boundary.
 - [ ] Exhaustive Philippine and international literature search, novelty validation, and source-by-source reference checking.
 - [ ] Confirmation of institutional manuscript template and final front matter/acknowledgment details.
-- [ ] Properly licensed and embeddable Arial Narrow regular/bold/italic faces, or an explicit user-approved alternative.
-- [ ] Implement and verify 12 pt Arial Narrow, single spacing, justified text, and capital-I-height base word spacing.
+- [x] Owner-provided Arial Narrow regular/bold/italic/bold-italic faces embedded in PR #96; OpenType `fsType=0` confirms the installable-embedding flag, while copyright/redistribution permission remains unverified.
+- [ ] Implement and verify the capital-I-height base word-space requirement. Current source uses normal 100% word spacing. Global paragraph alignment is non-justified per the 7 December owner instruction; paragraph leading is 0.15 em.
 - [ ] Remove researcher-verification notes from the submission copy only after each item is resolved and the manuscript is updated.
 
 ---
