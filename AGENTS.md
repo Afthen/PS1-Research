@@ -30,6 +30,7 @@ This `AGENTS.md` extends the universal rules with research-specific authority, c
 - Every agent-authored issue body, comment, and PR description must begin with `<!-- authored-by:assistant -->`. Verify the marker after writing. Never edit an unmarked owner-authored item.
 - If a `[MASTER PLAN]` issue exists, it is body-only and receives zero comments. Re-fetch its latest body immediately before a minimal structural update. Keep detailed correspondence in a separate task or inbox issue.
 - Check for new inbox/priority issues and new owner replies at boot, between coherent increments, and before finalizing or merging.
+- Before treating an issue or PR as complete/closing it, fetch and read the full issue/PR conversation: top-level comments, inline review comments and replies, review decisions, and timeline events where relevant. Re-check for new comments at task boot, between coherent work increments, immediately before closure, and immediately before merging. A comment is not handled merely because the issue body or canonical agent reply was updated; identify each owner-authored request, resolve it or record its explicit blocker, and update the canonical reply in place. Never close an issue while an owner request remains unaddressed.
 - A blocked decision, failed check/write/sync, required approval, or progress-blocking ambiguity must be surfaced immediately using the short `Blocked:`, `Failed:`, or `Approval needed:` format from `CORE_RULES.md`, with the full record in GitHub.
 
 ## 5. Research and Engineering Invariants
@@ -110,3 +111,11 @@ No standing approvals are currently recorded. The agent must not add or modify e
 - **Safety gate:** document the design basis, hazards, protective devices, qualified review, inspection, and applicable standards/code path before any fabrication or operation is represented as approved.
 - **Manuscript gate:** run the pinned Typst build, inspect diagnostics, and visually inspect the resulting PDF pages for any formatting/layout claim.
 - **Completion gate:** report exact commit/PR heads, checks actually run, evidence, limitations, and unresolved decisions. Never equate a successful software build with experimental validation or equipment safety.
+
+
+## 7.2 Stacked pull-request workflow
+
+- Prefer a dependency-aware PR stack when multiple focused changes are ready together: each child PR targets the parent PR's head branch, not `main`, and its description names the parent PR and exact dependency. This keeps each diff focused and makes the integration order explicit.
+- Register the full stack in canonical queue #47. Only the bottom/next-to-merge candidate may occupy the single active-integration slot; child PRs remain queued and must not be merged ahead of their parents.
+- Before merging a stack, re-read every issue/PR conversation in the stack, inspect each exact head and base, and validate checks/reviews. Merge bottom-up. After a parent merges, retarget the child to `main` (or the next surviving parent) and revalidate its diff, head, checks, and comments before proceeding.
+- Do not create artificial dependencies between unrelated changes merely to stack them. If no native Stack action is exposed by the connected GitHub interface, implement the stack through ordinary GitHub branches and PR base relationships and record that limitation; do not claim a native Stack operation occurred.

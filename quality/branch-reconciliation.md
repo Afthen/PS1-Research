@@ -2,23 +2,23 @@
 
 **Repository:** Afthen/PS1-Research  
 **Permanent development branch:** `main`  
-**Current main head verified 7 December 2026:** `a7bdfcb376465ea35161c6505d8e20ac2b06d8bc`  
+**Main base at the start of this reconciliation PR:** `b3a46f75c77530e7f9a0d4a174b2974be8d7b4b7`  
 **History-retention PR:** [#73](https://github.com/Afthen/PS1-Research/pull/73), merged with a merge commit at `abb480a57e7600389f186cf896a0ff5c6add4d15`.  
 **Archive anchor:** `8b1f77c7771f1ab250cd19e38dffc6bead0f09a2`, whose tree is identical to the pre-merge main tree `d26a262efca33a72b2b23e259df8758976445f37`.
 
 ## Current disposition
 
-- `main` is the sole permanent development and research source; its verified current head is `a7bdfcb376465ea35161c6505d8e20ac2b06d8bc`.
+- `main` is the sole permanent development and research source; its base at the start of this reconciliation PR was `b3a46f75c77530e7f9a0d4a174b2974be8d7b4b7`.
 - PR #73 preserved the eleven legacy development/documentation heads and the then-current `typst-preview` snapshot as additional parents of the archive anchor. All twelve preserved heads remain reachable from `main`.
-- **Legacy ref retirement is complete:** the 7 December 2026 branch search before the current review candidates were created returned the two long-lived refs `main` and `typst-preview`. The eleven legacy refs no longer appear. The current live inventory also includes one temporary review branch: `docs/reconcile-current-master-plan-state` (PR #82 / Master Plan #81; exact current head tracked in canonical queue #47). This is a focused review ref, not a permanent development source.
+- **Legacy ref retirement is complete:** the eleven legacy refs no longer appear. PR #82 and PR #84 were merged at `b3a46f75c77530e7f9a0d4a174b2974be8d7b4b7` and `03ca67c6d35feb69ed2e5220b9f65198f5985c4d`, respectively; their temporary review refs are no longer live. The current temporary review branches are `docs/post-merge-state-reconciliation` (Master Plan #85; [PR #87](https://github.com/Afthen/PS1-Research/pull/87) open) and `presentation/minimal-monochrome-defense-deck` (Master Plan #88; [PR #89](https://github.com/Afthen/PS1-Research/pull/89) open, stacked on PR #87), both tracked in canonical queue #47. They are focused review refs, not permanent development sources. PR #89 targets the PR #87 branch as a stacked child and must be integrated after its parent.
 - `typst-preview` remains the only generated-output branch. It is not a development source and must not be merged into `main`. Main push run [47731148615](https://github.com/Afthen/PS1-Research/actions/runs/47731148615) published both PDFs from source commit `f959b8de3f620f04de24e9ce65ffd95f6ddc5f8f`; the preview README and both PDF objects were fetched and verified.
 
 ## Historical branch-head inventory (refs retired unless marked live)
 
 | Branch | Exact preserved head | Current disposition |
 |---|---|---|
-| `main` | `a7bdfcb376465ea35161c6505d8e20ac2b06d8bc` | Sole permanent development source; current head at this audit. |
-| `docs/reconcile-current-master-plan-state` | See exact current head in canonical queue [#47](https://github.com/Afthen/PS1-Research/issues/47) | Temporary documentation-review branch for PR #82 / Master Plan #81; not a permanent source. |
+| `main` | `b3a46f75c77530e7f9a0d4a174b2974be8d7b4b7` | Sole permanent development source; current head at this audit. |
+| `docs/post-merge-state-reconciliation` | See exact current head in canonical queue [#47](https://github.com/Afthen/PS1-Research/issues/47) | Temporary documentation-review branch for Master Plan #85; PR not yet opened. |
 
 | `research-hardening` | `753490bb1394fd19476c86b770b9208629811a78` | Legacy consolidation source; content migrated by PR #66; history retained in PR #73. Ref retired; exact head remains reachable in main ancestry. |
 | `defense-ready-chapters-123` | `e6fdb31e0610ec35c15b8da2c7da17e7a2273405` | Defense source integrated into prior lineage; history retained in PR #73. Ref retired; exact head remains reachable in main ancestry. |
@@ -52,5 +52,5 @@ PR #66 integrated 31 non-workflow paths from `research-hardening` into `main` at
 - [x] Typst preview publishing targets main; PR #70.
 - [x] Publisher write permission isolated; PR #72.
 - [x] Eleven legacy branch heads and the preview snapshot retained in main ancestry; PR #73.
-- [x] Retire the eleven legacy branch refs; the pre-candidate live branch search returned only the two long-lived refs `main` and `typst-preview`. The remaining temporary review branch is tracked under #81/#82.
+- [x] Retire the eleven legacy branch refs; after PRs #82 and #84 merged, the live inventory contains only the two long-lived refs `main` and `typst-preview`, plus the current temporary review branch tracked under #85.
 - [x] Retain `typst-preview` as the live generated-PDF publication target.
