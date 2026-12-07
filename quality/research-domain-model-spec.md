@@ -6,7 +6,7 @@
 **Workstream:** [#109](https://github.com/Afthen/PS1-Research/issues/109)  
 **Candidate plan:** [#118](https://github.com/Afthen/PS1-Research/issues/118)  
 **Phase 0 audit / ADR-001:** [#117](https://github.com/Afthen/PS1-Research/issues/117)  
-**Pilot:** RQ2 / Objective 2–4 — atomizer-inlet WCO temperature to measured shaft-power response.
+**Pilot:** RQ2 / Objectives 3–4 — atomizer-inlet WCO temperature to measured shaft-power response; Objective 2 is a separate enabling design prerequisite.
 
 ## 1. Purpose and boundaries
 
@@ -16,7 +16,7 @@ The model is a semantic layer, not a document format, database, project-manageme
 
 The first pilot models the **proposed** research chain only:
 
-Research question/objective → independent variable and controls → measurement requirements and planes → calculation → primary/secondary outcomes → evidence and deliverable projections.
+Research question → Objectives 3 and 4 → independent variable and controls → temperature/torque/speed measurement requirements → direct shaft-power calculation → primary outcome. Objective 2 is a dependency; RQ3 / Objective 6 and the secondary efficiency outcome are outside this first pilot.
 
 It must not create actual facility, apparatus, instrument, calibration, run, observation, or performance-result records where those things do not yet exist. Unknown and unselected values remain explicit.
 
@@ -157,7 +157,7 @@ Equations are entities with named variables, dimensional expectations, assumptio
 - Migrations are deterministic, reversible where practical, and accompanied by old/new reconciliation.
 - Human-readable diffs are a requirement, not an optional convenience.
 - The model is local and version-controlled. No hosted database or external runtime is assumed.
-- **Pilot serialization decision: JSON.** The same RQ2 fixture is parsed by Python's standard-library `json.tool` in `scripts/check-typst.sh` and loaded by the pinned Typst renderer through `json()` in `quality/fixtures/rq2-domain-model-probe.typ`. Both checks passed in exact-head Typst CI run [#47817434797](https://github.com/Afthen/PS1-Research/actions/runs/47817434797) at head `541f9e6800f8482189b430e8177caa35550efa3d`. This is a pilot-level choice, not a universal lock-in.
+- **Pilot serialization decision: JSON.** The same RQ2 fixture is parsed by Python's standard-library `json.tool` in `scripts/check-typst.sh` and loaded by the pinned Typst renderer through `json()` in `quality/fixtures/rq2-domain-model-probe.typ`. Both checks passed in exact-head Typst CI run [#47817723939](https://github.com/Afthen/PS1-Research/actions/runs/47817723939) at head `9ea567ac704af738c2a78144f4b673feca896d0f`; the probe also confirms JSON `null` maps to Typst `none` for root/unresolved values. This is a pilot-level choice, not a universal lock-in.
 - **TOML alternative:** Typst 0.15.1 also has a native `toml()` data loader ([Typst data-loading reference](https://typst.app/docs/reference/data-loading/toml/)); Python's `tomllib` is standard-library support from Python 3.11 onward. TOML comments improve hand-authored files, but TOML has no null value: root parents and unresolved quantities must be represented through omitted keys plus explicit state fields. The workflow does not pin Python's minor version, so relying on `tomllib` would also make the parser baseline less explicit.
 - **Typst-native alternative:** direct import and rendering are natural, but independent Python validation would require a Typst parser or a second exported representation, reintroducing source-text coupling.
 - **JSON tradeoff:** no comments and comparatively verbose nested records; keep explanatory prose in this specification and split future model data by bounded domain. JSON preserves explicit nulls and is supported by Python's standard-library parser across the workflow's possible Python versions; the same file is consumed directly by the pinned Typst renderer.
@@ -165,15 +165,15 @@ Equations are entities with named variables, dimensional expectations, assumptio
 
 ## 9. Pilot fixture contract
 
-The RQ2 / Objective 2–4 fixture must represent:
+The RQ2 / Objectives 3–4 fixture must represent:
 
-1. The authored research question and objective.
+1. The authored RQ2 and separate Objective 3 / Objective 4 nodes. Objective 2 remains a distinct gated system-design prerequisite linked by `depends_on`; it is not merged into the direct response objectives.
 2. The proposed independent variable: measured bulk WCO temperature immediately upstream of the atomizer.
 3. Controlled conditions: one traceable batch, WCO mass-flow target, combustion-air condition, fixed burner/atomizer configuration, common approved expander-inlet state target, common brake-load sequence, and steady-state rules.
 4. The temperature measurement requirement at the actual atomizer-inlet plane, while leaving sensor selection and treatment levels unresolved.
 5. Torque and rotational-speed measurement requirements at the shaft, with actual instrument selection/calibration unresolved.
 6. The derived relation (P_b = \tau \omega) and the primary outcome: maximum sustained measured shaft power over the common load sweep.
-7. The secondary outcome: system-input-to-shaft efficiency, with all continuing fuel, external auxiliary electrical, and external thermal inputs counted once over the same synchronized interval.
+7. The primary outcome only: maximum sustained measured shaft power over the common brake-load sweep. RQ3 / Objective 6 and the secondary system-input-to-shaft efficiency outcome are deliberately excluded from this first bounded pilot.
 8. Evidence/source links and the intended manuscript/traceability/presentation projections.
 
 The fixture is proposal-level. It must not contain invented temperature setpoints, pressure/steam ratings, instrument models, facility access, calibration results, measured observations, or performance values.
