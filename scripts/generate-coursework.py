@@ -90,7 +90,10 @@ def main() -> None:
 #set list(marker: "–", indent: 1.2em, body-indent: 0.45em)
 #set enum(numbering: "1.")
 '''
-    cover_start = unique_index(source, "#align(center)[\\n  #v(18mm)", "manuscript cover")
+    cover_marker = "#align(center)[\\n  #v(18mm)"
+    cover_start = source.find(cover_marker)
+    if cover_start < 0 or cover_start >= chapter_i:
+        raise SystemExit("Could not locate the manuscript cover before Chapter I.")
     cover_break = source.find("#pagebreak()", cover_start)
     if cover_break < 0:
         raise SystemExit("The manuscript cover page has no terminating page break.")
