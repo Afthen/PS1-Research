@@ -253,7 +253,7 @@ The conceptual framework treats measured WCO temperature immediately upstream of
 #measured-table(
   column-count: 3,
   baseline: (1.2, 0.7, 1.5),
-  table.header(repeat: true, [*Controlled feedstock and operating conditions*], [*Independent variable*], [*System response / dependent variables*]),
+  table.header(repeat: true, [*Controlled conditions*], [*WCO temperature*], [*Measured responses*]),
   [One traceable WCO source and standardized preparation; fixed burner/atomizer; controlled WCO mass flow and combustion-air setting; common approved steam-expander inlet-state target; identical brake-load sequence and measurement interval. Steam mass flow is measured as a process response.],
   [WCO temperature measured immediately upstream of the burner atomizer at three empirically selected levels: $T_1$, $T_2$, and $T_3$.],
   [*Primary:* maximum sustained brake/shaft power over the safe load sweep. *Secondary:* system-input-to-shaft-efficiency-versus-load map and efficiency at the corresponding maximum-power operating point. *Supporting:* steam mass flow/state, WCO and any co-fuel consumption, specific WCO consumption, auxiliary electrical power, uninterrupted operating duration, flameouts, fuel-feed interruptions, nozzle-clogging events, and exhaust-gas temperature.],
