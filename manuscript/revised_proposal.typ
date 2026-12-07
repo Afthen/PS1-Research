@@ -16,14 +16,14 @@
 // Establish the intended face and size before measuring optical spacing.
 #set text(font: "Arial", size: 12pt, lang: "en", hyphenate: false, top-edge: "ascender", bottom-edge: "descender")
 // Typst leading is the extra gap between line boxes, not the complete baseline distance.
-// Measure lowercase x-height, uppercase cap height, and lowercase-o advance in the active
-// embedded font. Explicit text edges avoid using the full line box as a glyph-height proxy.
+// Measure the actual lowercase-o and uppercase-O glyph bounds and lowercase-o advance in
+// the active embedded font. Explicit glyph bounds avoid using the full line box as a proxy.
 #show: document => context {
   let small_o_width = measure(text()[o]).width
   let small_o_height = measure({ set text(top-edge: "bounds", bottom-edge: "bounds"); [o] }).height
   let capital_o_height = measure({ set text(top-edge: "bounds", bottom-edge: "bounds"); [O] }).height
   assert(small_o_width > 0pt, message: "Lowercase-o word spacing must be positive.")
-  assert(small_o_height > 0pt, message: "Lowercase-o x-height must be positive.")
+  assert(small_o_height > 0pt, message: "Lowercase-o glyph height must be positive.")
   assert(capital_o_height > small_o_height, message: "Uppercase-O glyph bounds must exceed lowercase-o glyph bounds.")
   set text(spacing: small_o_width)
   set par(justify: false, leading: small_o_height, spacing: capital_o_height, first-line-indent: 1.15em)
@@ -47,6 +47,8 @@
 )
 // Keep each table row intact across page breaks; repeated headers identify continuations.
 #set table.cell(breakable: false)
+// Repeated header cells need explicit font line edges so wrapped labels do not collapse.
+#show table.header: set text(top-edge: "ascender", bottom-edge: "descender")
 
 // Select each table's column fractions by measuring complete table height, not by guessing.
 // The exhaustive search covers the feasible 2%-resolution simplex with every column >= 10%,
@@ -167,12 +169,12 @@ The researchers gratefully acknowledge the guidance of their project adviser and
 
 #context {
   let toc_word_space = measure(text(size: 10pt)[o]).width
-  let toc_x_height = measure({ set text(size: 10pt, top-edge: "bounds", bottom-edge: "bounds"); [o] }).height
-  let toc_cap_height = measure({ set text(size: 10pt, top-edge: "bounds", bottom-edge: "bounds"); [O] }).height
-  assert(toc_word_space > 0pt and toc_x_height > 0pt and toc_cap_height > toc_x_height,
+  let toc_o_height = measure({ set text(size: 10pt, top-edge: "bounds", bottom-edge: "bounds"); [o] }).height
+  let toc_O_height = measure({ set text(size: 10pt, top-edge: "bounds", bottom-edge: "bounds"); [O] }).height
+  assert(toc_word_space > 0pt and toc_o_height > 0pt and toc_O_height > toc_o_height,
     message: "TOC optical spacing metrics must be positive and correctly ordered.")
   set text(size: 10pt, spacing: toc_word_space)
-  set par(leading: toc_x_height, spacing: toc_cap_height)
+  set par(leading: toc_o_height, spacing: toc_O_height)
   outline(title: [TABLE OF CONTENTS], depth: 3, indent: 1em)
 }
 #pagebreak()
