@@ -389,16 +389,16 @@ The exact defense manuscript source commit `dc350ce31ab88f59efe1347aad7e9ec358db
 
 ## 2026-12-07 — Owner-confirmed 2016+ reference cutoff reconciliation
 
-The owner clarified the cutoff as 2016+ inclusive: scholarly studies, textbooks, and technical/method references are eligible when published in 2016 or later. The ten-year window is calculated by publication-year number (2026 minus 10 = 2016), not by month/day. Retain only indispensable legal authorities and original patent records from before 2016 as explicitly identified primary-source exceptions. This does not authorize false publication dates or removal of prior art that would broaden the novelty claim.
+The owner clarified the cutoff as 2016+ inclusive: scholarly studies, textbooks, and technical/method references published in 2016 or later are eligible. No 2016 source is disqualified merely for being dated only by year. The ten-year window is calculated by publication-year number (2026 minus 10 = 2016), not by month/day. Retain only indispensable legal authorities and original patent records from before 2016 as explicitly identified primary-source exceptions. This does not authorize false publication dates or removal of prior art that would broaden the novelty claim.
 
-**Current submission bibliography:** 49 entries. A source-only citation scan and author/year reconciliation must be completed against the exact branch head before PR. The Chapter II ten-year window is publication years 2016–2026 inclusive; month/day is not used, and year-only records dated 2016 are eligible.
+**Current submission bibliography:** 49 entries. The exact branch-head source-only citation scan and author/year reconciliation are complete; all 49 current bibliography entries have in-text author/year or institutional-alias matches. The Chapter II ten-year window is publication years 2016–2026 inclusive; month/day is not used, and year-only records dated 2016 are eligible.
 
 ### Replacements and removals
 
-| Former pre-2017 source | Disposition in submission manuscript | Replacement / reason |
+| Source reviewed during cutoff reconciliation | Disposition in submission manuscript | Replacement / reason |
 |---|---|---|
 | Turns (2012), *An Introduction to Combustion*, 3rd ed. | Removed. | Replaced by Turns and Haworth (2021), 4th ed.; McGraw Hill confirms the edition, authors, and 2021 copyright. |
-| White (2016), *Fluid Mechanics*, 8th ed. | Removed. | Replaced by Gerhart, Hochstein, and Gerhart (2020), *Fundamentals of Fluid Mechanics*, 9th ed.; Wiley confirms publication and edition. |
+| White (2016), *Fluid Mechanics*, 8th ed. | Replaced, but **not because it falls outside the corrected cutoff**; 2016 is eligible. | Used the newer Gerhart, Hochstein, and Gerhart (2020), *Fundamentals of Fluid Mechanics*, 9th ed. as the current edition; Wiley confirms publication and edition. |
 | Chhabra and Richardson (1999), *Non-Newtonian Flow in the Process Industries*. | Removed. | Replaced by Chhabra and Patel (2025), *Non-Newtonian Flow and Applied Rheology*, 3rd ed.; Elsevier confirms it is the latest edition and covers rheometry and pipe/conduit flow. |
 | IAPWS-IF97 reference dated 2007. | Removed from the bibliography and in-text citations. | The manuscript now cites Çengel et al. (2019) for steam-table/property use; it no longer names IAPWS-IF97 as the selected property source. |
 | JCGM 100:2008 standalone GUM reference. | Removed. | Replaced with the current BIPM/JCGM GUMsuite:2026 publication listing, which includes the 2026 amendment addressing nonlinearity in measurement models. |
