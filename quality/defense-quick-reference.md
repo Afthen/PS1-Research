@@ -6,7 +6,7 @@
 **Working handoff target:** Sunday, 6 December 2026, 20:00 PHT  
 **Manuscript source:** `manuscript/revised_proposal.typ`, commit `b28645eda8768dcca04e081f17e131fcf47d1fda`  
 **Full study guide:** [defense-study-guide.md](defense-study-guide.md)  
-**Master Plan:** [Issue #49](https://github.com/Afthen/PS1-Research/issues/49)
+**Rehearsal task:** [Issue #59](https://github.com/Afthen/PS1-Research/issues/59)
 
 > Use this as a memory map, not a script. Every researcher must be able to explain the logic in their own words and identify which parts they personally contributed.
 

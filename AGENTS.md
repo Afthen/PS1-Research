@@ -74,6 +74,7 @@ The canonical live work queue is the branch-independent GitHub Issue **[WORK QUE
 ### Candidate registration and required fields
 
 - Every independently mergeable candidate gets exactly one `[MASTER PLAN]` issue before implementation, following M-05. Register that root in the queue before implementation proceeds. The candidate root owns its own four-field scope/invariants/dependencies/exit criteria; the queue does not duplicate its plan.
+- **One merge candidate at a time:** keep at most one non-draft, independently mergeable candidate PR open. Other work remains in task/workstream issues or focused branches; a draft PR may be retained for review preparation but is not a merge candidate. Do not mark a second PR ready until the current non-draft candidate is merged or withdrawn and its Master Plan is closed. This local sequencing rule strengthens E-12 and does not change its single active-integration slot.
 - Each queue row must identify: Master Plan issue; PR URL/number (or `Not opened yet`); branch and intended target/base; candidate status; exact current branch/PR head SHA (or `Not created yet`); and one concise blocker or next permitted transition. Keep the global slot field separate from the candidate rows.
 - Allowed status values:
   - `focused` — implementation is underway on an isolated branch; no PR is being finalized.
@@ -93,6 +94,15 @@ The canonical live work queue is the branch-independent GitHub Issue **[WORK QUE
 - While a candidate is active, keep its branch, PR base, and exact head SHA current in the queue as the candidate changes. Recheck dependencies/base and exact head before final integration verification or merge preparation. If readiness is lost, release/demote the candidate before another can be selected.
 - Release the slot when the candidate is merged, closed/withdrawn, or explicitly returned to focused/queued/draft/blocked work. Record `merged` or `withdrawn` when terminal; do not erase historical rows. No successor is promoted automatically.
 - Queue designation is not approval to merge, push to the default branch, enable auto-merge, change workflows/rules/settings/permissions, alter standing approvals, or perform external actions. I-10 remains controlling and requires its own direct owner authorization.
+
+### Candidate-plan lifecycle and integration history
+
+- Every independently mergeable candidate has exactly one root `[MASTER PLAN]` issue under M-05. Candidate roots have no structural project-wide parent; workstream/task issues may reference them non-owningly.
+- When a candidate is merged or withdrawn, reconcile its exit criteria against the PR/commit/check evidence, then close its Master Plan. Keep the closed issue as archival provenance; do not leave completed candidate plans open or delete them.
+- Issue #47 is both the sole live integration queue and the separate append-only integration-history ledger. The queue's active-slot/current-candidate fields are mutable current state; the history section records material transitions only.
+- **Diff-first, append-second:** before recording a transition, compare actual GitHub state with the latest ledger entry. Append one concise line only when a material state change occurred (candidate/PR creation, active-slot selection/release, merge/withdrawal, material blocker, or significant verification result). Prefer links to the candidate Master Plan, PR, commit, and check; keep details in those records.
+- No-op checks produce no entry. Do not duplicate an existing transition or rewrite old entries to appear current. Append a correction that points to the superseded entry if a prior line was wrong. Preserve chronology and never silently erase a resolved decision or failed path.
+- Do not mirror this history in README, PROJECT_CONTEXT, lifecycle files, or dashboards. They may link to #47 and summarize stable current state only.
 
 ### Verification and maintenance
 
