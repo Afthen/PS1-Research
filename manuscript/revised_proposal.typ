@@ -129,7 +129,6 @@
     },
   )
   let best_weights = best_candidate.weights
-  debug((column-count, best_weights, best_height))
   assert(best_height > 0pt, message: "Measured table height must be positive.")
   table(
     columns: best_weights.map(weight => weight * 1fr),
