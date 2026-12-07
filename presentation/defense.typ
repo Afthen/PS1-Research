@@ -88,48 +88,44 @@
 // 03 — 0:55
 #slide-head("02  /  THE SYSTEM", "Follow the energy to the shaft.")
 #v(36pt)
+#v(36pt)
 #grid(
-  columns: (1fr, 1fr, 1fr),
-  gutter: 18pt,
+  columns: (1fr, 1fr, 1fr, 1fr, 1fr, 1fr),
+  gutter: 9pt,
   [
-    #align(center)[#text(size: 21pt, weight: "bold")[01]]
-    #align(center)[#text(size: 18pt, weight: "bold")[WCO]]
-    #align(center)[#text(size: 11pt)[One characterized batch]]
+    #align(center)[#text(size: 17pt, weight: "bold")[01]]
+    #align(center)[#text(size: 14pt, weight: "bold")[WCO]]
+    #align(center)[#text(size: 10pt)[One batch]]
   ],
   [
-    #align(center)[#text(size: 21pt, weight: "bold")[02]]
-    #align(center)[#text(size: 18pt, weight: "bold")[Fuel + burner]]
-    #align(center)[#text(size: 11pt)[Condition · meter · atomize]]
+    #align(center)[#text(size: 17pt, weight: "bold")[02]]
+    #align(center)[#text(size: 14pt, weight: "bold")[Fuel]]
+    #align(center)[#text(size: 10pt)[Condition + meter]]
   ],
   [
-    #align(center)[#text(size: 21pt, weight: "bold")[03]]
-    #align(center)[#text(size: 18pt, weight: "bold")[Boiler]]
-    #align(center)[#text(size: 11pt)[Combustion heat → steam]]
+    #align(center)[#text(size: 17pt, weight: "bold")[03]]
+    #align(center)[#text(size: 14pt, weight: "bold")[Burner]]
+    #align(center)[#text(size: 10pt)[Atomize + burn]]
+  ],
+  [
+    #align(center)[#text(size: 17pt, weight: "bold")[04]]
+    #align(center)[#text(size: 14pt, weight: "bold")[Boiler]]
+    #align(center)[#text(size: 10pt)[Generate steam]]
+  ],
+  [
+    #align(center)[#text(size: 17pt, weight: "bold")[05]]
+    #align(center)[#text(size: 14pt, weight: "bold")[Expander]]
+    #align(center)[#text(size: 10pt)[#expander_candidate]]
+  ],
+  [
+    #align(center)[#text(size: 17pt, weight: "bold")[06]]
+    #align(center)[#text(size: 14pt, weight: "bold")[Shaft]]
+    #align(center)[#text(size: 10pt)[#primary_outcome_label]]
   ],
 )
-#v(20pt)
-#align(center)[#text(size: 25pt, weight: "bold")[↓]]
-#v(15pt)
-#grid(
-  columns: (1fr, 1fr, 1fr),
-  gutter: 18pt,
-  [
-    #align(center)[#text(size: 21pt, weight: "bold")[04]]
-    #align(center)[#text(size: 18pt, weight: "bold")[Expander]]
-    #align(center)[#text(size: 11pt)[#expander_candidate]]
-  ],
-  [
-    #align(center)[#text(size: 21pt, weight: "bold")[05]]
-    #align(center)[#text(size: 18pt, weight: "bold")[Brake]]
-    #align(center)[#text(size: 11pt)[Mechanical load]]
-  ],
-  [
-    #align(center)[#text(size: 21pt, weight: "bold")[06]]
-    #align(center)[#text(size: 18pt, weight: "bold")[Shaft]]
-    #align(center)[#text(size: 11pt)[#primary_outcome_label]]
-  ],
-)
-#v(18pt)
+#v(28pt)
+#align(center)[#text(size: 14pt, weight: "bold")[WCO → Fuel → Burner → Boiler → Expander → Shaft]]
+#v(12pt)
 #align(center)[#text(size: 11pt)[Functional proposal only · equipment and ratings remain unselected · #no_generator_scope]]
 #foot("03")
 
