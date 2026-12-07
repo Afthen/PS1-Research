@@ -90,52 +90,21 @@ def main() -> None:
 #set list(marker: "–", indent: 1.2em, body-indent: 0.45em)
 #set enum(numbering: "1.")
 '''
+    cover_start = unique_index(source, "#align(center)[\\n  #v(18mm)", "manuscript cover")
+    cover_break = source.find("#pagebreak()", cover_start)
+    if cover_break < 0:
+        raise SystemExit("The manuscript cover page has no terminating page break.")
+    source_cover = source[cover_start:cover_break + len("#pagebreak()")] + "\\n"
+
     for name, chunk in chunks.items():
-        cover = ""
-        if name == "chapters-i-iii":
-            cover = '''#align(center)[
-  #v(18mm)
-  #text(size: 12pt, weight: "bold")[REPUBLIC OF THE PHILIPPINES]
-  #v(3mm)
-  #text(size: 12pt, weight: "bold")[EULOGIO “AMANG” RODRIGUEZ INSTITUTE OF SCIENCE AND TECHNOLOGY]
-  #v(2mm)
-  #text(size: 12pt)[Nagtahan, Sampaloc, Manila 1008]
-  #v(2mm)
-  #text(size: 12pt, weight: "bold")[COLLEGE OF ENGINEERING]
-  #v(24mm)
-  #block(width: 100%)[
-    #align(center)[
-      #text(size: 11pt, weight: "bold")[DESIGN, FABRICATION, AND EXPERIMENTAL EVALUATION OF AN INTEGRATED]
-      #v(1mm)
-      #text(size: 11pt, weight: "bold")[WASTE COOKING OIL-FIRED BOILER–STEAM-EXPANDER SYSTEM:]
-      #v(1mm)
-      #text(size: 11pt, weight: "bold")[EFFECT OF ATOMIZER-INLET WCO TEMPERATURE ON SHAFT POWER]
-    ]
-  ]
-  #v(10mm)
-  #text(size: 12pt, weight: "bold")[CHAPTERS I–III]
-  #v(3mm)
-  #text(size: 12pt)[A Project Study 1 Proposal]
-  #v(14mm)
-  #text(size: 12pt, weight: "bold")[Submitted by:]
-  #v(2mm)
-  #text(size: 12pt)[Barotilla, Mark Neil C.]
-  #v(1mm)
-  #text(size: 12pt)[Dangka, Iman E.]
-  #v(1mm)
-  #text(size: 12pt)[Enriquez, Ernest Jan]
-  #v(1mm)
-  #text(size: 12pt)[Malgapo, Mark Justin]
-  #v(12mm)
-  #text(size: 12pt)[December 2026]
-]
-#pagebreak()
-'''
+        # Reuse the manuscript's own cover verbatim so title, adviser, authors, and date
+        # remain synchronized instead of being duplicated in this generator.
+        cover = source_cover if name == "chapters-i-iii" else ""
         if name == "chapters-i-iii":
             section_preamble = preamble.replace("margin: 18mm", "margin: 20mm").replace("leading: 0.12em, spacing: 0.45em", "leading: 0.15em, spacing: 0.65em")
         else:
             section_preamble = preamble.replace("size: 12pt", "size: 10pt").replace("margin: 18mm", "margin: 15mm").replace("leading: 0.12em, spacing: 0.45em", "leading: 0.1em, spacing: 0.35em")
-        (args.output_dir / f"{name}.typ").write_text(section_preamble + cover + chunk + "\n", encoding="utf-8")
+        (args.output_dir / f"{name}.typ").write_text(section_preamble + cover + chunk + "\\n", encoding="utf-8")
 
     gantt = args.gantt_template.read_text(encoding="utf-8")
     if gantt.count("__SOURCE_COMMIT__") != 1:
