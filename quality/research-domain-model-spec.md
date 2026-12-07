@@ -172,8 +172,7 @@ The RQ2 / Objectives 3–4 fixture must represent:
 3. Controlled conditions: one traceable batch, WCO mass-flow target, combustion-air condition, fixed burner/atomizer configuration, common approved expander-inlet state target, common brake-load sequence, and steady-state rules.
 4. The temperature measurement requirement at the actual atomizer-inlet plane, while leaving sensor selection and treatment levels unresolved.
 5. Torque and rotational-speed measurement requirements at the shaft, with actual instrument selection/calibration unresolved.
-6. The derived relation (P_b = \tau \omega) and the primary outcome: maximum sustained measured shaft power over the common load sweep.
-7. The primary outcome only: maximum sustained measured shaft power over the common brake-load sweep. RQ3 / Objective 6 and the secondary system-input-to-shaft efficiency outcome are deliberately excluded from this first bounded pilot.
+6. The derived relation (P_b = \tau \omega) and the primary outcome: maximum sustained measured shaft power over the common brake-load sweep. RQ3 / Objective 6 and the secondary system-input-to-shaft efficiency outcome are deliberately excluded from this first bounded pilot.
 8. Evidence/source links and the intended manuscript/traceability/presentation projections.
 
 The fixture is proposal-level. It must not contain invented temperature setpoints, pressure/steam ratings, instrument models, facility access, calibration results, measured observations, or performance values.
