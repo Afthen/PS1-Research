@@ -129,10 +129,10 @@ The team then conducts a mock defense in which members question one another outs
 
 | Actual member | Specialization | Acceptance |
 |---|---|---|
-| Dangka, Iman E. | Member 1 — Introduction and research rationale | Not yet confirmed |
-| Barotilla, Mark Neil C. | Member 2 — Review of literature and research gap | Not yet confirmed |
-| Enriquez, Ernest Jan | Member 3 — Engineering and system-design basis | Not yet confirmed |
-| Malgapo, Mark Justin | Member 4 — Research methodology and performance evaluation | Not yet confirmed |
+| Iman | Member 1 — Introduction and research rationale | Not yet confirmed |
+| Neil | Member 2 — Review of literature and research gap | Not yet confirmed |
+| Ernest | Member 3 — Engineering and system-design basis | Not yet confirmed |
+| Malgapo | Member 4 — Research methodology and performance evaluation | Not yet confirmed |
 
 Do not infer identities, skills, or personal preferences. The researcher supplies the names and may specify strengths/preferences before the assignments are finalized.
 
