@@ -101,7 +101,7 @@ def main() -> None:
     if cover_break < 0:
         raise SystemExit("The manuscript cover page has no terminating page break.")
     source_prefix = source[:cover_start].replace('"../research/research-contract.typ"', '"../../research/research-contract.typ"')
-    if "../research/research-contract.typ" in source_prefix:
+    if '#import "../research/research-contract.typ"' in source_prefix:
         raise SystemExit("Could not rebase the manuscript's shared-contract import for the generated chapter PDF.")
     source_cover = source[cover_start:cover_break + len("#pagebreak()")] + "\n"
     chapter_prefix = source_prefix + f'''
