@@ -71,7 +71,7 @@
         "field": "parent_id",
         "value": [
           "ps1-project-0001",
-          "ps1-objective-0002-04"
+          "ps1-objective-0002"
         ]
       },
       "expected_failure": "invalid_parent_cardinality"
@@ -102,7 +102,7 @@
         "field": "knowledge_status",
         "value": "verified",
         "also_set": {
-          "field": "attributes.access",
+          "field": "provenance.0.access",
           "value": "inaccessible"
         }
       },
