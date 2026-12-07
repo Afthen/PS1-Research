@@ -50,7 +50,7 @@ def render_roles(path: Path) -> str:
     if len(rows) != 4 or {int(row[1]) for row in rows} != {1, 2, 3, 4}:
         raise SystemExit("Canonical role charter must map exactly four named members to roles 1–4.")
     return "".join(
-        f"- {name.strip()} — {role.strip()} (Member {slot})\n"
+        f"- {name.strip()} — Member {slot}; Lead: {role.strip()}\n"
         for name, slot, role, _status in sorted(rows, key=lambda row: int(row[1]))
     )
 
