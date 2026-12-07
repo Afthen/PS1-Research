@@ -36,7 +36,7 @@ def main(argv: list[str] | None = None) -> int:
     try:
         graph = load_json(args.graph)
         contract = load_json(args.contract)
-    except (OSError, json.JSONDecodeError) as error:
+    except (OSError, ValueError, json.JSONDecodeError) as error:
         print(f"input_error: {error}", file=sys.stderr)
         return 2
 
