@@ -27,7 +27,7 @@
   assert(capital_o_height > small_o_height, message: "Uppercase-O glyph bounds must exceed lowercase-o glyph bounds.")
   set text(spacing: small_o_width)
   set par(justify: false, leading: small_o_height, spacing: capital_o_height, first-line-indent: 1.15em)
-  show table.header: it => {
+  show table.cell: it => {
     set text(top-edge: "ascender", bottom-edge: "descender")
     set par(leading: small_o_height)
     it
