@@ -7,7 +7,7 @@
 | Item | Current state |
 |---|---|
 | Permanent source branch | `main` — sole authoritative development branch |
-| Branch cleanup | PR #73 preserved eleven legacy heads in main ancestry; deletion of the eleven refs remains pending a GitHub delete-ref capability. `typst-preview` remains the generated-output target |
+| Branch cleanup | Live branch search returns only `main` and `typst-preview`; the eleven legacy refs are retired, with their exact heads retained in main ancestry by PR #73 |
 | Live work queue | [Canonical E-12 integration queue (#47)](https://github.com/Afthen/PS1-Research/issues/47) |
 | Consolidation | [PR #66](https://github.com/Afthen/PS1-Research/pull/66) integrated 31 non-workflow paths; [PR #73](https://github.com/Afthen/PS1-Research/pull/73) retained legacy history without changing the main tree |
 | Branch policy / inventory | [Branch reconciliation](quality/branch-reconciliation.md) · [Path matrix](quality/branch-consolidation-matrix.md) |
@@ -16,14 +16,14 @@
 | Current proposal | [Revised Chapters I–III](manuscript/revised_proposal.typ) |
 | Defense presentation | [Five-minute deck](presentation/defense.typ) · [Presenter notes](quality/defense-presentation-notes.md) |
 | Shared research contract | [Canonical Typst definitions](research/research-contract.typ) |
-| Generated previews | `typst-preview` will contain both the manuscript and defense PDFs after the paired publisher passes on `main` |
+| Generated previews | Both PDFs are published on `typst-preview` from the same main source commit `f959b8de3f620f04de24e9ce65ffd95f6ddc5f8f`; run [47731148615](https://github.com/Afthen/PS1-Research/actions/runs/47731148615) passed compilation, artifact upload, and preview publication |
 | Defense materials | [Quick reference](quality/defense-quick-reference.md) · [Study guide](quality/defense-study-guide.md) · [Adversarial panel register](quality/adversarial-defense-readiness.md) |
 | Engineering basis | [Shaft-power measurement plan](engineering/shaft-power-measurement-plan.md) · [Boiler thermal-sizing basis](engineering/boiler-thermal-sizing-basis.md) |
 | Status | Chapters I–III proposal package is prepared; researcher receipt/comprehension and institutional-template confirmation remain unverified. Physical research remains incomplete. |
 
 ## Current research contract
 
-The manuscript and defense deck import shared proposal-level definitions from `research/research-contract.typ`. Their narrative and layouts remain independently authored; changing a shared definition updates both compiled documents. The updated Typst workflow is pending merge and successful exact-head CI; paired publication to `typst-preview` is not yet verified.
+The manuscript and defense deck import shared proposal-level definitions from `research/research-contract.typ`. Their narrative and layouts remain independently authored; changing a shared definition updates both compiled documents. PR #77 merged the paired publisher workflow, and PR #80 reconciled the bibliography to the owner-confirmed 2016–2026 inclusive publication-year window. Main push run [47731148615](https://github.com/Afthen/PS1-Research/actions/runs/47731148615) compiled every Typst source and published both PDFs from the same source commit. This is compilation/publication evidence, not manuscript visual review or institutional-format acceptance.
 
 - **Paper:** Approach A — one traceable, characterized WCO batch.
 - **Machine:** Approach B — adaptable prototype; untested capabilities remain design intent.
@@ -35,10 +35,12 @@ The manuscript and defense deck import shared proposal-level definitions from `r
 
 ## Open gates
 
-- [ ] **Defense handoff:** [Master Plan #49](https://github.com/Afthen/PS1-Research/issues/49) — the package exists, but actual researcher receipt, manuscript-lock decision, course-template/rubric confirmation, and team comprehension are not evidenced.
+- [ ] **Defense handoff:** [Master Plan #49](https://github.com/Afthen/PS1-Research/issues/49) — package and study materials exist; researcher receipt, team comprehension, author-contribution confirmation, and the manuscript-lock decision remain human gates.
+- [ ] **Presenter rehearsal:** [issue #59](https://github.com/Afthen/PS1-Research/issues/59) — seven-slide deck and notes are complete; natural-pace rehearsal and delivery feedback are not yet evidenced.
+- [ ] **Course requirements:** [issue #53](https://github.com/Afthen/PS1-Research/issues/53) — full activity instructions/rubric and authoritative College of Engineering PS1 template remain unprovided; do not infer new manuscript requirements from partial screenshots.
 - [ ] **External facility, apparatus, laboratory, and cost feasibility:** [issue #15](https://github.com/Afthen/PS1-Research/issues/15) — outreach is deferred until next semester; DOST-ITDI CED is the first integrated facility inquiry, OneLab is the separate WCO-characterization route, and MIRDC is the calibration route after instrument selection.
 - [ ] **Manuscript visual review:** [issue #22](https://github.com/Afthen/PS1-Research/issues/22) — remains locked until the researcher declares the manuscript substantively final.
-- [x] **Current-source Typst compilation and preview:** [run 47721001470](https://github.com/Afthen/PS1-Research/actions/runs/47721001470) compiled every Typst source with 0.15.1, uploaded `typst-pdfs`, and published the orphan `typst-preview` from main commit `6093a6aef32ec45fad231cde94fb86e7897ca45b`; README provenance and PDF presence were verified. This is build/publication evidence only, not visual or institutional approval. The write token is isolated to the main-only publisher job.
+- [x] **Current-source Typst compilation and paired preview:** [run 47731148615](https://github.com/Afthen/PS1-Research/actions/runs/47731148615) compiled every Typst source with pinned 0.15.1, uploaded `typst-pdfs`, and published both PDFs from main commit `f959b8de3f620f04de24e9ce65ffd95f6ddc5f8f`. Preview README provenance and both PDF objects were verified. This is build/publication evidence only, not manuscript visual or institutional approval. The write token remains isolated to the main-only publisher job.
 - [ ] **Physical validation and safety:** facility access, apparatus selection, qualified pressure-equipment review, inspection, calibration, commissioning, and experimental data remain future gates.
 
 ## Repository map
