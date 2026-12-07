@@ -82,7 +82,7 @@ for required in \
   coursework/introduction.pdf \
   coursework/theoretical-framework.pdf \
   coursework/conceptual-framework.pdf \
-  coursework/activity-2-team-roles.md \\
+  coursework/activity-2-team-roles.md \
   coursework/activity-3-prototype-validation.md; do
   test -s "$output_root/$required" || { echo "::error::Missing or empty required build output: $required"; exit 1; }
 done
