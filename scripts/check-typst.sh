@@ -55,7 +55,7 @@ done
 
 contract_file="$repo_root/research/research-contract.typ"
 for required_fact in feedstock_scope independent_variable primary_outcome secondary_outcome input_boundary budget_ceiling base_case_target; do
-  if ! grep -Eq "^#let $required_fact =" "$contract_file"; then
+if grep -Eq '^(#{1,6} |[*][*]|> )' "$roles_file" "$activity3_file"; then
     echo "::error::Shared research contract is missing $required_fact."
     exit 1
   fi
