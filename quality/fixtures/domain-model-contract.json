@@ -126,8 +126,7 @@
     "catalogue_only",
     "inaccessible",
     "internal",
-    "not_applicable",
-    "available"
+    "not_applicable"
   ],
   "quantity_node_types": [
     "parameter"
