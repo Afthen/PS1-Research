@@ -165,7 +165,7 @@
     #card("5 · Expander", [
       #strong[Convert steam energy]
 
-      Candidate mechanical expander; actual unit depends on facility evidence.
+      Leading candidate: small single-cylinder reciprocating steam engine; impulse turbine remains conditional on facility evidence.
     ])
   ],
   [
