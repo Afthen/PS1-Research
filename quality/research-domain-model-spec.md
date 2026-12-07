@@ -48,7 +48,7 @@ Every modeled entity is a node. Common fields are deliberately small:
 | `type` | Required, from a declared type registry | Domain meaning and type-specific validation |
 | `title` | Required where a human-readable label is useful | Mutable display label; never identity |
 | `parent_id` | Required field; nullable only for a root | Exactly one structural parent, or explicit root; never encode cross-links here |
-| `status` | Required | Lifecycle/epistemic state appropriate to the node type; unknown is not a default |
+| `lifecycle_status` | Required | Draft/proposed/approved/active/completed/superseded/withdrawn state |\n| `knowledge_status` | Required | Known/assumed/unresolved/unknown/inaccessible/derived/measured/verified/contradicted/not-applicable state |
 | `provenance` | Required, one or more records | Where the node came from, who/what authored it, when, and with what limitations |
 | `attributes` | Type-specific object | Typed domain fields; units and reference conditions travel with quantities |
 | `notes` | Optional | Human explanation that does not replace typed fields |
@@ -124,7 +124,7 @@ Provenance is not a free-text citation field. Each record should capture, as app
 - source limitations, uncertainty, and validity range;
 - the exact evidence passage, data location, or derivation reference when the claim requires it.
 
-Do not overload one status field with unrelated meanings. At minimum, distinguish:
+Keep lifecycle and epistemic state in separate fields; never overload one status field with unrelated meanings. At minimum, distinguish:
 
 - **Lifecycle:** draft, proposed, approved, active, completed, superseded, withdrawn.
 - **Knowledge/evidence:** known, assumed, unresolved, unknown, inaccessible, derived, measured, verified, contradicted, not_applicable.
