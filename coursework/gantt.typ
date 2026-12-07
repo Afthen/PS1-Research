@@ -34,6 +34,7 @@
 )
 #v(7pt)
 #text(size: 11pt, weight: "bold")[Next-semester work — dates pending]
+#v(2pt)
 #text(size: 9.5pt, fill: rgb("#555555"))[The following stages are required or planned, but no verified dates or durations are currently available. They are intentionally left unscheduled.]
 #v(3pt)
 #table(
@@ -47,4 +48,4 @@
   __FUTURE_ROWS__
 )
 #v(5pt)
-#text(size: 8.5pt, fill: rgb("#555555"))[Evidence: Classroom screenshots in issue #97; proposal milestones in Master Plan #49; future dependencies in issue #15. Posting dates are not task durations. No future dates or completion claims are inferred.]
+#text(size: 8.5pt, fill: rgb("#555555"))[Evidence sources: #97 (Classroom screenshots) · #49 (proposal milestones) · #15 (future dependencies). Posting dates are not task durations; future dates and completion claims are not inferred.]
