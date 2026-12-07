@@ -77,7 +77,7 @@ def render_schedule(schedule_path: Path) -> tuple[str, str]:
     seen = set()
     for item in dated:
         when = date.fromisoformat(item["date"])
-        if when.year != 2026 or not item.get("title") or not item.get("source") or not item.get("basis"):
+        if when.year != 2026 or not item.get("title") or not item.get("source") or not item.get("source_label") or not item.get("basis"):
             raise SystemExit(f"Incomplete or out-of-scope dated milestone: {item}")
         if item["date"] in seen:
             raise SystemExit(f"Duplicate dated milestone: {item['date']}")
@@ -85,15 +85,15 @@ def render_schedule(schedule_path: Path) -> tuple[str, str]:
         month_cells = []
         for month in range(8, 13):
             month_cells.append('#circle(radius: 4pt, fill: rgb("#333333"))' if when.month == month else "")
-        evidence = f'{item["date"]} · {item["status"]} · {item["source"]}'
+        evidence = f'{item["date"]} · {item["status"]} · {item["source_label"]}'
         cells = [typst_cell(item["title"])] + month_cells + [typst_cell(evidence)]
         rows.append("  [" + "], [".join(cells) + "],")
     future_rows = []
     for item in sorted(future, key=lambda x: x["sequence"]):
-        if item.get("date") is not None or not item.get("source") or not item.get("status"):
+        if item.get("date") is not None or not item.get("source") or not item.get("source_label") or not item.get("status"):
             raise SystemExit(f"Future work must remain explicitly undated and sourced: {item}")
         title = typst_cell(item["title"])
-        status = typst_cell(item["status"] + " · " + item["source"])
+        status = typst_cell(item["status"] + " · " + item["source_label"])
         future_rows.append(f"  [{title}], [{status}],")
     return "\n".join(rows), "\n".join(future_rows)
 

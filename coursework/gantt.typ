@@ -19,6 +19,7 @@
 ]
 #v(5pt)
 #text(size: 11pt, weight: "bold")[Dated course and proposal milestones]
+#v(2pt)
 #text(size: 9.5pt, fill: rgb("#555555"))[Milestone-only schedule. Markers show documented event dates; they do not imply task duration. No start/end dates are inferred for work packages.]
 #v(5pt)
 #table(
@@ -46,4 +47,4 @@
   __FUTURE_ROWS__
 )
 #v(5pt)
-#text(size: 8.5pt, fill: rgb("#555555"))[Source basis: Classroom checkpoint evidence recorded in issue #53 and its linked project records; proposal handoff and examination milestones in Master Plan #49; future feasibility dependencies in issue #15. Exact event dates are shown; task durations, future dates, and completion claims are not inferred.]
+#text(size: 8.5pt, fill: rgb("#555555"))[Evidence: Classroom screenshots in issue #97; proposal milestones in Master Plan #49; future dependencies in issue #15. Posting dates are not task durations. No future dates or completion claims are inferred.]
