@@ -82,7 +82,7 @@ def render_schedule(schedule_path: Path) -> tuple[str, str]:
         seen.add(item["date"])
         month_cells = []
         for month in range(8, 13):
-            month_cells.append('[#circle(radius: 4pt, fill: rgb("#333333"))]' if when.month == month else "[]")
+            month_cells.append('#circle(radius: 4pt, fill: rgb("#333333"))' if when.month == month else "")
         evidence = f'{item["date"]} · {item["status"]} · {item["source"]}'
         cells = [typst_cell(item["title"])] + month_cells + [typst_cell(evidence)]
         rows.append("  [" + "], [".join(cells) + "],")
