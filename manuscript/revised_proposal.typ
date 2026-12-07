@@ -580,7 +580,7 @@ The following is an indicative, relative 12-week implementation sequence for pla
   inset: (x: 3pt, y: 4pt),
   align: left,
   table.header([*Period*], [*Planned work package*], [*Output / completion gate*]),
-  [Week 1], [Confirm the selected host/facility, service scope, access conditions, available apparatus, utilities, supervision, and itemized cost.], [Written capability and access confirmation; feasible scope and budget decision.],
+  [Week 1], [Finalize the host-specific test scope under the written access/service agreement; confirm available apparatus, utilities, supervision, operating envelope, and itemized cost.], [Confirmed host-specific test plan and cost baseline within the approved ceiling.],
   [Weeks 2–3], [Collect the permitted WCO batch, document its provenance, prepare it consistently, and complete the required feedstock characterization.], [Traceable batch record and laboratory results using methods confirmed as suitable for raw WCO.],
   [Weeks 4–5], [Finalize the detailed apparatus and measurement design using verified facility data and measured feedstock properties; complete qualified PME, institutional, and applicable regulatory review.], [Approved design basis, operating envelope, safety documentation, and required permits/permissions before fabrication or modification.],
   [Weeks 6–8], [Procure or fabricate only the approved components; complete installation, inspection, pressure-equipment acceptance, and supervised commissioning as applicable to the selected host arrangement.], [Documented inspection/acceptance and commissioning records; unresolved safety or compliance items stop progression.],
