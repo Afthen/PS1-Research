@@ -1,11 +1,11 @@
 # PS1 Research coursework package
 
-This directory contains the source-owned classroom response files and the Activity 1 Typst Gantt-chart template.
+This directory contains authoritative inputs and layout templates for generated classroom deliverables. Generated Markdown and Typst files are build outputs, not separately maintained sources.
 
-- `gantt.typ` is the authored Gantt source. The build generator injects the exact source commit before compilation.
-- `activity-2-team-roles.md` is the plain-list team-role response.
-- `activity-3-prototype-validation.md` is the plain-list response to the three visible Activity 3 questions.
-- The Introduction, Theoretical Framework, Conceptual Framework, and Chapters I–III Typst sources are generated at build time from `manuscript/revised_proposal.typ`; do not hand-edit generated files.
-- PDFs are compiled with the repository's pinned Typst version and published to `typst-preview/coursework/` from the same source commit as the manuscript and defense deck.
+- `gantt.typ` owns the Activity 1 page layout; `schedule.json` owns traceable dated milestones and explicitly undated future work.
+- Activity 2 is generated from the canonical name-to-specialization mapping in `quality/team-role-charter.md`.
+- Activity 3 is generated from `templates/activity-3-prototype-validation.md.in`; its technical facts are substituted from `research/research-contract.typ`.
+- The Introduction, Theoretical Framework, Conceptual Framework, and Chapters I–III Typst documents are extracted at build time from `manuscript/revised_proposal.typ`.
+- All generated PDFs and Markdown responses are rebuilt by the existing pinned Typst workflow and published together from one source commit to `typst-preview/coursework/`.
 
-The Classroom screenshots show assignment-card posting dates, not full task durations or rubrics. The Gantt chart therefore labels its month bars as indicative planning windows. Next-semester facility access, characterization, design review, fabrication, commissioning, and experiments remain undated until confirmed. Activity 3 is a classroom product-concept exercise, not a change to the approved research methodology.
+Classroom screenshots establish assignment titles and posting dates, not task durations or full rubrics. The Gantt shows dated milestones only; next-semester facility access, characterization, design review, fabrication, commissioning, calibration, and experiments remain undated until confirmed. Activity 3 is a classroom product-concept exercise, not a change to the approved research methodology.
