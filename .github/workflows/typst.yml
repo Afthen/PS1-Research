@@ -12,7 +12,6 @@ on:
       - 'scripts/generate-coursework.py'
       - 'scripts/render-preview-readme.sh'
       - 'coursework/**'
-      - 'quality/team-role-charter.md'
       - '.github/workflows/typst.yml'
   push:
     branches:
@@ -23,7 +22,6 @@ on:
       - 'presentation/**'
       - 'research/**'
       - 'coursework/**'
-      - 'quality/team-role-charter.md'
       - 'scripts/check-typst.sh'
       - 'scripts/generate-coursework.py'
       - 'scripts/render-preview-readme.sh'
@@ -106,7 +104,7 @@ jobs:
           coursework_dir="${RUNNER_TEMP}/ps1-research-typst/coursework"
           test -s "$manuscript_pdf"
           test -s "$presentation_pdf"
-          for pdf in gantt chapters-i-iii introduction theoretical-framework conceptual-framework; do
+          for pdf in activity-1-gantt activity-2-leader-members activity-3-answers activity-4-frameworks chapter-i chapter-ii chapter-iii; do
             test -s "$coursework_dir/$pdf.pdf"
           done
           git worktree add --detach "$preview_dir" HEAD
@@ -116,8 +114,6 @@ jobs:
           cp "$presentation_pdf" "$preview_dir/defense.pdf"
           mkdir -p "$preview_dir/coursework"
           cp "$coursework_dir/"*.pdf "$preview_dir/coursework/"
-          cp "$coursework_dir/activity-2-team-roles.md" "$preview_dir/coursework/"
-          cp "$coursework_dir/activity-3-prototype-validation.md" "$preview_dir/coursework/"
           bash "$GITHUB_WORKSPACE/scripts/render-preview-readme.sh" "$preview_dir/README.md"
           git -C "$preview_dir" add README.md revised_proposal.pdf defense.pdf coursework
           git -C "$preview_dir" -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -m "Publish proposal PDF for in-GitHub preview"

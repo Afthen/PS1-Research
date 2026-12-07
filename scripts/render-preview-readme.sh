@@ -14,9 +14,14 @@ This branch contains the manuscript, defense presentation, and coursework PDFs c
 - Source commit: __SOURCE_SHA__
 - Manuscript source: [manuscript/revised_proposal.typ](https://github.com/__GITHUB_REPOSITORY__/blob/__SOURCE_SHA__/manuscript/revised_proposal.typ)
 - Presentation source: [presentation/defense.typ](https://github.com/__GITHUB_REPOSITORY__/blob/__SOURCE_SHA__/presentation/defense.typ)
-- Coursework sources: [Gantt layout](https://github.com/__GITHUB_REPOSITORY__/blob/__SOURCE_SHA__/coursework/gantt.typ), [dated schedule](https://github.com/__GITHUB_REPOSITORY__/blob/__SOURCE_SHA__/coursework/schedule.json), [team-role charter](https://github.com/__GITHUB_REPOSITORY__/blob/__SOURCE_SHA__/quality/team-role-charter.md), [Activity 3 template](https://github.com/__GITHUB_REPOSITORY__/blob/__SOURCE_SHA__/coursework/templates/activity-3-prototype-validation.md.in), and [research contract](https://github.com/__GITHUB_REPOSITORY__/blob/__SOURCE_SHA__/research/research-contract.typ)
-- Source-synchronized coursework PDFs: `coursework/gantt.pdf`, `coursework/chapters-i-iii.pdf`, `coursework/introduction.pdf`, `coursework/theoretical-framework.pdf`, and `coursework/conceptual-framework.pdf`
-- Generated classroom responses: `coursework/activity-2-team-roles.md` and `coursework/activity-3-prototype-validation.md`
+- Coursework sources: [Gantt layout](https://github.com/__GITHUB_REPOSITORY__/blob/__SOURCE_SHA__/coursework/gantt.typ), [dated schedule](https://github.com/__GITHUB_REPOSITORY__/blob/__SOURCE_SHA__/coursework/schedule.json), [Activity 3 answer template](https://github.com/__GITHUB_REPOSITORY__/blob/__SOURCE_SHA__/coursework/templates/activity-3-prototype-validation.md.in), and [research contract](https://github.com/__GITHUB_REPOSITORY__/blob/__SOURCE_SHA__/research/research-contract.typ)
+- Activity 1 — Gantt chart: `coursework/activity-1-gantt.pdf`
+- Activity 2 — leader, members, and project title: `coursework/activity-2-leader-members.pdf`
+- Activity 3 — answers to the three questions: `coursework/activity-3-answers.pdf`
+- Activity 4 — combined Introduction, Theoretical Framework, and Conceptual Framework: `coursework/activity-4-frameworks.pdf`
+- Chapter I: `coursework/chapter-i.pdf`
+- Chapter II: `coursework/chapter-ii.pdf`
+- Chapter III: `coursework/chapter-iii.pdf`
 - Shared research contract: [research/research-contract.typ](https://github.com/__GITHUB_REPOSITORY__/blob/__SOURCE_SHA__/research/research-contract.typ)
 - Build workflow: [Typst CI](https://github.com/__GITHUB_REPOSITORY__/actions/workflows/typst.yml)
 EOF
@@ -28,5 +33,14 @@ sed -i \
 
 grep -Fq -- "- Source commit: ${SOURCE_SHA}" "$output_path"
 grep -Fq -- "- Manuscript source: [manuscript/revised_proposal.typ](https://github.com/${GITHUB_REPOSITORY}/blob/${SOURCE_SHA}/manuscript/revised_proposal.typ)" "$output_path"
-grep -Fq -- '- Source-synchronized coursework PDFs: `coursework/gantt.pdf`, `coursework/chapters-i-iii.pdf`, `coursework/introduction.pdf`, `coursework/theoretical-framework.pdf`, and `coursework/conceptual-framework.pdf`' "$output_path"
-grep -Fq -- '- Generated classroom responses: `coursework/activity-2-team-roles.md` and `coursework/activity-3-prototype-validation.md`' "$output_path"
+grep -Fq -- '- Activity 1 — Gantt chart: `coursework/activity-1-gantt.pdf`' "$output_path"
+grep -Fq -- '- Activity 2 — leader, members, and project title: `coursework/activity-2-leader-members.pdf`' "$output_path"
+grep -Fq -- '- Activity 3 — answers to the three questions: `coursework/activity-3-answers.pdf`' "$output_path"
+grep -Fq -- '- Activity 4 — combined Introduction, Theoretical Framework, and Conceptual Framework: `coursework/activity-4-frameworks.pdf`' "$output_path"
+grep -Fq -- '- Chapter I: `coursework/chapter-i.pdf`' "$output_path"
+grep -Fq -- '- Chapter II: `coursework/chapter-ii.pdf`' "$output_path"
+grep -Fq -- '- Chapter III: `coursework/chapter-iii.pdf`' "$output_path"
+if grep -Eq '\.md`' "$output_path"; then
+  echo "Preview README must not list Markdown-only coursework submissions." >&2
+  exit 1
+fi
