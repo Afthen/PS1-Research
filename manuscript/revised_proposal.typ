@@ -54,7 +54,6 @@
 // that declared finite candidate set, not a claim of a continuous mathematical optimum.
 // Row heights are measured directly; equal line counts are not assumed to minimize table height.
 #let measured-table(
-  ..cells,
   column-count: 3,
   baseline: (1, 1, 1),
   stroke: none,
@@ -62,6 +61,7 @@
   row-gutter: 1em,
   inset: (x: 2pt, y: 1pt),
   align: left,
+  ..cells,
 ) = context {
   assert(column-count == 2 or column-count == 3, message: "Measured table optimizer supports two or three columns.")
   assert(baseline.len() == column-count, message: "Baseline fraction count must match table columns.")
