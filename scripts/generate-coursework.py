@@ -5,7 +5,6 @@ from __future__ import annotations
 import argparse
 import json
 import re
-import textwrap
 from datetime import date
 from pathlib import Path
 
@@ -53,6 +52,9 @@ def render_activity2(cover_blocks: list[tuple[str, str]]) -> str:
         raise SystemExit(f"Expected exactly four manuscript authors including Malgapo; found {names}.")
     leader = next(name for name in names if "Malgapo" in name)
     members = [name for name in names if name != leader]
+    expected_members = {"Barotilla", "Dangka", "Enriquez"}
+    if {surname for surname in expected_members if any(surname in name for name in members)} != expected_members:
+        raise SystemExit(f"Activity 2 manuscript roster does not contain the three owner-specified members: {members}.")
     lines = [
         "#align(center)[",
         '  #text(size: 16pt, weight: "bold")[ACTIVITY 2 — LEADER AND MEMBERS]',
