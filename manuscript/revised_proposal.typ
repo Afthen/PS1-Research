@@ -228,7 +228,7 @@ The measurement boundary must prevent double counting. If an auxiliary is mechan
 The conceptual framework treats measured WCO temperature immediately upstream of the atomizer as the independent variable. The system response is the mechanical output of a steam expander measured directly at its shaft. The feedstock source and preparation, fuel mass-flow target, combustion-air condition, burner/atomizer, target steam-expander inlet state, applied load sequence, and measurement interval are controlled conditions. Actual steam mass flow is a measured process response; actual inlet pressure, temperature, and quality are recorded to verify the common approved state target. The framework represents the proposed causal sequence; it does not claim that the apparatus has already been fabricated or that results have already been obtained.
 
 #figure(
-  #measured-table(
+  measured-table(
   column-count: 3,
   baseline: (1.2, 0.7, 1.5),
   table.header(repeat: true, [*Controlled conditions*], [*WCO temperature*], [*Measured responses*]),
@@ -305,7 +305,7 @@ The study will not include an electrical generator, grid connection, or electric
 == Definition of Terms
 
 #figure(
-  #measured-table(
+  measured-table(
   column-count: 2,
   baseline: (0.8, 3),
   table.header(repeat: true, [*Term*], [*Operational definition in this study*]),
@@ -471,7 +471,7 @@ Oil from households, unrelated restaurants, engine-oil sources, mineral-oil sour
 #v(0.5em)
 
 #figure(
-  #measured-table(
+  measured-table(
   column-count: 3,
   baseline: (0.9, 1.3, 1.8),
   table.header(repeat: true, [*Property*], [*Purpose in the experiment*], [*Proposed measurement approach*]),
@@ -506,7 +506,7 @@ Figure 1 presents the original functional synthesis of the process flow and meas
 For proposal-level apparatus planning, the leading candidate is a #expander_candidate coupled to a mechanical reaction-arm brake/dynamometer with a calibrated force sensor and an encoder or tachometer. This is a provisional architecture preference, not a selected or available unit: a reciprocating expander is favored because its comparatively lower speed and higher shaft torque are more amenable to direct mechanical loading and low-range torque measurement than a small high-speed #expander_alternative. The #expander_alternative remains an alternative only if a verified available unit offers a better documented steam, shaft-load, measurement, safety, and cost envelope. The final expander and brake will be selected from actual facility inventory and supplier data; no pressure, steam rate, speed, torque, shaft-power rating, or dimensional specification is assumed in this proposal. Once a candidate is verified, its continuous operating map will set the allowable load range, and the boiler/burner thermal design will be derived from that steam demand and the characterized WCO rather than from an arbitrary target output.
 
 #figure(
-  #measured-table(
+  measured-table(
   column-count: 3,
   baseline: (0.85, 1.15, 1.9),
   table.header(repeat: true, [*Stage*], [*Function*], [*Key measurements or controls*]),
@@ -530,7 +530,7 @@ Any thermal stream crossing the declared boundary must be quantified over the sa
 #v(0.5em)
 
 #figure(
-  #measured-table(
+  measured-table(
   column-count: 3,
   baseline: (0.7, 0.9, 2.4),
   table.header(repeat: true, [*Variable role*], [*Variable*], [*Operational definition / treatment*]),
@@ -565,7 +565,7 @@ Any thermal stream crossing the declared boundary must be quantified over the sa
 #v(0.5em)
 
 #figure(
-  #measured-table(
+  measured-table(
   column-count: 3,
   baseline: (1, 1.1, 1.9),
   table.header(repeat: true, [*Instrument / equipment*], [*Measurement or function*], [*Minimum requirement*]),
@@ -657,7 +657,7 @@ For initial pump selection, compare variable-speed external-gear and progressing
 The following is an indicative, relative 12-week implementation sequence for planning after the required facility and host-access arrangements have been secured. Week 1 is the first authorized week of project execution; it is not tied to a calendar month or a fixed semester date. The sequence is conditional on written facility access, an approved technical-service or host arrangement, a feasible cost within the project ceiling, and the required professional, institutional, and regulatory approvals. The schedule does not authorize outreach, expenditure, fabrication, pressure testing, or operation.
 
 #figure(
-  #measured-table(
+  measured-table(
   column-count: 3,
   baseline: (0.9, 2.5, 3.8),
   stroke: none,
