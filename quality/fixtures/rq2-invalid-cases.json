@@ -54,7 +54,7 @@
         "target": "edges",
         "match_id": "ps1-edge-0012",
         "field": "from",
-        "value": "ps1-method-0001",
+        "value": "ps1-method-0004",
         "also_set": {
           "field": "type",
           "value": "supports"
