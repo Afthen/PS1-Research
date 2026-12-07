@@ -12,6 +12,7 @@
     <style>
       .stage{stroke:#34404B;stroke-width:2;rx:13}
       .st{font:700 25px Arial,sans-serif;fill:#18232D;text-anchor:middle}
+      .st-left{font:700 25px Arial,sans-serif;fill:#18232D;text-anchor:start}
       .ss{font:19px Arial,sans-serif;fill:#394652;text-anchor:middle}
       .head{font:700 22px Arial,sans-serif;fill:#8F3440}
       .body{font:19px Arial,sans-serif;fill:#25313C}
@@ -76,11 +77,11 @@
   <path d="M790 42 V100" class="flow" stroke="#168C9C" marker-end="url(#steam)"/>
   <text x="808" y="65" class="note">feedwater</text>
   <path d="M790 225 V270" class="flow" stroke="#68727D" marker-end="url(#gas)"/>
-  <text x="790" y="294" class="note" text-anchor="middle">flue gas → approved exhaust route</text>
+  <text x="720" y="294" class="note" text-anchor="middle">flue-gas outlet</text>
   <circle cx="790" cy="250" r="7" fill="#B64B55"/>
   <text x="812" y="256" class="note" fill="#B64B55">T_exhaust</text>
   <path d="M1010 225 V270" class="flow" stroke="#168C9C" marker-end="url(#steam)"/>
-  <text x="1010" y="294" class="note" text-anchor="middle">exhaust steam / condensate handling*</text>
+  <text x="1090" y="294" class="note" text-anchor="middle">exhaust / condensate handling*</text>
 
   <!-- Measurement planes -->
   <rect x="40" y="335" width="400" height="132" class="card"/>
@@ -114,7 +115,7 @@
 
   <!-- Energy boundary -->
   <rect x="40" y="665" width="1320" height="140" class="neutral"/>
-  <text x="64" y="701" class="st" text-anchor="start">COMPLETE SYSTEM-INPUT-TO-SHAFT ENERGY BOUNDARY</text>
+  <text x="64" y="701" class="st-left">SYSTEM-INPUT-TO-SHAFT ENERGY BOUNDARY</text>
   <text x="64" y="737" class="body">Inputs: all continuing fuel chemical energy + measured auxiliary real power (P_aux) + optional measured external thermal input (Q_ext).</text>
   <text x="64" y="771" class="body">Output: directly measured net shaft power (P_b). Count each input once over the same accepted steady-state interval.</text>
   <text x="64" y="795" class="note">Meter powered auxiliaries as fitted: preheater • fuel/feedwater pumps • blower • ignition • controls • cooling/draft devices.</text>
