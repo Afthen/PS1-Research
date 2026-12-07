@@ -268,7 +268,7 @@ The study will not include an electrical generator, grid connection, or electric
 #pagebreak()
 #align(center)[#heading(level: 1, numbering: none)[CHAPTER II: REVIEW OF RELATED LITERATURE AND STUDIES]]
 
-This chapter reviews Philippine and international studies published within the ten-year literature window for this proposal (2 December 2016 onward; year-only records are limited to 2017 onward). Philippine literature is presented first because the availability, handling, and conversion of locally generated WCO are central to the project context. The review distinguishes direct burner/steam comparators from studies that provide local feedstock, resource-recovery, or adjacent engineering context. A catalogue record is not treated as evidence of technical findings where the underlying thesis is unavailable.
+This chapter reviews Philippine and international studies published within the ten-year literature window for this proposal (publication years 2016 through 2026, inclusive). The cutoff is applied by publication year, not by month or day; a source dated only by year is eligible when its year is 2016 or later. Philippine literature is presented first because the availability, handling, and conversion of locally generated WCO are central to the project context. The review distinguishes direct burner/steam comparators from studies that provide local feedstock, resource-recovery, or adjacent engineering context. A catalogue record is not treated as evidence of technical findings where the underlying thesis is unavailable.
 
 == Philippine Literature and Studies
 
