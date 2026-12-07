@@ -184,3 +184,23 @@ The changes preserve the one-feedstock, one-independent-variable research contra
 **Technical basis check:** the as-received GCV/NCV relationships and constants were checked against the current official CHPQA Guidance Note 29 Version 3, GN29.11–GN29.12 (Department for Energy Security and Net Zero, 2026). Its stated conversions cover dry/as-received/daf bases and the latent-heat/hydrogen terms. Applicability to the selected liquid WCO still requires confirmation; the manuscript therefore treats it as a candidate conversion reference, not a WCO-specific testing standard.
 
 **Build status:** the exact source commit above is awaiting its own pinned Typst 0.15.1 CI result. Do not treat the earlier successful run #47842169909 as verification of this later source revision.
+
+
+## 10. Integrated candidate verification — 7 December 2026
+
+**Current candidate source:** `defense/lean-manuscript-four-member`; manuscript source commit `54d0630e37ff51ac50f67c25a8b354d199a4e529`; manuscript blob `7039ee0faa243be80f1fb0906ba240c09d5bd87f` (834 lines, 157,994 characters). The current branch head is later because it contains documentation-only updates; no Typst source changed after the build commit.
+
+**Final content state:**
+- Theoretical framework is now explanatory prose; calculation equations live in the method section.
+- The as-received LHV equation and moisture-bound hydrogen convention are consolidated; the exact lab reporting basis and method suitability remain unconfirmed.
+- The conditional steam/boiler balance, complete energy boundary, uncertainty propagation, and engineering performance-map treatment are concise but preserve the required measurement-plane, mass-balance, covariance, and omission rules.
+- The original editable SVG is `manuscript/figures/proposed-system-schematic.svg` (blob `fca2245b8e640c3f392f2f35143eeac659f978ad`). Its figure audit and source-to-feature map are `quality/system-schematic-source-map.md` (blob `6e93ecb371549c33bab9608782a8dcefb9e23fca`).
+- The deck source `presentation/defense.typ` (blob `b4aa5defd8011e9f8b2d7505892a98887c99c28b`) labels all four speakers; presenter notes `quality/defense-presentation-notes.md` (blob `061204a9fa38fb8b2d37b4b1fb96453182a399ee`) contain the 4:55 timing and explicit handoffs.
+- The role charter, study guide, and quick reference have been synchronized with the four-member speaking plan and the consolidated LHV equation.
+- `scripts/generate-coursework.py` (blob `8cfe50d9420f9569882150fe491d95574534f2ed`) copies referenced local images into generated Typst extracts; the generated Chapter III PDF contains the SVG.
+
+**Exact build:** pinned Typst 0.15.1 [workflow run #47844997202](https://github.com/Afthen/PS1-Research/actions/runs/47844997202) passed on the exact manuscript source commit. Artifact [#16070778624](https://github.com/Afthen/PS1-Research/actions/runs/47844997202/artifacts/16070778624), SHA-256 `92d40b4232ea4a50e8e2def1a208368f22e598aee07971dd32aafcac3ccb5734`. It contains the 46-page A4 manuscript (PDF SHA-256 `451e98d68d41054fa35188d1c710458a5db7375637e0b51d9514b0feb2b049c1`), seven-slide widescreen deck (PDF SHA-256 `b9d2a3d2e47a93c82bcd95352eeeca3d088c3cb72cc009562cd90a63a7c622e8`), and all seven grouped coursework PDFs.
+
+**Visual review:** authorized by owner record #94, which supersedes historical issue #22. All 46 manuscript pages were inspected in contact sheets; pages 5–6, 21–22, and the Chapter III coursework extract's schematic page were additionally inspected at page scale. All seven defense slides were inspected; slides 5 and 7 were additionally inspected at page scale. No clipping, overflow, missing SVG asset, or broken page boundary was observed. The PDF metadata utility still emits a non-fatal `Suspects object is wrong type (boolean)` diagnostic; Typst compilation, artifact generation, PDF rendering, and text extraction succeed. No institutional-format compliance is inferred.
+
+**Remaining gates:** independent adversarial review of the final claims/equations; each member's personal comprehension, role confirmation, and rehearsal; institutional template/rubric; laboratory suitability and exact hydrogen reporting basis; actual facility/equipment, calibration, cost, and safety/permit decisions. No physical apparatus or experimental result is established.
