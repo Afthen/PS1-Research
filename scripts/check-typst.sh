@@ -42,7 +42,7 @@ for source in "${sources[@]}"; do
   mkdir -p "$(dirname "$output")"
 
   echo "::group::Compile $relative"
-  typst compile --root "$repo_root" "$source" "$output"
+  typst compile --font-path "$repo_root/fonts/Arial Narrow" --root "$repo_root" "$source" "$output"
   echo "Compiled: $output"
   echo "::endgroup::"
 done
