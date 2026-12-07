@@ -5,7 +5,9 @@ set -euo pipefail
 repo_root="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 output_root="${TYPST_OUTPUT_DIR:-${RUNNER_TEMP:-${TMPDIR:-/tmp}}/ps1-research-typst}"
 
-python3 "$repo_root/scripts/generate-coursework.py" --source "$repo_root/manuscript/revised_proposal.typ" --gantt-template "$repo_root/coursework/gantt.typ" --output-dir "$repo_root/build/coursework" --source-commit "${GITHUB_SHA:-local}"
+python3 "$repo_root/scripts/generate-coursework.py" --source "$repo_root/manuscript/revised_proposal.typ" --gantt-template "$repo_root/coursework/gantt.typ" --team-roles "$repo_root/quality/team-role-charter.md" --activity3-template "$repo_root/coursework/templates/activity-3-prototype-validation.md.in" --schedule "$repo_root/coursework/schedule.json" --research-contract "$repo_root/research/research-contract.typ" --output-dir "$repo_root/build/coursework" --source-commit "${GITHUB_SHA:-local}"
+mkdir -p "$output_root/coursework"
+cp "$repo_root/build/coursework/"*.md "$output_root/coursework/"
 
 mapfile -d '' sources < <(
   find "$repo_root" -type f -name '*.typ' \
@@ -79,8 +81,10 @@ for required in \
   coursework/chapters-i-iii.pdf \
   coursework/introduction.pdf \
   coursework/theoretical-framework.pdf \
-  coursework/conceptual-framework.pdf; do
+  coursework/conceptual-framework.pdf \\
+  coursework/activity-2-team-roles.md \\
+  coursework/activity-3-prototype-validation.md; do
   test -s "$output_root/$required" || { echo "::error::Missing or empty required PDF: $required"; exit 1; }
 done
 
-echo "All manuscript, presentation, Gantt, and source-synchronized coursework PDFs compiled successfully."
+echo "All manuscript, presentation, source-extracted PDFs, and source-generated Markdown activities were produced successfully."
