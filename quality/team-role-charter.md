@@ -4,7 +4,7 @@
 
 **Project:** Project Study 1 — controlled waste-cooking-oil combustion, steam expansion, and measured mechanical shaft output  
 **Parent:** [Defense Master Plan #49](https://github.com/Afthen/PS1-Research/issues/49) · [Role-division Master Plan #83](https://github.com/Afthen/PS1-Research/issues/83)  
-**Status:** Four paper/defense specializations defined. Actual name-to-role mapping and member acceptance remain pending.
+**Status:** Four paper/defense specializations mapped to the supplied member names. Individual acceptance, whole-paper comprehension, and rehearsal remain pending.
 
 ## 1. Purpose and governing rule
 
@@ -129,10 +129,10 @@ The team then conducts a mock defense in which members question one another outs
 
 | Actual member | Specialization | Acceptance |
 |---|---|---|
-| Not supplied | Member 1 — Introduction and research rationale | Pending |
-| Not supplied | Member 2 — Review of literature and research gap | Pending |
-| Not supplied | Member 3 — Engineering and system-design basis | Pending |
-| Not supplied | Member 4 — Research methodology and performance evaluation | Pending |
+| Iman | Member 1 — Introduction and research rationale | Not yet confirmed |
+| Neil | Member 2 — Review of literature and research gap | Not yet confirmed |
+| Ernest | Member 3 — Engineering and system-design basis | Not yet confirmed |
+| Malgapo | Member 4 — Research methodology and performance evaluation | Not yet confirmed |
 
 Do not infer identities, skills, or personal preferences. The researcher supplies the names and may specify strengths/preferences before the assignments are finalized.
 
@@ -143,8 +143,8 @@ Do not infer identities, skills, or personal preferences. The researcher supplie
 - [x] Engineering-design and experimental-methodology responsibilities distinguished.
 - [x] Cross-review and whole-paper comprehension requirements defined.
 - [x] Single presenter kept as a separate team decision.
-- [ ] Actual names mapped to the four roles.
+- [x] Actual names mapped to the four roles in the supplied order.
 - [ ] Each member confirms their assignment.
 - [ ] Four members complete a whole-paper mock defense and record weak areas.
 
-**Current disposition:** The role structure is defined for the paper and its defense. Names, member acceptance, comprehension, and rehearsal remain unverified.
+**Current disposition:** The role structure is defined and mapped to the four names supplied by the researcher. Individual acceptance, whole-paper comprehension, and rehearsal remain unverified.
