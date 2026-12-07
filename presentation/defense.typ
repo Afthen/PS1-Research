@@ -1,5 +1,5 @@
 // Five-minute Project Study 1 proposal-defense deck.
-#import "../research/research-contract.typ": feedstock_scope, independent_variable, primary_outcome, secondary_outcome, input_boundary, no_generator_scope, budget_ceiling, base_case_target, expander_candidate, expander_alternative
+#import "../research/research-contract.typ": feedstock_scope, independent_variable, primary_outcome, secondary_outcome, independent_variable_label, primary_outcome_label, secondary_outcome_label, input_boundary, no_generator_scope, budget_ceiling, base_case_target, expander_candidate, expander_alternative
 // Standalone 16:9 slides. Content is deliberately limited to the defensible proposal baseline.
 #set page(
   width: 13.333in,
@@ -101,8 +101,8 @@
     #card("What this study will measure", [
       - #feedstock_scope
       - #independent_variable
-      - #primary_outcome
-      - #secondary_outcome
+      - #primary_outcome_label
+      - #secondary_outcome_label
     ])
   ],
 )
@@ -173,7 +173,7 @@
     #card("6 · Brake", [
       #strong[Measure shaft output]
 
-      Torque and rotational speed under a mechanical load. No generator.
+      Torque and rotational speed under a mechanical load. #no_generator_scope
     ])
   ],
 )
@@ -195,9 +195,9 @@
       #small-label("SOLE INDEPENDENT VARIABLE")
       #v(9pt)
       #text(size: 19pt, weight: "bold", fill: rgb("#F5F7FB"))[
-        #independent_variable
+        #independent_variable_label
       ]
-      #text(size: 11pt, fill: muted)[Immediately upstream of the atomizer]
+      #text(size: 11pt, fill: muted)[Measured bulk temperature immediately upstream of the atomizer]
       #v(12pt)
       #grid(
         columns: (1fr, 1fr, 1fr),
@@ -228,12 +228,12 @@
   gutter: 10pt,
   [
     #card("Primary response", [
-      #strong[#primary_outcome] over the valid load sweep.
+      #strong[#primary_outcome_label] over the valid load sweep.
     ])
   ],
   [
     #card("Secondary response", [
-      #strong[#secondary_outcome] at the corresponding maximum-power point; map also reported across load.
+      #strong[#secondary_outcome_label] at the corresponding maximum-power point; map also reported across load.
     ])
   ],
 )
