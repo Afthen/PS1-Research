@@ -80,7 +80,7 @@ jobs:
       - name: Download compiled PDFs
         uses: actions/download-artifact@v4
         with:
-          name: typst-pdfs
+          name: typst-documents
           path: ${{ runner.temp }}/ps1-research-typst/
 
       - name: Publish manuscript, defense, and coursework outputs to the GitHub preview branch
