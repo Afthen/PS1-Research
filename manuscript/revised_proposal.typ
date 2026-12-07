@@ -721,7 +721,6 @@ The final system must include pressure relief devices with independently verifie
 #v(8pt)
 #set text(size: 12pt)
 
-
 Abrajano, R. M. C., Gaspar, L. A. G., Fabro, G. S. R., Ramos, J. N., & Rabago, R. M. A. (2023). Waste cooking oil disposal practices of selected restaurants in Subic Bay, Olongapo and Zambales. *International Journal of Multidisciplinary: Applied Business and Education Research, 4*(4), 1173–1181. https://doi.org/10.11594/ijmaber.04.04.15
 
 Ali, I. F. (2024). *Pengaruh penggunaan filter zeolit pada minyak jelantah terhadap hasil pembakaran* [Undergraduate thesis, Universitas Lampung]. Digital Library Universitas Lampung. https://digilib.unila.ac.id/83292/3/digilib%20ali%20imrhan%20tanpa%20pembahasan%20-%20Ali%20Imrhan.pdf
@@ -744,16 +743,17 @@ Bureau of Agriculture and Fisheries Standards. (2024). *Internal combustion engi
 
 Çengel, Y. A., Boles, M. A., & Kanoğlu, M. (2019). *Thermodynamics: An engineering approach* (9th ed.). McGraw-Hill Education.
 
+Chhabra, R. P., & Patel, S. A. (2025). *Non-Newtonian flow and applied rheology: Engineering applications* (3rd ed.). Elsevier. https://shop.elsevier.com/books/non-newtonian-flow-and-applied-rheology/chhabra/978-0-443-19243-2
 
 Danfoss. (n.d.). *Oil pump BFP 11 L3L* (Product No. 071N7141). Danfoss Climate Solutions Design Center. https://designcenter.danfoss.com/products/climate-solutions-for-heating/burner-components/pumps/bfp-10-11/p/071N7141
 
 Department for Energy Security and Net Zero. (2026). *CHPQA Guidance Note 29: Alternative Fuels—Energy Inputs* (Version 3). UK Government. https://assets.publishing.service.gov.uk/media/699f53dd6457311dafbbcd17/chpqa-guidance-note-29-alternative-fuels-energy-inputs.pdf
 
-Department of Labor and Employment. (n.d.). *Occupational Safety and Health Standards (as amended)*. Occupational Safety and Health Center. https://oshc.dole.gov.ph/wp-content/uploads/2020/12/OSH-Standard-2020.pdf
-
 Department of Labor and Employment. (2001, December 18). *DOLE Rule 1160: Boiler* (Occupational Safety and Health Standards). Supreme Court E-Library. https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/10/39869
 
 Department of Labor and Employment. (2005, November 18). *Department Order No. 74-05: Amended Rule 1162.02 of Rule 1160 on Boiler of the Occupational Safety and Health Standards*. Supreme Court E-Library. https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/11/52457
+
+Department of Labor and Employment. (n.d.). *Occupational Safety and Health Standards (as amended)*. Occupational Safety and Health Center. https://oshc.dole.gov.ph/wp-content/uploads/2020/12/OSH-Standard-2020.pdf
 
 Department of Science and Technology–Philippine Council for Industry, Energy and Emerging Technology Research and Development. (2024). *List of PCIEERD-funded projects for 2024* [Project listing]. https://pcieerd.dost.gov.ph/images/pdf/Transparency_Seal/2024/IV/2024_List_of_Projects.pdf
 
@@ -765,20 +765,13 @@ Gaitan, A. D. J. F., Pardilla, K. S., & Porras, A. M. B. (2024). *Pressurized us
 
 #pagebreak()
 
-Hikmah, N. (2022). Pengolahan minyak jelantah sebagai pengganti bahan bakar minyak pada kompor minyak bertekanan [Processing used cooking oil as a substitute fuel in a pressurized oil stove]. *EduMatSains: Jurnal Pendidikan, Matematika, dan Sains, 7*(1), 65–76. https://doi.org/10.33541/edumatsains.v7i1.3869
-
-Turns, S. R., & Haworth, D. C. (2021). *An introduction to combustion: Concepts and applications* (4th ed.). McGraw Hill. https://www.mheducation.com/highered/product/An-Introduction-to-Combustion-Concepts-and-Applications-Turns.html
-
-Joint Committee for Guides in Metrology. (2026). *GUMsuite:2026—Guide to the expression of uncertainty in measurement*. Bureau International des Poids et Mesures. https://www.bipm.org/en/committees/jc/jcgm/publications/
-
 Gerhart, A. L., Hochstein, J. I., & Gerhart, P. M. (2020). *Munson, Young and Okiishi's fundamentals of fluid mechanics* (9th ed.). Wiley. https://www.wiley.com/en-us/Munson%2C%2BYoung%2Band%2BOkiishi%27s%2BFundamentals%2Bof%2BFluid%2BMechanics%2C%2B9th%2BEdition-p-9781119597308
 
-Chhabra, R. P., & Patel, S. A. (2025). *Non-Newtonian flow and applied rheology: Engineering applications* (3rd ed.). Elsevier. https://shop.elsevier.com/books/non-newtonian-flow-and-applied-rheology/chhabra/978-0-443-19243-2
+Hikmah, N. (2022). Pengolahan minyak jelantah sebagai pengganti bahan bakar minyak pada kompor minyak bertekanan [Processing used cooking oil as a substitute fuel in a pressurized oil stove]. *EduMatSains: Jurnal Pendidikan, Matematika, dan Sains, 7*(1), 65–76. https://doi.org/10.33541/edumatsains.v7i1.3869
 
 Ho, C. K., Ghurri, A., & Parwata, I. M. (2024). Pengaruh penggunaan cerobong pemanas fuel spray terhadap atomisasi minyak jelantah sebagai bahan bakar dengan atomizer berbasis air-assist [Effect of using a fuel-spray heating funnel on waste cooking oil atomization as fuel with an air-assist atomizer]. *Teknik Desain Mekanika, 13*(3). https://ojs.unud.ac.id/index.php/mekanika/article/view/118504
 
 Ino, T. (2022). *Boiler system and boiler operation method* (Japanese Patent Application Publication No. JP2022141525A; granted as JP7619847B2 in 2025). Japan Patent Office. https://patents.google.com/patent/JP7619847B2/en
-
 
 International Organization for Standardization. (2021). *Rheology—Part 2: General principles of rotational and oscillatory rheometry* (ISO 3219-2:2021). https://www.iso.org/standard/76033.html
 
@@ -786,9 +779,7 @@ International Organization for Standardization. (2026). *Rheology—Part 3: Test
 
 Intertek. (n.d.). *PIP REEP006:2020—Pump selection guidelines*. Intertek Inform. https://www.intertekinform.com/en-us/standards/pip-reep006-2020-920116_saig_pip_pip_2840516/
 
-Republic Act No. 8495, Philippine Mechanical Engineering Act of 1998, 10th Cong. (1998). Professional Regulation Commission. https://www.prc.gov.ph/sites/default/files/RA%208495%20Phil%20Mechanical%20Eng%20Act%20of%201998.PDF
-
-
+Joint Committee for Guides in Metrology. (2026). *GUMsuite:2026—Guide to the expression of uncertainty in measurement*. Bureau International des Poids et Mesures. https://www.bipm.org/en/committees/jc/jcgm/publications/
 
 Kaushik, L. K., & Muthukumar, P. (2020). Thermal and economic performance assessments of waste cooking oil/kerosene blend operated pressure cook-stove with porous radiant burner. *Energy, 206*, 118102. https://doi.org/10.1016/j.energy.2020.118102
 
@@ -810,9 +801,7 @@ Namoco, C. S., Jr., Comaling, V. C., & Buna, C. C., Jr. (2017). Utilization of u
 
 Pepito, M. L. M. B., Acierto, J. V., Raiz, K. M. S., Sambaan, L. E. J., & Tabasa, A. M. S. (2026). Performance evaluation of ethanol-derived waste cooking oil biodiesel in a forced-draft commercial burner system. *Innovation in Engineering, 3*(1), 55–68. https://doi.org/10.58712/ie.v3i1.44
 
-
-
-
+Republic Act No. 8495, Philippine Mechanical Engineering Act of 1998, 10th Cong. (1998). Professional Regulation Commission. https://www.prc.gov.ph/sites/default/files/RA%208495%20Phil%20Mechanical%20Eng%20Act%20of%201998.PDF
 
 Saputro, B. A., Khoirina, N., Aji Nugroho, R. A., Richard, R., Wang, W.-C., & Surjosatyo, A. (2026). Optimization of preheated diesel–waste cooking oil blend on performance and fuel consumption in 4-stroke diesel engines using response surface methodology. *Fuel, 416*, Article 138536. https://doi.org/10.1016/j.fuel.2026.138536
 
@@ -824,12 +813,10 @@ Sudarno, S., Wahyuni, N. S., & Rahmatulloh, A. E. (2025). Optimizing used oil st
 
 Thillen, T. V. (2012). *External combustion steam engine electrical generator* (International patent publication No. WO2012178081A1). World Intellectual Property Organization. https://patents.google.com/patent/WO2012178081A1/en
 
-
+Turns, S. R., & Haworth, D. C. (2021). *An introduction to combustion: Concepts and applications* (4th ed.). McGraw Hill. https://www.mheducation.com/highered/product/An-Introduction-to-Combustion-Concepts-and-Applications-Turns.html
 
 Weerasinghe, R., & Hounsham, S. (2017). Small engines as bottoming cycle steam expanders for internal combustion engines. *Journal of Combustion, 2017*, Article 1742138. https://doi.org/10.1155/2017/1742138
-
 
 Wibowo, C. T. (2025). *Desain rancang bangun tungku pembakaran berbahan bakar minyak jelantah dengan sistem pemanasan awal* [Other thesis, Universitas 17 Agustus 1945 Cirebon]. Repository UNTAG Cirebon. https://eprints.untagcirebon.ac.id/id/eprint/280/
 
 Wirawan, I. K. G., Ghurri, A., & Septiadi, W. N. (2017). Effect of pressure and preheating temperature on droplet measure of waste cooking oil. *International Journal of Engineering and Technology, 9*(4), 3253–3258. https://doi.org/10.21817/ijet/2017/v9i4/170904250
-
