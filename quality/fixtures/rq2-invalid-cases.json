@@ -131,6 +131,17 @@
         "value": null
       },
       "expected_failure": "missing_required_unit"
+    },
+    {
+      "id": "invalid-node-type",
+      "invariant": "node_type_declared",
+      "mutation": {
+        "target": "nodes",
+        "match_id": "ps1-project-0001",
+        "field": "type",
+        "value": "teleporter"
+      },
+      "expected_failure": "unknown_node_type"
     }
   ]
 }
