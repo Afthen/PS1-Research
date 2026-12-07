@@ -31,10 +31,24 @@ def _reject_json_constant(value: str) -> None:
     raise ValueError(f"Non-standard JSON constant {value!r} is not permitted.")
 
 
+def _reject_duplicate_keys(pairs: list[tuple[str, Any]]) -> dict[str, Any]:
+    """Reject duplicate object members instead of silently keeping the last value."""
+    result: dict[str, Any] = {}
+    for key, value in pairs:
+        if key in result:
+            raise ValueError(f"Duplicate JSON object key {key!r} is not permitted.")
+        result[key] = value
+    return result
+
+
 def load_json(path: str | Path) -> Any:
-    """Load strict JSON; reject JavaScript NaN/Infinity extensions."""
+    """Load strict JSON; reject non-standard constants and duplicate object keys."""
     with Path(path).open("r", encoding="utf-8") as stream:
-        return json.load(stream, parse_constant=_reject_json_constant)
+        return json.load(
+            stream,
+            parse_constant=_reject_json_constant,
+            object_pairs_hook=_reject_duplicate_keys,
+        )
 
 
 def _is_nonempty_string(value: Any) -> bool:
