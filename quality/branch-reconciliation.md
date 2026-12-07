@@ -2,15 +2,15 @@
 
 **Repository:** Afthen/PS1-Research  
 **Permanent development branch:** `main`  
-**Current main head at this reconciliation:** `b3a46f75c77530e7f9a0d4a174b2974be8d7b4b7`  
+**Main base at the start of this reconciliation PR:** `b3a46f75c77530e7f9a0d4a174b2974be8d7b4b7`  
 **History-retention PR:** [#73](https://github.com/Afthen/PS1-Research/pull/73), merged with a merge commit at `abb480a57e7600389f186cf896a0ff5c6add4d15`.  
 **Archive anchor:** `8b1f77c7771f1ab250cd19e38dffc6bead0f09a2`, whose tree is identical to the pre-merge main tree `d26a262efca33a72b2b23e259df8758976445f37`.
 
 ## Current disposition
 
-- `main` is the sole permanent development and research source; its verified head at this reconciliation is `b3a46f75c77530e7f9a0d4a174b2974be8d7b4b7`.
+- `main` is the sole permanent development and research source; its base at the start of this reconciliation PR was `b3a46f75c77530e7f9a0d4a174b2974be8d7b4b7`.
 - PR #73 preserved the eleven legacy development/documentation heads and the then-current `typst-preview` snapshot as additional parents of the archive anchor. All twelve preserved heads remain reachable from `main`.
-- **Legacy ref retirement is complete:** the eleven legacy refs no longer appear. PR #82 and PR #84 were merged at `b3a46f75c77530e7f9a0d4a174b2974be8d7b4b7` and `03ca67c6d35feb69ed2e5220b9f65198f5985c4d`, respectively; their temporary review refs are no longer live. The only current temporary review branch is `docs/post-merge-state-reconciliation` (Master Plan #85; PR not yet opened), tracked in canonical queue #47. It is a focused review ref, not a permanent development source.
+- **Legacy ref retirement is complete:** the eleven legacy refs no longer appear. PR #82 and PR #84 were merged at `b3a46f75c77530e7f9a0d4a174b2974be8d7b4b7` and `03ca67c6d35feb69ed2e5220b9f65198f5985c4d`, respectively; their temporary review refs are no longer live. The only current temporary review branch is `docs/post-merge-state-reconciliation` (Master Plan #85; [PR #87](https://github.com/Afthen/PS1-Research/pull/87) open), tracked in canonical queue #47. It is a focused review ref, not a permanent development source.
 - `typst-preview` remains the only generated-output branch. It is not a development source and must not be merged into `main`. Main push run [47731148615](https://github.com/Afthen/PS1-Research/actions/runs/47731148615) published both PDFs from source commit `f959b8de3f620f04de24e9ce65ffd95f6ddc5f8f`; the preview README and both PDF objects were fetched and verified.
 
 ## Historical branch-head inventory (refs retired unless marked live)
