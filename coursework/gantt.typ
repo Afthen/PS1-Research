@@ -44,8 +44,9 @@
 - 28 August 2026 — Activity 1 (Gantt chart) and Activity 2 (team roles) posted
 - 11 September 2026 — Activity 3 (prototype concept) and Activity 4 (frameworks) posted
 - 9 October 2026 — Chapter 1, Chapter 2, and Chapter 3 assignment cards posted
+- 6 December 2026 — documented proposal handoff target at 20:00 Asia/Manila; 7–8 December reserved for researcher/team study
 - 7 December 2026 — classroom package deadline reported by the researcher; exact evening time is not visible in the screenshots
 - 9 December 2026 — Project Study 1 final examination / proposal defense
 ]
 #v(4pt)
-#text(size: 8pt, fill: rgb("#555555"))[Next semester — dates pending: facility/provider access and cost confirmation; WCO collection and characterization; final apparatus design and qualified review; fabrication, inspection, and commissioning; calibration, pilot runs, controlled experiments; data reduction, uncertainty analysis, and final report. The proposal handoff target was 6 December 2026 at 20:00 Asia/Manila, with 7–8 December reserved for researcher/team study. Activity 3 audience feedback is a separate classroom product-concept exercise and does not change the approved technical experiment.]
+#text(size: 8pt, fill: rgb("#555555"))[Next semester — dates pending: facility/provider access and cost confirmation; WCO collection and characterization; final apparatus design and qualified review; fabrication, inspection, and commissioning; calibration, pilot runs, controlled experiments; data reduction, uncertainty analysis, and final report.]
