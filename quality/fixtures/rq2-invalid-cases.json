@@ -1,16 +1,29 @@
 {
   "schema_version": "0.1.0",
   "base_fixture": "rq2-domain-model.json",
-  "purpose": "Independent counterexample catalog for the Phase 1 RQ2 pilot. Each case is applied to a fresh copy of the valid base fixture by a future independent validator/test harness.",
+  "purpose": "Independent counterexample catalog for the Phase 1 RQ2 pilot. Each case is applied to a fresh copy of the valid base fixture by a future independent validator/test harness. Mutations are isolated; duplicate-ID uses an append operation so no unrelated reference or ownership defect is introduced.",
   "cases": [
     {
       "id": "invalid-duplicate-node-id",
       "invariant": "node_identity_unique",
       "mutation": {
         "target": "nodes",
-        "match_id": "ps1-rq-0002",
-        "field": "id",
-        "value": "ps1-project-0001"
+        "operation": "append",
+        "value": {
+          "id": "ps1-project-0001",
+          "type": "project",
+          "title": "Deliberate duplicate identity counterexample",
+          "parent_id": null,
+          "provenance": [
+            {
+              "kind": "agent_proposal",
+              "source_ref": "quality/fixtures/rq2-invalid-cases.json#invalid-duplicate-node-id"
+            }
+          ],
+          "attributes": {},
+          "lifecycle_status": "proposed",
+          "knowledge_status": "known"
+        }
       },
       "expected_failure": "duplicate_id"
     },
