@@ -45,7 +45,7 @@ def copy_referenced_assets(chunks: dict[str, str], source_dir: Path, output_dir:
     """Copy local image assets referenced by extracted Typst sections beside generated sources."""
     copied: dict[str, Path] = {}
     for chunk_name, chunk in chunks.items():
-        for match in re.finditer(r'\\bimage\\(\\s*"([^"]+)"', chunk):
+        for match in re.finditer(r'\bimage\(\s*"([^"]+)"', chunk):
             relative = Path(match.group(1))
             if relative.is_absolute() or ".." in relative.parts:
                 raise SystemExit(f"{chunk_name} references an unsafe or non-relative image path: {relative}")
