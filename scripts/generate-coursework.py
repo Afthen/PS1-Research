@@ -141,6 +141,9 @@ def main() -> None:
     args = parser.parse_args()
 
     source = args.source.read_text(encoding="utf-8")
+    optimizer_start = unique_index(source, "#let measured-table(", "measured-table optimizer")
+    optimizer_end = unique_index(source, "#set list(", "post-optimizer list configuration")
+    optimizer_definition = source[optimizer_start:optimizer_end].strip()
     commit = args.source_commit if re.fullmatch(r"[0-9a-f]{40}", args.source_commit) else "uncommitted-local-build"
 
     chapter_i = unique_index(source, "#align(center)[#heading(level: 1, numbering: none)[CHAPTER I:", "Chapter I")
@@ -251,7 +254,8 @@ def main() -> None:
         activity_preamble + render_activity3(args.activity3_template, facts), encoding="utf-8"
     )
     (args.output_dir / "activity-4-frameworks.typ").write_text(
-        section_preamble + chunks["activity-4-frameworks"] + "\n", encoding="utf-8"
+        section_preamble + optimizer_definition + "\n\n" + chunks["activity-4-frameworks"] + "\n",
+        encoding="utf-8",
     )
 
     for name in ("chapter-i", "chapter-ii", "chapter-iii"):
