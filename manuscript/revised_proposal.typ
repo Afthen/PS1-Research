@@ -262,7 +262,7 @@ The conceptual framework treats measured WCO temperature immediately upstream of
   [*Primary:* maximum sustained brake/shaft power over the safe load sweep. *Secondary:* system-input-to-shaft-efficiency-versus-load map and efficiency at the corresponding maximum-power operating point. *Supporting:* steam mass flow/state, WCO and any co-fuel consumption, specific WCO consumption, auxiliary electrical power, uninterrupted operating duration, flameouts, fuel-feed interruptions, nozzle-clogging events, and exhaust-gas temperature.],
   ),
   kind: table,
-  placement: top,
+  placement: none,
   caption: [Relationship among controlled conditions, the independent variable, and measured responses.],
 )
 
@@ -347,7 +347,7 @@ The study will not include an electrical generator, grid connection, or electric
   [Waste cooking oil (WCO)], [Used edible vegetable oil collected after food preparation and selected as the experimental fuel; it excludes engine oil, mineral oil, and unrelated industrial waste oils.],
   ),
   kind: table,
-  placement: top,
+  placement: none,
   caption: [Operational definitions of key terms used in the study.],
 )
 
@@ -511,7 +511,7 @@ Oil from households, unrelated restaurants, engine-oil sources, mineral-oil sour
   [Elemental hydrogen content], [Required with GCV/HHV and moisture to determine NCV/LHV on a consistent basis.], [Use CHN/CHNS/O elemental analysis or another validated method appropriate to WCO; record exact reporting basis and uncertainty. Convert as-received hydrogen to dry basis using measured moisture; if hydrogen is dry-ash-free, obtain measured ash for conversion to dry basis.],
   ),
   kind: table,
-  placement: top,
+  placement: none,
   caption: [Properties of the selected WCO feedstock and proposed characterization methods.],
 )
 
@@ -543,7 +543,7 @@ For proposal-level apparatus planning, the leading candidate is a #expander_cand
   [Brake and data system], [Apply repeatable load and record operating variables for performance calculation.], [Calibrated torque/force and speed measurements, time base, fuel mass, auxiliary real power.],
   ),
   kind: table,
-  placement: top,
+  placement: none,
   caption: [Functional stages, process roles, and key measurements of the proposed system.],
 )
 
@@ -582,7 +582,7 @@ Any thermal stream crossing the declared boundary must be quantified over the sa
   [Controlled], [Measurement interval], [Same steady-state measurement duration and trial procedure for all treatments.],
   ),
   kind: table,
-  placement: top,
+  placement: none,
   caption: [Independent, dependent, supporting, and controlled variables and their operational definitions.],
 )
 
@@ -619,7 +619,7 @@ Any thermal stream crossing the declared boundary must be quantified over the sa
   [Gas analyzer (only if emissions are added as an approved outcome)], [Concentrations of specified exhaust species.], [Calibrated analyzer and sampling protocol; not assumed available or included in the core study.],
   ),
   kind: table,
-  placement: top,
+  placement: none,
   caption: [Research instruments and minimum measurement requirements.],
 )
 
@@ -700,7 +700,7 @@ The following is an indicative, relative 12-week implementation sequence for pla
   [Week 12], [Screen and reduce the data; calculate shaft power and system-input-to-shaft efficiency; evaluate repeatability and measurement uncertainty; interpret and document the findings.], [Auditable calculations, performance maps, uncertainty summary, limitations, and research report.]
   ),
   kind: table,
-  placement: top,
+  placement: none,
   caption: [Proposed 12-week implementation sequence and completion gates.],
 )
 
