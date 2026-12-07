@@ -9,6 +9,16 @@ python3 "$repo_root/scripts/generate-coursework.py" --source "$repo_root/manuscr
 mkdir -p "$output_root/coursework"
 cp "$repo_root/build/coursework/"*.md "$output_root/coursework/"
 
+# Enforce the classroom's plain-list response format and canonical member count.
+roles_file="$output_root/coursework/activity-2-team-roles.md"
+activity3_file="$output_root/coursework/activity-3-prototype-validation.md"
+test "$(grep -c '^- ' "$roles_file")" -eq 4 || { echo "::error::Activity 2 must contain exactly four plain member-role list items."; exit 1; }
+test "$(grep -cE '^[123]\\. ' "$activity3_file")" -eq 3 || { echo "::error::Activity 3 must contain exactly three numbered answers."; exit 1; }
+if grep -Eq '^(#{1,6} |\\*\\*|> )' "$roles_file" "$activity3_file"; then
+  echo "::error::Generated classroom answers must not contain headings, bold styling, or blockquotes."
+  exit 1
+fi
+
 mapfile -d '' sources < <(
   find "$repo_root" -type f -name '*.typ' \
     -not -path "$repo_root/.git/*" \
