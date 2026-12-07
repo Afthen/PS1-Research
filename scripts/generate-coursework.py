@@ -57,15 +57,15 @@ def render_activity2(cover_blocks: list[tuple[str, str]]) -> str:
         "#align(center)[",
         '  #text(size: 16pt, weight: "bold")[ACTIVITY 2 — LEADER AND MEMBERS]',
         "  #v(12pt)",
-        '  #text(weight: "bold")[Project Title]',
+        '  #text(weight: "bold")[Project Title] #linebreak()',
         f"  {typst_text(' '.join(title.split()))}",
         "  #v(14pt)",
-        '  #text(weight: "bold")[Leader]',
+        '  #text(weight: "bold")[Leader] #linebreak()',
         f"  {typst_text(leader)}",
         "  #v(10pt)",
-        '  #text(weight: "bold")[Members]',
+        '  #text(weight: "bold")[Members] #linebreak()',
     ]
-    lines.extend(f"  {typst_text(name)}" for name in members)
+    lines.extend(f"  {typst_text(name)} #linebreak()" for name in members)
     lines.append("]")
     return "\n".join(lines) + "\n"
 
