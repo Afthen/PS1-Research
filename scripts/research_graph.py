@@ -210,9 +210,12 @@ def validate_graph(
                         _pointer("nodes", index, "attributes", value_field),
                         node_id if _is_nonempty_string(node_id) else None,
                     ))
-            elif value_field in attributes and isinstance(attributes[value_field], bool):
+            elif value_field in attributes and attributes[value_field] is not None and (
+                isinstance(attributes[value_field], bool)
+                or not isinstance(attributes[value_field], (int, float))
+            ):
                 diagnostics.append(_diagnostic(
-                    "invalid_quantity_value", "A numeric quantity value cannot be boolean.",
+                    "invalid_quantity_value", "A numeric quantity value must be a JSON number or null.",
                     _pointer("nodes", index, "attributes", value_field),
                     node_id if _is_nonempty_string(node_id) else None,
                 ))
