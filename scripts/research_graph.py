@@ -165,17 +165,17 @@ def validate_graph(
                 ))
 
         node_type = node.get("type")
-        if node_type not in node_types:
+        if not isinstance(node_type, str) or node_type not in node_types:
             diagnostics.append(_diagnostic(
                 "unknown_node_type", f"Node type {node_type!r} is not declared.",
                 _pointer("nodes", index, "type"), node_id if _is_nonempty_string(node_id) else None,
             ))
-        if node.get("lifecycle_status") not in lifecycle_statuses:
+        if not isinstance(node.get("lifecycle_status"), str) or node.get("lifecycle_status") not in lifecycle_statuses:
             diagnostics.append(_diagnostic(
                 "unknown_lifecycle_status", "Lifecycle status is not declared.",
                 _pointer("nodes", index, "lifecycle_status"), node_id if _is_nonempty_string(node_id) else None,
             ))
-        if node.get("knowledge_status") not in knowledge_statuses:
+        if not isinstance(node.get("knowledge_status"), str) or node.get("knowledge_status") not in knowledge_statuses:
             diagnostics.append(_diagnostic(
                 "unknown_knowledge_status", "Knowledge status is not declared.",
                 _pointer("nodes", index, "knowledge_status"), node_id if _is_nonempty_string(node_id) else None,
@@ -191,8 +191,9 @@ def validate_graph(
             attributes = node.get("attributes") if isinstance(node.get("attributes"), dict) else {}
             for field in schema.get("required_quantity_attributes", []):
                 if not _is_nonempty_string(attributes.get(field)):
+                    missing_code = "missing_required_unit" if field == "unit" else ("missing_required_measurement_plane" if field == "measurement_plane" else "missing_required_quantity_attribute")
                     diagnostics.append(_diagnostic(
-                        "missing_required_quantity_attribute",
+                        missing_code,
                         f"Quantity nodes require a non-empty {field!r}.",
                         _pointer("nodes", index, "attributes", field),
                         node_id if _is_nonempty_string(node_id) else None,
@@ -239,7 +240,7 @@ def validate_graph(
                     "missing_required_field", f"Required edge field {field!r} is missing.",
                     _pointer("edges", index, field), edge_id if _is_nonempty_string(edge_id) else None,
                 ))
-        if edge.get("lifecycle_status") not in lifecycle_statuses:
+        if not isinstance(edge.get("lifecycle_status"), str) or edge.get("lifecycle_status") not in lifecycle_statuses:
             diagnostics.append(_diagnostic(
                 "unknown_lifecycle_status", "Lifecycle status is not declared.",
                 _pointer("edges", index, "lifecycle_status"), edge_id if _is_nonempty_string(edge_id) else None,
@@ -286,7 +287,7 @@ def validate_graph(
             continue
         edge_id = edge.get("id")
         relation = edge.get("type")
-        rule = relationship_types.get(relation)
+        rule = relationship_types.get(relation) if isinstance(relation, str) else None
         if rule is None:
             diagnostics.append(_diagnostic(
                 "unknown_relationship_type", f"Relationship type {relation!r} is not declared.",
@@ -299,12 +300,12 @@ def validate_graph(
         target_node = node_records.get(target_id) if _is_nonempty_string(target_id) else None
         if source_node is None:
             diagnostics.append(_diagnostic(
-                "dangling_edge_source", f"Edge source {source_id!r} does not resolve to a node.",
+                "dangling_edge", f"Edge source {source_id!r} does not resolve to a node.",
                 _pointer("edges", index, "from"), edge_id if _is_nonempty_string(edge_id) else None,
             ))
         if target_node is None:
             diagnostics.append(_diagnostic(
-                "dangling_edge_target", f"Edge target {target_id!r} does not resolve to a node.",
+                "dangling_edge", f"Edge target {target_id!r} does not resolve to a node.",
                 _pointer("edges", index, "to"), edge_id if _is_nonempty_string(edge_id) else None,
             ))
         if source_node is not None and target_node is not None:
@@ -340,8 +341,10 @@ def validate_graph(
                 "/edges",
             ))
 
+    for item in diagnostics:
+        item["source"] = source_path
     diagnostics.sort(key=lambda item: (
-        item["path"], item["code"], item.get("entity_id", ""), item["message"]
+        item["source"], item["path"], item["code"], item.get("entity_id", ""), item["message"]
     ))
     return diagnostics
 
