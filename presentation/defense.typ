@@ -1,4 +1,5 @@
 // Five-minute Project Study 1 proposal-defense deck.
+#import "../research/research-contract.typ": feedstock_scope, independent_variable, primary_outcome, secondary_outcome, input_boundary, no_generator_scope, budget_ceiling, base_case_target, expander_candidate, expander_alternative
 // Standalone 16:9 slides. Content is deliberately limited to the defensible proposal baseline.
 #set page(
   width: 13.333in,
@@ -98,10 +99,10 @@
   ],
   [
     #card("What this study will measure", [
-      - One characterized raw-WCO batch
-      - Actual WCO temperature immediately upstream of the atomizer
-      - Direct brake/shaft power across a common load sweep
-      - Synchronized accounting of all energy inputs
+      - #feedstock_scope
+      - #independent_variable
+      - #primary_outcome
+      - #secondary_outcome
     ])
   ],
 )
@@ -112,7 +113,7 @@
   ]
   #v(4pt)
   #text(size: 12pt, fill: rgb("#DCE8F2"))[
-    The controlled relationship between raw-WCO atomizer-inlet temperature and directly measured shaft-power performance in the tested boiler/steam-expander configuration—not a “first-ever” system claim.
+    The controlled relationship between #independent_variable and #primary_outcome in the tested boiler/steam-expander configuration, with #secondary_outcome—not a “first-ever” system claim.
   ]
 ]
 #slide-foot("02")
@@ -165,7 +166,7 @@
     #card("5 · Expander", [
       #strong[Convert steam energy]
 
-      Leading candidate: small single-cylinder reciprocating steam engine; impulse turbine remains conditional on facility evidence.
+      Leading candidate: #expander_candidate; #expander_alternative remains conditional on facility evidence.
     ])
   ],
   [
@@ -194,7 +195,7 @@
       #small-label("SOLE INDEPENDENT VARIABLE")
       #v(9pt)
       #text(size: 19pt, weight: "bold", fill: rgb("#F5F7FB"))[
-        Measured WCO temperature
+        #independent_variable
       ]
       #text(size: 11pt, fill: muted)[Immediately upstream of the atomizer]
       #v(12pt)
@@ -211,7 +212,7 @@
   ],
   [
     #card("Keep consistent or monitor", [
-      - One prepared WCO batch
+      - #feedstock_scope
       - Target fuel mass flow
       - Combustion-air condition
       - Burner / atomizer configuration
@@ -227,12 +228,12 @@
   gutter: 10pt,
   [
     #card("Primary response", [
-      #strong[Maximum sustained shaft power] over the valid load sweep.
+      #strong[#primary_outcome] over the valid load sweep.
     ])
   ],
   [
     #card("Secondary response", [
-      #strong[System-input-to-shaft efficiency] at the corresponding maximum-power point; map also reported across load.
+      #strong[#secondary_outcome] at the corresponding maximum-power point; map also reported across load.
     ])
   ],
 )
@@ -268,7 +269,7 @@
 
       $eta_"sys" = P_b / dot(E)_"in"$
 
-      Include every steady-state fuel, included auxiliary real electrical power, and external thermal input crossing the boundary.
+      Include #input_boundary.
     ])
   ],
 )
@@ -315,7 +316,7 @@
 )
 #v(12pt)
 #text(size: 11pt, fill: muted)[
-  Feasibility is not yet established: the all-in ceiling is ₱40,000, with a conservative complete base-case target of no more than ₱20,000.
+  Feasibility is not yet established: the all-in ceiling is #budget_ceiling, with a conservative complete base-case target of no more than #base_case_target.
 ]
 #slide-foot("06")
 
