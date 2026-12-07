@@ -2,7 +2,7 @@
 
 # PS1 Research domain model and information contract
 
-**Status:** Approved Phase 1 domain-model contract; Phase 2 graph-kernel implementation is tracked in [#124](https://github.com/Afthen/PS1-Research/issues/124). This approval does not authorize production migration or manuscript decomposition.  
+**Status:** Approved Phase 1 domain-model contract; Phase 2 graph-kernel implementation is tracked in [#127](https://github.com/Afthen/PS1-Research/issues/127). This approval does not authorize production migration or manuscript decomposition.  
 **Workstream:** [#109](https://github.com/Afthen/PS1-Research/issues/109)  
 **Candidate plan:** [#118](https://github.com/Afthen/PS1-Research/issues/118)  
 **Phase 0 audit / ADR-001:** [#117](https://github.com/Afthen/PS1-Research/issues/117)  
