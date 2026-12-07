@@ -20,7 +20,7 @@
   justify: true,
   leading: 0.5em,
   spacing: 0.5em,
-  first-line-indent: 2em,
+  first-line-indent: (amount: 2em, all: true),
 )
 // Paragraph-to-heading spacing is 2 em; heading-to-paragraph spacing is 0.5 em.
 // Chapter headings leave 1 em before their first section heading.
