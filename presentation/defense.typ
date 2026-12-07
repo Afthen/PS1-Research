@@ -1,344 +1,258 @@
-// Five-minute Project Study 1 proposal-defense deck.
+// Seven-slide, five-minute Project Study 1 proposal-defense deck.
 #import "../research/research-contract.typ": feedstock_scope, independent_variable, primary_outcome, secondary_outcome, independent_variable_label, primary_outcome_label, secondary_outcome_label, input_boundary, no_generator_scope, budget_ceiling, base_case_target, expander_candidate, expander_alternative
-// Standalone 16:9 slides. Content is deliberately limited to the defensible proposal baseline.
+
+// Visual contract: black and white only; minimal on-slide words; narration belongs to the presenter.
 #set page(
   width: 13.333in,
   height: 7.5in,
-  margin: (x: 0.62in, y: 0.48in),
-  fill: rgb("#0B1220"),
+  margin: (x: 0.72in, y: 0.56in),
+  fill: rgb("#000000"),
 )
-#set text(font: "Libertinus Serif", size: 15pt, fill: rgb("#E8EEF7"), lang: "en")
-#show math.equation: set text(size: 14pt)
-#set par(leading: 0.78em, spacing: 0.5em)
+#set text(font: "Libertinus Serif", size: 18pt, fill: rgb("#FFFFFF"), lang: "en")
+#set par(leading: 0.82em, spacing: 0.35em)
 #set heading(numbering: none)
+#show math.equation: set text(size: 25pt)
 
-#let accent = rgb("#67D5C5")
-#let muted = rgb("#A9B8CC")
-#let panel = rgb("#142238")
-#let panel2 = rgb("#192B43")
-#let edge = rgb("#30445F")
-#let warm = rgb("#F3C879")
-#let red = rgb("#F28B82")
-
-#let slide-head(kicker, title, subtitle) = [
-  #text(size: 10pt, weight: "bold", fill: accent)[#kicker]
+#let ink = rgb("#FFFFFF")
+#let paper = rgb("#000000")
+#let kicker(value) = text(size: 10pt, weight: "bold", fill: ink)[#value]
+#let heading(value) = text(size: 31pt, weight: "bold", fill: ink)[#value]
+#let sub(value) = text(size: 14pt, fill: ink)[#value]
+#let rule() = line(length: 100%, stroke: 1pt + ink)
+#let foot(n) = [
+  #v(1fr)
+  #rule()
   #v(5pt)
-  #text(size: 29pt, weight: "bold", fill: rgb("#F5F7FB"))[#title]
-  #v(5pt)
-  #text(size: 12pt, fill: muted)[#subtitle]
+  #align(right)[#text(size: 9pt, fill: ink)[PROJECT STUDY 1  ·  PROPOSAL DEFENSE  ·  #n / 07]]
+]
+#let slide-head(section, title) = [
+  #kicker(section)
+  #v(10pt)
+  #heading(title)
   #v(15pt)
 ]
 
-#let card(title, body) = box(
-  width: 100%,
-  fill: panel,
-  stroke: 0.8pt + edge,
-  radius: 9pt,
-  inset: 13pt,
-)[
-  #text(size: 14pt, weight: "bold", fill: accent)[#title]
-  #v(6pt)
-  #text(size: 11.5pt, fill: rgb("#E2EAF4"))[#body]
-]
-
-#let small-label(value, color: accent) = box(
-  fill: rgb("#20384B"),
-  radius: 99pt,
-  inset: (x: 9pt, y: 4pt),
-)[#text(size: 9pt, weight: "bold", fill: color)[#value]]
-
-#let slide-foot(n) = [
-  #v(1fr)
-  #line(length: 100%, stroke: 0.7pt + edge)
-  #v(5pt)
-  #align(right)[#text(size: 9pt, fill: muted)[PROJECT STUDY 1  ·  PROPOSAL DEFENSE  ·  #n / 07]]
-]
-
 // 01 — 0:25
-#align(left)[
-  #v(20pt)
-  #small-label("9 DECEMBER 2026  ·  FIVE-MINUTE PROPOSAL")
-  #v(20pt)
-  #text(size: 34pt, weight: "bold", fill: rgb("#F5F7FB"))[
+#align(center)[
+  #v(48pt)
+  #kicker("PROJECT STUDY 1  ·  9 DECEMBER 2026")
+  #v(28pt)
+  #text(size: 39pt, weight: "bold", fill: ink)[
     From waste cooking oil\
     to measured shaft power
   ]
-  #v(12pt)
-  #text(size: 18pt, fill: accent)[
-    Effect of atomizer-inlet WCO temperature in a proposed\
-    WCO-fired boiler–steam-expander system
+  #v(20pt)
+  #rule()
+  #v(17pt)
+  #text(size: 19pt, fill: ink)[
+    Effect of atomizer-inlet WCO temperature\
+    in a proposed boiler–steam-expander system
   ]
-  #v(22pt)
-  #box(width: 78%, fill: panel, stroke: 0.8pt + edge, radius: 10pt, inset: 15pt)[
-    #text(size: 12pt, fill: rgb("#E2EAF4"))[
-      #strong[Project Study 1 · Chapters I–III]
-
-      Barotilla · Dangka · Enriquez · Malgapo
-    ]
-  ]
+  #v(38pt)
+  #text(size: 13pt, fill: ink)[Barotilla  ·  Dangka  ·  Enriquez  ·  Malgapo]
 ]
-#slide-foot("01")
+#foot("01")
 
 #pagebreak()
 
 // 02 — 0:40
-#slide-head(
-  "01  /  THE QUESTION",
-  "The gap is narrower than “can WCO burn?”",
-  "Prior art already covers WCO preheating, waste-oil boilers, and steam-system concepts.",
-)
-#grid(
-  columns: (1fr, 1fr),
-  gutter: 13pt,
-  [
-    #card("Already established", [
-      - WCO properties affect pumping, atomization, and combustion
-      - Preheating and waste-oil boiler concepts are prior art
-      - Waste-oil steam-power architectures have been disclosed
-    ])
-  ],
-  [
-    #card("What this study will measure", [
-      - #feedstock_scope
-      - #independent_variable
-      - #primary_outcome_label
-      - #secondary_outcome_label
-    ])
-  ],
-)
-#v(13pt)
-#box(width: 100%, fill: panel2, stroke: 1pt + accent, radius: 9pt, inset: 13pt)[
-  #text(size: 16pt, weight: "bold", fill: rgb("#F5F7FB"))[
-    Bounded contribution
-  ]
-  #v(4pt)
-  #text(size: 12pt, fill: rgb("#DCE8F2"))[
-    The controlled relationship between #independent_variable and #primary_outcome in the tested boiler/steam-expander configuration, with #secondary_outcome—not a “first-ever” system claim.
+#slide-head("01  /  THE QUESTION", "Not whether WCO burns.")
+#v(20pt)
+#align(center)[
+  #text(size: 31pt, weight: "bold", fill: ink)[
+    What changes when\
+    inlet temperature changes?
   ]
 ]
-#slide-foot("02")
+#v(25pt)
+#rule()
+#v(14pt)
+#grid(
+  columns: (1fr, 1fr),
+  gutter: 24pt,
+  [
+    #kicker("PRIOR ART")
+    #v(7pt)
+    #text(size: 15pt)[WCO preheating · waste-oil boilers · steam systems]
+  ],
+  [
+    #kicker("BOUNDED CONTRIBUTION")
+    #v(7pt)
+    #text(size: 15pt)[#independent_variable_label → #primary_outcome_label]
+  ],
+)
+#foot("02")
 
 #pagebreak()
 
 // 03 — 0:55
-#slide-head(
-  "02  /  THE PROPOSED SYSTEM",
-  "Follow the energy conversion to the shaft",
-  "A functional concept only; final equipment, ratings, and facility remain unselected.",
-)
+#slide-head("02  /  THE SYSTEM", "Follow the energy to the shaft.")
+#v(36pt)
+#v(36pt)
 #grid(
-  columns: (1fr, 1fr, 1fr),
-  gutter: 10pt,
+  columns: (1fr, 1fr, 1fr, 1fr, 1fr, 1fr),
+  gutter: 9pt,
   [
-    #card("1 · Feedstock", [
-      #strong[One WCO batch]
-
-      Traceable source; characterize, settle, filter, and prepare consistently.
-    ])
+    #align(center)[#text(size: 17pt, weight: "bold")[01]]
+    #align(center)[#text(size: 14pt, weight: "bold")[WCO]]
+    #align(center)[#text(size: 10pt)[One batch]]
   ],
   [
-    #card("2 · Fuel delivery", [
-      #strong[Condition + meter]
-
-      Control mass flow; measure temperature immediately before the atomizer.
-    ])
+    #align(center)[#text(size: 17pt, weight: "bold")[02]]
+    #align(center)[#text(size: 14pt, weight: "bold")[Fuel]]
+    #align(center)[#text(size: 10pt)[Condition + meter]]
   ],
   [
-    #card("3 · Combustion", [
-      #strong[Atomize + burn]
-
-      Fuel and air release heat to the boiler within approved limits.
-    ])
-  ],
-)
-#align(center)[#text(size: 18pt, weight: "bold", fill: accent)[↓  heat transfer to water / steam  ↓]]
-#grid(
-  columns: (1fr, 1fr, 1fr),
-  gutter: 10pt,
-  [
-    #card("4 · Boiler", [
-      #strong[Generate steam]
-
-      Measure the required water/steam states at defined planes.
-    ])
+    #align(center)[#text(size: 17pt, weight: "bold")[03]]
+    #align(center)[#text(size: 14pt, weight: "bold")[Burner]]
+    #align(center)[#text(size: 10pt)[Atomize + burn]]
   ],
   [
-    #card("5 · Expander", [
-      #strong[Convert steam energy]
-
-      Leading candidate: #expander_candidate; #expander_alternative remains conditional on facility evidence.
-    ])
+    #align(center)[#text(size: 17pt, weight: "bold")[04]]
+    #align(center)[#text(size: 14pt, weight: "bold")[Boiler]]
+    #align(center)[#text(size: 10pt)[Generate steam]]
   ],
   [
-    #card("6 · Brake", [
-      #strong[Measure shaft output]
-
-      Torque and rotational speed under a mechanical load. #no_generator_scope
-    ])
+    #align(center)[#text(size: 17pt, weight: "bold")[05]]
+    #align(center)[#text(size: 14pt, weight: "bold")[Expander]]
+    #align(center)[#text(size: 10pt)[Candidate only]]
+  ],
+  [
+    #align(center)[#text(size: 17pt, weight: "bold")[06]]
+    #align(center)[#text(size: 14pt, weight: "bold")[Shaft]]
+    #align(center)[#text(size: 10pt)[Shaft power]]
   ],
 )
-#slide-foot("03")
+#v(28pt)
+#align(center)[#text(size: 14pt, weight: "bold")[WCO → Fuel → Burner → Boiler → Expander → Shaft]]
+#v(12pt)
+#align(center)[#text(size: 11pt)[Functional proposal only · equipment and ratings remain unselected · #no_generator_scope]]
+#foot("03")
 
 #pagebreak()
 
 // 04 — 1:00
-#slide-head(
-  "03  /  EXPERIMENTAL LOGIC",
-  "Change one factor; map the response",
-  "A single-factor engineering performance map—not a multi-factor or population-inference study.",
-)
+#slide-head("03  /  EXPERIMENTAL LOGIC", "One variable. Three levels.")
+#v(20pt)
+#align(center)[
+  #kicker("MEASURED IMMEDIATELY UPSTREAM OF THE ATOMIZER")
+  #v(10pt)
+  #text(size: 27pt, weight: "bold")[#independent_variable_label]
+  #v(22pt)
+  #grid(
+    columns: (1fr, 1fr, 1fr),
+    gutter: 18pt,
+    [
+      #align(center)[#text(size: 27pt, weight: "bold")[T1]]
+    ],
+    [
+      #align(center)[#text(size: 27pt, weight: "bold")[T2]]
+    ],
+    [
+      #align(center)[#text(size: 27pt, weight: "bold")[T3]]
+    ],
+  )
+]
+#v(15pt)
+#rule()
+#v(12pt)
+#align(center)[#text(size: 13pt)[Same batch  ·  mass flow  ·  air  ·  configuration  ·  load sweep]]
+#v(20pt)
 #grid(
-  columns: (0.95fr, 1.05fr),
-  gutter: 13pt,
+  columns: (1fr, 1fr),
+  gutter: 22pt,
   [
-    #box(width: 100%, fill: panel2, stroke: 1pt + accent, radius: 9pt, inset: 15pt)[
-      #small-label("SOLE INDEPENDENT VARIABLE")
-      #v(9pt)
-      #text(size: 19pt, weight: "bold", fill: rgb("#F5F7FB"))[
-        #independent_variable_label
-      ]
-      #text(size: 11pt, fill: muted)[Measured bulk temperature immediately upstream of the atomizer]
-      #v(12pt)
-      #grid(
-        columns: (1fr, 1fr, 1fr),
-        gutter: 6pt,
-        [#box(fill: rgb("#20384B"), radius: 6pt, inset: 8pt)[#align(center)[#text(size: 16pt, weight: "bold", fill: accent)[T1]]]],
-        [#box(fill: rgb("#20384B"), radius: 6pt, inset: 8pt)[#align(center)[#text(size: 16pt, weight: "bold", fill: accent)[T2]]]],
-        [#box(fill: rgb("#20384B"), radius: 6pt, inset: 8pt)[#align(center)[#text(size: 16pt, weight: "bold", fill: accent)[T3]]]],
-      )
-      #v(8pt)
-      #text(size: 10pt, fill: muted)[Feasible levels chosen only after characterization, circuit validation, uncertainty review, and safety approval.]
-    ]
+    #kicker("PRIMARY")
+    #v(6pt)
+    #text(size: 17pt, weight: "bold")[#primary_outcome_label]
   ],
   [
-    #card("Keep consistent or monitor", [
-      - #feedstock_scope
-      - Target fuel mass flow
-      - Combustion-air condition
-      - Burner / atomizer configuration
-      - Approved expander-inlet state target
-      - Same brake-load sequence
-      - Same steady-state acceptance rules
-    ])
+    #kicker("SECONDARY")
+    #v(6pt)
+    #text(size: 17pt, weight: "bold")[#secondary_outcome_label]
   ],
 )
 #v(12pt)
-#grid(
-  columns: (1fr, 1fr),
-  gutter: 10pt,
-  [
-    #card("Primary response", [
-      #strong[#primary_outcome_label] over the valid load sweep.
-    ])
-  ],
-  [
-    #card("Secondary response", [
-      #strong[#secondary_outcome_label] at the corresponding maximum-power point; map also reported across load.
-    ])
-  ],
-)
-#slide-foot("04")
+#align(center)[#text(size: 10pt)[Feasible levels follow characterization, circuit validation, uncertainty review, and safety approval.]]
+#foot("04")
 
 #pagebreak()
 
 // 05 — 1:00
-#slide-head(
-  "04  /  MEASUREMENT",
-  "Useful output is measured at the shaft",
-  "The output and the energy denominator must refer to the same accepted steady-state interval.",
-)
-#grid(
-  columns: (1fr, 1fr),
-  gutter: 13pt,
-  [
-    #card("Direct mechanical output", [
-      #strong[Reaction-arm torque]
-
-      $tau = F r_"perp"$
-
-      #strong[Brake / shaft power]
-
-      $P_b = tau omega = tau (2 pi N / 60)$
-
-      Synchronized force/torque and speed samples; calculate instantaneous products before averaging.
-    ])
-  ],
-  [
-    #card("Complete input boundary", [
-      #strong[System-input-to-shaft efficiency]
-
-      $eta_"sys" = P_b / dot(E)_"in"$
-
-      Include #input_boundary.
-    ])
-  ],
-)
-#v(12pt)
-#box(width: 100%, fill: panel2, stroke: 0.8pt + edge, radius: 9pt, inset: 12pt)[
-  #text(size: 11pt, fill: rgb("#E2EAF4"))[
-    #strong[No double counting:] an electrically powered heater is counted once as electrical input—not again as delivered process heat. If a utility input cannot be quantified, complete efficiency cannot be claimed.
-  ]
+#slide-head("04  /  MEASUREMENT", "Measure useful output directly.")
+#v(25pt)
+#align(center)[
+  #kicker("MECHANICAL SHAFT POWER")
+  #v(10pt)
+  $P_b = tau omega$
+  #v(6pt)
+  #text(size: 13pt)[Measured torque × rotational speed]
 ]
-#slide-foot("05")
+#v(24pt)
+#rule()
+#v(20pt)
+#align(center)[
+  #kicker("SYSTEM-INPUT-TO-SHAFT EFFICIENCY")
+  #v(10pt)
+  $eta_"sys" = P_b / dot(E)_"in"$
+  #v(8pt)
+  #text(size: 13pt)[Fuel · auxiliary electricity · external heat]
+]
+#v(17pt)
+#align(center)[#text(size: 11pt)[Synchronized over the same accepted steady-state interval · count each input once]]
+#foot("05")
 
 #pagebreak()
 
 // 06 — 0:40
-#slide-head(
-  "05  /  WHAT REMAINS OPEN",
-  "A proposal is not a commissioned machine",
-  "The next phase is conditional on real facilities, measured properties, qualified review, and budget.",
-)
+#slide-head("05  /  OPEN GATES", "Not yet established.")
+#v(15pt)
 #grid(
   columns: (1fr, 1fr),
-  gutter: 12pt,
+  gutter: 25pt,
   [
-    #card("Still to establish", [
-      - External host and expander availability
-      - WCO rheology, density, and energy basis
-      - Pump, atomizer, boiler, and component ratings
-      - T1–T3, run count, and numerical uncertainty
-      - Complete cost and instrument calibration
-    ])
+    #kicker("TO BE VERIFIED")
+    #v(10pt)
+    #text(size: 18pt)[
+      Host + expander\
+      WCO properties\
+      Fuel circuit + atomizer\
+      Calibration + total cost
+    ]
   ],
   [
-    #box(width: 100%, fill: rgb("#302B24"), stroke: 0.8pt + warm, radius: 9pt, inset: 13pt)[
-      #text(size: 14pt, weight: "bold", fill: warm)[Non-negotiable holdpoints]
-      #v(6pt)
-      #text(size: 11.5pt, fill: rgb("#F3E9D6"))[
-        - Qualified PME design responsibility
-        - Applicable DOLE / host approvals
-        - Inspection, protection, and approved commissioning
-        - No fabrication, pressure testing, or firing before clearance
-      ]
+    #kicker("NON-NEGOTIABLE")
+    #v(10pt)
+    #text(size: 18pt, weight: "bold")[
+      Qualified review\
+      Required approvals\
+      Inspection + protection\
+      Approved commissioning
     ]
   ],
 )
+#v(22pt)
+#rule()
 #v(12pt)
-#text(size: 11pt, fill: muted)[
-  Feasibility is not yet established: the all-in ceiling is #budget_ceiling, with a conservative complete base-case target of no more than #base_case_target.
-]
-#slide-foot("06")
+#align(center)[#text(size: 12pt)[No fabrication or firing before qualified clearance.]]
+#align(center)[#text(size: 11pt)[Budget ceiling: #budget_ceiling  ·  base-case target: #base_case_target]]
+#foot("06")
 
 #pagebreak()
 
 // 07 — 0:15
 #align(center)[
-  #v(38pt)
-  #small-label("THE PROPOSAL IN ONE LINE")
-  #v(18pt)
-  #text(size: 26pt, weight: "bold", fill: rgb("#F5F7FB"))[
-    One characterized WCO batch.\
-    One controlled temperature variable.\
-    Directly measured shaft-power maps.
+  #v(68pt)
+  #text(size: 31pt, weight: "bold")[
+    One WCO batch.\
+    One temperature variable.\
+    Measured shaft-power maps.
   ]
+  #v(30pt)
+  #rule()
+  #v(22pt)
+  #text(size: 25pt, weight: "bold")[Questions?]
   #v(18pt)
-  #text(size: 15pt, fill: accent)[
-    Thank you. We welcome the panel's questions.
-  ]
-  #v(18pt)
-  #text(size: 10pt, fill: muted)[
-    Design intent and documentary methods are presented as a proposal; physical availability, safety approval, calibration, and experimental performance remain unverified.
-  ]
+  #text(size: 11pt)[Proposal only · not yet commissioned or experimentally validated]
 ]
-#slide-foot("07")
+#foot("07")
