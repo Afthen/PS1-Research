@@ -27,6 +27,14 @@ for document in manuscript/revised_proposal.typ presentation/defense.typ; do
   fi
 done
 
+contract_file="$repo_root/research/research-contract.typ"
+for required_fact in feedstock_scope independent_variable primary_outcome secondary_outcome input_boundary budget_ceiling base_case_target; do
+  if ! grep -Eq "^#let $required_fact =" "$contract_file"; then
+    echo "::error::Shared research contract is missing $required_fact."
+    exit 1
+  fi
+done
+
 for source in "${sources[@]}"; do
   relative="${source#"$repo_root"/}"
   output="$output_root/${relative%.typ}.pdf"
