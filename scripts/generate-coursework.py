@@ -145,7 +145,7 @@ def main() -> None:
     args = parser.parse_args()
 
     source = args.source.read_text(encoding="utf-8")
-    optimizer_start = unique_index(source, "#let measured-table(", "measured-table optimizer")
+    optimizer_start = unique_index(source, "#let cell-tokens(", "cell token measurement helper and measured-table optimizer")
     optimizer_end = unique_index(source, "#set list(", "post-optimizer list configuration")
     optimizer_definition = source[optimizer_start:optimizer_end].strip()
 
