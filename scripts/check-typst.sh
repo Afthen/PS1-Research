@@ -20,6 +20,16 @@ fi
 
 printf 'Found %d Typst source file(s).\n' "${#sources[@]}"
 
+# Fail closed if the owner-provided manuscript font is not discovered; Typst otherwise silently falls back.
+font_path="$repo_root/fonts/Arial Narrow"
+font_inventory="$(typst fonts --font-path "$font_path")"
+if ! grep -Fqi "Arial Narrow" <<< "$font_inventory"; then
+  echo "::error::Arial Narrow font files were not discovered at $font_path."
+  printf '%s\n' "$font_inventory"
+  exit 1
+fi
+printf 'Verified Arial Narrow font discovery at %s.\n' "$font_path"
+
 # Both public-facing documents must import the same canonical research contract.
 for document in manuscript/revised_proposal.typ presentation/defense.typ; do
   if ! grep -Fq '#import "../research/research-contract.typ"' "$repo_root/$document"; then
