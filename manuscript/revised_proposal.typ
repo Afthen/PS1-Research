@@ -44,6 +44,26 @@
 // Keep each table row intact across page breaks; repeated headers identify continuations.
 #set table.cell(breakable: false)
 
+// Extract text tokens recursively from rich Typst cell content. Measuring each
+// token in bold Arial gives a conservative word-width bound for regular/bold text.
+#let cell-tokens(item) = {
+  if type(item) == str {
+    item.split()
+  } else if type(item) == content {
+    if item.func() == text {
+      item.text.split()
+    } else if item.has("children") {
+      item.children.map(cell-tokens).flatten()
+    } else if item.has("body") {
+      cell-tokens(item.body)
+    } else {
+      ()
+    }
+  } else {
+    ()
+  }
+}
+
 // Derive an initial fractional allocation from the actual content of every row.
 // Each cell is measured unwrapped at the active 12 pt text style. Within each row,
 // its cell widths are normalized to a row share; the median share per column is
@@ -60,16 +80,14 @@
   ..cells,
 ) = context {
   assert(column-count == 2 or column-count == 3, message: "Measured table optimizer supports two or three columns.")
-  assert(baseline.len() == column-count, message: "Legacy baseline must match the table column count.")
-
   let positional = cells.pos()
   assert(positional.len() > 1, message: "Measured table requires a header and at least one data row.")
-  // All measured-table call sites begin with one table.header(...) argument.
+  let header = positional.at(0)
   let data = positional.slice(1)
   assert(calc.rem(data.len(), column-count) == 0, message: "Measured table data cells must form complete rows.")
 
   set par(leading: 0.5em, spacing: 0.5em, first-line-indent: 0pt)
-  let total-of = weights => weights.fold(weights.at(0) * 0, (sum, weight) => sum + weight)
+  let total-of = values => values.fold(values.at(0) * 0, (sum, value) => sum + value)
   let median = values => {
     let sorted = values.sorted()
     let middle = calc.floor(sorted.len() / 2)
@@ -89,19 +107,43 @@
   let seed = range(0, column-count).map(column =>
     median(row-shares.map(row => row.at(column)))
   )
-  let minimum-share = 0.06
-  let normalized-seed = seed.map(share => minimum-share + (1 - column-count * minimum-share) * share / total-of(seed))
-  let valid-weights = weights => {
-    weights.all(weight => weight > 0 and weight >= minimum-share)
-  }
 
-  assert(valid-weights(normalized-seed), message: "Content-derived seed produced a column below the 6% safety floor.")
-  let columns-for = weights => weights.map(weight => weight * 1fr)
-  let auto-columns = if column-count == 2 { (auto, auto) } else { (auto, auto, auto) }
-  let height-of = columns => measure(layout(size => {
-    let result = measure(
+  // Measure the widest unbreakable text token in every column, including headers.
+  // Bold measurement is conservative for normal-weight words; add 1 pt for
+  // rounding and horizontal cell insets. Non-text mathematical content remains
+  // governed by Typst's complete-cell layout measurement.
+  let header-cells = if header.has("children") { header.children } else { () }
+  let all-cells = header-cells + data
+  let token-widths = range(0, column-count).map(column => {
+    let indices = range(0, all-cells.len()).filter(index => calc.rem(index, column-count) == column)
+    let tokens = indices.map(index => cell-tokens(all-cells.at(index))).flatten()
+    if tokens.len() == 0 {
+      0pt
+    } else {
+      calc.max(..tokens.map(token => measure(strong(token)).width))
+    }
+  })
+
+  layout(size => {
+    let track-space = size.width - (column-count - 1) * column-gutter
+    assert(track-space > 0pt, message: "Table gutters consume the available width.")
+    let safe-minimums = token-widths.map(width => (width + 2 * inset.x + 1pt) / track-space)
+    let floor-share = 0.06
+    let minimum-shares = safe-minimums.map(share => calc.max(floor-share, share))
+    assert(total-of(minimum-shares) <= 1, message: "Table is infeasible: measured unbreakable-token widths plus cell insets exceed the available width.")
+    let remaining-share = 1 - total-of(minimum-shares)
+    let weights = seed.map(share => minimum-shares.at(seed.position(share) ?? 0) + remaining-share * share / total-of(seed))
+    // Map columns explicitly rather than relying on identity or equal seed values.
+    let initial = range(0, column-count).map(column =>
+      minimum-shares.at(column) + remaining-share * seed.at(column) / total-of(seed)
+    )
+    let valid-weights = candidate => range(0, column-count).all(column =>
+      candidate.at(column) >= minimum-shares.at(column)
+    )
+    let columns-for = candidate => candidate.map(share => share * 1fr)
+    let height-of = candidate => measure(
       table(
-        columns: columns,
+        columns: columns-for(candidate),
         stroke: stroke,
         column-gutter: column-gutter,
         row-gutter: row-gutter,
@@ -110,60 +152,52 @@
         ..cells,
       ),
       width: size.width,
+    ).height
+
+    let seed-height = height-of(initial)
+    // Bounded coordinate descent over complete-table height. Each pass tests
+    // every feasible pairwise transfer; step sizes halve to a 0.25% share.
+    // Convergence is local, not a proof of global minimum table height.
+    let steps = (0.08, 0.04, 0.02, 0.01, 0.005, 0.0025)
+    let refined = steps.fold(
+      (weights: initial, height: seed-height),
+      (best, step) => {
+        let w = best.weights
+        let neighbors = if column-count == 2 {
+          (
+            (w.at(0) + step, w.at(1) - step),
+            (w.at(0) - step, w.at(1) + step),
+          )
+        } else {
+          (
+            (w.at(0) + step, w.at(1) - step, w.at(2)),
+            (w.at(0) - step, w.at(1) + step, w.at(2)),
+            (w.at(0) + step, w.at(1), w.at(2) - step),
+            (w.at(0) - step, w.at(1), w.at(2) + step),
+            (w.at(0), w.at(1) + step, w.at(2) - step),
+            (w.at(0), w.at(1) - step, w.at(2) + step),
+          )
+        }
+        let trials = neighbors.filter(valid-weights).map(candidate => (
+          weights: candidate,
+          height: height-of(candidate),
+        ))
+        trials.fold(best, (winner, trial) =>
+          if trial.height < winner.height { trial } else { winner }
+        )
+      },
     )
-    assert(result.width <= size.width, message: "Measured table exceeds the available text width.")
-    rect(width: 0pt, height: result.height)
-  })).height
-
-  let auto-height = height-of(auto-columns)
-  let seed-height = height-of(columns-for(normalized-seed))
-  // Refine the row-median seed by measuring the complete table. Each iteration
-  // tests all feasible pairwise reallocations at a halving step. Stop when no
-  // candidate strictly lowers actual table height; this is a local, not global,
-  // optimum. The iteration bound is explicit and deterministic.
-  let steps = (0.08, 0.04, 0.02, 0.01, 0.005, 0.0025)
-  let refined = steps.fold(
-    (weights: normalized-seed, height: seed-height),
-    (best, step) => {
-      let w = best.weights
-      let neighbors = if column-count == 2 {
-        (
-          (w.at(0) + step, w.at(1) - step),
-          (w.at(0) - step, w.at(1) + step),
-        )
-      } else {
-        (
-          (w.at(0) + step, w.at(1) - step, w.at(2)),
-          (w.at(0) - step, w.at(1) + step, w.at(2)),
-          (w.at(0) + step, w.at(1), w.at(2) - step),
-          (w.at(0) - step, w.at(1), w.at(2) + step),
-          (w.at(0), w.at(1) + step, w.at(2) - step),
-          (w.at(0), w.at(1) - step, w.at(2) + step),
-        )
-      }
-      let trials = neighbors.filter(valid-weights).map(weights => (
-        weights: weights,
-        height: height-of(columns-for(weights)),
-      ))
-      trials.fold(best, (winner, trial) =>
-        if trial.height < winner.height { trial } else { winner }
-      )
-    },
-  )
-
-  let use-auto = auto-height <= refined.height
-  let selected-columns = if use-auto { auto-columns } else { columns-for(refined.weights) }
-  let selected-height = if use-auto { auto-height } else { refined.height }
-  assert(selected-height > 0pt, message: "Measured table height must be positive.")
-  table(
-    columns: selected-columns,
-    stroke: stroke,
-    column-gutter: column-gutter,
-    row-gutter: row-gutter,
-    inset: inset,
-    align: align,
-    ..cells,
-  )
+    assert(refined.height > 0pt, message: "Measured table height must be positive.")
+    table(
+      columns: columns-for(refined.weights),
+      stroke: stroke,
+      column-gutter: column-gutter,
+      row-gutter: row-gutter,
+      inset: inset,
+      align: align,
+      ..cells,
+    )
+  })
 }
 #set list(marker: "–", indent: 2em, body-indent: 0.5em)
 #set enum(numbering: "1.", indent: 2em, body-indent: 0.5em)
