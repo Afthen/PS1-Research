@@ -46,8 +46,8 @@
 #set enum(numbering: "1.")
 
 #align(center)[
-  #set par(leading: 1em)
   #v(18mm)
+  #set par(leading: 1em)
   #text(size: 12pt, weight: "bold")[REPUBLIC OF THE PHILIPPINES] \
   #text(size: 12pt, weight: "bold")[EULOGIO “AMANG” RODRIGUEZ INSTITUTE OF SCIENCE AND TECHNOLOGY] \
   #text(size: 12pt)[Nagtahan, Sampaloc, Manila 1008] \
