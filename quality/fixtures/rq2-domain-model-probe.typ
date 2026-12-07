@@ -15,6 +15,9 @@
 #assert(model.nodes.at(12).attributes.plane == "immediately upstream of the burner atomizer")
 #assert(model.edges.at(0).type == "answers")
 #assert(model.edges.at(2).type == "depends_on")
+#assert(model.edges.at(2).from == "ps1-objective-0003")
+#assert(model.edges.at(2).to == "ps1-objective-0002")
+#assert(model.nodes.at(5).parent_id == "ps1-objective-0003")
 
 #set page(margin: 20mm)
 #text(size: 14pt, weight: "bold")[RQ2 domain-model JSON compatibility probe]
