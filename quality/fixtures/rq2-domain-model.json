@@ -1,0 +1,584 @@
+{
+  "schema_version": "0.1.0",
+  "model_id": "ps1-rq2-pilot",
+  "purpose": "Proposal-level RQ2 / Objective 2–4 chain; no actual instrument, facility, run, observation, or performance result is asserted.",
+  "source_commit": "9d2858c329793089865e00e8b04195d40a87e429",
+  "nodes": [
+    {
+      "id": "ps1-project-0001",
+      "type": "project",
+      "title": "PS1 Research",
+      "parent_id": null,
+      "status": "proposed",
+      "provenance": [
+        {
+          "kind": "researcher_authored",
+          "source_ref": "PROJECT_CONTEXT.md",
+          "source_version": "main@9d2858c329793089865e00e8b04195d40a87e429"
+        }
+      ],
+      "attributes": {
+        "domain": "mechanical engineering research"
+      }
+    },
+    {
+      "id": "ps1-rq-0002",
+      "type": "research_question",
+      "title": "RQ2 — WCO temperature and shaft-power map",
+      "parent_id": "ps1-project-0001",
+      "status": "proposed",
+      "provenance": [
+        {
+          "kind": "researcher_authored",
+          "source_ref": "quality/research-traceability-matrix.md#2-research-question-and-objective-traceability",
+          "source_blob": "a6c91a90492a56fa2b1f720b1d5cb3a2cf1a1d02"
+        }
+      ],
+      "attributes": {
+        "text": "How do the three measured atomizer-inlet temperatures change the power-versus-load map and maximum sustained power?",
+        "scope": "one characterized raw-WCO batch; tested apparatus and approved operating envelope only"
+      }
+    },
+    {
+      "id": "ps1-objective-0002-04",
+      "type": "objective",
+      "title": "Objective 2–4 — Design, characterize, and map shaft power",
+      "parent_id": "ps1-project-0001",
+      "status": "proposed",
+      "provenance": [
+        {
+          "kind": "researcher_authored",
+          "source_ref": "quality/research-traceability-matrix.md#2-research-question-and-objective-traceability",
+          "source_blob": "a6c91a90492a56fa2b1f720b1d5cb3a2cf1a1d02"
+        }
+      ],
+      "attributes": {
+        "text": "Design and characterize a safe system, then map the shaft-power response across feasible atomizer-inlet WCO temperatures and a common brake-load sweep.",
+        "objective_group": "2–4"
+      }
+    },
+    {
+      "id": "ps1-method-0001",
+      "type": "method",
+      "title": "Controlled temperature-by-load performance mapping",
+      "parent_id": "ps1-objective-0002-04",
+      "status": "proposed",
+      "provenance": [
+        {
+          "kind": "researcher_authored",
+          "source_ref": "manuscript/revised_proposal.typ#Chapter-III",
+          "source_blob": "dbeb8ad54197a5c5f59bc172ea133c504a5dee82"
+        }
+      ],
+      "attributes": {
+        "design": "configuration-specific experimental engineering performance mapping",
+        "independent_runs": "separate startup–steady-state–shutdown cycles after documented reset",
+        "load_sequence": "common predeclared brake-load sequence",
+        "numeric_temperature_levels": null,
+        "temperature_level_status": "unresolved pending characterization, circuit validation, uncertainty review, and qualified safety approval"
+      }
+    },
+    {
+      "id": "ps1-variable-0001",
+      "type": "variable",
+      "title": "Measured atomizer-inlet WCO temperature",
+      "parent_id": "ps1-objective-0002-04",
+      "status": "proposed",
+      "provenance": [
+        {
+          "kind": "researcher_authored",
+          "source_ref": "research/research-contract.typ#independent_variable",
+          "source_blob": "10bfab722e6019435694386a8fcd65259f8b6cee"
+        }
+      ],
+      "attributes": {
+        "role": "independent_variable",
+        "quantity_kind": "thermodynamic_temperature",
+        "definition": "Measured bulk WCO temperature immediately upstream of the atomizer.",
+        "unit": null,
+        "unit_status": "not frozen in the proposal record",
+        "treatment_levels": null,
+        "treatment_level_status": "unresolved"
+      }
+    },
+    {
+      "id": "ps1-control-0001",
+      "type": "control_condition",
+      "title": "Single traceable WCO batch and standardized preparation",
+      "parent_id": "ps1-objective-0002-04",
+      "status": "proposed",
+      "provenance": [
+        {
+          "kind": "researcher_authored",
+          "source_ref": "engineering/shaft-power-measurement-plan.md#1a-wco-feedstock-pre-processing",
+          "source_blob": "0991dffbf0b285f3c96d297e1d5d8d73a7917f07"
+        }
+      ],
+      "attributes": {
+        "condition": "same traceable, homogenized, characterized batch across treatment conditions",
+        "actual_source": "unselected",
+        "actual_batch": "not yet collected"
+      }
+    },
+    {
+      "id": "ps1-control-0002",
+      "type": "control_condition",
+      "title": "Comparable WCO mass-flow target",
+      "parent_id": "ps1-objective-0002-04",
+      "status": "proposed",
+      "provenance": [
+        {
+          "kind": "researcher_authored",
+          "source_ref": "engineering/shaft-power-measurement-plan.md#6.1-wco-fuel-delivery-circuit-characterization",
+          "source_blob": "0991dffbf0b285f3c96d297e1d5d8d73a7917f07"
+        }
+      ],
+      "attributes": {
+        "condition": "same prescribed fuel mass-flow target; verify gravimetrically at the relevant plane",
+        "pump_and_circuit": "unselected and unvalidated"
+      }
+    },
+    {
+      "id": "ps1-control-0003",
+      "type": "control_condition",
+      "title": "Combustion-air and burner/atomizer configuration",
+      "parent_id": "ps1-objective-0002-04",
+      "status": "proposed",
+      "provenance": [
+        {
+          "kind": "researcher_authored",
+          "source_ref": "quality/research-traceability-matrix.md#2-research-question-and-objective-traceability",
+          "source_blob": "a6c91a90492a56fa2b1f720b1d5cb3a2cf1a1d02"
+        }
+      ],
+      "attributes": {
+        "condition": "same approved air condition and fixed burner/atomizer configuration",
+        "setpoints": "unselected"
+      }
+    },
+    {
+      "id": "ps1-control-0004",
+      "type": "control_condition",
+      "title": "Common approved expander-inlet state target and brake-load sweep",
+      "parent_id": "ps1-objective-0002-04",
+      "status": "proposed",
+      "provenance": [
+        {
+          "kind": "researcher_authored",
+          "source_ref": "quality/research-traceability-matrix.md#2-research-question-and-objective-traceability",
+          "source_blob": "a6c91a90492a56fa2b1f720b1d5cb3a2cf1a1d02"
+        }
+      ],
+      "attributes": {
+        "condition": "same approved expander-inlet state target and common load sequence",
+        "equipment_and_limits": "unselected; depends on verified facility and qualified review"
+      }
+    },
+    {
+      "id": "ps1-measurement-0001",
+      "type": "measurement_requirement",
+      "title": "WCO temperature at the atomizer-inlet plane",
+      "parent_id": "ps1-variable-0001",
+      "status": "proposed",
+      "provenance": [
+        {
+          "kind": "researcher_authored",
+          "source_ref": "research/research-contract.typ#independent_variable",
+          "source_blob": "10bfab722e6019435694386a8fcd65259f8b6cee"
+        }
+      ],
+      "attributes": {
+        "measurand": "bulk WCO temperature",
+        "plane": "immediately upstream of the burner atomizer",
+        "instrument_type": "temperature sensor suitable for actual fluid/installation conditions",
+        "instrument_model": null,
+        "instrument_status": "unselected",
+        "calibration_status": "not performed"
+      }
+    },
+    {
+      "id": "ps1-quantity-0001",
+      "type": "parameter",
+      "title": "Shaft torque",
+      "parent_id": "ps1-objective-0002-04",
+      "status": "proposed",
+      "provenance": [
+        {
+          "kind": "researcher_authored",
+          "source_ref": "engineering/shaft-power-measurement-plan.md#3-shaft-torque-and-speed-measurement",
+          "source_blob": "0991dffbf0b285f3c96d297e1d5d8d73a7917f07"
+        }
+      ],
+      "attributes": {
+        "quantity_kind": "torque",
+        "symbol": "τ",
+        "unit": "N·m",
+        "measurement_plane": "expander output shaft",
+        "numeric_value": null,
+        "value_status": "not measured"
+      }
+    },
+    {
+      "id": "ps1-quantity-0002",
+      "type": "parameter",
+      "title": "Shaft rotational speed",
+      "parent_id": "ps1-objective-0002-04",
+      "status": "proposed",
+      "provenance": [
+        {
+          "kind": "researcher_authored",
+          "source_ref": "engineering/shaft-power-measurement-plan.md#3-shaft-torque-and-speed-measurement",
+          "source_blob": "0991dffbf0b285f3c96d297e1d5d8d73a7917f07"
+        }
+      ],
+      "attributes": {
+        "quantity_kind": "rotational_speed",
+        "symbol": "ω",
+        "unit": "rad/s",
+        "measurement_plane": "expander output shaft",
+        "numeric_value": null,
+        "value_status": "not measured"
+      }
+    },
+    {
+      "id": "ps1-measurement-0002",
+      "type": "measurement_requirement",
+      "title": "Direct shaft-torque measurement",
+      "parent_id": "ps1-quantity-0001",
+      "status": "proposed",
+      "provenance": [
+        {
+          "kind": "researcher_authored",
+          "source_ref": "engineering/shaft-power-measurement-plan.md#3-shaft-torque-and-speed-measurement",
+          "source_blob": "0991dffbf0b285f3c96d297e1d5d8d73a7917f07"
+        }
+      ],
+      "attributes": {
+        "method_options": [
+          "calibrated inline torque transducer",
+          "calibrated reaction-arm force and perpendicular radius"
+        ],
+        "selection_status": "unselected",
+        "range_and_calibration": "not established"
+      }
+    },
+    {
+      "id": "ps1-measurement-0003",
+      "type": "measurement_requirement",
+      "title": "Direct shaft-speed measurement",
+      "parent_id": "ps1-quantity-0002",
+      "status": "proposed",
+      "provenance": [
+        {
+          "kind": "researcher_authored",
+          "source_ref": "engineering/shaft-power-measurement-plan.md#3-shaft-torque-and-speed-measurement",
+          "source_blob": "0991dffbf0b285f3c96d297e1d5d8d73a7917f07"
+        }
+      ],
+      "attributes": {
+        "method_options": [
+          "optical encoder",
+          "tachometer"
+        ],
+        "selection_status": "unselected",
+        "range_and_calibration": "not established"
+      }
+    },
+    {
+      "id": "ps1-equation-0001",
+      "type": "equation",
+      "title": "Direct mechanical shaft power",
+      "parent_id": "ps1-objective-0002-04",
+      "status": "proposed",
+      "provenance": [
+        {
+          "kind": "researcher_authored",
+          "source_ref": "engineering/shaft-power-measurement-plan.md#5-energy-calculations",
+          "source_blob": "0991dffbf0b285f3c96d297e1d5d8d73a7917f07"
+        }
+      ],
+      "attributes": {
+        "expression": "P_b = τ ω",
+        "inputs": [
+          "ps1-quantity-0001",
+          "ps1-quantity-0002"
+        ],
+        "output_quantity": "mechanical_power",
+        "output_unit": "W",
+        "assumptions": [
+          "torque and speed are synchronized",
+          "shaft/measurement geometry and sign convention are defined"
+        ]
+      }
+    },
+    {
+      "id": "ps1-outcome-0001",
+      "type": "outcome",
+      "title": "Maximum sustained measured shaft power",
+      "parent_id": "ps1-objective-0002-04",
+      "status": "proposed",
+      "provenance": [
+        {
+          "kind": "researcher_authored",
+          "source_ref": "research/research-contract.typ#primary_outcome",
+          "source_blob": "10bfab722e6019435694386a8fcd65259f8b6cee"
+        }
+      ],
+      "attributes": {
+        "role": "primary",
+        "definition": "Maximum sustained brake/shaft power measured directly from torque and rotational speed over the common brake-load sweep.",
+        "acceptance": "valid measured operating point within the approved safe continuous envelope",
+        "result": null,
+        "result_status": "not measured"
+      }
+    },
+    {
+      "id": "ps1-boundary-0001",
+      "type": "constraint",
+      "title": "System-input-to-shaft energy boundary",
+      "parent_id": "ps1-objective-0002-04",
+      "status": "proposed",
+      "provenance": [
+        {
+          "kind": "researcher_authored",
+          "source_ref": "research/research-contract.typ#input_boundary",
+          "source_blob": "10bfab722e6019435694386a8fcd65259f8b6cee"
+        }
+      ],
+      "attributes": {
+        "included_inputs": [
+          "all continuing fuel chemical-energy inputs",
+          "external auxiliary electrical real power",
+          "external thermal-energy input crossing the boundary"
+        ],
+        "counting_rule": "count each continuing input once over the same synchronized steady-state interval"
+      }
+    },
+    {
+      "id": "ps1-outcome-0002",
+      "type": "outcome",
+      "title": "System-input-to-shaft efficiency",
+      "parent_id": "ps1-objective-0002-04",
+      "status": "proposed",
+      "provenance": [
+        {
+          "kind": "researcher_authored",
+          "source_ref": "research/research-contract.typ#secondary_outcome",
+          "source_blob": "10bfab722e6019435694386a8fcd65259f8b6cee"
+        }
+      ],
+      "attributes": {
+        "role": "secondary",
+        "definition": "Direct brake/shaft power divided by all energy inputs crossing the declared system boundary over the same synchronized interval.",
+        "expression": "η_sys = P_b / Ė_in",
+        "unit": "%",
+        "result": null,
+        "result_status": "not measured"
+      }
+    },
+    {
+      "id": "ps1-source-0001",
+      "type": "source",
+      "title": "Research traceability matrix",
+      "parent_id": "ps1-project-0001",
+      "status": "known",
+      "provenance": [
+        {
+          "kind": "researcher_authored",
+          "source_ref": "quality/research-traceability-matrix.md",
+          "source_blob": "a6c91a90492a56fa2b1f720b1d5cb3a2cf1a1d02"
+        }
+      ],
+      "attributes": {
+        "source_kind": "repository_record",
+        "access": "available"
+      }
+    },
+    {
+      "id": "ps1-source-0002",
+      "type": "source",
+      "title": "Shaft-power measurement plan",
+      "parent_id": "ps1-project-0001",
+      "status": "known",
+      "provenance": [
+        {
+          "kind": "researcher_authored",
+          "source_ref": "engineering/shaft-power-measurement-plan.md",
+          "source_blob": "0991dffbf0b285f3c96d297e1d5d8d73a7917f07"
+        }
+      ],
+      "attributes": {
+        "source_kind": "repository_record",
+        "access": "available"
+      }
+    },
+    {
+      "id": "ps1-source-0003",
+      "type": "source",
+      "title": "Shared research contract",
+      "parent_id": "ps1-project-0001",
+      "status": "known",
+      "provenance": [
+        {
+          "kind": "researcher_authored",
+          "source_ref": "research/research-contract.typ",
+          "source_blob": "10bfab722e6019435694386a8fcd65259f8b6cee"
+        }
+      ],
+      "attributes": {
+        "source_kind": "repository_record",
+        "access": "available"
+      }
+    },
+    {
+      "id": "ps1-doc-0001",
+      "type": "document_fragment",
+      "title": "Manuscript Chapter III",
+      "parent_id": "ps1-project-0001",
+      "status": "proposed",
+      "provenance": [
+        {
+          "kind": "researcher_authored",
+          "source_ref": "manuscript/revised_proposal.typ#CHAPTER-III",
+          "source_blob": "dbeb8ad54197a5c5f59bc172ea133c504a5dee82"
+        }
+      ],
+      "attributes": {
+        "rendering": "Typst; narrative remains manually authored"
+      }
+    },
+    {
+      "id": "ps1-doc-0002",
+      "type": "document_fragment",
+      "title": "Defense slides 4–5",
+      "parent_id": "ps1-project-0001",
+      "status": "proposed",
+      "provenance": [
+        {
+          "kind": "researcher_authored",
+          "source_ref": "presentation/defense.typ#slides-04-05",
+          "source_blob": "b6ebfa99d3b6ec0df01d466ac89a3375c63b6013"
+        }
+      ],
+      "attributes": {
+        "rendering": "Typst; narrative remains manually authored"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "ps1-edge-0001",
+      "type": "answers",
+      "from": "ps1-objective-0002-04",
+      "to": "ps1-rq-0002"
+    },
+    {
+      "id": "ps1-edge-0002",
+      "type": "varies",
+      "from": "ps1-method-0001",
+      "to": "ps1-variable-0001"
+    },
+    {
+      "id": "ps1-edge-0003",
+      "type": "controls",
+      "from": "ps1-method-0001",
+      "to": "ps1-control-0001"
+    },
+    {
+      "id": "ps1-edge-0004",
+      "type": "controls",
+      "from": "ps1-method-0001",
+      "to": "ps1-control-0002"
+    },
+    {
+      "id": "ps1-edge-0005",
+      "type": "controls",
+      "from": "ps1-method-0001",
+      "to": "ps1-control-0003"
+    },
+    {
+      "id": "ps1-edge-0006",
+      "type": "controls",
+      "from": "ps1-method-0001",
+      "to": "ps1-control-0004"
+    },
+    {
+      "id": "ps1-edge-0007",
+      "type": "measures",
+      "from": "ps1-measurement-0001",
+      "to": "ps1-variable-0001"
+    },
+    {
+      "id": "ps1-edge-0008",
+      "type": "measures",
+      "from": "ps1-measurement-0002",
+      "to": "ps1-quantity-0001"
+    },
+    {
+      "id": "ps1-edge-0009",
+      "type": "measures",
+      "from": "ps1-measurement-0003",
+      "to": "ps1-quantity-0002"
+    },
+    {
+      "id": "ps1-edge-0010",
+      "type": "calculates",
+      "from": "ps1-equation-0001",
+      "to": "ps1-outcome-0001"
+    },
+    {
+      "id": "ps1-edge-0011",
+      "type": "constrains",
+      "from": "ps1-boundary-0001",
+      "to": "ps1-outcome-0002"
+    },
+    {
+      "id": "ps1-edge-0012",
+      "type": "derived_from",
+      "from": "ps1-outcome-0001",
+      "to": "ps1-equation-0001"
+    },
+    {
+      "id": "ps1-edge-0013",
+      "type": "supports",
+      "from": "ps1-source-0001",
+      "to": "ps1-rq-0002"
+    },
+    {
+      "id": "ps1-edge-0014",
+      "type": "supports",
+      "from": "ps1-source-0002",
+      "to": "ps1-measurement-0002"
+    },
+    {
+      "id": "ps1-edge-0015",
+      "type": "supports",
+      "from": "ps1-source-0003",
+      "to": "ps1-variable-0001"
+    },
+    {
+      "id": "ps1-edge-0016",
+      "type": "appears_in",
+      "from": "ps1-rq-0002",
+      "to": "ps1-doc-0001"
+    },
+    {
+      "id": "ps1-edge-0017",
+      "type": "appears_in",
+      "from": "ps1-variable-0001",
+      "to": "ps1-doc-0001"
+    },
+    {
+      "id": "ps1-edge-0018",
+      "type": "appears_in",
+      "from": "ps1-outcome-0001",
+      "to": "ps1-doc-0002"
+    },
+    {
+      "id": "ps1-edge-0019",
+      "type": "appears_in",
+      "from": "ps1-outcome-0002",
+      "to": "ps1-doc-0002"
+    }
+  ]
+}
