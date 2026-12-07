@@ -21,8 +21,8 @@
 // Fractions are forced to display style so numerator and denominator are not compressed.
 #show math.equation: set text(font: "New Computer Modern Math", size: 12.056pt)
 #show math.frac: it => math.display(it)
-#set par(justify: false, leading: 0em, spacing: 0.65em, first-line-indent: 1.15em)
-#set heading(numbering: none)
+#set par(justify: false, leading: 0.15em, spacing: 0.65em, first-line-indent: 1.15em)
+#set heading(numbering: none, above: 0.7em, below: 0.5em)
 #show heading.where(level: 1): set text(size: 12pt, weight: "bold")
 #show heading.where(level: 2): set text(size: 12pt, weight: "bold")
 #show heading.where(level: 3): set text(size: 12pt, weight: "bold", style: "italic")
@@ -413,7 +413,7 @@ Oil from households, unrelated restaurants, engine-oil sources, mineral-oil sour
 === Feedstock Properties to Be Characterized
 
 #table(
-  columns: (0.9fr, 1.1fr, 2fr),
+  columns: (0.9fr, 1.3fr, 1.8fr),
   table.header(repeat: true, [*Property*], [*Purpose in the experiment*], [*Proposed measurement approach*]),
   [Density at the actual pump-inlet temperature and each candidate treatment temperature (if distinct)], [Converts gravimetric fuel mass flow to volumetric flow for pump sizing and actual-temperature shear-rate, Reynolds-number, and hydraulic calculations.], [Use a calibrated pycnometer in a temperature-controlled bath or a validated temperature-controlled density meter at the actual pump-inlet temperature and each candidate treatment temperature. If the pump-inlet temperature coincides with a treatment temperature, do not duplicate the point. Record sample temperature, calibration, repeatability, and uncertainty; do not substitute ambient-temperature density.],
   [Apparent dynamic viscosity versus shear rate at T1–T3 and actual pump-inlet temperature if distinct], [Establishes the WCO flow curve and temperature dependence relevant to pump, line, filter, and atomizer operation; the pump-inlet point supports pump sizing while T1–T3 inform feasible treatment levels.], [Use temperature-controlled steady-shear rotational rheometry in controlled-rate mode with coaxial-cylinder/concentric-cylinder (cup-and-bob) geometry under ISO 3219-2:2021 and ISO 3219-3:2026 guidance. After a documented pre-shear/rest sequence, run log-spaced increasing/decreasing shear-rate sweeps. Record torque, stress, geometry/gap, rpm, shear rate, apparent viscosity, actual sample temperature, conditioning, repeatability, and calibration. The provider must establish the upper valid laminar shear-rate limit at each temperature; do not substitute a single-speed spindle or unvalidated geometry.],
