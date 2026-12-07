@@ -79,10 +79,10 @@
   ).height
   // Construct the complete finite candidate set without mutable state.
   let grid_candidates = if column-count == 2 {
-    range(10, 91, 2).map(first => (first, 100 - first))
+    range(10, 91, step: 2).map(first => (first, 100 - first))
   } else {
-    range(10, 81, 2).map(first =>
-      range(10, 91 - first, 2).map(second =>
+    range(10, 81, step: 2).map(first =>
+      range(10, 91 - first, step: 2).map(second =>
         (first, second, 100 - first - second)
       )
     ).flatten()
