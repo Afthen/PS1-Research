@@ -7,6 +7,7 @@
   fill: rgb("#0B1220"),
 )
 #set text(font: "Libertinus Serif", size: 15pt, fill: rgb("#E8EEF7"), lang: "en")
+#show math.equation: set text(size: 14pt)
 #set par(leading: 0.78em, spacing: 0.5em)
 #set heading(numbering: none)
 
@@ -265,7 +266,7 @@
     #card("Complete input boundary", [
       #strong[System-input-to-shaft efficiency]
 
-      $eta_"sys" = P_b / (sum_j dot(m)_(f,j) "LHV"_j + sum_k P_("aux,k") + dot(Q)_"ext")$
+      $eta_"sys" = P_b / dot(E)_"in"$
 
       Include every steady-state fuel, included auxiliary real electrical power, and external thermal input crossing the boundary.
     ])
