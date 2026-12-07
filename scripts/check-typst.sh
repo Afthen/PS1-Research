@@ -6,6 +6,10 @@ repo_root="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 output_root="${TYPST_OUTPUT_DIR:-${RUNNER_TEMP:-${TMPDIR:-/tmp}}/ps1-research-typst}"
 
 python3 "$repo_root/scripts/generate-coursework.py" --source "$repo_root/manuscript/revised_proposal.typ" --gantt-template "$repo_root/coursework/gantt.typ" --activity3-template "$repo_root/coursework/templates/activity-3-prototype-validation.md.in" --schedule "$repo_root/coursework/schedule.json" --research-contract "$repo_root/research/research-contract.typ" --output-dir "$repo_root/build/coursework" --source-commit "${GITHUB_SHA:-local}"
+
+# The RQ2 pilot fixtures are shared by Python tooling and Typst; verify both with the standard-library JSON parser.
+python3 -m json.tool "$repo_root/quality/fixtures/rq2-domain-model.json" > /dev/null
+python3 -m json.tool "$repo_root/quality/fixtures/rq2-invalid-cases.json" > /dev/null
 # Fail if the generated Gantt still contains an unresolved source/template token.
 if grep -Eq '__[A-Z_]+__' "$repo_root/build/coursework/activity-1-gantt.typ"; then
   echo "::error::Generated Gantt contains an unresolved template token."
