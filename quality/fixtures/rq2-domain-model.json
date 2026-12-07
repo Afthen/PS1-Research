@@ -35,7 +35,7 @@
         }
       ],
       "attributes": {
-        "text": "How do the three measured atomizer-inlet temperatures change the power-versus-load map and maximum sustained power?",
+        "text": "How do the three measured atomizer-inlet WCO temperature levels change the shaft-power-versus-brake-load performance map and maximum sustained brake/shaft power over the same prescribed load sweep within the verified safe continuous operating envelope?",
         "scope": "one characterized raw-WCO batch; tested apparatus and approved operating envelope only"
       },
       "lifecycle_status": "proposed",
@@ -523,9 +523,9 @@
       "lifecycle_status": "proposed",
       "provenance": [
         {
-          "kind": "researcher_authored",
-          "source_ref": "manuscript/revised_proposal.typ#Objectives-of-the-Study",
-          "source_blob": "dbeb8ad54197a5c5f59bc172ea133c504a5dee82"
+          "kind": "agent_proposal",
+          "source_ref": "quality/research-domain-model-spec.md#pilot-boundary",
+          "source_blob": "725a33dbcf26d0ea81254fc0323026fd78e45412"
         }
       ]
     },
@@ -537,9 +537,9 @@
       "lifecycle_status": "proposed",
       "provenance": [
         {
-          "kind": "researcher_authored",
-          "source_ref": "manuscript/revised_proposal.typ#Objectives-of-the-Study",
-          "source_blob": "dbeb8ad54197a5c5f59bc172ea133c504a5dee82"
+          "kind": "agent_proposal",
+          "source_ref": "quality/research-domain-model-spec.md#pilot-boundary",
+          "source_blob": "725a33dbcf26d0ea81254fc0323026fd78e45412"
         }
       ]
     },
