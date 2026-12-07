@@ -83,7 +83,7 @@
         "target": "nodes",
         "match_id": "ps1-project-0001",
         "field": "parent_id",
-        "value": "ps1-objective-0002-04",
+        "value": "ps1-objective-0004",
         "also_mutate": {
           "target": "nodes",
           "match_id": "ps1-objective-0002-04",
@@ -98,7 +98,7 @@
       "invariant": "knowledge_state_supported_by_provenance",
       "mutation": {
         "target": "nodes",
-        "match_id": "ps1-source-0001",
+        "match_id": "ps1-source-0002",
         "field": "knowledge_status",
         "value": "verified",
         "also_set": {
