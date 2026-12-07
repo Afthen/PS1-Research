@@ -47,7 +47,12 @@ def render_activity2(cover_blocks: list[tuple[str, str]]) -> str:
     submitter_index = next((i for i, (_options, raw) in enumerate(cover_blocks) if " ".join(raw.split()) == "Submitted by:"), None)
     if submitter_index is None:
         raise SystemExit("Could not locate the manuscript's Submitted by roster.")
-    names = [" ".join(raw.split()) for _options, raw in cover_blocks[submitter_index + 1:] if " ".join(raw.split()) and not " ".join(raw.split()).startswith("December ")]
+    roster_parts = [" ".join(raw.split()) for _options, raw in cover_blocks[submitter_index + 1:] if " ".join(raw.split()) and not " ".join(raw.split()).startswith("December ")]
+    # The cover roster is a two-column Typst table: surname cell, then given-name cell.
+    if len(roster_parts) == 8:
+        names = [f"{roster_parts[i]} {roster_parts[i + 1]}" for i in range(0, 8, 2)]
+    else:
+        names = roster_parts
     if len(names) != 4 or not any("Malgapo" in name for name in names):
         raise SystemExit(f"Expected exactly four manuscript authors including Malgapo; found {names}.")
     leader = next(name for name in names if "Malgapo" in name)
