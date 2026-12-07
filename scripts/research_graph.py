@@ -27,9 +27,14 @@ def _diagnostic(code: str, message: str, path: str, entity_id: str | None = None
     return item
 
 
+def _reject_json_constant(value: str) -> None:
+    raise ValueError(f"Non-standard JSON constant {value!r} is not permitted.")
+
+
 def load_json(path: str | Path) -> Any:
+    """Load strict JSON; reject JavaScript NaN/Infinity extensions."""
     with Path(path).open("r", encoding="utf-8") as stream:
-        return json.load(stream)
+        return json.load(stream, parse_constant=_reject_json_constant)
 
 
 def _is_nonempty_string(value: Any) -> bool:
@@ -357,49 +362,93 @@ def impact_report(
     schema: dict[str, Any],
     changed_ids: list[str],
 ) -> dict[str, Any]:
-    """Return deterministic dependents reachable through contract-declared impact edges."""
-    nodes = graph.get("nodes", [])
-    edges = graph.get("edges", [])
-    node_ids = {node.get("id") for node in nodes if isinstance(node, dict)}
+    """Return deterministic dependents and the declared edge path for each impact."""
+    if not isinstance(graph, dict):
+        raise ValueError("Graph document must be an object.")
+    nodes = graph.get("nodes")
+    edges = graph.get("edges")
+    if not isinstance(nodes, list) or not isinstance(edges, list):
+        raise ValueError("Graph nodes and edges must both be arrays.")
+    if not isinstance(changed_ids, list) or any(not _is_nonempty_string(item) for item in changed_ids):
+        raise ValueError("changed_ids must be a list of non-empty node IDs.")
+
+    node_ids = {
+        node.get("id") for node in nodes
+        if isinstance(node, dict) and _is_nonempty_string(node.get("id"))
+    }
     missing = sorted(set(changed_ids) - node_ids)
     if missing:
         raise ValueError("Unknown changed node ID(s): " + ", ".join(missing))
 
-    adjacency: dict[str, set[str]] = {node_id: set() for node_id in node_ids}
+    adjacency: dict[str, list[tuple[str, dict[str, Any]]]] = {
+        node_id: [] for node_id in node_ids
+    }
     rules = schema.get("relationship_types", {})
+    if not isinstance(rules, dict):
+        raise ValueError("Schema relationship_types must be an object.")
+
     for edge in edges:
         if not isinstance(edge, dict):
             continue
-        rule = rules.get(edge.get("type"), {})
-        if not rule.get("impact"):
+        relation = edge.get("type")
+        rule = rules.get(relation, {}) if isinstance(relation, str) else {}
+        if not isinstance(rule, dict) or not rule.get("impact"):
             continue
         dependent = edge.get("from")
         prerequisite = edge.get("to")
         if dependent in node_ids and prerequisite in node_ids:
-            adjacency[prerequisite].add(dependent)
+            adjacency[prerequisite].append((dependent, edge))
 
-    depth: dict[str, int] = {}
-    queue = deque(sorted(set(changed_ids)))
-    visited = set(queue)
-    for node_id in queue:
-        depth[node_id] = 0
+    for items in adjacency.values():
+        items.sort(key=lambda item: (
+            item[0],
+            str(item[1].get("type", "")),
+            str(item[1].get("id", "")),
+        ))
+
+    roots = sorted(set(changed_ids))
+    queue = deque(roots)
+    routes: dict[str, dict[str, Any]] = {
+        node_id: {"root_id": node_id, "path": []} for node_id in roots
+    }
     while queue:
         current = queue.popleft()
-        for dependent in sorted(adjacency[current]):
-            if dependent not in visited:
-                visited.add(dependent)
-                depth[dependent] = depth[current] + 1
-                queue.append(dependent)
+        current_route = routes[current]
+        for dependent, edge in adjacency[current]:
+            if dependent in routes:
+                continue
+            step = {
+                "edge_id": edge.get("id"),
+                "relationship_type": edge.get("type"),
+                "edge_from": edge.get("from"),
+                "edge_to": edge.get("to"),
+                "traversal_from": current,
+                "traversal_to": dependent,
+            }
+            routes[dependent] = {
+                "root_id": current_route["root_id"],
+                "path": [*current_route["path"], step],
+            }
+            queue.append(dependent)
 
-    dependents = [
-        {"id": node_id, "depth": depth[node_id]}
-        for node_id in sorted(depth, key=lambda item: (depth[item], item))
-        if depth[node_id] > 0
-    ]
+    dependents = []
+    for node_id in sorted(
+        (item for item in routes if item not in roots),
+        key=lambda item: (len(routes[item]["path"]), item),
+    ):
+        route = routes[node_id]
+        dependents.append({
+            "id": node_id,
+            "depth": len(route["path"]),
+            "root_id": route["root_id"],
+            "path": route["path"],
+        })
+
     return {
-        "changed_ids": sorted(set(changed_ids)),
+        "changed_ids": roots,
         "dependents": dependents,
         "relationship_types": sorted(
-            name for name, rule in rules.items() if rule.get("impact")
+            name for name, rule in rules.items()
+            if isinstance(rule, dict) and rule.get("impact")
         ),
     }
