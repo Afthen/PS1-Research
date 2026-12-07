@@ -25,11 +25,10 @@
 
 ## Historical branch-head inventory (preserved heads and dated dispositions)
 
-| `coursework/grouped-pdf-submissions` | `be2e727ceb06099a431b6e5bbf484b595b613e9c` | Superseded temporary work ref associated with closed PR #102; deleted by the owner after direct authorization, following PR #114 integration. No longer live. |
-| `docs/recursive-plan-hierarchy` | `1e3ebd484a77f8258d12c00feb3791c9b06f7481` | Superseded temporary documentation ref; deleted by the owner after direct authorization, following PR #114 integration. No longer live. |
-
 | Branch | Exact preserved head | Current disposition |
 |---|---|---|
+| `coursework/grouped-pdf-submissions` | `be2e727ceb06099a431b6e5bbf484b595b613e9c` | Superseded temporary work ref associated with closed PR #102; deleted by the owner after direct authorization, following PR #114 integration. No longer live. |
+| `docs/recursive-plan-hierarchy` | `1e3ebd484a77f8258d12c00feb3791c9b06f7481` | Superseded temporary documentation ref; deleted by the owner after direct authorization, following PR #114 integration. No longer live. |
 | `main` | `b3a46f75c77530e7f9a0d4a174b2974be8d7b4b7` | Main head at the earlier branch audit; subsequently advanced through later integrations. See the live-ref inventory above for the current head. |
 | `docs/post-merge-state-reconciliation` | `f16d718b26aa4f96097f8560854a62b5f0f3edfd` | Merged via PR #87 at `d382a8c491cf84136964bede4b8c5ef992ec073b`; its temporary ref has since been retired. |
 
