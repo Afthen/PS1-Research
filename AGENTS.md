@@ -94,6 +94,15 @@ The canonical live work queue is the branch-independent GitHub Issue **[WORK QUE
 - Release the slot when the candidate is merged, closed/withdrawn, or explicitly returned to focused/queued/draft/blocked work. Record `merged` or `withdrawn` when terminal; do not erase historical rows. No successor is promoted automatically.
 - Queue designation is not approval to merge, push to the default branch, enable auto-merge, change workflows/rules/settings/permissions, alter standing approvals, or perform external actions. I-10 remains controlling and requires its own direct owner authorization.
 
+### Candidate-plan lifecycle and integration history
+
+- Every independently mergeable candidate has exactly one root `[MASTER PLAN]` issue under M-05. Candidate roots have no structural project-wide parent; workstream/task issues may reference them non-owningly.
+- When a candidate is merged or withdrawn, reconcile its exit criteria against the PR/commit/check evidence, then close its Master Plan. Keep the closed issue as archival provenance; do not leave completed candidate plans open or delete them.
+- Issue #47 is both the sole live integration queue and the separate append-only integration-history ledger. The queue's active-slot/current-candidate fields are mutable current state; the history section records material transitions only.
+- **Diff-first, append-second:** before recording a transition, compare actual GitHub state with the latest ledger entry. Append one concise line only when a material state change occurred (candidate/PR creation, active-slot selection/release, merge/withdrawal, material blocker, or significant verification result). Prefer links to the candidate Master Plan, PR, commit, and check; keep details in those records.
+- No-op checks produce no entry. Do not duplicate an existing transition or rewrite old entries to appear current. Append a correction that points to the superseded entry if a prior line was wrong. Preserve chronology and never silently erase a resolved decision or failed path.
+- Do not mirror this history in README, PROJECT_CONTEXT, lifecycle files, or dashboards. They may link to #47 and summarize stable current state only.
+
 ### Verification and maintenance
 
 Before and after each queue transition, fetch the current queue body, apply a minimal in-place edit, then re-fetch and verify that (1) the global field names zero or one candidate, (2) at most one row is `active-integration`, (3) that row matches the global field, and (4) its branch/base/head and status are consistent with the actual GitHub branch and PR. Check for new owner instructions before final integration or merge activity. Do not change the owner-edited-only Standing Approvals section as part of queue maintenance.
