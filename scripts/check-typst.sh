@@ -7,10 +7,12 @@ output_root="${TYPST_OUTPUT_DIR:-${RUNNER_TEMP:-${TMPDIR:-/tmp}}/ps1-research-ty
 
 python3 "$repo_root/scripts/generate-coursework.py" --source "$repo_root/manuscript/revised_proposal.typ" --gantt-template "$repo_root/coursework/gantt.typ" --activity3-template "$repo_root/coursework/templates/activity-3-prototype-validation.md.in" --schedule "$repo_root/coursework/schedule.json" --research-contract "$repo_root/research/research-contract.typ" --output-dir "$repo_root/build/coursework" --source-commit "${GITHUB_SHA:-local}"
 # Fail if the generated Gantt still contains an unresolved source/template token.
-if grep -Eq '__[A-Z_]+__' "$repo_root/build/coursework/gantt.typ"; then
+if grep -Eq '__[A-Z_]+__' "$repo_root/build/coursework/activity-1-gantt.typ"; then
   echo "::error::Generated Gantt contains an unresolved template token."
   exit 1
 fi
+rm -rf "$output_root/coursework"
+mkdir -p "$output_root/coursework"
 
 mapfile -d '' sources < <(
   find "$repo_root" -type f -name '*.typ' \
@@ -48,7 +50,7 @@ done
 
 contract_file="$repo_root/research/research-contract.typ"
 for required_fact in feedstock_scope independent_variable primary_outcome secondary_outcome input_boundary budget_ceiling base_case_target; do
-if grep -Eq '^(#{1,6} |[*][*]|> )' "$roles_file" "$activity3_file"; then
+  if ! grep -Eq "^#let $required_fact = " "$contract_file"; then
     echo "::error::Shared research contract is missing $required_fact."
     exit 1
   fi
