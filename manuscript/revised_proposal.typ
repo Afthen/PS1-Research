@@ -9,18 +9,18 @@
 #set page(
   paper: "a4",
   margin: 20mm,
-  numbering: "1",
+  numbering: none,
   header: context align(right)[#text(size: 12pt, fill: luma(100))[PROJECT STUDY 1 | REVISED PROPOSAL]],
-  footer: context align(center)[#text(size: 12pt)[#counter(page).display("1")]],
+  footer: none,
 )
-// Establish the intended face and size before measuring its capital-I cap height.
+// Establish the intended face and size before measuring the capital-O word-space width.
 #set text(font: "Arial", size: 12pt, lang: "en", hyphenate: false, top-edge: "ascender", bottom-edge: "descender")
 // Typst set-rule arguments cannot consume contextual content directly. Measure in the
 // document show-rule context, then apply the resulting absolute length to the document.
 #show: document => context {
-  let cap_i_height = measure(text(top-edge: "cap-height", bottom-edge: "baseline")[I]).height
-  assert(cap_i_height > 0pt, message: "Capital-I word-spacing measurement must be positive.")
-  set text(spacing: cap_i_height)
+  let capital_o_width = measure(text()[O]).width
+  assert(capital_o_width > 0pt, message: "Capital-O word-spacing measurement must be positive.")
+  set text(spacing: capital_o_width)
   document
 }
 // Keep equation text at the same nominal 12 pt size as the Arial Narrow body font.
@@ -47,6 +47,7 @@
 
 #align(center)[
   #v(18mm)
+  #set par(leading: 1em)
   #text(size: 12pt, weight: "bold")[REPUBLIC OF THE PHILIPPINES] \
   #text(size: 12pt, weight: "bold")[EULOGIO “AMANG” RODRIGUEZ INSTITUTE OF SCIENCE AND TECHNOLOGY] \
   #text(size: 12pt)[Nagtahan, Sampaloc, Manila 1008] \
@@ -71,14 +72,22 @@
   #text(size: 12pt)[December 2026]
 ]
 #pagebreak()
+#set page(numbering: "i", footer: context align(center)[#text(size: 12pt)[#counter(page).display("i")]])
+#counter(page).update(1)
 
 #align(center)[#text(size: 12pt, weight: "bold")[ACKNOWLEDGMENT]]
 #v(8pt)
 The researchers gratefully acknowledge the guidance of their project adviser and the support of the College of Engineering faculty and staff during the preparation of this proposal. They also thank their families for their encouragement. Any external establishment, laboratory, or personnel who provide material or technical assistance during the study will be acknowledged in the final manuscript after their contributions are confirmed.
 #pagebreak()
 
-#outline(title: [TABLE OF CONTENTS], depth: 3, indent: 1em)
+#context {
+  let toc_word_space = measure(text(size: 10pt)[O]).width
+  set text(size: 10pt, spacing: toc_word_space)
+  outline(title: [TABLE OF CONTENTS], depth: 3, indent: 1em)
+}
 #pagebreak()
+#set page(numbering: "1", footer: context align(center)[#text(size: 12pt)[#counter(page).display("1")]])
+#counter(page).update(1)
 
 #align(center)[#heading(level: 1, numbering: none)[CHAPTER I: THE PROBLEM AND ITS BACKGROUND]]
 
@@ -254,7 +263,6 @@ The study will not include an electrical generator, grid connection, or electric
 
 *The wider community.* The work may contribute to discussion of responsible WCO management and secondary energy use. Direct community benefits, environmental improvements, or economic advantages will not be claimed from a laboratory-scale performance test alone.
 
-#pagebreak()
 == Definition of Terms
 
 #table(
@@ -345,7 +353,6 @@ International studies provide additional detail on atomization, burner design, s
 }
 #set text(size: 12pt)
 
-#pagebreak()
 === WCO Steam Production and Boiler Performance
 
 #{
@@ -798,7 +805,6 @@ Gad, M. S., Mahfouz, A., & Emara, A. (2021). Spray and combustion characteristic
 
 Gaitan, A. D. J. F., Pardilla, K. S., & Porras, A. M. B. (2024). *Pressurized used cooking oil stove* [Undergraduate thesis, Iloilo Science and Technology University]. ISAT U Library Catalogue. https://library.isatu.edu.ph/undergraduate-theses/
 
-#pagebreak()
 
 Gerhart, A. L., Hochstein, J. I., & Gerhart, P. M. (2020). *Munson, Young and Okiishi's fundamentals of fluid mechanics* (9th ed.). Wiley. https://www.wiley.com/en-us/Munson%2C%2BYoung%2Band%2BOkiishi%27s%2BFundamentals%2Bof%2BFluid%2BMechanics%2C%2B9th%2BEdition-p-9781119597308
 
