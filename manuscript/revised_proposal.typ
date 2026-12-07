@@ -79,7 +79,7 @@
       ),
       width: size.width,
     ).height,
-  )).height
+  ))).height
   // Construct the complete finite candidate set without mutable state.
   let grid_candidates = if column-count == 2 {
     range(10, 91, step: 2).map(first => (first, 100 - first))
