@@ -89,8 +89,9 @@
   let seed = range(0, column-count).map(column =>
     median(row-shares.map(row => row.at(column)))
   )
-  let normalized-seed = seed.map(share => share / total-of(seed))
   let minimum-share = 0.06
+  let bounded-seed = seed.map(share => calc.max(share, minimum-share))
+  let normalized-seed = bounded-seed.map(share => share / total-of(bounded-seed))
   let valid-weights = weights => {
     weights.all(weight => weight > 0 and weight >= minimum-share)
   }
