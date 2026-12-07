@@ -12,7 +12,7 @@
 - `typst-preview` is the generated-output branch, not a development source; its current exact head is `c88fd877f3cea94b2049ae77a31fc799b669960b`.
 - Eleven legacy development/documentation refs were retired after their heads were preserved through PR #73; their historical heads remain reachable in main ancestry. PRs #82, #84, #87, and #89 are merged. The temporary refs associated with #87/#89 are no longer live.
 - Two other temporary refs remain live and are not permanent development sources: `coursework/grouped-pdf-submissions` at `be2e727ceb06099a431b6e5bbf484b595b613e9c`, and `docs/recursive-plan-hierarchy` at `1e3ebd484a77f8258d12c00feb3791c9b06f7481`. Their work is superseded/integrated; deletion remains a separate I-10 owner-approval action and neither ref is deleted by this candidate.
-- PR #107 merged at `1bb3cd5c7cdbee5c23d889563025cb6b70322bf0`; PR #112 merged at `c0b10cc7b8d5c9a67e8ec21d0a1bd6ea42f434f0`. There are currently no open PRs, and queue #47 has no active integration candidate.
+- PR #107 merged at `1bb3cd5c7cdbee5c23d889563025cb6b70322bf0`; PR #112 merged at `c0b10cc7b8d5c9a67e8ec21d0a1bd6ea42f434f0`. Draft PR [#114](https://github.com/Afthen/PS1-Research/pull/114) is the only open PR; queue #47 has no active integration candidate.
 - `typst-preview` remains output-only and must not be merged into `main`. Main publication run [#47805499298](https://github.com/Afthen/PS1-Research/actions/runs/47805499298) compiled and published from source commit `1bb3cd5c7cdbee5c23d889563025cb6b70322bf0`; the later PR #112 change was Markdown-only and did not trigger Typst publication.
 
 ## Live ref inventory at this snapshot
@@ -28,8 +28,8 @@
 
 | Branch | Exact preserved head | Current disposition |
 |---|---|---|
-| `main` | `b3a46f75c77530e7f9a0d4a174b2974be8d7b4b7` | Sole permanent development source; current head at this audit. |
-| `docs/post-merge-state-reconciliation` | `f16d718b26aa4f96097f8560854a62b5f0f3edfd` | Merged via PR #87 at `d382a8c491cf84136964bede4b8c5ef992ec073b`; temporary ref retained pending cleanup. |
+| `main` | `b3a46f75c77530e7f9a0d4a174b2974be8d7b4b7` | Main head at the earlier branch audit; subsequently advanced through later integrations. See the live-ref inventory above for the current head. |
+| `docs/post-merge-state-reconciliation` | `f16d718b26aa4f96097f8560854a62b5f0f3edfd` | Merged via PR #87 at `d382a8c491cf84136964bede4b8c5ef992ec073b`; its temporary ref has since been retired. |
 
 | `research-hardening` | `753490bb1394fd19476c86b770b9208629811a78` | Legacy consolidation source; content migrated by PR #66; history retained in PR #73. Ref retired; exact head remains reachable in main ancestry. |
 | `defense-ready-chapters-123` | `e6fdb31e0610ec35c15b8da2c7da17e7a2273405` | Defense source integrated into prior lineage; history retained in PR #73. Ref retired; exact head remains reachable in main ancestry. |
@@ -55,7 +55,7 @@ PR #66 integrated 31 non-workflow paths from `research-hardening` into `main` at
 3. Preserve unique commit history in main ancestry before deleting legacy refs; PR #73 has now done so for the eleven named refs and the preview snapshot.
 4. `typst-preview` is an output channel, not a source branch. Do not hand-edit it or merge its generated PDF into the source tree.
 5. Do not interpret successful compilation/publication as visual review, institutional-format acceptance, technical validation, or physical safety approval.
-6. Remaining ref deletion is an administrative cleanup operation; it does not require another content migration or merge.
+6. Remaining ref deletion is an administrative cleanup operation; it does not require another content migration or merge, but each deletion still requires separate direct owner authorization under I-10.
 
 ## Remaining repository cleanup
 
