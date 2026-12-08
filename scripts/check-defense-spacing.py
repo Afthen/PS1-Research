@@ -163,8 +163,10 @@ def math_lines(pdf: Path, page_number: int) -> list[tuple[Line, float]]:
         ]
         sizes = set(matching)
         if sizes:
-            require(len(sizes) == 1, f"equation line has mixed math font sizes: {line.text!r}: {sorted(sizes)}")
-            output.append((line, next(iter(sizes))))
+            # Math subscripts/superscripts are intentionally reduced by the
+            # typesetting engine; the largest glyph span is the equation's
+            # nominal size and must match its connected prose role.
+            output.append((line, max(sizes)))
     return sorted(output, key=lambda item: item[0].y0)
 
 
