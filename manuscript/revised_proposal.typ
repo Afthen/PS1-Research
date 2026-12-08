@@ -82,8 +82,8 @@
       masthead-line([#text(size: 10pt, weight: "bold")[COLLEGE OF ENGINEERING]]),
     )
     let masthead-height = measure(school-masthead).height
-    let earist-logo-optical-offset = float(sys.inputs.at("earist-logo-optical-offset-ratio")) * masthead-height
-    let psme-logo-optical-offset = float(sys.inputs.at("psme-logo-optical-offset-ratio")) * masthead-height
+    let earist-logo-optical-offset = float(sys.inputs.at("earist-logo-optical-offset-pt")) * 1pt
+    let psme-logo-optical-offset = float(sys.inputs.at("psme-logo-optical-offset-pt")) * 1pt
     let earist-logo = image("../logos/earist.png", width: masthead-height, height: masthead-height, fit: "contain")
     let psme-logo = image("../logos/psme.jpg", width: masthead-height, height: masthead-height, fit: "contain")
     assert(measure(earist-logo).height == masthead-height, message: "EARIST logo height must match the measured masthead height.")
