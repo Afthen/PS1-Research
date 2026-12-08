@@ -363,7 +363,7 @@ def check_table_fixture(fixture: Path):
 
 def check_logo_source_contract(source: Path):
     text = source.read_text(encoding="utf-8")
-    require("columns: (1fr, auto, 1fr)" in text and "align: center" in text,
+    require("width: 100%" in text and "columns: (1fr, auto, 1fr)" in text and "align: center" in text,
             "cover logos and masthead must use equal side tracks around a centered masthead")
     require("height: masthead-height" in text and 'fit: "contain"' in text,
             "cover logos must preserve intrinsic proportions at the measured masthead height")
