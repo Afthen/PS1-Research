@@ -351,7 +351,7 @@ def horizontal_strokes(page, minimum_length=150.0):
     return [(x0, x1, y) for x0, x1, y in merged if x1 - x0 >= minimum_length]
 
 
-def check_rendered_geometry(pdf: Path, label: str, page_margin_pt: float):
+def check_rendered_geometry(pdf: Path, label: str, page_margin_pt: float = 0.0):
     document = fitz.open(pdf)
     require(document.page_count > 0, f"{label} has no rendered pages")
     total_long_strokes = 0
@@ -699,8 +699,8 @@ def main():
     )
     expect_failure(
         "overlapping rendered text lines",
-        lambda: check_no_line_collisions(read_pages(text_overlap_fixture)[0], "negative text-overlap fixture"),
-        "overlapping rendered lines",
+        lambda: check_no_line_collisions(read_pages(text_overlap_fixture)[0], "negative text-overlap fixture", text_overlap_fixture, 1),
+        "intersecting glyphs",
     )
 
     print(
