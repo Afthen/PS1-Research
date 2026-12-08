@@ -192,13 +192,14 @@ def check_semantic_spacing_fixture(pdf: Path) -> None:
     markers = (
         "WEAK_MAX_COLLAPSE_PASS",
         "BLOCK_MAX_COLLAPSE_PASS",
-        "HERO_8PT_LAYOUT_GAP_PASS",
+        "TEXT_TWO_STEP_FIBONACCI_GAP_PASS",
+        "MIXED_TEXT_MAX_COLLAPSE_PASS",
         "FOOTER_RULE_STROKE_AND_CLEARANCE_PASS",
         "DIVIDER_STROKE_AND_CLEARANCE_PASS",
     )
     missing = [marker for marker in markers if marker not in extracted]
     require(not missing, f"Typst-native layout fixture did not emit successful assertions: {missing}")
-    print("Typst-native fixture: weak/block max-collapse, hero gap, divider stroke, and footer-rule spacing passed.")
+    print("Typst-native fixture: weak/block max-collapse, two-step text gaps, divider stroke, and footer-rule spacing passed.")
 
 
 def check_slide_six_content(pdf: Path) -> None:
