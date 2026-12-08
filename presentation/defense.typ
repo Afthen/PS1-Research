@@ -72,6 +72,8 @@
   hero-line-leading: 0pt,
   hero-line-paragraph-spacing: 0pt,
   rule-stack-spacing: 0pt,
+  rule-above-layout: 3pt,
+  rule-below-layout: 15.5pt,
 )
 // Calibrated against rendered glyph ink: 10.5 pt additional Typst leading
 // produces an 8 pt visible body-line gap; 3.5 pt paragraph spacing produces
@@ -106,9 +108,9 @@
 #let rule-element() = stack(
   dir: ttb,
   spacing: spacing.rule-stack-spacing,
-  v(spacing.standard, weak: false),
+  v(spacing.rule-above-layout, weak: false),
   block(width: 100%, height: rule-strokes.primary)[#align(center + horizon)[#rule()]],
-  v(spacing.standard, weak: false),
+  v(spacing.rule-below-layout, weak: false),
 )
 #let foot(n, speaker) = [
   #line(length: 100%, stroke: rule-strokes.footer + muted)
