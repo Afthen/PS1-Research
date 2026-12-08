@@ -27,10 +27,7 @@
     row-gutter: 0.9em,
     inset: (x: 3pt, y: 5pt),
     align: left,
-    // Internal sentinel rows prevent Typst from repeating outer-edge rules at page fragments.
-    table.cell(colspan: 6, stroke: none, fill: none, inset: 0pt)[],
-    table.hline(y: 1, stroke: rule-stroke),
-    table.header(repeat: false, [*Activity / workstream*], [*Week 1*], [*Week 2*], [*Week 3*], [*Week 4*], [*Expected output*], table.hline(stroke: rule-stroke, position: bottom)),
+    table.header(repeat: false, table.hline(y: 0, stroke: rule-stroke), [*Activity / workstream*], [*Week 1*], [*Week 2*], [*Week 3*], [*Week 4*], [*Expected output*], table.hline(stroke: rule-stroke, position: bottom)),
     __TASK_ROWS__
     table.hline(stroke: rule-stroke),
     table.cell(colspan: 6, stroke: none, fill: none, inset: 0pt)[],
