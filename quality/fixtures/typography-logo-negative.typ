@@ -19,13 +19,14 @@
   let psme-logo = image("../../logos/psme.jpg", height: masthead-height, fit: "contain")
   assert(measure(earist-logo).height == masthead-height, message: "EARIST logo height must match the measured masthead height.")
   assert(measure(psme-logo).height == masthead-height, message: "PSME logo height must match the measured masthead height.")
-  grid(
-    width: 100%,
-    columns: (1fr, auto, 1fr),
+  block(width: 100%)[
+    #grid(
+      columns: (1fr, auto, 1fr),
     gutter: 0.6em,
     align: center,
     [#align(right)[#earist-logo]],
     [#school-masthead],
-    [#align(left)[#move(dy: 8pt)[#psme-logo]]],
-  )
+      [#align(left)[#move(dy: 8pt)[#psme-logo]]],
+    )
+  ]
 }
