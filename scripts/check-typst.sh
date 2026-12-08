@@ -105,7 +105,9 @@ for required in \
   coursework/chapter-ii.pdf \
   coursework/chapter-iii.pdf \
   quality/fixtures/typography-regression.pdf \
-  quality/fixtures/typography-tables.pdf; do
+  quality/fixtures/typography-tables.pdf \
+  quality/fixtures/typography-table-negative.pdf \
+  quality/fixtures/typography-logo-negative.pdf; do
   test -s "$output_root/$required" || { echo "::error::Missing or empty required build output: $required"; exit 1; }
 done
 
@@ -116,6 +118,6 @@ if find "$output_root/coursework" -maxdepth 1 -type f -name '*.md' | grep -q .; 
   exit 1
 fi
 
-python3 "$repo_root/scripts/check-typography.py" "$output_root/manuscript/revised_proposal.pdf" "$output_root/coursework/chapter-iii.pdf" "$output_root/quality/fixtures/typography-regression.pdf" "$output_root/quality/fixtures/typography-tables.pdf"
+python3 "$repo_root/scripts/check-typography.py" "$output_root/manuscript/revised_proposal.pdf" "$output_root/coursework/chapter-iii.pdf" "$output_root/quality/fixtures/typography-regression.pdf" "$output_root/quality/fixtures/typography-tables.pdf" "$output_root/quality/fixtures/typography-table-negative.pdf" "$output_root/quality/fixtures/typography-logo-negative.pdf"
 
 echo "All manuscript, presentation, and seven grouped source-derived coursework PDFs were produced successfully."
