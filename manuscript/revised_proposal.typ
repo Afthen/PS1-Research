@@ -5,10 +5,46 @@
 // Visual/layout review authorized by the researcher on 7 December 2026; keep subsequent edits typographic and evidence-based.
 // Owner typography direction (8 December 2026): 12 pt ordinary manuscript text; default word spacing; 0.5 em leading and paragraph spacing; 2 em first-line indent and post-table spacing. The cover masthead is a deliberate 10 pt bold local exception; the table of contents also uses 10 pt.
 #import "../research/research-contract.typ": feedstock_scope, independent_variable, primary_outcome, secondary_outcome, input_boundary, no_generator_scope, expander_candidate, expander_alternative
-#import "/manuscript/typography.typ": measured-table
+#import "/manuscript/typography.typ": measured-table, table-default-column-gutter, table-default-row-gutter
 #import "/manuscript/figures/proposed-system-schematic.typ": proposed-system-schematic
 
 #let page-margin = 20mm
+
+#let body-text-size = 12pt
+#let body-leading = 0.5em
+#let body-paragraph-spacing = 0.5em
+#let body-first-line-indent = 2em
+#let heading-paragraph-indent = 0pt
+#let heading-block-above = 2em
+#let heading-block-below = 0.75em
+#let chapter-heading-block-below = 1em
+#let table-figure-above = 1.5em
+#let figure-caption-below = 1em
+#let list-indent = 2em
+#let list-body-indent = 0.5em
+#let cover-top-space = 18mm
+#let cover-masthead-font-size = 10pt
+#let cover-masthead-line-height = 14pt
+#let cover-masthead-stack-spacing = 0pt
+#let cover-logo-column-gutter = 0.6em
+#let cover-title-gap = 25mm
+#let cover-title-leading = 16pt
+#let cover-subtitle-gap = 12mm
+#let cover-submission-gap = 16mm
+#let cover-label-gap = 2mm
+#let cover-author-gap = 8mm
+#let cover-author-column-gutter = 0.5em
+#let cover-author-row-gutter = 2pt
+#let cover-author-cell-inset = 0.25em
+#let acknowledgment-heading-gap = 8pt
+#let outline-text-size = 10pt
+#let outline-indent = 1em
+#let definition-table-row-gutter = 0.25em
+#let definition-table-gap = 0.35em
+#let section-table-gap = 0.5em
+#let reference-leading = 0.5em
+#let reference-paragraph-spacing = 0.5em
+#let reference-hanging-indent = 2em
 #set page(
   paper: "a4",
   margin: page-margin,
@@ -19,23 +55,23 @@
 // Owner typography specification: normal font word spacing, 12 pt ordinary text,
 // 0.5 em leading and paragraph spacing, 2 em first-line indentation. The cover
 // masthead and table of contents are explicit 10 pt local exceptions.
-#set text(font: "Arial", size: 12pt, lang: "en", hyphenate: false, top-edge: "ascender", bottom-edge: "descender")
+#set text(font: "Arial", size: body-text-size, lang: "en", hyphenate: false, top-edge: "ascender", bottom-edge: "descender")
 #set par(
   justify: true,
-  leading: 0.5em,
-  spacing: 0.5em,
-  first-line-indent: (amount: 2em, all: true),
+  leading: body-leading,
+  spacing: body-paragraph-spacing,
+  first-line-indent: (amount: body-first-line-indent, all: true),
 )
 // Paragraph-to-heading spacing is 2 em; heading-to-paragraph spacing is 0.5 em.
 // Chapter headings leave 1 em before their first section heading.
-#show heading: set par(first-line-indent: 0pt)
-#show heading: set block(above: 2em, below: 0.75em)
-#show heading.where(level: 1): set block(above: 2em, below: 1em)
+#show heading: set par(first-line-indent: heading-paragraph-indent)
+#show heading: set block(above: heading-block-above, below: heading-block-below)
+#show heading.where(level: 1): set block(above: heading-block-above, below: chapter-heading-block-below)
 // Keep equation text at the same nominal 12 pt size as the body font.
 #show math.equation: set text(font: "New Computer Modern Math", size: 12pt)
 #set heading(numbering: none)
-#show figure.where(kind: table): set block(above: 1.5em, breakable: true, below: 1em)
-#show figure.where(kind: image): set block(below: 1em)
+#show figure.where(kind: table): set block(above: table-figure-above, breakable: true, below: figure-caption-below)
+#show figure.where(kind: image): set block(below: figure-caption-below)
 #show figure.caption: set par(first-line-indent: 0pt)
 #show heading.where(level: 1): set text(size: 12pt, weight: "bold")
 #show heading.where(level: 2): set text(size: 12pt, weight: "bold")
@@ -48,17 +84,17 @@
   inset: (x: 0pt, y: 0pt),
   align: left,
 )
-// Keep each table row intact across page breaks; repeated headers identify continuations.
+// Keep each table row intact across page breaks. Headers appear once; continuation pages carry data rows only.
 #set table.cell(breakable: false)
 
 // Delegate table track sizing to Typst's native intrinsic auto layout.
 // An integer column count requests content-sized tracks; Typst resolves their
 // widths together against the available table width instead of a custom search.
-#set list(marker: "–", indent: 2em, body-indent: 0.5em)
-#set enum(numbering: "1.", indent: 2em, body-indent: 0.5em)
+#set list(marker: "–", indent: list-indent, body-indent: list-body-indent)
+#set enum(numbering: "1.", indent: list-indent, body-indent: list-body-indent)
 
 #align(center)[
-  #v(18mm)
+  #v(cover-top-space)
   #set par(first-line-indent: 0pt)
   // The four-line school masthead defines the logo frame height. Both source
   // marks are cropped by cover-fitting them into aspect-ratio frames, removing
@@ -71,12 +107,12 @@
     set smartquote(enabled: false)
     let masthead-line = body => box(
       width: 100%,
-      height: 14pt,
+      height: cover-masthead-line-height,
     )[#align(horizon + center)[#body]]
     let school-masthead = stack(
       dir: ttb,
       spacing: 0pt,
-      masthead-line([#text(size: 10pt, weight: "bold")[REPUBLIC OF THE PHILIPPINES]]),
+      masthead-line([#text(size: cover-masthead-font-size, weight: "bold")[REPUBLIC OF THE PHILIPPINES]]),
       masthead-line([#text(size: 10pt, weight: "bold")[EULOGIO "AMANG" RODRIGUEZ INSTITUTE OF SCIENCE AND TECHNOLOGY]]),
       masthead-line([#text(size: 10pt, weight: "bold")[Nagtahan, Sampaloc, Manila 1008]]),
       masthead-line([#text(size: 10pt, weight: "bold")[COLLEGE OF ENGINEERING]]),
@@ -95,7 +131,7 @@
       #block(width: 100% - 2 * page-margin)[
         #grid(
           columns: (1fr, auto, 1fr),
-          gutter: 0.6em,
+          gutter: cover-logo-column-gutter,
           align: horizon + center,
           [#align(right)[#move(dy: -earist-logo-optical-offset)[#earist-logo]]],
           [#school-masthead],
@@ -104,32 +140,32 @@
       ]
     ]
   }
-  #v(25mm)
+  #v(cover-title-gap)
   // Use a paragraph block, not an inline text box: wrapped bold lines
   // must inherit the paragraph's full font metrics and baseline leading.
   #block(width: 100%)[
     #set text(size: 12pt, weight: "bold", hyphenate: false)
-    #set par(justify: false, leading: 16pt, spacing: 0pt, first-line-indent: 0pt)
+    #set par(justify: false, leading: cover-title-leading, spacing: 0pt, first-line-indent: 0pt)
     DESIGN, FABRICATION, AND EXPERIMENTAL EVALUATION OF AN INTEGRATED WASTE COOKING OIL-FIRED BOILER–STEAM-EXPANDER SYSTEM: EFFECT OF ATOMIZER-INLET WCO TEMPERATURE ON SHAFT POWER
   ]
-  #v(12mm)
+  #v(cover-subtitle-gap)
   #text(size: 12pt)[A Project Study 1 Proposal]
   #parbreak()
   #text(size: 12pt)[In Partial Fulfillment of the Requirements for the Course Project Study 1]
-  #v(16mm)
+  #v(cover-submission-gap)
   #text(size: 12pt, weight: "bold")[Submitted to:]
-  #v(2mm)
+  #v(cover-label-gap)
   #text(size: 12pt)[Engr. Mark Nino Javier]
-  #v(8mm)
+  #v(cover-author-gap)
   #text(size: 12pt, weight: "bold")[Submitted by:]
   #v(2mm)
   #context {
     table(
       columns: (auto, auto),
       align: (right, left),
-      column-gutter: 0.5em,
-      row-gutter: 2pt,
-      inset: (top: 0.25em, bottom: 0.25em),
+      column-gutter: cover-author-column-gutter,
+      row-gutter: cover-author-row-gutter,
+      inset: (top: cover-author-cell-inset, bottom: cover-author-cell-inset),
       stroke: none,
       [#align(right)[#text(size: 12pt)[Barotilla,]]], [#align(left)[#text(size: 12pt)[Mark Neil C.]]],
       [#align(right)[#text(size: 12pt)[Dangka,]]], [#align(left)[#text(size: 12pt)[Iman E.]]],
@@ -146,13 +182,13 @@
 
 #align(center)[#set par(first-line-indent: 0pt)
 #text(size: 12pt, weight: "bold")[ACKNOWLEDGMENT]]
-#v(8pt)
+#v(acknowledgment-heading-gap)
 The researchers gratefully acknowledge the guidance of their project adviser and the support of the College of Engineering faculty and staff during the preparation of this proposal. They also thank their families for their encouragement. Any external establishment, laboratory, or personnel who provide material or technical assistance during the study will be acknowledged in the final manuscript after their contributions are confirmed.
 #pagebreak()
 
-#outline(title: [TABLE OF CONTENTS], depth: 3, indent: 1em)
+#set text(size: outline-text-size)\n#outline(title: [TABLE OF CONTENTS], depth: 3, indent: outline-indent)\n#set text(size: body-text-size)
 #pagebreak()
-#outline(target: figure.where(kind: image), title: [LIST OF FIGURES], indent: 1em)
+#outline(target: figure.where(kind: image), title: [LIST OF FIGURES], indent: outline-indent)
 #pagebreak()
 #outline(target: figure.where(kind: table), title: [LIST OF TABLES], indent: 1em)
 #pagebreak()
@@ -299,7 +335,7 @@ The study will not include an electrical generator, grid connection, or electric
   measured-table(
   column-count: 2,
   column-widths: (0.8fr, 2.2fr),
-  row-gutter: 0.25em,
+  row-gutter: definition-table-row-gutter,
   table.header( [*Term*], [*Operational definition in this study*]),
   [Auxiliary power input], [Measured real electrical power consumed by supporting equipment included within the declared system boundary, such as the preheater, blower, fuel/feedwater pumps, cooling-water pump or condenser fan if used, ignition, and controls.],
   [Brake/shaft power], [Mechanical power available at the steam-expander shaft before any electrical generator, calculated from measured torque and rotational speed.],
@@ -315,7 +351,7 @@ The study will not include an electrical generator, grid connection, or electric
   ),
   kind: table,
   placement: none,
-  gap: 0.35em,
+  gap: definition-table-gap,
   caption: [Operational definitions of key terms used in the study.],
 )
 
@@ -488,7 +524,7 @@ Oil from households, unrelated restaurants, engine-oil sources, mineral-oil sour
 6. *Characterization.* Determine the properties listed below before the experimental temperature levels are finalized.
 
 === Feedstock Properties to Be Characterized
-#v(0.5em)
+#v(section-table-gap)
 
 #figure(
   measured-table(
@@ -875,7 +911,7 @@ The final system must include pressure-relief devices with independently verifie
 #pagebreak()
 #align(center)[#heading(level: 1, numbering: none)[REFERENCES]]
 #v(8pt)
-#set par(justify: false, first-line-indent: 0pt, hanging-indent: 2em, leading: 0.5em, spacing: 0.5em)
+#set par(justify: false, first-line-indent: 0pt, hanging-indent: reference-hanging-indent, leading: reference-leading, spacing: reference-paragraph-spacing)
 
 Abrajano, R. M. C., Gaspar, L. A. G., Fabro, G. S. R., Ramos, J. N., & Rabago, R. M. A. (2023). Waste cooking oil disposal practices of selected restaurants in Subic Bay, Olongapo and Zambales. _International Journal of Multidisciplinary: Applied Business and Education Research, 4_(4), 1173–1181. https://doi.org/10.11594/ijmaber.04.04.15
 
