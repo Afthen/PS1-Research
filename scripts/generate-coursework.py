@@ -286,11 +286,6 @@ def main() -> None:
         return
 
     source = args.source.read_text(encoding="utf-8")
-    helper_start = unique_index(source, "#let measured-table(", "shared measured-table helper")
-    helper_end = unique_index(source, "#set list(", "post-helper list configuration")
-    helper_definition = source[helper_start:helper_end].strip()
-
-
     chapter_i = unique_index(source, "#align(center)[#heading(level: 1, numbering: none)[CHAPTER I:", "Chapter I")
     chapter_ii = unique_index(source, "#align(center)[#heading(level: 1, numbering: none)[CHAPTER II:", "Chapter II")
     chapter_iii = unique_index(source, "#align(center)[#heading(level: 1, numbering: none)[CHAPTER III:", "Chapter III")
@@ -405,7 +400,7 @@ def main() -> None:
         activity_preamble + render_activity3(args.activity3_template, facts), encoding="utf-8"
     )
     (args.output_dir / "activity-4-frameworks.typ").write_text(
-        section_preamble + helper_definition + "\n\n" + chunks["activity-4-frameworks"] + "\n",
+        section_preamble + "\n" + chunks["activity-4-frameworks"] + "\n",
         encoding="utf-8",
     )
 
@@ -434,7 +429,7 @@ def main() -> None:
 {chunk}
   ]
 }}'''
-        (args.output_dir / f"{name}.typ").write_text(chapter_preamble + helper_definition + "\n\n" + body, encoding="utf-8")
+        (args.output_dir / f"{name}.typ").write_text(chapter_preamble + "\n" + body, encoding="utf-8")
 
     expected_typst = {
         "activity-1-gantt", "activity-2-leader-members", "activity-3-answers",
