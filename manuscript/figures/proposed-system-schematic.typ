@@ -19,6 +19,8 @@
 #let stage-cell-inset = compact => if compact { 3pt } else { 6pt }
 #let stage-number-gap = 0.25em
 #let stage-grid-gap = 3pt
+#let flow-arrow-size = 8pt
+#let flow-arrow-clearance = 2pt
 
 #let plane-horizontal-inset = 6pt
 #let plane-top-gap = compact => if compact { 3pt } else { 6pt }
@@ -70,7 +72,7 @@
   ]
 }
 
-#let flow-arrow = align(center)[#text(size: stage-title-size)[↓]]
+#let flow-arrow = block(above: flow-arrow-clearance, below: flow-arrow-clearance)[#align(center)[#text(size: flow-arrow-size)[↓]]]
 
 #let plane = (title, detail, compact: false) => context {
   let cap-height = measure({ set text(size: panel-title-size, top-edge: "bounds", bottom-edge: "bounds"); [M] }).height
