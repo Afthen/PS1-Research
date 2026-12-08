@@ -379,6 +379,11 @@ def check_rendered_geometry(pdf: Path, label: str, page_margin_pt: float = 0.0):
     for page_number, page in enumerate(document, start=1):
         bounds = page.rect
         spans = pdf_text_spans(page)
+        trace = page.get_texttrace()
+        span_text = {
+            item["seqno"]: "".join(chr(char[0]) for char in item["chars"] if char[0] > 32)
+            for item in trace
+        }
         glyphs = pdf_text_glyphs(page)
         for text, rect, sequence in glyphs:
             require(
@@ -392,7 +397,7 @@ def check_rendered_geometry(pdf: Path, label: str, page_margin_pt: float = 0.0):
                 rect.x0 >= page_margin_pt - PDF_GLYPH_MARGIN_TOLERANCE_PT
                 and rect.x1 <= bounds.x1 - page_margin_pt + PDF_GLYPH_MARGIN_TOLERANCE_PT,
                 f"{label} page {page_number}: visible glyph exceeds the declared horizontal page margins: "
-                f"{text!r} at {tuple(rect)!r}",
+                f"{text!r} in span {span_text.get(sequence, '')!r} at {tuple(rect)!r}",
             )
         footer_spans = [
             (text, rect) for text, rect in spans
