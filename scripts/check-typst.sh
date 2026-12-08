@@ -109,6 +109,6 @@ if find "$output_root/coursework" -maxdepth 1 -type f -name '*.md' | grep -q .; 
   exit 1
 fi
 
-python3 "$repo_root/scripts/check-typography.py" "$output_root/manuscript/revised_proposal.pdf" "$output_root/coursework/chapter-iii.pdf"
+python3 "$repo_root/scripts/check-typography.py" "$output_root/manuscript/revised_proposal.pdf" "$output_root/coursework/chapter-iii.pdf" "$output_root/quality/fixtures/typography-regression.pdf"
 
 echo "All manuscript, presentation, and seven grouped source-derived coursework PDFs were produced successfully."

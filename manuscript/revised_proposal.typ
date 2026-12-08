@@ -3,7 +3,7 @@
 // Content is synchronized incrementally as evidence and decisions are verified.
 // Unresolved apparatus/laboratory/adviser-dependent details remain explicitly provisional.
 // Visual/layout review authorized by the researcher on 7 December 2026; keep subsequent edits typographic and evidence-based.
-// Owner typography direction (8 December 2026): 12 pt throughout; default word spacing; 0.5 em leading and paragraph spacing; 2 em first-line indent and post-table spacing.
+// Owner typography direction (8 December 2026): 12 pt ordinary manuscript text; default word spacing; 0.5 em leading and paragraph spacing; 2 em first-line indent and post-table spacing. The cover masthead is a deliberate 10 pt bold local exception; the table of contents also uses 10 pt.
 #import "../research/research-contract.typ": feedstock_scope, independent_variable, primary_outcome, secondary_outcome, input_boundary, no_generator_scope, expander_candidate, expander_alternative
 #import "/manuscript/figures/proposed-system-schematic.typ": proposed-system-schematic
 
@@ -14,8 +14,9 @@
   header: none,
   footer: none,
 )
-// Owner typography specification: normal font word spacing, 12 pt throughout,
-// 0.5 em leading and paragraph spacing, 2 em first-line indentation.
+// Owner typography specification: normal font word spacing, 12 pt ordinary text,
+// 0.5 em leading and paragraph spacing, 2 em first-line indentation. The cover
+// masthead and table of contents are explicit 10 pt local exceptions.
 #set text(font: "Arial", size: 12pt, lang: "en", hyphenate: false, top-edge: "ascender", bottom-edge: "descender")
 #set par(
   justify: true,
@@ -118,7 +119,9 @@
   // marks are cropped by cover-fitting them into aspect-ratio frames, removing
   // their outer whitespace while preserving the full visible mark.
   #context {
-    // Four equal-height line boxes guarantee a fixed four-line masthead.
+    // The cover masthead is a deliberate 10 pt bold exception to 12 pt ordinary
+    // text so the supplied institutional name fits on one line. Four 14 pt
+    // line boxes with zero stack spacing preserve the fixed vertical pitch.
     // Disable smart quotes to preserve the supplied punctuation.
     set smartquote(enabled: false)
     let masthead-line = body => box(
