@@ -164,7 +164,7 @@
             repeat: false,
             // A spanning header sentinel carries the top rule with the
             // non-repeating header instead of placing it before the table.
-            table.cell(colspan: column-count, stroke: (bottom: rule-stroke), fill: none, inset: 0pt)[],
+            table.cell(colspan: column-count, fill: none, inset: 0pt)[#line(length: 100%, stroke: rule-stroke)],
             ..header-cells,
             table.hline(y: 0, stroke: rule-stroke, position: bottom),
           ),
@@ -295,7 +295,7 @@
           repeat: false,
           // A spanning header sentinel carries the top rule with the
           // non-repeating header instead of placing it before the table.
-          table.cell(colspan: column-count, stroke: (bottom: rule-stroke), fill: none, inset: 0pt)[],
+          table.cell(colspan: column-count, fill: none, inset: 0pt)[#line(length: 100%, stroke: rule-stroke)],
           ..header-cells,
           table.hline(y: 0, stroke: rule-stroke, position: bottom),
         ),
