@@ -4,7 +4,7 @@
 
 #let stage = (number, title, detail, compact: false) => box(
   width: 100%,
-  inset: (x: 7pt, y: if compact { 3pt } else { 5pt }),
+  inset: (x: 7pt, y: if compact { 5pt } else { 8pt }),
   stroke: 0.8pt,
 )[
   #align(center)[
@@ -20,7 +20,7 @@
 
 #let plane = (title, detail, compact: false) => box(
   width: 100%,
-  inset: (x: 6pt, y: if compact { 4pt } else { 6pt }),
+  inset: (x: 6pt, y: if compact { 5pt } else { 8pt }),
   stroke: 0.8pt,
 )[
   #align(center)[
@@ -44,7 +44,7 @@
   set text(font: "Arial", size: 9pt, lang: "en")
   set par(justify: false, leading: 14pt, spacing: 0pt, first-line-indent: 0pt)
 
-  box(width: 100%, inset: if compact { 4pt } else { 6pt }, stroke: 1pt)[
+  box(width: 100%, inset: if compact { 6pt } else { 8pt }, stroke: 1pt)[
     #text(size: 10pt, weight: "bold")[DECLARED SYSTEM BOUNDARY]
     #v(if compact { 6pt } else { 16pt })
     #align(center)[#text(size: 11pt, weight: "bold")[PROPOSED PROCESS SEQUENCE]]
