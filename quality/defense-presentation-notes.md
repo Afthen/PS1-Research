@@ -100,15 +100,13 @@ The findings will apply only to the characterized batch, selected apparatus and 
 
 ### Slide 7 — Ernest: Proposed system (0:55)
 
-**Paper reference:** Chapter III — “System Description and Experimental Boundary”; see also the proposed-system schematic and Chapter I — “Introduction.”
+**Paper reference:** Chapter III — “System Description and Experimental Boundary”; **Figure 1, printed page 21**.
 
 **Deck reference:** Page 7 of 12 · Section 06, “Proposed System”.
 
-The proposed system has six functional stages: WCO storage; fuel conditioning and delivery; a burner and atomizer supplied with combustion air; a boiler; a steam expander; and a brake or dynamometer.
+The slide now shows the paper's actual Figure 1, arranged left to right so the six functional stages can be followed across the page: WCO conditioning; preheating and delivery; burner and atomizer; boiler/steam generator; steam expander; and brake/dynamometer. The lower part of the same figure retains the process streams, measurement planes, synchronized data record and system-input-to-shaft energy boundary.
 
-The energy path begins with the fuel's chemical energy. Combustion releases heat, the boiler transfers that heat to water to produce steam, and the expander converts steam energy into shaft work. The brake applies a load so that mechanical output can be measured.
-
-This is a functional proposal, not an as-built layout. The burner, boiler, fuel equipment, expander and brake have not been finalized or confirmed as available.
+Read it as the proposed prototype's design representation. It is a conceptual system schematic, not a photograph, fabrication drawing or evidence that the apparatus has been built. The final equipment, ratings and operating limits remain subject to verification and qualified review.
 
 ### Slide 8 — Ernest: Engineering basis and design dependencies (0:55)
 
