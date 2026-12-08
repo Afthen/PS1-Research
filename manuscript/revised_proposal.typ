@@ -152,7 +152,7 @@ The researchers gratefully acknowledge the guidance of their project adviser and
 #pagebreak()
 
 #set text(size: outline-text-size)
-#outline(title: [TABLE OF CONTENTS], depth: 3, indent: outline-indent)
+#outline(title: [#text(size: outline-text-size)[TABLE OF CONTENTS]], depth: 3, indent: outline-indent)
 #set text(size: body-text-size)
 #pagebreak()
 #outline(target: figure.where(kind: image), title: [LIST OF FIGURES], indent: outline-indent)
