@@ -10,7 +10,7 @@
 )
 // Match the manuscript's owner-supplied Arial Narrow text face. Keep equations
 // in New Computer Modern Math so changing the prose face does not alter math.
-#set text(font: "Arial Narrow", size: 14pt, fill: rgb("#FFFFFF"), lang: "en")
+#set text(font: "Arial", size: 14pt, fill: rgb("#FFFFFF"), lang: "en")
 #show math.equation: set text(font: "New Computer Modern Math", size: 24pt)
 #set par(leading: 0.98em, spacing: 0.3em)
 #set heading(numbering: none)
@@ -19,10 +19,10 @@
 #let muted = rgb("#858585")
 #let faint = rgb("#BDBDBD")
 #let kicker(value) = text(size: 9pt, weight: "bold", fill: muted)[#value]
-#let slide-title(value) = text(size: 29pt, weight: "bold", fill: ink)[#value]
-#let card-title(value) = text(size: 16pt, weight: "bold", fill: ink)[#value]
-#let body(value) = text(size: 12pt, fill: ink)[#value]
-#let small(value) = text(size: 10pt, fill: faint)[#value]
+#let slide-title(value) = text(size: 30pt, weight: "bold", fill: ink)[#value]
+#let card-title(value) = text(size: 17pt, weight: "bold", fill: ink)[#value]
+#let body(value) = text(size: 13pt, fill: ink)[#value]
+#let small(value) = text(size: 10.5pt, fill: faint)[#value]
 #let rule() = line(length: 100%, stroke: 0.8pt + muted)
 #let foot(n, speaker) = [
   #v(1fr)
@@ -39,7 +39,7 @@
   #kicker(section)
   #v(10pt)
   #slide-title(title)
-  #v(14pt)
+  #v(1fr)
 ]
 #let panel(label, title, detail) = [
   #kicker(label)
