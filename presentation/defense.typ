@@ -61,11 +61,11 @@
 // Typst block above/below spacing collapses between adjacent blocks by maximum.
 // This is the shared composition rule: neighboring margins never add together.
 #let previous-fibonacci(size) = if size == 89pt { 55pt } else if size == 55pt { 34pt } else if size == 34pt { 21pt } else if size == 21pt { 13pt } else if size == 13pt { 8pt } else { panic("No preceding Fibonacci spacing is defined for this text size.") }
-#let semantic-object(content, size) = block(
-  above: previous-fibonacci(size),
-  below: previous-fibonacci(size),
-  weak: true,
-)[#content]
+#let semantic-object(content, size) = {
+  v(previous-fibonacci(size), weak: true)
+  content
+  v(previous-fibonacci(size), weak: true)
+}
 #let ink = palette.ink
 #let muted = palette.muted
 #let faint = palette.faint
@@ -73,19 +73,19 @@
 #let slide-title(value) = semantic-object(text(size: type-scale.title, weight: "bold", fill: ink)[#value], type-scale.title)
 #let hero-line(value) = context {
   let glyph = text(size: type-scale.hero, weight: "bold", fill: ink, top-edge: "bounds", bottom-edge: "bounds")[#value]
-  block(above: previous-fibonacci(type-scale.hero), below: previous-fibonacci(type-scale.hero), weak: true, width: 100%, height: measure(glyph).height)[#align(center)[#glyph]]
+  v(previous-fibonacci(type-scale.hero), weak: true)
+  block(width: 100%, height: measure(glyph).height)[#align(center)[#glyph]]
+  v(previous-fibonacci(type-scale.hero), weak: true)
 }
 #let card-title(value) = semantic-object(text(size: type-scale.card-title, weight: "bold", fill: ink)[#value], type-scale.card-title)
 #let paragraph-stack(value, size, color) = {
   let parts = value.split("\n\n")
-  stack(
-    dir: ttb,
-    spacing: spacing.zero,
-    ..parts.map(part => block[
-      #set par(leading: spacing.line)
-      #semantic-object(text(size: size, fill: color)[#part], size)
-    ]),
-  )
+  block(width: 100%)[
+    #for part in parts {
+      set par(leading: spacing.line)
+      semantic-object(text(size: size, fill: color)[#part], size)
+    }
+  ]
 }
 #let body(value) = paragraph-stack(value, type-scale.body, ink)
 #let small(value) = paragraph-stack(value, type-scale.supporting, palette.faint)
@@ -158,12 +158,8 @@
   right,
 )
 #let flow-stage(title, detail) = align(center)[
-  #stack(
-    dir: ttb,
-    spacing: spacing.zero,
-    block[#card-title(title)],
-    block[#small(detail)],
-  )
+  #card-title(title)
+  #small(detail)
 ]
 #let flow-row(left, left-arrow, middle, right-arrow, right) = grid(
   columns: (1fr, spacing.flow-arrow-track, 1fr, spacing.flow-arrow-track, 1fr),
