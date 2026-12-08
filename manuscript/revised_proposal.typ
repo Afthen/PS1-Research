@@ -160,11 +160,11 @@
           row-gutter: row-gutter,
           inset: inset,
           align: align,
-          // Explicitly anchor the rule to the top of the first table row.
-          table.hline(y: 0, stroke: rule-stroke, position: top),
           table.header(
             repeat: false,
-            ..header-cells,
+            // Put the top rule on the header cells themselves so it cannot
+            // detach during pagination or collide with the header divider.
+            ..header-cells.map(cell => table.cell(stroke: (top: rule-stroke), inset: inset, fill: none)[cell]),
             table.hline(y: 0, stroke: rule-stroke, position: bottom),
           ),
           ..data,
@@ -290,11 +290,11 @@
         row-gutter: row-gutter,
         inset: inset,
         align: align,
-        // Explicitly anchor the rule to the top of the first table row.
-        table.hline(y: 0, stroke: rule-stroke, position: top),
         table.header(
           repeat: false,
-          ..header-cells,
+          // Put the top rule on the header cells themselves so it cannot
+          // detach during pagination or collide with the header divider.
+          ..header-cells.map(cell => table.cell(stroke: (top: rule-stroke), inset: inset, fill: none)[cell]),
           table.hline(y: 0, stroke: rule-stroke, position: bottom),
         ),
         ..data,
