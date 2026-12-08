@@ -289,7 +289,7 @@ The following inventory records every numeric token on each non-comment source l
 | `manuscript/figures/proposed-system-schematic.typ` | 22 | `0pt` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let stage-sequence-gap = 0pt` |
 | `manuscript/figures/proposed-system-schematic.typ` | 23 | `6pt` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let flow-arrow-size = 6pt` |
 | `manuscript/figures/proposed-system-schematic.typ` | 24 | `10pt` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let flow-arrow-height = 10pt` |
-| `manuscript/figures/proposed-system-schematic.typ` | 25 | `2pt` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let flow-arrow-optical-offset = 2pt` |
+| `manuscript/figures/proposed-system-schematic.typ` | 25 | `1.8pt` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let flow-arrow-optical-offset = -1.8pt` |
 | `manuscript/figures/proposed-system-schematic.typ` | 27 | `6pt` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let plane-horizontal-inset = 6pt` |
 | `manuscript/figures/proposed-system-schematic.typ` | 28 | `3pt, 6pt` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let plane-top-gap = compact => if compact { 3pt } else { 6pt }` |
 | `manuscript/figures/proposed-system-schematic.typ` | 29 | `5pt` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let plane-title-gap = 5pt` |
