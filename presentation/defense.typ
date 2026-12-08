@@ -160,8 +160,10 @@
   // Reserve a real inter-row track; center the turn on the third stage column.
   #align(center + horizon)[
     #grid(
-      columns: (1fr, 1fr, 1fr),
-      gutter: spacing.columns,
+      columns: (1fr, auto, 1fr, auto, 1fr),
+      gutter: spacing.flow,
+      [],
+      [],
       [],
       [],
       align(center + horizon)[#text(size: type-scale.symbol, weight: "bold")[↓]],
