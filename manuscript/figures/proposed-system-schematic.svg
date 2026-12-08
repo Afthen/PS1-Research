@@ -69,20 +69,20 @@
   <text x="965" y="1125" class="bold">SHAFT PLANE</text>
   <text x="965" y="1170">Torque and speed</text>
   <text x="965" y="1215">measured synchronously</text>
-  <text x="965" y="1260">P_b = τω; net shaft output</text>
+  <text x="965" y="1260">P<tspan baseline-shift="sub" font-size="70%">b</tspan> = τω; net shaft output</text>
 
   <rect x="100" y="1340" width="1200" height="155" rx="14" class="panel"/>
   <text x="700" y="1395" text-anchor="middle" class="bold">SYNCHRONIZED MEASUREMENT AND RAW-DATA RECORD</text>
-  <text x="700" y="1450" text-anchor="middle">T_in • WCO mass • steam flow/state • torque • speed • P_aux • exhaust temperature</text>
+  <text x="700" y="1450" text-anchor="middle">T<tspan baseline-shift="sub" font-size="70%">in</tspan> • WCO mass • steam flow/state • torque • speed • P<tspan baseline-shift="sub" font-size="70%">aux</tspan> • exhaust temperature</text>
   <path d="M250 1300 V1340" class="signal"/>
   <path d="M700 1300 V1340" class="signal"/>
   <path d="M1145 1300 V1340" class="signal"/>
 
   <rect x="100" y="1535" width="1200" height="230" rx="14" class="panel"/>
   <text x="140" y="1590" class="bold">SYSTEM-INPUT-TO-SHAFT ENERGY BOUNDARY</text>
-  <text x="140" y="1645">Inputs: fuel chemical energy + auxiliary real power (P_aux)</text>
-  <text x="140" y="1695">+ optional measured external thermal input (Q_ext).</text>
-  <text x="140" y="1745">Output: directly measured net shaft power (P_b); count each input once.</text>
+  <text x="140" y="1645">Inputs: fuel chemical energy + auxiliary real power (P<tspan baseline-shift="sub" font-size="70%">aux</tspan>)</text>
+  <text x="140" y="1695">+ optional measured external thermal input (Q<tspan baseline-shift="sub" font-size="70%">ext</tspan>).</text>
+  <text x="140" y="1745">Output: directly measured net shaft power (P<tspan baseline-shift="sub" font-size="70%">b</tspan>); count each input once.</text>
   <path d="M700 1495 V1535" class="signal"/>
 
   <text x="700" y="1805" text-anchor="middle" style="font-size:25px">Concept only; not to scale; candidate equipment and operating limits remain subject to verification.</text>
