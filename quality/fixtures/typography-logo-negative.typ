@@ -1,6 +1,7 @@
 // Deliberately invalid regression fixture: the right institutional logo is
 // shifted down from the masthead. The PDF checker must reject its alignment.
-#set page(width: 210mm, height: 297mm, margin: 20mm)
+#let page-margin = 20mm
+#set page(width: 210mm, height: 297mm, margin: page-margin)
 #set text(font: "Arial", size: 10pt, weight: "bold")
 #set par(justify: false, leading: 0pt, spacing: 0pt, first-line-indent: 0pt)
 #context {
@@ -19,14 +20,16 @@
   let psme-logo = image("../../logos/psme.jpg", width: masthead-height, height: masthead-height, fit: "contain")
   assert(measure(earist-logo).height == masthead-height, message: "EARIST logo height must match the measured masthead height.")
   assert(measure(psme-logo).height == masthead-height, message: "PSME logo height must match the measured masthead height.")
-  block(width: 100%)[
-    #grid(
-      columns: (1fr, auto, 1fr),
-    gutter: 0.6em,
-    align: center,
-    [#align(right)[#earist-logo]],
-    [#school-masthead],
-      [#align(left)[#move(dy: 8pt)[#psme-logo]]],
-    )
+  align(center)[
+    #block(width: 100% - 2 * page-margin)[
+      #grid(
+        columns: (1fr, auto, 1fr),
+        gutter: 0.6em,
+        align: horizon + center,
+        [#align(right)[#earist-logo]],
+        [#school-masthead],
+        [#align(left)[#move(dy: 8pt)[#psme-logo]]],
+      )
+    ]
   ]
 }
