@@ -186,7 +186,9 @@
 The researchers gratefully acknowledge the guidance of their project adviser and the support of the College of Engineering faculty and staff during the preparation of this proposal. They also thank their families for their encouragement. Any external establishment, laboratory, or personnel who provide material or technical assistance during the study will be acknowledged in the final manuscript after their contributions are confirmed.
 #pagebreak()
 
-#set text(size: outline-text-size)\n#outline(title: [TABLE OF CONTENTS], depth: 3, indent: outline-indent)\n#set text(size: body-text-size)
+#set text(size: outline-text-size)
+#outline(title: [TABLE OF CONTENTS], depth: 3, indent: outline-indent)
+#set text(size: body-text-size)
 #pagebreak()
 #outline(target: figure.where(kind: image), title: [LIST OF FIGURES], indent: outline-indent)
 #pagebreak()
