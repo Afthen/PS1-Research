@@ -12,6 +12,7 @@ from dataclasses import dataclass
 from pathlib import Path
 
 from PIL import Image
+import fitz
 
 DPI = 300
 SCALE = DPI / 72
@@ -97,39 +98,31 @@ def check_page_geometry(pdf: Path) -> None:
 
 
 
-def pdf_xml_page(pdf: Path, page_number: int):
-    result = subprocess.run(
-        [
-            "pdftohtml", "-xml", "-stdout", "-i",
-            "-f", str(page_number), "-l", str(page_number),
-            str(pdf), "-",
-        ],
-        check=True, capture_output=True, text=True, encoding="utf-8",
-    )
-    root = ET.fromstring(result.stdout)
-    fonts = {
-        node.attrib["id"]: {
-            "size": float(node.attrib["size"]),
-            "family": node.attrib.get("family", ""),
-        }
-        for node in root.iter()
-        if node.tag.endswith("fontspec")
-    }
-    spans = []
-    for node in root.iter():
-        if node.tag.endswith("text"):
-            value = "".join(node.itertext()).strip()
-            font_id = node.attrib.get("font")
-            if value and font_id in fonts:
-                spans.append((value, fonts[font_id]))
-    return fonts, spans
+def pdf_page_spans(pdf: Path, page_number: int):
+    document = fitz.open(pdf)
+    page = document[page_number - 1]
+    spans = [
+        (span.get("text", "").strip(), span)
+        for block in page.get_text("dict")["blocks"]
+        if "lines" in block
+        for line in block["lines"]
+        for span in line["spans"]
+        if span.get("text", "").strip()
+    ]
+    return spans
 
 
 def check_type_scale(pdf: Path) -> None:
-    observed = set()
-    for page_number in range(1, 13):
-        fonts, _ = pdf_xml_page(pdf, page_number)
-        observed.update(round(font["size"], 1) for font in fonts.values())
+    document = fitz.open(pdf)
+    observed = {
+        round(span["size"], 1)
+        for page in document
+        for block in page.get_text("dict")["blocks"]
+        if "lines" in block
+        for line in block["lines"]
+        for span in line["spans"]
+        if span.get("text", "").strip()
+    }
     required = {13.0, 21.0, 34.0, 89.0}
     missing = required - observed
     require(not missing, f"next-Fibonacci PDF font sizes missing: {sorted(missing)}; observed {sorted(observed)}")
@@ -137,18 +130,18 @@ def check_type_scale(pdf: Path) -> None:
 
 
 def matching_text_size(spans, phrase: str) -> float:
-    matches = [font["size"] for value, font in spans if phrase.casefold() in value.casefold()]
+    matches = [span["size"] for value, span in spans if phrase.casefold() in value.casefold()]
     require(bool(matches), f"could not locate PDF text used to pair with equation: {phrase!r}")
-    return matches[0]
+    return round(matches[0], 1)
 
 
 def check_math_size_matches_connected_text(pdf: Path) -> None:
     # Page 9 contains a 34 pt primary equation and a 21 pt supporting equation.
-    _, page9 = pdf_xml_page(pdf, 9)
+    page9 = pdf_page_spans(pdf, 9)
     math9 = [
-        (value, font["size"])
-        for value, font in page9
-        if "math" in font["family"].casefold()
+        (value, round(span["size"], 1))
+        for value, span in page9
+        if "math" in span.get("font", "").casefold()
     ]
     require(bool(math9), "slide 9 New Computer Modern Math glyphs were not found in PDF font spans")
     title_size = matching_text_size(page9, "Measure torque and speed at the shaft.")
@@ -156,30 +149,30 @@ def check_math_size_matches_connected_text(pdf: Path) -> None:
     math_sizes9 = {size for _, size in math9}
     require(
         title_size in math_sizes9,
-        f"primary equation size does not match its connected 34 pt title: title={title_size}, math={sorted(math_sizes9)}",
+        f"primary equation size does not match its connected title: title={title_size} pt, math={sorted(math_sizes9)} pt",
     )
     require(
         support_size in math_sizes9,
-        f"supporting equation size does not match its connected 21 pt text: text={support_size}, math={sorted(math_sizes9)}",
+        f"supporting equation size does not match its connected text: text={support_size} pt, math={sorted(math_sizes9)} pt",
     )
 
     # Page 12's efficiency equation is paired with the 34 pt slide title.
-    _, page12 = pdf_xml_page(pdf, 12)
+    page12 = pdf_page_spans(pdf, 12)
     math12 = [
-        (value, font["size"])
-        for value, font in page12
-        if "math" in font["family"].casefold()
+        (value, round(span["size"], 1))
+        for value, span in page12
+        if "math" in span.get("font", "").casefold()
     ]
     require(bool(math12), "slide 12 New Computer Modern Math glyphs were not found in PDF font spans")
     title12_size = matching_text_size(page12, "Count every input once. Compare synchronized output.")
     math_sizes12 = {size for _, size in math12}
     require(
         title12_size in math_sizes12,
-        f"efficiency equation size does not match its connected 34 pt title: title={title12_size}, math={sorted(math_sizes12)}",
+        f"efficiency equation size does not match its connected title: title={title12_size} pt, math={sorted(math_sizes12)} pt",
     )
     print(
         "Equation font-size pairing: slide 9 primary/supporting equations match "
-        f"{title_size:g}/{support_size:g} pt connected text; slide 12 equation matches {title12_size:g} pt title."
+        f"{title_size}/{support_size} pt connected text; slide 12 equation matches {title12_size} pt title."
     )
 
 
