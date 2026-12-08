@@ -165,7 +165,7 @@
             // Place the top rule at the start of the non-repeating header.
             table.hline(stroke: rule-stroke, position: top),
             ..header-cells,
-            table.hline(y: 0, stroke: rule-stroke, position: bottom),
+            table.hline(y: 1, stroke: rule-stroke),
           ),
           ..data,
         )
@@ -295,7 +295,7 @@
           // Place the top rule at the start of the non-repeating header.
           table.hline(stroke: rule-stroke, position: top),
           ..header-cells,
-          table.hline(y: 0, stroke: rule-stroke, position: bottom),
+          table.hline(y: 1, stroke: rule-stroke),
         ),
         ..data,
       )
