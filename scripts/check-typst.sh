@@ -37,10 +37,11 @@ python3 "$repo_root/scripts/audit-typst-numeric-literals.py" --write "$repo_root
 mkdir -p "$output_root/quality"
 cp "$repo_root/docs/typst-numeric-literal-audit.md" "$output_root/quality/"
 
-# The independent rendered-PDF geometry checker uses the repository-pinned PyMuPDF.
-if ! python3 -c 'import fitz' >/dev/null 2>&1; then
-  python3 -m pip install --disable-pip-version-check --no-input -r "$repo_root/scripts/requirements-layout.txt"
-fi
+# PDF font-size and text geometry checks use Poppler's XML extractor.
+command -v pdftohtml >/dev/null || {
+  echo "::error::pdftohtml is required for rendered PDF typography verification."
+  exit 1
+}
 
 python3 "$repo_root/scripts/generate-coursework.py" --source "$repo_root/manuscript/revised_proposal.typ" --gantt-template "$repo_root/coursework/gantt.typ" --activity3-template "$repo_root/coursework/templates/activity-3-prototype-validation.md.in" --schedule "$repo_root/coursework/schedule.json" --research-contract "$repo_root/research/research-contract.typ" --output-dir "$repo_root/build/coursework"
 
