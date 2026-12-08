@@ -6,7 +6,7 @@
 #set par(justify: false, leading: 0pt, spacing: 0pt, first-line-indent: 0pt)
 #context {
   set smartquote(enabled: false)
-  let masthead-line = body => box(width: 100%, height: 14pt)[#align(center)[#body]]
+  let masthead-line = body => box(width: 100%, height: 14pt)[#align(horizon + center)[#body]]
   let school-masthead = stack(
     dir: ttb,
     spacing: 0pt,
