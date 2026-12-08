@@ -448,21 +448,36 @@ def check_rendered_geometry(pdf: Path, label: str, page_margin_pt: float = 0.0):
 
 def check_table_fixture(fixture: Path):
     document = fitz.open(fixture)
-    require(document.page_count >= 2, "table fixture must span at least two pages")
+    require(document.page_count >= 3, "table fixture must cover multi-page overflow and a short table near a page break")
     all_text = [page.get_text() for page in document]
     header_a = sum(page_text.count("HEADER-A-UNIQUE") for page_text in all_text)
     header_b = sum(page_text.count("HEADER-B-UNIQUE") for page_text in all_text)
     require(header_a == 1 and header_b == 1,
-            f"table headers must appear exactly once across page overflow; got A={header_a}, B={header_b}")
+            f"multi-page table headers must appear exactly once; got A={header_a}, B={header_b}")
     rows = sum(page_text.count("ROW-") for page_text in all_text)
     require(rows == 30, f"table fixture lost or duplicated data rows: expected 30, got {rows}")
+
+    short_data_pages = [i for i, page_text in enumerate(all_text) if "SHORT-TABLE-DATA-UNIQUE" in page_text]
+    short_caption_pages = [i for i, page_text in enumerate(all_text) if "SHORT-TABLE-CAPTION-UNIQUE" in page_text]
+    anchor_pages = [i for i, page_text in enumerate(all_text) if "SHORT-TABLE-ANCHOR" in page_text]
+    require(len(short_data_pages) == 1 and len(short_caption_pages) == 1 and len(anchor_pages) == 1,
+            "short-table page-break fixture lost or duplicated its anchor, data row, or caption")
+    short_page = short_data_pages[0]
+    require(short_caption_pages[0] == short_page,
+            "short-table caption must remain with its final data row")
+    require(anchor_pages[0] < short_page,
+            "short table must move off the deliberately crowded page")
+    require(len(horizontal_strokes(document[anchor_pages[0]])) == 0,
+            "short-table top/header/bottom rules must not be stranded on the preceding page")
+    require(len(horizontal_strokes(document[short_page])) == 3,
+            "short table must move as one fragment with exactly three rules")
+
     strokes = [stroke for page in document for stroke in horizontal_strokes(page)]
     require(
-        len(strokes) == 3,
-        f"multi-page table must render exactly three rules total (top, header separator, bottom); found {len(strokes)}",
+        len(strokes) == 6,
+        f"two tables must render exactly six rules total (three each); found {len(strokes)}",
     )
     for page_number, page in enumerate(document, start=1):
-        spans = pdf_text_spans(page)
         for x0, x1, y in horizontal_strokes(page):
             for text, rect, sequence in pdf_text_glyphs(page):
                 x_overlap = min(x1, rect.x1) - max(x0, rect.x0)
@@ -679,8 +694,12 @@ def check_shared_table_source(source: Path, module: Path):
             "raw Typst tables are prohibited in the manuscript; use the shared measured-table component")
     require("repeat: true" not in manuscript_text and "repeat: true" not in module_text,
             "manuscript tables must not repeat headers on continuation pages")
-    require(module_text.count("line(length: 100%, stroke: rule-stroke)") == 3,
-            "shared table component must emit exactly three one-time rules")
+    require(module_text.count("line(length: 100%, stroke: rule-stroke)") == 4,
+            "shared table source must define two header rules and mutually exclusive single-row/continuation bottom-rule branches")
+    require("let final-block = if has-continuation" in module_text
+            and "let final-data-row = if has-continuation" in module_text
+            and "block(width: 100%, breakable: false)" in module_text,
+            "the final data row and bottom rule must share an unbreakable page-flow fragment")
     require("table.header(" not in module_text and "table.hline(" not in module_text,
             "shared table output must not use repeating headers or per-fragment table rules")
     require("block(width: 100%, breakable: false)" in module_text
