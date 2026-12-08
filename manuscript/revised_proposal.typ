@@ -155,9 +155,7 @@
       [
         #table(
           columns: columns-for(candidate),
-          // The first physical row owns the top edge. It is not repeated on continuations.
-
-          stroke: (x, y) => if y == 0 { (top: rule-stroke) } else { stroke },
+          stroke: stroke,
           column-gutter: column-gutter,
           row-gutter: (0pt,) + range(0, row-count + 1).map(_ => row-gutter),
           inset: inset,
@@ -166,7 +164,7 @@
 
             repeat: false,
 
-            ..header-cells,
+            ..header-cells.map(cell => table.cell(stroke: (top: rule-stroke))[#cell]),
 
             table.hline(y: 1, stroke: rule-stroke),
 
@@ -289,9 +287,7 @@
     [
       #table(
         columns: columns-for(selected.weights),
-        // The first physical row owns the top edge. It is not repeated on continuations.
-
-        stroke: (x, y) => if y == 0 { (top: rule-stroke) } else { stroke },
+        stroke: stroke,
         column-gutter: column-gutter,
         row-gutter: (0pt,) + range(0, row-count + 1).map(_ => row-gutter),
         inset: inset,
@@ -300,7 +296,7 @@
 
           repeat: false,
 
-          ..header-cells,
+          ..header-cells.map(cell => table.cell(stroke: (top: rule-stroke))[#cell]),
 
           table.hline(y: 1, stroke: rule-stroke),
 
@@ -452,7 +448,6 @@ The conceptual framework treats measured WCO temperature immediately upstream of
   caption: [Relationship among controlled conditions, the independent variable, and measured responses.],
 )
 
-
 The expected mechanism is that changing atomizer-inlet WCO temperature changes viscosity and may alter fuel delivery and atomization. These changes can influence combustion and heat transfer to the boiler, changing the steam mass flow available at the common approved expander-inlet state target and therefore the torque and speed available at the shaft under an applied load. Actual inlet pressure, temperature, and quality are monitored; they are not treated as independent responses when the run is accepted within the common target tolerance. The net effect on maximum sustained shaft power and system-input-to-shaft efficiency remains an empirical question. The applied brake load is used to map the operating response at each temperature; the same load sequence will be used for all temperature treatments.
 
 == Statement of the Problem
@@ -536,7 +531,6 @@ The study will not include an electrical generator, grid connection, or electric
   placement: none,
   caption: [Operational definitions of key terms used in the study.],
 )
-
 
 #pagebreak()
 #align(center)[#heading(level: 1, numbering: none)[CHAPTER II: REVIEW OF RELATED LITERATURE AND STUDIES]]
@@ -1112,7 +1106,6 @@ Feri, F., Yahaya, H. B. I., Aleihydro, A. A., & Prakoso, B. (2025). Design and b
 Gad, M. S., Mahfouz, A., & Emara, A. (2021). Spray and combustion characteristics for light diesel/waste cooking oils blended with fuel additives inside an industrial boiler. *Fuel, 286*, 119247. https://doi.org/10.1016/j.fuel.2020.119247
 
 Gaitan, A. D. J. F., Pardilla, K. S., & Porras, A. M. B. (2024). *Pressurized used cooking oil stove* [Undergraduate thesis, Iloilo Science and Technology University]. ISAT U Library Catalogue. https://library.isatu.edu.ph/undergraduate-theses/
-
 
 Gerhart, A. L., Hochstein, J. I., & Gerhart, P. M. (2020). *Munson, Young and Okiishi's fundamentals of fluid mechanics* (9th ed.). Wiley. https://www.wiley.com/en-us/Munson%2C%2BYoung%2Band%2BOkiishi%27s%2BFundamentals%2Bof%2BFluid%2BMechanics%2C%2B9th%2BEdition-p-9781119597308
 
