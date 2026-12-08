@@ -2,8 +2,8 @@
 // Four uninterrupted speaker blocks; 2:30 per member. Q&A follows the prepared talk.
 // Reusable page-frame and rule primitives; slide-specific rhythm remains in semantic tokens.
 #let page-geometry = (
-  width: 13.333in,
-  height: 7.5in,
+  width: 16in,
+  height: 9in,
   margin-x: 0.62in,
   margin-y: 0.42in,
 )
@@ -13,6 +13,7 @@
 )
 
 #import "../research/research-contract.typ": feedstock_scope, independent_variable, primary_outcome, secondary_outcome, independent_variable_label, primary_outcome_label, secondary_outcome_label, input_boundary, no_generator_scope, budget_ceiling, base_case_target, expander_candidate, expander_alternative
+#import "../manuscript/figures/proposed-system-schematic.typ": proposed-system-schematic
 
 #set page(
   width: page-geometry.width,
@@ -78,6 +79,10 @@
 #let faint = palette.faint
 #let kicker(value) = text(size: type-scale.kicker, weight: "bold", fill: palette.muted)[#value]
 #let slide-title(value) = text(size: type-scale.title, weight: "bold", fill: ink)[#value]
+#let hero-line(value) = context {
+  let glyph = text(size: type-scale.hero, weight: "bold", fill: ink, top-edge: "bounds", bottom-edge: "bounds")[#value]
+  block(width: 100%, height: measure(glyph).height)[#align(center)[#glyph]]
+}
 #let card-title(value) = text(size: type-scale.card-title, weight: "bold", fill: ink)[#value]
 #let paragraph-stack(value, size, color) = {
   let parts = value.split("\n\n")
@@ -93,6 +98,8 @@
 #let body(value) = paragraph-stack(value, type-scale.body, ink)
 #let small(value) = paragraph-stack(value, type-scale.supporting, palette.faint)
 #let rule() = line(length: 100%, stroke: rule-strokes.primary + muted)
+// The divider is a semantic element; visible clearance is checked against rendered glyph ink.
+#let rule-element() = block(width: 100%, above: 13pt, below: 13pt)[#rule()]
 #let foot(n, speaker) = [
   #line(length: 100%, stroke: rule-strokes.footer + muted)
   #v(spacing.micro)
@@ -204,8 +211,8 @@
   #stack(
     dir: ttb,
     spacing: spacing.hero-line-gap,
-    block(width: 100%, height: type-scale.hero * 1.3)[#align(center)[#text(size: type-scale.hero, weight: "bold", fill: ink)[From waste cooking oil]]],
-    block(width: 100%, height: type-scale.hero * 1.3)[#align(center)[#text(size: type-scale.hero, weight: "bold", fill: ink)[to measured shaft power]]],
+    hero-line("From waste cooking oil"),
+    hero-line("to measured shaft power"),
   )
   #v(spacing.large)
   #rule()
@@ -230,9 +237,7 @@
     #panel("SYSTEM RESPONSE", "Output is coupled", "Atomization and combustion affect heat transfer to the boiler, steam expansion and ultimately mechanical shaft output.")
   ],
 )
-#v(spacing.large)
-#rule()
-#v(spacing.large)
+#rule-element()
 #align(center)[
   #text(size: type-scale.card-title, weight: "bold")[Does atomizer-inlet WCO temperature change shaft-power performance?]
   #v(spacing.standard)
@@ -263,9 +268,7 @@
     #small("Facility access, equipment, calibration, costs and regulatory approvals remain to be verified.")
   ],
 )
-#v(spacing.standard)
-#rule()
-#v(spacing.standard)
+#rule-element()
 #align(center)[#text(size: type-scale.supporting, weight: "bold")[No fabrication, pressure testing or firing before qualified review, applicable approvals, inspection and approved commissioning.]]
 ], "03", "IMAN")
 #pagebreak()
@@ -284,9 +287,7 @@
     #panel("MECHANICAL OUTPUT", "Steam expanders", "Steam-engine and expander precedents support the use of a mechanical load and torque/speed measurement to characterize shaft output.")
   ],
 )
-#v(spacing.standard)
-#rule()
-#v(spacing.compact)
+#rule-element()
 #small("The review includes experimental studies, method precedents, patents and standards. These source types are not interchangeable; patent disclosures do not prove tested performance.")
 ], "04", "NEIL")
 #pagebreak()
@@ -308,9 +309,7 @@
   [#align(center)[ #text(size: type-scale.symbol, weight: "bold")[←]]],
   flow-stage("Combustion", "Heat release"),
 )
-#v(spacing.large)
-#rule()
-#v(spacing.standard)
+#rule-element()
 #align(center)[#text(size: type-scale.supporting)[The study tests the system-level response while holding the other declared operating conditions as consistent as practicable.]]
 ], "05", "NEIL")
 #pagebreak()
@@ -333,9 +332,7 @@
     #text(size: type-scale.supporting)[With synchronized all-input energy accounting]
   ],
 )
-#v(spacing.large)
-#rule()
-#v(spacing.standard)
+#rule-element()
 #align(center)[#text(size: type-scale.supporting, weight: "bold")[No claim that the architecture, WCO preheating or individual components are new.]]
 #v(spacing.micro)
 #align(center)[#small("Contribution is limited to one characterized batch, the selected apparatus and the tested safe operating range.")]
@@ -343,30 +340,10 @@
 #pagebreak()
 
 // 07 — 0:55 — ERNEST
-#slide("06  /  PROPOSED SYSTEM", "Follow the energy from the feedstock to the brake.", [
-#three-col(
-  [
-    #panel("01", "WCO storage", "One traceable, characterized batch")
-    #v(spacing.standard)
-    #panel("02", "Condition + deliver", "Prepare, heat and meter fuel")
-  ],
-  [
-    #panel("03", "Burner + atomizer", "Mix fuel spray with combustion air")
-    #v(spacing.standard)
-    #panel("04", "Boiler", "Transfer heat to water and generate steam")
-  ],
-  [
-    #panel("05", "Steam expander", "Convert steam energy to shaft work")
-    #v(spacing.standard)
-    #panel("06", "Brake / dynamometer", "Apply load and measure mechanical output")
-  ],
-)
-#v(spacing.large)
-#rule()
-#v(spacing.standard)
-#align(center)[#text(size: type-scale.body, weight: "bold")[Fuel chemical energy → heat → steam energy → mechanical shaft output]]
-#v(spacing.compact)
-#align(center)[#small("Original proposed functional arrangement · not an as-built drawing · no generator included")]
+#slide("06  /  PROPOSED SYSTEM", "The proposed prototype follows this process boundary.", [
+  #proposed-system-schematic(compact: true, landscape: true)
+  #v(spacing.standard)
+  #align(center)[#small("Manuscript Figure 1 · proposed design representation · not fabricated or as-built · no generator included")]
 ], "07", "ERNEST")
 #pagebreak()
 
@@ -384,9 +361,7 @@
     #panel("DESIGN STATUS", "Selection remains conditional", "The small reciprocating steam engine is a candidate; an impulse turbine is an alternative. Ratings, pressure, flow and setpoints depend on verified equipment, facility capability, calculations and qualified review.")
   ],
 )
-#v(spacing.standard)
-#rule()
-#v(spacing.compact)
+#rule-element()
 #align(center)[#small("The system is a proposal. No component is represented as procured, fabricated, commissioned or safety-approved.")]
 ], "08", "ERNEST")
 #pagebreak()
@@ -411,9 +386,7 @@
     #panel("POWER", "Synchronized product", "Calculate power from synchronized torque and angular-speed samples over the accepted interval.")
   ],
 )
-#v(spacing.standard)
-#rule()
-#v(spacing.compact)
+#rule-element()
 #align(center)[#small("Useful output is mechanical shaft power—not inferred steam power and not generator-terminal electricity.")]
 ], "09", "ERNEST")
 #pagebreak()
@@ -437,9 +410,7 @@
     #align(center)[ #text(size: type-scale.card-title, weight: "bold")[T3] #v(spacing.micro) #small("Higher feasible level")]
   ],
 )
-#v(spacing.large)
-#rule()
-#v(spacing.standard)
+#rule-element()
 #two-col(
   [
     #kicker("HOLD CONSISTENT")
@@ -471,9 +442,7 @@
     #body("Measure fuel mass flow at the relevant delivery plane; pump speed is not mass flow.\n\nSynchronize torque, speed, fuel input and auxiliary inputs over the same accepted interval.\n\nA new independent run requires a separate startup–steady-state–shutdown cycle. Multiple time samples within one run are not independent replicates.")
   ],
 )
-#v(spacing.standard)
-#rule()
-#v(spacing.standard)
+#rule-element()
 #align(center)[#text(size: type-scale.supporting, weight: "bold")[Calibration, repeatability, uncertainty and deviations must be documented before interpreting differences.]]
 ], "11", "MALGAPO")
 #pagebreak()
@@ -502,9 +471,7 @@
     #body("System-input-to-shaft efficiency at synchronized operating conditions.")
   ],
 )
-#v(spacing.standard)
-#rule()
-#v(spacing.compact)
+#rule-element()
 #align(center)[#text(size: type-scale.body, weight: "bold")[One characterized batch · one controlled temperature variable · measured mechanical output]]
 #v(spacing.large)
 #align(center)[#text(size: type-scale.body, weight: "bold")[Thank you. We welcome your questions.]]
