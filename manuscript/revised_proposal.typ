@@ -152,26 +152,24 @@
     )
     let columns-for = candidate => candidate.map(share => share * 1fr)
     let height-of = candidate => measure(
-      table(
-        columns: columns-for(candidate),
-        stroke: stroke,
-        column-gutter: column-gutter,
-        row-gutter: (0pt,) + range(0, row-count + 1).map(_ => row-gutter),
-        inset: inset,
-        align: align,
-        table.header(
-          repeat: false,
-          // A zero-height sentinel row internalizes the top rule so it cannot
-          // be redrawn at continuation-page boundaries.
-          table.cell(colspan: column-count, stroke: none, fill: none, inset: 0pt)[],
-          table.hline(y: 1, stroke: rule-stroke),
-          ..header-cells,
-          table.hline(stroke: rule-stroke, position: bottom),
-        ),
-        ..data,
-        table.hline(stroke: rule-stroke),
-        table.cell(colspan: column-count, stroke: none, fill: none, inset: 0pt)[],
-      ),
+      [
+        block(above: 0pt, below: 0pt)[line(length: 100%, stroke: rule-stroke)]
+        table(
+          columns: columns-for(candidate),
+          stroke: stroke,
+          column-gutter: column-gutter,
+          row-gutter: row-gutter,
+          inset: inset,
+          align: align,
+          table.header(
+            repeat: false,
+            ..header-cells,
+            table.hline(stroke: rule-stroke, position: bottom),
+          ),
+          ..data,
+        )
+        block(above: 0pt, below: 0pt)[line(length: 100%, stroke: rule-stroke)]
+      ],
       width: size.width,
     ).height
 
@@ -283,26 +281,24 @@
       }
     )
     assert(selected.height > 0pt, message: "Measured table height must be positive.")
-    table(
-      columns: columns-for(selected.weights),
-      stroke: stroke,
-      column-gutter: column-gutter,
-      row-gutter: (0pt,) + range(0, row-count + 1).map(_ => row-gutter),
-      inset: inset,
-      align: align,
-      table.header(
-        repeat: false,
-        // A zero-height sentinel row internalizes the top rule so it cannot
-        // be redrawn at continuation-page boundaries.
-        table.cell(colspan: column-count, stroke: none, fill: none, inset: 0pt)[],
-        table.hline(y: 1, stroke: rule-stroke),
-        ..header-cells,
-        table.hline(stroke: rule-stroke, position: bottom),
-      ),
-      ..data,
-      table.hline(stroke: rule-stroke),
-      table.cell(colspan: column-count, stroke: none, fill: none, inset: 0pt)[],
-    )
+    [
+      block(above: 0pt, below: 0pt)[line(length: 100%, stroke: rule-stroke)]
+      table(
+        columns: columns-for(selected.weights),
+        stroke: stroke,
+        column-gutter: column-gutter,
+        row-gutter: row-gutter,
+        inset: inset,
+        align: align,
+        table.header(
+          repeat: false,
+          ..header-cells,
+          table.hline(stroke: rule-stroke, position: bottom),
+        ),
+        ..data,
+      )
+      block(above: 0pt, below: 0pt)[line(length: 100%, stroke: rule-stroke)]
+    ]
   })
 }
 #set list(marker: "–", indent: 2em, body-indent: 0.5em)
