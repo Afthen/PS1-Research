@@ -34,24 +34,27 @@
 #set text(font: "Arial", size: type-scale.body, fill: rgb("#FFFFFF"), lang: "en")
 #show math.equation: set text(font: "New Computer Modern Math", size: type-scale.equation)
 #let spacing = (
-  // One semantic element interval: all layout gaps and grid gutters are 13 pt.
+  // Layout distances are calibrated against visible glyph gaps, not treated as glyph gaps.
   micro: 13pt,
   compact: 13pt,
   standard: 13pt,
   large: 13pt,
   section: 13pt,
-  page-title: 13pt,
-  panel-label: 13pt,
-  panel-title: 13pt,
+  page-title: 15.5pt,
+  panel-label: 15.5pt,
+  panel-title: 4.5pt,
+  paragraph: 3.5pt,
+  line: 10.5pt,
   columns: 13pt,
   flow: 13pt,
   section-bottom: 13pt,
   flow-turn-top: 13pt,
   flow-turn-bottom: 13pt,
 )
-// Typst leading is the additional baseline lead; use the requested fixed 8 pt.
-// Paragraph separation follows the same 13 pt element interval.
-#set par(leading: 8pt, spacing: spacing.standard)
+// Calibrated against rendered glyph ink: 10.5 pt additional Typst leading
+// produces an 8 pt visible body-line gap; 3.5 pt paragraph spacing produces
+// a 13 pt visible paragraph-to-paragraph gap in the pinned font/compiler.
+#set par(leading: spacing.line, spacing: spacing.paragraph)
 #let ink = palette.ink
 #let muted = palette.muted
 #let faint = palette.faint
@@ -59,7 +62,7 @@
 #let slide-title(value) = text(size: type-scale.title, weight: "bold", fill: ink)[#value]
 #let card-title(value) = text(size: type-scale.card-title, weight: "bold", fill: ink)[#value]
 #let body(value) = [
-  #set par(leading: 8pt, spacing: spacing.standard)
+  #set par(leading: spacing.line, spacing: spacing.paragraph)
   #text(size: type-scale.body, fill: ink)[#value]
 ]
 #let small(value) = [
@@ -255,29 +258,29 @@
 #slide("04  /  THEORETICAL & CONCEPTUAL LOGIC", "Trace the effect from fuel temperature to shaft output.", [
 #flow-row(
   [
-    #align(center)[#card-title("WCO temperature") #v(spacing.compact) #small("Measured before atomizer")]
+    #align(center)[#card-title("WCO temperature") #v(spacing.panel-title) #small("Measured before atomizer")]
   ],
   [#align(center)[ #text(size: type-scale.symbol, weight: "bold")[→]]],
   [
-    #align(center)[#card-title("Fuel properties") #v(spacing.compact) #small("Viscosity + density")]
+    #align(center)[#card-title("Fuel properties") #v(spacing.panel-title) #small("Viscosity + density")]
   ],
   [#align(center)[ #text(size: type-scale.symbol, weight: "bold")[→]]],
   [
-    #align(center)[#card-title("Delivery + spray") #v(spacing.compact) #small("Mass flow + atomization")]
+    #align(center)[#card-title("Delivery + spray") #v(spacing.panel-title) #small("Mass flow + atomization")]
   ],
 )
 #flow-turn()
 #flow-row(
   [
-    #align(center)[#card-title("Shaft output") #v(spacing.compact) #small("Torque × speed")]
+    #align(center)[#card-title("Shaft output") #v(spacing.panel-title) #small("Torque × speed")]
   ],
   [#align(center)[ #text(size: type-scale.symbol, weight: "bold")[←]]],
   [
-    #align(center)[#card-title("Steam generation") #v(spacing.compact) #small("Boiler heat transfer")]
+    #align(center)[#card-title("Steam generation") #v(spacing.panel-title) #small("Boiler heat transfer")]
   ],
   [#align(center)[ #text(size: type-scale.symbol, weight: "bold")[←]]],
   [
-    #align(center)[#card-title("Combustion") #v(spacing.compact) #small("Heat release")]
+    #align(center)[#card-title("Combustion") #v(spacing.panel-title) #small("Heat release")]
   ],
 )
 #v(spacing.large)
@@ -299,9 +302,9 @@
     #kicker("WHAT THIS STUDY WILL TEST")
     #v(spacing.standard)
     #text(size: type-scale.card-title, weight: "bold")[Measured raw-WCO atomizer-inlet temperature]
-    #v(spacing.compact)
+    #v(spacing.panel-title)
     #body("↓\nDirect shaft-power-versus-load response")
-    #v(spacing.compact)
+    #v(spacing.panel-title)
     #text(size: type-scale.supporting)[With synchronized all-input energy accounting]
   ],
 )
