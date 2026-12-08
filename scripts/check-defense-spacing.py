@@ -14,7 +14,7 @@ from pathlib import Path
 from PIL import Image
 import fitz
 
-DPI = 300
+DPI = 600
 SCALE = DPI / 72
 INK_THRESHOLD = 80
 
