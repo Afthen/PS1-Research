@@ -15,9 +15,9 @@
   let l = measure(line)
   let kt = measure(stack(dir: ttb, spacing: 13pt, kicker, title))
   let td = measure(stack(dir: ttb, spacing: 13pt, title, detail))
-  let body = measure(block[#set par(leading: 8pt, spacing: 13pt) #detail #line])
+  let body = measure(stack(dir: ttb, spacing: 13pt, detail, line))
   [
-    **Typst 0.15.1 layout measurements — defense spacing baseline**
+    = Typst 0.15.1 layout measurements — defense spacing baseline
 
     These are Typst layout-box dimensions. They are not pixel glyph bounds.
 
