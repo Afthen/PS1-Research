@@ -88,7 +88,7 @@ def generate() -> tuple[str, dict[str, int]]:
         "",
         "**Scope:** `manuscript/revised_proposal.typ` and its imported Typst/layout modules `manuscript/typography.typ`, `manuscript/figures/proposed-system-schematic.typ`, and `research/research-contract.typ`.",
         "",
-        "**Baseline:** `main` source is the proposal source of truth; this audit snapshot is generated from the current candidate branch. The checker treats source text as data and classifies each numeric occurrence by its surrounding Typst construct. It does not infer physical correctness from the literal itself.",
+        "**Baseline:** `main` source is the proposal source of truth; this audit snapshot is generated from branch `typography/deterministic-typst-assurance`. The checker treats source text as data and classifies each numeric occurrence by its surrounding Typst construct. It does not infer physical correctness from the literal itself.",
         "",
         "## Classification totals",
         "",
