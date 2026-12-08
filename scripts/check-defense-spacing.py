@@ -218,7 +218,7 @@ def check_semantic_spacing_fixture(pdf: Path) -> None:
             ("PAIR89-A", "PAIR55-B", 89.0, 55.0, 55.0),
             ("PAIR34-A", "PAIR21-B", 34.0, 21.0, 21.0),
             ("PAIR21-C", "PAIR13-D", 21.0, 13.0, 13.0),
-            ("PAIR13-E", "PAIR8-F", 13.0, 8.0, 8.0),
+            ("PAIR13-E", "PAIR13-F", 13.0, 13.0, 8.0),
             ("PAIR21-G", "PAIR21-H", 21.0, 21.0, 13.0),
             ("PAIR34-I", "PAIR34-J", 34.0, 34.0, 21.0),
             ("GRID-OUTSIDE-FIRST", "GRID-FIRST", 34.0, 21.0, 21.0),
