@@ -48,7 +48,6 @@
 #let small(value) = text(size: type-scale.supporting, fill: palette.faint)[#value]
 #let rule() = line(length: 100%, stroke: 0.8pt + muted)
 #let foot(n, speaker) = [
-  #v(1fr)
   #line(length: 100%, stroke: 0.45pt + muted)
   #v(5pt)
   #grid(
@@ -62,10 +61,31 @@
   #kicker(section)
   #v(spacing.page-title)
   #slide-title(title)
-  #v(spacing.section-bottom)
-  // Shared vertical composition: content sits in the available field, not
-  // crowded beneath the heading with all residual space stranded at bottom.
-  #v(1fr)
+]
+#let slide(section, title, content, n, speaker) = block(
+  width: 100%,
+  height: 100%,
+)[
+  #grid(
+    columns: 1fr,
+    rows: (auto, 1fr, auto),
+    height: 100%,
+    head(section, title),
+    align(horizon)[#content],
+    foot(n, speaker),
+  )
+]
+#let title-slide(content, n, speaker) = block(
+  width: 100%,
+  height: 100%,
+)[
+  #grid(
+    columns: 1fr,
+    rows: (1fr, auto),
+    height: 100%,
+    align(center + horizon)[#content],
+    foot(n, speaker),
+  )
 ]
 #let panel(label, title, detail) = [
   #kicker(label)
@@ -110,6 +130,7 @@
 ]
 
 // 01 — 0:15 — IMAN
+#title-slide([
 #align(center)[
   #v(1fr)
   #kicker("PROJECT STUDY 1  ·  9 DECEMBER 2026")
@@ -124,10 +145,11 @@
   #v(1fr)
 ]
 #foot("01", "IMAN")
+], "01", "IMAN")
 #pagebreak()
 
 // 02 — 1:00 — IMAN
-#head("01  /  PROBLEM & ENGINEERING RATIONALE", "The fuel condition affects the whole conversion chain.")
+#slide("01  /  PROBLEM & ENGINEERING RATIONALE", "The fuel condition affects the whole conversion chain.", [
 #three-col(
   [
     #panel("FEEDSTOCK", "Variable WCO", "Used cooking oil can vary in viscosity, density, moisture and residual solids. Its actual batch properties must be characterized.")
@@ -147,11 +169,11 @@
   #v(12pt)
   #small("The net effect must be measured; improved atomization or hotter fuel does not automatically mean higher useful output.")
 ]
-#foot("02", "IMAN")
+], "02", "IMAN")
 #pagebreak()
 
 // 03 — 1:15 — IMAN
-#head("02  /  OBJECTIVES & BOUNDARIES", "A focused question, not a broad fuel comparison.")
+#slide("02  /  OBJECTIVES & BOUNDARIES", "A focused question, not a broad fuel comparison.", [
 #weighted-two-col(
   [
     #kicker("WHAT THE STUDY WILL DETERMINE")
@@ -176,11 +198,11 @@
 #rule()
 #v(12pt)
 #align(center)[#text(size: 12pt, weight: "bold")[No fabrication, pressure testing or firing before qualified review, applicable approvals, inspection and approved commissioning.]]
-#foot("03", "IMAN")
+], "03", "IMAN")
 #pagebreak()
 
 // 04 — 0:55 — NEIL
-#head("03  /  LITERATURE SYNTHESIS", "The building blocks already exist in prior research.")
+#slide("03  /  LITERATURE SYNTHESIS", "The building blocks already exist in prior research.", [
 #two-col(
   [
     #panel("FUEL & COMBUSTION", "WCO properties and preheating", "Studies address waste-oil variability, fuel conditioning, preheating, viscosity and combustion behavior. These establish why feedstock characterization and controlled delivery matter.")
@@ -197,11 +219,11 @@
 #rule()
 #v(10pt)
 #small("The review includes experimental studies, method precedents, patents and standards. These source types are not interchangeable; patent disclosures do not prove tested performance.")
-#foot("04", "NEIL")
+], "04", "NEIL")
 #pagebreak()
 
 // 05 — 0:55 — NEIL
-#head("04  /  THEORETICAL & CONCEPTUAL LOGIC", "Trace the effect from fuel temperature to shaft output.")
+#slide("04  /  THEORETICAL & CONCEPTUAL LOGIC", "Trace the effect from fuel temperature to shaft output.", [
 #flow-row(
   [
     #align(center)[#card-title("WCO temperature") #v(8pt) #small("Measured before atomizer")]
@@ -233,11 +255,11 @@
 #rule()
 #v(12pt)
 #align(center)[#text(size: 12pt)[The study tests the system-level response while holding the other declared operating conditions as consistent as practicable.]]
-#foot("05", "NEIL")
+], "05", "NEIL")
 #pagebreak()
 
 // 06 — 0:40 — NEIL
-#head("05  /  BOUNDED RESEARCH GAP", "The contribution is the controlled measurement.")
+#slide("05  /  BOUNDED RESEARCH GAP", "The contribution is the controlled measurement.", [
 #two-col(
   [
     #kicker("ALREADY COVERED")
@@ -260,11 +282,11 @@
 #align(center)[#text(size: 12pt, weight: "bold")[No claim that the architecture, WCO preheating or individual components are new.]]
 #v(7pt)
 #align(center)[#small("Contribution is limited to one characterized batch, the selected apparatus and the tested safe operating range.")]
-#foot("06", "NEIL")
+], "06", "NEIL")
 #pagebreak()
 
 // 07 — 0:55 — ERNEST
-#head("06  /  PROPOSED SYSTEM", "Follow the energy from the feedstock to the brake.")
+#slide("06  /  PROPOSED SYSTEM", "Follow the energy from the feedstock to the brake.", [
 #three-col(
   [
     #panel("01", "WCO storage", "One traceable, characterized batch")
@@ -288,11 +310,11 @@
 #align(center)[#text(size: 17pt, weight: "bold")[Fuel chemical energy → heat → steam energy → mechanical shaft output]]
 #v(10pt)
 #align(center)[#small("Original proposed functional arrangement · not an as-built drawing · no generator included")]
-#foot("07", "ERNEST")
+], "07", "ERNEST")
 #pagebreak()
 
 // 08 — 0:55 — ERNEST
-#head("07  /  ENGINEERING BASIS", "Each stage has to match the next stage.")
+#slide("07  /  ENGINEERING BASIS", "Each stage has to match the next stage.", [
 #two-col(
   [
     #panel("FUEL SIDE", "Condition and atomize", "Measured WCO properties guide filtration, heating, pump and atomizer selection. Temperature affects density and viscosity, so volumetric settings alone cannot establish equal fuel mass flow.")
@@ -309,11 +331,11 @@
 #rule()
 #v(10pt)
 #align(center)[#small("The system is a proposal. No component is represented as procured, fabricated, commissioned or safety-approved.")]
-#foot("08", "ERNEST")
+], "08", "ERNEST")
 #pagebreak()
 
 // 09 — 0:40 — ERNEST
-#head("08  /  DIRECT OUTPUT MEASUREMENT", "Measure torque and speed at the shaft.")
+#slide("08  /  DIRECT OUTPUT MEASUREMENT", "Measure torque and speed at the shaft.", [
 #align(center)[
   #v(12pt)
   #text(size: 28pt, weight: "bold")[$P_b = tau omega$]
@@ -336,11 +358,11 @@
 #rule()
 #v(10pt)
 #align(center)[#small("Useful output is mechanical shaft power—not inferred steam power and not generator-terminal electricity.")]
-#foot("09", "ERNEST")
+], "09", "ERNEST")
 #pagebreak()
 
 // 10 — 0:55 — MALGAPO
-#head("09  /  EXPERIMENTAL DESIGN", "Change one factor. Keep the comparison fair.")
+#slide("09  /  EXPERIMENTAL DESIGN", "Change one factor. Keep the comparison fair.", [
 #align(center)[
   #kicker("SOLE INDEPENDENT VARIABLE · MEASURED IMMEDIATELY BEFORE THE ATOMIZER")
   #v(18pt)
@@ -375,11 +397,11 @@
 )
 #v(10pt)
 #align(center)[#small("T1–T3 are labels, not selected numerical setpoints. Feasible levels follow characterization, circuit validation, uncertainty review and safety approval.")]
-#foot("10", "MALGAPO")
+], "10", "MALGAPO")
 #pagebreak()
 
 // 11 — 0:55 — MALGAPO
-#head("10  /  TEST SEQUENCE & DATA QUALITY", "A valid comparison depends on valid measurements.")
+#slide("10  /  TEST SEQUENCE & DATA QUALITY", "A valid comparison depends on valid measurements.", [
 #two-col(
   [
     #kicker("PROPOSED RUN")
@@ -396,11 +418,11 @@
 #rule()
 #v(12pt)
 #align(center)[#text(size: 12pt, weight: "bold")[Calibration, repeatability, uncertainty and deviations must be documented before interpreting differences.]]
-#foot("11", "MALGAPO")
+], "11", "MALGAPO")
 #pagebreak()
 
 // 12 — 0:40 — MALGAPO
-#head("11  /  PERFORMANCE EVALUATION", "Count every input once. Compare synchronized output.")
+#slide("11  /  PERFORMANCE EVALUATION", "Count every input once. Compare synchronized output.", [
 #align(center)[
   #text(size: 24pt, weight: "bold")[$eta_"sys" = P_b / dot(E)_"in" times 100%$]
   #v(10pt)
@@ -429,4 +451,4 @@
 #align(center)[#text(size: 15pt, weight: "bold")[One characterized batch · one controlled temperature variable · measured mechanical output]]
 #v(24pt)
 #align(center)[#text(size: 16pt, weight: "bold")[Thank you. We welcome your questions.]]
-#foot("12", "MALGAPO")
+], "12", "MALGAPO")
