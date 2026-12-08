@@ -255,19 +255,15 @@ def render_schedule(schedule_path: Path) -> str:
 
 
 def validate_coursework_text_sizes(paths: list[Path]) -> None:
-    """Reject explicit non-12 pt text sizes in generated classroom Typst sources.
-
-    Mathematical script sizing is intrinsic to the math font and is not an
-    explicit document text-size override; embedded vector artwork is audited
-    separately at the rendered-PDF stage.
-    """
+    """Require generated coursework to inherit typography from the shared module."""
     for path in paths:
         source = path.read_text(encoding="utf-8")
-        declared = set(re.findall(r"\bsize\s*:\s*([0-9]+(?:\.[0-9]+)?pt)\b", source))
-        unexpected = sorted(declared - {"12pt"})
-        if unexpected:
+        if '#import "/manuscript/typography.typ": *' not in source:
+            raise SystemExit(f"{path.name} does not import the shared Typst typography contract.")
+        declared = sorted(set(re.findall(r"\\bsize\\s*:\\s*([0-9]+(?:\\.[0-9]+)?pt)\\b", source)))
+        if declared:
             raise SystemExit(
-                f"{path.name} declares nonstandard coursework text sizes: {unexpected}; expected 12pt only."
+                f"{path.name} declares literal font sizes {declared}; use shared body-text-size or a named exception token."
             )
 
 
