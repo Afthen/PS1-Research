@@ -66,7 +66,7 @@
 #let slide-title(value) = text(size: type-scale.title, weight: "bold", fill: ink)[#value]
 #let card-title(value) = text(size: type-scale.card-title, weight: "bold", fill: ink)[#value]
 #let paragraph-stack(value, size, color) = {
-  let parts = value.split("\\n\\n")
+  let parts = value.split("\n\n")
   stack(
     dir: ttb,
     spacing: spacing.body-paragraph,
