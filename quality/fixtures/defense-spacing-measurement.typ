@@ -37,7 +37,7 @@
   #weak-object(5pt, 5pt, 5pt)
 ]
 #let divider-sequence() = block(width: 100%)[
-  #weak-object(8pt, 8pt, 10pt)
+  #weak-object(5pt, 5pt, 10pt)
   #rule-object(rect(width: 100%, height: 0.8pt, fill: white), 0.8pt, 13pt)
   #weak-object(5pt, 5pt, 10pt)
 ]
