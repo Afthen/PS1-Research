@@ -393,7 +393,7 @@ def check_shared_table_source(source: Path, module: Path):
             "raw Typst tables are prohibited in the manuscript; use the shared measured-table component")
     require("repeat: true" not in manuscript_text and "repeat: true" not in module_text,
             "manuscript tables must not repeat headers on continuation pages")
-    require(module_text.count("#line(length: 100%, stroke: rule-stroke)") == 3,
+    require(module_text.count("line(length: 100%, stroke: rule-stroke)") == 3,
             "shared table component must emit exactly three one-time rules")
     require("table.header(" not in module_text and "table.hline(" not in module_text,
             "shared table output must not use repeating headers or per-fragment table rules")
