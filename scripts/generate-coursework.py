@@ -330,7 +330,7 @@ def main() -> None:
         raise SystemExit("Activity 4 combined extract crossed beyond the three requested sections.")
     chunks["activity-4-frameworks"] = frameworks.replace("[*Controlled feedstock and operating conditions*]", "[*Controlled conditions*]")
     chunks["activity-4-frameworks"] = chunks["activity-4-frameworks"].replace("[*System response / dependent variables*]", "[*Measured responses*]")
-    chunks["activity-4-frameworks"] = chunks["activity-4-frameworks"].replace("\n#table(", "\n#v(0.5em)\n#table(")
+    chunks["activity-4-frameworks"] = chunks["activity-4-frameworks"].replace("\n#table(", "\n#v(section-table-gap)\n#table(")
 
     args.output_dir.mkdir(parents=True, exist_ok=True)
     for stale_source in args.output_dir.glob("*.typ"):
@@ -358,7 +358,7 @@ def main() -> None:
 #set list(marker: "–", indent: coursework-list-indent, body-indent: coursework-list-body-indent)
 #set enum(numbering: "1.")
 '''
-    cover_match = re.search(r"#align\(center\)\[\s*#v\(18mm\)", source[:chapter_i])
+    cover_match = re.search(r"#align\(center\)\[\s*#v\(cover-top-space\)", source[:chapter_i])
     cover_start = cover_match.start() if cover_match else -1
     if cover_start < 0 or cover_start >= chapter_i:
         raise SystemExit("Could not locate the manuscript cover before Chapter I.")
@@ -370,8 +370,8 @@ def main() -> None:
     # The title now lives in a paragraph block so Typst applies proper wrapped-line
     # metrics. Extract it as the same semantic title record used by Activity 2.
     title_block_start = cover_source.find("#block(width: 100%)[")
-    title_style = '#set text(size: 12pt, weight: "bold", hyphenate: false)'
-    title_style_end = cover_source.find(title_style, title_block_start)
+    title_style_match = re.search(r'#set text\(size: [^,]+, weight: "bold", hyphenate: false\)', cover_source[title_block_start:])
+    title_style_end = title_block_start + title_style_match.end() if title_style_match else -1
     paragraph_style_start = cover_source.find("#set par(", title_style_end)
     paragraph_style_end = cover_source.find(")", paragraph_style_start)
     title_content_start = cover_source.find("\n", paragraph_style_end) + 1 if paragraph_style_end >= 0 else -1
@@ -382,11 +382,17 @@ def main() -> None:
     if len(cover_blocks) < 10:
         raise SystemExit(f"Manuscript cover extraction found only {len(cover_blocks)} text blocks.")
 
-    chapter_preamble = preamble.replace("margin: 18mm", "margin: 20mm").replace("leading: 0.12em, spacing: 0.45em", "leading: 0.15em, spacing: 0.65em")
+    chapter_preamble = preamble.replace("margin: coursework-page-margin", "margin: chapter-page-margin").replace(
+        "\"leading: coursework-leading, spacing: coursework-spacing\",
+        "\"leading: chapter-leading, spacing: chapter-spacing\",
+    )
     chapter_preamble += "\n#show figure.where(kind: table): set block(breakable: true)\n"
     chapter_preamble += '\n#import "/manuscript/figures/proposed-system-schematic.typ": proposed-system-schematic\n'
-    section_preamble = preamble.replace("margin: 18mm", "margin: 15mm").replace("leading: 0.12em, spacing: 0.45em", "leading: 0.1em, spacing: 0.35em")
-    activity_preamble = preamble.replace("margin: 18mm", "margin: 20mm")
+    section_preamble = preamble.replace("margin: coursework-page-margin", "margin: section-page-margin").replace(
+        "\"leading: coursework-leading, spacing: coursework-spacing\",
+        "\"leading: section-leading, spacing: section-spacing\",
+    )
+    activity_preamble = preamble.replace("margin: coursework-page-margin", "margin: chapter-page-margin")
 
     facts = contract_values(args.research_contract)
     task_rows = render_schedule(args.schedule)
@@ -403,7 +409,7 @@ def main() -> None:
         activity_preamble + render_activity3(args.activity3_template, facts), encoding="utf-8"
     )
     (args.output_dir / "activity-4-frameworks.typ").write_text(
-        section_preamble + helper_definition + "\n\n" + chunks["activity-4-frameworks"] + "\n",
+        section_preamble + chunks["activity-4-frameworks"] + "\n",
         encoding="utf-8",
     )
 
@@ -427,12 +433,12 @@ def main() -> None:
   assert(regular_ascender > 0pt and regular_descender > 0pt,
     message: "Measured chapter font line edges must be positive.")
   set text(spacing: small_o_width, top-edge: regular_ascender, bottom-edge: -regular_descender)
-  set par(justify: false, leading: small_o_height, spacing: capital_o_height, first-line-indent: 1.15em)
+  set par(justify: false, leading: small_o_height, spacing: capital_o_height, first-line-indent: chapter-first-line-indent)
   [
 {chunk}
   ]
 }}'''
-        (args.output_dir / f"{name}.typ").write_text(chapter_preamble + helper_definition + "\n\n" + body, encoding="utf-8")
+        (args.output_dir / f"{name}.typ").write_text(chapter_preamble + body, encoding="utf-8")
 
     expected_typst = {
         "activity-1-gantt", "activity-2-leader-members", "activity-3-answers",
