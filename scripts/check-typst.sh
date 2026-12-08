@@ -83,7 +83,7 @@ for source in "$repo_root"/build/coursework/*.typ; do
   output="$output_root/coursework/$name.pdf"
   mkdir -p "$(dirname "$output")"
   echo "::group::Compile generated coursework/$name.typ"
-  typst compile --font-path "$repo_root/fonts/Arial Narrow" --root "$repo_root" "$source" "$output"
+  typst compile --input "table-rule-stem-ratio=$rule_stem_ratio" --font-path "$repo_root/fonts/Arial Narrow" --root "$repo_root" "$source" "$output"
   test -s "$output"
   echo "Compiled: $output"
   echo "::endgroup::"
