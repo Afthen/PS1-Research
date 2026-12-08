@@ -76,7 +76,7 @@ def check_cover(manuscript: Path):
     ]
     require(
         min(baseline_steps) >= 13.5 and max(baseline_steps) - min(baseline_steps) <= 0.25,
-        f"masthead line rhythm is inconsistent: {baseline_steps!r} pt",
+        f"masthead line rhythm is inconsistent: {baseline_steps!r} pt; lines={[(text, geometry) for text, geometry in lines if text in expected]!r}",
     )
 
     blocks = descendants(pages[0], "block")
