@@ -162,7 +162,7 @@
     #align(center)[#card-title("Delivery + spray") #v(8pt) #small("Mass flow + atomization")]
   ],
 )
-#align(center)[#text(size: 24pt, weight: "bold")[↓]]
+#block(above: 26pt, below: 26pt)[#align(center)[#text(size: 24pt, weight: "bold")[↓]]]
 #grid(
   columns: (1fr, auto, 1fr, auto, 1fr),
   gutter: 10pt,
