@@ -361,13 +361,12 @@ def check_table_fixture(fixture: Path):
     document.close()
 
 
-def visible_image_center_y(document, xref, transform):
-    pixmap = fitz.Pixmap(document, xref)
+def visible_image_center_y(image_bytes, rect):
+    pixmap = fitz.Pixmap(image_bytes)
     if pixmap.n - pixmap.alpha not in (1, 3):
         pixmap = fitz.Pixmap(fitz.csRGB, pixmap)
     channels = pixmap.n
-    alpha_channels = 1 if pixmap.alpha else 0
-    color_channels = channels - alpha_channels
+    color_channels = channels - (1 if pixmap.alpha else 0)
     samples = pixmap.samples
     min_y, max_y = pixmap.height, -1
     for y in range(pixmap.height):
@@ -382,11 +381,10 @@ def visible_image_center_y(document, xref, transform):
             if visible:
                 min_y = min(min_y, y)
                 max_y = max(max_y, y)
-    require(max_y >= min_y, f"logo image xref {xref} has no detectable visible mark")
-    top = fitz.Point(0.5, min_y / pixmap.height) * transform
-    bottom = fitz.Point(0.5, (max_y + 1) / pixmap.height) * transform
+    require(max_y >= min_y, "institutional logo image has no detectable visible mark")
+    normalized_center = (min_y + max_y + 1) / (2 * pixmap.height)
     pixmap = None
-    return (top.y + bottom.y) / 2
+    return rect.y0 + normalized_center * rect.height
 
 
 def check_logo_masthead_alignment(manuscript: Path):
@@ -405,27 +403,23 @@ def check_logo_masthead_alignment(manuscript: Path):
         masthead |= rect
     masthead_center = (masthead.y0 + masthead.y1) / 2
 
-    images = []
-    seen = set()
-    for image in page.get_images(full=True):
-        xref = image[0]
-        if xref in seen:
-            continue
-        seen.add(xref)
-        for rect, transform in page.get_image_rects(xref, transform=True):
-            images.append((xref, fitz.Rect(rect), transform))
+    images = [
+        (index, fitz.Rect(block["bbox"]), block["image"])
+        for index, block in enumerate(page.get_text("dict")["blocks"])
+        if block.get("type") == 1 and block.get("image")
+    ]
     require(len(images) == 2, f"cover must contain exactly two institutional logo frames; found {len(images)}")
-    for xref, rect, transform in images:
+    for index, rect, image_bytes in images:
         frame_center = (rect.y0 + rect.y1) / 2
-        visible_center = visible_image_center_y(document, xref, transform)
+        visible_center = visible_image_center_y(image_bytes, rect)
         require(
             abs(frame_center - masthead_center) <= 1.0,
-            f"cover logo frame xref {xref} is not vertically centered on masthead: "
+            f"cover logo frame {index} is not vertically centered on masthead: "
             f"logo_center={frame_center:.2f} pt, masthead_center={masthead_center:.2f} pt",
         )
         require(
             abs(visible_center - masthead_center) <= 2.5,
-            f"visible logo mark xref {xref} is vertically misaligned with masthead: "
+            f"visible logo mark {index} is vertically misaligned with masthead: "
             f"visible_center={visible_center:.2f} pt, masthead_center={masthead_center:.2f} pt",
         )
     document.close()
