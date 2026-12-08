@@ -5,49 +5,9 @@
 // Visual/layout review authorized by the researcher on 7 December 2026; keep subsequent edits typographic and evidence-based.
 // Owner typography direction (8 December 2026): 12 pt ordinary manuscript text; default word spacing; 0.5 em leading and paragraph spacing; 2 em first-line indent and post-table spacing. The cover masthead is a deliberate 10 pt bold local exception; the table of contents also uses 10 pt.
 #import "../research/research-contract.typ": feedstock_scope, independent_variable, primary_outcome, secondary_outcome, input_boundary, no_generator_scope, expander_candidate, expander_alternative
-#import "/manuscript/typography.typ": measured-table, table-default-column-gutter, table-default-row-gutter
+#import "/manuscript/typography.typ": *
 #import "/manuscript/figures/proposed-system-schematic.typ": proposed-system-schematic
 
-#let page-margin = 20mm
-
-#let body-text-size = 12pt
-#let body-leading = 0.5em
-#let body-paragraph-spacing = 0.5em
-#let body-first-line-indent = 2em
-#let heading-paragraph-indent = 0pt
-#let no-first-line-indent = 0pt
-#let heading-block-above = 2em
-#let heading-block-below = 0.5em
-#let chapter-heading-block-below = 1em
-#let table-figure-above = 1.5em
-#let post-table-gap = 2em
-#let figure-caption-below = 1em
-#let list-indent = 2em
-#let list-body-indent = 0.5em
-#let cover-top-space = 18mm
-#let cover-masthead-font-size = 10pt
-#let cover-masthead-line-height = 14pt
-#let cover-masthead-stack-spacing = 0pt
-#let cover-logo-column-gutter = 0.6em
-#let cover-title-gap = 25mm
-#let cover-title-leading = 16pt
-#let cover-subtitle-gap = 12mm
-#let cover-submission-gap = 16mm
-#let cover-label-gap = 2mm
-#let cover-author-gap = 8mm
-#let cover-author-column-gutter = 0.5em
-#let cover-author-row-gutter = 2pt
-#let cover-author-cell-inset = 0.25em
-#let acknowledgment-heading-gap = 8pt
-#let references-heading-gap = 8pt
-#let outline-text-size = 10pt
-#let outline-indent = 1em
-#let definition-table-row-gutter = 0.25em
-#let definition-table-gap = 0.35em
-#let section-table-gap = 0.5em
-#let reference-leading = 0.5em
-#let reference-paragraph-spacing = 0.5em
-#let reference-hanging-indent = 2em
 #set page(
   paper: "a4",
   margin: page-margin,
