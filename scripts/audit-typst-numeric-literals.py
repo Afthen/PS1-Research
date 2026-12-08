@@ -140,7 +140,17 @@ def main() -> int:
     if args.check:
         existing = args.check.read_text(encoding="utf-8")
         if existing != report:
-            print("Typst numeric-literal audit is stale; regenerate it with --write.", file=sys.stderr)
+            expected_lines = existing.splitlines()
+            generated_lines = report.splitlines()
+            for index, (expected, generated) in enumerate(zip(expected_lines, generated_lines), start=1):
+                if expected != generated:
+                    print(f"Typst numeric-literal audit differs at line {index}.", file=sys.stderr)
+                    print(f"committed: {expected[:240]}", file=sys.stderr)
+                    print(f"generated: {generated[:240]}", file=sys.stderr)
+                    break
+            else:
+                print(f"Typst numeric-literal audit line-count mismatch: committed={len(expected_lines)}, generated={len(generated_lines)}.", file=sys.stderr)
+            print("Regenerate it with --write.", file=sys.stderr)
             return 1
     print(f"Audited {sum(counts.values())} numeric occurrences across {len(SOURCES)} Typst sources.")
     for category, count in counts.items():
