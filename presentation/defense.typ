@@ -66,6 +66,11 @@
   content
   v(previous-fibonacci(size), weak: true)
 }
+#let centered-object(content, size) = {
+  v(previous-fibonacci(size), weak: true)
+  align(center)[#content]
+  v(previous-fibonacci(size), weak: true)
+}
 #let ink = palette.ink
 #let muted = palette.muted
 #let faint = palette.faint
@@ -157,9 +162,9 @@
   middle,
   right,
 )
-#let flow-stage(title, detail) = align(center)[
-  #card-title(title)
-  #small(detail)
+#let flow-stage(title, detail) = [
+  #centered-object(text(size: type-scale.card-title, weight: "bold", fill: ink)[#title], type-scale.card-title)
+  #centered-object(text(size: type-scale.supporting, fill: palette.faint)[#detail], type-scale.supporting)
 ]
 #let flow-row(left, left-arrow, middle, right-arrow, right) = grid(
   columns: (1fr, spacing.flow-arrow-track, 1fr, spacing.flow-arrow-track, 1fr),
@@ -222,11 +227,8 @@
   ],
 )
 #rule-element()
-#align(center)[
-  #semantic-object(text(size: type-scale.card-title, weight: "bold")[Does atomizer-inlet WCO temperature change shaft-power performance?], type-scale.card-title)
-  
-  #small("The net effect must be measured; improved atomization or hotter fuel does not automatically mean higher useful output.")
-]
+#centered-object(text(size: type-scale.card-title, weight: "bold")[Does atomizer-inlet WCO temperature change shaft-power performance?], type-scale.card-title)
+#centered-object(text(size: type-scale.supporting, fill: palette.faint)[The net effect must be measured; improved atomization or hotter fuel does not automatically mean higher useful output.], type-scale.supporting)
 ], "02", "IMAN")
 #pagebreak()
 
@@ -253,7 +255,7 @@
   ],
 )
 #rule-element()
-#align(center)[#semantic-object(text(size: type-scale.supporting, weight: "bold")[No fabrication, pressure testing or firing before qualified review, applicable approvals, inspection and approved commissioning.], type-scale.supporting)]
+#centered-object(text(size: type-scale.supporting, weight: "bold")[No fabrication, pressure testing or firing before qualified review, applicable approvals, inspection and approved commissioning.], type-scale.supporting)
 ], "03", "IMAN")
 #pagebreak()
 
@@ -280,21 +282,21 @@
 #slide("04  /  THEORETICAL & CONCEPTUAL LOGIC", "Trace the effect from fuel temperature to shaft output.", [
 #flow-row(
   flow-stage("WCO temperature", "Measured before atomizer"),
-  [#align(center)[ #semantic-object(text(size: type-scale.symbol, weight: "bold")[→], type-scale.symbol)]],
+  [#centered-object(text(size: type-scale.symbol, weight: "bold")[→], type-scale.symbol)],
   flow-stage("Fuel properties", "Viscosity + density"),
-  [#align(center)[ #semantic-object(text(size: type-scale.symbol, weight: "bold")[→], type-scale.symbol)]],
+  [#centered-object(text(size: type-scale.symbol, weight: "bold")[→], type-scale.symbol)],
   flow-stage("Delivery + spray", "Mass flow + atomization"),
 )
 #flow-turn()
 #flow-row(
   flow-stage("Shaft output", "Torque × speed"),
-  [#align(center)[ #semantic-object(text(size: type-scale.symbol, weight: "bold")[←], type-scale.symbol)]],
+  [#centered-object(text(size: type-scale.symbol, weight: "bold")[←], type-scale.symbol)],
   flow-stage("Steam generation", "Boiler heat transfer"),
-  [#align(center)[ #semantic-object(text(size: type-scale.symbol, weight: "bold")[←], type-scale.symbol)]],
+  [#centered-object(text(size: type-scale.symbol, weight: "bold")[←], type-scale.symbol)],
   flow-stage("Combustion", "Heat release"),
 )
 #rule-element()
-#align(center)[#semantic-object(text(size: type-scale.supporting)[The study tests the system-level response while holding the other declared operating conditions as consistent as practicable.], type-scale.supporting)]
+#centered-object(text(size: type-scale.supporting)[The study tests the system-level response while holding the other declared operating conditions as consistent as practicable.], type-scale.supporting)
 ], "05", "NEIL")
 #pagebreak()
 
@@ -329,7 +331,7 @@
 #slide("06  /  PROPOSED SYSTEM", "The proposed prototype follows this process boundary.", [
   #proposed-system-schematic(compact: true, landscape: true)
   
-  #align(center)[#small("Manuscript Figure 1 · proposed design representation · not fabricated or as-built · no generator included")]
+  #centered-object(text(size: type-scale.supporting, fill: palette.faint)[Manuscript Figure 1 · proposed design representation · not fabricated or as-built · no generator included], type-scale.supporting)
 ], "07", "ERNEST")
 #pagebreak()
 
@@ -348,18 +350,14 @@
   ],
 )
 #rule-element()
-#align(center)[#small("The system is a proposal. No component is represented as procured, fabricated, commissioned or safety-approved.")]
+#centered-object(text(size: type-scale.supporting, fill: palette.faint)[The system is a proposal. No component is represented as procured, fabricated, commissioned or safety-approved.], type-scale.supporting)
 ], "08", "ERNEST")
 #pagebreak()
 
 // 09 — 0:40 — ERNEST
 #slide("08  /  DIRECT OUTPUT MEASUREMENT", "Measure torque and speed at the shaft.", [
-#align(center)[
-  
-   #semantic-object(text(size: type-scale.equation, weight: "bold")[$P_b = tau omega$], type-scale.equation)
-  
-  #semantic-object(text(size: type-scale.supporting)[$omega = (2 pi N) / 60$], type-scale.supporting)
-]
+#centered-object(text(size: type-scale.equation, weight: "bold")[$P_b = tau omega$], type-scale.equation)
+#centered-object(text(size: type-scale.supporting)[$omega = (2 pi N) / 60$], type-scale.supporting)
 
 #three-col(
   [
@@ -373,27 +371,27 @@
   ],
 )
 #rule-element()
-#align(center)[#small("Useful output is mechanical shaft power—not inferred steam power and not generator-terminal electricity.")]
+#centered-object(text(size: type-scale.supporting, fill: palette.faint)[Useful output is mechanical shaft power—not inferred steam power and not generator-terminal electricity.], type-scale.supporting)
 ], "09", "ERNEST")
 #pagebreak()
 
 // 10 — 0:55 — MALGAPO
 #slide("09  /  EXPERIMENTAL DESIGN", "Change one factor. Keep the comparison fair.", [
-#align(center)[
-  #kicker("SOLE INDEPENDENT VARIABLE · MEASURED IMMEDIATELY BEFORE THE ATOMIZER")
-  
-   #semantic-object(text(size: type-scale.card-title, weight: "bold")[#independent_variable], type-scale.card-title)
-]
+#centered-object(text(size: type-scale.kicker, weight: "bold", fill: palette.muted)[SOLE INDEPENDENT VARIABLE · MEASURED IMMEDIATELY BEFORE THE ATOMIZER], type-scale.kicker)
+#centered-object(text(size: type-scale.card-title, weight: "bold")[#independent_variable], type-scale.card-title)
 
 #three-col(
   [
-    #align(center)[ #semantic-object(text(size: type-scale.card-title, weight: "bold")[T1], type-scale.card-title)  #small("Lower feasible level")]
+    #centered-object(text(size: type-scale.card-title, weight: "bold")[T1], type-scale.card-title)
+    #centered-object(text(size: type-scale.supporting, fill: palette.faint)[Lower feasible level], type-scale.supporting)
   ],
   [
-    #align(center)[ #semantic-object(text(size: type-scale.card-title, weight: "bold")[T2], type-scale.card-title)  #small("Intermediate level")]
+    #centered-object(text(size: type-scale.card-title, weight: "bold")[T2], type-scale.card-title)
+    #centered-object(text(size: type-scale.supporting, fill: palette.faint)[Intermediate level], type-scale.supporting)
   ],
   [
-    #align(center)[ #semantic-object(text(size: type-scale.card-title, weight: "bold")[T3], type-scale.card-title)  #small("Higher feasible level")]
+    #centered-object(text(size: type-scale.card-title, weight: "bold")[T3], type-scale.card-title)
+    #centered-object(text(size: type-scale.supporting, fill: palette.faint)[Higher feasible level], type-scale.supporting)
   ],
 )
 #rule-element()
@@ -410,7 +408,7 @@
   ],
 )
 
-#align(center)[#small("T1–T3 are labels, not selected numerical setpoints. Feasible levels follow characterization, circuit validation, uncertainty review and safety approval.")]
+#centered-object(text(size: type-scale.supporting, fill: palette.faint)[T1–T3 are labels, not selected numerical setpoints. Feasible levels follow characterization, circuit validation, uncertainty review and safety approval.], type-scale.supporting)
 ], "10", "MALGAPO")
 #pagebreak()
 
@@ -429,17 +427,14 @@
   ],
 )
 #rule-element()
-#align(center)[#semantic-object(text(size: type-scale.supporting, weight: "bold")[Calibration, repeatability, uncertainty and deviations must be documented before interpreting differences.], type-scale.supporting)]
+#centered-object(text(size: type-scale.supporting, weight: "bold")[Calibration, repeatability, uncertainty and deviations must be documented before interpreting differences.], type-scale.supporting)
 ], "11", "MALGAPO")
 #pagebreak()
 
 // 12 — 0:40 — MALGAPO
 #slide("11  /  PERFORMANCE EVALUATION", "Count every input once. Compare synchronized output.", [
-#align(center)[
-   #semantic-object(text(size: type-scale.equation, weight: "bold")[$eta_"sys" = P_b / dot(E)_"in" times 100%$], type-scale.equation)
-  
-  #semantic-object(text(size: type-scale.supporting)[Fuel energy + auxiliary electrical real power + external thermal input], type-scale.supporting)
-]
+#centered-object(text(size: type-scale.equation, weight: "bold")[$eta_"sys" = P_b / dot(E)_"in" times 100%$], type-scale.equation)
+#centered-object(text(size: type-scale.supporting)[Fuel energy + auxiliary electrical real power + external thermal input], type-scale.supporting)
 
 #two-col(
   [
@@ -458,7 +453,7 @@
   ],
 )
 #rule-element()
-#align(center)[#semantic-object(text(size: type-scale.body, weight: "bold")[One characterized batch · one controlled temperature variable · measured mechanical output], type-scale.body)]
+#centered-object(text(size: type-scale.body, weight: "bold")[One characterized batch · one controlled temperature variable · measured mechanical output], type-scale.body)
 
-#align(center)[#semantic-object(text(size: type-scale.body, weight: "bold")[Thank you. We welcome your questions.], type-scale.body)]
+#centered-object(text(size: type-scale.body, weight: "bold")[Thank you. We welcome your questions.], type-scale.body)
 ], "12", "MALGAPO")
