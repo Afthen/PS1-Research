@@ -5,65 +5,69 @@
 // Border weight and text clearance derive from the active typeface's measured
 // narrow l/I stem and the actual cap height of each panel's heading size.
 
-#let stroke-width = context {
-  let cap-height = measure({ set text(size: 10pt, top-edge: "bounds", bottom-edge: "bounds"); [M] }).height
-  cap-height * float(sys.inputs.at("table-rule-stem-ratio"))
-}
-#let safe-inset = (font-size) => context {
-  let cap-height = measure({
-    set text(size: font-size, top-edge: "bounds", bottom-edge: "bounds")
-    [M]
-  }).height
-  cap-height + stroke-width
-}
-
 #let stage-title-size = 11pt
 #let stage-detail-size = 9pt
 #let panel-title-size = 10pt
 #let panel-detail-size = 9pt
 #let footnote-size = 8pt
 
-#let stage = (number, title, detail, compact: false) => block(
-  width: 100%,
-  inset: (
-    x: 7pt,
-    top: safe-inset(stage-title-size),
-    bottom: safe-inset(stage-detail-size),
-  ),
-  stroke: stroke-width,
-)[
-  #v(if compact { 1pt } else { 3pt })
-  #align(center)[
-    #set text(size: stage-title-size, weight: "bold")
-    #number#text()[.] #h(0.25em)#title
-    #v(if compact { 2pt } else { 5pt })
-    #set text(size: stage-detail-size, weight: "regular")
-    #detail
+#let stage = (number, title, detail, compact: false) => context {
+  let cap-height = measure({ set text(size: 10pt, top-edge: "bounds", bottom-edge: "bounds"); [M] }).height
+  let stroke-width = cap-height * float(sys.inputs.at("table-rule-stem-ratio"))
+  let safe-inset = (font-size) => measure({
+    set text(size: font-size, top-edge: "bounds", bottom-edge: "bounds")
+    [M]
+  }).height + stroke-width
+  block(
+    width: 100%,
+    inset: (
+      x: 7pt,
+      top: safe-inset(stage-title-size),
+      bottom: safe-inset(stage-detail-size),
+    ),
+    stroke: stroke-width,
+  )[
+    #v(if compact { 1pt } else { 3pt })
+    #align(center)[
+      #set text(size: stage-title-size, weight: "bold")
+      #number#text()[.] #h(0.25em)#title
+      #v(if compact { 2pt } else { 5pt })
+      #set text(size: stage-detail-size, weight: "regular")
+      #detail
+    ]
+    #v(5pt)
   ]
-  #v(5pt)
-]
+}
 
 #let flow-arrow = align(center)[#text(size: stage-title-size)[↓]]
 
-#let plane = (title, detail, compact: false) => block(
-  width: 100%,
-  inset: (
-    x: 6pt,
-    top: safe-inset(panel-title-size),
-    bottom: safe-inset(panel-detail-size),
-  ),
-  stroke: stroke-width,
-)[
-  #v(5pt)
-  #align(center)[
-    #set text(size: panel-title-size, weight: "bold")
-    #title
+#let plane = (title, detail, compact: false) => context {
+  let cap-height = measure({ set text(size: 10pt, top-edge: "bounds", bottom-edge: "bounds"); [M] }).height
+  let stroke-width = cap-height * float(sys.inputs.at("table-rule-stem-ratio"))
+  let safe-inset = (font-size) => measure({
+    set text(size: font-size, top-edge: "bounds", bottom-edge: "bounds")
+    [M]
+  }).height + stroke-width
+  block(
+    width: 100%,
+    inset: (
+      x: 6pt,
+      top: safe-inset(panel-title-size),
+      bottom: safe-inset(panel-detail-size),
+    ),
+    stroke: stroke-width,
+  )[
+    #v(5pt)
+    #align(center)[
+      #set text(size: panel-title-size, weight: "bold")
+      #title
+    ]
+    #v(5pt)
+    #set text(size: panel-detail-size, weight: "regular")
+    #detail
+    #v(if compact { 2pt } else { 5pt })
   ]
-  #v(5pt)
-  #set text(size: panel-detail-size, weight: "regular")
-  #detail
-  #v(if compact { 2pt } else { 5pt })
-]
+}
 
 #let section-title = (label, compact: false) => block(
   width: 100%,
@@ -73,7 +77,14 @@
   #align(center)[#text(size: panel-title-size, weight: "bold")[#label]]
 ]
 
-#let proposed-system-schematic = (compact: false) => {
+#let proposed-system-schematic = (compact: false) => context {
+  let cap-height = measure({ set text(size: 10pt, top-edge: "bounds", bottom-edge: "bounds"); [M] }).height
+  let stroke-width = cap-height * float(sys.inputs.at("table-rule-stem-ratio"))
+  let safe-inset = (font-size) => measure({
+    set text(size: font-size, top-edge: "bounds", bottom-edge: "bounds")
+    [M]
+  }).height + stroke-width
+
   set text(font: "Arial", size: panel-detail-size, lang: "en")
   set par(justify: false, leading: 14pt, spacing: 0pt, first-line-indent: 0pt)
 
