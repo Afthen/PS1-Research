@@ -459,12 +459,18 @@ def check_table_fixture(fixture: Path):
 
     short_data_pages = [i for i, page_text in enumerate(all_text) if "SHORT-TABLE-DATA-UNIQUE" in page_text]
     short_caption_pages = [i for i, page_text in enumerate(all_text) if "SHORT-TABLE-CAPTION-UNIQUE" in page_text]
+    short_header_a_pages = [i for i, page_text in enumerate(all_text) if "SHORT-COL-A-UNIQUE" in page_text]
+    short_header_b_pages = [i for i, page_text in enumerate(all_text) if "SHORT-COL-B-UNIQUE" in page_text]
     anchor_pages = [i for i, page_text in enumerate(all_text) if "SHORT-TABLE-ANCHOR" in page_text]
-    require(len(short_data_pages) == 1 and len(short_caption_pages) == 1 and len(anchor_pages) == 1,
-            "short-table page-break fixture lost or duplicated its anchor, data row, or caption")
+    require(len(short_data_pages) == 1 and len(short_caption_pages) == 1
+            and len(short_header_a_pages) == 1 and len(short_header_b_pages) == 1
+            and len(anchor_pages) == 1,
+            "short-table page-break fixture lost or duplicated its anchor, header, data row, or caption")
     short_page = short_data_pages[0]
-    require(short_caption_pages[0] == short_page,
-            "short-table caption must remain with its final data row")
+    require(short_caption_pages[0] == short_page
+            and short_header_a_pages[0] == short_page
+            and short_header_b_pages[0] == short_page,
+            "short-table header, final data row, and caption must remain on the same page")
     require(anchor_pages[0] < short_page,
             "short table must move off the deliberately crowded page")
     require(len(horizontal_strokes(document[anchor_pages[0]])) == 0,
