@@ -155,8 +155,8 @@
   #stack(
     dir: ttb,
     spacing: 8pt,
-    [#text(size: type-scale.hero, weight: "bold", fill: ink)[From waste cooking oil]],
-    [#text(size: type-scale.hero, weight: "bold", fill: ink)[to measured shaft power]],
+    block(width: 100%)[#align(center)[#text(size: type-scale.hero, weight: "bold", fill: ink)[From waste cooking oil]]],
+    block(width: 100%)[#align(center)[#text(size: type-scale.hero, weight: "bold", fill: ink)[to measured shaft power]]],
   )
   #v(spacing.large)
   #rule()
