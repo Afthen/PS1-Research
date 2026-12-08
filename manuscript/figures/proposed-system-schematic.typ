@@ -1,37 +1,66 @@
 // Native Typst source for Figure 1.
 // All labels, boundaries, process links, measurement planes, and equations are
 // composed as Typst content; no external SVG or raster diagram is required.
+//
+// Border weight and text clearance derive from the active typeface's measured
+// narrow l/I stem and the actual cap height of each panel's heading size.
+
+#let stroke-width = context {
+  let cap-height = measure({ set text(size: 10pt, top-edge: "bounds", bottom-edge: "bounds"); [M] }).height
+  cap-height * float(sys.inputs.at("table-rule-stem-ratio"))
+}
+#let safe-inset = (font-size) => context {
+  let cap-height = measure({
+    set text(size: font-size, top-edge: "bounds", bottom-edge: "bounds")
+    [M]
+  }).height
+  cap-height + stroke-width
+}
+
+#let stage-title-size = 11pt
+#let stage-detail-size = 9pt
+#let panel-title-size = 10pt
+#let panel-detail-size = 9pt
+#let footnote-size = 8pt
 
 #let stage = (number, title, detail, compact: false) => block(
   width: 100%,
-  inset: (x: 7pt, y: if compact { 3pt } else { 6pt }),
-  stroke: 0.8pt,
+  inset: (
+    x: 7pt,
+    top: safe-inset(stage-title-size),
+    bottom: safe-inset(stage-detail-size),
+  ),
+  stroke: stroke-width,
 )[
   #v(if compact { 1pt } else { 3pt })
   #align(center)[
-    #set text(size: 11pt, weight: "bold")
+    #set text(size: stage-title-size, weight: "bold")
     #number#text()[.] #h(0.25em)#title
-#v(if compact { 2pt } else { 5pt })
-    #set text(size: 9pt, weight: "regular")
+    #v(if compact { 2pt } else { 5pt })
+    #set text(size: stage-detail-size, weight: "regular")
     #detail
   ]
   #v(5pt)
 ]
 
-#let flow-arrow = align(center)[#text(size: 11pt)[↓]]
+#let flow-arrow = align(center)[#text(size: stage-title-size)[↓]]
 
 #let plane = (title, detail, compact: false) => block(
   width: 100%,
-  inset: (x: 6pt, y: if compact { 3pt } else { 8pt }),
-  stroke: 0.8pt,
+  inset: (
+    x: 6pt,
+    top: safe-inset(panel-title-size),
+    bottom: safe-inset(panel-detail-size),
+  ),
+  stroke: stroke-width,
 )[
   #v(5pt)
   #align(center)[
-    #set text(size: 10pt, weight: "bold")
+    #set text(size: panel-title-size, weight: "bold")
     #title
   ]
   #v(5pt)
-  #set text(size: 9pt, weight: "regular")
+  #set text(size: panel-detail-size, weight: "regular")
   #detail
   #v(if compact { 2pt } else { 5pt })
 ]
@@ -41,23 +70,27 @@
   above: if compact { 2pt } else { 9pt },
   below: if compact { 1pt } else { 7pt },
 )[
-  #align(center)[#text(size: 10pt, weight: "bold")[#label]]
+  #align(center)[#text(size: panel-title-size, weight: "bold")[#label]]
 ]
 
 #let proposed-system-schematic = (compact: false) => {
-  set text(font: "Arial", size: 9pt, lang: "en")
+  set text(font: "Arial", size: panel-detail-size, lang: "en")
   set par(justify: false, leading: 14pt, spacing: 0pt, first-line-indent: 0pt)
 
-  block(width: 100%, inset: if compact { 6pt } else { 8pt }, stroke: 1pt)[
-     #v(if compact { 2pt } else { 8pt })
-    #text(size: 10pt, weight: "bold")[DECLARED SYSTEM BOUNDARY]
+  block(
+    width: 100%,
+    inset: (x: 8pt, top: safe-inset(panel-title-size), bottom: safe-inset(footnote-size)),
+    stroke: stroke-width,
+  )[
+    #v(if compact { 2pt } else { 8pt })
+    #text(size: panel-title-size, weight: "bold")[DECLARED SYSTEM BOUNDARY]
     #v(if compact { 6pt } else { 16pt })
-    #align(center)[#text(size: 11pt, weight: "bold")[PROPOSED PROCESS SEQUENCE]]
+    #align(center)[#text(size: stage-title-size, weight: "bold")[PROPOSED PROCESS SEQUENCE]]
     #v(if compact { 6pt } else { 16pt })
 
     #grid(
       columns: 1,
-      gutter: if compact { 3pt } else { 3pt },
+      gutter: 3pt,
       stage(1, [WCO conditioning], [One traceable batch; characterize, dewater, homogenize, and store], compact: compact),
       flow-arrow,
       stage(2, [Preheat and fuel delivery], [Condition to each test temperature; pump, meter, and verify WCO mass flow], compact: compact),
@@ -89,16 +122,23 @@
     )
 
     #section-title([SYNCHRONIZED MEASUREMENT AND RAW-DATA RECORD], compact: compact)
-    #block(width: 100%, inset: if compact { 3pt } else { 7pt }, stroke: 0.8pt)[
-      #v(if compact { 1pt } else { 3pt })
+    #block(
+      width: 100%,
+      inset: (x: 7pt, top: safe-inset(panel-detail-size), bottom: safe-inset(panel-detail-size)),
+      stroke: stroke-width,
+    )[
       #align(center)[
         $T_"in"$ · WCO mass flow · steam flow/state · torque · speed · $P_"aux"$ · exhaust temperature
       ]
     ]
 
     #v(if compact { 2pt } else { 7pt })
-    #block(width: 100%, inset: if compact { 4pt } else { 7pt }, stroke: 0.8pt)[
-      #text(size: 10pt, weight: "bold")[SYSTEM-INPUT-TO-SHAFT ENERGY BOUNDARY]
+    #block(
+      width: 100%,
+      inset: (x: 7pt, top: safe-inset(panel-title-size), bottom: safe-inset(panel-detail-size)),
+      stroke: stroke-width,
+    )[
+      #text(size: panel-title-size, weight: "bold")[SYSTEM-INPUT-TO-SHAFT ENERGY BOUNDARY]
       #v(5pt)
       Inputs: WCO chemical-energy rate; auxiliary real electrical power ($P_"aux"$).
       #linebreak()
@@ -107,8 +147,8 @@
       Output: directly measured net shaft power ($P_b$); count each input once.
     ]
 
-     #v(2pt)
-    #align(center)[#text(size: 8pt)[Concept only; not to scale; candidate equipment and operating limits remain subject to verification and qualified review.]]
+    #v(2pt)
+    #align(center)[#text(size: footnote-size)[Concept only; not to scale; candidate equipment and operating limits remain subject to verification and qualified review.]]
     #v(0pt)
   ]
 }
