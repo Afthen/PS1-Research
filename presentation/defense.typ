@@ -6,7 +6,7 @@
   margin-x: 0.62in,
   margin-y: 0.42in,
 )
-#let paragraph-leading = 0.8em
+#let paragraph-leading = 8pt
 #let rule-strokes = (
   primary: 0.8pt,
   footer: 0.45pt,
@@ -15,9 +15,9 @@
 #import "../research/research-contract.typ": feedstock_scope, independent_variable, primary_outcome, secondary_outcome, independent_variable_label, primary_outcome_label, secondary_outcome_label, input_boundary, no_generator_scope, budget_ceiling, base_case_target, expander_candidate, expander_alternative
 
 #set page(
-  width: page-geometry.width,
-  height: page-geometry.height,
-  margin: (x: page-geometry.margin-x, y: page-geometry.margin-y),
+  width: 13.333in,
+  height: 7.5in,
+  margin: (x: 0.62in, y: 0.42in),
   fill: rgb("#000000"),
 )
 // Heading and paragraph behavior is governed by the shared semantic tokens below.
@@ -30,10 +30,9 @@
   faint: rgb("#BDBDBD"),
 )
 #let type-scale = (
-  // Lower-Fibonacci typography: each role uses the greatest Fibonacci point size
-  // not greater than its previous size (47→34, 29→21, 22→21, 18→13, 14→13, 11→8).
+  // Fibonacci hierarchy: the section slide title returns to 21 pt.
   hero: 55pt,
-  title: 34pt,
+  title: 21pt,
   card-title: 21pt,
   body: 13pt,
   supporting: 13pt,
@@ -47,24 +46,24 @@
 #set text(font: "Arial", size: type-scale.body, fill: rgb("#FFFFFF"), lang: "en")
 #show math.equation: set text(font: "New Computer Modern Math", size: type-scale.equation)
 #let spacing = (
-  // Fibonacci spacing progression in points: 5, 8, 13, 21, 34.
-  micro: 5pt,
-  compact: 8pt,
+  // One semantic element interval: all layout gaps and grid gutters are 13 pt.
+  micro: 13pt,
+  compact: 13pt,
   standard: 13pt,
-  large: 21pt,
-  section: 34pt,
-  page-title: 21pt,
+  large: 13pt,
+  section: 13pt,
+  page-title: 13pt,
   panel-label: 13pt,
-  panel-title: 8pt,
-  columns: 21pt,
+  panel-title: 13pt,
+  columns: 13pt,
   flow: 13pt,
-  section-bottom: 21pt,
-  flow-turn-top: 21pt,
-  flow-turn-bottom: 21pt,
+  section-bottom: 13pt,
+  flow-turn-top: 13pt,
+  flow-turn-bottom: 13pt,
 )
-// Fixed physical leading avoids em-scaled line gaps that grow with font size.
-// A 5 pt line lead and 8 pt paragraph gap provide one repeatable rhythm.
-#set par(leading: paragraph-leading, spacing: spacing.compact)
+// Typst leading is the additional baseline lead; use the requested fixed 8 pt.
+// Paragraph separation follows the same 13 pt element interval.
+#set par(leading: paragraph-leading, spacing: spacing.standard)
 #let ink = palette.ink
 #let muted = palette.muted
 #let faint = palette.faint
@@ -72,11 +71,11 @@
 #let slide-title(value) = text(size: type-scale.title, weight: "bold", fill: ink)[#value]
 #let card-title(value) = text(size: type-scale.card-title, weight: "bold", fill: ink)[#value]
 #let body(value) = [
-  #set par(leading: spacing.micro, spacing: spacing.compact)
+  #set par(leading: 8pt, spacing: spacing.standard)
   #text(size: type-scale.body, fill: ink)[#value]
 ]
 #let small(value) = [
-  #set par(leading: spacing.micro, spacing: spacing.compact)
+  #set par(leading: 8pt, spacing: spacing.standard)
   #text(size: type-scale.supporting, fill: palette.faint)[#value]
 ]
 #let rule() = line(length: 100%, stroke: rule-strokes.primary + muted)
@@ -165,7 +164,14 @@
 #align(center)[
   #kicker("PROJECT STUDY 1  ·  9 DECEMBER 2026")
   #v(spacing.section)
-  #text(size: type-scale.hero, weight: "bold", fill: ink)[From waste cooking oil#linebreak()to measured shaft power]
+  // Reserve each 55 pt display line's measured glyph envelope, then add
+  // the requested 8 pt inter-line gap as a separate layout interval.
+  #stack(
+    dir: ttb,
+    spacing: 8pt,
+    block(width: 100%, height: type-scale.hero * 1.3)[#align(center)[#text(size: type-scale.hero, weight: "bold", fill: ink)[From waste cooking oil]]],
+    block(width: 100%, height: type-scale.hero * 1.3)[#align(center)[#text(size: type-scale.hero, weight: "bold", fill: ink)[to measured shaft power]]],
+  )
   #v(spacing.large)
   #rule()
   #v(spacing.large)
