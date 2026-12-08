@@ -107,10 +107,10 @@
   ]
 }
 
-#let section-title = (label, compact: false, clearance: zero-spacing) => block(
+#let section-title = (label, compact: false) => block(
   width: 100%,
   above: section-title-above(compact),
-  below: clearance,
+  below: zero-spacing,
 )[
   #align(center)[#text(size: panel-title-size, weight: "bold")[#label]]
 ]
@@ -164,7 +164,8 @@
       stage(6, [Brake / dynamometer], [Apply load; measure shaft torque and rotational speed directly], compact: compact),
     )
 
-    #section-title([PROCESS AND SUPPORTING STREAMS], compact: compact, clearance: section-heading-clearance)
+    #section-title([PROCESS AND SUPPORTING STREAMS], compact: compact)
+    #v(section-heading-clearance, weak: false)
     #grid(
       columns: (1fr, 1fr),
       gutter: plane-grid-gap,
@@ -172,7 +173,8 @@
       plane([WATER / STEAM / SHAFT], [Feedwater → boiler; steam → expander; mechanical shaft → brake], compact: compact),
     )
 
-    #section-title([MEASUREMENT PLANES], compact: compact, clearance: section-heading-clearance)
+    #section-title([MEASUREMENT PLANES], compact: compact)
+    #v(section-heading-clearance, weak: false)
     #grid(
       columns: (1fr, 1fr, 1fr),
       gutter: plane-grid-gap,
@@ -181,7 +183,8 @@
       plane([SHAFT PLANE], [Synchronized torque and speed measurement; #align(center)[$P_b = tau omega$]], compact: compact),
     )
 
-    #section-title([SYNCHRONIZED MEASUREMENT AND RAW-DATA RECORD], compact: compact, clearance: section-heading-clearance)
+    #section-title([SYNCHRONIZED MEASUREMENT AND RAW-DATA RECORD], compact: compact)
+    #v(section-heading-clearance, weak: false)
     #block(
       width: 100%,
       inset: (x: measurement-horizontal-inset, y: measurement-vertical-inset(compact)),
