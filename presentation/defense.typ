@@ -102,7 +102,7 @@
 #let small(value) = paragraph-stack(value, type-scale.supporting, palette.faint)
 #let rule() = line(length: 100%, stroke: rule-strokes.primary + muted)
 // The divider is a semantic element; visible clearance is checked against rendered glyph ink.
-#let rule-element() = block(width: 100%, above: 13pt, below: 13pt)[#rule()]
+#let rule-element() = block(width: 100%, height: rule-strokes.primary, above: 13pt, below: 13pt)[#align(center + horizon)[#rule()]]
 #let foot(n, speaker) = [
   #line(length: 100%, stroke: rule-strokes.footer + muted)
   #v(spacing.micro)
