@@ -12,6 +12,7 @@ repo_root="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 # The committed audit text is regenerated whenever source inventory wording changes.
 # This wrapper check must run against the same commit that owns the generated inventory.
 # Keep the prose classification legend identical to the generator's source strings.
+# The named-token legend is validated verbatim against the committed inventory.
 # Check source tooling and the committed numeric inventory before compiling.
 python3 - "$repo_root" <<'PY'
 from pathlib import Path
