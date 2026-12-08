@@ -32,30 +32,31 @@
   faint: rgb("#BDBDBD"),
 )
 #let type-scale = (
-  // Every semantic role advances exactly one Fibonacci step.
-  hero: 89pt,
-  title: 34pt,
-  card-title: 34pt,
-  body: 21pt,
-  supporting: 21pt,
-  kicker: 13pt,
-  metadata: 13pt,
-  symbol: 21pt,
+  // Restore the preceding Fibonacci hierarchy for presentation-scale legibility.
+  hero: 55pt,
+  title: 21pt,
+  card-title: 21pt,
+  body: 13pt,
+  supporting: 13pt,
+  kicker: 8pt,
+  metadata: 8pt,
+  symbol: 13pt,
 )
 // Match the manuscript's owner-supplied Arial Narrow text face. Keep equations
 // in New Computer Modern Math so changing the prose face does not alter math.
 #set text(font: "Arial", size: type-scale.body, fill: rgb("#FFFFFF"), lang: "en")
 // Equation font and size are set by equation-object from its connected text role.
 #let spacing = (
-  // Prose leading is independently calibrated; object margins are derived from type size.
+  // Direct Typst layout distances; these are not visible-glyph targets.
   zero: 0pt,
-  line: 13pt,
+  line: 8pt,
   standard: 13pt,
   columns: 13pt,
   flow: 13pt,
   flow-arrow-track: 13pt,
-  // The 21 pt semantic arrow's visible ink was 10.44 pt above the gap midpoint; offset it by the measured correction from the prior -4.7 pt setting.
-  flow-turn-optical-y: 5.74pt,
+  hero-line-gap: 8pt,
+  rule-gap: 13pt,
+  footer-rule-gap: 13pt,
   flow-turn-row-height: 39pt,
 )
 #set par(leading: spacing.line, spacing: spacing.zero)
@@ -71,10 +72,9 @@
 #let kicker(value) = semantic-object(text(size: type-scale.kicker, weight: "bold", fill: palette.muted)[#value], type-scale.kicker)
 #let slide-title(value) = semantic-object(text(size: type-scale.title, weight: "bold", fill: ink)[#value], type-scale.title)
 #let hero-line(value) = context {
-  let glyph = text(size: type-scale.hero, weight: "bold", fill: ink, top-edge: "bounds", bottom-edge: "bounds")[#value]
-  v(previous-fibonacci(type-scale.hero), weak: true)
-  block(width: 100%, height: measure(glyph).height)[#align(center)[#glyph]]
-  v(previous-fibonacci(type-scale.hero), weak: true)
+  block(above: spacing.hero-line-gap, below: spacing.hero-line-gap, width: 100%)[
+    #align(center)[#text(size: type-scale.hero, weight: "bold", fill: ink)[#value]]
+  ]
 }
 #let card-title(value) = semantic-object(text(size: type-scale.card-title, weight: "bold", fill: ink)[#value], type-scale.card-title)
 #let paragraph-stack(value, size, color) = {
@@ -94,16 +94,16 @@
 #let body(value) = paragraph-stack(value, type-scale.body, ink)
 #let small(value) = paragraph-stack(value, type-scale.supporting, palette.faint)
 #let rule() = line(length: 100%, stroke: rule-strokes.primary + muted)
-// The divider is a semantic element; visible clearance is checked against rendered glyph ink.
-#let rule-element() = block(above: spacing.zero, below: spacing.zero, width: 100%, height: rule-strokes.primary)[#align(center + horizon)[#rule()]]
+// Rules occupy explicit stroke-aware blocks with layout clearance on both sides.
+#let rule-element() = block(above: spacing.rule-gap, below: spacing.rule-gap, width: 100%, height: rule-strokes.primary)[#align(center + horizon)[#rule()]]
+#let footer-rule() = block(above: spacing.footer-rule-gap, below: spacing.footer-rule-gap, width: 100%, height: rule-strokes.footer)[#align(center + horizon)[#line(length: 100%, stroke: rule-strokes.footer + muted)]]
 #let foot(n, speaker) = [
-  #line(length: 100%, stroke: rule-strokes.footer + muted)
-  
+  #footer-rule()
   #grid(
     columns: (1fr, auto),
     gutter: spacing.standard,
-    [ #semantic-object(text(size: type-scale.metadata, fill: muted)[PRESENTER · #speaker], type-scale.metadata)],
-    [#align(right)[ #semantic-object(text(size: type-scale.metadata, fill: muted)[PROJECT STUDY 1  ·  10-MINUTE PROPOSAL DEFENSE  ·  #n / 12], type-scale.metadata)]],
+    [#text(size: type-scale.metadata, fill: muted)[PRESENTER · #speaker]],
+    [#align(right)[#text(size: type-scale.metadata, fill: muted)[PROJECT STUDY 1  ·  10-MINUTE PROPOSAL DEFENSE  ·  #n / 12]]],
   )
 ]
 #let head(section, title) = [
@@ -192,26 +192,25 @@
   type-scale.supporting,
 )
 #let flow-turn() = {
-  v(previous-fibonacci(type-scale.symbol), weak: true)
   block(
+    above: previous-fibonacci(type-scale.symbol),
+    below: previous-fibonacci(type-scale.symbol),
     width: 100%,
     height: spacing.flow-turn-row-height,
   )[
-    // Reserve a real inter-row track; center the turn on the third stage column.
+    // The row owns its layout interval; center the symbol without optical offsets.
     #align(center + horizon)[
       #grid(
-        // Match the exact column and gutter geometry of the two flow rows.
         columns: (1fr, spacing.flow-arrow-track, 1fr, spacing.flow-arrow-track, 1fr),
         gutter: spacing.flow,
         [],
         [],
         [],
         [],
-        align(center + horizon)[#move(dy: spacing.flow-turn-optical-y)[#semantic-object(text(size: type-scale.symbol, weight: "bold")[↓], type-scale.symbol)]],
+        align(center + horizon)[#text(size: type-scale.symbol, weight: "bold")[↓]],
       )
     ]
   ]
-  v(previous-fibonacci(type-scale.symbol), weak: true)
 }
 
 // 01 — 0:15 — IMAN
@@ -219,12 +218,11 @@
 #align(center)[
   #kicker("PROJECT STUDY 1  ·  9 DECEMBER 2026")
   
-  // Reserve each 55 pt display line's measured glyph envelope, then add
-  // the requested 8 pt inter-line gap as a separate layout interval.
+  // Each hero line is a 55 pt layout block with an explicit 8 pt gap.
   #hero-line("From waste cooking oil")
   #hero-line("to measured shaft power")
   
-  #rule()
+  #rule-element()
   
    #semantic-object(text(size: type-scale.supporting, fill: ink)[Effect of atomizer-inlet WCO temperature#linebreak()in a proposed boiler–steam-expander system], type-scale.supporting)
   
