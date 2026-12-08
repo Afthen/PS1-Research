@@ -20,25 +20,25 @@
 #let stage-grid-gap = 3pt
 
 #let plane-horizontal-inset = 6pt
-#let plane-top-gap = compact => if compact { 3pt } else { 8pt }
+#let plane-top-gap = compact => if compact { 3pt } else { 6pt }
 #let plane-title-gap = 5pt
-#let plane-bottom-gap = compact => if compact { 2pt } else { 5pt }
+#let plane-bottom-gap = compact => if compact { 2pt } else { 4pt }
 #let plane-grid-gap = 5pt
-#let plane-cell-inset = compact => if compact { 3pt } else { 8pt }
+#let plane-cell-inset = compact => if compact { 3pt } else { 7pt }
 
-#let section-title-above = compact => if compact { 2pt } else { 9pt }
-#let section-title-below = compact => if compact { 1pt } else { 7pt }
+#let section-title-above = compact => if compact { 2pt } else { 6pt }
+#let section-title-below = compact => if compact { 1pt } else { 5pt }
 
 #let boundary-horizontal-inset = 8pt
 #let boundary-top-gap = compact => if compact { 6pt } else { 8pt }
-#let boundary-cell-inset = compact => if compact { 6pt } else { 8pt }
+#let boundary-cell-inset = compact => if compact { 6pt } else { 6pt }
 #let figure-leading = 14pt
-#let boundary-section-gap = compact => if compact { 2pt } else { 7pt }
+#let boundary-section-gap = compact => if compact { 2pt } else { 5pt }
 
 #let measurement-horizontal-inset = 7pt
-#let measurement-vertical-inset = compact => if compact { 3pt } else { 7pt }
+#let measurement-vertical-inset = compact => if compact { 3pt } else { 5pt }
 #let energy-horizontal-inset = 7pt
-#let energy-bottom-inset = compact => if compact { 4pt } else { 7pt }
+#let energy-bottom-inset = compact => if compact { 4pt } else { 5pt }
 #let energy-title-gap = 5pt
 #let energy-detail-gap = compact => if compact { 4pt } else { 5pt }
 #let footnote-gap = 2pt
