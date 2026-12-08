@@ -388,17 +388,23 @@ def check_shared_table_source(source: Path, module: Path):
     header_count = manuscript_text.count("table.header(")
     require(measured_count > 0, "manuscript must use the shared measured-table component")
     require(measured_count == header_count,
-            f"every measured table must have one header object; found {measured_count} tables and {header_count} headers")
+            f"every measured table must have one header input; found {measured_count} tables and {header_count} headers")
     require("#table(" not in manuscript_text,
             "raw Typst tables are prohibited in the manuscript; use the shared measured-table component")
-    require("table.header(repeat: true" not in manuscript_text and "repeat: true" not in module_text,
+    require("repeat: true" not in manuscript_text and "repeat: true" not in module_text,
             "manuscript tables must not repeat headers on continuation pages")
-    require("table.hline(" not in module_text,
-            "shared table component must not use independently positioned horizontal lines")
+    require(module_text.count("table.hline(") == 3,
+            "shared table component must emit exactly three horizontal rules")
     require("table.header(" not in module_text,
             "shared table output must use an ordinary first row, not a repeating header element")
-    require("top: if y == 0" in module_text and "bottom: if y == 0 or y == row-count - 1" in module_text,
-            "shared table strokes must be attached to the header and final data-row cell edges")
+    require("header-row-index = 0" in module_text and "final-row-index = row-count - 1" in module_text,
+            "table rule placement must derive from semantic row indices")
+    require("y: header-row-index, position: top" in module_text
+            and "y: header-row-index, position: bottom" in module_text
+            and "y: final-row-index, position: bottom" in module_text,
+            "the three rules must be top/header-bottom/final-row-bottom")
+    require("table.hline(y:" not in module_text,
+            "table rule placement must use named semantic row indices, not literal row coordinates")
 
 
 def expect_failure(label, check, expected_fragment):
