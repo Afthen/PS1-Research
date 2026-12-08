@@ -395,6 +395,8 @@ def check_shared_table_source(source: Path, module: Path):
             "manuscript tables must not repeat headers on continuation pages")
     require("table.hline(" not in module_text,
             "shared table component must not use independently positioned horizontal lines")
+    require("table.header(" not in module_text,
+            "shared table output must use an ordinary first row, not a repeating header element")
     require("top: if y == 0" in module_text and "bottom: if y == 0 or y == row-count - 1" in module_text,
             "shared table strokes must be attached to the header and final data-row cell edges")
 
