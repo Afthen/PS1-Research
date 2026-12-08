@@ -9,6 +9,7 @@
 #let table-data-vertical-inset = 0.25em
 #let table-paragraph-leading = 0.5em
 #let table-paragraph-spacing = 0.5em
+#let table-header-clearance-in-cap-heights = 2
 
 #let measured-table(
   column-count: 3,
@@ -35,7 +36,7 @@
   }
   let cap-height = measure({ set text(top-edge: "bounds", bottom-edge: "bounds"); [M] }).height
   let rule-stroke = cap-height * float(sys.inputs.at("table-rule-stem-ratio"))
-  let header-vertical-inset = cap-height * 2
+  let header-vertical-inset = cap-height * table-header-clearance-in-cap-heights
   let horizontal-inset = column-gutter / 2
   let header-row = header-cells.map(cell => table.cell(
     inset: (x: horizontal-inset, top: header-vertical-inset, bottom: header-vertical-inset),
