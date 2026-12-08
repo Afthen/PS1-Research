@@ -26,27 +26,27 @@
   <text x="145" y="185" class="bold">1. WCO conditioning</text>
   <text x="145" y="228">One traceable batch; characterize, dewater, homogenize, and store</text>
 
-  <path d="M700 252 V285" class="process"/>
+  <path d="M1260 252 V285" class="process"/>
   <rect x="100" y="290" width="1200" height="112" rx="14" class="stage"/>
   <text x="145" y="335" class="bold">2. Preheat and fuel delivery</text>
   <text x="145" y="378">Condition to the test temperature; pump, meter, and verify mass flow</text>
 
-  <path d="M700 402 V435" class="process"/>
+  <path d="M1260 402 V435" class="process"/>
   <rect x="100" y="440" width="1200" height="112" rx="14" class="stage"/>
   <text x="145" y="485" class="bold">3. Burner and atomizer</text>
   <text x="145" y="528">Combustion air, ignition, and atomization; monitor flame and fuel stability</text>
 
-  <path d="M700 552 V585" class="process"/>
+  <path d="M1260 552 V585" class="process"/>
   <rect x="100" y="590" width="1200" height="112" rx="14" class="stage"/>
   <text x="145" y="635" class="bold">4. Boiler / steam generator</text>
   <text x="145" y="678">Feedwater in; measure steam state and flow; flue gas exits</text>
 
-  <path d="M700 702 V735" class="process"/>
+  <path d="M1260 702 V735" class="process"/>
   <rect x="100" y="740" width="1200" height="112" rx="14" class="stage"/>
   <text x="145" y="785" class="bold">5. Steam expander</text>
   <text x="145" y="828">Candidate equipment only; verify inlet state and exhaust conditions</text>
 
-  <path d="M700 852 V885" class="process"/>
+  <path d="M1260 852 V885" class="process"/>
   <rect x="100" y="890" width="1200" height="112" rx="14" class="stage"/>
   <text x="145" y="935" class="bold">6. Brake / dynamometer</text>
   <text x="145" y="978">Apply load; measure shaft torque and rotational speed directly</text>
