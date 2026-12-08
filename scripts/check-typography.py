@@ -486,7 +486,7 @@ def check_schematic_heading_flow(repo_root: Path):
     heading_section = text[start - 250:end]
     require(heading_section.count("#block(width: 100%)") == 2,
             "the two compact schematic boundary headings must be independent block-level elements")
-    require(heading_section.count("#v(boundary-title-gap(compact))") == 2,
+    require(heading_section.count("#v(boundary-title-gap)") == 2,
             "both schematic boundary headings must use the shared measured-flow gap")
 
 def check_coursework_typography_contract(repo_root: Path):
