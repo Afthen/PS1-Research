@@ -69,7 +69,6 @@
   #grid(
     columns: 1fr,
     rows: (auto, 1fr, auto),
-    height: 100%,
     head(section, title),
     align(horizon)[#content],
     foot(n, speaker),
@@ -82,7 +81,6 @@
   #grid(
     columns: 1fr,
     rows: (1fr, auto),
-    height: 100%,
     align(center + horizon)[#content],
     foot(n, speaker),
   )
