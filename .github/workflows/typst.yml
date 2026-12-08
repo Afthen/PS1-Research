@@ -139,7 +139,7 @@ jobs:
             git -C "$preview_dir" -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -m "Publish proposal PDF for in-GitHub preview"
             git -C "$preview_dir" remote set-url origin "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
             git -C "$preview_dir" push origin HEAD:refs/heads/typst-preview
-          fi --force
+          fi
           echo "Manuscript preview: https://github.com/${GITHUB_REPOSITORY}/blob/typst-preview/revised_proposal.pdf" >> "$GITHUB_STEP_SUMMARY"
           echo "Defense presentation: https://github.com/${GITHUB_REPOSITORY}/blob/typst-preview/defense.pdf" >> "$GITHUB_STEP_SUMMARY"
           echo "Coursework PDFs: https://github.com/${GITHUB_REPOSITORY}/tree/typst-preview/coursework" >> "$GITHUB_STEP_SUMMARY"
