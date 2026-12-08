@@ -36,6 +36,12 @@ printf 'Found %d Typst source file(s).\n' "${#sources[@]}"
 
 # Fail closed if the owner-provided manuscript font is not discovered; Typst otherwise silently falls back.
 font_path="$repo_root/fonts/Arial Narrow"
+rule_stem_ratio="$(python3 "$repo_root/scripts/generate-coursework.py" --source "$repo_root/manuscript/revised_proposal.typ" --gantt-template "$repo_root/coursework/gantt.typ" --activity3-template "$repo_root/coursework/templates/activity-3-prototype-validation.md.in" --schedule "$repo_root/coursework/schedule.json" --research-contract "$repo_root/research/research-contract.typ" --output-dir "$repo_root/build/coursework" --measure-font-stem "$font_path/arialnarrow.ttf")"
+if ! [[ "$rule_stem_ratio" =~ ^[0-9]+([.][0-9]+)?$ ]]; then
+  echo "::error::Could not derive a numeric table-rule stem ratio from the owner-provided font."
+  exit 1
+fi
+printf 'Derived table-rule stem ratio: %s\\n' "$rule_stem_ratio"
 font_inventory="$(typst fonts --font-path "$font_path" --variants)"
 if ! grep -Fqi "Arial" <<< "$font_inventory"; then
   echo "::error::Owner-provided Arial Narrow font family was not discovered at $font_path."
@@ -66,7 +72,7 @@ for source in "${sources[@]}"; do
   mkdir -p "$(dirname "$output")"
 
   echo "::group::Compile $relative"
-  typst compile --font-path "$repo_root/fonts/Arial Narrow" --root "$repo_root" "$source" "$output"
+  typst compile --input "table-rule-stem-ratio=$rule_stem_ratio" --font-path "$repo_root/fonts/Arial Narrow" --root "$repo_root" "$source" "$output"
   test -s "$output"
   echo "Compiled: $output"
   echo "::endgroup::"
@@ -77,7 +83,7 @@ for source in "$repo_root"/build/coursework/*.typ; do
   output="$output_root/coursework/$name.pdf"
   mkdir -p "$(dirname "$output")"
   echo "::group::Compile generated coursework/$name.typ"
-  typst compile --font-path "$repo_root/fonts/Arial Narrow" --root "$repo_root" "$source" "$output"
+  typst compile --input "table-rule-stem-ratio=$rule_stem_ratio" --font-path "$repo_root/fonts/Arial Narrow" --root "$repo_root" "$source" "$output"
   test -s "$output"
   echo "Compiled: $output"
   echo "::endgroup::"

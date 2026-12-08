@@ -3,7 +3,7 @@
   <title id="title">Proposed WCO-fired steam-to-shaft system and measurement boundary</title>
   <desc id="desc">Monochrome functional schematic showing six process stages, external streams, three measurement planes, synchronized data acquisition, and the complete system energy boundary.</desc>
   <defs>
-    <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0 0 L11 6 L0 12 Z" fill="#000"/></marker>
+    <marker id="arrow" markerWidth="18" markerHeight="18" markerUnits="userSpaceOnUse" refX="16" refY="9" orient="auto"><path d="M0 0 L18 9 L0 18 Z" fill="#000"/></marker>
     <style>
       text{font-family:Arial,sans-serif;font-size:35px;fill:#000}
       .bold{font-weight:700}
@@ -26,27 +26,27 @@
   <text x="145" y="185" class="bold">1. WCO conditioning</text>
   <text x="145" y="228">One traceable batch; characterize, dewater, homogenize, and store</text>
 
-  <path d="M1350 252 V285" class="process"/>
+  <path d="M1260 252 V285" class="process"/>
   <rect x="100" y="290" width="1200" height="112" rx="14" class="stage"/>
   <text x="145" y="335" class="bold">2. Preheat and fuel delivery</text>
   <text x="145" y="378">Condition to the test temperature; pump, meter, and verify mass flow</text>
 
-  <path d="M1350 402 V435" class="process"/>
+  <path d="M1260 402 V435" class="process"/>
   <rect x="100" y="440" width="1200" height="112" rx="14" class="stage"/>
   <text x="145" y="485" class="bold">3. Burner and atomizer</text>
   <text x="145" y="528">Combustion air, ignition, and atomization; monitor flame and fuel stability</text>
 
-  <path d="M1350 552 V585" class="process"/>
+  <path d="M1260 552 V585" class="process"/>
   <rect x="100" y="590" width="1200" height="112" rx="14" class="stage"/>
   <text x="145" y="635" class="bold">4. Boiler / steam generator</text>
   <text x="145" y="678">Feedwater in; measure steam state and flow; flue gas exits</text>
 
-  <path d="M1350 702 V735" class="process"/>
+  <path d="M1260 702 V735" class="process"/>
   <rect x="100" y="740" width="1200" height="112" rx="14" class="stage"/>
   <text x="145" y="785" class="bold">5. Steam expander</text>
   <text x="145" y="828">Candidate equipment only; verify inlet state and exhaust conditions</text>
 
-  <path d="M1350 852 V885" class="process"/>
+  <path d="M1260 852 V885" class="process"/>
   <rect x="100" y="890" width="1200" height="112" rx="14" class="stage"/>
   <text x="145" y="935" class="bold">6. Brake / dynamometer</text>
   <text x="145" y="978">Apply load; measure shaft torque and rotational speed directly</text>
@@ -85,5 +85,5 @@
   <text x="140" y="1745">Output: directly measured net shaft power (P_b); count each input once.</text>
   <path d="M700 1495 V1535" class="signal"/>
 
-  <text x="700" y="1805" text-anchor="middle">Concept only; not to scale; candidate equipment and operating limits remain subject to verification.</text>
+  <text x="700" y="1805" text-anchor="middle" style="font-size:25px">Concept only; not to scale; candidate equipment and operating limits remain subject to verification.</text>
 </svg>

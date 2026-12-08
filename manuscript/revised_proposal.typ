@@ -44,34 +44,11 @@
 // Keep each table row intact across page breaks; repeated headers identify continuations.
 #set table.cell(breakable: false)
 
-// Extract text tokens recursively from rich Typst cell content. Measuring each
-// token in bold Arial gives a conservative word-width bound for regular/bold text.
-#let cell-tokens(item) = {
-  if type(item) == str {
-    item.split()
-  } else if type(item) == content {
-    if item.func() == text {
-      item.text.split()
-    } else if item.has("children") {
-      item.children.map(cell-tokens).flatten()
-    } else if item.has("body") {
-      cell-tokens(item.body)
-    } else {
-      ()
-    }
-  } else {
-    ()
-  }
-}
-
-// Derive an initial fractional allocation from the actual content of every row.
-// Each cell is measured unwrapped at the active 12 pt text style. Within each row,
-// its cell widths are normalized to a row share; the median share per column is
-// the robust central estimate across rows. Typst's complete-table measurement
-// remains the objective oracle during bounded refinement.
+// Delegate table track sizing to Typst's native intrinsic auto layout.
+// An integer column count requests content-sized tracks; Typst resolves their
+// widths together against the available table width instead of a custom search.
 #let measured-table(
   column-count: 3,
-  baseline: (1, 1, 1),
   stroke: none,
   column-gutter: 1em,
   row-gutter: 1em,
@@ -79,124 +56,38 @@
   align: left,
   ..cells,
 ) = context {
-  assert(column-count == 2 or column-count == 3, message: "Measured table optimizer supports two or three columns.")
+  assert(column-count == 2 or column-count == 3, message: "Measured table supports two or three columns.")
   let positional = cells.pos()
   assert(positional.len() > 1, message: "Measured table requires a header and at least one data row.")
   let header = positional.at(0)
   let data = positional.slice(1)
   assert(calc.rem(data.len(), column-count) == 0, message: "Measured table data cells must form complete rows.")
+  let header-cells = if header.has("children") { header.children } else { () }
+  assert(header-cells.len() == column-count, message: "Measured table header must contain one cell per column.")
+  let header-cells = header-cells.map(cell => table.cell(inset: (top: 1em, bottom: 0.25em))[#cell])
+  let first-data-row = data.slice(0, column-count).map(cell => table.cell(inset: (top: 0.25em))[#cell])
 
   set par(justify: false, leading: 0.5em, spacing: 0.5em, first-line-indent: 0pt)
-  let total-of = values => values.fold(values.at(0) * 0, (sum, value) => sum + value)
-  let median = values => {
-    let sorted = values.sorted()
-    let middle = calc.floor(sorted.len() / 2)
-    if calc.even(sorted.len()) {
-      (sorted.at(middle - 1) + sorted.at(middle)) / 2
-    } else {
-      sorted.at(middle)
-    }
-  }
-  let row-shares = range(0, calc.quo(data.len(), column-count)).map(row-index => {
-    let start = row-index * column-count
-    let widths = data.slice(start, start + column-count).map(cell => measure(cell).width)
-    let row-width = total-of(widths)
-    assert(row-width > 0pt, message: "Every measured table row must contain measurable content.")
-    widths.map(width => width / row-width)
-  })
-  let seed = range(0, column-count).map(column =>
-    median(row-shares.map(row => row.at(column)))
-  )
 
-  // Measure the widest unbreakable text token in every column, including headers.
-  // Bold measurement is conservative for normal-weight words; add 1 pt for
-  // rounding and horizontal cell insets. Non-text mathematical content remains
-  // governed by Typst's complete-cell layout measurement.
-  let header-cells = if header.has("children") { header.children } else { () }
-  let all-cells = header-cells + data
-  let token-widths = range(0, column-count).map(column => {
-    let indices = range(0, all-cells.len()).filter(index => calc.rem(index, column-count) == column)
-    let tokens = indices.map(index => cell-tokens(all-cells.at(index))).flatten()
-    if tokens.len() == 0 {
-      0pt
-    } else {
-      calc.max(..tokens.map(token => measure(strong(token)).width))
-    }
-  })
+  // Match all three rules to the narrower TrueType outline width of lowercase
+  // `l` or uppercase `I`, normalized by cap height and scaled to the active font.
+  let cap-height = measure({ set text(top-edge: "bounds", bottom-edge: "bounds"); [M] }).height
+  let rule-stroke = cap-height * float(sys.inputs.at("table-rule-stem-ratio"))
 
-  layout(size => {
-    let resolved-gutter = measure(rect(width: column-gutter, height: 0pt)).width
-    let track-space = size.width - (column-count - 1) * resolved-gutter
-    assert(track-space > 0pt, message: "Table gutters consume the available width.")
-    let safe-minimums = token-widths.map(width => (width + 2 * inset.x + 1pt) / track-space)
-    let floor-share = 0.06
-    let minimum-shares = safe-minimums.map(share => calc.max(floor-share, share))
-    assert(total-of(minimum-shares) <= 1, message: "Table is infeasible: measured unbreakable-token widths plus cell insets exceed the available width.")
-    let remaining-share = 1 - total-of(minimum-shares)
-    let initial = range(0, column-count).map(column =>
-      minimum-shares.at(column) + remaining-share * seed.at(column) / total-of(seed)
-    )
-    let valid-weights = candidate => range(0, column-count).all(column =>
-      candidate.at(column) >= minimum-shares.at(column)
-    )
-    let columns-for = candidate => candidate.map(share => share * 1fr)
-    let height-of = candidate => measure(
-      table(
-        columns: columns-for(candidate),
-        stroke: stroke,
-        column-gutter: column-gutter,
-        row-gutter: row-gutter,
-        inset: inset,
-        align: align,
-        ..cells,
-      ),
-      width: size.width,
-    ).height
-
-    let seed-height = height-of(initial)
-    // Bounded coordinate descent over complete-table height. Each pass tests
-    // every feasible pairwise transfer; step sizes halve to a 0.25% share.
-    // Convergence is local, not a proof of global minimum table height.
-    let steps = (0.08, 0.04, 0.02, 0.01, 0.005, 0.0025)
-    let refined = steps.fold(
-      (weights: initial, height: seed-height),
-      (best, step) => {
-        let w = best.weights
-        let neighbors = if column-count == 2 {
-          (
-            (w.at(0) + step, w.at(1) - step),
-            (w.at(0) - step, w.at(1) + step),
-          )
-        } else {
-          (
-            (w.at(0) + step, w.at(1) - step, w.at(2)),
-            (w.at(0) - step, w.at(1) + step, w.at(2)),
-            (w.at(0) + step, w.at(1), w.at(2) - step),
-            (w.at(0) - step, w.at(1), w.at(2) + step),
-            (w.at(0), w.at(1) + step, w.at(2) - step),
-            (w.at(0), w.at(1) - step, w.at(2) + step),
-          )
-        }
-        let trials = neighbors.filter(valid-weights).map(candidate => (
-          weights: candidate,
-          height: height-of(candidate),
-        ))
-        trials.fold(best, (winner, trial) =>
-          if trial.height < winner.height { trial } else { winner }
-        )
-      },
-    )
-    assert(refined.height > 0pt, message: "Measured table height must be positive.")
-    table(
-      columns: columns-for(refined.weights),
+  table(
+      columns: column-count,
+      table.hline(y: 0, position: top, stroke: rule-stroke),
       stroke: stroke,
       column-gutter: column-gutter,
       row-gutter: row-gutter,
       inset: inset,
       align: align,
-      ..cells,
-    )
-  })
+      table.header(repeat: false, ..header-cells),
+      table.hline(y: 1, position: top, stroke: rule-stroke),
+      ..first-data-row,
+      ..data.slice(column-count),
+      table.hline(stroke: rule-stroke),
+  )
 }
 #set list(marker: "–", indent: 2em, body-indent: 0.5em)
 #set enum(numbering: "1.", indent: 2em, body-indent: 0.5em)
@@ -225,17 +116,25 @@
   #v(8mm)
   #text(size: 12pt, weight: "bold")[Submitted by:]
   #v(2mm)
-  #table(
-    columns: (auto, auto),
-    align: (right, left),
-    column-gutter: 0.5em,
-    row-gutter: 2pt,
-    stroke: none,
-    [#align(right)[#text(size: 12pt)[Barotilla,]]], [#align(left)[#text(size: 12pt)[Mark Neil C.]]],
-    [#align(right)[#text(size: 12pt)[Dangka,]]], [#align(left)[#text(size: 12pt)[Iman E.]]],
-    [#align(right)[#text(size: 12pt)[Enriquez,]]], [#align(left)[#text(size: 12pt)[Ernest Jan G.]]],
-    [#align(right)[#text(size: 12pt)[Malgapo,]]], [#align(left)[#text(size: 12pt)[Mark Justin]]],
-  )
+  #context {
+    // Measure the narrower glyph advance in the active 12 pt Arial face.
+    let cap-height = measure({ set text(top-edge: "bounds", bottom-edge: "bounds"); [M] }).height
+    let rule-stroke = cap-height * float(sys.inputs.at("table-rule-stem-ratio"))
+    table(
+      columns: (auto, auto),
+      align: (right, left),
+      column-gutter: 0.5em,
+      row-gutter: 2pt,
+      stroke: none,
+      table.hline(y: 0, stroke: rule-stroke),
+      [#align(right)[#text(size: 12pt)[Barotilla,]]], [#align(left)[#text(size: 12pt)[Mark Neil C.]]],
+      table.hline(y: 1, stroke: rule-stroke),
+      [#align(right)[#text(size: 12pt)[Dangka,]]], [#align(left)[#text(size: 12pt)[Iman E.]]],
+      [#align(right)[#text(size: 12pt)[Enriquez,]]], [#align(left)[#text(size: 12pt)[Ernest Jan G.]]],
+      [#align(right)[#text(size: 12pt)[Malgapo,]]], [#align(left)[#text(size: 12pt)[Mark Justin]]],
+      table.hline(y: 4, stroke: rule-stroke),
+    )
+  }
   #v(16mm)
   #text(size: 12pt)[December 2026]
 ]
@@ -320,7 +219,6 @@ The conceptual framework treats measured WCO temperature immediately upstream of
 #figure(
   measured-table(
   column-count: 3,
-  baseline: (1.2, 0.7, 1.5),
   table.header(repeat: true, [*Controlled conditions*], [*WCO temperature*], [*Measured responses*]),
   [One traceable WCO source and standardized preparation; fixed burner/atomizer; controlled WCO mass flow and combustion-air setting; common approved steam-expander inlet-state target; identical brake-load sequence and measurement interval. Steam mass flow is measured as a process response.],
   [WCO temperature measured immediately upstream of the burner atomizer at three empirically selected levels: $T_1$, $T_2$, and $T_3$.],
@@ -330,7 +228,6 @@ The conceptual framework treats measured WCO temperature immediately upstream of
   placement: none,
   caption: [Relationship among controlled conditions, the independent variable, and measured responses.],
 )
-
 
 The expected mechanism is that changing atomizer-inlet WCO temperature changes viscosity and may alter fuel delivery and atomization. These changes can influence combustion and heat transfer to the boiler, changing the steam mass flow available at the common approved expander-inlet state target and therefore the torque and speed available at the shaft under an applied load. Actual inlet pressure, temperature, and quality are monitored; they are not treated as independent responses when the run is accepted within the common target tolerance. The net effect on maximum sustained shaft power and system-input-to-shaft efficiency remains an empirical question. The applied brake load is used to map the operating response at each temperature; the same load sequence will be used for all temperature treatments.
 
@@ -397,7 +294,6 @@ The study will not include an electrical generator, grid connection, or electric
 #figure(
   measured-table(
   column-count: 2,
-  baseline: (0.8, 3),
   table.header(repeat: true, [*Term*], [*Operational definition in this study*]),
   [Auxiliary power input], [Measured real electrical power consumed by supporting equipment included within the declared system boundary, such as the preheater, blower, fuel/feedwater pumps, cooling-water pump or condenser fan if used, ignition, and controls.],
   [Brake/shaft power], [Mechanical power available at the steam-expander shaft before any electrical generator, calculated from measured torque and rotational speed.],
@@ -415,7 +311,6 @@ The study will not include an electrical generator, grid connection, or electric
   placement: none,
   caption: [Operational definitions of key terms used in the study.],
 )
-
 
 #pagebreak()
 #align(center)[#heading(level: 1, numbering: none)[CHAPTER II: REVIEW OF RELATED LITERATURE AND STUDIES]]
@@ -577,7 +472,6 @@ Oil from households, unrelated restaurants, engine-oil sources, mineral-oil sour
 #figure(
   measured-table(
   column-count: 3,
-  baseline: (0.9, 1.3, 1.8),
   table.header(repeat: true, [*Property*], [*Purpose in the experiment*], [*Proposed method*]),
   [Density at the actual pump-inlet temperature and each candidate treatment temperature (if distinct)], [Converts gravimetric fuel mass flow to volumetric flow for pump sizing and actual-temperature shear-rate, Reynolds-number, and hydraulic calculations.], [Use a calibrated pycnometer in a temperature-controlled bath or a validated temperature-controlled density meter at the actual pump-inlet temperature and each candidate treatment temperature. If the pump-inlet temperature coincides with a treatment temperature, do not duplicate the point. Record sample temperature, calibration, repeatability, and uncertainty; do not substitute ambient-temperature density.],
   [Apparent dynamic viscosity versus shear rate at T1–T3 and actual pump-inlet temperature if distinct], [Establishes the WCO flow curve and temperature dependence relevant to pump, line, filter, and atomizer operation; the pump-inlet point supports pump sizing while T1–T3 inform feasible treatment levels.], [Use temperature-controlled steady-shear rotational rheometry in controlled-rate mode with coaxial-cylinder/concentric-cylinder (cup-and-bob) geometry under ISO 3219-2:2021 and ISO 3219-3:2026 guidance. After a documented pre-shear/rest sequence, run log-spaced increasing/decreasing shear-rate sweeps. Record torque, stress, geometry/gap, rpm, shear rate, apparent viscosity, actual sample temperature, conditioning, repeatability, and calibration. The provider must establish the upper valid laminar shear-rate limit at each temperature; do not substitute a single-speed spindle or unvalidated geometry.],
@@ -612,7 +506,6 @@ For proposal-level apparatus planning, the leading candidate is a #expander_cand
 #figure(
   measured-table(
   column-count: 3,
-  baseline: (0.85, 1.15, 1.9),
   table.header(repeat: true, [*Stage*], [*Function*], [*Key measurements or controls*]),
   [Fuel conditioning], [Prepare one traceable WCO batch using standardized settling, filtration, and dehydration.], [Batch ID, density, viscosity, moisture, solids, acid value, HHV/LHV, flash point.],
   [Preheating and delivery], [Bring WCO to the treatment temperature and deliver it to the atomizer at controlled mass flow.], [Measured atomizer-inlet temperature, WCO mass-flow rate, auxiliary electrical input.],
@@ -636,7 +529,6 @@ Any thermal stream crossing the declared boundary must be quantified over the sa
 #figure(
   measured-table(
   column-count: 3,
-  baseline: (0.7, 0.9, 2.4),
   table.header(repeat: true, [*Variable role*], [*Variable*], [*Operational definition / treatment*]),
   [Independent], [Atomizer-inlet WCO temperature], [Three measured levels ($T_1$, $T_2$, $T_3$) measured immediately upstream of the atomizer; selected from feedstock characterization and qualified preliminary operation.],
   [Primary dependent], [Maximum sustained brake/shaft power], [Highest valid torque-times-speed power maintained over the prescribed brake-load sweep within the approved safe continuous operating envelope.],
@@ -671,7 +563,6 @@ Any thermal stream crossing the declared boundary must be quantified over the sa
 #figure(
   measured-table(
   column-count: 3,
-  baseline: (1, 1.1, 1.9),
   table.header(repeat: true, [*Instrument / equipment*], [*Measurement or function*], [*Minimum requirement*]),
   [Calibrated temperature sensors (e.g., thermocouples or RTDs)], [WCO immediately upstream of the atomizer, heater outlet, exhaust gas, feedwater, boiler steam outlet, expander inlet, and condenser cooling-water inlet/outlet if a condenser is used.], [Range and accuracy suitable for the application; where boiler outlet and expander inlet are separate planes, provide separate calibrated measurements; one set may serve both only when the same physical plane is established. Document sensor location and response time.],
   [Calibrated pressure gauges/transducers and barometer (as required)], [Boiler steam-outlet and steam-expander inlet pressure (separately if distinct), expander exhaust/condenser backpressure, furnace draft/combustion-chamber pressure if draft-controlled, relevant fuel/air pressures, atomizing-air pressure if selected, and local atmospheric pressure for gauge-to-absolute conversion.], [Use absolute pressure for steam-property calculations; if gauge pressure is used, record simultaneous local atmospheric pressure and convert using $p_("abs") = p_g + p_("atm")$. If a condenser produces subatmospheric exhaust pressure, use an absolute-pressure or suitably ranged vacuum transducer. When boiler outlet and expander inlet are separate planes, measure both; one sensor set may serve both only if the same physical plane is established. Retain independent rated pressure indication and overpressure protection.],
@@ -769,7 +660,6 @@ The following is an indicative, relative 12-week implementation sequence for pla
 #figure(
   measured-table(
   column-count: 3,
-  baseline: (0.9, 2.5, 3.8),
   stroke: none,
   column-gutter: 1em,
   row-gutter: 1em,
@@ -991,7 +881,6 @@ Feri, F., Yahaya, H. B. I., Aleihydro, A. A., & Prakoso, B. (2025). Design and b
 Gad, M. S., Mahfouz, A., & Emara, A. (2021). Spray and combustion characteristics for light diesel/waste cooking oils blended with fuel additives inside an industrial boiler. *Fuel, 286*, 119247. https://doi.org/10.1016/j.fuel.2020.119247
 
 Gaitan, A. D. J. F., Pardilla, K. S., & Porras, A. M. B. (2024). *Pressurized used cooking oil stove* [Undergraduate thesis, Iloilo Science and Technology University]. ISAT U Library Catalogue. https://library.isatu.edu.ph/undergraduate-theses/
-
 
 Gerhart, A. L., Hochstein, J. I., & Gerhart, P. M. (2020). *Munson, Young and Okiishi's fundamentals of fluid mechanics* (9th ed.). Wiley. https://www.wiley.com/en-us/Munson%2C%2BYoung%2Band%2BOkiishi%27s%2BFundamentals%2Bof%2BFluid%2BMechanics%2C%2B9th%2BEdition-p-9781119597308
 
