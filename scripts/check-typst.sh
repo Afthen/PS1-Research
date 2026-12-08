@@ -44,6 +44,7 @@ fi
 # The deck spacing and equation checks use pinned PyMuPDF point spans aligned by PDF line baseline and horizontal extent.
 # Centered semantic objects keep weak vertical margins in the outer document flow.
 # Text edge bounds make those margins measurable as visible glyph-to-glyph clearances.
+# The fixture imports the exact production semantic-object primitive and checks 34→21, 21→13, and 21→21 pt pairs at 600 dpi.
 # Only the divider is rendered at 600 dpi; line-region-bounded scans keep the check efficient.
 # Grid components must propagate their first/last semantic text roles into outer flow margins.
 # The 21 pt body role uses its preceding 13 pt Fibonacci step for internal line leading.
@@ -175,6 +176,6 @@ fi
 
 printf "Running rendered-PDF typography, margin, footer, logo, and table regression checks.\\n"
 python3 "$repo_root/scripts/check-typography.py" "$output_root/manuscript/revised_proposal.pdf" "$output_root/coursework/chapter-iii.pdf" "$output_root/quality/fixtures/typography-regression.pdf" "$output_root/quality/fixtures/typography-tables.pdf" "$output_root/quality/fixtures/typography-table-negative.pdf" "$output_root/quality/fixtures/typography-logo-negative.pdf" "$output_root/quality/fixtures/typography-text-overlap-negative.pdf" "$output_root/quality/fixtures/typography-schematic-box-negative.pdf"
-python3 "$repo_root/scripts/check-defense-spacing.py" "$output_root/presentation/defense.pdf"
+python3 "$repo_root/scripts/check-defense-spacing.py" "$output_root/presentation/defense.pdf" "$output_root/quality/fixtures/defense-spacing-measurement.pdf"
 
 echo "All manuscript, presentation, and seven grouped source-derived coursework PDFs were produced successfully."
