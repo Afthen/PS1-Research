@@ -45,6 +45,8 @@
   panel-title: 14pt,
   paragraph: 3.5pt,
   flow-stage: 17.5pt,
+  flow-arrow-track: 13pt,
+  flow-turn-optical-y: -4.7pt,
   line: 10.5pt,
   columns: 13pt,
   flow: 13pt,
@@ -145,7 +147,7 @@
   )
 ]
 #let flow-row(left, left-arrow, middle, right-arrow, right) = grid(
-  columns: (1fr, auto, 1fr, auto, 1fr),
+  columns: (1fr, spacing.flow-arrow-track, 1fr, spacing.flow-arrow-track, 1fr),
   gutter: spacing.flow,
   left,
   left-arrow,
@@ -166,7 +168,7 @@
       [],
       [],
       [],
-      align(center + horizon)[#text(size: type-scale.symbol, weight: "bold")[↓]],
+      align(center + horizon)[#move(dy: spacing.flow-turn-optical-y)[#text(size: type-scale.symbol, weight: "bold")[↓]]],
     )
   ]
 ]
