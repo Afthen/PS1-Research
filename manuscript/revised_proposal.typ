@@ -8,9 +8,10 @@
 #import "/manuscript/typography.typ": measured-table
 #import "/manuscript/figures/proposed-system-schematic.typ": proposed-system-schematic
 
+#let page-margin = 20mm
 #set page(
   paper: "a4",
-  margin: 20mm,
+  margin: page-margin,
   numbering: none,
   header: none,
   footer: none,
@@ -88,15 +89,17 @@
     // Equal side tracks keep the masthead's optical center on the page center.
     // Intrinsic image proportions are preserved; neither mark is cropped to a
     // guessed width multiplier or positioned in an independently sized table.
-    block(width: 100%)[
-      #grid(
-        columns: (1fr, auto, 1fr),
-      gutter: 0.6em,
-      align: center,
-      [#align(right)[#earist-logo]],
-      [#school-masthead],
-        [#align(left)[#psme-logo]],
-      )
+    align(center)[
+      #block(width: 100% - 2 * page-margin)[
+        #grid(
+          columns: (1fr, auto, 1fr),
+          gutter: 0.6em,
+          align: horizon + center,
+          [#align(right)[#earist-logo]],
+          [#school-masthead],
+          [#align(left)[#psme-logo]],
+        )
+      ]
     ]
   }
   #v(25mm)
