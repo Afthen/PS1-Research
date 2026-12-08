@@ -24,6 +24,7 @@
 #let type-scale = (
   // Golden-ratio progression from an 11 pt base: 11 → 18 → 29 → 47.
   // Intermediate roles use the nearest legible semantic size, not forced rounding.
+  hero: 47pt,
   title: 29pt,
   card-title: 22pt,
   body: 18pt,
@@ -140,7 +141,7 @@
 #align(center)[
   #kicker("PROJECT STUDY 1  ·  9 DECEMBER 2026")
   #v(spacing.section)
-  #text(size: 34pt, weight: "bold", fill: ink)[From waste cooking oil#linebreak()to measured shaft power]
+  #text(size: type-scale.hero, weight: "bold", fill: ink)[From waste cooking oil#linebreak()to measured shaft power]
   #v(spacing.large)
   #rule()
   #v(spacing.large)
