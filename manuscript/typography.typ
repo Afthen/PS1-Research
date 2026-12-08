@@ -2,10 +2,10 @@
 // All manuscript data tables use this component so rule placement and cell geometry
 // cannot drift between individual tables.
 //
-// The supplied header is emitted as an ordinary first row, not Typst's repeating
-// table.header element. Rules are attached to semantic row boundaries: top of row
-// zero, bottom of row zero, and bottom of the computed final row. No page-space
-// coordinates or page-specific offsets are used.
+// The supplied header is converted into an ordinary first row, not Typst's
+// repeating table.header element. Three rules are attached to cell edges by
+// semantic row index: top and bottom of row zero, and bottom of the final row.
+// Column spacing is cell inset, keeping the rules continuous across columns.
 
 #let table-default-column-gutter = 1em
 #let table-default-row-gutter = 0.5em
@@ -37,6 +37,10 @@
   let rule-stroke = cap-height * float(sys.inputs.at("table-rule-stem-ratio"))
   let header-vertical-inset = cap-height * 2
   let horizontal-inset = column-gutter / 2
+  let row-stroke = (x, y) => (
+    top: if y == header-row-index { rule-stroke } else { none },
+    bottom: if y == header-row-index or y == final-row-index { rule-stroke } else { none },
+  )
 
   let header-row = header-cells.map(cell => table.cell(
     inset: (x: horizontal-inset, top: header-vertical-inset, bottom: header-vertical-inset),
@@ -54,15 +58,12 @@
 
   table(
     columns: if column-widths == auto { column-count } else { column-widths },
-    stroke: none,
+    stroke: row-stroke,
     column-gutter: 0pt,
     row-gutter: row-gutter,
     inset: 0pt,
     align: align,
-    table.hline(y: header-row-index, position: top, stroke: rule-stroke),
     ..header-row,
-    table.hline(y: header-row-index, position: bottom, stroke: rule-stroke),
     ..data-cells,
-    table.hline(y: final-row-index, position: bottom, stroke: rule-stroke),
   )
 }
