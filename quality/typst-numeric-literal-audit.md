@@ -26,7 +26,7 @@ The **unexplained layout magic-number category is 0**. CI fails if it is nonzero
 - Generated chapter text inherits the shared chapter page preamble without local glyph-metric overrides; chapter leading is set to 0.35 em to prevent adjacent-line glyph collisions.
 - The standalone Gantt and generated coursework pages import the same shared typography contract for common type, spacing, margins, and table-cell tokens; the Gantt's existing fractional column allocations remain unchanged.
 - The defense presentation preserves the latest main-branch type scale and measured spacing hierarchy. Page geometry and primary/footer rule strokes are named tokens; hero-line gap and flow-turn row height are also explicit spacing tokens.
-- The schematic uses measured font metrics and explicit top/bottom panel insets so stage and measurement-plane titles clear their border strokes; the rendered checker now compares all schematic panel rectangle edges against PDF glyph boxes. The energy-boundary title's inset is measured from the bold face, with two rule widths of clearance.
+- The schematic uses measured font metrics and explicit top/bottom panel insets so stage and measurement-plane titles clear their border strokes; the rendered checker now compares all schematic panel rectangle edges against PDF glyph boxes. The energy-boundary title's inset is measured from the bold face, with three rule widths of clearance.
 - The multi-page table fixture verifies one header and exactly three rules across continuation pages; a separate short-table page-break case verifies the final row, bottom rule, and caption remain together. A negative schematic fixture proves the panel-edge checker rejects a title crossing a stroked rectangle.
 
 ## Hard-rule checks
