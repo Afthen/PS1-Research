@@ -163,7 +163,8 @@
           repeat: false,
           table.hline(stroke: rule-stroke),
           ..header-cells,
-          table.hline(stroke: rule-stroke),
+          // Anchor the divider to the last header row, not the first body row.
+          table.hline(stroke: rule-stroke, position: bottom),
         ),
         ..data,
         table.footer(repeat: false, table.hline(stroke: rule-stroke)),
@@ -290,7 +291,8 @@
         repeat: false,
         table.hline(stroke: rule-stroke),
         ..header-cells,
-        table.hline(stroke: rule-stroke),
+        // Anchor the divider to the last header row, not the first body row.
+        table.hline(stroke: rule-stroke, position: bottom),
       ),
       ..data,
       table.footer(repeat: false, table.hline(stroke: rule-stroke)),
