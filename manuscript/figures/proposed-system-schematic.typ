@@ -32,7 +32,7 @@
   #detail
 ]
 
-#let section-title = (label, compact: false) => box(
+#let section-title = (label, compact: false) => block(
   width: 100%,
   above: if compact { 6pt } else { 12pt },
   below: if compact { 4pt } else { 8pt },
