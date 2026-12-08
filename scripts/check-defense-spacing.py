@@ -159,7 +159,7 @@ def math_lines(pdf: Path, page_number: int) -> list[tuple[Line, float]]:
             for _, span in spans
             if "math" in span.get("font", "").casefold()
             and min(span["bbox"][2], line.x1) - max(span["bbox"][0], line.x0) > 0.5
-            and abs((span["bbox"][1] + span["bbox"][3]) / 2 - center) <= 2.0
+            and min(span["bbox"][3], line.y1) - max(span["bbox"][1], line.y0) > 0.25
         ]
         sizes = set(matching)
         if sizes:
