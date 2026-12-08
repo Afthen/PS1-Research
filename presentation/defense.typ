@@ -1,11 +1,23 @@
 // Twelve-slide, 10:00 four-member Project Study 1 proposal-defense deck.
 // Four uninterrupted speaker blocks; 2:30 per member. Q&A follows the prepared talk.
+// Reusable page-frame and rule primitives; slide-specific rhythm remains in semantic tokens.
+#let page-geometry = (
+  width: 13.333in,
+  height: 7.5in,
+  margin-x: 0.62in,
+  margin-y: 0.42in,
+)
+#let rule-strokes = (
+  primary: 0.8pt,
+  footer: 0.45pt,
+)
+
 #import "../research/research-contract.typ": feedstock_scope, independent_variable, primary_outcome, secondary_outcome, independent_variable_label, primary_outcome_label, secondary_outcome_label, input_boundary, no_generator_scope, budget_ceiling, base_case_target, expander_candidate, expander_alternative
 
 #set page(
-  width: 13.333in,
-  height: 7.5in,
-  margin: (x: 0.62in, y: 0.42in),
+  width: page-geometry.width,
+  height: page-geometry.height,
+  margin: (x: page-geometry.margin-x, y: page-geometry.margin-y),
   fill: rgb("#000000"),
 )
 // Heading and paragraph behavior is governed by the shared semantic tokens below.
@@ -54,6 +66,8 @@
   section-bottom: 13pt,
   flow-turn-top: 13pt,
   flow-turn-bottom: 13pt,
+  flow-turn-row-height: 39pt,
+  hero-line-gap: 8pt,
 )
 // Calibrated against rendered glyph ink: 10.5 pt additional Typst leading
 // produces an 8 pt visible body-line gap; 3.5 pt paragraph spacing produces
@@ -78,9 +92,9 @@
 }
 #let body(value) = paragraph-stack(value, type-scale.body, ink)
 #let small(value) = paragraph-stack(value, type-scale.supporting, palette.faint)
-#let rule() = line(length: 100%, stroke: 0.8pt + muted)
+#let rule() = line(length: 100%, stroke: rule-strokes.primary + muted)
 #let foot(n, speaker) = [
-  #line(length: 100%, stroke: 0.45pt + muted)
+  #line(length: 100%, stroke: rule-strokes.footer + muted)
   #v(spacing.micro)
   #grid(
     columns: (1fr, auto),
@@ -163,7 +177,7 @@
 )
 #let flow-turn() = block(
   width: 100%,
-  height: 39pt,
+  height: spacing.flow-turn-row-height,
 )[
   // Reserve a real inter-row track; center the turn on the third stage column.
   #align(center + horizon)[
@@ -189,7 +203,7 @@
   // the requested 8 pt inter-line gap as a separate layout interval.
   #stack(
     dir: ttb,
-    spacing: 8pt,
+    spacing: spacing.hero-line-gap,
     block(width: 100%, height: type-scale.hero * 1.3)[#align(center)[#text(size: type-scale.hero, weight: "bold", fill: ink)[From waste cooking oil]]],
     block(width: 100%, height: type-scale.hero * 1.3)[#align(center)[#text(size: type-scale.hero, weight: "bold", fill: ink)[to measured shaft power]]],
   )
