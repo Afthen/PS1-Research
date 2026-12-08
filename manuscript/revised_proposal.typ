@@ -63,7 +63,7 @@
   let data = positional.slice(1)
   assert(calc.rem(data.len(), column-count) == 0, message: "Measured table data cells must form complete rows.")
   let row-count = calc.quo(data.len(), column-count)
-  let header-cells = if header.has("children") { header.children } else: ()
+  let header-cells = if header.has("children") { header.children } else { () }
   assert(header-cells.len() == column-count, message: "Measured table header must contain one cell per column.")
 
   set par(justify: false, leading: 0.5em, spacing: 0.5em, first-line-indent: 0pt)
