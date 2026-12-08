@@ -83,6 +83,8 @@
     let masthead-height = measure(school-masthead).height
     let earist-logo = image("../logos/earist.png", height: masthead-height, fit: "contain")
     let psme-logo = image("../logos/psme.jpg", height: masthead-height, fit: "contain")
+    assert(measure(earist-logo).height == masthead-height, message: "EARIST logo height must match the measured masthead height.")
+    assert(measure(psme-logo).height == masthead-height, message: "PSME logo height must match the measured masthead height.")
     // Equal side tracks keep the masthead's optical center on the page center.
     // Intrinsic image proportions are preserved; neither mark is cropped to a
     // guessed width multiplier or positioned in an independently sized table.
