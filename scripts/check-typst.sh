@@ -42,6 +42,7 @@ if ! python3 -c 'import fitz' >/dev/null 2>&1; then
   python3 -m pip install --disable-pip-version-check --no-input -r "$repo_root/scripts/requirements-layout.txt"
 fi
 # Equation-size and rendered text checks also use Poppler's XML extractor.
+# The deck fixture and semantic-object primitive both exercise weak v() spacing.
 command -v pdftohtml >/dev/null || {
   echo "::error::pdftohtml is required for rendered PDF typography verification."
   exit 1
