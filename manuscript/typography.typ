@@ -84,6 +84,42 @@
 #let gantt-header-top-inset = 1em
 #let no-table-cell-inset = 0pt
 
+
+#let institutional-masthead() = context {
+  set smartquote(enabled: false)
+  let masthead-line = body => box(
+    width: 100%,
+    height: cover-masthead-line-height,
+  )[#align(horizon + center)[#body]]
+  let school-masthead = stack(
+    dir: ttb,
+    spacing: cover-masthead-stack-spacing,
+    masthead-line([#text(size: cover-masthead-font-size, weight: "bold")[REPUBLIC OF THE PHILIPPINES]]),
+    masthead-line([#text(size: cover-masthead-font-size, weight: "bold")[EULOGIO "AMANG" RODRIGUEZ INSTITUTE OF SCIENCE AND TECHNOLOGY]]),
+    masthead-line([#text(size: cover-masthead-font-size, weight: "bold")[Nagtahan, Sampaloc, Manila 1008]]),
+    masthead-line([#text(size: cover-masthead-font-size, weight: "bold")[COLLEGE OF ENGINEERING]]),
+  )
+  let masthead-height = measure(school-masthead).height
+  let earist-logo-optical-offset = float(sys.inputs.at("earist-logo-optical-offset-pt")) * 1pt
+  let psme-logo-optical-offset = float(sys.inputs.at("psme-logo-optical-offset-pt")) * 1pt
+  let earist-logo = image("../logos/earist.png", width: masthead-height, height: masthead-height, fit: "contain")
+  let psme-logo = image("../logos/psme.jpg", width: masthead-height, height: masthead-height, fit: "contain")
+  assert(measure(earist-logo).height == masthead-height, message: "EARIST logo height must match the measured masthead height.")
+  assert(measure(psme-logo).height == masthead-height, message: "PSME logo height must match the measured masthead height.")
+  align(center)[
+    #block(width: 100% - 2 * page-margin)[
+      #grid(
+        columns: (1fr, auto, 1fr),
+        gutter: cover-logo-column-gutter,
+        align: horizon + center,
+        [#align(right)[#move(dy: -earist-logo-optical-offset)[#earist-logo]]],
+        [#school-masthead],
+        [#align(left)[#move(dy: -psme-logo-optical-offset)[#psme-logo]]],
+      )
+    ]
+  ]
+}
+
 // The table is composed from a non-breakable heading/first-row block, a breakable
 // data-only table, and a final rule after that table. The header is never repeated.
 // This makes the three rules one-time page-flow elements rather than per-fragment
