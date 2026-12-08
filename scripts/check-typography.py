@@ -179,21 +179,16 @@ def caption_and_footer_texts(page: ET.Element):
 
 
 def check_no_line_collisions(page: ET.Element, label: str, pdf: Path, page_number: int):
-    # pdftotext's line rectangles include font ascender/descender extents, so
-    # adjacent lines can have intersecting rectangles without intersecting
-    # glyphs. Compare the actual character boxes emitted by the PDF text trace.
+    # PDF line rectangles include font ascender/descender extents, so adjacent
+    # lines can have intersecting rectangles without intersecting glyphs.
     document = fitz.open(pdf)
-    trace_page = document[page_number - 1]
-    glyphs = []
-    for span in trace_page.get_texttrace():
-        for char_code, glyph_id, origin, bbox in span["chars"]:
-            if char_code <= 32:
-                continue
-            glyphs.append((chr(char_code), fitz.Rect(bbox), span["seqno"]))
+    glyphs = pdf_text_glyphs(document[page_number - 1])
     document.close()
-
+    glyphs.sort(key=lambda glyph: (glyph[1].y0, glyph[1].x0))
     for index, (left_text, left, left_seq) in enumerate(glyphs):
         for right_text, right, right_seq in glyphs[index + 1:]:
+            if right.y0 >= left.y1:
+                break
             if left_seq == right_seq:
                 continue
             intersection = left & right
