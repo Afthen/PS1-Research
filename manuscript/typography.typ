@@ -34,22 +34,22 @@
   let horizontal-inset = column-gutter / 2
 
   let header-cells = header-cells.map(cell => table.cell(
-    inset: (x: horizontal-inset, top: 0.5em, bottom: 0.5em),
-  )[#v(0.15em) #cell])
+    inset: (x: horizontal-inset),
+  )[#v(0.5em) #cell #v(0.5em)])
   let first-data-row = data.slice(0, column-count).map(cell => table.cell(
-    inset: (x: horizontal-inset, top: 0.65em, bottom: 0.25em),
-  )[#cell])
+    inset: (x: horizontal-inset),
+  )[#v(0.65em) #cell #v(0.25em)])
   let middle-data = if data.len() > 2 * column-count {
     data.slice(column-count, data.len() - column-count).map(cell => table.cell(
       inset: (x: horizontal-inset),
-    )[#cell])
+    )[#v(0.25em) #cell #v(0.25em)])
   } else {
     ()
   }
   let last-data-row = if data.len() > column-count {
     data.slice(data.len() - column-count).map(cell => table.cell(
-      inset: (x: horizontal-inset, bottom: 0.25em),
-    )[#cell])
+      inset: (x: horizontal-inset),
+    )[#v(0.25em) #cell #v(0.25em)])
   } else {
     ()
   }
