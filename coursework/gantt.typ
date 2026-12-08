@@ -21,10 +21,9 @@
   let cap-height = measure({ set text(top-edge: "bounds", bottom-edge: "bounds"); [M] }).height
   let rule-stroke = cap-height * float(sys.inputs.at("table-rule-stem-ratio"))
   [
-    #block(width: 100%, above: 0pt, below: 0pt)[#line(length: 100%, stroke: rule-stroke)]
-    #v(0.25em)
     #table(
       columns: (3.1fr, 0.62fr, 0.62fr, 0.62fr, 0.62fr, 2.3fr),
+      table.hline(y: 0, position: top, stroke: rule-stroke),
       stroke: none,
       column-gutter: 0.6em,
       row-gutter: 0.9em,
