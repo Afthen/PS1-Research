@@ -253,6 +253,35 @@ def check_caption_footer_clearance(page: ET.Element, label: str):
     )
 
 
+def check_schematic_box_clearance(pdf: Path, page_number: int):
+    document = fitz.open(pdf)
+    page = document[page_number - 1]
+    panels = []
+    for drawing in page.get_drawings():
+        stroke_width = drawing.get("width") or 0.5
+        for item in drawing.get("items", []):
+            if item[0] == "re":
+                rect = item[1]
+                if rect.width >= 100 and rect.height >= 20:
+                    panels.append((rect, stroke_width))
+    require(bool(panels), "schematic must expose measurable bordered panel geometry")
+    glyphs = pdf_text_glyphs(page)
+    for panel_index, (rect, stroke_width) in enumerate(panels, start=1):
+        clearance = max(0.6, stroke_width / 2 + 0.2)
+        for text, glyph, sequence in glyphs:
+            horizontal_overlap = min(rect.x1, glyph.x1) - max(rect.x0, glyph.x0)
+            if horizontal_overlap <= 2.0:
+                continue
+            for edge_name, edge_y in (("top", rect.y0), ("bottom", rect.y1)):
+                if glyph.y0 - clearance <= edge_y <= glyph.y1 + clearance:
+                    raise SystemExit(
+                        f"Typography regression: schematic panel {panel_index} {edge_name} border "
+                        f"intersects or crowds {text!r}; edge_y={edge_y:.2f} pt, "
+                        f"glyph_bbox={tuple(glyph)!r}, clearance={clearance:.2f} pt"
+                    )
+    document.close()
+
+
 def check_schematic(manuscript_pages, manuscript_pdf: Path, chapter_iii: Path):
     main_index = next(
         (
@@ -266,6 +295,7 @@ def check_schematic(manuscript_pages, manuscript_pdf: Path, chapter_iii: Path):
     for page_number, page in enumerate(manuscript_pages, start=1):
         check_no_line_collisions(page, f"manuscript page {page_number}", manuscript_pdf, page_number)
     check_caption_footer_clearance(main_page, f"manuscript page {main_index + 1}")
+    check_schematic_box_clearance(manuscript_pdf, main_index + 1)
 
     chapter_pages = read_pages(chapter_iii)
     for page_number, page in enumerate(chapter_pages, start=1):
