@@ -7,7 +7,7 @@ repo_root="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 output_root="${TYPST_OUTPUT_DIR:-${RUNNER_TEMP:-${TMPDIR:-/tmp}}/ps1-research-typst}"
 
 # Temporarily regenerate and export the categorized numeric-literal inventory for review.
-python3 "$repo_root/scripts/audit-typst-numeric-literals.py" --write
+python3 "$repo_root/scripts/audit-typst-numeric-literals.py" --write "$repo_root/docs/typst-numeric-literal-audit.md"
 mkdir -p "$output_root/quality"
 cp "$repo_root/docs/typst-numeric-literal-audit.md" "$output_root/quality/"
 
