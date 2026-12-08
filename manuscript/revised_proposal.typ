@@ -120,15 +120,18 @@
   #context {
     // Four equal-height line boxes guarantee a fixed four-line masthead.
     // Each line is one typographic unit; there are no paragraph breaks or gaps.
-    let school-masthead = grid(
-      columns: 1,
-      rows: (14pt, 14pt, 14pt, 14pt),
-      gutter: 0pt,
-      align: center,
-      [#text(size: 10pt, weight: "bold")[REPUBLIC OF THE PHILIPPINES]],
-      [#text(size: 10pt, weight: "bold")[EULOGIO "AMANG" RODRIGUEZ INSTITUTE OF SCIENCE AND TECHNOLOGY]],
-      [#text(size: 10pt, weight: "regular")[Nagtahan, Sampaloc, Manila 1008]],
-      [#text(size: 10pt, weight: "bold")[COLLEGE OF ENGINEERING]],
+    let school-masthead = block(width: 100%)[
+      #set text(size: 10pt)
+      #set par(justify: false, leading: 14pt, spacing: 0pt, first-line-indent: 0pt)
+      #align(center)[
+        #text(weight: "bold")[REPUBLIC OF THE PHILIPPINES]
+        #linebreak()
+        #text(weight: "bold")[EULOGIO "AMANG" RODRIGUEZ INSTITUTE OF SCIENCE AND TECHNOLOGY]
+        #linebreak()
+        #text(weight: "regular")[Nagtahan, Sampaloc, Manila 1008]
+        #linebreak()
+        #text(weight: "bold")[COLLEGE OF ENGINEERING]
+      ]
     )
     let masthead-height = measure(school-masthead).height
     table(
