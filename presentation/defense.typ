@@ -14,7 +14,7 @@
 
 #import "../research/research-contract.typ": feedstock_scope, independent_variable, primary_outcome, secondary_outcome, independent_variable_label, primary_outcome_label, secondary_outcome_label, input_boundary, no_generator_scope, budget_ceiling, base_case_target, expander_candidate, expander_alternative
 #import "../manuscript/figures/proposed-system-schematic.typ": proposed-system-schematic
-#import "semantic-layout.typ": previous-fibonacci, semantic-object, semantic-container, rule-object
+#import "semantic-layout.typ": previous-fibonacci, semantic-object, semantic-text-object, semantic-container, rule-object
 
 #set page(
   width: page-geometry.width,
@@ -54,14 +54,14 @@
   columns: 13pt,
   flow: 13pt,
   flow-arrow-track: 13pt,
-  hero-line-gap: 8pt,
+  hero-line-gap: 21pt,
   rule-gap: 13pt,
   footer-rule-gap: 13pt,
   flow-turn-row-height: 39pt,
 )
 #set par(leading: spacing.line, spacing: spacing.zero)
-// Centering is a presentation concern; the shared semantic-object owns its margins.
-#let centered-object(content, size) = semantic-object(align(center)[#content], size)
+// Text-to-text rhythm uses two Fibonacci steps backward; element margins remain one step.
+#let centered-object(content, size) = semantic-text-object(align(center)[#content], size)
 #let equation-object(content, size, weight: "regular") = centered-object([
   #show math.equation: set text(font: "New Computer Modern Math", size: size, weight: weight)
   #content
@@ -69,21 +69,21 @@
 #let ink = palette.ink
 #let muted = palette.muted
 #let faint = palette.faint
-#let kicker(value) = semantic-object(text(size: type-scale.kicker, weight: "bold", fill: palette.muted)[#value], type-scale.kicker)
-#let slide-title(value) = semantic-object(text(size: type-scale.title, weight: "bold", fill: ink)[#value], type-scale.title)
+#let kicker(value) = semantic-text-object(text(size: type-scale.kicker, weight: "bold", fill: palette.muted)[#value], type-scale.kicker)
+#let slide-title(value) = semantic-text-object(text(size: type-scale.title, weight: "bold", fill: ink)[#value], type-scale.title)
 #let hero-line(value) = context {
   let glyph = text(size: type-scale.hero, weight: "bold", fill: ink)[#value]
   v(spacing.hero-line-gap, weak: true)
   block(width: 100%, height: measure(glyph).height)[#align(center)[#glyph]]
   v(spacing.hero-line-gap, weak: true)
 }
-#let card-title(value) = semantic-object(text(size: type-scale.card-title, weight: "bold", fill: ink)[#value], type-scale.card-title)
+#let card-title(value) = semantic-text-object(text(size: type-scale.card-title, weight: "bold", fill: ink)[#value], type-scale.card-title)
 #let paragraph-stack(value, size, color) = {
   // Each paragraph is a semantic text object with its own symmetric margin.
   // Single newlines remain line breaks inside a paragraph; blank lines split objects.
   let paragraphs = value.split("\n\n")
   for paragraph in paragraphs {
-    semantic-object(
+    semantic-text-object(
       block(width: 100%)[
         #set par(leading: spacing.line, spacing: spacing.zero)
         #text(size: size, fill: color)[#paragraph]
@@ -219,15 +219,15 @@
 #align(center)[
   #kicker("PROJECT STUDY 1  ·  9 DECEMBER 2026")
   
-  // Each hero line is a 55 pt layout block with an explicit 8 pt gap.
+  // Hero text-to-text spacing uses two Fibonacci steps backward: 21 pt.
   #hero-line("From waste cooking oil")
   #hero-line("to measured shaft power")
   
   #rule-element()
   
-   #semantic-object(text(size: type-scale.supporting, fill: ink)[Effect of atomizer-inlet WCO temperature#linebreak()in a proposed boiler–steam-expander system], type-scale.supporting)
+   #semantic-text-object(text(size: type-scale.supporting, fill: ink)[Effect of atomizer-inlet WCO temperature#linebreak()in a proposed boiler–steam-expander system], type-scale.supporting)
   
-  #semantic-object(text(size: type-scale.supporting)[Barotilla  ·  Dangka  ·  Enriquez  ·  Malgapo], type-scale.supporting)
+  #semantic-text-object(text(size: type-scale.supporting)[Barotilla  ·  Dangka  ·  Enriquez  ·  Malgapo], type-scale.supporting)
 ]
 ], "01", "IMAN")
 #pagebreak()
