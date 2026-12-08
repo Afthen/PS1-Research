@@ -972,7 +972,7 @@ Department of Labor and Employment. (2005, November 18). _Department Order No. 7
 
 Department of Labor and Employment. (n.d.). _Occupational Safety and Health Standards (as amended)_. Occupational Safety and Health Center. https://oshc.dole.gov.ph/wp-content/uploads/2020/12/OSH-Standard-2020.pdf
 
-Dhanasekaran, R., Ganesan, S., Rajesh Kumar, B., & Saravanan, S. (2019). Utilization of waste cooking oil in a light-duty DI diesel engine for cleaner emissions using bio-derived propanol. _Fuel, 235_, 832–837. https://doi.org/10.1016/j.fuel.2018.08.093
+Dhanasekaran, R., Ganesan, S., Kumar, B. R., & Saravanan, S. (2019). Utilization of waste cooking oil in a light-duty DI diesel engine for cleaner emissions using bio-derived propanol. _Fuel, 235_, 832–837. https://doi.org/10.1016/j.fuel.2018.08.093
 
 Department of Science and Technology–Philippine Council for Industry, Energy and Emerging Technology Research and Development. (2024). _List of PCIEERD-funded projects for 2024_ [Project listing]. https://pcieerd.dost.gov.ph/images/pdf/Transparency_Seal/2024/IV/2024_List_of_Projects.pdf
 
