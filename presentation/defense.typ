@@ -66,7 +66,7 @@
   section-bottom: 13pt,
   flow-turn-top: 13pt,
   flow-turn-bottom: 13pt,
-  flow-turn-row-height: spacing.flow-turn-row-height,
+  flow-turn-row-height: 39pt,
   hero-line-gap: 8pt,
 )
 // Calibrated against rendered glyph ink: 10.5 pt additional Typst leading
@@ -177,7 +177,7 @@
 )
 #let flow-turn() = block(
   width: 100%,
-  height: 39pt,
+  height: spacing.flow-turn-row-height,
 )[
   // Reserve a real inter-row track; center the turn on the third stage column.
   #align(center + horizon)[
