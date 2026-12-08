@@ -4,9 +4,9 @@
 
 #import "../../presentation/semantic-layout.typ": previous-fibonacci, semantic-object, semantic-container, rule-object
 
-#let weak-object(top, bottom) = [
+#let weak-object(top, bottom, height: 10pt) = [
   #v(top, weak: true)
-  #rect(width: 1pt, height: 10pt, fill: white)
+  #rect(width: 1pt, height: height, fill: white)
   #v(bottom, weak: true)
 ]
 #let weak-pair(first-top, first-bottom, second-top, second-bottom) = block(width: 100%)[
@@ -28,14 +28,14 @@
   #layout-block(8pt, 8pt, 55pt)
 ]
 #let footer-sequence() = block(width: 100%)[
-  #layout-block(8pt, 8pt, 10pt)
+  #weak-object(8pt, 8pt, 10pt)
   #rule-object(rect(width: 100%, height: 0.45pt, fill: white), 0.45pt, 13pt)
-  #layout-block(5pt, 5pt, 5pt)
+  #weak-object(5pt, 5pt, 5pt)
 ]
 #let divider-sequence() = block(width: 100%)[
-  #layout-block(8pt, 8pt, 10pt)
+  #weak-object(8pt, 8pt, 10pt)
   #rule-object(rect(width: 100%, height: 0.8pt, fill: white), 0.8pt, 13pt)
-  #layout-block(5pt, 5pt, 10pt)
+  #weak-object(5pt, 5pt, 10pt)
 ]
 
 #context {
