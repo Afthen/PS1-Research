@@ -48,6 +48,7 @@
 #show math.equation: set text(font: "New Computer Modern Math", size: type-scale.equation)
 #let spacing = (
   // Prose leading is independently calibrated; object margins are derived from type size.
+  zero: 0pt,
   line: 15.5pt,
   standard: 13pt,
   columns: 13pt,
@@ -56,7 +57,7 @@
   flow-turn-optical-y: -4.7pt,
   flow-turn-row-height: 39pt,
 )
-#set par(leading: spacing.line, spacing: 0pt)
+#set par(leading: spacing.line, spacing: spacing.zero)
 // Typst block above/below spacing collapses between adjacent blocks by maximum.
 // This is the shared composition rule: neighboring margins never add together.
 #let previous-fibonacci(size) = if size == 89pt { 55pt } else if size == 55pt { 34pt } else if size == 34pt { 21pt } else if size == 21pt { 13pt } else if size == 13pt { 8pt } else { 5pt }
@@ -78,7 +79,7 @@
   let parts = value.split("\n\n")
   stack(
     dir: ttb,
-    spacing: 0pt,
+    spacing: spacing.zero,
     ..parts.map(part => block[
       #set par(leading: spacing.line)
       #semantic-object(text(size: size, fill: color)[#part], size)
@@ -89,7 +90,7 @@
 #let small(value) = paragraph-stack(value, type-scale.supporting, palette.faint)
 #let rule() = line(length: 100%, stroke: rule-strokes.primary + muted)
 // The divider is a semantic element; visible clearance is checked against rendered glyph ink.
-#let rule-element() = block(above: 0pt, below: 0pt, width: 100%, height: rule-strokes.primary)[#align(center + horizon)[#rule()]]
+#let rule-element() = block(above: spacing.zero, below: spacing.zero, width: 100%, height: rule-strokes.primary)[#align(center + horizon)[#rule()]]
 #let foot(n, speaker) = [
   #line(length: 100%, stroke: rule-strokes.footer + muted)
   
@@ -158,7 +159,7 @@
 #let flow-stage(title, detail) = align(center)[
   #stack(
     dir: ttb,
-    spacing: 0pt,
+    spacing: spacing.zero,
     block[#card-title(title)],
     block[#small(detail)],
   )
@@ -200,7 +201,7 @@
   // the requested 8 pt inter-line gap as a separate layout interval.
   #stack(
     dir: ttb,
-    spacing: 0pt,
+    spacing: spacing.zero,
     hero-line("From waste cooking oil"),
     hero-line("to measured shaft power"),
   )
