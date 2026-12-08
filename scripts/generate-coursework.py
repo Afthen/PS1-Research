@@ -240,7 +240,7 @@ def render_schedule(schedule_path: Path) -> str:
             raise SystemExit(f"Task weeks must be an inclusive range within Week 1–Week 4: {item}")
         covered_weeks.update(range(start, end + 1))
         week_cells = [
-            '#rect(width: 100%, height: schedule-bar-height, fill: rgb("#333333"), radius: schedule-bar-radius)' if start <= week <= end else ""
+            '#rect(width: 100%, height: bar-height, fill: rgb("#333333"), radius: bar-radius)' if start <= week <= end else ""
             for week in range(1, 5)
         ]
         cells = [typst_cell(title)] + week_cells + [typst_cell(deliverable)]
