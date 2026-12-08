@@ -468,6 +468,7 @@ def check_manuscript_typography_tokens(source: Path):
         "#let chapter-heading-block-below = 1em",
         "#let post-table-gap = 2em",
         "#let cover-masthead-font-size = 10pt",
+        "#let cover-title-paragraph-spacing = 0pt",
         "#let outline-text-size = 10pt",
     )
     for token in required_module_tokens:
