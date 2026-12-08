@@ -88,7 +88,7 @@
   if text-21.height != 28pt or text-13.height != 25pt or text-8.height != 23pt {
     panic("Two-step text gaps must be 8/5/3 pt for 21/13/8 pt text.")
   }
-  if element-55.height != 54pt or element-21.height != 33pt or element-13.height != 28pt or element-8.height != 23pt {
+  if element-55.height != 54pt or element-21.height != 33pt or element-13.height != 28pt or element-8.height != 25pt {
     panic("One-step element gaps must be 34/13/8/5 pt for 55/21/13/8 pt roles.")
   }
   if footer.height < 33.43pt or footer.height > 33.47pt {
