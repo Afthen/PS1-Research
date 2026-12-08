@@ -15,12 +15,16 @@
     masthead-line([COLLEGE OF ENGINEERING]),
   )
   let masthead-height = measure(school-masthead).height
+  let earist-logo = image("../../logos/earist.png", height: masthead-height, fit: "contain")
+  let psme-logo = image("../../logos/psme.jpg", height: masthead-height, fit: "contain")
+  assert(measure(earist-logo).height == masthead-height, message: "EARIST logo height must match the measured masthead height.")
+  assert(measure(psme-logo).height == masthead-height, message: "PSME logo height must match the measured masthead height.")
   grid(
     columns: (1fr, auto, 1fr),
     gutter: 0.6em,
     align: center,
-    [#align(right)[#image("../../logos/earist.png", height: masthead-height, fit: "contain")]],
+    [#align(right)[#earist-logo]],
     [#school-masthead],
-    [#align(left)[#move(dy: 8pt)[#image("../../logos/psme.jpg", height: masthead-height, fit: "contain")]]],
+    [#align(left)[#move(dy: 8pt)[#psme-logo]]],
   )
 }
