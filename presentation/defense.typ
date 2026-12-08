@@ -14,7 +14,7 @@
 
 #import "../research/research-contract.typ": feedstock_scope, independent_variable, primary_outcome, secondary_outcome, independent_variable_label, primary_outcome_label, secondary_outcome_label, input_boundary, no_generator_scope, budget_ceiling, base_case_target, expander_candidate, expander_alternative
 #import "../manuscript/figures/proposed-system-schematic.typ": proposed-system-schematic
-#import "semantic-layout.typ": fibonacci-roles, previous-fibonacci, semantic-object, semantic-text-object, semantic-container, rule-object
+#import "semantic-layout.typ": fibonacci-roles, previous-fibonacci, two-back-fibonacci, semantic-object, semantic-text-object, semantic-container, rule-object
 
 #set page(
   width: page-geometry.width,
@@ -49,7 +49,7 @@
 #let spacing = (
   // Direct Typst layout distances; these are not visible-glyph targets.
   zero: 0pt,
-  line: 8pt,
+  line: 5pt,
   standard: 13pt,
   columns: 13pt,
   flow: 13pt,
@@ -61,7 +61,10 @@
 )
 #set par(leading: spacing.line, spacing: spacing.zero)
 // Text-to-text rhythm uses two Fibonacci steps backward; element margins remain one step.
-#let centered-object(content, size) = semantic-text-object(align(center)[#content], size)
+#let centered-object(content, size) = semantic-text-object(align(center)[
+  #set par(leading: two-back-fibonacci(size), spacing: spacing.zero)
+  #content
+], size)
 #let equation-object(content, size, weight: "regular") = centered-object([
   #show math.equation: set text(font: "New Computer Modern Math", size: size, weight: weight)
   #content
@@ -69,13 +72,22 @@
 #let ink = palette.ink
 #let muted = palette.muted
 #let faint = palette.faint
-#let kicker(value) = semantic-text-object(text(size: type-scale.kicker, weight: "bold", fill: palette.muted)[#value], type-scale.kicker)
-#let slide-title(value) = semantic-text-object(text(size: type-scale.title, weight: "bold", fill: ink)[#value], type-scale.title)
-#let hero-line(value) = semantic-text-object(
-  align(center)[#text(size: type-scale.hero, weight: "bold", fill: ink)[#value]],
-  type-scale.hero,
-)
-#let card-title(value) = semantic-text-object(text(size: type-scale.card-title, weight: "bold", fill: ink)[#value], type-scale.card-title)
+#let kicker(value) = semantic-text-object(block(width: 100%)[
+  #set par(leading: two-back-fibonacci(type-scale.kicker), spacing: spacing.zero)
+  #text(size: type-scale.kicker, weight: "bold", fill: palette.muted)[#value]
+], type-scale.kicker)
+#let slide-title(value) = semantic-text-object(block(width: 100%)[
+  #set par(leading: two-back-fibonacci(type-scale.title), spacing: spacing.zero)
+  #text(size: type-scale.title, weight: "bold", fill: ink)[#value]
+], type-scale.title)
+#let hero-line(value) = semantic-text-object(block(width: 100%)[
+  #set par(leading: two-back-fibonacci(type-scale.hero), spacing: spacing.zero)
+  #align(center)[#text(size: type-scale.hero, weight: "bold", fill: ink)[#value]]
+], type-scale.hero)
+#let card-title(value) = semantic-text-object(block(width: 100%)[
+  #set par(leading: two-back-fibonacci(type-scale.card-title), spacing: spacing.zero)
+  #text(size: type-scale.card-title, weight: "bold", fill: ink)[#value]
+], type-scale.card-title)
 #let paragraph-stack(value, size, color) = {
   // Each paragraph is a semantic text object with its own symmetric margin.
   // Single newlines remain line breaks inside a paragraph; blank lines split objects.
@@ -83,7 +95,7 @@
   for paragraph in paragraphs {
     semantic-text-object(
       block(width: 100%)[
-        #set par(leading: spacing.line, spacing: spacing.zero)
+        #set par(leading: two-back-fibonacci(size), spacing: spacing.zero)
         #text(size: size, fill: color)[#paragraph]
       ],
       size,
