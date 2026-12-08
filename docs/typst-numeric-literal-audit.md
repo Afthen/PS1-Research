@@ -46,7 +46,7 @@ These are deliberately left unchanged, as authorized:
 
 ## Interpretation and disposition
 
-- **Named layout/design tokens:** values centralized in the manuscript, schematic, shared table module, Gantt template, and current defense presentation. Their purpose is visible at the definition site; repeated spacing and typography are referenced by name rather than repeated inline.
+- **Named layout/design tokens:** values centralized in the manuscript, schematic, shared table module, Gantt template, and defense presentation. Their purpose is visible at the definition site; repeated spacing and typography are referenced by name rather than repeated inline.
 - **Structural or inline layout values:** Typst indices, counts, page-flow geometry, and proportional dimensions such as `100%`. These are structural constraints rather than physical spacing measurements.
 - **Unexplained layout magic numbers:** any unit-bearing typography or spacing literal still embedded at a use site rather than expressed through a named token or derived measurement. This category is a release blocker and should be empty after remediation.
 - **Formula, physical, statistical, or regulatory constants:** conversion factors and equation constants (for example angular-speed conversion, time/power conversions, moisture/hydrogen correction, confidence-band width), plus cited statutory thresholds. They are retained with their equation, unit, or source context; they must not be removed as if they were layout magic numbers.
