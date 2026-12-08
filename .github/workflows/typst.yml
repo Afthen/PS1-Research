@@ -9,6 +9,7 @@ on:
       - 'presentation/**'
       - 'research/**'
       - 'scripts/check-typst.sh'
+      - 'scripts/check-typography.py'
       - 'scripts/generate-coursework.py'
       - 'scripts/render-preview-readme.sh'
       - 'coursework/**'
@@ -50,6 +51,11 @@ jobs:
         uses: typst-community/setup-typst@v5
         with:
           typst-version: 0.15.1
+
+      - name: Install PDF text-geometry inspection utility
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y poppler-utils
 
       - name: Report compiler version
         run: typst --version
