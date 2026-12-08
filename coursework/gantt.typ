@@ -29,7 +29,7 @@
     align: left,
     // Internal sentinel rows prevent Typst from repeating outer-edge rules at page fragments.
     table.cell(colspan: 6, stroke: none, fill: none, inset: 0pt)[],
-    table.hline(stroke: rule-stroke),
+    table.hline(y: 1, stroke: rule-stroke),
     table.header(repeat: false, [*Activity / workstream*], [*Week 1*], [*Week 2*], [*Week 3*], [*Week 4*], [*Expected output*], table.hline(stroke: rule-stroke, position: bottom)),
     __TASK_ROWS__
     table.hline(stroke: rule-stroke),
