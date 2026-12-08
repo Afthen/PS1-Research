@@ -355,7 +355,7 @@ def check_rendered_geometry(pdf: Path, label: str, page_margin_pt: float):
             )
         footer_spans = [
             (text, rect) for text, rect in spans
-            if re.fullmatch(r"(?:\\d+|[ivxlcdm]+)", text.strip(), re.I)
+            if re.fullmatch(r"(?:\d+|[ivxlcdm]+)", text.strip(), re.I)
             and rect.y0 >= bounds.y1 - 45
             and abs((rect.x0 + rect.x1) / 2 - bounds.width / 2) <= 40
         ]
