@@ -189,9 +189,14 @@ def check_no_line_collisions(page: ET.Element, label: str, pdf: Path, page_numbe
     # a real line collision and must remain visible to this check.
     document = fitz.open(pdf)
     trace_page = document[page_number - 1]
+    trace_spans = trace_page.get_texttrace()
+    span_labels = {
+        span["seqno"]: "".join(chr(char_code) for char_code, _, _, _ in span["chars"] if char_code > 32)
+        for span in trace_spans
+    }
     glyphs = [
         (chr(char_code), fitz.Rect(bbox), span["seqno"], span["size"], origin)
-        for span in trace_page.get_texttrace()
+        for span in trace_spans
         for char_code, glyph_id, origin, bbox in span["chars"]
         if char_code > 32
     ]
@@ -210,6 +215,7 @@ def check_no_line_collisions(page: ET.Element, label: str, pdf: Path, page_numbe
                 f"Typography regression: intersecting same-size glyphs on {label}: "
                 f"{left_text!r} / {right_text!r}; "
                 f"font-size={left_size:.2f} pt; baseline={left_origin[1]:.2f} pt; "
+                f"left-run={span_labels.get(left_seq, '')!r}; right-run={span_labels.get(right_seq, '')!r}; "
                 f"intersection={tuple(intersection)!r}; "
                 f"left={tuple(left)!r}; right={tuple(right)!r}"
             )
