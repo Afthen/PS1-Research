@@ -7,6 +7,7 @@
   inset: (x: 7pt, y: if compact { 5pt } else { 8pt }),
   stroke: 0.8pt,
 )[
+  #v(5pt)
   #align(center)[
     #set text(size: 11pt, weight: "bold")
     #number#text()[.] #h(0.25em)#title
@@ -14,6 +15,7 @@
     #set text(size: 9pt, weight: "regular")
     #detail
   ]
+  #v(5pt)
 ]
 
 #let flow-arrow = align(center)[#text(size: 11pt)[↓]]
@@ -23,6 +25,7 @@
   inset: (x: 6pt, y: if compact { 5pt } else { 8pt }),
   stroke: 0.8pt,
 )[
+  #v(5pt)
   #align(center)[
     #set text(size: 10pt, weight: "bold")
     #title
@@ -30,12 +33,13 @@
   #v(5pt)
   #set text(size: 9pt, weight: "regular")
   #detail
+  #v(5pt)
 ]
 
-#let section-title = (label, compact: false) => box(
+#let section-title = (label, compact: false) => block(
   width: 100%,
-  height: if compact { 12pt } else { 28pt },
-  inset: 0pt,
+  above: if compact { 5pt } else { 9pt },
+  below: if compact { 4pt } else { 7pt },
 )[
   #align(center)[#text(size: 10pt, weight: "bold")[#label]]
 ]
@@ -45,6 +49,7 @@
   set par(justify: false, leading: 14pt, spacing: 0pt, first-line-indent: 0pt)
 
   block(width: 100%, inset: if compact { 6pt } else { 8pt }, stroke: 1pt)[
+    #v(if compact { 5pt } else { 8pt })
     #text(size: 10pt, weight: "bold")[DECLARED SYSTEM BOUNDARY]
     #v(if compact { 6pt } else { 16pt })
     #align(center)[#text(size: 11pt, weight: "bold")[PROPOSED PROCESS SEQUENCE]]
@@ -102,5 +107,6 @@
 
     #v(4pt)
     #align(center)[#text(size: 8pt)[Concept only; not to scale; candidate equipment and operating limits remain subject to verification and qualified review.]]
+    #v(if compact { 4pt } else { 6pt })
   ]
 }
