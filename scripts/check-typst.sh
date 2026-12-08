@@ -169,6 +169,7 @@ if find "$output_root/coursework" -maxdepth 1 -type f -name '*.md' | grep -q .; 
   exit 1
 fi
 
+printf "Running rendered-PDF typography, margin, footer, logo, and table regression checks.\\n"
 python3 "$repo_root/scripts/check-typography.py" "$output_root/manuscript/revised_proposal.pdf" "$output_root/coursework/chapter-iii.pdf" "$output_root/quality/fixtures/typography-regression.pdf" "$output_root/quality/fixtures/typography-tables.pdf" "$output_root/quality/fixtures/typography-table-negative.pdf" "$output_root/quality/fixtures/typography-logo-negative.pdf"
 
 echo "All manuscript, presentation, and seven grouped source-derived coursework PDFs were produced successfully."
