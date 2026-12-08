@@ -133,9 +133,12 @@ def matching_line_size(pdf: Path, page_number: int, prefix: str) -> float:
     line = find(page_lines(pdf, page_number), prefix)
     spans = pdf_page_spans(pdf, page_number)
     matching = []
+    line_center_y = (line.y0 + line.y1) / 2
     for _, span in spans:
         x0, y0, x1, y1 = span["bbox"]
-        if min(y1, line.y1) - max(y0, line.y0) > 0.5:
+        horizontal_overlap = min(x1, line.x1) - max(x0, line.x0)
+        span_center_y = (y0 + y1) / 2
+        if horizontal_overlap > 0.5 and abs(span_center_y - line_center_y) <= 2.0:
             matching.append(round(span["size"], 1))
     require(bool(matching), f"could not map PDF line to text spans for equation pairing: {prefix!r}")
     sizes = set(matching)
