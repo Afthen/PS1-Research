@@ -94,11 +94,11 @@
       row-gutter: row-gutter,
       inset: inset,
       align: align,
-      table.hline(y: 0, position: top, stroke: rule-stroke),
       table.header(
         repeat: true,
+        table.hline(stroke: rule-stroke),
         ..header-cells,
-        table.hline(y: 0, position: bottom, stroke: rule-stroke),
+        table.hline(stroke: rule-stroke),
       ),
       ..first-data-row,
       ..middle-data,
