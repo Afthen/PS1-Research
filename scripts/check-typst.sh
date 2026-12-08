@@ -7,6 +7,7 @@ repo_root="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 # The current workflow path filter watches this wrapper, not the audit generator; keep this file changed with audit-checker changes.
 # The numeric inventory is regenerated from the exact main-based source tree before PDF compilation.
 # Keep the audit source and its committed inventory in lockstep.
+# The audit reports the full set of line-level mismatches for reproducible diagnosis.
 # Check source tooling and the committed numeric inventory before compiling.
 python3 - "$repo_root" <<'PY'
 from pathlib import Path
