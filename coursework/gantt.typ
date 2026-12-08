@@ -30,9 +30,9 @@
       inset: (x: 3pt, y: 5pt),
       align: left,
       [*Activity / workstream*], [*Week 1*], [*Week 2*], [*Week 3*], [*Week 4*], [*Expected output*],
-      table.hline(position: bottom, stroke: rule-stroke),
+      table.hline(y: 1, position: top, stroke: rule-stroke),
       __TASK_ROWS__
-      table.hline(position: bottom, stroke: rule-stroke),
+      table.hline(stroke: rule-stroke),
     )
   ]
 }

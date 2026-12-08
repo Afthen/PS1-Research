@@ -82,9 +82,9 @@
       inset: inset,
       align: align,
       ..header-cells,
-      table.hline(position: bottom, stroke: rule-stroke),
+      table.hline(y: 1, position: top, stroke: rule-stroke),
       ..data,
-      table.hline(position: bottom, stroke: rule-stroke),
+      table.hline(stroke: rule-stroke),
     )
   ]
 }
