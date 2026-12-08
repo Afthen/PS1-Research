@@ -10,8 +10,8 @@
 )
 // Match the manuscript's owner-supplied Arial Narrow text face. Keep equations
 // in New Computer Modern Math so changing the prose face does not alter math.
-#set text(font: "Arial", size: 18pt, fill: rgb("#FFFFFF"), lang: "en")
-#show math.equation: set text(font: "New Computer Modern Math", size: 24pt)
+#set text(font: "Arial", size: 13pt, fill: rgb("#FFFFFF"), lang: "en")
+#show math.equation: set text(font: "New Computer Modern Math", size: 21pt)
 #set par(leading: 1.12em, spacing: 0.55em)
 #set heading(numbering: none)
 
@@ -147,7 +147,7 @@
   #v(spacing.large)
    #text(size: 13pt, fill: ink)[Effect of atomizer-inlet WCO temperature#linebreak()in a proposed boiler–steam-expander system]
   #v(spacing.section)
-  #text(size: 14pt)[Barotilla  ·  Dangka  ·  Enriquez  ·  Malgapo]
+  #text(size: 13pt)[Barotilla  ·  Dangka  ·  Enriquez  ·  Malgapo]
 ]
 ], "01", "IMAN")
 #pagebreak()
@@ -344,7 +344,7 @@
   #v(spacing.standard)
    #text(size: 21pt, weight: "bold")[$P_b = tau omega$]
   #v(spacing.compact)
-  #text(size: 18pt)[$omega = (2 pi N) / 60$]
+  #text(size: 13pt)[$omega = (2 pi N) / 60$]
 ]
 #v(spacing.standard)
 #three-col(
