@@ -137,9 +137,16 @@ def main() -> None:
                    bands11[2], bands11[3], 13.0, 1.5)
 
         down = find(p5, "↓")
-        top = find(p5, "Delivery + spray")
-        bottom = find(p5, "Combustion")
-        stage_center = (top.x0 + top.x1 + bottom.x0 + bottom.x1) / 4
+        # Compute the geometric center of the third 1fr stage track.
+        # The flow row and turn share three equal tracks, two 13 pt arrow tracks,
+        # and four 13 pt gutters; PDF glyph boxes can have optical side-bearing offsets.
+        page_width = 959.976
+        margin = 0.62 * 72
+        content_width = page_width - 2 * margin
+        arrow_track = 13.0
+        gutter = 13.0
+        stage_width = (content_width - 2 * arrow_track - 4 * gutter) / 3
+        stage_center = margin + 2 * (stage_width + arrow_track + gutter) + stage_width / 2
         arrow_center = (down.x0 + down.x1) / 2
         x_error = abs(arrow_center - stage_center)
         middle = (find(p5, "Mass flow + atomization").y1 + bottom.y0) / 2
