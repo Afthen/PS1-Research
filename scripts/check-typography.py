@@ -765,7 +765,7 @@ def main():
     expect_failure(
         "intersecting same-size glyphs",
         lambda: check_no_line_collisions(read_pages(text_overlap_fixture)[0], "negative text-overlap fixture", text_overlap_fixture, 1),
-        "intersecting glyphs",
+        "intersecting same-size glyphs",
     )
 
     print(
