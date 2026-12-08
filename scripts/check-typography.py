@@ -478,6 +478,17 @@ def check_manuscript_typography_tokens(source: Path):
     require("spacing: cover-title-paragraph-spacing" in text, "the cover title must use its named paragraph-spacing reset")
     require("#set text(size: outline-text-size)" in text, "the table of contents must use the shared 10 pt token")
 
+def check_schematic_heading_flow(repo_root: Path):
+    text = (repo_root / "manuscript/figures/proposed-system-schematic.typ").read_text(encoding="utf-8")
+    start = text.find("DECLARED SYSTEM BOUNDARY")
+    end = text.find("#grid(", start)
+    require(start >= 0 and end > start, "schematic boundary-heading section is missing")
+    heading_section = text[start - 250:end]
+    require(heading_section.count("#block(width: 100%)") == 2,
+            "the two compact schematic boundary headings must be independent block-level elements")
+    require(heading_section.count("#v(boundary-title-gap(compact))") == 2,
+            "both schematic boundary headings must use the shared measured-flow gap")
+
 def check_coursework_typography_contract(repo_root: Path):
     generator = (repo_root / "scripts/generate-coursework.py").read_text(encoding="utf-8")
     gantt = (repo_root / "coursework/gantt.typ").read_text(encoding="utf-8")
@@ -638,6 +649,7 @@ def main():
     check_bold_wrap_fixture(bold_fixture)
     check_manuscript_typography_tokens(source)
     check_coursework_typography_contract(repo_root)
+    check_schematic_heading_flow(repo_root)
     check_logo_source_contract(source)
     check_logo_masthead_alignment(manuscript)
     margin_match = re.search(r"#let page-margin = ([0-9.]+)mm", (source.parent / "typography.typ").read_text(encoding="utf-8"))
