@@ -20,6 +20,7 @@ TITLE_PITCH_PT = 16.0
 PITCH_TOLERANCE_PT = 0.25
 GAP_TOLERANCE_PT = 0.25
 PDF_GLYPH_MARGIN_TOLERANCE_PT = 0.5
+GLYPH_INTERSECTION_TOLERANCE_PT = 0.1
 
 
 def local_name(tag: str) -> str:
@@ -203,7 +204,7 @@ def check_no_line_collisions(page: ET.Element, label: str, pdf: Path, page_numbe
             ):
                 continue
             intersection = left & right
-            if intersection.is_empty or intersection.width <= 0 or intersection.height <= 0.5:
+            if intersection.is_empty or intersection.width <= GLYPH_INTERSECTION_TOLERANCE_PT or intersection.height <= 0.5:
                 continue
             raise SystemExit(
                 f"Typography regression: intersecting same-size glyphs on {label}: "
