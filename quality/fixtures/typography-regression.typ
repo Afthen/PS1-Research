@@ -7,11 +7,11 @@
 #block(width: 260pt)[
   #text(weight: "bold")[SINGLELINE: BOLD HEADING]
 ]
-#v(12pt)
+#v(24pt)
 #block(width: 150pt)[
   #text(weight: "bold")[NARROWCASE: DESIGN AND VALIDATION OF A CONTROLLED THERMAL ENERGY CONVERSION SYSTEM FOR RESEARCH]
 ]
-#v(12pt)
+#v(24pt)
 #block(width: 270pt)[
   #text(weight: "bold")[WIDECASE: DESIGN AND VALIDATION OF A CONTROLLED THERMAL ENERGY CONVERSION SYSTEM FOR RESEARCH]
 ]

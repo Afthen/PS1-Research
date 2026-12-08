@@ -239,6 +239,14 @@ def check_bold_wrap_fixture(fixture: Path):
 
     require(len(single) == 1, f"single-line bold heading unexpectedly wrapped: {single!r}")
     require(len(narrow) > len(wide) >= 2, f"fixture widths did not produce distinct natural wrapping: narrow={len(narrow)}, wide={len(wide)}")
+    block_gaps = [
+        narrow[0][1][1] - single[-1][1][3],
+        wide[0][1][1] - narrow[-1][1][3],
+    ]
+    require(
+        all(gap >= 8.0 for gap in block_gaps),
+        f"fixture test blocks collide or lack separation: {block_gaps!r} pt",
+    )
     for label, run in (("narrow bold run", narrow), ("wide bold run", wide)):
         steps = [run[i + 1][1][1] - run[i][1][1] for i in range(len(run) - 1)]
         gaps = [run[i + 1][1][1] - run[i][1][3] for i in range(len(run) - 1)]
