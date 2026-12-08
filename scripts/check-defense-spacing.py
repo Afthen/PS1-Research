@@ -84,6 +84,49 @@ def report_gap(label: str, first: Line, second: Line,
     )
 
 
+def check_page_geometry(pdf: Path) -> None:
+    result = subprocess.run(["pdfinfo", str(pdf)], check=True, capture_output=True, text=True)
+    pages = re.search(r"^Pages:\\s+(\\d+)$", result.stdout, re.MULTILINE)
+    size = re.search(r"^Page size:\\s+([0-9.]+) x ([0-9.]+) pts$", result.stdout, re.MULTILINE)
+    require(pages is not None and int(pages.group(1)) == 12, "defense deck must contain exactly 12 slides")
+    require(size is not None, "PDF page dimensions could not be read")
+    width, height = map(float, size.groups())
+    require(abs(width - 1152.0) <= 0.05 and abs(height - 648.0) <= 0.05,
+            f"defense page must be exactly 16 × 9 in (1152 × 648 pt); got {width:.3f} × {height:.3f} pt")
+
+
+def check_rule_element_gap(image: Image.Image) -> None:
+    # On slide 2, the full-width divider is a semantic element between the
+    # three explanatory panels and the central research question. Measure
+    # raster ink clearance on both sides of the actual rendered rule.
+    x0, x1 = int(45 * SCALE), int(1107 * SCALE)
+    candidates = []
+    for y in range(int(150 * SCALE), min(image.height, int(1100 * SCALE))):
+        row = [image.getpixel((x, y)) >= INK_THRESHOLD for x in range(x0, x1)]
+        longest = run = 0
+        for active in row:
+            run = run + 1 if active else 0
+            longest = max(longest, run)
+        if longest >= int((x1 - x0) * 0.75):
+            candidates.append((y, longest))
+    require(bool(candidates), "slide 2 full-width divider was not found in the rendered pixels")
+    rule_y = max(candidates, key=lambda item: item[1])[0]
+    active_rows = []
+    for y in range(int(150 * SCALE), min(image.height, int(1100 * SCALE))):
+        if any(image.getpixel((x, y)) >= INK_THRESHOLD for x in range(x0, x1)):
+            active_rows.append(y)
+    above = [y for y in active_rows if y < rule_y - 1]
+    below = [y for y in active_rows if y > rule_y + 1]
+    require(above and below, "slide 2 divider must have visible content on both sides")
+    above_edge = max(above)
+    below_edge = min(below)
+    upper_gap = (rule_y - above_edge - 1) / SCALE
+    lower_gap = (below_edge - rule_y - 1) / SCALE
+    print(f"Divider element: upper visible clearance={upper_gap:.2f} pt; lower visible clearance={lower_gap:.2f} pt")
+    require(abs(upper_gap - 13.0) <= 1.5, f"divider upper visible clearance {upper_gap:.2f} pt is not 13 ± 1.5 pt")
+    require(abs(lower_gap - 13.0) <= 1.5, f"divider lower visible clearance {lower_gap:.2f} pt is not 13 ± 1.5 pt")
+
+
 def main() -> None:
     if len(sys.argv) != 2:
         raise SystemExit("Usage: check-defense-spacing.py presentation.pdf")
