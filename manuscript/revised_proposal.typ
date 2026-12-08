@@ -16,8 +16,6 @@
 // Owner typography specification: normal font word spacing, 12 pt throughout,
 // 0.5 em leading and paragraph spacing, 2 em first-line indentation.
 #set text(font: "Arial", size: 12pt, lang: "en", hyphenate: false, top-edge: "ascender", bottom-edge: "descender")
-// Resolve table-rule weight from the active typeface and size; use the narrower of lowercase l and uppercase I.
-#let table-rule-stroke = context calc.min(measure(text("l")).width, measure(text("I")).width)
 #set par(
   justify: true,
   leading: 0.5em,
@@ -325,20 +323,24 @@
   #v(8mm)
   #text(size: 12pt, weight: "bold")[Submitted by:]
   #v(2mm)
-  #table(
-    columns: (auto, auto),
-    align: (right, left),
-    column-gutter: 0.5em,
-    row-gutter: 2pt,
-    stroke: none,
-    table.hline(y: 0, stroke: table-rule-stroke),
-    [#align(right)[#text(size: 12pt)[Barotilla,]]], [#align(left)[#text(size: 12pt)[Mark Neil C.]]],
-    table.hline(y: 1, stroke: table-rule-stroke),
-    [#align(right)[#text(size: 12pt)[Dangka,]]], [#align(left)[#text(size: 12pt)[Iman E.]]],
-    [#align(right)[#text(size: 12pt)[Enriquez,]]], [#align(left)[#text(size: 12pt)[Ernest Jan G.]]],
-    [#align(right)[#text(size: 12pt)[Malgapo,]]], [#align(left)[#text(size: 12pt)[Mark Justin]]],
-    table.hline(y: 4, stroke: table-rule-stroke),
-  )
+  #context {
+    // Measure the narrower glyph advance in the active 12 pt Arial face.
+    let rule-stroke = calc.min(measure(text("l")).width, measure(text("I")).width)
+    table(
+      columns: (auto, auto),
+      align: (right, left),
+      column-gutter: 0.5em,
+      row-gutter: 2pt,
+      stroke: none,
+      table.hline(y: 0, stroke: rule-stroke),
+      [#align(right)[#text(size: 12pt)[Barotilla,]]], [#align(left)[#text(size: 12pt)[Mark Neil C.]]],
+      table.hline(y: 1, stroke: rule-stroke),
+      [#align(right)[#text(size: 12pt)[Dangka,]]], [#align(left)[#text(size: 12pt)[Iman E.]]],
+      [#align(right)[#text(size: 12pt)[Enriquez,]]], [#align(left)[#text(size: 12pt)[Ernest Jan G.]]],
+      [#align(right)[#text(size: 12pt)[Malgapo,]]], [#align(left)[#text(size: 12pt)[Mark Justin]]],
+      table.hline(y: 4, stroke: rule-stroke),
+    )
+  }
   #v(16mm)
   #text(size: 12pt)[December 2026]
 ]
