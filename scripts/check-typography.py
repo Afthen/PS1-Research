@@ -568,7 +568,8 @@ def check_coursework_typography_contract(repo_root: Path):
     manuscript = (repo_root / "manuscript/revised_proposal.typ").read_text(encoding="utf-8")
     require("#let post-table-gap = 2em" in module and "below: post-table-gap" in manuscript,
             "the manuscript must retain its shared post-table spacing contract")
-    require("body = chunk" in generator, "generated chapter text must not be wrapped in independent optical-metric overrides")
+    require("chapter_preamble + chunk" in generator and "set text(spacing:" not in generator,
+            "generated chapter content must inherit the shared chapter preamble without local optical-metric overrides")
     require("small_o_width" not in generator and "capital_o_height" not in generator,
             "generated coursework must not derive replacement typography from ad-hoc glyph metrics")
     require("margin: 18mm" not in generator and "leading: 0.12em" not in generator,
