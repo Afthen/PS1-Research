@@ -1,63 +1,143 @@
 // Native Typst source for Figure 1.
 // All labels, boundaries, process links, measurement planes, and equations are
 // composed as Typst content; no external SVG or raster diagram is required.
+//
+// Border weight and text clearance derive from the active typeface's measured
+// narrow l/I stem and the actual cap height of each panel's heading size.
+#import "/manuscript/typography.typ": zero-spacing, no-first-line-indent
 
-#let stage = (number, title, detail, compact: false) => block(
-  width: 100%,
-  inset: (x: 7pt, y: if compact { 3pt } else { 6pt }),
-  stroke: 0.8pt,
-)[
-  #v(if compact { 1pt } else { 3pt })
-  #align(center)[
-    #set text(size: 11pt, weight: "bold")
-    #number#text()[.] #h(0.25em)#title
-#v(if compact { 2pt } else { 5pt })
-    #set text(size: 9pt, weight: "regular")
-    #detail
+#let stage-title-size = 11pt
+#let stage-detail-size = 9pt
+#let panel-title-size = 10pt
+#let panel-detail-size = 9pt
+#let footnote-size = 8pt
+
+#let stage-horizontal-inset = 7pt
+#let stage-top-gap = compact => if compact { 1pt } else { 3pt }
+#let stage-title-gap = compact => if compact { 2pt } else { 5pt }
+#let stage-bottom-gap = 5pt
+#let stage-cell-inset = compact => if compact { 3pt } else { 6pt }
+#let stage-number-gap = 0.25em
+#let stage-grid-gap = 3pt
+
+#let plane-horizontal-inset = 6pt
+#let plane-top-gap = compact => if compact { 3pt } else { 6pt }
+#let plane-title-gap = 5pt
+#let plane-bottom-gap = compact => if compact { 2pt } else { 4pt }
+#let plane-grid-gap = 5pt
+#let plane-cell-inset = compact => if compact { 3pt } else { 7pt }
+
+#let section-title-above = compact => if compact { 2pt } else { 6pt }
+#let section-title-below = compact => if compact { 1pt } else { 5pt }
+
+#let boundary-horizontal-inset = 8pt
+#let boundary-top-gap = compact => if compact { 6pt } else { 8pt }
+#let boundary-cell-inset = compact => if compact { 6pt } else { 6pt }
+#let figure-leading = 14pt
+#let boundary-section-gap = compact => if compact { 2pt } else { 5pt }
+
+#let measurement-horizontal-inset = 7pt
+#let measurement-vertical-inset = compact => if compact { 3pt } else { 5pt }
+#let energy-horizontal-inset = 7pt
+#let energy-bottom-inset = compact => if compact { 4pt } else { 5pt }
+#let energy-title-gap = 5pt
+#let energy-detail-gap = compact => if compact { 4pt } else { 5pt }
+#let footnote-gap = 2pt
+
+#let stage = (number, title, detail, compact: false) => context {
+  let cap-height = measure({ set text(size: stage-title-size, top-edge: "bounds", bottom-edge: "bounds"); [M] }).height
+  let stroke-width = cap-height * float(sys.inputs.at("table-rule-stem-ratio"))
+  block(
+    width: 100%,
+    inset: (x: stage-horizontal-inset, y: stage-cell-inset(compact)),
+    stroke: stroke-width,
+  )[
+    #v(stage-top-gap(compact))
+    #block(width: 100%)[
+      #align(center)[
+        #set text(size: stage-title-size, weight: "bold")
+        #number#text()[.] #h(stage-number-gap)#title
+      ]
+    ]
+    #v(stage-title-gap(compact))
+    #block(width: 100%)[
+      #align(center)[
+        #set text(size: stage-detail-size, weight: "regular")
+        #detail
+      ]
+    ]
+    #v(stage-bottom-gap)
   ]
-  #v(5pt)
-]
+}
 
-#let flow-arrow = align(center)[#text(size: 11pt)[↓]]
+#let flow-arrow = align(center)[#text(size: stage-title-size)[↓]]
 
-#let plane = (title, detail, compact: false) => block(
-  width: 100%,
-  inset: (x: 6pt, y: if compact { 3pt } else { 8pt }),
-  stroke: 0.8pt,
-)[
-  #v(5pt)
-  #align(center)[
-    #set text(size: 10pt, weight: "bold")
-    #title
+#let plane = (title, detail, compact: false) => context {
+  let cap-height = measure({ set text(size: panel-title-size, top-edge: "bounds", bottom-edge: "bounds"); [M] }).height
+  let stroke-width = cap-height * float(sys.inputs.at("table-rule-stem-ratio"))
+  let safe-inset = (font-size) => measure({
+    set text(size: font-size, top-edge: "bounds", bottom-edge: "bounds")
+    [M]
+  }).height + stroke-width
+  block(
+    width: 100%,
+    inset: (x: plane-horizontal-inset, y: plane-cell-inset(compact)),
+    stroke: stroke-width,
+  )[
+    #v(plane-top-gap(compact))
+    #block(width: 100%)[
+      #align(center)[
+        #set text(size: panel-title-size, weight: "bold")
+        #title
+      ]
+    ]
+    #v(plane-title-gap)
+    #block(width: 100%)[
+      #set text(size: panel-detail-size, weight: "regular")
+      #detail
+    ]
+    #v(plane-bottom-gap(compact))
   ]
-  #v(5pt)
-  #set text(size: 9pt, weight: "regular")
-  #detail
-  #v(if compact { 2pt } else { 5pt })
-]
+}
 
 #let section-title = (label, compact: false) => block(
   width: 100%,
-  above: if compact { 2pt } else { 9pt },
-  below: if compact { 1pt } else { 7pt },
+  above: section-title-above(compact),
+  below: section-title-below(compact),
 )[
-  #align(center)[#text(size: 10pt, weight: "bold")[#label]]
+  #align(center)[#text(size: panel-title-size, weight: "bold")[#label]]
 ]
 
-#let proposed-system-schematic = (compact: false) => {
-  set text(font: "Arial", size: 9pt, lang: "en")
-  set par(justify: false, leading: 14pt, spacing: 0pt, first-line-indent: 0pt)
+#let proposed-system-schematic = (compact: false) => context {
+  let cap-height = measure({ set text(size: panel-title-size, top-edge: "bounds", bottom-edge: "bounds"); [M] }).height
+  let stroke-width = cap-height * float(sys.inputs.at("table-rule-stem-ratio"))
+  let boundary-title-gap = measure({ set text(size: panel-title-size, top-edge: "bounds", bottom-edge: "bounds"); [M] }).height + measure({ set text(size: stage-title-size, top-edge: "bounds", bottom-edge: "bounds"); [M] }).height
+  let safe-inset = (font-size) => measure({
+    set text(size: font-size, top-edge: "bounds", bottom-edge: "bounds")
+    [M]
+  }).height + stroke-width
 
-  block(width: 100%, inset: if compact { 6pt } else { 8pt }, stroke: 1pt)[
-     #v(if compact { 2pt } else { 8pt })
-    #text(size: 10pt, weight: "bold")[DECLARED SYSTEM BOUNDARY]
-    #v(if compact { 6pt } else { 16pt })
-    #align(center)[#text(size: 11pt, weight: "bold")[PROPOSED PROCESS SEQUENCE]]
-    #v(if compact { 6pt } else { 16pt })
+  set text(font: "Arial", size: panel-detail-size, lang: "en")
+  set par(justify: false, leading: figure-leading, spacing: zero-spacing, first-line-indent: no-first-line-indent)
+
+  block(
+    width: 100%,
+    inset: (x: boundary-horizontal-inset, y: boundary-cell-inset(compact)),
+    stroke: stroke-width,
+  )[
+    #v(boundary-top-gap(compact))
+    #block(width: 100%)[
+      #text(size: panel-title-size, weight: "bold")[DECLARED SYSTEM BOUNDARY]
+    ]
+    #v(boundary-title-gap)
+    #block(width: 100%)[
+      #align(center)[#text(size: stage-title-size, weight: "bold")[PROPOSED PROCESS SEQUENCE]]
+    ]
+    #v(boundary-title-gap)
 
     #grid(
       columns: 1,
-      gutter: if compact { 3pt } else { 3pt },
+      gutter: stage-grid-gap,
       stage(1, [WCO conditioning], [One traceable batch; characterize, dewater, homogenize, and store], compact: compact),
       flow-arrow,
       stage(2, [Preheat and fuel delivery], [Condition to each test temperature; pump, meter, and verify WCO mass flow], compact: compact),
@@ -74,7 +154,7 @@
     #section-title([PROCESS AND SUPPORTING STREAMS], compact: compact)
     #grid(
       columns: (1fr, 1fr),
-      gutter: 5pt,
+      gutter: plane-grid-gap,
       plane([COMBUSTION / FLUE GAS], [Combustion air → burner; flue gas and transferred heat → exhaust path], compact: compact),
       plane([WATER / STEAM / SHAFT], [Feedwater → boiler; steam → expander; mechanical shaft → brake], compact: compact),
     )
@@ -82,33 +162,43 @@
     #section-title([MEASUREMENT PLANES], compact: compact)
     #grid(
       columns: (1fr, 1fr, 1fr),
-      gutter: 5pt,
+      gutter: plane-grid-gap,
       plane([FUEL PLANE], [Immediately upstream of atomizer: WCO temperature and mass flow], compact: compact),
       plane([STEAM PLANES], [Boiler outlet and expander inlet: mass flow, pressure, temperature, and quality if wet], compact: compact),
       plane([SHAFT PLANE], [Synchronized torque and speed measurement; #align(center)[$P_b = tau omega$]], compact: compact),
     )
 
     #section-title([SYNCHRONIZED MEASUREMENT AND RAW-DATA RECORD], compact: compact)
-    #block(width: 100%, inset: if compact { 3pt } else { 7pt }, stroke: 0.8pt)[
-      #v(if compact { 1pt } else { 3pt })
+    #block(
+      width: 100%,
+      inset: (x: measurement-horizontal-inset, y: measurement-vertical-inset(compact)),
+      stroke: stroke-width,
+    )[
       #align(center)[
         $T_"in"$ · WCO mass flow · steam flow/state · torque · speed · $P_"aux"$ · exhaust temperature
       ]
     ]
 
-    #v(if compact { 2pt } else { 7pt })
-    #block(width: 100%, inset: if compact { 4pt } else { 7pt }, stroke: 0.8pt)[
-      #text(size: 10pt, weight: "bold")[SYSTEM-INPUT-TO-SHAFT ENERGY BOUNDARY]
-      #v(5pt)
-      Inputs: WCO chemical-energy rate; auxiliary real electrical power ($P_"aux"$).
-      #linebreak()
-      Optional external thermal input, if measured ($Q_"ext"$).
-      #v(if compact { 4pt } else { 5pt })
-      Output: directly measured net shaft power ($P_b$); count each input once.
+    #v(boundary-section-gap(compact))
+    #block(
+      width: 100%,
+      inset: (x: energy-horizontal-inset, top: safe-inset(panel-title-size), bottom: energy-bottom-inset(compact)),
+      stroke: stroke-width,
+    )[
+      #block(width: 100%)[
+        #text(size: panel-title-size, weight: "bold")[SYSTEM-INPUT-TO-SHAFT ENERGY BOUNDARY]
+      ]
+      #v(energy-title-gap)
+      #block(width: 100%)[
+        Inputs: WCO chemical-energy rate; auxiliary real electrical power ($P_"aux"$).
+        #linebreak()
+        Optional external thermal input, if measured ($Q_"ext"$).
+        #v(energy-detail-gap(compact))
+        Output: directly measured net shaft power ($P_b$); count each input once.
+      ]
     ]
 
-     #v(2pt)
-    #align(center)[#text(size: 8pt)[Concept only; not to scale; candidate equipment and operating limits remain subject to verification and qualified review.]]
-    #v(0pt)
+    #v(footnote-gap)
+    #align(center)[#text(size: footnote-size)[Concept only; not to scale; candidate equipment and operating limits remain subject to verification and qualified review.]]
   ]
 }

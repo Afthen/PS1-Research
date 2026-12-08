@@ -1,11 +1,23 @@
 // Twelve-slide, 10:00 four-member Project Study 1 proposal-defense deck.
 // Four uninterrupted speaker blocks; 2:30 per member. Q&A follows the prepared talk.
+#let page-geometry = (
+  width: 13.333in,
+  height: 7.5in,
+  margin-x: 0.62in,
+  margin-y: 0.42in,
+)
+#let paragraph-leading = 0.8em
+#let rule-strokes = (
+  primary: 0.8pt,
+  footer: 0.45pt,
+)
+
 #import "../research/research-contract.typ": feedstock_scope, independent_variable, primary_outcome, secondary_outcome, independent_variable_label, primary_outcome_label, secondary_outcome_label, input_boundary, no_generator_scope, budget_ceiling, base_case_target, expander_candidate, expander_alternative
 
 #set page(
-  width: 13.333in,
-  height: 7.5in,
-  margin: (x: 0.62in, y: 0.42in),
+  width: page-geometry.width,
+  height: page-geometry.height,
+  margin: (x: page-geometry.margin-x, y: page-geometry.margin-y),
   fill: rgb("#000000"),
 )
 // Heading and paragraph behavior is governed by the shared semantic tokens below.
@@ -52,7 +64,7 @@
 )
 // Fixed physical leading avoids em-scaled line gaps that grow with font size.
 // A 5 pt line lead and 8 pt paragraph gap provide one repeatable rhythm.
-#set par(leading: 0.8em, spacing: spacing.compact)
+#set par(leading: paragraph-leading, spacing: spacing.compact)
 #let ink = palette.ink
 #let muted = palette.muted
 #let faint = palette.faint
@@ -67,9 +79,9 @@
   #set par(leading: spacing.micro, spacing: spacing.compact)
   #text(size: type-scale.supporting, fill: palette.faint)[#value]
 ]
-#let rule() = line(length: 100%, stroke: 0.8pt + muted)
+#let rule() = line(length: 100%, stroke: rule-strokes.primary + muted)
 #let foot(n, speaker) = [
-  #line(length: 100%, stroke: 0.45pt + muted)
+  #line(length: 100%, stroke: rule-strokes.footer + muted)
   #v(spacing.micro)
   #grid(
     columns: (1fr, auto),

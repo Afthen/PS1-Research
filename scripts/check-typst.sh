@@ -3,7 +3,35 @@
 set -euo pipefail
 
 repo_root="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+
+# The current workflow path filter watches this wrapper, not the audit generator; keep this file changed with audit-checker changes.
+# Check source tooling and the committed numeric inventory before compiling.
+python3 - "$repo_root" <<'PY'
+from pathlib import Path
+import sys
+root = Path(sys.argv[1])
+for relative in (
+    "scripts/check-typography.py",
+    "scripts/generate-coursework.py",
+    "scripts/audit-typst-numeric-literals.py",
+):
+    source = root / relative
+    compile(source.read_text(encoding="utf-8"), str(source), "exec")
+PY
+python3 "$repo_root/scripts/audit-typst-numeric-literals.py" --check "$repo_root/docs/typst-numeric-literal-audit.md"
+printf "Committed Typst numeric-literal audit matches all source files.\\n"
+
 output_root="${TYPST_OUTPUT_DIR:-${RUNNER_TEMP:-${TMPDIR:-/tmp}}/ps1-research-typst}"
+
+# Temporarily regenerate and export the categorized numeric-literal inventory for review.
+python3 "$repo_root/scripts/audit-typst-numeric-literals.py" --write "$repo_root/docs/typst-numeric-literal-audit.md"
+mkdir -p "$output_root/quality"
+cp "$repo_root/docs/typst-numeric-literal-audit.md" "$output_root/quality/"
+
+# The independent rendered-PDF geometry checker uses the repository-pinned PyMuPDF.
+if ! python3 -c 'import fitz' >/dev/null 2>&1; then
+  python3 -m pip install --disable-pip-version-check --no-input -r "$repo_root/scripts/requirements-layout.txt"
+fi
 
 python3 "$repo_root/scripts/generate-coursework.py" --source "$repo_root/manuscript/revised_proposal.typ" --gantt-template "$repo_root/coursework/gantt.typ" --activity3-template "$repo_root/coursework/templates/activity-3-prototype-validation.md.in" --schedule "$repo_root/coursework/schedule.json" --research-contract "$repo_root/research/research-contract.typ" --output-dir "$repo_root/build/coursework"
 
@@ -42,6 +70,19 @@ if ! [[ "$rule_stem_ratio" =~ ^[0-9]+([.][0-9]+)?$ ]]; then
   exit 1
 fi
 printf 'Derived table-rule stem ratio: %s\\n' "$rule_stem_ratio"
+# Calibrate optical logo placement from the actual neutral PDF, not asset-only pixel ratios.
+calibration_pdf="$output_root/calibration/revised_proposal.pdf"
+mkdir -p "$(dirname "$calibration_pdf")"
+typst compile --input "table-rule-stem-ratio=$rule_stem_ratio" --input "earist-logo-optical-offset-pt=0" --input "psme-logo-optical-offset-pt=0" --font-path "$font_path" --root "$repo_root" "$repo_root/manuscript/revised_proposal.typ" "$calibration_pdf"
+logo_offsets="$(python3 "$repo_root/scripts/check-typography.py" --measure-rendered-logo-optical-offsets "$calibration_pdf")"
+read -r earist_logo_offset_pt psme_logo_offset_pt <<< "$logo_offsets"
+for offset in "$earist_logo_offset_pt" "$psme_logo_offset_pt"; do
+  if ! [[ "$offset" =~ ^-?[0-9]+([.][0-9]+)?$ ]]; then
+    echo "::error::Could not derive numeric optical offsets from the neutral rendered PDF."
+    exit 1
+  fi
+done
+printf 'Measured rendered-PDF logo corrections: EARIST=%s pt PSME=%s pt\\n' "$earist_logo_offset_pt" "$psme_logo_offset_pt"
 font_inventory="$(typst fonts --font-path "$font_path" --variants)"
 if ! grep -Fqi "Arial" <<< "$font_inventory"; then
   echo "::error::Owner-provided Arial Narrow font family was not discovered at $font_path."
@@ -72,7 +113,7 @@ for source in "${sources[@]}"; do
   mkdir -p "$(dirname "$output")"
 
   echo "::group::Compile $relative"
-  typst compile --input "table-rule-stem-ratio=$rule_stem_ratio" --font-path "$repo_root/fonts/Arial Narrow" --root "$repo_root" "$source" "$output"
+  typst compile --input "table-rule-stem-ratio=$rule_stem_ratio" --input "earist-logo-optical-offset-pt=$earist_logo_offset_pt" --input "psme-logo-optical-offset-pt=$psme_logo_offset_pt" --font-path "$repo_root/fonts/Arial Narrow" --root "$repo_root" "$source" "$output"
   test -s "$output"
   echo "Compiled: $output"
   echo "::endgroup::"
@@ -99,7 +140,11 @@ for required in \
   coursework/chapter-i.pdf \
   coursework/chapter-ii.pdf \
   coursework/chapter-iii.pdf \
-  quality/fixtures/typography-regression.pdf; do
+  quality/fixtures/typography-regression.pdf \
+  quality/fixtures/typography-tables.pdf \
+  quality/fixtures/typography-table-negative.pdf \
+  quality/fixtures/typography-logo-negative.pdf \
+  quality/fixtures/typography-text-overlap-negative.pdf; do
   test -s "$output_root/$required" || { echo "::error::Missing or empty required build output: $required"; exit 1; }
 done
 
@@ -110,6 +155,7 @@ if find "$output_root/coursework" -maxdepth 1 -type f -name '*.md' | grep -q .; 
   exit 1
 fi
 
-python3 "$repo_root/scripts/check-typography.py" "$output_root/manuscript/revised_proposal.pdf" "$output_root/coursework/chapter-iii.pdf" "$output_root/quality/fixtures/typography-regression.pdf"
+printf "Running rendered-PDF typography, margin, footer, logo, and table regression checks.\\n"
+python3 "$repo_root/scripts/check-typography.py" "$output_root/manuscript/revised_proposal.pdf" "$output_root/coursework/chapter-iii.pdf" "$output_root/quality/fixtures/typography-regression.pdf" "$output_root/quality/fixtures/typography-tables.pdf" "$output_root/quality/fixtures/typography-table-negative.pdf" "$output_root/quality/fixtures/typography-logo-negative.pdf" "$output_root/quality/fixtures/typography-text-overlap-negative.pdf"
 
 echo "All manuscript, presentation, and seven grouped source-derived coursework PDFs were produced successfully."
