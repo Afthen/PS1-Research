@@ -194,6 +194,8 @@ def check_semantic_spacing_fixture(pdf: Path) -> None:
         "BLOCK_MAX_COLLAPSE_PASS",
         "TEXT_TWO_STEP_FIBONACCI_GAP_PASS",
         "MIXED_TEXT_MAX_COLLAPSE_PASS",
+        "ALL_TEXT_ROLE_GAPS_PASS",
+        "ALL_ELEMENT_ROLE_GAPS_PASS",
         "FOOTER_RULE_STROKE_AND_CLEARANCE_PASS",
         "DIVIDER_STROKE_AND_CLEARANCE_PASS",
     )
