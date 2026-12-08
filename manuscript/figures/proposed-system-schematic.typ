@@ -18,7 +18,7 @@
 #let stage-bottom-gap = 5pt
 #let stage-cell-inset = compact => if compact { 3pt } else { 6pt }
 #let stage-number-gap = 0.25em
-#let stage-grid-gap = 3pt
+#let stage-sequence-gap = 3pt
 #let flow-arrow-size = 6pt
 #let flow-arrow-height = 8pt
 #let flow-arrow-clearance = 2pt
@@ -147,9 +147,9 @@
     ]
     #v(boundary-title-gap)
 
-    #grid(
-      columns: 1,
-      gutter: stage-grid-gap,
+    #stack(
+      dir: ttb,
+      spacing: stage-sequence-gap,
       stage(1, [WCO conditioning], [One traceable batch; characterize, dewater, homogenize, and store], compact: compact),
       flow-arrow,
       stage(2, [Preheat and fuel delivery], [Condition to each test temperature; pump, meter, and verify WCO mass flow], compact: compact),
