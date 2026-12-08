@@ -30,8 +30,8 @@ These are deliberately left unchanged, as authorized:
 - `manuscript/revised_proposal.typ:515` — `0.85fr, 1.0fr, 2.15fr`
 - `manuscript/revised_proposal.typ:550` — `1.15fr, 1.2fr, 1.65fr`
 - `manuscript/revised_proposal.typ:645` — `0.6fr, 1.9fr, 1.5fr`
-- `manuscript/figures/proposed-system-schematic.typ:169` — `1fr, 1fr`
-- `manuscript/figures/proposed-system-schematic.typ:177` — `1fr, 1fr, 1fr`
+- `manuscript/figures/proposed-system-schematic.typ:170` — `1fr, 1fr`
+- `manuscript/figures/proposed-system-schematic.typ:179` — `1fr, 1fr, 1fr`
 - `manuscript/typography.typ:114` — `1fr, 1fr`
 - `coursework/gantt.typ:27` — `3.1fr, 0.62fr, 0.62fr, 0.62fr, 0.62fr, 2.3fr`
 - `presentation/defense.typ:100` — `1fr`
@@ -328,12 +328,12 @@ The following inventory records every numeric token on each non-comment source l
 | `manuscript/figures/proposed-system-schematic.typ` | 160 | `4` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `stage(4, [Boiler / steam generator], [Feedwater enters; steam state and flow are measured; flue gas exits], compact: compact),` |
 | `manuscript/figures/proposed-system-schematic.typ` | 162 | `5` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `stage(5, [Steam expander], [Candidate equipment only; verify inlet state and exhaust conditions], compact: compact),` |
 | `manuscript/figures/proposed-system-schematic.typ` | 164 | `6` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `stage(6, [Brake / dynamometer], [Apply load; measure shaft torque and rotational speed directly], compact: compact),` |
-| `manuscript/figures/proposed-system-schematic.typ` | 169 | `1fr, 1fr` | Permitted fractional track | Explicitly retained under owner direction; allocation is recorded, not refactored. | `columns: (1fr, 1fr),` |
-| `manuscript/figures/proposed-system-schematic.typ` | 177 | `1fr, 1fr, 1fr` | Permitted fractional track | Explicitly retained under owner direction; allocation is recorded, not refactored. | `columns: (1fr, 1fr, 1fr),` |
-| `manuscript/figures/proposed-system-schematic.typ` | 186 | `100%` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `width: 100%,` |
-| `manuscript/figures/proposed-system-schematic.typ` | 197 | `100%` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `width: 100%,` |
-| `manuscript/figures/proposed-system-schematic.typ` | 201 | `100%` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `#block(width: 100%)[` |
-| `manuscript/figures/proposed-system-schematic.typ` | 205 | `100%` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `#block(width: 100%)[` |
+| `manuscript/figures/proposed-system-schematic.typ` | 170 | `1fr, 1fr` | Permitted fractional track | Explicitly retained under owner direction; allocation is recorded, not refactored. | `columns: (1fr, 1fr),` |
+| `manuscript/figures/proposed-system-schematic.typ` | 179 | `1fr, 1fr, 1fr` | Permitted fractional track | Explicitly retained under owner direction; allocation is recorded, not refactored. | `columns: (1fr, 1fr, 1fr),` |
+| `manuscript/figures/proposed-system-schematic.typ` | 189 | `100%` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `width: 100%,` |
+| `manuscript/figures/proposed-system-schematic.typ` | 200 | `100%` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `width: 100%,` |
+| `manuscript/figures/proposed-system-schematic.typ` | 204 | `100%` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `#block(width: 100%)[` |
+| `manuscript/figures/proposed-system-schematic.typ` | 208 | `100%` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `#block(width: 100%)[` |
 | `manuscript/typography.typ` | 2 | `20mm` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let page-margin = 20mm` |
 | `manuscript/typography.typ` | 3 | `0pt` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let zero-spacing = 0pt` |
 | `manuscript/typography.typ` | 4 | `0pt` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let zero-gutter = 0pt` |
