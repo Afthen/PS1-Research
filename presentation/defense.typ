@@ -21,17 +21,17 @@
 #let card-title(value) = text(size: 16pt, weight: "bold", fill: ink)[#value]
 #let body(value) = text(size: 12pt, fill: ink)[#value]
 #let small(value) = text(size: 10pt, fill: faint)[#value]
-#let presentation-rule-stroke(size: 14pt) = context {
+#let rule(weight: 1) = context {
   let cap-height = measure({
-    set text(font: "Libertinus Serif", size: size, top-edge: "bounds", bottom-edge: "bounds")
+    set text(font: "Libertinus Serif", size: 14pt, top-edge: "bounds", bottom-edge: "bounds")
     [M]
   }).height
-  cap-height * float(sys.inputs.at("presentation-rule-stem-ratio"))
+  let stroke-width = cap-height * float(sys.inputs.at("presentation-rule-stem-ratio")) * weight
+  line(length: 100%, stroke: stroke-width + muted)
 }
-#let rule() = line(length: 100%, stroke: presentation-rule-stroke() + muted)
 #let foot(n, speaker) = [
   #v(1fr)
-  #line(length: 100%, stroke: presentation-rule-stroke() / 2 + muted)
+  #rule(weight: 0.5)
   #v(5pt)
   #grid(
     columns: (1fr, auto),
