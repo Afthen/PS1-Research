@@ -52,15 +52,21 @@
 )
 // Fixed physical leading avoids em-scaled line gaps that grow with font size.
 // A 5 pt line lead and 8 pt paragraph gap provide one repeatable rhythm.
-#set par(leading: spacing.micro, spacing: spacing.compact)
+#set par(leading: 0.4em, spacing: spacing.compact)
 #let ink = palette.ink
 #let muted = palette.muted
 #let faint = palette.faint
 #let kicker(value) = text(size: type-scale.kicker, weight: "bold", fill: palette.muted)[#value]
 #let slide-title(value) = text(size: type-scale.title, weight: "bold", fill: ink)[#value]
 #let card-title(value) = text(size: type-scale.card-title, weight: "bold", fill: ink)[#value]
-#let body(value) = text(size: type-scale.body, fill: ink)[#value]
-#let small(value) = text(size: type-scale.supporting, fill: palette.faint)[#value]
+#let body(value) = [
+  #set par(leading: spacing.micro, spacing: spacing.compact)
+  #text(size: type-scale.body, fill: ink)[#value]
+]
+#let small(value) = [
+  #set par(leading: spacing.micro, spacing: spacing.compact)
+  #text(size: type-scale.supporting, fill: palette.faint)[#value]
+]
 #let rule() = line(length: 100%, stroke: 0.8pt + muted)
 #let foot(n, speaker) = [
   #line(length: 100%, stroke: 0.45pt + muted)
