@@ -68,7 +68,6 @@
 #let plane = (title, detail, compact: false) => context {
   let cap-height = measure({ set text(size: panel-title-size, top-edge: "bounds", bottom-edge: "bounds"); [M] }).height
   let stroke-width = cap-height * float(sys.inputs.at("table-rule-stem-ratio"))
-  let boundary-title-gap = measure({ set text(size: panel-title-size, top-edge: "bounds", bottom-edge: "bounds"); [M] }).height + measure({ set text(size: stage-title-size, top-edge: "bounds", bottom-edge: "bounds"); [M] }).height
   let safe-inset = (font-size) => measure({
     set text(size: font-size, top-edge: "bounds", bottom-edge: "bounds")
     [M]
@@ -101,6 +100,7 @@
 #let proposed-system-schematic = (compact: false) => context {
   let cap-height = measure({ set text(size: panel-title-size, top-edge: "bounds", bottom-edge: "bounds"); [M] }).height
   let stroke-width = cap-height * float(sys.inputs.at("table-rule-stem-ratio"))
+  let boundary-title-gap = measure({ set text(size: panel-title-size, top-edge: "bounds", bottom-edge: "bounds"); [M] }).height + measure({ set text(size: stage-title-size, top-edge: "bounds", bottom-edge: "bounds"); [M] }).height
   let safe-inset = (font-size) => measure({
     set text(size: font-size, top-edge: "bounds", bottom-edge: "bounds")
     [M]
