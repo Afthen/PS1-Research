@@ -13,9 +13,10 @@
   let t = measure(block(title))
   let d = measure(block(detail))
   let l = measure(line)
-  let kt = measure(block(stack(dir: ttb, spacing: 13pt, kicker, title)))
-  let td = measure(block(stack(dir: ttb, spacing: 13pt, title, detail)))
-  let body = measure(block(stack(dir: ttb, spacing: 13pt, detail, line)))
+  let kt = measure(block(stack(dir: ttb, spacing: 25pt, block(kicker), block(title))))
+  let td = measure(block(stack(dir: ttb, spacing: 14pt, block(title), block(detail))))
+  let flow = measure(block(stack(dir: ttb, spacing: 17.5pt, block(title), block(detail))))
+  let body = measure(block(stack(dir: ttb, spacing: 3.5pt, block(detail), block(line))))
   [
     = Typst 0.15.1 layout measurements — defense spacing baseline
 
@@ -24,8 +25,8 @@
     - Kicker (8 pt): width #k.width; height #k.height.
     - Card title (21 pt): width #t.width; height #t.height.
     - Body (13 pt): width #d.width; height #d.height.
-    - Kicker + title with 13 pt stack spacing: total height #kt.height.
-    - Title + body with 13 pt stack spacing: total height #td.height.
-    - Two body paragraphs with 8 pt leading and 13 pt paragraph spacing: total height #body.height.
+    - Kicker + title with 25 pt stack spacing: total height #kt.height.
+    - Panel title + body with 14 pt stack spacing: total height #td.height.
+    - Flow title + detail with 17.5 pt stack spacing: total height #flow.height.\n    - Body block pair with 3.5 pt paragraph spacing: total height #body.height.
   ]
 }
