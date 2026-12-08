@@ -1,13 +1,12 @@
 // Twelve-slide, 10:00 four-member Project Study 1 proposal-defense deck.
 // Four uninterrupted speaker blocks; 2:30 per member. Q&A follows the prepared talk.
-// Page geometry and repeated rule/leading values are defined once.
+// Reusable page-frame and rule primitives; slide-specific rhythm remains in semantic tokens.
 #let page-geometry = (
   width: 13.333in,
   height: 7.5in,
   margin-x: 0.62in,
   margin-y: 0.42in,
 )
-#let paragraph-leading = 8pt
 #let rule-strokes = (
   primary: 0.8pt,
   footer: 0.45pt,
@@ -39,7 +38,7 @@
   supporting: 13pt,
   kicker: 8pt,
   metadata: 8pt,
-  symbol: 21pt,
+  symbol: 13pt,
   equation: 21pt,
 )
 // Match the manuscript's owner-supplied Arial Narrow text face. Keep equations
@@ -47,38 +46,50 @@
 #set text(font: "Arial", size: type-scale.body, fill: rgb("#FFFFFF"), lang: "en")
 #show math.equation: set text(font: "New Computer Modern Math", size: type-scale.equation)
 #let spacing = (
-  // One semantic element interval: all layout gaps and grid gutters are 13 pt.
+  // Layout distances are calibrated against visible glyph gaps, not treated as glyph gaps.
   micro: 13pt,
   compact: 13pt,
   standard: 13pt,
   large: 13pt,
   section: 13pt,
-  page-title: 13pt,
-  panel-label: 13pt,
-  panel-title: 13pt,
+  page-title: 15.5pt,
+  panel-label: 15.5pt,
+  panel-title: 4.5pt,
+  paragraph: 13pt,
+  body-paragraph: 16pt,
+  flow-stage: 17.5pt,
+  flow-arrow-track: 13pt,
+  flow-turn-optical-y: -4.7pt,
+  line: 10.5pt,
   columns: 13pt,
   flow: 13pt,
   section-bottom: 13pt,
   flow-turn-top: 13pt,
   flow-turn-bottom: 13pt,
 )
-// Typst leading is the additional baseline lead; use the requested fixed 8 pt.
-// Paragraph separation follows the same 13 pt element interval.
-#set par(leading: paragraph-leading, spacing: spacing.standard)
+// Calibrated against rendered glyph ink: 10.5 pt additional Typst leading
+// produces an 8 pt visible body-line gap; 3.5 pt paragraph spacing produces
+// a 13 pt visible paragraph-to-paragraph gap in the pinned font/compiler.
+#set par(leading: spacing.line, spacing: spacing.paragraph)
 #let ink = palette.ink
 #let muted = palette.muted
 #let faint = palette.faint
 #let kicker(value) = text(size: type-scale.kicker, weight: "bold", fill: palette.muted)[#value]
 #let slide-title(value) = text(size: type-scale.title, weight: "bold", fill: ink)[#value]
 #let card-title(value) = text(size: type-scale.card-title, weight: "bold", fill: ink)[#value]
-#let body(value) = [
-  #set par(leading: paragraph-leading, spacing: spacing.standard)
-  #text(size: type-scale.body, fill: ink)[#value]
-]
-#let small(value) = [
-  #set par(leading: paragraph-leading, spacing: spacing.standard)
-  #text(size: type-scale.supporting, fill: palette.faint)[#value]
-]
+#let paragraph-stack(value, size, color) = {
+  let parts = value.split("\n\n")
+  stack(
+    dir: ttb,
+    spacing: spacing.body-paragraph,
+    ..parts.map(part => block[
+      #set par(leading: spacing.line)
+      #text(size: size, fill: color)[#part]
+    ]),
+  )
+}
+#let body(value) = paragraph-stack(value, type-scale.body, ink)
+#let small(value) = paragraph-stack(value, type-scale.supporting, palette.faint)
 #let rule() = line(length: 100%, stroke: rule-strokes.primary + muted)
 #let foot(n, speaker) = [
   #line(length: 100%, stroke: rule-strokes.footer + muted)
@@ -145,8 +156,16 @@
   middle,
   right,
 )
+#let flow-stage(title, detail) = align(center)[
+  #stack(
+    dir: ttb,
+    spacing: spacing.flow-stage,
+    block[#card-title(title)],
+    block[#small(detail)],
+  )
+]
 #let flow-row(left, left-arrow, middle, right-arrow, right) = grid(
-  columns: (1fr, auto, 1fr, auto, 1fr),
+  columns: (1fr, spacing.flow-arrow-track, 1fr, spacing.flow-arrow-track, 1fr),
   gutter: spacing.flow,
   left,
   left-arrow,
@@ -154,10 +173,23 @@
   right-arrow,
   right,
 )
-#let flow-turn() = [
-  #v(spacing.flow-turn-top)
-  #align(right)[ #text(size: type-scale.symbol, weight: "bold")[↓]]
-  #v(spacing.flow-turn-bottom)
+#let flow-turn() = block(
+  width: 100%,
+  height: 39pt,
+)[
+  // Reserve a real inter-row track; center the turn on the third stage column.
+  #align(center + horizon)[
+    #grid(
+      // Match the exact column and gutter geometry of the two flow rows.
+      columns: (1fr, spacing.flow-arrow-track, 1fr, spacing.flow-arrow-track, 1fr),
+      gutter: spacing.flow,
+      [],
+      [],
+      [],
+      [],
+      align(center + horizon)[#move(dy: spacing.flow-turn-optical-y)[#text(size: type-scale.symbol, weight: "bold")[↓]]],
+    )
+  ]
 ]
 
 // 01 — 0:15 — IMAN
@@ -169,7 +201,7 @@
   // the requested 8 pt inter-line gap as a separate layout interval.
   #stack(
     dir: ttb,
-    spacing: paragraph-leading,
+    spacing: 8pt,
     block(width: 100%, height: type-scale.hero * 1.3)[#align(center)[#text(size: type-scale.hero, weight: "bold", fill: ink)[From waste cooking oil]]],
     block(width: 100%, height: type-scale.hero * 1.3)[#align(center)[#text(size: type-scale.hero, weight: "bold", fill: ink)[to measured shaft power]]],
   )
@@ -260,31 +292,19 @@
 // 05 — 0:55 — NEIL
 #slide("04  /  THEORETICAL & CONCEPTUAL LOGIC", "Trace the effect from fuel temperature to shaft output.", [
 #flow-row(
-  [
-    #align(center)[#card-title("WCO temperature") #v(spacing.compact) #small("Measured before atomizer")]
-  ],
+  flow-stage("WCO temperature", "Measured before atomizer"),
   [#align(center)[ #text(size: type-scale.symbol, weight: "bold")[→]]],
-  [
-    #align(center)[#card-title("Fuel properties") #v(spacing.compact) #small("Viscosity + density")]
-  ],
+  flow-stage("Fuel properties", "Viscosity + density"),
   [#align(center)[ #text(size: type-scale.symbol, weight: "bold")[→]]],
-  [
-    #align(center)[#card-title("Delivery + spray") #v(spacing.compact) #small("Mass flow + atomization")]
-  ],
+  flow-stage("Delivery + spray", "Mass flow + atomization"),
 )
 #flow-turn()
 #flow-row(
-  [
-    #align(center)[#card-title("Shaft output") #v(spacing.compact) #small("Torque × speed")]
-  ],
+  flow-stage("Shaft output", "Torque × speed"),
   [#align(center)[ #text(size: type-scale.symbol, weight: "bold")[←]]],
-  [
-    #align(center)[#card-title("Steam generation") #v(spacing.compact) #small("Boiler heat transfer")]
-  ],
+  flow-stage("Steam generation", "Boiler heat transfer"),
   [#align(center)[ #text(size: type-scale.symbol, weight: "bold")[←]]],
-  [
-    #align(center)[#card-title("Combustion") #v(spacing.compact) #small("Heat release")]
-  ],
+  flow-stage("Combustion", "Heat release"),
 )
 #v(spacing.large)
 #rule()
@@ -305,9 +325,9 @@
     #kicker("WHAT THIS STUDY WILL TEST")
     #v(spacing.standard)
     #text(size: type-scale.card-title, weight: "bold")[Measured raw-WCO atomizer-inlet temperature]
-    #v(spacing.compact)
+    #v(spacing.panel-title)
     #body("↓\nDirect shaft-power-versus-load response")
-    #v(spacing.compact)
+    #v(spacing.panel-title)
     #text(size: type-scale.supporting)[With synchronized all-input energy accounting]
   ],
 )

@@ -56,7 +56,7 @@ jobs:
       - name: Install PDF text-geometry inspection utility
         run: |
           sudo apt-get update
-          sudo apt-get install -y poppler-utils
+          sudo apt-get install -y poppler-utils python3-pil
 
       - name: Report compiler version
         run: typst --version

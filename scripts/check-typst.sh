@@ -166,5 +166,6 @@ fi
 
 printf "Running rendered-PDF typography, margin, footer, logo, and table regression checks.\\n"
 python3 "$repo_root/scripts/check-typography.py" "$output_root/manuscript/revised_proposal.pdf" "$output_root/coursework/chapter-iii.pdf" "$output_root/quality/fixtures/typography-regression.pdf" "$output_root/quality/fixtures/typography-tables.pdf" "$output_root/quality/fixtures/typography-table-negative.pdf" "$output_root/quality/fixtures/typography-logo-negative.pdf" "$output_root/quality/fixtures/typography-text-overlap-negative.pdf"
+python3 "$repo_root/scripts/check-defense-spacing.py" "$output_root/presentation/defense.pdf"
 
 echo "All manuscript, presentation, and seven grouped source-derived coursework PDFs were produced successfully."
