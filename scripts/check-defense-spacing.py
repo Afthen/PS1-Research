@@ -3,6 +3,7 @@
 
 from __future__ import annotations
 
+import re
 import subprocess
 import sys
 import tempfile
@@ -101,27 +102,35 @@ def check_rule_element_gap(image: Image.Image) -> None:
     # raster ink clearance on both sides of the actual rendered rule.
     x0, x1 = int(45 * SCALE), int(1107 * SCALE)
     candidates = []
-    for y in range(int(150 * SCALE), min(image.height, int(1100 * SCALE))):
-        row = [image.getpixel((x, y)) >= INK_THRESHOLD for x in range(x0, x1)]
-        longest = run = 0
-        for active in row:
+    y_start, y_end = int(150 * SCALE), min(image.height, int(1100 * SCALE))
+    for y in range(y_start, y_end):
+        run = longest = 0
+        for x in range(x0, x1):
+            active = image.getpixel((x, y)) >= INK_THRESHOLD
             run = run + 1 if active else 0
             longest = max(longest, run)
         if longest >= int((x1 - x0) * 0.75):
-            candidates.append((y, longest))
+            candidates.append(y)
     require(bool(candidates), "slide 2 full-width divider was not found in the rendered pixels")
-    rule_y = max(candidates, key=lambda item: item[1])[0]
-    active_rows = []
-    for y in range(int(150 * SCALE), min(image.height, int(1100 * SCALE))):
-        if any(image.getpixel((x, y)) >= INK_THRESHOLD for x in range(x0, x1)):
-            active_rows.append(y)
-    above = [y for y in active_rows if y < rule_y - 1]
-    below = [y for y in active_rows if y > rule_y + 1]
+    groups = []
+    for y in candidates:
+        if not groups or y > groups[-1][-1] + 1:
+            groups.append([y])
+        else:
+            groups[-1].append(y)
+    rule_group = max(groups, key=len)
+    rule_top, rule_bottom = rule_group[0], rule_group[-1]
+    active_rows = [
+        y for y in range(y_start, y_end)
+        if any(image.getpixel((x, y)) >= INK_THRESHOLD for x in range(x0, x1))
+    ]
+    above = [y for y in active_rows if y < rule_top]
+    below = [y for y in active_rows if y > rule_bottom]
     require(above and below, "slide 2 divider must have visible content on both sides")
     above_edge = max(above)
     below_edge = min(below)
-    upper_gap = (rule_y - above_edge - 1) / SCALE
-    lower_gap = (below_edge - rule_y - 1) / SCALE
+    upper_gap = (rule_top - above_edge - 1) / SCALE
+    lower_gap = (below_edge - rule_bottom - 1) / SCALE
     print(f"Divider element: upper visible clearance={upper_gap:.2f} pt; lower visible clearance={lower_gap:.2f} pt")
     require(abs(upper_gap - 13.0) <= 1.5, f"divider upper visible clearance {upper_gap:.2f} pt is not 13 ± 1.5 pt")
     require(abs(lower_gap - 13.0) <= 1.5, f"divider lower visible clearance {lower_gap:.2f} pt is not 13 ± 1.5 pt")
@@ -132,8 +141,15 @@ def main() -> None:
         raise SystemExit("Usage: check-defense-spacing.py presentation.pdf")
     pdf = Path(sys.argv[1])
     require(pdf.is_file() and pdf.stat().st_size > 0, f"missing PDF: {pdf}")
+    check_page_geometry(pdf)
 
     with tempfile.TemporaryDirectory(prefix="defense-spacing-") as temp:
+        slide2_prefix = str(Path(temp) / "slide2")
+        subprocess.run(
+            ["pdftoppm", "-f", "2", "-l", "2", "-png", "-r", str(DPI), str(pdf), slide2_prefix],
+            check=True, capture_output=True,
+        )
+        check_rule_element_gap(Image.open(f"{slide2_prefix}-02.png").convert("L"))
         prefix = str(Path(temp) / "slide")
         subprocess.run(
             ["pdftoppm", "-f", "4", "-l", "5", "-png", "-r", str(DPI), str(pdf), prefix],
