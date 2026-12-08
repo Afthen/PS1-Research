@@ -46,6 +46,7 @@ fi
 # Text edge bounds make those margins measurable as visible glyph-to-glyph clearances.
 # Only the divider is rendered at 600 dpi; line-region-bounded scans keep the check efficient.
 # Grid components must propagate their first/last semantic text roles into outer flow margins.
+# The 21 pt body role uses its preceding 13 pt Fibonacci step for internal line leading.
 
 python3 "$repo_root/scripts/generate-coursework.py" --source "$repo_root/manuscript/revised_proposal.typ" --gantt-template "$repo_root/coursework/gantt.typ" --activity3-template "$repo_root/coursework/templates/activity-3-prototype-validation.md.in" --schedule "$repo_root/coursework/schedule.json" --research-contract "$repo_root/research/research-contract.typ" --output-dir "$repo_root/build/coursework"
 
