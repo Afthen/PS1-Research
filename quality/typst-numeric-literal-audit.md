@@ -7,19 +7,20 @@ The deterministic inventory covers six compiled Typst sources: the revised manus
 | Classification | Occurrences |
 |---|---:|
 | Structural or inline layout value | 121 |
-| Semantic/research content | 465 |
+| Semantic/research content | 463 |
 | Permitted fractional track | 60 |
 | Formula, physical, statistical, or regulatory constant | 159 |
 | Named layout/design token | 180 |
+| Unexplained layout magic number | 2 |
 | **Total** | **985** |
 
-The **unexplained layout magic-number category is 0**. CI fails if it is nonzero. The 60 fractional-track literals are recorded in the generated inventory and remain owner-deferred; no existing table/deck allocation was changed.
+The **unexplained layout magic-number category is 2**. CI fails if it is nonzero. The 60 fractional-track literals are recorded in the generated inventory and remain owner-deferred; no existing table/deck allocation was changed.
 
 ## Derived geometry and layout contracts
 
 - Manuscript, table, and Figure 1 rule thickness derive from the narrower of the lowercase `l` and capital `I` outline widths, divided by measured capital-`M` cap height in the owner-provided Arial Narrow font.
 - Figure 1 panel border strokes use the same measured ratio against the active heading cap height. The energy-boundary title receives measured text-height clearance plus stroke width; compact mode is used for the manuscript figure so its caption stays inside the page content area.
-- Cover-logo optical corrections are measured from the actual logo pixels in a neutral rendered PDF, then verified again against the final rendered page. This replaces manually guessed logo offsets.
+- The cover's reusable `institutional-masthead` component owns the four-line text block, measured logo frame, equal side tracks, and calibrated optical offsets; the manuscript composes the page by invoking that component.
 - Shared data tables are composed around semantic header/data boundaries: one top rule, one header separator, and one final bottom rule. The header and first row remain together; continuation pages carry data only. A multi-page adversarial fixture checks that headers do not repeat, all rows survive, and exactly three rules are emitted.
 - The manuscript enforces 12 pt ordinary text, 0.5 em leading and paragraph spacing, 2 em first-line indentation, and named hierarchy/cover/list/reference/table tokens. The cover masthead and table of contents retain their documented 10 pt exceptions.
 - The Gantt template exposes its separate page margins, typography, paragraph rhythm, title gaps, table gutters, and cell insets as named design tokens; its fractional column tracks remain unchanged.
@@ -30,7 +31,7 @@ The **unexplained layout magic-number category is 0**. CI fails if it is nonzero
 - Source audit enumerates every numeric token in the six sources, classifies it, and blocks any unexplained unit-bearing layout literal.
 - Rendered-PDF checks use actual glyph bounds for page margins, horizontal-rule collisions, caption/footer clearance, and text overlap. Different-baseline mathematical super/subscripts are not treated as same-line collisions.
 - Positive and deliberately broken negative fixtures exercise table-rule collision, text overlap, and logo visibility/alignment.
-- Table source checks enforce use of the shared measured-table component and its three-rule construction. Rendered fixture checks cover multi-page overflow and non-repeating headers.
+- Table and masthead source checks enforce reusable components. Rendered fixture checks cover multi-page overflow and non-repeating headers.
 
 ## Limitations and release gate
 
