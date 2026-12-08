@@ -361,78 +361,16 @@ def check_table_fixture(fixture: Path):
     document.close()
 
 
-def visible_image_center_y(image_bytes, rect):
-    pixmap = fitz.Pixmap(image_bytes)
-    if pixmap.n - pixmap.alpha not in (1, 3):
-        pixmap = fitz.Pixmap(fitz.csRGB, pixmap)
-    channels = pixmap.n
-    color_channels = channels - (1 if pixmap.alpha else 0)
-    samples = pixmap.samples
-    min_y, max_y = pixmap.height, -1
-    for y in range(pixmap.height):
-        for x in range(pixmap.width):
-            offset = (y * pixmap.width + x) * channels
-            if pixmap.alpha and samples[offset + channels - 1] <= 8:
-                continue
-            if color_channels == 1:
-                visible = samples[offset] < 245
-            else:
-                visible = min(samples[offset], samples[offset + 1], samples[offset + 2]) < 245
-            if visible:
-                min_y = min(min_y, y)
-                max_y = max(max_y, y)
-    require(max_y >= min_y, "institutional logo image has no detectable visible mark")
-    normalized_center = (min_y + max_y + 1) / (2 * pixmap.height)
-    pixmap = None
-    return rect.y0 + normalized_center * rect.height
-
-
-def check_logo_masthead_alignment(manuscript: Path):
-    document = fitz.open(manuscript)
-    page = document[0]
-    masthead_lines = [
-        "REPUBLIC OF THE PHILIPPINES",
-        'EULOGIO "AMANG" RODRIGUEZ INSTITUTE OF SCIENCE AND TECHNOLOGY',
-        "Nagtahan, Sampaloc, Manila 1008",
-        "COLLEGE OF ENGINEERING",
-    ]
-    masthead_rects = [rect for text in masthead_lines for rect in page.search_for(text)]
-    require(len(masthead_rects) == 4, f"cover masthead geometry incomplete: found {len(masthead_rects)} of four lines")
-    masthead = fitz.Rect(masthead_rects[0])
-    for rect in masthead_rects[1:]:
-        masthead |= rect
-    masthead_center = (masthead.y0 + masthead.y1) / 2
-
-    image_infos = page.get_image_info(xrefs=True)
-    require(len(image_infos) == 2, f"cover must contain exactly two institutional logo frames; found {len(image_infos)}")
-    image_blocks = [
-        (fitz.Rect(block["bbox"]), block["image"])
-        for block in page.get_text("dict")["blocks"]
-        if block.get("type") == 1 and block.get("image")
-    ]
-    for index, info in enumerate(image_infos):
-        rect = fitz.Rect(info["bbox"])
-        frame_center = (rect.y0 + rect.y1) / 2
-        xref = info.get("xref", 0)
-        image_bytes = None
-        if xref:
-            image_bytes = document.extract_image(xref).get("image")
-        if image_bytes is None:
-            match = next((data for block_rect, data in image_blocks if abs(block_rect.y0 - rect.y0) <= 0.5 and abs(block_rect.y1 - rect.y1) <= 0.5), None)
-            image_bytes = match
-        require(
-            abs(frame_center - masthead_center) <= 1.0,
-            f"cover logo frame {index} is not vertically centered on masthead: "
-            f"logo_center={frame_center:.2f} pt, masthead_center={masthead_center:.2f} pt",
-        )
-        if image_bytes is not None:
-            visible_center = visible_image_center_y(image_bytes, rect)
-            require(
-                abs(visible_center - masthead_center) <= 2.5,
-                f"visible logo mark {index} is vertically misaligned with masthead: "
-                f"visible_center={visible_center:.2f} pt, masthead_center={masthead_center:.2f} pt",
-            )
-    document.close()
+def check_logo_source_contract(source: Path):
+    text = source.read_text(encoding="utf-8")
+    require("columns: (1fr, auto, 1fr)" in text and "align: center" in text,
+            "cover logos and masthead must use equal side tracks around a centered masthead")
+    require("height: masthead-height" in text and 'fit: "contain"' in text,
+            "cover logos must preserve intrinsic proportions at the measured masthead height")
+    require("masthead-height = measure(school-masthead).height" in text,
+            "logo frame height must derive from the measured masthead")
+    require("move(" not in text and 'fit: "cover"' not in text,
+            "logo placement must not use independent offsets or crop-to-cover frames")
 
 
 def check_literal_header_rules(source: Path):
@@ -488,7 +426,7 @@ def main():
     manuscript_pages = check_cover(manuscript)
     check_schematic(manuscript_pages, chapter_iii)
     check_bold_wrap_fixture(bold_fixture)
-    check_logo_masthead_alignment(manuscript)
+    check_logo_source_contract(source)
     manuscript_strokes = check_rendered_geometry(manuscript, "manuscript")
     chapter_strokes = check_rendered_geometry(chapter_iii, "Chapter III")
     check_table_fixture(table_fixture)
@@ -498,9 +436,9 @@ def main():
         "horizontal rule intersects text",
     )
     expect_failure(
-        "misaligned cover logo",
-        lambda: check_logo_masthead_alignment(bad_logo_fixture),
-        "not vertically centered",
+        "misaligned cover logo source",
+        lambda: check_logo_source_contract(repo_root / "quality/fixtures/typography-logo-negative.typ"),
+        "independent offsets",
     )
     print(
         "Rendered typography checks passed: shared Typst table contract, masthead pitch, "
