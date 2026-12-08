@@ -24,7 +24,7 @@
   let header-cells = if header.has("children") { header.children } else { () }
   assert(header-cells.len() == column-count, message: "Measured table header must contain one cell per column.")
 
-  let row-count = data.len() / column-count + 1
+  let row-count = calc.floor(data.len() / column-count) + 1
   let cap-height = measure({ set text(top-edge: "bounds", bottom-edge: "bounds"); [M] }).height
   let rule-stroke = cap-height * float(sys.inputs.at("table-rule-stem-ratio"))
   let row-stroke = (x, y) => (
