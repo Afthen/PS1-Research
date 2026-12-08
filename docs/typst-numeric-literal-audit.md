@@ -8,12 +8,12 @@
 
 | Category | Numeric occurrences |
 |---|---:|
-| Structural or inline layout value | 121 |
+| Structural or inline layout value | 120 |
 | Semantic/research content | 463 |
 | Permitted fractional track | 60 |
 | Formula, physical, statistical, or regulatory constant | 159 |
-| Named layout/design token | 172 |
-| **Total** | **975** |
+| Named layout/design token | 169 |
+| **Total** | **971** |
 
 ## Permitted fractional-track values
 
@@ -30,8 +30,8 @@ These are deliberately left unchanged, as authorized:
 - `manuscript/revised_proposal.typ:515` — `0.85fr, 1.0fr, 2.15fr`
 - `manuscript/revised_proposal.typ:550` — `1.15fr, 1.2fr, 1.65fr`
 - `manuscript/revised_proposal.typ:645` — `0.6fr, 1.9fr, 1.5fr`
-- `manuscript/figures/proposed-system-schematic.typ:169` — `1fr, 1fr`
-- `manuscript/figures/proposed-system-schematic.typ:178` — `1fr, 1fr, 1fr`
+- `manuscript/figures/proposed-system-schematic.typ:167` — `1fr, 1fr`
+- `manuscript/figures/proposed-system-schematic.typ:176` — `1fr, 1fr, 1fr`
 - `manuscript/typography.typ:114` — `1fr, 1fr`
 - `coursework/gantt.typ:27` — `3.1fr, 0.62fr, 0.62fr, 0.62fr, 0.62fr, 2.3fr`
 - `presentation/defense.typ:87` — `1fr`
@@ -284,54 +284,51 @@ The following inventory records every numeric token on each non-comment source l
 | `manuscript/figures/proposed-system-schematic.typ` | 18 | `5pt` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let stage-bottom-gap = 5pt` |
 | `manuscript/figures/proposed-system-schematic.typ` | 19 | `3pt, 6pt` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let stage-cell-inset = compact => if compact { 3pt } else { 6pt }` |
 | `manuscript/figures/proposed-system-schematic.typ` | 20 | `0.25em` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let stage-number-gap = 0.25em` |
-| `manuscript/figures/proposed-system-schematic.typ` | 21 | `3pt` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let stage-grid-gap = 3pt` |
+| `manuscript/figures/proposed-system-schematic.typ` | 21 | `3pt` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let stage-sequence-gap = 3pt` |
 | `manuscript/figures/proposed-system-schematic.typ` | 22 | `6pt` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let flow-arrow-size = 6pt` |
 | `manuscript/figures/proposed-system-schematic.typ` | 23 | `8pt` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let flow-arrow-height = 8pt` |
-| `manuscript/figures/proposed-system-schematic.typ` | 24 | `2pt` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let flow-arrow-clearance = 2pt` |
-| `manuscript/figures/proposed-system-schematic.typ` | 26 | `6pt` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let plane-horizontal-inset = 6pt` |
-| `manuscript/figures/proposed-system-schematic.typ` | 27 | `3pt, 6pt` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let plane-top-gap = compact => if compact { 3pt } else { 6pt }` |
-| `manuscript/figures/proposed-system-schematic.typ` | 28 | `5pt` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let plane-title-gap = 5pt` |
-| `manuscript/figures/proposed-system-schematic.typ` | 29 | `2pt, 4pt` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let plane-bottom-gap = compact => if compact { 2pt } else { 4pt }` |
-| `manuscript/figures/proposed-system-schematic.typ` | 30 | `5pt` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let plane-grid-gap = 5pt` |
-| `manuscript/figures/proposed-system-schematic.typ` | 31 | `3pt, 7pt` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let plane-cell-inset = compact => if compact { 3pt } else { 7pt }` |
-| `manuscript/figures/proposed-system-schematic.typ` | 33 | `2pt, 6pt` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let section-title-above = compact => if compact { 2pt } else { 6pt }` |
-| `manuscript/figures/proposed-system-schematic.typ` | 34 | `4pt, 5pt` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let section-title-below = compact => if compact { 4pt } else { 5pt }` |
-| `manuscript/figures/proposed-system-schematic.typ` | 36 | `8pt` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let boundary-horizontal-inset = 8pt` |
-| `manuscript/figures/proposed-system-schematic.typ` | 37 | `6pt, 8pt` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let boundary-top-gap = compact => if compact { 6pt } else { 8pt }` |
-| `manuscript/figures/proposed-system-schematic.typ` | 38 | `6pt, 6pt` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let boundary-cell-inset = compact => if compact { 6pt } else { 6pt }` |
-| `manuscript/figures/proposed-system-schematic.typ` | 39 | `14pt` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let figure-leading = 14pt` |
-| `manuscript/figures/proposed-system-schematic.typ` | 40 | `2pt, 5pt` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let boundary-section-gap = compact => if compact { 2pt } else { 5pt }` |
-| `manuscript/figures/proposed-system-schematic.typ` | 42 | `7pt` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let measurement-horizontal-inset = 7pt` |
-| `manuscript/figures/proposed-system-schematic.typ` | 43 | `3pt, 5pt` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let measurement-vertical-inset = compact => if compact { 3pt } else { 5pt }` |
-| `manuscript/figures/proposed-system-schematic.typ` | 44 | `7pt` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let energy-horizontal-inset = 7pt` |
-| `manuscript/figures/proposed-system-schematic.typ` | 45 | `4pt, 5pt` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let energy-bottom-inset = compact => if compact { 4pt } else { 5pt }` |
-| `manuscript/figures/proposed-system-schematic.typ` | 46 | `5pt` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let energy-title-gap = 5pt` |
-| `manuscript/figures/proposed-system-schematic.typ` | 47 | `4pt, 5pt` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let energy-detail-gap = compact => if compact { 4pt } else { 5pt }` |
-| `manuscript/figures/proposed-system-schematic.typ` | 48 | `2pt` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let footnote-gap = 2pt` |
-| `manuscript/figures/proposed-system-schematic.typ` | 54 | `100%` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `width: 100%,` |
-| `manuscript/figures/proposed-system-schematic.typ` | 59 | `100%` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `#block(width: 100%)[` |
-| `manuscript/figures/proposed-system-schematic.typ` | 66 | `100%` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `#block(width: 100%)[` |
-| `manuscript/figures/proposed-system-schematic.typ` | 76 | `100%` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let flow-arrow = box(width: 100%, height: flow-arrow-height)[` |
-| `manuscript/figures/proposed-system-schematic.typ` | 89 | `100%` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `width: 100%,` |
-| `manuscript/figures/proposed-system-schematic.typ` | 94 | `100%` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `#block(width: 100%)[` |
-| `manuscript/figures/proposed-system-schematic.typ` | 101 | `100%` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `#block(width: 100%)[` |
-| `manuscript/figures/proposed-system-schematic.typ` | 110 | `100%` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `width: 100%,` |
-| `manuscript/figures/proposed-system-schematic.typ` | 136 | `100%` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `width: 100%,` |
-| `manuscript/figures/proposed-system-schematic.typ` | 141 | `100%` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `#block(width: 100%)[` |
-| `manuscript/figures/proposed-system-schematic.typ` | 145 | `100%` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `#block(width: 100%)[` |
-| `manuscript/figures/proposed-system-schematic.typ` | 151 | `1` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `columns: 1,` |
-| `manuscript/figures/proposed-system-schematic.typ` | 153 | `1` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `stage(1, [WCO conditioning], [One traceable batch; characterize, dewater, homogenize, and store], compact: compact),` |
-| `manuscript/figures/proposed-system-schematic.typ` | 155 | `2` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `stage(2, [Preheat and fuel delivery], [Condition to each test temperature; pump, meter, and verify WCO mass flow], compact: compact),` |
-| `manuscript/figures/proposed-system-schematic.typ` | 157 | `3` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `stage(3, [Burner and atomizer], [Atomize WCO with controlled combustion air; monitor flame and fuel stability], compact: compact),` |
-| `manuscript/figures/proposed-system-schematic.typ` | 159 | `4` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `stage(4, [Boiler / steam generator], [Feedwater enters; steam state and flow are measured; flue gas exits], compact: compact),` |
-| `manuscript/figures/proposed-system-schematic.typ` | 161 | `5` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `stage(5, [Steam expander], [Candidate equipment only; verify inlet state and exhaust conditions], compact: compact),` |
-| `manuscript/figures/proposed-system-schematic.typ` | 163 | `6` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `stage(6, [Brake / dynamometer], [Apply load; measure shaft torque and rotational speed directly], compact: compact),` |
-| `manuscript/figures/proposed-system-schematic.typ` | 169 | `1fr, 1fr` | Permitted fractional track | Explicitly retained under owner direction; allocation is recorded, not refactored. | `columns: (1fr, 1fr),` |
-| `manuscript/figures/proposed-system-schematic.typ` | 178 | `1fr, 1fr, 1fr` | Permitted fractional track | Explicitly retained under owner direction; allocation is recorded, not refactored. | `columns: (1fr, 1fr, 1fr),` |
-| `manuscript/figures/proposed-system-schematic.typ` | 188 | `100%` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `width: 100%,` |
-| `manuscript/figures/proposed-system-schematic.typ` | 199 | `100%` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `width: 100%,` |
-| `manuscript/figures/proposed-system-schematic.typ` | 203 | `100%` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `#block(width: 100%)[` |
-| `manuscript/figures/proposed-system-schematic.typ` | 207 | `100%` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `#block(width: 100%)[` |
+| `manuscript/figures/proposed-system-schematic.typ` | 25 | `6pt` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let plane-horizontal-inset = 6pt` |
+| `manuscript/figures/proposed-system-schematic.typ` | 26 | `3pt, 6pt` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let plane-top-gap = compact => if compact { 3pt } else { 6pt }` |
+| `manuscript/figures/proposed-system-schematic.typ` | 27 | `5pt` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let plane-title-gap = 5pt` |
+| `manuscript/figures/proposed-system-schematic.typ` | 28 | `2pt, 4pt` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let plane-bottom-gap = compact => if compact { 2pt } else { 4pt }` |
+| `manuscript/figures/proposed-system-schematic.typ` | 29 | `5pt` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let plane-grid-gap = 5pt` |
+| `manuscript/figures/proposed-system-schematic.typ` | 30 | `3pt, 7pt` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let plane-cell-inset = compact => if compact { 3pt } else { 7pt }` |
+| `manuscript/figures/proposed-system-schematic.typ` | 32 | `2pt, 6pt` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let section-title-above = compact => if compact { 2pt } else { 6pt }` |
+| `manuscript/figures/proposed-system-schematic.typ` | 34 | `8pt` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let boundary-horizontal-inset = 8pt` |
+| `manuscript/figures/proposed-system-schematic.typ` | 35 | `6pt, 8pt` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let boundary-top-gap = compact => if compact { 6pt } else { 8pt }` |
+| `manuscript/figures/proposed-system-schematic.typ` | 36 | `6pt, 6pt` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let boundary-cell-inset = compact => if compact { 6pt } else { 6pt }` |
+| `manuscript/figures/proposed-system-schematic.typ` | 37 | `14pt` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let figure-leading = 14pt` |
+| `manuscript/figures/proposed-system-schematic.typ` | 38 | `2pt, 5pt` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let boundary-section-gap = compact => if compact { 2pt } else { 5pt }` |
+| `manuscript/figures/proposed-system-schematic.typ` | 40 | `7pt` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let measurement-horizontal-inset = 7pt` |
+| `manuscript/figures/proposed-system-schematic.typ` | 41 | `3pt, 5pt` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let measurement-vertical-inset = compact => if compact { 3pt } else { 5pt }` |
+| `manuscript/figures/proposed-system-schematic.typ` | 42 | `7pt` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let energy-horizontal-inset = 7pt` |
+| `manuscript/figures/proposed-system-schematic.typ` | 43 | `4pt, 5pt` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let energy-bottom-inset = compact => if compact { 4pt } else { 5pt }` |
+| `manuscript/figures/proposed-system-schematic.typ` | 44 | `5pt` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let energy-title-gap = 5pt` |
+| `manuscript/figures/proposed-system-schematic.typ` | 45 | `4pt, 5pt` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let energy-detail-gap = compact => if compact { 4pt } else { 5pt }` |
+| `manuscript/figures/proposed-system-schematic.typ` | 46 | `2pt` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let footnote-gap = 2pt` |
+| `manuscript/figures/proposed-system-schematic.typ` | 52 | `100%` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `width: 100%,` |
+| `manuscript/figures/proposed-system-schematic.typ` | 57 | `100%` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `#block(width: 100%)[` |
+| `manuscript/figures/proposed-system-schematic.typ` | 64 | `100%` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `#block(width: 100%)[` |
+| `manuscript/figures/proposed-system-schematic.typ` | 74 | `100%` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let flow-arrow = box(width: 100%, height: flow-arrow-height)[` |
+| `manuscript/figures/proposed-system-schematic.typ` | 87 | `100%` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `width: 100%,` |
+| `manuscript/figures/proposed-system-schematic.typ` | 92 | `100%` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `#block(width: 100%)[` |
+| `manuscript/figures/proposed-system-schematic.typ` | 99 | `100%` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `#block(width: 100%)[` |
+| `manuscript/figures/proposed-system-schematic.typ` | 108 | `100%` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `width: 100%,` |
+| `manuscript/figures/proposed-system-schematic.typ` | 134 | `100%` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `width: 100%,` |
+| `manuscript/figures/proposed-system-schematic.typ` | 139 | `100%` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `#block(width: 100%)[` |
+| `manuscript/figures/proposed-system-schematic.typ` | 143 | `100%` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `#block(width: 100%)[` |
+| `manuscript/figures/proposed-system-schematic.typ` | 151 | `1` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `stage(1, [WCO conditioning], [One traceable batch; characterize, dewater, homogenize, and store], compact: compact),` |
+| `manuscript/figures/proposed-system-schematic.typ` | 153 | `2` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `stage(2, [Preheat and fuel delivery], [Condition to each test temperature; pump, meter, and verify WCO mass flow], compact: compact),` |
+| `manuscript/figures/proposed-system-schematic.typ` | 155 | `3` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `stage(3, [Burner and atomizer], [Atomize WCO with controlled combustion air; monitor flame and fuel stability], compact: compact),` |
+| `manuscript/figures/proposed-system-schematic.typ` | 157 | `4` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `stage(4, [Boiler / steam generator], [Feedwater enters; steam state and flow are measured; flue gas exits], compact: compact),` |
+| `manuscript/figures/proposed-system-schematic.typ` | 159 | `5` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `stage(5, [Steam expander], [Candidate equipment only; verify inlet state and exhaust conditions], compact: compact),` |
+| `manuscript/figures/proposed-system-schematic.typ` | 161 | `6` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `stage(6, [Brake / dynamometer], [Apply load; measure shaft torque and rotational speed directly], compact: compact),` |
+| `manuscript/figures/proposed-system-schematic.typ` | 167 | `1fr, 1fr` | Permitted fractional track | Explicitly retained under owner direction; allocation is recorded, not refactored. | `columns: (1fr, 1fr),` |
+| `manuscript/figures/proposed-system-schematic.typ` | 176 | `1fr, 1fr, 1fr` | Permitted fractional track | Explicitly retained under owner direction; allocation is recorded, not refactored. | `columns: (1fr, 1fr, 1fr),` |
+| `manuscript/figures/proposed-system-schematic.typ` | 186 | `100%` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `width: 100%,` |
+| `manuscript/figures/proposed-system-schematic.typ` | 197 | `100%` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `width: 100%,` |
+| `manuscript/figures/proposed-system-schematic.typ` | 201 | `100%` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `#block(width: 100%)[` |
+| `manuscript/figures/proposed-system-schematic.typ` | 205 | `100%` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `#block(width: 100%)[` |
 | `manuscript/typography.typ` | 2 | `20mm` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let page-margin = 20mm` |
 | `manuscript/typography.typ` | 3 | `0pt` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let zero-spacing = 0pt` |
 | `manuscript/typography.typ` | 4 | `0pt` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let zero-gutter = 0pt` |
