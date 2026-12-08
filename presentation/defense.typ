@@ -26,7 +26,7 @@
   supporting: 13pt,
   kicker: 8pt,
   metadata: 8pt,
-  symbol: 21pt,
+  symbol: 13pt,
   equation: 21pt,
 )
 // Match the manuscript's owner-supplied Arial Narrow text face. Keep equations
@@ -144,17 +144,18 @@
   right-arrow,
   right,
 )
-#let flow-turn() = [
-  #v(spacing.flow-turn-top)
-  // The turn belongs to the third stage column, not the page's right edge.
+#let flow-turn() = block(
+  width: 100%,
+  height: 39pt,
+)[
+  // Reserve a real inter-row track; center the turn on the third stage column.
   #grid(
     columns: (1fr, 1fr, 1fr),
     gutter: spacing.columns,
     [],
     [],
-    align(center)[#text(size: type-scale.symbol, weight: "bold")[↓]],
+    align(center + horizon)[#text(size: type-scale.symbol, weight: "bold")[↓]],
   )
-  #v(spacing.flow-turn-bottom)
 ]
 
 // 01 — 0:15 — IMAN
