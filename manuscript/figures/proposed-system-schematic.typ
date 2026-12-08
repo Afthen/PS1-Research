@@ -9,7 +9,7 @@
 )[
   #align(center)[
     #set text(size: 11pt, weight: "bold")
-    #number. #title
+    #number #text()[.] #title
     #parbreak()
     #set text(size: 9pt, weight: "regular")
     #detail
