@@ -15,9 +15,9 @@
 #import "../research/research-contract.typ": feedstock_scope, independent_variable, primary_outcome, secondary_outcome, independent_variable_label, primary_outcome_label, secondary_outcome_label, input_boundary, no_generator_scope, budget_ceiling, base_case_target, expander_candidate, expander_alternative
 
 #set page(
-  width: 13.333in,
-  height: 7.5in,
-  margin: (x: 0.62in, y: 0.42in),
+  width: page-geometry.width,
+  height: page-geometry.height,
+  margin: (x: page-geometry.margin-x, y: page-geometry.margin-y),
   fill: rgb("#000000"),
 )
 // Heading and paragraph behavior is governed by the shared semantic tokens below.
@@ -71,7 +71,7 @@
 #let slide-title(value) = text(size: type-scale.title, weight: "bold", fill: ink)[#value]
 #let card-title(value) = text(size: type-scale.card-title, weight: "bold", fill: ink)[#value]
 #let body(value) = [
-  #set par(leading: 8pt, spacing: spacing.standard)
+  #set par(leading: paragraph-leading, spacing: spacing.standard)
   #text(size: type-scale.body, fill: ink)[#value]
 ]
 #let small(value) = [
@@ -168,7 +168,7 @@
   // the requested 8 pt inter-line gap as a separate layout interval.
   #stack(
     dir: ttb,
-    spacing: 8pt,
+    spacing: paragraph-leading,
     block(width: 100%, height: type-scale.hero * 1.3)[#align(center)[#text(size: type-scale.hero, weight: "bold", fill: ink)[From waste cooking oil]]],
     block(width: 100%, height: type-scale.hero * 1.3)[#align(center)[#text(size: type-scale.hero, weight: "bold", fill: ink)[to measured shaft power]]],
   )
