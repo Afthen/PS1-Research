@@ -393,7 +393,7 @@ def main():
     manuscript_pages = check_cover(manuscript)
     check_schematic(manuscript_pages, chapter_iii)
     check_bold_wrap_fixture(bold_fixture)
-    check_literal_header_rules(Path("manuscript/revised_proposal.typ"))
+    check_literal_header_rules(Path(__file__).resolve().parents[1] / "manuscript/revised_proposal.typ")
     check_logo_masthead_alignment(manuscript)
     manuscript_strokes = check_rendered_geometry(manuscript, "manuscript")
     chapter_strokes = check_rendered_geometry(chapter_iii, "Chapter III")
