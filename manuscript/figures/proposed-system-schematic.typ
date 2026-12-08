@@ -2,7 +2,7 @@
 // All labels, boundaries, process links, measurement planes, and equations are
 // composed as Typst content; no external SVG or raster diagram is required.
 
-#let stage = (number, title, detail, compact: false) => box(
+#let stage = (number, title, detail, compact: false) => block(
   width: 100%,
   inset: (x: 7pt, y: if compact { 5pt } else { 8pt }),
   stroke: 0.8pt,
@@ -18,7 +18,7 @@
 
 #let flow-arrow = align(center)[#text(size: 11pt)[↓]]
 
-#let plane = (title, detail, compact: false) => box(
+#let plane = (title, detail, compact: false) => block(
   width: 100%,
   inset: (x: 6pt, y: if compact { 5pt } else { 8pt }),
   stroke: 0.8pt,
@@ -44,7 +44,7 @@
   set text(font: "Arial", size: 9pt, lang: "en")
   set par(justify: false, leading: 14pt, spacing: 0pt, first-line-indent: 0pt)
 
-  box(width: 100%, inset: if compact { 6pt } else { 8pt }, stroke: 1pt)[
+  block(width: 100%, inset: if compact { 6pt } else { 8pt }, stroke: 1pt)[
     #text(size: 10pt, weight: "bold")[DECLARED SYSTEM BOUNDARY]
     #v(if compact { 6pt } else { 16pt })
     #align(center)[#text(size: 11pt, weight: "bold")[PROPOSED PROCESS SEQUENCE]]
@@ -84,7 +84,7 @@
     )
 
     #section-title([SYNCHRONIZED MEASUREMENT AND RAW-DATA RECORD], compact: compact)
-    #box(width: 100%, inset: 7pt, stroke: 0.8pt)[
+    #block(width: 100%, inset: 7pt, stroke: 0.8pt)[
       #v(3pt)
       #align(center)[
         $T_"in"$ · WCO mass flow · steam flow/state · torque · speed · $P_"aux"$ · exhaust temperature
