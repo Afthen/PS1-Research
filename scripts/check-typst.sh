@@ -98,7 +98,8 @@ for required in \
   coursework/activity-4-frameworks.pdf \
   coursework/chapter-i.pdf \
   coursework/chapter-ii.pdf \
-  coursework/chapter-iii.pdf; do
+  coursework/chapter-iii.pdf \
+  quality/fixtures/typography-regression.pdf; do
   test -s "$output_root/$required" || { echo "::error::Missing or empty required build output: $required"; exit 1; }
 done
 
