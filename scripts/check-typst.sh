@@ -18,6 +18,7 @@ for relative in (
     compile(source.read_text(encoding="utf-8"), str(source), "exec")
 PY
 python3 "$repo_root/scripts/audit-typst-numeric-literals.py" --check "$repo_root/docs/typst-numeric-literal-audit.md"
+printf "Committed Typst numeric-literal audit matches all source files.\\n"
 
 output_root="${TYPST_OUTPUT_DIR:-${RUNNER_TEMP:-${TMPDIR:-/tmp}}/ps1-research-typst}"
 
