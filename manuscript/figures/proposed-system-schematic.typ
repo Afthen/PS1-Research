@@ -216,20 +216,9 @@
   ]
 }
 
-// Flow arrows reserve explicit clearance within the vertical process sequence.
-
-// Section-title spacing is explicit so the following grid cannot collapse into its heading.
-
-// Parent-flow gaps remain separate from block spacing to prevent layout collapse.
-
-// The compact layout uses a fixed-height section gap before each following grid.
-
-// Flow arrows occupy fixed-height centered rows instead of relying on collapsible spacing.
-
-// The vertical process sequence is stacked so each arrow row reserves its own height.
-
-// The sequence reserves ten-point arrow rows while preserving the overall diagram height.
-
-// Flow arrows are block-level rows so their geometry contributes to sequence height.
-
-// Arrow optical offset keeps the directional cue clear of the following stage title.
+// Layout invariants:
+// - Stage and plane titles clear their panel strokes through explicit top insets.
+// - Section-heading components reserve measured below-space from the same glyph
+//   envelope and rule width.
+// - Fixed-height arrow rows and one shared optical offset keep each connector
+//   clear of both adjacent stage borders.
