@@ -128,41 +128,6 @@ def measure_font_stem(path: Path) -> None:
     print(f"Measured {selected!r} stem: l={widths['l']}, I={widths['I']}, M cap height={cap_height}, UPM={upm}", file=sys.stderr)
 
 
-def main() -> None:
-    if len(sys.argv) != 2:
-        raise SystemExit("usage: measure-font-stem.py path/to/font.ttf")
-    data = Path(sys.argv[1]).read_bytes()
-    directory = tables(data)
-    for required in ("head", "maxp", "cmap", "loca", "glyf"):
-        if required not in directory:
-            raise SystemExit(f"Font is missing required TrueType table: {required}")
-    upm = u16(data, directory["head"][0] + 18)
-    if upm <= 0:
-        raise SystemExit("Font unitsPerEm must be positive")
-    cmap_offset, cmap_length = directory["cmap"]
-    widths = {}
-    for char in ("l", "I"):
-        gid = glyph_id(data, cmap_offset, cmap_length, ord(char))
-        width, height = glyph_bounds(data, directory, gid)
-        if width <= 0 or height <= 0:
-            raise SystemExit(f"Glyph {char!r} has invalid outline dimensions")
-        widths[char] = width
-    m_gid = glyph_id(data, cmap_offset, cmap_length, ord("M"))
-    _m_width, cap_height = glyph_bounds(data, directory, m_gid)
-    if cap_height <= 0:
-        raise SystemExit("Capital M must have a positive outline height")
-    selected = min(widths, key=widths.get)
-    ratio = widths[selected] / cap_height
-    print(f"{ratio:.12g}")
-    print(
-        f"Measured {selected!r} stem as the narrower outline: "
-        f"l={widths['l']} font units, I={widths['I']} font units, "
-        f"M cap height={cap_height}, UPM={upm}",
-        file=sys.stderr,
-    )
-
-
-
 def unique_index(source: str, marker: str, label: str) -> int:
     first = source.find(marker)
     if first < 0 or source.find(marker, first + len(marker)) >= 0:
