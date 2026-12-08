@@ -94,7 +94,7 @@
       #set par(leading: spacing.line, spacing: spacing.zero)
       #for part in parts {
         text(size: size, fill: color)[#part]
-        #if part != parts.last() [#parbreak()]
+        if part != parts.last() { parbreak() }
       }
     ],
     size,
