@@ -26,7 +26,7 @@
     - Card title (21 pt): width #t.width; height #t.height.
     - Body (13 pt): width #d.width; height #d.height.
     - Kicker + title with 25 pt stack spacing: total height #kt.height.
-    - Panel title + body with 14 pt stack spacing: total height #td.height.
+    - Panel title + body with 4.5 pt stack spacing: total height #td.height.
     - Flow title + detail with 17.5 pt stack spacing: total height #flow.height.\n    - Body block pair with 16 pt paragraph stack spacing: total height #body.height.
   ]
 }
