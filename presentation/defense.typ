@@ -75,7 +75,7 @@
   #text(size: type-scale.body, fill: ink)[#value]
 ]
 #let small(value) = [
-  #set par(leading: 8pt, spacing: spacing.standard)
+  #set par(leading: paragraph-leading, spacing: spacing.standard)
   #text(size: type-scale.supporting, fill: palette.faint)[#value]
 ]
 #let rule() = line(length: 100%, stroke: rule-strokes.primary + muted)
