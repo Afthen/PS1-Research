@@ -91,10 +91,11 @@
   let parts = value.split("\\n\\n")
   semantic-object(
     block(width: 100%)[
+      // One paragraph flow lets Typst apply only the paragraph's declared leading.
       #set par(leading: spacing.line, spacing: spacing.zero)
-      #for (index, part) in parts.enumerate() {
+      #for part in parts {
         text(size: size, fill: color)[#part]
-        #if index < parts.len() - 1 [#parbreak()]
+        #if part != parts.last() [#parbreak()]
       }
     ],
     size,
