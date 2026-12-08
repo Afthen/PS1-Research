@@ -128,7 +128,7 @@ def main() -> None:
 
         bands11 = pixel_bands(slide11, 480, 920, 400, 700)
         print(f"Slide 11 right-column raster bands: {bands11!r}")
-        require(len(bands11) >= 3, f"unexpected slide-11 paragraph ink bands: {bands11!r}")
+        require(len(bands11) >= 4, f"unexpected slide-11 paragraph ink bands: {bands11!r}")
         report_gap("Paragraph separation", find(p11, "Measure fuel mass flow"),
                    find(p11, "Synchronize torque"),
                    bands11[1], bands11[2], 13.0, 1.5)
