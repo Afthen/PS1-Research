@@ -12,8 +12,8 @@
 | Semantic/research content | 465 |
 | Permitted fractional track | 45 |
 | Formula, physical, statistical, or regulatory constant | 154 |
-| Named layout/design token | 118 |
-| **Total** | **859** |
+| Named layout/design token | 116 |
+| **Total** | **857** |
 
 ## Permitted fractional-track values
 
@@ -292,20 +292,19 @@ The following inventory records every numeric token on each non-comment source l
 | `manuscript/figures/proposed-system-schematic.typ` | 30 | `1pt, 7pt` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let section-title-below = compact => if compact { 1pt } else { 7pt }` |
 | `manuscript/figures/proposed-system-schematic.typ` | 32 | `8pt` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let boundary-horizontal-inset = 8pt` |
 | `manuscript/figures/proposed-system-schematic.typ` | 33 | `6pt, 8pt` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let boundary-top-gap = compact => if compact { 6pt } else { 8pt }` |
-| `manuscript/figures/proposed-system-schematic.typ` | 34 | `6pt, 16pt` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let boundary-title-gap = compact => if compact { 6pt } else { 16pt }` |
-| `manuscript/figures/proposed-system-schematic.typ` | 35 | `6pt, 8pt` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let boundary-cell-inset = compact => if compact { 6pt } else { 8pt }` |
-| `manuscript/figures/proposed-system-schematic.typ` | 36 | `14pt` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let figure-leading = 14pt` |
-| `manuscript/figures/proposed-system-schematic.typ` | 37 | `2pt, 7pt` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let boundary-section-gap = compact => if compact { 2pt } else { 7pt }` |
-| `manuscript/figures/proposed-system-schematic.typ` | 39 | `7pt` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let measurement-horizontal-inset = 7pt` |
-| `manuscript/figures/proposed-system-schematic.typ` | 40 | `3pt, 7pt` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let measurement-vertical-inset = compact => if compact { 3pt } else { 7pt }` |
-| `manuscript/figures/proposed-system-schematic.typ` | 41 | `7pt` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let energy-horizontal-inset = 7pt` |
-| `manuscript/figures/proposed-system-schematic.typ` | 42 | `4pt, 7pt` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let energy-bottom-inset = compact => if compact { 4pt } else { 7pt }` |
-| `manuscript/figures/proposed-system-schematic.typ` | 43 | `5pt` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let energy-title-gap = 5pt` |
-| `manuscript/figures/proposed-system-schematic.typ` | 44 | `4pt, 5pt` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let energy-detail-gap = compact => if compact { 4pt } else { 5pt }` |
-| `manuscript/figures/proposed-system-schematic.typ` | 45 | `2pt` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let footnote-gap = 2pt` |
-| `manuscript/figures/proposed-system-schematic.typ` | 51 | `100%` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `width: 100%,` |
-| `manuscript/figures/proposed-system-schematic.typ` | 77 | `100%` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `width: 100%,` |
-| `manuscript/figures/proposed-system-schematic.typ` | 94 | `100%` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `width: 100%,` |
+| `manuscript/figures/proposed-system-schematic.typ` | 34 | `6pt, 8pt` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let boundary-cell-inset = compact => if compact { 6pt } else { 8pt }` |
+| `manuscript/figures/proposed-system-schematic.typ` | 35 | `14pt` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let figure-leading = 14pt` |
+| `manuscript/figures/proposed-system-schematic.typ` | 36 | `2pt, 7pt` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let boundary-section-gap = compact => if compact { 2pt } else { 7pt }` |
+| `manuscript/figures/proposed-system-schematic.typ` | 38 | `7pt` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let measurement-horizontal-inset = 7pt` |
+| `manuscript/figures/proposed-system-schematic.typ` | 39 | `3pt, 7pt` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let measurement-vertical-inset = compact => if compact { 3pt } else { 7pt }` |
+| `manuscript/figures/proposed-system-schematic.typ` | 40 | `7pt` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let energy-horizontal-inset = 7pt` |
+| `manuscript/figures/proposed-system-schematic.typ` | 41 | `4pt, 7pt` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let energy-bottom-inset = compact => if compact { 4pt } else { 7pt }` |
+| `manuscript/figures/proposed-system-schematic.typ` | 42 | `5pt` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let energy-title-gap = 5pt` |
+| `manuscript/figures/proposed-system-schematic.typ` | 43 | `4pt, 5pt` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let energy-detail-gap = compact => if compact { 4pt } else { 5pt }` |
+| `manuscript/figures/proposed-system-schematic.typ` | 44 | `2pt` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let footnote-gap = 2pt` |
+| `manuscript/figures/proposed-system-schematic.typ` | 50 | `100%` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `width: 100%,` |
+| `manuscript/figures/proposed-system-schematic.typ` | 76 | `100%` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `width: 100%,` |
+| `manuscript/figures/proposed-system-schematic.typ` | 93 | `100%` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `width: 100%,` |
 | `manuscript/figures/proposed-system-schematic.typ` | 110 | `0pt, 0pt` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `set par(justify: false, leading: figure-leading, spacing: 0pt, first-line-indent: 0pt)` |
 | `manuscript/figures/proposed-system-schematic.typ` | 113 | `100%` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `width: 100%,` |
 | `manuscript/figures/proposed-system-schematic.typ` | 118 | `100%` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `#block(width: 100%)[` |
