@@ -161,7 +161,8 @@
 #set page(numbering: "i", footer: context align(center)[#text(size: 12pt)[#counter(page).display("i")]])
 #counter(page).update(1)
 
-#align(center)[#set par(first-line-indent: 0pt)#text(size: 12pt, weight: "bold")[ACKNOWLEDGMENT]]
+#align(center)[#set par(first-line-indent: 0pt)
+#text(size: 12pt, weight: "bold")[ACKNOWLEDGMENT]]
 #v(8pt)
 The researchers gratefully acknowledge the guidance of their project adviser and the support of the College of Engineering faculty and staff during the preparation of this proposal. They also thank their families for their encouragement. Any external establishment, laboratory, or personnel who provide material or technical assistance during the study will be acknowledged in the final manuscript after their contributions are confirmed.
 #pagebreak()
