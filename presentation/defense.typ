@@ -44,7 +44,7 @@
   panel-label: 25pt,
   panel-title: 14pt,
   paragraph: 3.5pt,
-  body-paragraph: 5.5pt,
+  body-paragraph: 16pt,
   flow-stage: 17.5pt,
   flow-arrow-track: 13pt,
   flow-turn-optical-y: -4.7pt,
