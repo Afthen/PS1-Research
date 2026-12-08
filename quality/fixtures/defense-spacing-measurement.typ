@@ -1,50 +1,35 @@
-// Typst-native baseline fixture for the defense deck's actual text roles.
-// The measured boxes are layout geometry, not glyph-ink bounds; compare them
-// with the raster/PDF measurements recorded by check-defense-spacing.py.
+// Independent Typst-native regression for adjacent block-spacing collapse.
+// The measured pair includes both objects' outer margins; only the shared
+// interface is collapsed, so unequal neighbors contribute max(13, 21),
+// while equal neighbors contribute the common 13 pt exactly once.
 #set page(width: 520pt, height: 360pt, margin: 24pt)
-#set text(font: "Arial", fill: black)
-#set par(leading: 10.5pt, spacing: 13pt)
-#let measure-width = 478pt
-#let kicker = text(size: 8pt, weight: "bold")[FUEL & COMBUSTION]
-#let title = text(size: 21pt, weight: "bold")[WCO properties and preheating]
-#let detail = text(size: 13pt)[Studies address waste-oil variability, fuel conditioning, preheating, viscosity and combustion behavior.]
-#let line = text(size: 13pt)[The next line uses the same body role and paragraph leading.]
+
+#let object(top, bottom) = block(
+  above: top,
+  below: bottom,
+  height: 10pt,
+)[]
+#let pair(first-top, first-bottom, second-top, second-bottom) = block(width: 100%)[
+  #object(first-top, first-bottom)
+  #object(second-top, second-bottom)
+]
 
 #context {
-  let k = measure(block(width: measure-width)[#par[#kicker]])
-  let t = measure(block(width: measure-width)[#par[#title]])
-  let d = measure(block(width: measure-width)[#par[#detail]])
-  let l = measure(block(width: measure-width)[#par[#line]])
-  let kt = measure(block(width: measure-width)[#stack(
-    dir: ttb, spacing: 25pt,
-    block(width: measure-width)[#par[#kicker]],
-    block(width: measure-width)[#par[#title]],
-  )])
-  let td = measure(block(width: measure-width)[#stack(
-    dir: ttb, spacing: 4.5pt,
-    block(width: measure-width)[#par[#title]],
-    block(width: measure-width)[#par[#detail]],
-  )])
-  let flow = measure(block(width: measure-width)[#stack(
-    dir: ttb, spacing: 17.5pt,
-    block(width: measure-width)[#par[#title]],
-    block(width: measure-width)[#par[#detail]],
-  )])
-  let body = measure(block(width: measure-width)[#stack(
-    dir: ttb, spacing: 16pt,
-    block(width: measure-width)[#par[#detail]],
-    block(width: measure-width)[#par[#line]],
-  )])
+  let unequal = measure(pair(8pt, 13pt, 21pt, 5pt))
+  let equal = measure(pair(13pt, 13pt, 13pt, 13pt))
+  // 8 + 10 + max(13, 21) + 10 + 5 = 54 pt.
+  if unequal.height != 54pt {
+    panic("Unequal adjacent margins did not collapse to max(13 pt, 21 pt): " + str(unequal.height))
+  }
+  // 13 + 10 + max(13, 13) + 10 + 13 = 59 pt.
+  if equal.height != 59pt {
+    panic("Equal adjacent margins did not collapse to one 13 pt interface: " + str(equal.height))
+  }
   [
-    = Typst 0.15.1 layout measurements — defense spacing baseline
+    = Fibonacci spacing regression
 
-    These are Typst layout-box dimensions. They are not pixel glyph bounds.
-
-    - Kicker (8 pt) paragraph box: width #k.width; height #k.height.
-    - Card title (21 pt) paragraph box: width #t.width; height #t.height.
-    - Body (13 pt) paragraph box: width #d.width; height #d.height.
-    - Kicker + title with 25 pt stack spacing: total height #kt.height.
-    - Panel title + body with 4.5 pt stack spacing: total height #td.height.
-    - Flow title + detail with 17.5 pt stack spacing: total height #flow.height.\n    - Two body blocks with 16 pt paragraph stack spacing: total height #body.height.
+    - Unequal neighboring margins: #unequal.height (expected 54 pt).
+    - Equal neighboring margins: #equal.height (expected 59 pt).
+    - Both cases passed; adjacent margins compose by maximum, not addition.
   ]
 }
