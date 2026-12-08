@@ -4,11 +4,12 @@ set -euo pipefail
 
 repo_root="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 
-# Keep the categorized numeric-literal inventory synchronized with every imported layout source.
+output_root="${TYPST_OUTPUT_DIR:-${RUNNER_TEMP:-${TMPDIR:-/tmp}}/ps1-research-typst}"
+
+# Temporarily regenerate and export the categorized numeric-literal inventory for review.
 python3 "$repo_root/scripts/audit-typst-numeric-literals.py" --write
 mkdir -p "$output_root/quality"
-cp "$repo_root/docs/typst-numeric-literal-audit.md" "$output_root/quality/" "$repo_root/docs/typst-numeric-literal-audit.md"
-output_root="${TYPST_OUTPUT_DIR:-${RUNNER_TEMP:-${TMPDIR:-/tmp}}/ps1-research-typst}"
+cp "$repo_root/docs/typst-numeric-literal-audit.md" "$output_root/quality/"
 
 # The independent rendered-PDF geometry checker uses the repository-pinned PyMuPDF.
 if ! python3 -c 'import fitz' >/dev/null 2>&1; then
