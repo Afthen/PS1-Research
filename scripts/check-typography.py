@@ -179,25 +179,32 @@ def caption_and_footer_texts(page: ET.Element):
 
 
 def check_no_line_collisions(page: ET.Element, label: str, pdf: Path, page_number: int):
-    # PDF line rectangles include font ascender/descender extents, so adjacent
-    # lines can have intersecting rectangles without intersecting glyphs.
+    # PDF line rectangles include font ascender/descender extents. Compare glyph
+    # boxes instead, while allowing intentional super/subscript overlap across
+    # different font sizes (for example italic T with a lowered numeric index).
     document = fitz.open(pdf)
-    glyphs = pdf_text_glyphs(document[page_number - 1])
+    trace_page = document[page_number - 1]
+    glyphs = [
+        (chr(char_code), fitz.Rect(bbox), span["seqno"], span["size"])
+        for span in trace_page.get_texttrace()
+        for char_code, glyph_id, origin, bbox in span["chars"]
+        if char_code > 32
+    ]
     document.close()
     glyphs.sort(key=lambda glyph: (glyph[1].y0, glyph[1].x0))
-    for index, (left_text, left, left_seq) in enumerate(glyphs):
-        for right_text, right, right_seq in glyphs[index + 1:]:
+    for index, (left_text, left, left_seq, left_size) in enumerate(glyphs):
+        for right_text, right, right_seq, right_size in glyphs[index + 1:]:
             if right.y0 >= left.y1:
                 break
-            if left_seq == right_seq:
+            if left_seq == right_seq or abs(left_size - right_size) > 0.25:
                 continue
             intersection = left & right
             if intersection.is_empty or intersection.width <= 0 or intersection.height <= 0.5:
                 continue
             raise SystemExit(
-                f"Typography regression: intersecting glyphs on {label}: "
+                f"Typography regression: intersecting same-size glyphs on {label}: "
                 f"{left_text!r} / {right_text!r}; "
-                f"intersection={tuple(intersection)!r}; "
+                f"font-size={left_size:.2f} pt; intersection={tuple(intersection)!r}; "
                 f"left={tuple(left)!r}; right={tuple(right)!r}"
             )
 
