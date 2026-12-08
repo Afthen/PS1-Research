@@ -430,26 +430,72 @@ def check_literal_header_rules(source: Path):
     require("table.header(repeat: true" not in text,
             "manuscript source must not repeat table headers on continuation pages")
 
+
+def check_shared_table_source(source: Path, module: Path):
+    manuscript_text = source.read_text(encoding="utf-8")
+    module_text = module.read_text(encoding="utf-8")
+    measured_count = manuscript_text.count("measured-table(")
+    header_count = manuscript_text.count("table.header(")
+    require(measured_count > 0, "manuscript must use the shared measured-table component")
+    require(measured_count == header_count,
+            f"every measured table must have one header object; found {measured_count} tables and {header_count} headers")
+    require("#table(" not in manuscript_text,
+            "raw Typst tables are prohibited in the manuscript; use the shared measured-table component")
+    require("table.header(repeat: true" not in manuscript_text and "repeat: true" not in module_text,
+            "manuscript tables must not repeat headers on continuation pages")
+    require("table.hline(" not in module_text,
+            "shared table component must not use independently positioned horizontal lines")
+    require("top: if y == 0" in module_text and "bottom: if y == 0 or y == row-count - 1" in module_text,
+            "shared table strokes must be attached to the header and final data-row cell edges")
+
+
+def expect_failure(label, check, expected_fragment):
+    try:
+        check()
+    except SystemExit as error:
+        require(expected_fragment in str(error),
+                f"{label} failed for the wrong reason: {error}")
+    else:
+        raise SystemExit(f"Typography regression: negative fixture was not rejected: {label}")
+
 def main():
-    if len(sys.argv) != 5:
-        raise SystemExit("Usage: check-typography.py MANUSCRIPT.pdf CHAPTER-III.pdf BOLD-WRAP-FIXTURE.pdf TABLE-FIXTURE.pdf")
+    if len(sys.argv) != 7:
+        raise SystemExit(
+            "Usage: check-typography.py MANUSCRIPT.pdf CHAPTER-III.pdf "
+            "BOLD-WRAP-FIXTURE.pdf TABLE-FIXTURE.pdf BAD-TABLE-FIXTURE.pdf BAD-LOGO-FIXTURE.pdf"
+        )
     manuscript = Path(sys.argv[1])
     chapter_iii = Path(sys.argv[2])
     bold_fixture = Path(sys.argv[3])
     table_fixture = Path(sys.argv[4])
+    bad_table_fixture = Path(sys.argv[5])
+    bad_logo_fixture = Path(sys.argv[6])
+    repo_root = Path(__file__).resolve().parents[1]
+    source = repo_root / "manuscript/revised_proposal.typ"
+    module = repo_root / "manuscript/typography.typ"
+
+    check_shared_table_source(source, module)
     manuscript_pages = check_cover(manuscript)
     check_schematic(manuscript_pages, chapter_iii)
     check_bold_wrap_fixture(bold_fixture)
-    check_literal_header_rules(Path(__file__).resolve().parents[1] / "manuscript/revised_proposal.typ")
     check_logo_masthead_alignment(manuscript)
     manuscript_strokes = check_rendered_geometry(manuscript, "manuscript")
     chapter_strokes = check_rendered_geometry(chapter_iii, "Chapter III")
     check_table_fixture(table_fixture)
+    expect_failure(
+        "legacy table-header rule collision",
+        lambda: check_rendered_geometry(bad_table_fixture, "negative table fixture"),
+        "horizontal rule intersects text",
+    )
+    expect_failure(
+        "misaligned cover logo",
+        lambda: check_logo_masthead_alignment(bad_logo_fixture),
+        "not vertically centered",
+    )
     print(
-        "Rendered typography checks passed: masthead pitch, logo-frame alignment, "
-        "all-page text/rule clearance, page bounds, bold wrapping, and three-rule "
-        f"multi-page table fixture (long strokes: manuscript={manuscript_strokes}, "
-        f"Chapter III={chapter_strokes})."
+        "Rendered typography checks passed: shared Typst table contract, masthead pitch, "
+        "visible logo alignment, all-page text/rule clearance and page bounds, bold wrapping, "
+        "three-rule non-repeating multi-page table fixture, and both negative fixtures."
     )
 
 
