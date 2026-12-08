@@ -2,16 +2,21 @@
 // All manuscript data tables use this component so rule placement and cell geometry
 // cannot drift between individual tables.
 //
-// Horizontal rules are cell-edge strokes selected from semantic row indices. There
-// are no independently positioned hline elements and no absolute page coordinates.
-// The inter-column spacing is cell inset, not a table gutter, so continuous rules
-// remain continuous across column boundaries.
+// Three rules are generated as cell-edge strokes: the header's top and bottom
+// edges, and the final data row's bottom edge. Column spacing is cell inset,
+// keeping each horizontal rule continuous across the full table width.
+
+#let table-default-column-gutter = 1em
+#let table-default-row-gutter = 0.5em
+#let table-cell-inset = 0.25em
+#let table-paragraph-leading = 0.5em
+#let table-paragraph-spacing = 0.5em
 
 #let measured-table(
   column-count: 3,
   column-widths: auto,
-  column-gutter: 1em,
-  row-gutter: 0.5em,
+  column-gutter: table-default-column-gutter,
+  row-gutter: table-default-row-gutter,
   align: left,
   ..cells,
 ) = context {
@@ -33,39 +38,21 @@
   )
   let horizontal-inset = column-gutter / 2
 
-  let header-cells = header-cells.map(cell => table.cell(
-    inset: (x: horizontal-inset),
-  )[#v(0.5em) #cell #v(0.5em)])
-  let first-data-row = data.slice(0, column-count).map(cell => table.cell(
-    inset: (x: horizontal-inset),
-  )[#v(0.65em) #cell #v(0.25em)])
-  let middle-data = if data.len() > 2 * column-count {
-    data.slice(column-count, data.len() - column-count).map(cell => table.cell(
-      inset: (x: horizontal-inset),
-    )[#v(0.25em) #cell #v(0.25em)])
-  } else {
-    ()
-  }
-  let last-data-row = if data.len() > column-count {
-    data.slice(data.len() - column-count).map(cell => table.cell(
-      inset: (x: horizontal-inset),
-    )[#v(0.25em) #cell #v(0.25em)])
-  } else {
-    ()
-  }
-
-  set par(justify: false, leading: 0.5em, spacing: 0.5em, first-line-indent: 0pt)
+  set par(
+    justify: false,
+    leading: table-paragraph-leading,
+    spacing: table-paragraph-spacing,
+    first-line-indent: 0pt,
+  )
 
   table(
     columns: if column-widths == auto { column-count } else { column-widths },
     stroke: row-stroke,
     column-gutter: 0pt,
     row-gutter: row-gutter,
-    inset: (x: 0pt, y: 0pt),
+    inset: (x: horizontal-inset, y: table-cell-inset),
     align: align,
     table.header(repeat: false, ..header-cells),
-    ..first-data-row,
-    ..middle-data,
-    ..last-data-row,
+    ..data,
   )
 }
