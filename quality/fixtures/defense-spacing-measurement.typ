@@ -21,9 +21,9 @@
 
     These are Typst layout-box dimensions. They are not pixel glyph bounds.
 
-    - Kicker (8 pt): width #k.width; height #k.height; depth #k.depth.
-    - Card title (21 pt): width #t.width; height #t.height; depth #t.depth.
-    - Body (13 pt): width #d.width; height #d.height; depth #d.depth.
+    - Kicker (8 pt): width #k.width; height #k.height.
+    - Card title (21 pt): width #t.width; height #t.height.
+    - Body (13 pt): width #d.width; height #d.height.
     - Kicker + title with 13 pt stack spacing: total height #kt.height.
     - Title + body with 13 pt stack spacing: total height #td.height.
     - Two body paragraphs with 8 pt leading and 13 pt paragraph spacing: total height #body.height.
