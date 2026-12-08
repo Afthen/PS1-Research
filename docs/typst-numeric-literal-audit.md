@@ -480,32 +480,32 @@ The following inventory records every numeric token on each non-comment source l
 | `coursework/gantt.typ` | 38 | `4` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `table.cell(inset: (top: gantt-header-top-inset))[*Week 4*],` |
 | `coursework/gantt.typ` | 40 | `1` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `table.hline(y: 1, position: top, stroke: rule-stroke),` |
 | `coursework/gantt.typ` | 47 | `555555` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `#text(size: body-text-size, fill: rgb("#555555"))[The bars indicate planned periods of active work. Activities overlap intentionally to represent stea` |
-| `presentation/defense.typ` | 5 | `16in` | Named layout/design token | Member of a named multi-line design-token tuple; purpose is visible at the definition. | `width: 16in,` |
-| `presentation/defense.typ` | 6 | `9in` | Named layout/design token | Member of a named multi-line design-token tuple; purpose is visible at the definition. | `height: 9in,` |
-| `presentation/defense.typ` | 7 | `0.62in` | Named layout/design token | Member of a named multi-line design-token tuple; purpose is visible at the definition. | `margin-x: 0.62in,` |
-| `presentation/defense.typ` | 8 | `0.42in` | Named layout/design token | Member of a named multi-line design-token tuple; purpose is visible at the definition. | `margin-y: 0.42in,` |
-| `presentation/defense.typ` | 11 | `0.8pt` | Named layout/design token | Member of a named multi-line design-token tuple; purpose is visible at the definition. | `primary: 0.8pt,` |
-| `presentation/defense.typ` | 12 | `0.45pt` | Named layout/design token | Member of a named multi-line design-token tuple; purpose is visible at the definition. | `footer: 0.45pt,` |
+| `presentation/defense.typ` | 5 | `16in` | Named layout/design token | Member of a named multi-line design-token tuple; purpose is visible at the enclosing definition. | `width: 16in,` |
+| `presentation/defense.typ` | 6 | `9in` | Named layout/design token | Member of a named multi-line design-token tuple; purpose is visible at the enclosing definition. | `height: 9in,` |
+| `presentation/defense.typ` | 7 | `0.62in` | Named layout/design token | Member of a named multi-line design-token tuple; purpose is visible at the enclosing definition. | `margin-x: 0.62in,` |
+| `presentation/defense.typ` | 8 | `0.42in` | Named layout/design token | Member of a named multi-line design-token tuple; purpose is visible at the enclosing definition. | `margin-y: 0.42in,` |
+| `presentation/defense.typ` | 11 | `0.8pt` | Named layout/design token | Member of a named multi-line design-token tuple; purpose is visible at the enclosing definition. | `primary: 0.8pt,` |
+| `presentation/defense.typ` | 12 | `0.45pt` | Named layout/design token | Member of a named multi-line design-token tuple; purpose is visible at the enclosing definition. | `footer: 0.45pt,` |
 | `presentation/defense.typ` | 23 | `000000` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `fill: rgb("#000000"),` |
-| `presentation/defense.typ` | 31 | `858585` | Named layout/design token | Member of a named multi-line design-token tuple; purpose is visible at the definition. | `muted: rgb("#858585"),` |
-| `presentation/defense.typ` | 36 | `55pt` | Named layout/design token | Member of a named multi-line design-token tuple; purpose is visible at the definition. | `hero: 55pt,` |
-| `presentation/defense.typ` | 37 | `21pt` | Named layout/design token | Member of a named multi-line design-token tuple; purpose is visible at the definition. | `title: 21pt,` |
-| `presentation/defense.typ` | 38 | `21pt` | Named layout/design token | Member of a named multi-line design-token tuple; purpose is visible at the definition. | `card-title: 21pt,` |
-| `presentation/defense.typ` | 39 | `13pt` | Named layout/design token | Member of a named multi-line design-token tuple; purpose is visible at the definition. | `body: 13pt,` |
-| `presentation/defense.typ` | 40 | `13pt` | Named layout/design token | Member of a named multi-line design-token tuple; purpose is visible at the definition. | `supporting: 13pt,` |
-| `presentation/defense.typ` | 41 | `8pt` | Named layout/design token | Member of a named multi-line design-token tuple; purpose is visible at the definition. | `kicker: 8pt,` |
-| `presentation/defense.typ` | 42 | `8pt` | Named layout/design token | Member of a named multi-line design-token tuple; purpose is visible at the definition. | `metadata: 8pt,` |
-| `presentation/defense.typ` | 43 | `13pt` | Named layout/design token | Member of a named multi-line design-token tuple; purpose is visible at the definition. | `symbol: 13pt,` |
-| `presentation/defense.typ` | 51 | `0pt` | Named layout/design token | Member of a named multi-line design-token tuple; purpose is visible at the definition. | `zero: 0pt,` |
-| `presentation/defense.typ` | 52 | `8pt` | Named layout/design token | Member of a named multi-line design-token tuple; purpose is visible at the definition. | `line: 8pt,` |
-| `presentation/defense.typ` | 53 | `13pt` | Named layout/design token | Member of a named multi-line design-token tuple; purpose is visible at the definition. | `standard: 13pt,` |
-| `presentation/defense.typ` | 54 | `13pt` | Named layout/design token | Member of a named multi-line design-token tuple; purpose is visible at the definition. | `columns: 13pt,` |
-| `presentation/defense.typ` | 55 | `13pt` | Named layout/design token | Member of a named multi-line design-token tuple; purpose is visible at the definition. | `flow: 13pt,` |
-| `presentation/defense.typ` | 56 | `13pt` | Named layout/design token | Member of a named multi-line design-token tuple; purpose is visible at the definition. | `flow-arrow-track: 13pt,` |
-| `presentation/defense.typ` | 57 | `8pt` | Named layout/design token | Member of a named multi-line design-token tuple; purpose is visible at the definition. | `hero-line-gap: 8pt,` |
-| `presentation/defense.typ` | 58 | `13pt` | Named layout/design token | Member of a named multi-line design-token tuple; purpose is visible at the definition. | `rule-gap: 13pt,` |
-| `presentation/defense.typ` | 59 | `13pt` | Named layout/design token | Member of a named multi-line design-token tuple; purpose is visible at the definition. | `footer-rule-gap: 13pt,` |
-| `presentation/defense.typ` | 60 | `39pt` | Named layout/design token | Member of a named multi-line design-token tuple; purpose is visible at the definition. | `flow-turn-row-height: 39pt,` |
+| `presentation/defense.typ` | 31 | `858585` | Named layout/design token | Member of a named multi-line design-token tuple; purpose is visible at the enclosing definition. | `muted: rgb("#858585"),` |
+| `presentation/defense.typ` | 36 | `55pt` | Named layout/design token | Member of a named multi-line design-token tuple; purpose is visible at the enclosing definition. | `hero: 55pt,` |
+| `presentation/defense.typ` | 37 | `21pt` | Named layout/design token | Member of a named multi-line design-token tuple; purpose is visible at the enclosing definition. | `title: 21pt,` |
+| `presentation/defense.typ` | 38 | `21pt` | Named layout/design token | Member of a named multi-line design-token tuple; purpose is visible at the enclosing definition. | `card-title: 21pt,` |
+| `presentation/defense.typ` | 39 | `13pt` | Named layout/design token | Member of a named multi-line design-token tuple; purpose is visible at the enclosing definition. | `body: 13pt,` |
+| `presentation/defense.typ` | 40 | `13pt` | Named layout/design token | Member of a named multi-line design-token tuple; purpose is visible at the enclosing definition. | `supporting: 13pt,` |
+| `presentation/defense.typ` | 41 | `8pt` | Named layout/design token | Member of a named multi-line design-token tuple; purpose is visible at the enclosing definition. | `kicker: 8pt,` |
+| `presentation/defense.typ` | 42 | `8pt` | Named layout/design token | Member of a named multi-line design-token tuple; purpose is visible at the enclosing definition. | `metadata: 8pt,` |
+| `presentation/defense.typ` | 43 | `13pt` | Named layout/design token | Member of a named multi-line design-token tuple; purpose is visible at the enclosing definition. | `symbol: 13pt,` |
+| `presentation/defense.typ` | 51 | `0pt` | Named layout/design token | Member of a named multi-line design-token tuple; purpose is visible at the enclosing definition. | `zero: 0pt,` |
+| `presentation/defense.typ` | 52 | `8pt` | Named layout/design token | Member of a named multi-line design-token tuple; purpose is visible at the enclosing definition. | `line: 8pt,` |
+| `presentation/defense.typ` | 53 | `13pt` | Named layout/design token | Member of a named multi-line design-token tuple; purpose is visible at the enclosing definition. | `standard: 13pt,` |
+| `presentation/defense.typ` | 54 | `13pt` | Named layout/design token | Member of a named multi-line design-token tuple; purpose is visible at the enclosing definition. | `columns: 13pt,` |
+| `presentation/defense.typ` | 55 | `13pt` | Named layout/design token | Member of a named multi-line design-token tuple; purpose is visible at the enclosing definition. | `flow: 13pt,` |
+| `presentation/defense.typ` | 56 | `13pt` | Named layout/design token | Member of a named multi-line design-token tuple; purpose is visible at the enclosing definition. | `flow-arrow-track: 13pt,` |
+| `presentation/defense.typ` | 57 | `8pt` | Named layout/design token | Member of a named multi-line design-token tuple; purpose is visible at the enclosing definition. | `hero-line-gap: 8pt,` |
+| `presentation/defense.typ` | 58 | `13pt` | Named layout/design token | Member of a named multi-line design-token tuple; purpose is visible at the enclosing definition. | `rule-gap: 13pt,` |
+| `presentation/defense.typ` | 59 | `13pt` | Named layout/design token | Member of a named multi-line design-token tuple; purpose is visible at the enclosing definition. | `footer-rule-gap: 13pt,` |
+| `presentation/defense.typ` | 60 | `39pt` | Named layout/design token | Member of a named multi-line design-token tuple; purpose is visible at the enclosing definition. | `flow-turn-row-height: 39pt,` |
 | `presentation/defense.typ` | 75 | `100%` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `block(above: spacing.hero-line-gap, below: spacing.hero-line-gap, width: 100%)[` |
 | `presentation/defense.typ` | 86 | `100%` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `block(width: 100%)[` |
 | `presentation/defense.typ` | 96 | `100%` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let rule() = line(length: 100%, stroke: rule-strokes.primary + muted)` |
