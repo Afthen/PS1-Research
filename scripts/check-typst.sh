@@ -5,6 +5,7 @@ set -euo pipefail
 repo_root="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 
 # The current workflow path filter watches this wrapper, not the audit generator; keep this file changed with audit-checker changes.
+# The numeric inventory is regenerated from the exact main-based source tree before PDF compilation.
 # Check source tooling and the committed numeric inventory before compiling.
 python3 - "$repo_root" <<'PY'
 from pathlib import Path
