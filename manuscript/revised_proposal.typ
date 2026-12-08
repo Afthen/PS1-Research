@@ -160,9 +160,8 @@
           row-gutter: row-gutter,
           inset: inset,
           align: align,
-          // The table's y=0 grid boundary is the actual top edge; it is not
-          // a separate row and therefore cannot detach from the header.
-          table.hline(y: 0, stroke: rule-stroke),
+          // Explicitly anchor the rule to the top of the first table row.
+          table.hline(y: 0, stroke: rule-stroke, position: top),
           table.header(
             repeat: false,
             ..header-cells,
@@ -291,9 +290,8 @@
         row-gutter: row-gutter,
         inset: inset,
         align: align,
-        // The table's y=0 grid boundary is the actual top edge; it is not
-        // a separate row and therefore cannot detach from the header.
-        table.hline(y: 0, stroke: rule-stroke),
+        // Explicitly anchor the rule to the top of the first table row.
+        table.hline(y: 0, stroke: rule-stroke, position: top),
         table.header(
           repeat: false,
           ..header-cells,
