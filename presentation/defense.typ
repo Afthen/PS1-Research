@@ -152,7 +152,12 @@
 #align(center)[
   #kicker("PROJECT STUDY 1  ·  9 DECEMBER 2026")
   #v(spacing.section)
-  #text(size: type-scale.hero, weight: "bold", fill: ink)[From waste cooking oil#linebreak()to measured shaft power]
+  #stack(
+    dir: ttb,
+    spacing: 8pt,
+    [#text(size: type-scale.hero, weight: "bold", fill: ink)[From waste cooking oil]],
+    [#text(size: type-scale.hero, weight: "bold", fill: ink)[to measured shaft power]],
+  )
   #v(spacing.large)
   #rule()
   #v(spacing.large)
