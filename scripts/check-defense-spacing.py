@@ -86,8 +86,8 @@ def report_gap(label: str, first: Line, second: Line,
 
 def check_page_geometry(pdf: Path) -> None:
     result = subprocess.run(["pdfinfo", str(pdf)], check=True, capture_output=True, text=True)
-    pages = re.search(r"^Pages:\\s+(\\d+)$", result.stdout, re.MULTILINE)
-    size = re.search(r"^Page size:\\s+([0-9.]+) x ([0-9.]+) pts$", result.stdout, re.MULTILINE)
+    pages = re.search(r"^Pages:\s+(\d+)$", result.stdout, re.MULTILINE)
+    size = re.search(r"^Page size:\s+([0-9.]+) x ([0-9.]+) pts$", result.stdout, re.MULTILINE)
     require(pages is not None and int(pages.group(1)) == 12, "defense deck must contain exactly 12 slides")
     require(size is not None, "PDF page dimensions could not be read")
     width, height = map(float, size.groups())
