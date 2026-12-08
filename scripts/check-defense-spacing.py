@@ -77,9 +77,9 @@ def pixel_bands(image: Image.Image, x0_pt: float, x1_pt: float, y0_px: int, y1_p
 
 def report_gap(label: str, first: Line, second: Line,
                first_band: tuple[int, int], second_band: tuple[int, int],
-               target_pt: float, tolerance_pt: float) -> None:
+               target_pt: float, tolerance_pt: float, scale: float = SCALE) -> None:
     pixels = second_band[0] - first_band[1] - 1
-    visible_pt = pixels / SCALE
+    visible_pt = pixels / scale
     bbox_gap = second.y0 - first.y1
     print(f"{label}: visible={visible_pt:.2f} pt ({pixels}px); PDF-text-box={bbox_gap:.2f} pt")
     require(
@@ -189,6 +189,39 @@ def check_math_size_matches_connected_text(pdf: Path) -> None:
     )
 
 
+def check_semantic_spacing_fixture(pdf: Path) -> None:
+    info = subprocess.run(["pdfinfo", str(pdf)], check=True, capture_output=True, text=True).stdout
+    pages = re.search(r"^Pages:\\s+(\\d+)$", info, re.MULTILINE)
+    require(pages is not None and int(pages.group(1)) == 2,
+            "semantic-spacing fixture must contain the measurement page and rendered-text page")
+    with tempfile.TemporaryDirectory(prefix="semantic-spacing-") as temp:
+        prefix = str(Path(temp) / "fixture")
+        subprocess.run(
+            ["pdftoppm", "-f", "2", "-l", "2", "-png", "-r", str(RULE_DPI), str(pdf), prefix],
+            check=True, capture_output=True,
+        )
+        image = Image.open(f"{prefix}-2.png").convert("L")
+        lines = page_lines(pdf, 2)
+        cases = (
+            ("PAIR-34-TO-21-FIRST", "PAIR-34-TO-21-SECOND", 21.0),
+            ("PAIR-21-TO-13-FIRST", "PAIR-21-TO-13-SECOND", 13.0),
+            ("PAIR-21-TO-21-FIRST", "PAIR-21-TO-21-SECOND", 13.0),
+        )
+        for first_prefix, second_prefix, target in cases:
+            first = find(lines, first_prefix)
+            second = find(lines, second_prefix)
+            report_gap(
+                f"Semantic text pair {first_prefix.removesuffix('-FIRST')} ",
+                first,
+                second,
+                line_ink_band(image, first, RULE_SCALE),
+                line_ink_band(image, second, RULE_SCALE),
+                target,
+                0.25,
+                RULE_SCALE,
+            )
+    print("Production semantic-object fixture: visible text margins collapse by max at 34→21, 21→13, and 21→21 pt.")
+
 def check_slide_six_content(pdf: Path) -> None:
     lines = page_lines(pdf, 6)
     content = " ".join(line.text for line in lines)
@@ -280,10 +313,13 @@ def line_ink_band(image: Image.Image, line: Line, scale: float = SCALE) -> tuple
 
 
 def main() -> None:
-    if len(sys.argv) != 2:
-        raise SystemExit("Usage: check-defense-spacing.py presentation.pdf")
+    if len(sys.argv) != 3:
+        raise SystemExit("Usage: check-defense-spacing.py presentation.pdf semantic-spacing-fixture.pdf")
     pdf = Path(sys.argv[1])
+    fixture_pdf = Path(sys.argv[2])
     require(pdf.is_file() and pdf.stat().st_size > 0, f"missing PDF: {pdf}")
+    require(fixture_pdf.is_file() and fixture_pdf.stat().st_size > 0, f"missing semantic-spacing fixture PDF: {fixture_pdf}")
+    check_semantic_spacing_fixture(fixture_pdf)
     check_page_geometry(pdf)
     check_type_scale(pdf)
     check_math_size_matches_connected_text(pdf)
