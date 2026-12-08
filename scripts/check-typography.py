@@ -393,17 +393,30 @@ def check_logo_masthead_alignment(pdf: Path):
     image_rects = [rect for image in page.get_images(full=True) for rect in page.get_image_rects(image[0])]
     require(len(image_rects) >= 2,
             f"cover must contain two independently placed logo images; found {len(image_rects)} image placements")
-    left_logos = [rect for rect in image_rects if rect.x1 <= masthead.x0]
-    right_logos = [rect for rect in image_rects if rect.x0 >= masthead.x1]
-    require(left_logos and right_logos,
-            "cover logo image placements must flank the masthead on both sides")
+    left_logos = [rect for rect in image_rects if (rect.x0 + rect.x1) / 2 < page.rect.width / 2]
+    right_logos = [rect for rect in image_rects if (rect.x0 + rect.x1) / 2 > page.rect.width / 2]
+    require(left_logos and right_logos, "cover logo image placements must flank the page-centered masthead")
+    pixmap = page.get_pixmap(matrix=fitz.Matrix(3, 3), alpha=False)
+    samples = pixmap.samples
+    channels = pixmap.n
     for name, candidates in (("EARIST", left_logos), ("PSME", right_logos)):
-        logo = max(candidates, key=lambda rect: rect.width * rect.height)
-        logo_center = (logo.y0 + logo.y1) / 2
+        frame = max(candidates, key=lambda rect: rect.width * rect.height)
+        x0 = max(0, int(frame.x0 * 3))
+        x1 = min(pixmap.width, int(frame.x1 * 3 + 0.999))
+        y0 = max(0, int(frame.y0 * 3))
+        y1 = min(pixmap.height, int(frame.y1 * 3 + 0.999))
+        visible = []
+        for y in range(y0, y1):
+            for x in range(x0, x1):
+                offset = (y * pixmap.width + x) * channels
+                if min(samples[offset], samples[offset + 1], samples[offset + 2]) < 245:
+                    visible.append((x, y))
+        require(len(visible) >= 50, f"{name} logo image frame contains no sufficiently visible mark")
+        visible_center = (min(y for _, y in visible) + max(y for _, y in visible) + 1) / 6
         require(
-            abs(logo_center - masthead_center) <= 2.5,
-            f"{name} logo frame is vertically misaligned with masthead: "
-            f"logo_center={logo_center:.2f} pt, masthead_center={masthead_center:.2f} pt",
+            abs(visible_center - masthead_center) <= 2.5,
+            f"{name} visible logo mark is vertically misaligned with masthead: "
+            f"visible_center={visible_center:.2f} pt, masthead_center={masthead_center:.2f} pt",
         )
     document.close()
 
