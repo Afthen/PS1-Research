@@ -197,7 +197,7 @@
   ],
   [
     #kicker("WHAT THIS STUDY WILL TEST")
-    #v(10pt)
+    #v(16pt)
     #text(size: 21pt, weight: "bold")[Measured raw-WCO atomizer-inlet temperature]
     #v(8pt)
     #body("↓\nDirect shaft-power-versus-load response")
