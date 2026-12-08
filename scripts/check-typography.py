@@ -558,13 +558,16 @@ def check_coursework_typography_contract(repo_root: Path):
     require("size: body-text-size" in gantt,
             "standalone Gantt template must inherit the shared body-text-size token")
     for token in (
-        "margin: page-margin",
-        "leading: body-leading",
-        "spacing: body-paragraph-spacing",
-        "first-line-indent: (amount: body-first-line-indent, all: true)",
-        "below: post-table-gap",
+        "margin: coursework-page-margin",
+        "leading: coursework-leading",
+        "spacing: coursework-spacing",
+        "first-line-indent: coursework-first-line-indent",
     ):
         require(token in generator, f"generated coursework preamble is missing shared token: {token}")
+    module = (repo_root / "manuscript/typography.typ").read_text(encoding="utf-8")
+    manuscript = (repo_root / "manuscript/revised_proposal.typ").read_text(encoding="utf-8")
+    require("#let post-table-gap = 2em" in module and "below: post-table-gap" in manuscript,
+            "the manuscript must retain its shared post-table spacing contract")
     require("body = chunk" in generator, "generated chapter text must not be wrapped in independent optical-metric overrides")
     require("small_o_width" not in generator and "capital_o_height" not in generator,
             "generated coursework must not derive replacement typography from ad-hoc glyph metrics")
