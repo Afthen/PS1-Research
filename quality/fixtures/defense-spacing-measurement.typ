@@ -1,11 +1,12 @@
-// Independent Typst-native regression for weak vertical-spacing collapse.
-// The pair is ordinary flow content: equal and unequal adjacent weak v()
-// elements must contribute one shared maximum, never an additive sum.
-#set page(width: 520pt, height: 360pt, margin: 24pt)
+// Regression for both weak-space composition and production semantic text objects.
+#set page(width: 520pt, height: 480pt, margin: 24pt, fill: black)
+#set text(font: "Arial", fill: white)
+
+#import "../../presentation/semantic-layout.typ": previous-fibonacci, semantic-object
 
 #let object(top, bottom) = [
   #v(top, weak: true)
-  #rect(width: 1pt, height: 10pt, fill: black)
+  #rect(width: 1pt, height: 10pt, fill: white)
   #v(bottom, weak: true)
 ]
 #let pair(first-top, first-bottom, second-top, second-bottom) = block(width: 100%)[
@@ -32,3 +33,20 @@
     - Both cases passed; adjacent weak vertical spaces compose by maximum, not addition.
   ]
 }
+
+#pagebreak()
+
+#let sample(label, size) = semantic-object(
+  text(size: size, weight: "bold", fill: white)[#label],
+  size,
+)
+
+// These are the actual production text objects, not a spacer-only surrogate.
+#sample("PAIR-34-TO-21-FIRST", 34pt)
+#sample("PAIR-34-TO-21-SECOND", 21pt)
+
+#sample("PAIR-21-TO-13-FIRST", 21pt)
+#sample("PAIR-21-TO-13-SECOND", 13pt)
+
+#sample("PAIR-21-TO-21-FIRST", 21pt)
+#sample("PAIR-21-TO-21-SECOND", 21pt)
