@@ -204,3 +204,5 @@
     #align(center)[#text(size: footnote-size)[Concept only; not to scale; candidate equipment and operating limits remain subject to verification and qualified review.]]
   ]
 }
+
+// Flow arrows reserve explicit clearance within the vertical process sequence.
