@@ -377,7 +377,7 @@ def main() -> None:
     paragraph_style_start = cover_source.find("#set par(", title_style_end)
     paragraph_style_end = cover_source.find(")", paragraph_style_start)
     title_content_start = cover_source.find("\n", paragraph_style_end) + 1 if paragraph_style_end >= 0 else -1
-    title_content_end = cover_source.find("\\n  ]", title_content_start) if title_content_start >= 0 else -1
+    title_content_end = cover_source.find("\n  ]", title_content_start) if title_content_start >= 0 else -1
     if min(title_block_start, title_style_end, paragraph_style_end, title_content_start, title_content_end) < 0:
         raise SystemExit("Could not derive the project title from the manuscript's paragraph-block cover title.")
     cover_blocks.insert(0, ("hyphenate: false", cover_source[title_content_start:title_content_end].strip()))
