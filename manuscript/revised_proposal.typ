@@ -85,6 +85,7 @@
   let header = positional.at(0)
   let data = positional.slice(1)
   assert(calc.rem(data.len(), column-count) == 0, message: "Measured table data cells must form complete rows.")
+  let row-count = calc.quo(data.len(), column-count)
 
   set par(justify: false, leading: 0.5em, spacing: 0.5em, first-line-indent: 0pt)
   let total-of = values => values.fold(values.at(0) * 0, (sum, value) => sum + value)
@@ -154,7 +155,11 @@
         row-gutter: row-gutter,
         inset: inset,
         align: align,
-        ..cells,
+        table.hline(y: 0, stroke: 0.8pt),
+        table.header(repeat: false, ..header-cells),
+        table.hline(y: 1, stroke: 0.8pt),
+        ..data,
+        table.hline(y: row-count + 1, stroke: 0.8pt),
       ),
       width: size.width,
     ).height
@@ -274,7 +279,11 @@
       row-gutter: row-gutter,
       inset: inset,
       align: align,
-      ..cells,
+      table.hline(y: 0, stroke: 0.8pt),
+      table.header(repeat: false, ..header-cells),
+      table.hline(y: 1, stroke: 0.8pt),
+      ..data,
+      table.hline(y: row-count + 1, stroke: 0.8pt),
     )
   })
 }
@@ -311,10 +320,13 @@
     column-gutter: 0.5em,
     row-gutter: 2pt,
     stroke: none,
+    table.hline(y: 0, stroke: 0.8pt),
     [#align(right)[#text(size: 12pt)[Barotilla,]]], [#align(left)[#text(size: 12pt)[Mark Neil C.]]],
+    table.hline(y: 1, stroke: 0.8pt),
     [#align(right)[#text(size: 12pt)[Dangka,]]], [#align(left)[#text(size: 12pt)[Iman E.]]],
     [#align(right)[#text(size: 12pt)[Enriquez,]]], [#align(left)[#text(size: 12pt)[Ernest Jan G.]]],
     [#align(right)[#text(size: 12pt)[Malgapo,]]], [#align(left)[#text(size: 12pt)[Mark Justin]]],
+    table.hline(y: 4, stroke: 0.8pt),
   )
   #v(16mm)
   #text(size: 12pt)[December 2026]
