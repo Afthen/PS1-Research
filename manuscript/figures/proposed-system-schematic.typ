@@ -221,7 +221,7 @@
 
 // Layout invariants:
 // - Stage and plane titles clear their panel strokes through explicit top insets.
-// - Section-heading components reserve measured below-space from the same glyph
-//   envelope and rule width.
+// - Section-heading components reserve a strong, measured below-space from the
+//   same glyph envelope and two rule widths; weak/collapsible spacing is forbidden.
 // - Fixed-height arrow rows and one shared optical offset keep each connector
 //   clear of both adjacent stage borders.
