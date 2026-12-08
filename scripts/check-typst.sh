@@ -155,7 +155,7 @@ for required in \
   quality/fixtures/typography-logo-negative.pdf \
   quality/fixtures/typography-text-overlap-negative.pdf \
   quality/fixtures/defense-spacing-measurement.pdf; do
-  # This fixture executes measure()-based equal/unequal neighboring-margin assertions during Typst compilation.
+  # This fixture executes measure()-based equal/unequal weak-margin assertions during Typst compilation.
   test -s "$output_root/$required" || { echo "::error::Missing or empty required build output: $required"; exit 1; }
 done
 
