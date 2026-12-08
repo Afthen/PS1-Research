@@ -403,7 +403,7 @@ def check_shared_table_source(source: Path, module: Path):
             and "y: header-row-index, position: bottom" in module_text
             and "y: final-row-index, position: bottom" in module_text,
             "the three rules must be top/header-bottom/final-row-bottom")
-    require("table.hline(y:" not in module_text,
+    require("y: 0," not in module_text and "y: 1," not in module_text,
             "table rule placement must use named semantic row indices, not literal row coordinates")
 
 
