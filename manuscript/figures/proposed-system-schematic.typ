@@ -55,15 +55,15 @@
       gutter: if compact { 0pt } else { 1pt },
       stage(1, [WCO conditioning], [One traceable batch; characterize, dewater, homogenize, and store], compact: compact),
       flow-arrow,
-      stage(2, [Preheat and fuel delivery], [Condition to each test temperature; pump, meter, and verify WCO mass flow]), compact: compact),
+      stage(2, [Preheat and fuel delivery], [Condition to each test temperature; pump, meter, and verify WCO mass flow], compact: compact),
       flow-arrow,
-      stage(3, [Burner and atomizer], [Atomize WCO with controlled combustion air; monitor flame and fuel stability]), compact: compact),
+      stage(3, [Burner and atomizer], [Atomize WCO with controlled combustion air; monitor flame and fuel stability], compact: compact),
       flow-arrow,
-      stage(4, [Boiler / steam generator], [Feedwater enters; steam state and flow are measured; flue gas exits]), compact: compact),
+      stage(4, [Boiler / steam generator], [Feedwater enters; steam state and flow are measured; flue gas exits], compact: compact),
       flow-arrow,
-      stage(5, [Steam expander], [Candidate equipment only; verify inlet state and exhaust conditions]), compact: compact),
+      stage(5, [Steam expander], [Candidate equipment only; verify inlet state and exhaust conditions], compact: compact),
       flow-arrow,
-      stage(6, [Brake / dynamometer], [Apply load; measure shaft torque and rotational speed directly]), compact: compact),
+      stage(6, [Brake / dynamometer], [Apply load; measure shaft torque and rotational speed directly], compact: compact),
     )
 
     #section-title([PROCESS AND SUPPORTING STREAMS], compact: compact)
