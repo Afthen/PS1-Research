@@ -156,12 +156,15 @@
         columns: columns-for(candidate),
         stroke: stroke,
         column-gutter: column-gutter,
-        row-gutter: row-gutter,
+        row-gutter: (0pt,) + range(0, row-count + 1).map(_ => row-gutter),
         inset: inset,
         align: align,
         table.header(
           repeat: false,
-          table.hline(y: 0, stroke: rule-stroke),
+          // A zero-height sentinel row internalizes the top rule so it cannot
+          // be redrawn at continuation-page boundaries.
+          table.cell(colspan: column-count, stroke: none, fill: none, inset: 0pt)[],
+          table.hline(y: 1, stroke: rule-stroke),
           ..header-cells,
           table.hline(stroke: rule-stroke, position: bottom),
         ),
@@ -284,12 +287,15 @@
       columns: columns-for(selected.weights),
       stroke: stroke,
       column-gutter: column-gutter,
-      row-gutter: row-gutter,
+      row-gutter: (0pt,) + range(0, row-count + 1).map(_ => row-gutter),
       inset: inset,
       align: align,
       table.header(
         repeat: false,
-        table.hline(y: 0, stroke: rule-stroke),
+        // A zero-height sentinel row internalizes the top rule so it cannot
+        // be redrawn at continuation-page boundaries.
+        table.cell(colspan: column-count, stroke: none, fill: none, inset: 0pt)[],
+        table.hline(y: 1, stroke: rule-stroke),
         ..header-cells,
         table.hline(stroke: rule-stroke, position: bottom),
       ),
