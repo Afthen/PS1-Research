@@ -50,7 +50,7 @@ fi
 # All semantic gaps use weak Typst vertical spacing so adjacent clearances collapse by maximum.
 # Divider/footer rules are stroke-aware; the footer uses a 13 pt upper and 5 pt lower layout clearance.
 # The fixture checks equal/unequal block margins, 21 pt hero spacing, mixed text-role collapse, and footer/divider strokes.
-# The 13 pt body role uses its preceding 8 pt Fibonacci step for internal line leading.
+# The 13 pt body role uses its two-step 5 pt Fibonacci text gap for internal line leading.
 
 python3 "$repo_root/scripts/generate-coursework.py" --source "$repo_root/manuscript/revised_proposal.typ" --gantt-template "$repo_root/coursework/gantt.typ" --activity3-template "$repo_root/coursework/templates/activity-3-prototype-validation.md.in" --schedule "$repo_root/coursework/schedule.json" --research-contract "$repo_root/research/research-contract.typ" --output-dir "$repo_root/build/coursework"
 
