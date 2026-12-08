@@ -129,10 +129,18 @@ def check_type_scale(pdf: Path) -> None:
     print(f"PDF font-size roles: {sorted(required)} pt; additional extracted sizes: {sorted(observed - required)}")
 
 
-def matching_text_size(spans, phrase: str) -> float:
-    matches = [span["size"] for value, span in spans if phrase.casefold() in value.casefold()]
-    require(bool(matches), f"could not locate PDF text used to pair with equation: {phrase!r}")
-    return round(matches[0], 1)
+def matching_line_size(pdf: Path, page_number: int, prefix: str) -> float:
+    line = find(page_lines(pdf, page_number), prefix)
+    spans = pdf_page_spans(pdf, page_number)
+    matching = []
+    for _, span in spans:
+        x0, y0, x1, y1 = span["bbox"]
+        if min(y1, line.y1) - max(y0, line.y0) > 0.5:
+            matching.append(round(span["size"], 1))
+    require(bool(matching), f"could not map PDF line to text spans for equation pairing: {prefix!r}")
+    sizes = set(matching)
+    require(len(sizes) == 1, f"connected text line has mixed PDF font sizes: {prefix!r}: {sorted(sizes)}")
+    return matching[0]
 
 
 def check_math_size_matches_connected_text(pdf: Path) -> None:
@@ -144,8 +152,8 @@ def check_math_size_matches_connected_text(pdf: Path) -> None:
         if "math" in span.get("font", "").casefold()
     ]
     require(bool(math9), "slide 9 New Computer Modern Math glyphs were not found in PDF font spans")
-    title_size = matching_text_size(page9, "Measure torque and speed at the shaft.")
-    support_size = matching_text_size(page9, "Measure force at a verified perpendicular arm")
+    title_size = matching_line_size(pdf, 9, "Measure torque and speed at the shaft.")
+    support_size = matching_line_size(pdf, 9, "Measure force at")
     math_sizes9 = {size for _, size in math9}
     require(
         title_size in math_sizes9,
@@ -164,7 +172,7 @@ def check_math_size_matches_connected_text(pdf: Path) -> None:
         if "math" in span.get("font", "").casefold()
     ]
     require(bool(math12), "slide 12 New Computer Modern Math glyphs were not found in PDF font spans")
-    title12_size = matching_text_size(page12, "Count every input once. Compare synchronized output.")
+    title12_size = matching_line_size(pdf, 12, "Count every input once. Compare synchronized output.")
     math_sizes12 = {size for _, size in math12}
     require(
         title12_size in math_sizes12,
