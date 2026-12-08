@@ -56,6 +56,7 @@
 #set list(marker: "–", indent: list-indent, body-indent: list-body-indent)
 #set enum(numbering: "1.", indent: list-indent, body-indent: list-body-indent)
 
+// BEGIN COURSEWORK COVER EXTRACTION
 #align(center)[
   #v(cover-top-space)
   #set par(first-line-indent: no-first-line-indent)
@@ -140,6 +141,7 @@
   #text(size: body-text-size)[December 2026]
 ]
 #pagebreak()
+// END COURSEWORK COVER EXTRACTION
 #set page(numbering: "i", footer: context align(center)[#text(size: body-text-size)[#counter(page).display("i")]])
 #counter(page).update(1)
 
