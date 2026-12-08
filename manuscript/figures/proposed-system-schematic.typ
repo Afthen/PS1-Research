@@ -95,9 +95,9 @@
     #box(width: 100%, inset: 7pt, stroke: 0.8pt)[
       #text(size: 10pt, weight: "bold")[SYSTEM-INPUT-TO-SHAFT ENERGY BOUNDARY]
       #v(5pt)
-      Inputs: WCO fuel-energy rate + auxiliary real power ($P_"aux"$) + external heat, when supplied ($Q_"ext"$).
+      Inputs: WCO chemical-energy rate + auxiliary real electrical power ($P_"aux"$) + optional measured external thermal input ($Q_"ext"$).
       #v(5pt)
-      Output: measured net shaft power ($P_b$); count each input once.
+      Output: directly measured net shaft power ($P_b$); count each input once.
     ]
 
     #v(4pt)
