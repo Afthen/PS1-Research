@@ -1,11 +1,8 @@
 // Shared Typst-native table contract for the manuscript and source-derived coursework.
-// All manuscript data tables use this component so rule placement and cell geometry
-// cannot drift between individual tables.
-//
-// The supplied header is converted into an ordinary first row, not Typst's
-// repeating table.header element. Three rules are attached to cell edges by
-// semantic row index: top and bottom of row zero, and bottom of the final row.
-// Column spacing is cell inset, keeping the rules continuous across columns.
+// The header is a single non-repeating table.header row. Its top and bottom
+// rules live inside that row, so they are emitted once. The final rule is a
+// separate block after the breakable table, so it is emitted only after the
+// final continuation fragment. No per-fragment row strokes are used.
 
 #let table-default-column-gutter = 1em
 #let table-default-row-gutter = 0.5em
@@ -30,21 +27,13 @@
   let header-cells = if header.has("children") { header.children } else { () }
   assert(header-cells.len() == column-count, message: "Measured table header must contain one cell per column.")
 
-  let row-count = calc.floor(data.len() / column-count) + 1
-  let header-row-index = 0
-  let final-row-index = row-count - 1
   let cap-height = measure({ set text(top-edge: "bounds", bottom-edge: "bounds"); [M] }).height
   let rule-stroke = cap-height * float(sys.inputs.at("table-rule-stem-ratio"))
   let header-vertical-inset = cap-height * 2
   let horizontal-inset = column-gutter / 2
-  let row-stroke = (x, y) => (
-    top: if y == header-row-index { rule-stroke } else { none },
-    bottom: if y == header-row-index or y == final-row-index { rule-stroke } else { none },
-  )
-
   let header-row = header-cells.map(cell => table.cell(
-    inset: (x: horizontal-inset, top: header-vertical-inset, bottom: header-vertical-inset),
-  )[#text(weight: "bold")[#cell]])
+    inset: (x: horizontal-inset),
+  )[#v(header-vertical-inset) #text(weight: "bold")[#cell] #v(header-vertical-inset)])
   let data-cells = data.map(cell => table.cell(
     inset: (x: horizontal-inset, y: table-data-vertical-inset),
   )[#cell])
@@ -56,14 +45,22 @@
     first-line-indent: 0pt,
   )
 
-  table(
-    columns: if column-widths == auto { column-count } else { column-widths },
-    stroke: row-stroke,
-    column-gutter: 0pt,
-    row-gutter: row-gutter,
-    inset: 0pt,
-    align: align,
-    ..header-row,
-    ..data-cells,
-  )
+  block(width: 100%, breakable: true)[
+    #table(
+      columns: if column-widths == auto { column-count } else { column-widths },
+      stroke: none,
+      column-gutter: 0pt,
+      row-gutter: row-gutter,
+      inset: 0pt,
+      align: align,
+      table.header(
+        repeat: false,
+        table.hline(stroke: rule-stroke),
+        ..header-row,
+        table.hline(y: 0, position: bottom, stroke: rule-stroke),
+      ),
+      ..data-cells,
+    )
+    #line(length: 100%, stroke: rule-stroke)
+  ]
 }
