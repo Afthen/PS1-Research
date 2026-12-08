@@ -47,7 +47,6 @@
   body-paragraph: 16pt,
   flow-stage: 17.5pt,
   flow-arrow-track: 13pt,
-  flow-turn-optical-y: -4.7pt,
   line: 10.5pt,
   columns: 13pt,
   flow: 13pt,
@@ -168,13 +167,14 @@
   // Reserve a real inter-row track; center the turn on the third stage column.
   #align(center + horizon)[
     #grid(
-      columns: (1fr, auto, 1fr, auto, 1fr),
+      // Match the exact column and gutter geometry of the two flow rows.
+      columns: (1fr, spacing.flow-arrow-track, 1fr, spacing.flow-arrow-track, 1fr),
       gutter: spacing.flow,
       [],
       [],
       [],
       [],
-      align(center + horizon)[#move(dy: spacing.flow-turn-optical-y)[#text(size: type-scale.symbol, weight: "bold")[↓]]],
+      align(center + horizon)[#text(size: type-scale.symbol, weight: "bold")[↓]],
     )
   ]
 ]
