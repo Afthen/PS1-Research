@@ -54,7 +54,8 @@
   columns: 13pt,
   flow: 13pt,
   flow-arrow-track: 13pt,
-  flow-turn-optical-y: -4.7pt,
+  // The 21 pt semantic arrow's visible ink was 10.44 pt above the gap midpoint; offset it by the measured correction from the prior -4.7 pt setting.
+  flow-turn-optical-y: 5.74pt,
   flow-turn-row-height: 39pt,
 )
 #set par(leading: spacing.line, spacing: spacing.zero)
