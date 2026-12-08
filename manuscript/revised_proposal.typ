@@ -119,7 +119,8 @@
   // their outer whitespace while preserving the full visible mark.
   #context {
     // Four equal-height line boxes guarantee a fixed four-line masthead.
-    // Each line is one typographic unit; there are no paragraph breaks or gaps.
+    // Disable smart quotes to preserve the supplied punctuation.
+    set smartquote(enabled: false)
     let school-masthead = grid(
       columns: 1,
       rows: (14pt, 14pt, 14pt, 14pt),
