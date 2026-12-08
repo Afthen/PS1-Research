@@ -47,6 +47,8 @@
 #let energy-title-gap = 5pt
 #let energy-detail-gap = compact => if compact { 4pt } else { 5pt }
 #let footnote-gap = 2pt
+#let landscape-arrow-track = 8pt
+#let landscape-grid-gutter = 2pt
 
 #let stage = (number, title, detail, compact: false) => context {
   let cap-height = measure({ set text(size: stage-title-size, top-edge: "bounds", bottom-edge: "bounds"); [M] }).height
@@ -150,8 +152,8 @@
 
     #if landscape [
       #grid(
-        columns: (1fr, 8pt, 1fr, 8pt, 1fr, 8pt, 1fr, 8pt, 1fr, 8pt, 1fr),
-        gutter: 2pt,
+        columns: (1fr, landscape-arrow-track, 1fr, landscape-arrow-track, 1fr, landscape-arrow-track, 1fr, landscape-arrow-track, 1fr, landscape-arrow-track, 1fr),
+        gutter: landscape-grid-gutter,
         stage(1, [WCO conditioning], [Characterize, dewater, homogenize, and store one traceable batch], compact: true),
         align(center + horizon)[→],
         stage(2, [Preheat and delivery], [Set treatment temperature; meter and verify WCO mass flow], compact: true),
