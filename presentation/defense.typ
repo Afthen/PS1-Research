@@ -200,24 +200,28 @@
   type-scale.card-title,
   type-scale.supporting,
 )
-#let flow-turn() = block(
-  width: 100%,
-  height: spacing.flow-turn-row-height,
-)[
-  // Reserve a real inter-row track; center the turn on the third stage column.
-  #align(center + horizon)[
-    #grid(
-      // Match the exact column and gutter geometry of the two flow rows.
-      columns: (1fr, spacing.flow-arrow-track, 1fr, spacing.flow-arrow-track, 1fr),
-      gutter: spacing.flow,
-      [],
-      [],
-      [],
-      [],
-      align(center + horizon)[#move(dy: spacing.flow-turn-optical-y)[#semantic-object(text(size: type-scale.symbol, weight: "bold")[↓], type-scale.symbol)]],
-    )
+#let flow-turn() = {
+  v(previous-fibonacci(type-scale.symbol), weak: true)
+  block(
+    width: 100%,
+    height: spacing.flow-turn-row-height,
+  )[
+    // Reserve a real inter-row track; center the turn on the third stage column.
+    #align(center + horizon)[
+      #grid(
+        // Match the exact column and gutter geometry of the two flow rows.
+        columns: (1fr, spacing.flow-arrow-track, 1fr, spacing.flow-arrow-track, 1fr),
+        gutter: spacing.flow,
+        [],
+        [],
+        [],
+        [],
+        align(center + horizon)[#move(dy: spacing.flow-turn-optical-y)[#semantic-object(text(size: type-scale.symbol, weight: "bold")[↓], type-scale.symbol)]],
+      )
+    ]
   ]
-]
+  v(previous-fibonacci(type-scale.symbol), weak: true)
+}
 
 // 01 — 0:15 — IMAN
 #title-slide([
