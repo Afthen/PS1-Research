@@ -71,7 +71,7 @@
   ]
 }
 
-#let flow-arrow = box(width: 100%, height: flow-arrow-height)[
+#let flow-arrow = block(width: 100%, height: flow-arrow-height)[
   #set par(leading: zero-spacing, spacing: zero-spacing)
   #align(center + horizon)[#text(size: flow-arrow-size, top-edge: "bounds", bottom-edge: "bounds")[↓]]
 ]
