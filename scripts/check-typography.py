@@ -223,23 +223,27 @@ def check_caption_footer_clearance(page: ET.Element, label: str):
         ),
         None,
     )
+    page_width = float(page.attrib["width"])
+    page_height = float(page.attrib["height"])
     footer_lines = [
-        line_geometry(line)
+        (text_of_line(line), line_geometry(line))
         for line in descendants(page, "line")
-        if text_of_line(line).startswith("Page ") or text_of_line(line).isdigit()
+        if (text_of_line(line).startswith("Page ") or text_of_line(line).isdigit())
+        and line_geometry(line)[1] >= page_height - 45
+        and abs((line_geometry(line)[0] + line_geometry(line)[2]) / 2 - page_width / 2) <= 40
     ]
     caption_lines = [
-        line_geometry(line)
+        (text_of_line(line), line_geometry(line))
         for line in descendants(caption_block, "line")
         if text_of_line(line)
     ] if caption_block is not None else []
     require(
         bool(caption_lines) and bool(footer_lines)
-        and caption_lines[-1][3] + 3 <= footer_lines[0][1],
-        f"{label} Figure 1 caption collides with the page-number footer: " 
-        f"caption-bottom={caption_lines[-1][3]:.2f} pt, " 
-        f"footer-top={footer_lines[0][1]:.2f} pt, " 
-        f"clearance={footer_lines[0][1] - caption_lines[-1][3]:.2f} pt",
+        and caption_lines[-1][1][3] + 3 <= footer_lines[0][1][1],
+        f"{label} Figure 1 caption collides with the page-number footer: "
+        f"caption={caption_lines[-1][0]!r} bottom={caption_lines[-1][1][3]:.2f} pt; "
+        f"footer={footer_lines[0][0]!r} top={footer_lines[0][1][1]:.2f} pt; "
+        f"clearance={footer_lines[0][1][1] - caption_lines[-1][1][3]:.2f} pt",
     )
 
 
