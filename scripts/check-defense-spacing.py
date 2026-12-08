@@ -58,16 +58,20 @@ def find(lines: list[Line], prefix: str) -> Line:
 def ink_rows(image: Image.Image, line: Line) -> tuple[int, int]:
     x0 = max(0, int((line.x0 - 2) * SCALE))
     x1 = min(image.width, int((line.x1 + 2) * SCALE) + 1)
-    y0 = max(0, int((line.y0 - 8) * SCALE))
-    y1 = min(image.height, int((line.y1 + 8) * SCALE) + 1)
-    crop = image.crop((x0, y0, x1, y1)).convert("L")
+    crop = image.crop((x0, 0, x1, image.height)).convert("L")
     active = [
         y for y in range(crop.height)
         if any(crop.getpixel((x, y)) >= INK_THRESHOLD for x in range(crop.width))
     ]
-    require(bool(active), f"no rasterized ink found for {line.text!r}")
-    return y0 + active[0], y0 + active[-1]
-
+    groups: list[list[int]] = []
+    for y in active:
+        if not groups or y > groups[-1][-1] + 1:
+            groups.append([y])
+        else:
+            groups[-1].append(y)
+    expected = line.y0 * SCALE
+    selected = min(groups, key=lambda group: abs((group[0] + group[-1]) / 2 - expected))
+    return selected[0], selected[-1]
 
 def report_gap(label: str, image: Image.Image, first: Line, second: Line, target_pt: float, tolerance_pt: float) -> None:
     a0, a1 = ink_rows(image, first)
