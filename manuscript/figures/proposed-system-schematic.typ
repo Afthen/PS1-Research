@@ -109,6 +109,6 @@
 
     #v(4pt)
     #align(center)[#text(size: 8pt)[Concept only; not to scale; candidate equipment and operating limits remain subject to verification and qualified review.]]
-    #v(if compact { 0pt } else { 6pt })
+    #v(if compact { 0pt } else { 3pt })
   ]
 }
