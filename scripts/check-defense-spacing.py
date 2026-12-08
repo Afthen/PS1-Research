@@ -13,7 +13,7 @@ from pathlib import Path
 
 from PIL import Image
 
-DPI = 150
+DPI = 300
 SCALE = DPI / 72
 INK_THRESHOLD = 80
 
@@ -130,8 +130,8 @@ def check_rule_element_gap(pdf: Path, image: Image.Image) -> None:
     lower_gap = (below_band[0] - rule_bottom - 1) / SCALE
     print(f"Divider row band: {rule_top}–{rule_bottom}px; nearest upper glyph={above_line.text!r} {above_band}; lower glyph={below_line.text!r} {below_band}")
     print(f"Divider element: upper visible clearance={upper_gap:.2f} pt; lower visible clearance={lower_gap:.2f} pt")
-    require(abs(upper_gap - 13.0) <= 1.5, f"divider upper visible clearance {upper_gap:.2f} pt is not 13 ± 1.5 pt")
-    require(abs(lower_gap - 13.0) <= 1.5, f"divider lower visible clearance {lower_gap:.2f} pt is not 13 ± 1.5 pt")
+    require(abs(upper_gap - 13.0) <= 0.5, f"divider upper visible clearance {upper_gap:.2f} pt is not 13 ± 0.5 pt")
+    require(abs(lower_gap - 21.0) <= 0.5, f"divider lower visible clearance {lower_gap:.2f} pt is not 21 ± 0.5 pt")
 
 
 def next_line_in_column(lines: list[Line], current: Line) -> Line:
@@ -172,7 +172,7 @@ def main() -> None:
         hero_first = find(p1, "From waste cooking oil")
         hero_second = find(p1, "to measured shaft power")
         report_gap("Hero title line", hero_first, hero_second,
-                   line_ink_band(slide1, hero_first), line_ink_band(slide1, hero_second), 8.0, 1.0)
+                   line_ink_band(slide1, hero_first), line_ink_band(slide1, hero_second), 55.0, 0.5)
 
         slide2_prefix = str(Path(temp) / "slide2")
         subprocess.run(
@@ -202,24 +202,24 @@ def main() -> None:
         body4 = find(p4, "Studies address waste-oil variability")
         body4_next = next_line_in_column(p4, body4)
         report_gap("Body line", body4, body4_next,
-                   line_ink_band(slide4, body4), line_ink_band(slide4, body4_next), 8.0, 1.0)
+                   line_ink_band(slide4, body4), line_ink_band(slide4, body4_next), 13.0, 0.5)
         report_gap("Kicker to card title", kicker4, title4,
-                   line_ink_band(slide4, kicker4), line_ink_band(slide4, title4), 13.0, 1.5)
+                   line_ink_band(slide4, kicker4), line_ink_band(slide4, title4), 21.0, 0.5)
         report_gap("Card title to body", title4, body4,
-                   line_ink_band(slide4, title4), line_ink_band(slide4, body4), 13.0, 1.5)
+                   line_ink_band(slide4, title4), line_ink_band(slide4, body4), 21.0, 0.5)
 
         flow_title = find(p5, "WCO temperature")
         flow_detail = find(p5, "Measured before atomizer")
         report_gap("Flow title to detail", flow_title, flow_detail,
-                   line_ink_band(slide5, flow_title), line_ink_band(slide5, flow_detail), 13.0, 1.5)
+                   line_ink_band(slide5, flow_title), line_ink_band(slide5, flow_detail), 21.0, 0.5)
 
         paragraph1 = find(p11, "Measure fuel mass flow")
         paragraph2 = find(p11, "Synchronize torque")
         paragraph3 = find(p11, "A new independent run")
         report_gap("Paragraph separation", paragraph1, paragraph2,
-                   line_ink_band(slide11, paragraph1), line_ink_band(slide11, paragraph2), 13.0, 1.5)
+                   line_ink_band(slide11, paragraph1), line_ink_band(slide11, paragraph2), 13.0, 0.5)
         report_gap("Paragraph separation 2", paragraph2, paragraph3,
-                   line_ink_band(slide11, paragraph2), line_ink_band(slide11, paragraph3), 13.0, 1.5)
+                   line_ink_band(slide11, paragraph2), line_ink_band(slide11, paragraph3), 13.0, 0.5)
 
         down = find(p5, "↓")
         top = find(p5, "Delivery + spray")
