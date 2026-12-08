@@ -155,11 +155,14 @@
         row-gutter: row-gutter,
         inset: inset,
         align: align,
-        table.hline(y: 0, stroke: 0.8pt),
-        table.header(repeat: false, ..header-cells),
-        table.hline(y: 1, stroke: 0.8pt),
+        table.header(
+          repeat: false,
+          table.hline(stroke: 0.8pt),
+          ..header-cells,
+          table.hline(stroke: 0.8pt),
+        ),
         ..data,
-        table.hline(y: row-count + 1, stroke: 0.8pt),
+        table.footer(repeat: false, table.hline(stroke: 0.8pt)),
       ),
       width: size.width,
     ).height
@@ -279,11 +282,14 @@
       row-gutter: row-gutter,
       inset: inset,
       align: align,
-      table.hline(y: 0, stroke: 0.8pt),
-      table.header(repeat: false, ..header-cells),
-      table.hline(y: 1, stroke: 0.8pt),
+      table.header(
+        repeat: false,
+        table.hline(stroke: 0.8pt),
+        ..header-cells,
+        table.hline(stroke: 0.8pt),
+      ),
       ..data,
-      table.hline(y: row-count + 1, stroke: 0.8pt),
+      table.footer(repeat: false, table.hline(stroke: 0.8pt)),
     )
   })
 }
