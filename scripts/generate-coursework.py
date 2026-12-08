@@ -334,26 +334,33 @@ def main() -> None:
     for stale_source in args.output_dir.glob("*.typ"):
         stale_source.unlink()
 
-    preamble = '''// Generated classroom document layout.
+    preamble = '''// Generated source-linked classroom document layout.
+#import "/manuscript/typography.typ": *
 #import "../../research/research-contract.typ": *
 #set page(
   paper: "a4",
-  margin: 18mm,
+  margin: page-margin,
   numbering: "1",
   footer: context align(center)[#text(size: body-text-size)[Page #counter(page).display("1")]],
 )
 #set text(font: "Arial", size: body-text-size, lang: "en", hyphenate: false, top-edge: "ascender", bottom-edge: "descender")
+#set par(justify: true, leading: body-leading, spacing: body-paragraph-spacing, first-line-indent: (amount: body-first-line-indent, all: true))
 #show math.equation: set text(font: "New Computer Modern Math", size: body-text-size)
 #show math.frac: it => math.display(it)
-#set par(justify: false, leading: 0.12em, spacing: 0.45em, first-line-indent: 1em)
+#show heading: set par(first-line-indent: no-first-line-indent)
+#show heading: set block(above: heading-block-above, below: heading-block-below)
+#show heading.where(level: 1): set block(above: heading-block-above, below: chapter-heading-block-below)
 #set heading(numbering: none)
+#show figure.where(kind: table): set block(above: table-figure-above, breakable: true, below: post-table-gap)
+#show figure.where(kind: image): set block(below: figure-caption-below)
+#show figure.caption: set par(first-line-indent: no-first-line-indent)
 #show heading.where(level: 1): set text(size: body-text-size, weight: "bold")
 #show heading.where(level: 2): set text(size: body-text-size, weight: "bold")
 #show heading.where(level: 3): set text(size: body-text-size, weight: "bold", style: "italic")
-#set table(stroke: none, column-gutter: 1em, row-gutter: 1em, inset: (x: 2pt, y: 1pt), align: left)
+#set table(stroke: none, column-gutter: table-default-column-gutter, row-gutter: table-default-row-gutter, inset: (x: no-table-cell-inset, y: no-table-cell-inset), align: left)
 #set table.cell(breakable: false)
-#set list(marker: "–", indent: 1.2em, body-indent: 0.45em)
-#set enum(numbering: "1.")
+#set list(marker: "–", indent: list-indent, body-indent: list-body-indent)
+#set enum(numbering: "1.", indent: list-indent, body-indent: list-body-indent)
 '''
     cover_match = re.search(r"#align\(center\)\[\s*#v\(18mm\)", source[:chapter_i])
     cover_start = cover_match.start() if cover_match else -1
