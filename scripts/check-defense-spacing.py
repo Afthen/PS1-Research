@@ -173,8 +173,6 @@ def check_math_size_matches_connected_text(pdf: Path) -> None:
     # the page contains both sizes somewhere, which could allow swapped formulas.
     equations9 = math_lines(pdf, 9)
     require(len(equations9) == 2, f"slide 9 must contain exactly two math lines; found {len(equations9)}")
-    slide9_lines = page_lines(pdf, 9)
-    print("Slide 9 extracted text lines:", [line.text for line in slide9_lines])
     title_size = matching_line_size(pdf, 9, "Measure torque and speed at the shaft.")
     support_size = matching_line_size(pdf, 9, "Measure force at")
     primary_math_size = equations9[0][1]
