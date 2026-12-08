@@ -109,8 +109,9 @@
 #set list(marker: "–", indent: 2em, body-indent: 0.5em)
 #set enum(numbering: "1.", indent: 2em, body-indent: 0.5em)
 
-#align(center)[#set par(first-line-indent: 0pt)
+#align(center)[
   #v(18mm)
+  #set par(first-line-indent: 0pt)
   // The title-page masthead and long title contain explicit stacked lines;
   // use a 1 em baseline gap here to prevent the font's multi-line boxes colliding.
   #set par(leading: 1em)
