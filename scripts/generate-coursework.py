@@ -286,9 +286,9 @@ def main() -> None:
         return
 
     source = args.source.read_text(encoding="utf-8")
-    optimizer_start = unique_index(source, "#let cell-tokens(", "cell token measurement helper and measured-table optimizer")
-    optimizer_end = unique_index(source, "#set list(", "post-optimizer list configuration")
-    optimizer_definition = source[optimizer_start:optimizer_end].strip()
+    helper_start = unique_index(source, "#let measured-table(", "shared measured-table helper")
+    helper_end = unique_index(source, "#set list(", "post-helper list configuration")
+    helper_definition = source[helper_start:helper_end].strip()
 
 
     chapter_i = unique_index(source, "#align(center)[#heading(level: 1, numbering: none)[CHAPTER I:", "Chapter I")
@@ -391,15 +391,13 @@ def main() -> None:
         activity_preamble + render_activity3(args.activity3_template, facts), encoding="utf-8"
     )
     (args.output_dir / "activity-4-frameworks.typ").write_text(
-        section_preamble + optimizer_definition + "\n\n" + chunks["activity-4-frameworks"] + "\n",
+        section_preamble + helper_definition + "\n\n" + chunks["activity-4-frameworks"] + "\n",
         encoding="utf-8",
     )
 
     for name in ("chapter-i", "chapter-ii", "chapter-iii"):
         chunk = chunks[name]
-        chapter_optimizer = optimizer_definition.replace("#let cell-tokens(", "let cell-tokens(", 1).replace("#let measured-table(", "let measured-table(", 1)
         body = f'''#context {{
-{chapter_optimizer}
   let small_o_width = measure(text()[o]).width
   let small_o_height = measure({{ set text(top-edge: "bounds", bottom-edge: "bounds"); [o] }}).height
   let capital_o_height = measure({{ set text(top-edge: "bounds", bottom-edge: "bounds"); [O] }}).height
@@ -415,7 +413,7 @@ def main() -> None:
 {chunk}
   ]
 }}'''
-        (args.output_dir / f"{name}.typ").write_text(chapter_preamble + body, encoding="utf-8")
+        (args.output_dir / f"{name}.typ").write_text(chapter_preamble + helper_definition + "\n\n" + body, encoding="utf-8")
 
     expected_typst = {
         "activity-1-gantt", "activity-2-leader-members", "activity-3-answers",
