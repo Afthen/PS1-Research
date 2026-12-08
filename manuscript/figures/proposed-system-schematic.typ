@@ -2,9 +2,9 @@
 // All labels, boundaries, process links, measurement planes, and equations are
 // composed as Typst content; no external SVG or raster diagram is required.
 
-#let stage = (number, title, detail) => box(
+#let stage = (number, title, detail, compact: false) => box(
   width: 100%,
-  inset: (x: 7pt, y: 3pt),
+  inset: (x: 7pt, y: if compact { 3pt } else { 5pt }),
   stroke: 0.8pt,
 )[
   #align(center)[
@@ -18,9 +18,9 @@
 
 #let flow-arrow = align(center)[#text(size: 15pt)[↓]]
 
-#let plane = (title, detail) => box(
+#let plane = (title, detail, compact: false) => box(
   width: 100%,
-  inset: (x: 6pt, y: 4pt),
+  inset: (x: 6pt, y: if compact { 4pt } else { 6pt }),
   stroke: 0.8pt,
 )[
   #align(center)[
@@ -32,58 +32,58 @@
   #detail
 ]
 
-#let section-title = label => box(
+#let section-title = (label, compact: false) => box(
   width: 100%,
-  height: 12pt,
+  height: if compact { 12pt } else { 28pt },
   inset: 0pt,
 )[
   #align(center)[#text(size: 10pt, weight: "bold")[#label]]
 ]
 
-#let proposed-system-schematic = {
+#let proposed-system-schematic = (compact: false) => {
   set text(font: "Arial", size: 9pt, lang: "en")
   set par(justify: false, leading: 14pt, spacing: 0pt, first-line-indent: 0pt)
 
-  box(width: 100%, inset: 4pt, stroke: 1pt)[
+  box(width: 100%, inset: if compact { 4pt } else { 6pt }, stroke: 1pt)[
     #text(size: 10pt, weight: "bold")[DECLARED SYSTEM BOUNDARY]
-    #v(6pt)
+    #v(if compact { 6pt } else { 16pt })
     #align(center)[#text(size: 11pt, weight: "bold")[PROPOSED PROCESS SEQUENCE]]
-    #v(6pt)
+    #v(if compact { 6pt } else { 16pt })
 
     #grid(
       columns: 1,
-      gutter: 0pt,
-      stage(1, [WCO conditioning], [One traceable batch; characterize, dewater, homogenize, and store]),
+      gutter: if compact { 0pt } else { 1pt },
+      stage(1, [WCO conditioning], [One traceable batch; characterize, dewater, homogenize, and store], compact: compact),
       flow-arrow,
-      stage(2, [Preheat and fuel delivery], [Condition to each test temperature; pump, meter, and verify WCO mass flow]),
+      stage(2, [Preheat and fuel delivery], [Condition to each test temperature; pump, meter, and verify WCO mass flow]), compact: compact),
       flow-arrow,
-      stage(3, [Burner and atomizer], [Atomize WCO with controlled combustion air; monitor flame and fuel stability]),
+      stage(3, [Burner and atomizer], [Atomize WCO with controlled combustion air; monitor flame and fuel stability]), compact: compact),
       flow-arrow,
-      stage(4, [Boiler / steam generator], [Feedwater enters; steam state and flow are measured; flue gas exits]),
+      stage(4, [Boiler / steam generator], [Feedwater enters; steam state and flow are measured; flue gas exits]), compact: compact),
       flow-arrow,
-      stage(5, [Steam expander], [Candidate equipment only; verify inlet state and exhaust conditions]),
+      stage(5, [Steam expander], [Candidate equipment only; verify inlet state and exhaust conditions]), compact: compact),
       flow-arrow,
-      stage(6, [Brake / dynamometer], [Apply load; measure shaft torque and rotational speed directly]),
+      stage(6, [Brake / dynamometer], [Apply load; measure shaft torque and rotational speed directly]), compact: compact),
     )
 
-    #section-title([PROCESS AND SUPPORTING STREAMS])
+    #section-title([PROCESS AND SUPPORTING STREAMS], compact: compact)
     #grid(
       columns: (1fr, 1fr),
       gutter: 5pt,
-      plane([COMBUSTION / FLUE GAS], [Combustion air → burner; flue gas and transferred heat → exhaust path]),
-      plane([WATER / STEAM / SHAFT], [Feedwater → boiler; steam → expander; mechanical shaft → brake]),
+      plane([COMBUSTION / FLUE GAS], [Combustion air → burner; flue gas and transferred heat → exhaust path], compact: compact),
+      plane([WATER / STEAM / SHAFT], [Feedwater → boiler; steam → expander; mechanical shaft → brake], compact: compact),
     )
 
-    #section-title([MEASUREMENT PLANES])
+    #section-title([MEASUREMENT PLANES], compact: compact)
     #grid(
       columns: (1fr, 1fr, 1fr),
       gutter: 5pt,
-      plane([FUEL PLANE], [Immediately upstream of atomizer: WCO temperature and mass flow]),
-      plane([STEAM PLANES], [Boiler outlet and expander inlet: mass flow, pressure, temperature, and quality if wet]),
-      plane([SHAFT PLANE], [Synchronized torque and speed measurement; #align(center)[$P_b = tau omega$]]),
+      plane([FUEL PLANE], [Immediately upstream of atomizer: WCO temperature and mass flow], compact: compact),
+      plane([STEAM PLANES], [Boiler outlet and expander inlet: mass flow, pressure, temperature, and quality if wet], compact: compact),
+      plane([SHAFT PLANE], [Synchronized torque and speed measurement; #align(center)[$P_b = tau omega$]], compact: compact),
     )
 
-    #section-title([SYNCHRONIZED MEASUREMENT AND RAW-DATA RECORD])
+    #section-title([SYNCHRONIZED MEASUREMENT AND RAW-DATA RECORD], compact: compact)
     #box(width: 100%, inset: 7pt, stroke: 0.8pt)[
       #v(3pt)
       #align(center)[
