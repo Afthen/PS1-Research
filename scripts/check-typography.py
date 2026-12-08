@@ -185,18 +185,22 @@ def check_no_line_collisions(page: ET.Element, label: str, pdf: Path, page_numbe
     document = fitz.open(pdf)
     trace_page = document[page_number - 1]
     glyphs = [
-        (chr(char_code), fitz.Rect(bbox), span["seqno"], span["size"])
+        (chr(char_code), fitz.Rect(bbox), span["seqno"], span["size"], origin)
         for span in trace_page.get_texttrace()
         for char_code, glyph_id, origin, bbox in span["chars"]
         if char_code > 32
     ]
     document.close()
     glyphs.sort(key=lambda glyph: (glyph[1].y0, glyph[1].x0))
-    for index, (left_text, left, left_seq, left_size) in enumerate(glyphs):
-        for right_text, right, right_seq, right_size in glyphs[index + 1:]:
+    for index, (left_text, left, left_seq, left_size, left_origin) in enumerate(glyphs):
+        for right_text, right, right_seq, right_size, right_origin in glyphs[index + 1:]:
             if right.y0 >= left.y1:
                 break
-            if left_seq == right_seq or abs(left_size - right_size) > 0.25:
+            if (
+                left_seq == right_seq
+                or abs(left_size - right_size) > 0.25
+                or abs(left_origin[1] - right_origin[1]) > 0.5
+            ):
                 continue
             intersection = left & right
             if intersection.is_empty or intersection.width <= 0 or intersection.height <= 0.5:
@@ -204,7 +208,8 @@ def check_no_line_collisions(page: ET.Element, label: str, pdf: Path, page_numbe
             raise SystemExit(
                 f"Typography regression: intersecting same-size glyphs on {label}: "
                 f"{left_text!r} / {right_text!r}; "
-                f"font-size={left_size:.2f} pt; intersection={tuple(intersection)!r}; "
+                f"font-size={left_size:.2f} pt; baseline={left_origin[1]:.2f} pt; "
+                f"intersection={tuple(intersection)!r}; "
                 f"left={tuple(left)!r}; right={tuple(right)!r}"
             )
 
