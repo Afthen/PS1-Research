@@ -58,7 +58,7 @@
       stage(6, [Brake / dynamometer], [Apply load; measure shaft torque and rotational speed directly]),
     )
 
-    #v(16pt)
+    #v(28pt)
     #align(center)[#text(size: 10pt, weight: "bold")[PROCESS AND SUPPORTING STREAMS]]
     #grid(
       columns: (1fr, 1fr),
@@ -67,7 +67,7 @@
       plane([WATER / STEAM / SHAFT], [Feedwater → boiler; steam → expander; mechanical shaft → brake]),
     )
 
-    #v(16pt)
+    #v(28pt)
     #align(center)[#text(size: 10pt, weight: "bold")[MEASUREMENT PLANES]]
     #grid(
       columns: (1fr, 1fr, 1fr),
@@ -77,7 +77,7 @@
       plane([SHAFT PLANE], [Synchronized torque and speed measurement; #align(center)[$P_b = tau omega$]]),
     )
 
-    #v(16pt)
+    #v(28pt)
     #box(width: 100%, inset: 7pt, stroke: 0.8pt)[
       #align(center)[#text(size: 10pt, weight: "bold")[SYNCHRONIZED MEASUREMENT AND RAW-DATA RECORD]]
       #v(3pt)
