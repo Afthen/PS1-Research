@@ -72,7 +72,7 @@
   // together at page boundaries. Pair from the end so the final row always
   // belongs to a protected pair whenever the table has at least two rows.
   // The first gutter is zero, so the hidden structural column adds no width.
-  let guarded-data = array()
+  let guarded-data = data.slice(0, 0)
   if calc.odd(row-count) {
     guarded-data.push(table.cell(rowspan: 1, breakable: false, inset: 0pt, stroke: none)[])
     for cell in first-data-row {
