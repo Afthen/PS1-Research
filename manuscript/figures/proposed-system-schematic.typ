@@ -9,7 +9,7 @@
 )[
   #align(center)[
     #set text(size: 11pt, weight: "bold")
-    #number #text()[.] #title
+    #number#text()[.] #h(0.25em)#title
     #v(5pt)
     #set text(size: 9pt, weight: "regular")
     #detail
@@ -34,8 +34,8 @@
 
 #let section-title = (label, compact: false) => box(
   width: 100%,
-  height: if compact { 12pt } else { 28pt },
-  inset: 0pt,
+  above: if compact { 6pt } else { 12pt },
+  below: if compact { 4pt } else { 8pt },
 )[
   #align(center)[#text(size: 10pt, weight: "bold")[#label]]
 ]
@@ -95,9 +95,9 @@
     #box(width: 100%, inset: 7pt, stroke: 0.8pt)[
       #text(size: 10pt, weight: "bold")[SYSTEM-INPUT-TO-SHAFT ENERGY BOUNDARY]
       #v(5pt)
-      Inputs: fuel chemical-energy rate + auxiliary real electrical power ($P_"aux"$) + optional measured external thermal input ($Q_"ext"$).
+      Inputs: WCO fuel-energy rate + auxiliary real power ($P_"aux"$) + external heat, when supplied ($Q_"ext"$).
       #v(5pt)
-      Output: directly measured net shaft power ($P_b$); count each input once.
+      Output: measured net shaft power ($P_b$); count each input once.
     ]
 
     #v(4pt)
