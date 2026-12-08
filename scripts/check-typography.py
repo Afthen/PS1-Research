@@ -390,40 +390,21 @@ def check_logo_masthead_alignment(pdf: Path):
     for group in boxes[1:]:
         masthead |= fitz.Rect(group[0])
     masthead_center = (masthead.y0 + masthead.y1) / 2
-    scale = 2.0
-    pixmap = page.get_pixmap(matrix=fitz.Matrix(scale, scale), alpha=False)
-    samples = pixmap.samples
-    channels = pixmap.n
-    page_margin = 20 * 72 / 25.4
-    y0 = max(0, int((masthead.y0 - 5) * scale))
-    y1 = min(pixmap.height, int((masthead.y1 + 5) * scale))
-    regions = {
-        "EARIST": (int((page.rect.x0 + page_margin) * scale), int((masthead.x0 - 8) * scale)),
-        "PSME": (int((masthead.x1 + 8) * scale), int((page.rect.x1 - page_margin) * scale)),
-    }
-    for name, (x0, x1) in regions.items():
-        min_x, min_y = pixmap.width, pixmap.height
-        max_x = max_y = -1
-        visible_count = 0
-        for y in range(y0, y1):
-            for x in range(max(0, x0), min(pixmap.width, x1)):
-                offset = (y * pixmap.width + x) * channels
-                if min(samples[offset], samples[offset + 1], samples[offset + 2]) < 245:
-                    visible_count += 1
-                    min_x = min(min_x, x)
-                    max_x = max(max_x, x)
-                    min_y = min(min_y, y)
-                    max_y = max(max_y, y)
-        if visible_count < 50:
-            print(f"Logo diagnostic: {name} visible pixels={visible_count}, search window x={x0}:{x1}, y={y0}:{y1}, masthead={masthead}")
-            continue
-        visible_center = (min_y + max_y + 1) / (2 * scale)
+    image_rects = [rect for image in page.get_images(full=True) for rect in page.get_image_rects(image[0])]
+    require(len(image_rects) >= 2,
+            f"cover must contain two independently placed logo images; found {len(image_rects)} image placements")
+    left_logos = [rect for rect in image_rects if rect.x1 <= masthead.x0]
+    right_logos = [rect for rect in image_rects if rect.x0 >= masthead.x1]
+    require(left_logos and right_logos,
+            "cover logo image placements must flank the masthead on both sides")
+    for name, candidates in (("EARIST", left_logos), ("PSME", right_logos)):
+        logo = max(candidates, key=lambda rect: rect.width * rect.height)
+        logo_center = (logo.y0 + logo.y1) / 2
         require(
-            abs(visible_center - masthead_center) <= 2.5,
-            f"{name} visible logo mark is vertically misaligned with masthead: "
-            f"visible_center={visible_center:.2f} pt, masthead_center={masthead_center:.2f} pt",
+            abs(logo_center - masthead_center) <= 2.5,
+            f"{name} logo frame is vertically misaligned with masthead: "
+            f"logo_center={logo_center:.2f} pt, masthead_center={masthead_center:.2f} pt",
         )
-    pixmap = None
     document.close()
 
 def check_literal_header_rules(source: Path):
