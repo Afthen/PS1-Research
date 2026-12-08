@@ -8,10 +8,7 @@
   margin: (x: 0.62in, y: 0.42in),
   fill: rgb("#000000"),
 )
-// Match the manuscript's owner-supplied Arial Narrow text face. Keep equations
-// in New Computer Modern Math so changing the prose face does not alter math.
-#set text(font: "Arial", size: type-scale.body, fill: rgb("#FFFFFF"), lang: "en")
-#show math.equation: set text(font: "New Computer Modern Math", size: type-scale.equation)
+// Paragraph and heading behavior is independent of the type scale.
 #set par(leading: 1.12em, spacing: 0.55em)
 #set heading(numbering: none)
 
@@ -34,6 +31,10 @@
   symbol: 21pt,
   equation: 21pt,
 )
+// Match the manuscript's owner-supplied Arial Narrow text face. Keep equations
+// in New Computer Modern Math so changing the prose face does not alter math.
+#set text(font: "Arial", size: type-scale.body, fill: rgb("#FFFFFF"), lang: "en")
+#show math.equation: set text(font: "New Computer Modern Math", size: type-scale.equation)
 #let spacing = (
   // Fibonacci spacing progression in points: 5, 8, 13, 21, 34.
   micro: 5pt,
