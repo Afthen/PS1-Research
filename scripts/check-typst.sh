@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Compile every standalone Typst document in the repository. Imported research-contract modules are not PDFs.
 # The defense spacing fixture is compiled with the rest of the Typst sources.
-# Rendered glyph-gap and flow-arrow checks live in check-defense-spacing.py; report paragraph ink bands and check the explicit 16 pt stack at this exact head.
+# Rendered glyph-gap and flow-arrow checks live in check-defense-spacing.py; verify the geometric arrow-track center and visible paragraph gaps at this exact head.
 set -euo pipefail
 
 repo_root="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
