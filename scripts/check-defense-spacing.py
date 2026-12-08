@@ -151,9 +151,8 @@ def matching_line_size(pdf: Path, page_number: int, prefix: str) -> float:
 def math_lines(pdf: Path, page_number: int) -> list[tuple[Line, float]]:
     lines = page_lines(pdf, page_number)
     spans = pdf_page_spans(pdf, page_number)
-    output = []
+    raw = []
     for line in lines:
-        center = (line.y0 + line.y1) / 2
         matching = [
             round(span["size"], 1)
             for _, span in spans
@@ -161,20 +160,35 @@ def math_lines(pdf: Path, page_number: int) -> list[tuple[Line, float]]:
             and min(span["bbox"][2], line.x1) - max(span["bbox"][0], line.x0) > 0.5
             and min(span["bbox"][3], line.y1) - max(span["bbox"][1], line.y0) > 0.25
         ]
-        sizes = set(matching)
-        if sizes:
-            # Math subscripts/superscripts are intentionally reduced by the
-            # typesetting engine; the largest glyph span is the equation's
-            # nominal size and must match its connected prose role.
-            output.append((line, max(sizes)))
-    return sorted(output, key=lambda item: item[0].y0)
+        if matching:
+            raw.append((line, max(matching)))
+    raw.sort(key=lambda item: item[0].y0)
+
+    # A stacked fraction can be extracted as separate PDF lines (numerator
+    # and denominator). Merge overlapping vertical boxes into one equation.
+    clusters: list[tuple[Line, float]] = []
+    for line, size in raw:
+        if clusters and line.y0 <= clusters[-1][0].y1 + 0.5:
+            previous, previous_size = clusters[-1]
+            clusters[-1] = (
+                Line(
+                    f"{previous.text} {line.text}",
+                    min(previous.x0, line.x0),
+                    min(previous.y0, line.y0),
+                    max(previous.x1, line.x1),
+                    max(previous.y1, line.y1),
+                ),
+                max(previous_size, size),
+            )
+        else:
+            clusters.append((line, size))
+    return clusters
 
 
 def check_math_size_matches_connected_text(pdf: Path) -> None:
     # Map each equation to its own extracted PDF line; do not merely check that
     # the page contains both sizes somewhere, which could allow swapped formulas.
     equations9 = math_lines(pdf, 9)
-    print("Slide 9 math candidates:", [(line.text, round(line.y0, 2), round(line.y1, 2), size) for line, size in equations9])
     require(len(equations9) == 2, f"slide 9 must contain exactly two math lines; found {len(equations9)}")
     title_size = matching_line_size(pdf, 9, "Measure torque and speed at the shaft.")
     support_size = matching_line_size(pdf, 9, "Measure force at")
