@@ -160,9 +160,9 @@
           row-gutter: row-gutter,
           inset: inset,
           align: align,
+          table.hline(y: 0, stroke: rule-stroke),
           table.header(
             repeat: false,
-            table.hline(y: 0, stroke: rule-stroke, position: top),
             ..header-cells,
             table.hline(y: 0, stroke: rule-stroke, position: bottom),
           ),
@@ -289,9 +289,9 @@
         row-gutter: row-gutter,
         inset: inset,
         align: align,
+        table.hline(y: 0, stroke: rule-stroke),
         table.header(
           repeat: false,
-          table.hline(y: 0, stroke: rule-stroke, position: top),
           ..header-cells,
           table.hline(y: 0, stroke: rule-stroke, position: bottom),
         ),
