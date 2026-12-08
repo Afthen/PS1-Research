@@ -227,3 +227,5 @@
 // Flow arrows occupy fixed-height centered rows instead of relying on collapsible spacing.
 
 // The vertical process sequence is stacked so each arrow row reserves its own height.
+
+// The sequence reserves ten-point arrow rows while preserving the overall diagram height.
