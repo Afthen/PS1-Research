@@ -764,11 +764,11 @@ def main():
         offsets = measure_rendered_logo_optical_offsets(Path(sys.argv[2]))
         print(" ".join(f"{offset:.6f}" for offset in offsets))
         return
-    if len(sys.argv) != 8:
+    if len(sys.argv) != 9:
         raise SystemExit(
             "Usage: check-typography.py MANUSCRIPT.pdf CHAPTER-III.pdf "
             "BOLD-WRAP-FIXTURE.pdf TABLE-FIXTURE.pdf BAD-TABLE-FIXTURE.pdf "
-            "BAD-LOGO-FIXTURE.pdf TEXT-OVERLAP-FIXTURE.pdf"
+            "BAD-LOGO-FIXTURE.pdf TEXT-OVERLAP-FIXTURE.pdf SCHEMATIC-BOX-FIXTURE.pdf"
         )
     manuscript = Path(sys.argv[1])
     chapter_iii = Path(sys.argv[2])
@@ -777,6 +777,7 @@ def main():
     bad_table_fixture = Path(sys.argv[5])
     bad_logo_fixture = Path(sys.argv[6])
     text_overlap_fixture = Path(sys.argv[7])
+    schematic_box_fixture = Path(sys.argv[8])
     fixture_source = (Path(__file__).resolve().parents[1] / "quality/fixtures/typography-text-overlap-negative.typ").read_text(encoding="utf-8")
     require(
         "FIRST-OVERLAP-UNIQUE" in fixture_source and "SECOND-OVERLAP-UNIQUE" in fixture_source,
@@ -822,11 +823,16 @@ def main():
         lambda: check_no_line_collisions(read_pages(text_overlap_fixture)[0], "negative text-overlap fixture", text_overlap_fixture, 1),
         "intersecting same-size glyphs",
     )
+    expect_failure(
+        "schematic panel border/title collision",
+        lambda: check_schematic_box_clearance(schematic_box_fixture, 1),
+        "panel 1 top border intersects",
+    )
 
     print(
         "Rendered typography checks passed: shared Typst table contract, masthead pitch, "
         "visible logo alignment, all-page text/rule clearance and page bounds, bold wrapping, "
-        "three-rule non-repeating multi-page table fixture, and both negative fixtures."
+        "three-rule non-repeating multi-page and short-table fixtures, schematic panel clearance, and all negative fixtures."
     )
 
 
