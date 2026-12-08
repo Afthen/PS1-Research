@@ -266,7 +266,7 @@ def validate_coursework_text_sizes(paths: list[Path]) -> None:
             raise SystemExit(f"{path.name} does not import the shared typography and table contract.")
         if "coursework-font-size" not in source:
             raise SystemExit(f"{path.name} does not use the shared coursework font-size token.")
-        declared = set(re.findall(r"\\bsize\\s*:\\s*([0-9]+(?:\\.[0-9]+)?pt)\\b", source))
+        declared = set(re.findall(r"\bsize\s*:\s*([0-9]+(?:\.[0-9]+)?pt)\b", source))
         unexpected = sorted(declared - {"12pt"})
         if unexpected:
             raise SystemExit(
