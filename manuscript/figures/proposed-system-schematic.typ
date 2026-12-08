@@ -18,9 +18,9 @@
 #let stage-bottom-gap = 5pt
 #let stage-cell-inset = compact => if compact { 3pt } else { 6pt }
 #let stage-number-gap = 0.25em
-#let stage-sequence-gap = 3pt
+#let stage-sequence-gap = 2pt
 #let flow-arrow-size = 6pt
-#let flow-arrow-height = 8pt
+#let flow-arrow-height = 10pt
 
 #let plane-horizontal-inset = 6pt
 #let plane-top-gap = compact => if compact { 3pt } else { 6pt }
