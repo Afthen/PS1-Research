@@ -6,7 +6,7 @@
 #context {
   set smartquote(enabled: false)
   let masthead-line = body => box(width: 100%, height: 14pt)[#align(center)[#body]]
-  let masthead = stack(
+  let school-masthead = stack(
     dir: ttb,
     spacing: 0pt,
     masthead-line([REPUBLIC OF THE PHILIPPINES]),
@@ -14,13 +14,13 @@
     masthead-line([Nagtahan, Sampaloc, Manila 1008]),
     masthead-line([COLLEGE OF ENGINEERING]),
   )
-  let height = measure(masthead).height
+  let masthead-height = measure(school-masthead).height
   grid(
     columns: (1fr, auto, 1fr),
     gutter: 0.6em,
     align: center,
-    [#align(right)[#image("../../logos/earist.png", height: height, fit: "contain")]],
-    [#masthead],
+    [#align(right)[#image("../../logos/earist.png", height: masthead-height, fit: "contain")]],
+    [#school-masthead],
     [#align(left)[#move(dy: 8pt)[#image("../../logos/psme.jpg", height: height, fit: "contain")]]],
   )
 }
