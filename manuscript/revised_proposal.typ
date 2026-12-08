@@ -128,7 +128,8 @@
   layout(size => {
     // Match the rule weight to the narrower measured character advance in the active typeface.
     // This keeps the rule proportional to the manuscript font and size rather than a fixed point value.
-    let rule-stroke = calc.min(measure(text("l")).width, measure(text("I")).width)
+    let cap-height = measure({ set text(top-edge: "bounds", bottom-edge: "bounds"); [M] }).height
+    let rule-stroke = cap-height * float(sys.inputs.at("table-rule-stem-ratio"))
     let resolved-gutter = measure(rect(width: column-gutter, height: 0pt)).width
     let track-space = size.width - (column-count - 1) * resolved-gutter
     assert(track-space > 0pt, message: "Table gutters consume the available width.")
@@ -325,7 +326,8 @@
   #v(2mm)
   #context {
     // Measure the narrower glyph advance in the active 12 pt Arial face.
-    let rule-stroke = calc.min(measure(text("l")).width, measure(text("I")).width)
+    let cap-height = measure({ set text(top-edge: "bounds", bottom-edge: "bounds"); [M] }).height
+    let rule-stroke = cap-height * float(sys.inputs.at("table-rule-stem-ratio"))
     table(
       columns: (auto, auto),
       align: (right, left),
