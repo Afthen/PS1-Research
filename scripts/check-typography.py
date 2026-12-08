@@ -393,18 +393,17 @@ def check_shared_table_source(source: Path, module: Path):
             "raw Typst tables are prohibited in the manuscript; use the shared measured-table component")
     require("repeat: true" not in manuscript_text and "repeat: true" not in module_text,
             "manuscript tables must not repeat headers on continuation pages")
-    require(module_text.count("table.hline(") == 3,
-            "shared table component must emit exactly three horizontal rules")
-    require("table.header(" not in module_text,
-            "shared table output must use an ordinary first row, not a repeating header element")
+    require("table.hline(" not in module_text and "table.header(" not in module_text,
+            "shared table output must use ordinary rows and cell-edge strokes, never repeatable headers or positioned hlines")
     require("header-row-index = 0" in module_text and "final-row-index = row-count - 1" in module_text,
-            "table rule placement must derive from semantic row indices")
-    require("y: header-row-index, position: top" in module_text
-            and "y: header-row-index, position: bottom" in module_text
-            and "y: final-row-index, position: bottom" in module_text,
-            "the three rules must be top/header-bottom/final-row-bottom")
-    require("y: 0," not in module_text and "y: 1," not in module_text,
-            "table rule placement must use named semantic row indices, not literal row coordinates")
+            "table rules must derive from semantic row indices")
+    require("top: if y == header-row-index" in module_text
+            and "bottom: if y == header-row-index or y == final-row-index" in module_text,
+            "the three rules must be top/header-bottom/final-row-bottom cell-edge strokes")
+    require("rule-stroke = cap-height * float(sys.inputs.at(\"table-rule-stem-ratio\"))" in module_text,
+            "table rule thickness must derive from the measured font stem")
+    require("header-vertical-inset = cap-height * 2" in module_text,
+            "header text clearance must derive from measured cap height")
 
 
 def expect_failure(label, check, expected_fragment):
