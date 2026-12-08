@@ -1,5 +1,7 @@
 #!/usr/bin/env bash
 # Compile every standalone Typst document in the repository. Imported research-contract modules are not PDFs.
+# The defense spacing fixture is compiled with the rest of the Typst sources.
+# Rendered glyph-gap and flow-arrow checks live in check-defense-spacing.py; verify meaningful Typst inline advances and block-stack dimensions alongside rendered glyph spacing.
 set -euo pipefail
 
 repo_root="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
@@ -111,5 +113,6 @@ if find "$output_root/coursework" -maxdepth 1 -type f -name '*.md' | grep -q .; 
 fi
 
 python3 "$repo_root/scripts/check-typography.py" "$output_root/manuscript/revised_proposal.pdf" "$output_root/coursework/chapter-iii.pdf" "$output_root/quality/fixtures/typography-regression.pdf"
+python3 "$repo_root/scripts/check-defense-spacing.py" "$output_root/presentation/defense.pdf"
 
 echo "All manuscript, presentation, and seven grouped source-derived coursework PDFs were produced successfully."
