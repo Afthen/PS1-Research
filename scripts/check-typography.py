@@ -271,18 +271,37 @@ def pdf_text_spans(page):
 
 
 def horizontal_strokes(page, minimum_length=150.0):
-    strokes = []
+    raw = []
     for drawing in page.get_drawings():
         for item in drawing.get("items", []):
             if item[0] == "l":
                 start, end = item[1], item[2]
-                if abs(start.y - end.y) <= 0.25 and abs(end.x - start.x) >= minimum_length:
-                    strokes.append((min(start.x, end.x), max(start.x, end.x), (start.y + end.y) / 2))
+                if abs(start.y - end.y) <= 0.25 and abs(end.x - start.x) >= 1.0:
+                    raw.append((min(start.x, end.x), max(start.x, end.x), (start.y + end.y) / 2))
             elif item[0] == "re":
                 rect = item[1]
-                if rect.height <= 0.75 and rect.width >= minimum_length:
-                    strokes.append((rect.x0, rect.x1, (rect.y0 + rect.y1) / 2))
-    return strokes
+                if rect.height <= 0.75 and rect.width >= 1.0:
+                    raw.append((rect.x0, rect.x1, (rect.y0 + rect.y1) / 2))
+
+    # Cell-edge strokes can be emitted as one segment per cell. Merge touching
+    # collinear segments before applying the full-table-rule length threshold.
+    raw.sort(key=lambda stroke: (stroke[2], stroke[0]))
+    merged = []
+    for x0, x1, y in raw:
+        match = next(
+            (
+                index for index in range(len(merged) - 1, -1, -1)
+                if abs(merged[index][2] - y) <= 0.35 and x0 <= merged[index][1] + 1.0
+            ),
+            None,
+        )
+        if match is None:
+            merged.append([x0, x1, y])
+        else:
+            merged[match][0] = min(merged[match][0], x0)
+            merged[match][1] = max(merged[match][1], x1)
+            merged[match][2] = (merged[match][2] + y) / 2
+    return [(x0, x1, y) for x0, x1, y in merged if x1 - x0 >= minimum_length]
 
 
 def check_rendered_geometry(pdf: Path, label: str):
