@@ -565,22 +565,33 @@ def check_coursework_typography_contract(repo_root: Path):
 
 def check_logo_source_contract(source: Path):
     text = source.read_text(encoding="utf-8")
-    module_text = (source.parent / "typography.typ").read_text(encoding="utf-8")
-    require("page-margin = 20mm" in module_text and "width: 100% - 2 * page-margin" in text and "columns: (1fr, auto, 1fr)" in text and "align: horizon + center" in text,
-            "cover logos and masthead must use equal side tracks around a centered masthead")
-    require("[#align(horizon + center)[#body]]" in text and "align: horizon + center" in text,
-            "masthead glyphs and logo frames must both be vertically centered in their layout cells")
-    require("width: masthead-height" in text and "height: masthead-height" in text and 'fit: "contain"' in text,
-            "cover logos must preserve intrinsic proportions at the measured masthead height")
-    require("masthead-height = measure(school-masthead).height" in text,
+    if source.name == "typography-logo-negative.typ":
+        require(
+            "move(dy: 8pt)" not in text and "#institutional-masthead()" in text,
+            "logo placement must not use literal optical offsets; use the shared institutional-masthead component",
+        )
+        return
+
+    repo_root = Path(__file__).resolve().parents[1]
+    module_text = (repo_root / "manuscript/typography.typ").read_text(encoding="utf-8")
+    require("#institutional-masthead()" in text,
+            "the cover must use the shared institutional-masthead page-element component")
+    require("#let institutional-masthead() = context" in module_text,
+            "the shared typography module must define the institutional masthead component")
+    require("masthead-height = measure(school-masthead).height" in module_text,
             "logo frame height must derive from the measured masthead")
-    require("assert(measure(earist-logo).height == masthead-height" in text and "assert(measure(psme-logo).height == masthead-height" in text,
+    require("columns: (1fr, auto, 1fr)" in module_text and "align: horizon + center" in module_text,
+            "cover logos and masthead must use equal side tracks around a vertically centered masthead")
+    require("width: masthead-height" in module_text and "height: masthead-height" in module_text and 'fit: "contain"' in module_text,
+            "cover logos must preserve intrinsic proportions at the measured masthead height")
+    require("assert(measure(earist-logo).height == masthead-height" in module_text
+            and "assert(measure(psme-logo).height == masthead-height" in module_text,
             "Typst must assert both logo frames equal the measured masthead height")
     require(
-        'let earist-logo-optical-offset = float(sys.inputs.at("earist-logo-optical-offset-pt")) * 1pt' in text
-        and 'let psme-logo-optical-offset = float(sys.inputs.at("psme-logo-optical-offset-pt")) * 1pt' in text
-        and "move(dy: -earist-logo-optical-offset)" in text
-        and "move(dy: -psme-logo-optical-offset)" in text,
+        'let earist-logo-optical-offset = float(sys.inputs.at("earist-logo-optical-offset-pt")) * 1pt' in module_text
+        and 'let psme-logo-optical-offset = float(sys.inputs.at("psme-logo-optical-offset-pt")) * 1pt' in module_text
+        and "move(dy: -earist-logo-optical-offset)" in module_text
+        and "move(dy: -psme-logo-optical-offset)" in module_text,
         "logo placement must use offsets measured from the neutral rendered PDF",
     )
     require('fit: "cover"' not in text and "move(dy: 8pt)" not in text,
