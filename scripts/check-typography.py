@@ -495,6 +495,11 @@ def main():
         lambda: check_logo_source_contract(repo_root / "quality/fixtures/typography-logo-negative.typ"),
         "independent offsets",
     )
+    expect_failure(
+        "misaligned rendered cover logo",
+        lambda: check_logo_masthead_alignment(bad_logo_fixture),
+        "visible logo mark is vertically misaligned",
+    )
 
     print(
         "Rendered typography checks passed: shared Typst table contract, masthead pitch, "
