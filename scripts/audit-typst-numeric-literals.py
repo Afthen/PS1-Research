@@ -171,14 +171,17 @@ def main() -> int:
             print("Generated category totals: " + ", ".join(f"{name}={count}" for name, count in counts.items()), file=sys.stderr)
             expected_lines = existing.splitlines()
             generated_lines = report.splitlines()
+            differences = 0
             for index, (expected, generated) in enumerate(zip(expected_lines, generated_lines), start=1):
                 if expected != generated:
-                    print(f"Typst numeric-literal audit differs at line {index}.", file=sys.stderr)
-                    print(f"committed: {expected[:240]}", file=sys.stderr)
-                    print(f"generated: {generated[:240]}", file=sys.stderr)
-                    break
-            else:
+                    differences += 1
+                    if differences <= 20:
+                        print(f"Typst numeric-literal audit differs at line {index}.", file=sys.stderr)
+                        print(f"committed: {expected[:240]}", file=sys.stderr)
+                        print(f"generated: {generated[:240]}", file=sys.stderr)
+            if len(expected_lines) != len(generated_lines):
                 print(f"Typst numeric-literal audit line-count mismatch: committed={len(expected_lines)}, generated={len(generated_lines)}.", file=sys.stderr)
+            print(f"Total differing lines: {differences}", file=sys.stderr)
             print("Regenerate it with --write.", file=sys.stderr)
             return 1
     print(f"Audited {sum(counts.values())} numeric occurrences across {len(SOURCES)} Typst sources.")
