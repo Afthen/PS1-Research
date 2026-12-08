@@ -133,11 +133,15 @@
       inset: 0pt,
       stroke: none,
       table.cell(align: center, inset: 0pt)[
-        #image("../logos/earist.png", width: masthead-height * 1.01, height: masthead-height, fit: "cover")
+        #box(width: masthead-height * 1.01, height: masthead-height, clip: true)[
+          #image("../logos/earist.png", width: masthead-height * 1.01, height: masthead-height, fit: "cover")
+        ]
       ],
       table.cell(align: center, inset: 0pt)[#school-masthead],
       table.cell(align: center, inset: 0pt)[
-        #image("../logos/psme.jpg", width: masthead-height * 1.08, height: masthead-height, fit: "cover")
+        #box(width: masthead-height * 1.08, height: masthead-height, clip: true)[
+          #image("../logos/psme.jpg", width: masthead-height * 1.08, height: masthead-height, fit: "cover")
+        ]
       ],
     )
   }
