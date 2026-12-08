@@ -107,7 +107,7 @@
 #set list(marker: "–", indent: 2em, body-indent: 0.5em)
 #set enum(numbering: "1.", indent: 2em, body-indent: 0.5em)
 
-#align(center)[
+#align(center)[#set par(first-line-indent: 0pt)
   #set par(first-line-indent: 0pt)
   #v(18mm)
   // The title-page masthead and long title contain explicit stacked lines;
@@ -158,7 +158,7 @@
 #set page(numbering: "i", footer: context align(center)[#text(size: 12pt)[#counter(page).display("i")]])
 #counter(page).update(1)
 
-#align(center)[#text(size: 12pt, weight: "bold")[ACKNOWLEDGMENT]]
+#align(center)[#set par(first-line-indent: 0pt)#text(size: 12pt, weight: "bold")[ACKNOWLEDGMENT]]
 #v(8pt)
 The researchers gratefully acknowledge the guidance of their project adviser and the support of the College of Engineering faculty and staff during the preparation of this proposal. They also thank their families for their encouragement. Any external establishment, laboratory, or personnel who provide material or technical assistance during the study will be acknowledged in the final manuscript after their contributions are confirmed.
 #pagebreak()
@@ -172,7 +172,7 @@ The researchers gratefully acknowledge the guidance of their project adviser and
 #set page(numbering: "1", footer: context align(center)[#text(size: 12pt)[#counter(page).display("1")]])
 #counter(page).update(1)
 
-#align(center)[#heading(level: 1, numbering: none)[CHAPTER I: THE PROBLEM AND ITS BACKGROUND]]
+#align(center)[#set par(first-line-indent: 0pt)#heading(level: 1, numbering: none)[CHAPTER I: THE PROBLEM AND ITS BACKGROUND]]
 
 == Introduction
 
@@ -329,7 +329,7 @@ The study will not include an electrical generator, grid connection, or electric
 )
 
 #pagebreak()
-#align(center)[#heading(level: 1, numbering: none)[CHAPTER II: REVIEW OF RELATED LITERATURE AND STUDIES]]
+#align(center)[#set par(first-line-indent: 0pt)#heading(level: 1, numbering: none)[CHAPTER II: REVIEW OF RELATED LITERATURE AND STUDIES]]
 
 This chapter reviews Philippine and international studies published within the ten-year literature window for this proposal (publication years 2016 through 2026, inclusive). The cutoff is applied by publication year, not by month or day; a source dated only by year is eligible when its year is 2016 or later. Philippine literature is presented first because the availability, handling, and conversion of locally generated WCO are central to the project context. The review distinguishes direct burner/steam comparators from studies that provide local feedstock, resource-recovery, or adjacent engineering context. A catalogue record is not treated as evidence of technical findings where the underlying thesis is unavailable.
 
@@ -447,7 +447,7 @@ Ali (2024), Kaushik and Muthukumar (2020), Feri et al. (2025), Gaitan et al. (20
 The core RRL contains 8 Philippine/local and 7 international pursued studies. Only sources with sufficiently inspected technical content and a material role in the core argument are counted; incomplete records, patents, and method-only sources remain separately identified.
 
 #pagebreak()
-#align(center)[#heading(level: 1, numbering: none)[CHAPTER III: METHODOLOGY]]
+#align(center)[#set par(first-line-indent: 0pt)#heading(level: 1, numbering: none)[CHAPTER III: METHODOLOGY]]
 
 This chapter sets out the planned experimental design, feedstock preparation, system boundary, instruments, procedures, calculations, quality controls, and safety requirements. All fabrication and testing remain planned activities; no experimental results are claimed.
 
@@ -636,7 +636,7 @@ Louis (2017) documents a small reciprocating steam engine tested with a rope-bra
    #parbreak()
    #set par(leading: 0.5em, spacing: 0.5em, first-line-indent: 2em)
    In an approved, enclosed non-ignition test arrangement, measure WCO density at the actual pump-inlet temperature and each test temperature using a calibrated pycnometer or validated density meter, then measure nozzle-inlet WCO temperature, pump speed, pump-discharge and nozzle-inlet pressure, filter pressure drop, and gravimetric WCO mass flow over a timed interval. Use one predeclared pump-speed control rule to maintain the same target WCO mass flow within tolerance; record the pump speed and pressure required to achieve it. If air-assisted atomization is used, hold and record atomizing-air pressure/flow separately. Reconcile reservoir mass loss with any return/leak/catch flow so the measured mass rate represents fuel delivered to the nozzle. Do not conduct a heated-oil spray test without a qualified enclosure, ventilation, fire-protection, and professional safety review. Use the measured rheology and circuit results to select pump capacity, pressure margin, and three feasible atomizer-inlet WCO temperatures. Apply a predeclared separation rule to each adjacent pair of achieved treatment levels:
-   #align(center)[#set par(first-line-indent: 0pt)$Delta T_("ij") > U_(Delta T,95) + (C_(95,i) + C_(95,j))/2 $]
+   #align(center)[#set par(first-line-indent: 0pt)$ Delta T_("ij") > U_(Delta T,95) + (C_(95,i) + C_(95,j))/2 $]
    where $Delta T_("ij")$ is the absolute difference between the measured mean atomizer-inlet temperatures for adjacent levels $i$ and $j$; $U_(Delta T,95)$ is the expanded 95% uncertainty of that difference from measurement components not already represented in the within-level bands, such as residual calibration, resolution, drift, and covariance terms; and $C_(95,i)$ is the full width of the 95% within-level band of achieved steady-state temperature for level $i$. Exclude repeatability and within-window control variation from $U_(Delta T,95)$ when those components are already represented in $C_(95,i)$; do not count any uncertainty component twice (use an empirical 2.5th–97.5th percentile band or a justified distribution model; for an approximately normal distribution, this is $3.92 s_i$). The rule requires the adjacent treatment bands to remain separated after measurement uncertainty is accounted for; it is an operational resolution check, not an inferential significance test. If the criterion is not met, widen the treatment spacing or improve the measurement/control system before definitive trials. Calculate the bands from the same stable operating windows used for the outcomes, excluding startup and transitions. Select a temperature sensor with suitable range, resolution, calibration, and response for the chosen levels. Flash point alone must not be treated as the maximum safe preheat temperature; the final operating envelope must be established through the qualified PME/process-safety review, considering vapor generation, hot surfaces, oxygen ingress, ignition sources, pressure, and material compatibility.
 
 === Phase 3. Instrument Calibration and Preliminary Operation
@@ -645,7 +645,7 @@ Louis (2017) documents a small reciprocating steam engine tested with a rope-bra
 2. Calibrate or verify the torque/force measurement chain over the intended load range. For a reaction arm, measure the perpendicular distance from the shaft axis to the force line of action; for a rope brake, document the effective radius and both force channels. Verify zero, tare, alignment, mounting stiffness, and repeatability. Calibrate or verify the tachometer/encoder and synchronize its time base with torque, fuel mass, and auxiliary power.
 3. Select and calibrate a continuous fuel-mass-flow control arrangement. The candidate arrangement is a WCO-compatible variable-speed positive-displacement pump with a gravimetric weigh tank on an isolated frame, thermal standoff, and flexible low-force hose connections. Avoid an unaccounted return/bypass flow to the weighed reservoir. Estimate mass-flow rate from a filtered slope of the recorded mass-versus-time signal over a predeclared moving window; do not drive the controller from a noisy instantaneous derivative. Log raw mass, timestamps, filtered flow estimate, setpoint, and pump command. Independently verify delivered mass gravimetrically at or as close as safely practicable to the atomizer inlet over timed steady-state intervals at each treatment temperature and operating pressure. During pilot operation, compare moisture in the conditioned reservoir fuel with a representative atomizer-inlet sample at each temperature treatment; use the matched post-preheater flow/LHV basis if the difference exceeds measurement uncertainty. Set the allowable deviation before definitive trials from demonstrated repeatability, measurement uncertainty, and the smallest practically meaningful treatment effect; record the basis and every out-of-tolerance interval.
 
-For initial pump selection, compare variable-speed external-gear and progressing-cavity positive-displacement pumps against the measured WCO flow curve, temperature, solids loading, suction conditions, required mass-flow range, and the suppliers' documented operating envelopes. Use the current PIP REEP006:2020 pump-selection guidance as a framework; the available edition record confirms that it is current and supersedes the 2013 edition, but the full 2020 text has not been reviewed, so no clause-level requirement is attributed to it (Intertek, n.d.). Select the pump only from current manufacturer curves and written confirmation of viscosity/temperature compatibility, stable minimum speed, cold-start torque, materials/seals, NPSH, and volumetric performance at the actual fluid conditions. Provide an independently sized, manufacturer-approved pressure-relief path that protects the pump and downstream circuit against blocked discharge; do not use the relief path as normal flow control. Any relief opening or unmetered return during an accepted steady-state interval invalidates that run. Do not assume a standard domestic burner pump is suitable: the Danfoss BFP 11 L3L is specified for kerosene/light oil, with a 1.3–12.0 cSt viscosity range, 7–15 bar pressure range, and 0–70 °C media temperature, not as a WCO-rated pump (Danfoss, n.d.). Gravimetric mass-flow measurement, not pump rpm or theoretical displacement, is the accepted fuel-flow measurement.
+   For initial pump selection, compare variable-speed external-gear and progressing-cavity positive-displacement pumps against the measured WCO flow curve, temperature, solids loading, suction conditions, required mass-flow range, and the suppliers' documented operating envelopes. Use the current PIP REEP006:2020 pump-selection guidance as a framework; the available edition record confirms that it is current and supersedes the 2013 edition, but the full 2020 text has not been reviewed, so no clause-level requirement is attributed to it (Intertek, n.d.). Select the pump only from current manufacturer curves and written confirmation of viscosity/temperature compatibility, stable minimum speed, cold-start torque, materials/seals, NPSH, and volumetric performance at the actual fluid conditions. Provide an independently sized, manufacturer-approved pressure-relief path that protects the pump and downstream circuit against blocked discharge; do not use the relief path as normal flow control. Any relief opening or unmetered return during an accepted steady-state interval invalidates that run. Do not assume a standard domestic burner pump is suitable: the Danfoss BFP 11 L3L is specified for kerosene/light oil, with a 1.3–12.0 cSt viscosity range, 7–15 bar pressure range, and 0–70 °C media temperature, not as a WCO-rated pump (Danfoss, n.d.). Gravimetric mass-flow measurement, not pump rpm or theoretical displacement, is the accepted fuel-flow measurement.
 4. Confirm that the combustion-air supply, feedwater inlet condition, boiler water level, steam-expander inlet pressure/temperature/quality target, and brake/dynamometer load can be held at the prescribed settings. Steam mass flow must be measurable across the expected operating range and is recorded as a process response, not presumed constant. Confirm that the brake can safely reject the absorbed mechanical energy over the intended load sweep.
 5. Conduct preliminary operation under qualified supervision to confirm stable operation, measurement synchronization, and a safe continuous operating envelope. Use these trials to refine the three temperature levels and the common load sequence, and to establish quantitative steady-state acceptance criteria before definitive trials. The protocol must identify the monitored channels, stabilization/dwell window, allowable within-window variation and trend for each channel, and treatment of out-of-tolerance points. Base the limits on demonstrated controller repeatability, instrument uncertainty, system response, and the approved operating envelope; apply the same criteria across treatments and load points. Do not invent numerical thresholds before the actual equipment and pilot data are available. Do not include commissioning runs as independent experimental replicates unless the approved protocol explicitly defines them as such.
 6. Confirm the steam measurement arrangement and the method for determining steam state or quality at the expander inlet before using steam properties in any supporting energy-balance calculation. The sample point must be at or immediately upstream of the expander inlet, downstream of any pressure-reducing/control components that alter the state; document intervening heat loss and pressure drop. Ensure the steam mass-flow measurement is downstream of the sample takeoff, or quantify and subtract the sample flow from an upstream meter. For a boiler-only water-side energy balance, separately determine the main-steam state at the boiler outlet; if wet/two-phase steam is possible there, establish quality at that plane with a suitable validated method. If the boiler outlet is the same physical plane as the expander inlet, document the shared plane and one valid state measurement may serve both. Otherwise, do not substitute expander-inlet enthalpy or quality for boiler-outlet enthalpy or quality.
@@ -703,11 +703,11 @@ The week ranges are planning estimates, not measured task durations or guarantee
 
 For a calibrated torque transducer, use its corrected torque reading after applying the documented zero and calibration corrections. For a reaction-arm arrangement:
 
-#align(center)[#set par(first-line-indent: 0pt)$tau = F r_("perp") $]
+#align(center)[#set par(first-line-indent: 0pt)$ tau = F r_("perp") $]
 
 where $F$ is the calibrated force component perpendicular to the arm (N) and $r_("perp")$ is the measured perpendicular distance from the shaft axis to the force line of action (m). For a rope-brake arrangement with two measured rope-side forces:
 
-#align(center)[#set par(first-line-indent: 0pt)$tau = (F_1 - F_2) r $]
+#align(center)[#set par(first-line-indent: 0pt)$ tau = (F_1 - F_2) r $]
 
 where $F_1$ and $F_2$ are the calibrated force readings (N) and $r$ is the effective brake radius (m). Use only the equation that matches the final brake geometry. The force and radius measurement uncertainties will be included in the torque uncertainty.
 
@@ -715,7 +715,7 @@ where $F_1$ and $F_2$ are the calibrated force readings (N) and $r$ is the effec
 
 Brake/shaft power will be calculated for each synchronized torque and speed observation:
 
-#align(center)[#set par(first-line-indent: 0pt)$P_b = tau omega = tau (2 pi N / 60) $]
+#align(center)[#set par(first-line-indent: 0pt)$ P_b = tau omega = tau (2 pi N / 60) $]
 
 where $P_b$ is brake/shaft power (W), $tau$ is torque (N m), and $N$ is rotational speed (rev/min). Power in kW is obtained by dividing watts by 1000. For each load point, calculate instantaneous power from matched torque and speed samples, then average those instantaneous values over the predeclared steady-state interval. Do not multiply separately averaged torque and speed when both fluctuate, because the mean of their product need not equal the product of their means. If synchronized samples are unavailable, document the approximation and its effect on uncertainty. The measurement refers to mechanical power at the expander shaft before any generator; generator electrical output is outside the study boundary.
 
@@ -727,13 +727,13 @@ For each temperature treatment, maximum sustained shaft power is the highest val
 
 WCO mass-consumption rate will be determined gravimetrically:
 
-#align(center)[#set par(first-line-indent: 0pt)$dot(m)_("WCO") = (m_("initial") - m_("final")) / t $]
+#align(center)[#set par(first-line-indent: 0pt)$ dot(m)_("WCO") = (m_("initial") - m_("final")) / t $]
 
 where the masses are the measured fuel-supply masses before and after the interval and $t$ is the measurement time. The reservoir mass-loss rate may be used as the atomizer-inlet WCO mass flow only after preliminary checks show no material moisture/volatile loss across the preheater and a downstream gravimetric check confirms delivery equivalence. If material loss occurs, use the measured post-preheater/atomizer-inlet mass flow or a reconciled mass balance for the removed stream. The LHV basis must match the fuel condition at the selected mass-flow plane. Any return flow, leakage, or fuel remaining in a non-weighed part of the system must also be considered.
 
 Specific WCO consumption will be calculated as:
 
-#align(center)[#set par(first-line-indent: 0pt)$upright("SFC")_("WCO") = dot(m)_("WCO") / P_b $]
+#align(center)[#set par(first-line-indent: 0pt)$ upright("SFC")_("WCO") = dot(m)_("WCO") / P_b $]
 
 Express mass flow in kg/h and brake power in kW to obtain kg/kWh. If the measured mass rate is in kg/s, multiply it by 3600 to convert to kg/h before dividing by brake power. If other time or power units are used, convert them consistently to kg/kWh. Preserve the raw mass/time observation and the unit conversion in the calculation record. If additional fuel continues during steady-state operation, its consumption and energy rate will also be reported; WCO-specific consumption will not be misrepresented as total fuel consumption.
 
@@ -743,7 +743,7 @@ The laboratory will report the bomb-calorimeter gross calorific value (GCV/HHV),
 
 For as-received GCV and as-received combustible hydrogen (hydrogen excluding the hydrogen in sample moisture), the conversion can be written as:
 
-#align(center)[#set par(first-line-indent: 0pt)$upright("NCV")_("ar") = upright("GCV")_("ar") - (2.442 times (8.936 H_("ar,comb") + m_("ar"))) / 100 $]
+#align(center)[#set par(first-line-indent: 0pt)$ upright("NCV")_("ar") = upright("GCV")_("ar") - (2.442 times (8.936 H_("ar,comb") + m_("ar"))) / 100 $]
 
 Here $H_("ar,comb")$ and $m_("ar")$ are mass percentages on the as-received basis; GCV and NCV are in MJ/kg. If the laboratory's as-received hydrogen includes moisture-bound hydrogen, obtain combustible hydrogen by subtracting $0.1119 m_("ar")$ before using the equation. Do not subtract it again if the laboratory has already excluded moisture-bound hydrogen. If GCV or hydrogen is reported on a dry, air-dried, or dry-ash-free basis, convert it to the as-received basis using the applicable published relationship and the measured moisture/ash data before calculating NCV. Record the actual conversion path and all inputs in the calculation record; do not reproduce or apply every alternative basis equation to the same sample.
 
@@ -753,13 +753,13 @@ The 2.442 term is the latent heat of vaporization of water at 25 °C (MJ/kg), an
 
 The steady-state fuel-energy input rate will be calculated as:
 
-#align(center)[#set par(first-line-indent: 0pt)$dot(E)_("fuel") = sum_j dot(m)_(f,j) upright("LHV")_j $]
+#align(center)[#set par(first-line-indent: 0pt)$ dot(E)_("fuel") = sum_j dot(m)_(f,j) upright("LHV")_j $]
 
 where $j$ indexes every fuel consumed during the steady-state interval, including WCO and any pilot/co-fuel. Use a laboratory-reported as-fired NCV/LHV determined by a validated method, or calculate it from measured GCV/HHV, hydrogen, moisture, and ash on consistent bases; any cited co-fuel value must be traceable and appropriate to the fuel's as-fired basis. For WCO, the mass-flow rate and NCV/LHV paired in this sum must represent the same fuel condition at the atomizer-inlet measurement plane, unless pilot verification demonstrates that conditioned-reservoir values are equivalent within measurement uncertainty. Startup-only pilot fuel will be reported separately and excluded from the steady-state denominator only when it has ended before the measurement window; any fuel that continues during the window must be included. When mass flow is in kg/h and NCV/LHV is in MJ/kg, the product is MJ/h and must be divided by 3.6 to obtain kW. When mass flow is in kg/s, the product is MJ/s (MW) and must be multiplied by 1000 to obtain kW. Convert every fuel-energy rate, auxiliary-power term, and shaft-power term to the same power unit before calculating efficiency.
 
 External auxiliary electrical input will be the sum of measured real power for each included device:
 
-#align(center)[#set par(first-line-indent: 0pt)$dot(E)_("aux") = sum_i P_("aux,i") $]
+#align(center)[#set par(first-line-indent: 0pt)$ dot(E)_("aux") = sum_i P_("aux,i") $]
 
 The devices included in the boundary will be identified before testing. Real power will be measured with a suitable true-power analyzer during the same interval as torque, speed, and fuel mass measurements. Nameplate ratings will not be substituted for measured electrical input.
 
@@ -767,7 +767,7 @@ The devices included in the boundary will be identified before testing. Real pow
 
 The general system-input-to-shaft efficiency expression includes all steady-state fuel-energy input, external auxiliary electrical input, and any external thermal-energy input crossing the boundary. When no external thermal input is used, the thermal-input term is zero, but all active auxiliary electrical inputs remain in the denominator. The fuel-qualified reporting label identifies the steady-state fuel mix; it does not exclude auxiliary electricity from the calculation:
 
-#align(center)[#set par(first-line-indent: 0pt)$eta_("input-to-shaft") = (P_b / (dot(E)_("fuel") + dot(E)_("aux") + dot(Q)_("ext"))) times 100% $]
+#align(center)[#set par(first-line-indent: 0pt)$ eta_("input-to-shaft") = (P_b / (dot(E)_("fuel") + dot(E)_("aux") + dot(Q)_("ext"))) times 100% $]
 
 When external thermal energy is absent, name the result WCO-to-shaft efficiency if WCO is the sole steady-state fuel, or mixed-fuel fuel-to-shaft efficiency if another fuel continues and its energy rate is included. When external thermal energy is supplied, name the result total-input-to-shaft efficiency regardless of the fuel mix. Efficiency will be calculated at the maximum-power operating point for each temperature treatment; values across other load points may also be reported as supporting operating maps. All terms must be expressed in consistent power units. Here $dot(Q)_("ext")$ is the measured rate of external thermal energy crossing the system boundary and is zero when no external thermal input is used. When $dot(Q)_("ext")=0$, the result is the defined steady-state system-input-to-shaft efficiency; when external heat is supplied, include it in the denominator and label the result total-input-to-shaft efficiency. An unmeasured external thermal input invalidates the efficiency calculation.
 
@@ -775,25 +775,25 @@ When external thermal energy is absent, name the result WCO-to-shaft efficiency 
 
 Steam mass flow entering the expander will be measured with a calibrated meter at or immediately upstream of the expander inlet, or determined from a validated mass balance reconciled to that plane:
 
-#align(center)[#set par(first-line-indent: 0pt)$dot(m)_s = m_s / t $]
+#align(center)[#set par(first-line-indent: 0pt)$ dot(m)_s = m_s / t $]
 
 If condensate is collected and weighed after the expander, it represents expander-inlet steam flow only when complete capture is demonstrated and leakage, drains, vents, sample branches, and changes in line/boiler inventory are reconciled. If a calorimeter sample branch is used, measure the main flow downstream of the takeoff or subtract the sampled mass over the same interval. Use the same measurement boundary for all trials and record feedwater, condensate, blowdown, venting, leakage, and boiler-inventory changes.
 
 A supporting feedwater-to-expander-inlet enthalpy-rise rate may be calculated from synchronized steam mass flow and state measurements:
 
-#align(center)[#set par(first-line-indent: 0pt)$dot(E)_("s,rel") = dot(m)_s (h_s - h_("fw")) $]
+#align(center)[#set par(first-line-indent: 0pt)$ dot(E)_("s,rel") = dot(m)_s (h_s - h_("fw")) $]
 
 Here $h_s$ is the specific enthalpy at the measured expander-inlet pressure, temperature, and quality/superheat condition; $h_("fw")$ is feedwater specific enthalpy immediately before the boiler. With mass flow in kg/s and enthalpy in kJ/kg, the result is kW. This is a supporting enthalpy-rise indicator, not shaft power or a general boiler heat-transfer rate. It represents the simplified water-side enthalpy rise only when the steady-state water balance shows feedwater flow equals expander-inlet steam flow within measurement uncertainty and all other outlets are negligible.
 
 If blowdown, vents, drains, leakage, or another outlet is material, calculate a boiler water-side duty only from the complete boiler control-volume balance:
 
-#align(center)[#set par(first-line-indent: 0pt)$dot(Q)_("water") = dot(m)_("bo") h_("bo,out") + sum_k dot(m)_k h_k - dot(m)_("fw") h_("fw") + dot(U)_("boiler") $]
+#align(center)[#set par(first-line-indent: 0pt)$ dot(Q)_("water") = dot(m)_("bo") h_("bo,out") + sum_k dot(m)_k h_k - dot(m)_("fw") h_("fw") + dot(U)_("boiler") $]
 
 The balance requires the boiler-outlet steam flow/state, feedwater flow/state, every material outlet stream, and boiler water/metal inventory change. At verified steady state, the inventory accumulation term is zero. Use a consistent enthalpy reference and synchronized measurements at the corresponding planes. If any material term or required state is unavailable, omit the derived boiler water-side duty rather than closing the balance with an assumption. Boiler-outlet state $h_("bo,out")$ and expander-inlet state $h_s$ are not interchangeable when pressure drop, heat loss, drains, or other state changes occur between them.
 
 Measure steam quality at the same plane as the enthalpy calculation whenever wet steam is possible. If boiler outlet and expander inlet are distinct, use separate representative samples at those planes; do not use one plane's quality to infer the other. A separator/throttling calorimeter is only a candidate when its sample arrangement is validated for the selected plane and the throttled sample is demonstrably superheated. Set its acceptance criterion from the selected instrument, uncertainty, and operating range. If quality cannot be established at the required plane, omit the corresponding enthalpy-based calculation. Obtain properties from recognized steam tables using absolute pressure; when an instrument reports gauge pressure, record local atmospheric pressure and convert once using:
 
-#align(center)[#set par(first-line-indent: 0pt)$p_("abs") = p_g + p_("atm") $]
+#align(center)[#set par(first-line-indent: 0pt)$ p_("abs") = p_g + p_("atm") $]
 
 Use an absolute-pressure or suitably ranged vacuum instrument where condenser exhaust pressure is subatmospheric. Steam-side quantities remain supporting measures and do not replace direct torque-times-speed measurement of useful output.
 
@@ -817,7 +817,7 @@ When inputs share a calibration standard, sensor, balance, reference quantity, o
 
 Use synchronized, equally spaced torque and rotational-speed samples. At each sample, calculate shaft power from the matched torque and speed, then take the arithmetic mean of those paired power values over the accepted steady-state window:
 
-#align(center)[#set par(first-line-indent: 0pt)$overline(P)_b = (1/n) sum_(k=1)^n tau_k (2 pi N_k / 60) $]
+#align(center)[#set par(first-line-indent: 0pt)$ overline(P)_b = (1/n) sum_(k=1)^n tau_k (2 pi N_k / 60) $]
 
 Here $n$ is the number of accepted synchronized samples, $tau_k$ is torque at sample $k$, and $N_k$ is the matching rotational speed in rev/min. Do not multiply separately averaged torque and speed when both fluctuate. If timestamps are irregular or samples are missing, do not treat all observations as equally weighted; use a documented time-weighted reduction or reject the affected window. Use the same accepted time window for every numerator and denominator input.
 
@@ -852,7 +852,7 @@ Republic Act No. 8495 (1998), particularly Sections 33(a) and 35, treats enginee
 The final system must include pressure relief devices with independently verified sizing and independent pressure indication and an independent high-pressure limit/shutdown device separate from the normal operating pressure controller, adequate feedwater, visible boiler water-level indication, and an independent low-water cutoff with fail-safe fuel shutdown, safe ignition and flame supervision, emergency fuel shutoff, electrical protection, effective general ventilation, local exhaust that captures combustion products at source, and maintenance of the manufacturer/PME-approved furnace draft or combustion-chamber pressure condition. Route boiler safety-valve discharge, steam-expander atmospheric exhaust, blowdown, and vents to safe locations away from personnel and occupied areas. The responsible PME/manufacturer must review discharge-line sizing, support, drainage, termination, and any backpressure imposed on relief devices; prevent discharge restrictions and manage hot steam/condensate to avoid scalding. Where the selected design requires negative draft, monitor it with a suitable low-range differential-pressure instrument and stop operation on loss or reversal of draft according to the approved safety procedure. Also provide shielding from hot surfaces, safe fuel storage, and an accessible emergency shutdown procedure. Rotating machinery introduces separate hazards: guard the expander shaft, coupling, brake, and all exposed rotating parts; provide independent overspeed protection and secure mounting; and provide appropriate containment if a flywheel or other high-energy rotating mass is used. Verify the brake's thermal capacity and safe heat-rejection arrangement. Provide a fail-safe fuel shutoff and an independent preheater overtemperature cutout separate from the normal temperature controller; do not rely on the controller setpoint alone. Define and review stop/trip criteria for overspeed, abnormal vibration, guard failure, loss of required cooling, loss of fuel flow during heating, sensor failure, and uncontrolled load or shaft behavior before operation. A licensed PME must review these provisions as part of the final mechanical design. Combustion gases, vapors, and mists must be captured at source and discharged to a safe location so they do not permeate occupied work areas. DOLE's Occupational Safety and Health Standards require suitable air supply, removal of work-generated gases/vapors/mists at their point of origin, and workplace measurement that includes ventilation and substance concentrations; such measurements are to be performed by safety/medical personnel with adequate training and experience (DOLE, n.d., Rules 1076.02–1076.03 and 1077.03). Before indoor or near-occupied testing, an OSH professional must approve the local-exhaust/general-ventilation and workplace-monitoring plan; use calibrated ambient CO or other relevant contaminant measurements where warranted, and establish stop/evacuation criteria against applicable exposure limits. Do not operate if exhaust capture or ventilation fails or the approved exposure criteria are exceeded. This is worker-safety monitoring, not an emissions-performance assessment. The test area must have appropriate fire protection and restricted access. Testing must not proceed if safety devices are unavailable, bypassed, or unverified. Commissioning and pressure testing must be performed by qualified personnel using an approved procedure; this proposal does not certify that any prototype is code-compliant or safe.
 
 #pagebreak()
-#align(center)[#heading(level: 1, numbering: none)[REFERENCES]]
+#align(center)[#set par(first-line-indent: 0pt)#heading(level: 1, numbering: none)[REFERENCES]]
 #v(8pt)
 #set par(first-line-indent: 0pt, hanging-indent: 2em, leading: 0.5em, spacing: 0.5em)
 
