@@ -3,7 +3,15 @@
 **Authoritative source:** `manuscript/figures/proposed-system-schematic.typ`  
 **Rendered output:** Figure 1 in `manuscript/revised_proposal.typ` and the generated Chapter III coursework PDF.  
 **Type:** Original editable Typst-native synthesis; all labels, process paths, measurement planes, and equations are authored as Typst content.  
-**Status:** Proposed functional arrangement only. It does not establish that equipment is available, selected, fabricated, or approved. Native-source replacement is implemented; visual/geometry verification remains in progress.
+**Status:** Proposed functional arrangement only. It does not establish that equipment is available, selected, fabricated, or approved. Native Typst source, rendered geometry checks, and page-scale visual review are complete for candidate head `a387786472452f597e97001a481674ff0e0c3cad`.
+
+## Native Typst implementation and verification
+
+Figure 1 is authored in `manuscript/figures/proposed-system-schematic.typ` and imported by `manuscript/revised_proposal.typ`. The module uses native Typst boxes, grids, vertical stacks, arrows, labels, and math; no SVG or raster figure is required. The full manuscript invokes the spacious layout, while `scripts/generate-coursework.py` selects the compact layout for the standalone Chapter III extract. Both layouts preserve the same wording and technical content without scaling down the type.
+
+The Figure 1 caption and its two literature citations are unchanged. The diagram retains the declared process sequence, combustion-air/flue-gas and water/steam/shaft paths, atomizer-inlet WCO temperature and mass-flow plane, boiler-outlet and expander-inlet steam measurements, torque/speed measurement, synchronized data record, auxiliary real power, exhaust temperature, and the system-input-to-shaft energy boundary. The energy inputs are WCO chemical-energy rate, auxiliary real electrical power, and optional measured external thermal input; the output is directly measured net shaft power. No equipment rating, setpoint, dimension, or final component selection is implied.
+
+**Rendered verification:** pinned Typst 0.15.1 run [#48011116515](https://github.com/Afthen/PS1-Research/actions/runs/48011116515) passed at exact candidate head `a387786472452f597e97001a481674ff0e0c3cad`; artifact [#16145815754](https://github.com/Afthen/PS1-Research/actions/runs/48011116515/artifacts/16145815754). The manuscript PDF is 55 A4 pages (SHA-256 `526487edf8545045f2663816133da7345646f2cf9575fe4c944fb9d7e71ec3ad`); the generated Chapter III PDF is 32 pages (SHA-256 `f5e0321ee6596745863295b33e9d636b8f85ac6785b8074a84c45723887315b5`). The CI geometry gate verifies the exact four masthead lines, uniform masthead baseline rhythm, non-overlapping wrapped cover-title lines, no text-line collisions on both schematic pages, and caption/footer clearance in Chapter III. Page-scale inspection of the title page, manuscript Figure 1 page 21, generated Chapter III Figure 1 page 6, and an unaffected dense body-text page found no clipping or text collisions.
 
 ## Literature figure audit
 
@@ -45,7 +53,7 @@ Source: Louis, M. S. A. R. (2017). *Performance of Micro Steam Engine* [Bachelor
 | Atomizer-inlet temperature and WCO mass-flow measurement | Research-contract requirement | Measurement plane is immediately upstream of the atomizer. This exact point is not supplied by the steam-expander references. |
 | Boiler-outlet and expander-inlet steam state/flow | Weerasinghe & Hounsham Figs. 4–5; research-contract requirement | Measure each plane separately if they differ. Steam quality is measured only where needed and by a validated method. |
 | Shaft torque, rotational speed, brake power | Weerasinghe & Hounsham Figs. 3 and 5; Louis Fig. 5 | Direct mechanical measurement is supported by both sources. The study's primary output remains shaft power, not steam enthalpy or generator output. |
-| Auxiliary real-power metering and complete energy boundary | Research-contract requirement | The declared denominator includes all continuing fuel-energy inputs, external auxiliary electrical real power, and any external thermal input crossing the boundary. Literature diagrams do not establish that this project has metered every auxiliary. |
+| Auxiliary real-power metering and complete energy boundary | Research-contract requirement | The declared input boundary includes WCO chemical-energy rate, auxiliary real electrical power, and any optional measured external thermal input crossing the boundary; directly measured net shaft power is the output. Literature diagrams do not establish that this project has metered every auxiliary. |
 | Exhaust-gas temperature and flue-gas outlet | Research-contract measurement requirement and safety boundary | A supporting process/safety measurement, not an emissions-compliance or pollutant-reduction claim. |
 | DAQ and synchronized measurement record | Weerasinghe & Hounsham Fig. 3; research-contract requirement | Their DAQ architecture is method precedent. The proposed channels and common time base are determined by this experiment. |
 
