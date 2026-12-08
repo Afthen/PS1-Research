@@ -1,16 +1,15 @@
 // Shared semantic-object vertical rhythm for the defense presentation.
-// Each text object owns symmetric margins derived from its nominal font size.
-// Typst weak vertical spacing composes adjacent margins by max(), never sum().
-#let previous-fibonacci(size) = if size == 89pt { 55pt } else if size == 55pt { 34pt } else if size == 34pt { 21pt } else if size == 21pt { 13pt } else if size == 13pt { 8pt } else {
+// Spacing is expressed in Typst layout units, not compensated against visible glyph ink.
+// Weak vertical spaces collapse adjacent clearances by maximum, including at grid edges.
+#let previous-fibonacci(size) = if size == 55pt { 34pt } else if size == 21pt { 13pt } else if size == 13pt { 8pt } else if size == 8pt { 5pt } else {
   panic("No preceding Fibonacci spacing is defined for this text size.")
 }
 
 #let semantic-object(content, size) = {
-  let margin = previous-fibonacci(size)
-  v(margin, weak: true)
-  set text(top-edge: "bounds", bottom-edge: "bounds")
+  let gap = previous-fibonacci(size)
+  v(gap, weak: true)
   content
-  v(margin, weak: true)
+  v(gap, weak: true)
 }
 
 #let semantic-container(content, first-size, last-size) = {
