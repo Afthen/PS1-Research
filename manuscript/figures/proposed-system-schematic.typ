@@ -100,14 +100,12 @@
     #block(width: 100%, inset: if compact { 4pt } else { 7pt }, stroke: 0.8pt)[
       #text(size: 10pt, weight: "bold")[SYSTEM-INPUT-TO-SHAFT ENERGY BOUNDARY]
       #v(5pt)
-      Inputs: WCO chemical-energy rate + auxiliary real electrical power ($P_"aux"$)
-      #linebreak()
-      and optional measured external thermal input ($Q_"ext"$).
+      Inputs: WCO chemical-energy rate + auxiliary real electrical power ($P_"aux"$) + optional measured external heat ($Q_"ext"$).
       #v(if compact { 4pt } else { 5pt })
       Output: directly measured net shaft power ($P_b$); count each input once.
     ]
 
-    #v(4pt)
+     #v(2pt)
     #align(center)[#text(size: 8pt)[Concept only; not to scale; candidate equipment and operating limits remain subject to verification and qualified review.]]
     #v(if compact { 0pt } else { 3pt })
   ]
