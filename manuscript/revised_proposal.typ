@@ -177,9 +177,10 @@
         disparity: calc.max(..column-line-loads) - calc.min(..column-line-loads),
       )
     }
-    let dominates = (a, b) =>
+    let dominates = (a, b) => {
       a.height <= b.height and a.disparity <= b.disparity and
       (a.height < b.height or a.disparity < b.disparity)
+    }
     let normalized-distance = (candidate, candidates) => {
       let heights = candidates.map(item => item.height)
       let disparities = candidates.map(item => item.disparity)
@@ -189,10 +190,16 @@
       let max-disparity = calc.max(..disparities)
       let height-range = max-height - min-height
       let disparity-range = max-disparity - min-disparity
-      let height-loss = if height-range == 0pt { 0 } else
+      let height-loss = if height-range == 0pt {
+        0
+      } else {
         (candidate.height - min-height) / height-range
-      let disparity-loss = if disparity-range == 0 { 0 } else
+      }
+      let disparity-loss = if disparity-range == 0 {
+        0
+      } else {
         (candidate.disparity - min-disparity) / disparity-range
+      }
       calc.sqrt(height-loss * height-loss + disparity-loss * disparity-loss)
     }
     // Retain a bounded Pareto beam. Neither objective dominates by fiat:
