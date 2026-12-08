@@ -118,17 +118,28 @@ jobs:
           for pdf in activity-1-gantt activity-2-leader-members activity-3-answers activity-4-frameworks chapter-i chapter-ii chapter-iii; do
             test -s "$coursework_dir/$pdf.pdf"
           done
-          git worktree add --detach "$preview_dir" HEAD
-          git -C "$preview_dir" switch --orphan typst-preview
-          git -C "$preview_dir" clean -fdx
+          if git ls-remote --exit-code --heads origin typst-preview >/dev/null 2>&1; then
+            git fetch origin refs/heads/typst-preview
+            git worktree add --detach "$preview_dir" FETCH_HEAD
+          else
+            git worktree add --detach "$preview_dir" HEAD
+            git -C "$preview_dir" switch --orphan typst-preview
+            git -C "$preview_dir" clean -fdx
+          fi
           cp "$manuscript_pdf" "$preview_dir/revised_proposal.pdf"
           cp "$presentation_pdf" "$preview_dir/defense.pdf"
+          rm -rf "$preview_dir/coursework"
           mkdir -p "$preview_dir/coursework"
           cp "$coursework_dir/"*.pdf "$preview_dir/coursework/"
           bash "$GITHUB_WORKSPACE/scripts/render-preview-readme.sh" "$preview_dir/README.md"
-          git -C "$preview_dir" add README.md revised_proposal.pdf defense.pdf coursework
-          git -C "$preview_dir" -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -m "Publish proposal PDF for in-GitHub preview"
-          git -C "$preview_dir" push "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" HEAD:refs/heads/typst-preview --force
+          git -C "$preview_dir" add -A
+          if git -C "$preview_dir" diff --cached --quiet; then
+            echo "Preview artifacts are already current; no commit is needed."
+          else
+            git -C "$preview_dir" -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -m "Publish proposal PDF for in-GitHub preview"
+            git -C "$preview_dir" remote set-url origin "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+            git -C "$preview_dir" push origin HEAD:refs/heads/typst-preview
+          fi --force
           echo "Manuscript preview: https://github.com/${GITHUB_REPOSITORY}/blob/typst-preview/revised_proposal.pdf" >> "$GITHUB_STEP_SUMMARY"
           echo "Defense presentation: https://github.com/${GITHUB_REPOSITORY}/blob/typst-preview/defense.pdf" >> "$GITHUB_STEP_SUMMARY"
           echo "Coursework PDFs: https://github.com/${GITHUB_REPOSITORY}/tree/typst-preview/coursework" >> "$GITHUB_STEP_SUMMARY"
