@@ -140,7 +140,6 @@
   #v(30pt)
   #text(size: 12pt)[Barotilla  ·  Dangka  ·  Enriquez  ·  Malgapo]
 ]
-#foot("01", "IMAN")
 ], "01", "IMAN")
 #pagebreak()
 
