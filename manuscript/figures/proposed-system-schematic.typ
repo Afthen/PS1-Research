@@ -22,7 +22,7 @@
 #let stage-sequence-gap = 0pt
 #let flow-arrow-size = 6pt
 #let flow-arrow-height = 10pt
-#let flow-arrow-optical-offset = 2pt
+#let flow-arrow-optical-offset = -1.8pt
 
 #let plane-horizontal-inset = 6pt
 #let plane-top-gap = compact => if compact { 3pt } else { 6pt }
