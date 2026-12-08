@@ -19,7 +19,10 @@ MASTHEAD_GAP_PT = 1.0
 TITLE_PITCH_PT = 16.0
 PITCH_TOLERANCE_PT = 0.25
 GAP_TOLERANCE_PT = 0.25
-PDF_GLYPH_MARGIN_TOLERANCE_PT = 0.5
+PDF_PAGE_BOUNDS_TOLERANCE_PT = 0.5
+# Allow a 1 mm glyph-outline overhang beyond the typographic text area; keep
+# the physical PDF page-edge bound stricter so actual clipping still fails.
+PDF_CONTENT_MARGIN_TOLERANCE_PT = 3.0
 GLYPH_INTERSECTION_TOLERANCE_PT = 0.1
 
 
@@ -393,15 +396,15 @@ def check_rendered_geometry(pdf: Path, label: str, page_margin_pt: float = 0.0):
         glyphs = pdf_text_glyphs(page)
         for text, rect, sequence in glyphs:
             require(
-                rect.x0 >= bounds.x0 - PDF_GLYPH_MARGIN_TOLERANCE_PT
-                and rect.y0 >= bounds.y0 - PDF_GLYPH_MARGIN_TOLERANCE_PT
-                and rect.x1 <= bounds.x1 + PDF_GLYPH_MARGIN_TOLERANCE_PT
-                and rect.y1 <= bounds.y1 + PDF_GLYPH_MARGIN_TOLERANCE_PT,
+                rect.x0 >= bounds.x0 - PDF_PAGE_BOUNDS_TOLERANCE_PT
+                and rect.y0 >= bounds.y0 - PDF_PAGE_BOUNDS_TOLERANCE_PT
+                and rect.x1 <= bounds.x1 + PDF_PAGE_BOUNDS_TOLERANCE_PT
+                and rect.y1 <= bounds.y1 + PDF_PAGE_BOUNDS_TOLERANCE_PT,
                 f"{label} page {page_number}: visible glyph exceeds page bounds: {text!r} at {tuple(rect)!r}",
             )
             require(
-                rect.x0 >= page_margin_pt - PDF_GLYPH_MARGIN_TOLERANCE_PT
-                and rect.x1 <= bounds.x1 - page_margin_pt + PDF_GLYPH_MARGIN_TOLERANCE_PT,
+                rect.x0 >= page_margin_pt - PDF_CONTENT_MARGIN_TOLERANCE_PT
+                and rect.x1 <= bounds.x1 - page_margin_pt + PDF_CONTENT_MARGIN_TOLERANCE_PT,
                 f"{label} page {page_number}: visible glyph exceeds the declared horizontal page margins: "
                 f"{text!r} in span {span_text.get(sequence, '')!r} "
                 f"origin={glyph_origins.get((sequence, ord(text)), None)!r} at {tuple(rect)!r}",
