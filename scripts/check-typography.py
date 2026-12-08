@@ -3,6 +3,7 @@
 
 from __future__ import annotations
 
+import re
 import subprocess
 import sys
 import xml.etree.ElementTree as ET
@@ -18,6 +19,7 @@ MASTHEAD_GAP_PT = 1.0
 TITLE_PITCH_PT = 16.0
 PITCH_TOLERANCE_PT = 0.25
 GAP_TOLERANCE_PT = 0.25
+PDF_TEXT_BBOX_MARGIN_TOLERANCE_PT = 5.25
 
 
 def local_name(tag: str) -> str:
@@ -332,7 +334,7 @@ def horizontal_strokes(page, minimum_length=150.0):
     return [(x0, x1, y) for x0, x1, y in merged if x1 - x0 >= minimum_length]
 
 
-def check_rendered_geometry(pdf: Path, label: str):
+def check_rendered_geometry(pdf: Path, label: str, page_margin_pt: float):
     document = fitz.open(pdf)
     require(document.page_count > 0, f"{label} has no rendered pages")
     total_long_strokes = 0
@@ -345,6 +347,30 @@ def check_rendered_geometry(pdf: Path, label: str):
                 and rect.x1 <= bounds.x1 + 0.5 and rect.y1 <= bounds.y1 + 0.5,
                 f"{label} page {page_number}: text exceeds page bounds: {text!r} at {tuple(rect)!r}",
             )
+            require(
+                rect.x0 >= page_margin_pt - PDF_TEXT_BBOX_MARGIN_TOLERANCE_PT
+                and rect.x1 <= bounds.x1 - page_margin_pt + PDF_TEXT_BBOX_MARGIN_TOLERANCE_PT,
+                f"{label} page {page_number}: text exceeds the declared horizontal page margins: "
+                f"{text!r} at {tuple(rect)!r}",
+            )
+        footer_spans = [
+            (text, rect) for text, rect in spans
+            if re.fullmatch(r"(?:\\d+|[ivxlcdm]+)", text.strip(), re.I)
+            and rect.y0 >= bounds.y1 - 45
+            and abs((rect.x0 + rect.x1) / 2 - bounds.width / 2) <= 40
+        ]
+        for footer_text, footer_rect in footer_spans:
+            for text, rect in spans:
+                if text == footer_text and rect == footer_rect:
+                    continue
+                expanded_footer = fitz.Rect(
+                    footer_rect.x0 - 1, footer_rect.y0 - 1,
+                    footer_rect.x1 + 1, footer_rect.y1 + 1,
+                )
+                require(
+                    not expanded_footer.intersects(rect),
+                    f"{label} page {page_number}: page-number footer collides with {text!r}",
+                )
         strokes = horizontal_strokes(page)
         total_long_strokes += len(strokes)
         for x0, x1, y in strokes:
@@ -583,8 +609,11 @@ def main():
     check_manuscript_typography_tokens(source)
     check_logo_source_contract(source)
     check_logo_masthead_alignment(manuscript)
-    manuscript_strokes = check_rendered_geometry(manuscript, "manuscript")
-    chapter_strokes = check_rendered_geometry(chapter_iii, "Chapter III")
+    margin_match = re.search(r"#let page-margin = ([0-9.]+)mm", source.read_text(encoding="utf-8"))
+    require(margin_match is not None, "declared page-margin token is missing")
+    page_margin_pt = float(margin_match.group(1)) * 72 / 25.4
+    manuscript_strokes = check_rendered_geometry(manuscript, "manuscript", page_margin_pt)
+    chapter_strokes = check_rendered_geometry(chapter_iii, "Chapter III", page_margin_pt)
     check_table_fixture(table_fixture)
     expect_failure(
         "legacy table-header rule collision",
