@@ -63,12 +63,16 @@
 #let previous-fibonacci(size) = if size == 89pt { 55pt } else if size == 55pt { 34pt } else if size == 34pt { 21pt } else if size == 21pt { 13pt } else if size == 13pt { 8pt } else { panic("No preceding Fibonacci spacing is defined for this text size.") }
 #let semantic-object(content, size) = {
   v(previous-fibonacci(size), weak: true)
+  set text(top-edge: "bounds", bottom-edge: "bounds")
   content
   v(previous-fibonacci(size), weak: true)
 }
 #let centered-object(content, size) = {
   v(previous-fibonacci(size), weak: true)
-  align(center)[#content]
+  align(center)[
+    #set text(top-edge: "bounds", bottom-edge: "bounds")
+    #content
+  ]
   v(previous-fibonacci(size), weak: true)
 }
 #let ink = palette.ink
