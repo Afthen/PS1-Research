@@ -10,10 +10,10 @@ The deterministic inventory covers six compiled Typst sources: the revised manus
 | Semantic/research content | 463 |
 | Permitted fractional track | 60 |
 | Formula, physical, statistical, or regulatory constant | 159 |
-| Named layout/design token | 168 |
-| **Total** | **971** |
+| Named layout/design token | 170 |
+| **Total** | **973** |
 
-The **unexplained layout magic-number category is 0**. CI fails if it is nonzero. The 60 fractional-track literals are recorded in the generated inventory and remain owner-deferred; no existing table/deck allocation was changed.
+The **unexplained layout magic-number category is 0**. CI fails if it is nonzero. The 60 fractional-track literals are recorded in the generated inventory and remain owner-deferred; no existing `fr` allocation was changed.
 
 ## Derived geometry and layout contracts
 
@@ -21,6 +21,7 @@ The **unexplained layout magic-number category is 0**. CI fails if it is nonzero
 - Figure 1 panel border strokes use the same measured ratio against the active heading cap height. The energy-boundary title receives measured text-height clearance plus stroke width; compact mode is used for the manuscript figure so its caption stays inside the page content area.
 - The cover's reusable `institutional-masthead` component owns the four-line text block, measured logo frame, equal side tracks, and calibrated optical offsets; the manuscript composes the page by invoking that component.
 - Shared data tables are composed around semantic header/data boundaries: one top rule, one header separator, and one final bottom rule. The header and first row remain together; continuation pages carry data only. A multi-page adversarial fixture checks that headers do not repeat, all rows survive, and exactly three rules are emitted.
+- Schematic stages, process planes, section headings, and flow arrows are reusable Typst components with named geometry; arrow size and vertical clearance are explicit tokens.
 - The manuscript enforces 12 pt ordinary text, 0.5 em leading and paragraph spacing, 2 em first-line indentation, and named hierarchy/cover/list/reference/table tokens. The cover masthead and table of contents retain their documented 10 pt exceptions.
 - The standalone Gantt and generated coursework pages import the same shared typography contract for common type, spacing, margins, and table-cell tokens; the Gantt's existing fractional column allocations remain unchanged.
 - The defense presentation preserves the latest main-branch type scale and spacing hierarchy. Page geometry, paragraph leading, and primary/footer rule strokes are named tokens.
@@ -28,7 +29,7 @@ The **unexplained layout magic-number category is 0**. CI fails if it is nonzero
 ## Hard-rule checks
 
 - Source audit enumerates every numeric token in the six sources, classifies it, and blocks any unexplained unit-bearing layout literal.
-- Rendered-PDF checks use actual glyph bounds for page margins, horizontal-rule collisions, caption/footer clearance, and text overlap. Different-baseline mathematical super/subscripts are not treated as same-line collisions.
+- Rendered-PDF checks use actual glyph bounds for page margins, horizontal-rule collisions, caption/footer clearance, and text overlap. A 1 mm allowance applies only to glyph overhang beyond the text area; page-edge clipping remains checked at 0.5 pt.
 - Positive and deliberately broken negative fixtures exercise table-rule collision, text overlap, and logo visibility/alignment.
 - Table and masthead source checks enforce reusable components. Rendered fixture checks cover multi-page overflow and non-repeating headers.
 
