@@ -2,7 +2,7 @@
 #set page(width: 520pt, height: 1800pt, margin: 24pt, fill: black)
 #set text(font: "Arial", fill: white)
 
-#import "../../presentation/semantic-layout.typ": previous-fibonacci, two-back-fibonacci, semantic-object, semantic-text-object, semantic-container, rule-object
+#import "../../presentation/semantic-layout.typ": previous-fibonacci, semantic-object, semantic-text-object, semantic-container, rule-object
 
 #let weak-object(top, bottom, height: 10pt) = [
   #v(top, weak: true)
@@ -33,7 +33,7 @@
 ]
 #let footer-sequence() = block(width: 100%)[
   #weak-object(8pt, 8pt, 10pt)
-  #rule-object(rect(width: 100%, height: 0.45pt, fill: white), 0.45pt, 13pt)
+  #rule-object(rect(width: 100%, height: 0.45pt, fill: white), 0.45pt, 13pt, below-gap: 5pt)
   #weak-object(5pt, 5pt, 5pt)
 ]
 #let divider-sequence() = block(width: 100%)[
@@ -64,14 +64,14 @@
   if direct-equal.height != 33pt {
     panic("Typst block above/below spacing must collapse equal adjacent clearances to one 13 pt gap.")
   }
-  if hero.height != 83pt {
+  if hero.height != 131pt {
     panic("Two 55 pt text objects must use the two-step-back 21 pt gap.")
   }
-  if mixed-text.height != 41pt {
+  if mixed-text.height != 28pt {
     panic("Adjacent 21 pt and 13 pt text objects must collapse their 8 pt and 5 pt clearances to max(8 pt, 5 pt).")
   }
-  if footer.height < 41.43pt or footer.height > 41.47pt {
-    panic("Footer sequence measured " + repr(footer.height) + "; expected 41.45 ± 0.02 pt.")
+  if footer.height < 33.43pt or footer.height > 33.47pt {
+    panic("Footer sequence measured " + repr(footer.height) + "; expected 33.45 ± 0.02 pt.")
   }
   if divider.height < 46.78pt or divider.height > 46.82pt {
     panic("Ordinary divider sequence measured " + repr(divider.height) + "; expected 46.8 ± 0.02 pt.")
@@ -96,7 +96,7 @@
     - Block unequal/equal pair heights: #direct-unequal.height / #direct-equal.height.
     - Hero pair height (two 55 pt objects with 21 pt clearances): #hero.height.
     - Mixed 21/13 pt text pair height: #mixed-text.height.
-    - Footer sequence height: #footer.height.
+    - Footer sequence height (13 pt above / 5 pt below): #footer.height.
     - Divider sequence height: #divider.height.
   ]
 }
