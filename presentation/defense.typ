@@ -71,6 +71,7 @@
   hero-line-gap: 8pt,
   hero-line-leading: 0pt,
   hero-line-paragraph-spacing: 0pt,
+  rule-stack-spacing: 0pt,
 )
 // Calibrated against rendered glyph ink: 10.5 pt additional Typst leading
 // produces an 8 pt visible body-line gap; 3.5 pt paragraph spacing produces
@@ -104,7 +105,7 @@
 // The divider is a semantic element; visible clearance is checked against rendered glyph ink.
 #let rule-element() = stack(
   dir: ttb,
-  spacing: 0pt,
+  spacing: spacing.rule-stack-spacing,
   v(spacing.standard, weak: false),
   block(width: 100%, height: rule-strokes.primary)[#align(center + horizon)[#rule()]],
   v(spacing.standard, weak: false),
