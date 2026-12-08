@@ -124,8 +124,7 @@
     let masthead-line = body => box(
       width: 100%,
       height: 14pt,
-      align: center,
-      body,
+    )[ #align(center)[body] ]
     )
     let school-masthead = stack(
       dir: ttb,
