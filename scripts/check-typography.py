@@ -8,6 +8,8 @@ import sys
 import xml.etree.ElementTree as ET
 from pathlib import Path
 
+import fitz
+
 # Poppler reports the masthead text boxes at a 14 pt pitch with a 1 pt
 # glyph-box gap for the pinned Typst 0.15.1 / Poppler build. The tolerance
 # allows only PDF-coordinate rounding, not a different layout.
@@ -254,16 +256,154 @@ def check_bold_wrap_fixture(fixture: Path):
         require_nonoverlap(gaps, label)
 
 
+
+def pdf_text_spans(page):
+    spans = []
+    for block in page.get_text("dict")["blocks"]:
+        if block.get("type") != 0:
+            continue
+        for line in block.get("lines", []):
+            for span in line.get("spans", []):
+                text = span.get("text", "").strip()
+                if text:
+                    spans.append((text, fitz.Rect(span["bbox"])))
+    return spans
+
+
+def horizontal_strokes(page, minimum_length=150.0):
+    strokes = []
+    for drawing in page.get_drawings():
+        for item in drawing.get("items", []):
+            if item[0] == "l":
+                start, end = item[1], item[2]
+                if abs(start.y - end.y) <= 0.25 and abs(end.x - start.x) >= minimum_length:
+                    strokes.append((min(start.x, end.x), max(start.x, end.x), (start.y + end.y) / 2))
+            elif item[0] == "re":
+                rect = item[1]
+                if rect.height <= 0.75 and rect.width >= minimum_length:
+                    strokes.append((rect.x0, rect.x1, (rect.y0 + rect.y1) / 2))
+    return strokes
+
+
+def check_rendered_geometry(pdf: Path, label: str):
+    document = fitz.open(pdf)
+    require(document.page_count > 0, f"{label} has no rendered pages")
+    total_long_strokes = 0
+    for page_number, page in enumerate(document, start=1):
+        bounds = page.rect
+        spans = pdf_text_spans(page)
+        for text, rect in spans:
+            require(
+                rect.x0 >= bounds.x0 - 0.5 and rect.y0 >= bounds.y0 - 0.5
+                and rect.x1 <= bounds.x1 + 0.5 and rect.y1 <= bounds.y1 + 0.5,
+                f"{label} page {page_number}: text exceeds page bounds: {text!r} at {tuple(rect)!r}",
+            )
+        strokes = horizontal_strokes(page)
+        total_long_strokes += len(strokes)
+        for x0, x1, y in strokes:
+            for text, rect in spans:
+                x_overlap = min(x1, rect.x1) - max(x0, rect.x0)
+                if x_overlap > 2.0 and rect.y0 + 0.2 < y < rect.y1 - 0.2:
+                    raise SystemExit(
+                        f"Typography regression: {label} page {page_number}: "
+                        f"horizontal rule intersects text {text!r}; "
+                        f"rule=({x0:.2f},{y:.2f})–({x1:.2f},{y:.2f}), "
+                        f"text_bbox={tuple(rect)!r}"
+                    )
+    document.close()
+    return total_long_strokes
+
+
+def check_table_fixture(fixture: Path):
+    document = fitz.open(fixture)
+    require(document.page_count >= 2, "table fixture must span at least two pages")
+    all_text = [page.get_text() for page in document]
+    header_a = sum(page_text.count("HEADER-A-UNIQUE") for page_text in all_text)
+    header_b = sum(page_text.count("HEADER-B-UNIQUE") for page_text in all_text)
+    require(header_a == 1 and header_b == 1,
+            f"table headers must appear exactly once across page overflow; got A={header_a}, B={header_b}")
+    rows = sum(page_text.count("ROW-") for page_text in all_text)
+    require(rows == 30, f"table fixture lost or duplicated data rows: expected 30, got {rows}")
+    strokes = [stroke for page in document for stroke in horizontal_strokes(page)]
+    require(
+        len(strokes) == 3,
+        f"multi-page table must render exactly three rules total (top, header separator, bottom); found {len(strokes)}",
+    )
+    for page_number, page in enumerate(document, start=1):
+        spans = pdf_text_spans(page)
+        for x0, x1, y in horizontal_strokes(page):
+            for text, rect in spans:
+                x_overlap = min(x1, rect.x1) - max(x0, rect.x0)
+                if x_overlap > 2.0 and rect.y0 + 0.2 < y < rect.y1 - 0.2:
+                    raise SystemExit(
+                        f"Typography regression: table fixture page {page_number}: "
+                        f"rule intersects {text!r} at y={y:.2f} pt"
+                    )
+    document.close()
+
+
+def check_logo_masthead_alignment(manuscript: Path):
+    document = fitz.open(manuscript)
+    page = document[0]
+    masthead_lines = [
+        "REPUBLIC OF THE PHILIPPINES",
+        'EULOGIO "AMANG" RODRIGUEZ INSTITUTE OF SCIENCE AND TECHNOLOGY',
+        "Nagtahan, Sampaloc, Manila 1008",
+        "COLLEGE OF ENGINEERING",
+    ]
+    masthead_rects = [rect for text in masthead_lines for rect in page.search_for(text)]
+    require(len(masthead_rects) == 4, f"cover masthead geometry incomplete: found {len(masthead_rects)} of four lines")
+    masthead = fitz.Rect(masthead_rects[0])
+    for rect in masthead_rects[1:]:
+        masthead |= rect
+    masthead_center = (masthead.y0 + masthead.y1) / 2
+
+    images = []
+    seen = set()
+    for image in page.get_images(full=True):
+        xref = image[0]
+        if xref in seen:
+            continue
+        seen.add(xref)
+        for rect in page.get_image_rects(xref):
+            images.append((xref, fitz.Rect(rect)))
+    require(len(images) == 2, f"cover must contain exactly two institutional logo frames; found {len(images)}")
+    for xref, rect in images:
+        center = (rect.y0 + rect.y1) / 2
+        require(
+            abs(center - masthead_center) <= 1.0,
+            f"cover logo frame xref {xref} is not vertically centered on masthead: "
+            f"logo_center={center:.2f} pt, masthead_center={masthead_center:.2f} pt",
+        )
+    document.close()
+
+
+def check_literal_header_rules(source: Path):
+    text = source.read_text(encoding="utf-8")
+    require("table.header(repeat: true" not in text,
+            "manuscript source must not repeat table headers on continuation pages")
+
 def main():
-    if len(sys.argv) != 4:
-        raise SystemExit("Usage: check-typography.py MANUSCRIPT.pdf CHAPTER-III.pdf BOLD-WRAP-FIXTURE.pdf")
+    if len(sys.argv) != 5:
+        raise SystemExit("Usage: check-typography.py MANUSCRIPT.pdf CHAPTER-III.pdf BOLD-WRAP-FIXTURE.pdf TABLE-FIXTURE.pdf")
     manuscript = Path(sys.argv[1])
     chapter_iii = Path(sys.argv[2])
-    fixture = Path(sys.argv[3])
+    bold_fixture = Path(sys.argv[3])
+    table_fixture = Path(sys.argv[4])
     manuscript_pages = check_cover(manuscript)
     check_schematic(manuscript_pages, chapter_iii)
-    check_bold_wrap_fixture(fixture)
-    print("Rendered typography checks passed: exact masthead pitch, wrapped-bold fixtures at multiple widths, and native schematic fit.")
+    check_bold_wrap_fixture(bold_fixture)
+    check_literal_header_rules(Path("manuscript/revised_proposal.typ"))
+    check_logo_masthead_alignment(manuscript)
+    manuscript_strokes = check_rendered_geometry(manuscript, "manuscript")
+    chapter_strokes = check_rendered_geometry(chapter_iii, "Chapter III")
+    check_table_fixture(table_fixture)
+    print(
+        "Rendered typography checks passed: masthead pitch, logo-frame alignment, "
+        "all-page text/rule clearance, page bounds, bold wrapping, and three-rule "
+        f"multi-page table fixture (long strokes: manuscript={manuscript_strokes}, "
+        f"Chapter III={chapter_strokes})."
+    )
 
 
 if __name__ == "__main__":
