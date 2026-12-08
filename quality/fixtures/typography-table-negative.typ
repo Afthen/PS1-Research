@@ -4,9 +4,9 @@
 #set text(font: "Arial", size: 12pt)
 #set par(justify: false, leading: 0.5em, spacing: 0.5em, first-line-indent: 0pt)
 
+#block(width: 100%)[
 #table(
   columns: 1,
-  width: 100%,
   column-gutter: 0pt,
   row-gutter: 0.5em,
   stroke: none,
@@ -18,3 +18,4 @@
   ),
   table.cell(inset: 0pt)[A body row that follows the deliberately malformed header rule.],
 )
+]
