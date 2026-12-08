@@ -456,7 +456,9 @@ def measure_rendered_logo_optical_offsets(pdf: Path) -> tuple[float, float]:
 
 def check_manuscript_typography_tokens(source: Path):
     text = source.read_text(encoding="utf-8")
-    required = (
+    module_text = (source.parent / "typography.typ").read_text(encoding="utf-8")
+    required_module_tokens = (
+        "#let page-margin = 20mm",
         "#let body-text-size = 12pt",
         "#let body-leading = 0.5em",
         "#let body-paragraph-spacing = 0.5em",
@@ -467,15 +469,16 @@ def check_manuscript_typography_tokens(source: Path):
         "#let post-table-gap = 2em",
         "#let cover-masthead-font-size = 10pt",
         "#let outline-text-size = 10pt",
-        "below: post-table-gap",
-        "#set text(size: outline-text-size)",
     )
-    for token in required:
-        require(token in text, f"owner typography contract is missing or changed: {token}")
+    for token in required_module_tokens:
+        require(token in module_text, f"owner typography contract is missing or changed: {token}")
+    require("below: post-table-gap" in text, "the manuscript must apply the owner-approved 2 em post-table gap")
+    require("#set text(size: outline-text-size)" in text, "the table of contents must use the shared 10 pt token")
 
 def check_logo_source_contract(source: Path):
     text = source.read_text(encoding="utf-8")
-    require("page-margin = 20mm" in text and "width: 100% - 2 * page-margin" in text and "columns: (1fr, auto, 1fr)" in text and "align: horizon + center" in text,
+    module_text = (source.parent / "typography.typ").read_text(encoding="utf-8")
+    require("page-margin = 20mm" in module_text and "width: 100% - 2 * page-margin" in text and "columns: (1fr, auto, 1fr)" in text and "align: horizon + center" in text,
             "cover logos and masthead must use equal side tracks around a centered masthead")
     require("[#align(horizon + center)[#body]]" in text and "align: horizon + center" in text,
             "masthead glyphs and logo frames must both be vertically centered in their layout cells")
@@ -609,7 +612,7 @@ def main():
     check_manuscript_typography_tokens(source)
     check_logo_source_contract(source)
     check_logo_masthead_alignment(manuscript)
-    margin_match = re.search(r"#let page-margin = ([0-9.]+)mm", source.read_text(encoding="utf-8"))
+    margin_match = re.search(r"#let page-margin = ([0-9.]+)mm", (source.parent / "typography.typ").read_text(encoding="utf-8"))
     require(margin_match is not None, "declared page-margin token is missing")
     page_margin_pt = float(margin_match.group(1)) * 72 / 25.4
     manuscript_strokes = check_rendered_geometry(manuscript, "manuscript", page_margin_pt)
