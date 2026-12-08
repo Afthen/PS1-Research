@@ -175,7 +175,7 @@
       [],
       [],
       [],
-      align(center + horizon)[#move(dy: spacing.flow-turn-optical-y)[#text(size: type-scale.symbol, weight: "bold")[↓]]],
+      align(center + horizon)[#text(size: type-scale.symbol, weight: "bold")[↓]],
     )
   ]
 ]
