@@ -12,8 +12,8 @@
 | Semantic/research content | 463 |
 | Permitted fractional track | 60 |
 | Formula, physical, statistical, or regulatory constant | 159 |
-| Named layout/design token | 181 |
-| **Total** | **984** |
+| Named layout/design token | 168 |
+| **Total** | **971** |
 
 ## Permitted fractional-track values
 
@@ -33,7 +33,7 @@ These are deliberately left unchanged, as authorized:
 - `manuscript/figures/proposed-system-schematic.typ:156` — `1fr, 1fr`
 - `manuscript/figures/proposed-system-schematic.typ:164` — `1fr, 1fr, 1fr`
 - `manuscript/typography.typ:114` — `1fr, 1fr`
-- `coursework/gantt.typ:39` — `3.1fr, 0.62fr, 0.62fr, 0.62fr, 0.62fr, 2.3fr`
+- `coursework/gantt.typ:27` — `3.1fr, 0.62fr, 0.62fr, 0.62fr, 0.62fr, 2.3fr`
 - `presentation/defense.typ:86` — `1fr`
 - `presentation/defense.typ:102` — `1fr`
 - `presentation/defense.typ:103` — `1fr`
@@ -440,32 +440,19 @@ The following inventory records every numeric token on each non-comment source l
 | `manuscript/typography.typ` | 219 | `100%` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `header-block + continuation-block + line(length: 100%, stroke: rule-stroke)` |
 | `research/research-contract.typ` | 16 | `40, 000` | Semantic/research content | Year, identifier, count, measured/reported value, standard number, or other research content—not a layout parameter. | `#let budget_ceiling = "₱40,000"` |
 | `research/research-contract.typ` | 17 | `20, 000` | Semantic/research content | Year, identifier, count, measured/reported value, standard number, or other research content—not a layout parameter. | `#let base_case_target = "₱20,000"` |
-| `coursework/gantt.typ` | 2 | `13mm` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let gantt-page-margin-x = 13mm` |
-| `coursework/gantt.typ` | 3 | `12mm` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let gantt-page-margin-y = 12mm` |
-| `coursework/gantt.typ` | 4 | `12pt` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let gantt-header-footer-font-size = 12pt` |
-| `coursework/gantt.typ` | 5 | `12pt` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let gantt-body-font-size = 12pt` |
-| `coursework/gantt.typ` | 6 | `0.18em` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let gantt-leading = 0.18em` |
-| `coursework/gantt.typ` | 7 | `0.4em` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let gantt-paragraph-spacing = 0.4em` |
-| `coursework/gantt.typ` | 8 | `3pt` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let gantt-title-gap = 3pt` |
-| `coursework/gantt.typ` | 9 | `10pt` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let gantt-major-gap = 10pt` |
-| `coursework/gantt.typ` | 10 | `0.6em` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let gantt-table-column-gutter = 0.6em` |
-| `coursework/gantt.typ` | 11 | `0.9em` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let gantt-table-row-gutter = 0.9em` |
-| `coursework/gantt.typ` | 12 | `3pt` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let gantt-table-inset-x = 3pt` |
-| `coursework/gantt.typ` | 13 | `5pt` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let gantt-table-inset-y = 5pt` |
-| `coursework/gantt.typ` | 14 | `1em` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let gantt-table-header-inset = 1em` |
-| `coursework/gantt.typ` | 20 | `1` | Semantic/research content | Year, identifier, count, measured/reported value, standard number, or other research content—not a layout parameter. | `numbering: "1",` |
-| `coursework/gantt.typ` | 21 | `90, 1, 1` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `header: context align(right)[#text(size: gantt-header-footer-font-size, fill: luma(90))[PROJECT STUDY 1 \| ACTIVITY 1]],` |
-| `coursework/gantt.typ` | 22 | `90, 1` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `footer: context align(center)[#text(size: gantt-body-font-size, fill: luma(90))[Idealized four-week plan · Page #counter(page).display("1")]],` |
-| `coursework/gantt.typ` | 27 | `1` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `#text(size: gantt-body-font-size, weight: "bold")[PROJECT STUDY 1 — RESEARCH WORK PLAN]` |
-| `coursework/gantt.typ` | 31 | `555555` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `#text(size: gantt-body-font-size, fill: rgb("#555555"))[Idealized, continuous work plan from initial research planning through proposal defense]` |
-| `coursework/gantt.typ` | 39 | `3.1fr, 0.62fr, 0.62fr, 0.62fr, 0.62fr, 2.3fr` | Permitted fractional track | Explicitly retained under owner direction; allocation is recorded, not refactored. | `columns: (3.1fr, 0.62fr, 0.62fr, 0.62fr, 0.62fr, 2.3fr),` |
-| `coursework/gantt.typ` | 40 | `0` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `table.hline(y: 0, position: top, stroke: rule-stroke),` |
-| `coursework/gantt.typ` | 47 | `1` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `table.cell(inset: (top: gantt-table-header-inset))[*Week 1*],` |
-| `coursework/gantt.typ` | 48 | `2` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `table.cell(inset: (top: gantt-table-header-inset))[*Week 2*],` |
-| `coursework/gantt.typ` | 49 | `3` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `table.cell(inset: (top: gantt-table-header-inset))[*Week 3*],` |
-| `coursework/gantt.typ` | 50 | `4` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `table.cell(inset: (top: gantt-table-header-inset))[*Week 4*],` |
-| `coursework/gantt.typ` | 52 | `1` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `table.hline(y: 1, position: top, stroke: rule-stroke),` |
-| `coursework/gantt.typ` | 59 | `555555` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `#text(size: gantt-body-font-size, fill: rgb("#555555"))[The bars indicate planned periods of active work. Activities overlap intentionally to represen` |
+| `coursework/gantt.typ` | 8 | `1` | Semantic/research content | Year, identifier, count, measured/reported value, standard number, or other research content—not a layout parameter. | `numbering: "1",` |
+| `coursework/gantt.typ` | 9 | `90, 1, 1` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `header: context align(right)[#text(size: body-text-size, fill: luma(90))[PROJECT STUDY 1 \| ACTIVITY 1]],` |
+| `coursework/gantt.typ` | 10 | `90, 1` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `footer: context align(center)[#text(size: body-text-size, fill: luma(90))[Idealized four-week plan · Page #counter(page).display("1")]],` |
+| `coursework/gantt.typ` | 15 | `1` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `#text(size: body-text-size, weight: "bold")[PROJECT STUDY 1 — RESEARCH WORK PLAN]` |
+| `coursework/gantt.typ` | 19 | `555555` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `#text(size: body-text-size, fill: rgb("#555555"))[Idealized, continuous work plan from initial research planning through proposal defense]` |
+| `coursework/gantt.typ` | 27 | `3.1fr, 0.62fr, 0.62fr, 0.62fr, 0.62fr, 2.3fr` | Permitted fractional track | Explicitly retained under owner direction; allocation is recorded, not refactored. | `columns: (3.1fr, 0.62fr, 0.62fr, 0.62fr, 0.62fr, 2.3fr),` |
+| `coursework/gantt.typ` | 28 | `0` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `table.hline(y: 0, position: top, stroke: rule-stroke),` |
+| `coursework/gantt.typ` | 35 | `1` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `table.cell(inset: (top: gantt-header-top-inset))[*Week 1*],` |
+| `coursework/gantt.typ` | 36 | `2` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `table.cell(inset: (top: gantt-header-top-inset))[*Week 2*],` |
+| `coursework/gantt.typ` | 37 | `3` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `table.cell(inset: (top: gantt-header-top-inset))[*Week 3*],` |
+| `coursework/gantt.typ` | 38 | `4` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `table.cell(inset: (top: gantt-header-top-inset))[*Week 4*],` |
+| `coursework/gantt.typ` | 40 | `1` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `table.hline(y: 1, position: top, stroke: rule-stroke),` |
+| `coursework/gantt.typ` | 47 | `555555` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `#text(size: body-text-size, fill: rgb("#555555"))[The bars indicate planned periods of active work. Activities overlap intentionally to represent stea` |
 | `presentation/defense.typ` | 4 | `13.333in` | Named layout/design token | Member of a named multi-line design-token tuple; purpose is visible at the enclosing definition. | `width: 13.333in,` |
 | `presentation/defense.typ` | 5 | `7.5in` | Named layout/design token | Member of a named multi-line design-token tuple; purpose is visible at the enclosing definition. | `height: 7.5in,` |
 | `presentation/defense.typ` | 6 | `0.62in` | Named layout/design token | Member of a named multi-line design-token tuple; purpose is visible at the enclosing definition. | `margin-x: 0.62in,` |
