@@ -9,14 +9,14 @@
 #let line = text(size: 13pt)[The next line uses the same body role and paragraph leading.]
 
 #context {
-  let k = measure(box[#kicker])
-  let t = measure(box[#title])
-  let d = measure(box[#detail])
+  let k = measure(grid(columns: (1fr,), [#kicker]))
+  let t = measure(grid(columns: (1fr,), [#title]))
+  let d = measure(grid(columns: (1fr,), [#detail]))
   let l = measure(line)
-  let kt = measure(stack(dir: ttb, spacing: 25pt, box[#kicker], box[#title]))
-  let td = measure(stack(dir: ttb, spacing: 4.5pt, box[#title], box[#detail]))
-  let flow = measure(stack(dir: ttb, spacing: 17.5pt, box[#title], box[#detail]))
-  let body = measure(stack(dir: ttb, spacing: 16pt, box[#detail], box[#line]))
+  let kt = measure(stack(dir: ttb, spacing: 25pt, grid(columns: (1fr,), [#kicker]), grid(columns: (1fr,), [#title])))
+  let td = measure(stack(dir: ttb, spacing: 4.5pt, grid(columns: (1fr,), [#title]), grid(columns: (1fr,), [#detail])))
+  let flow = measure(stack(dir: ttb, spacing: 17.5pt, grid(columns: (1fr,), [#title]), grid(columns: (1fr,), [#detail])))
+  let body = measure(stack(dir: ttb, spacing: 16pt, grid(columns: (1fr,), [#detail]), grid(columns: (1fr,), [#line])))
   [
     = Typst 0.15.1 layout measurements — defense spacing baseline
 
