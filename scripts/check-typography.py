@@ -191,7 +191,7 @@ def check_no_line_collisions(page: ET.Element, label: str):
             if x_overlap > 2 and y_overlap > 0.5:
                 raise SystemExit(
                     f"Typography regression: overlapping rendered lines on {label}: "
-                    f"{left_text!r} / {right_text!r} (overlap {y_overlap:.2f} pt)"
+                    f"{left_text!r} / {right_text!r} (x-overlap {x_overlap:.2f} pt; y-overlap {y_overlap:.2f} pt; left={left!r}; right={right!r})"
                 )
 
 
@@ -595,6 +595,9 @@ def check_shared_table_source(source: Path, module: Path):
             "header/first-row and continuation data must have distinct page-flow contracts")
     require("header-vertical-inset = cap-height * table-header-clearance-in-cap-heights" in module_text and "table-header-clearance-in-cap-heights = 2" in module_text,
             "header text clearance must derive from measured cap height")
+    schematic_text = (source.parent / "figures/proposed-system-schematic.typ").read_text(encoding="utf-8")
+    require("let boundary-title-gap = measure(" in schematic_text and "boundary-title-gap(compact)" not in schematic_text,
+            "schematic title separation must derive from the measured heading font metrics")
     require('rule-stroke = cap-height * float(sys.inputs.at("table-rule-stem-ratio"))' in module_text,
             "table rule thickness must derive from the measured font stem")
 
