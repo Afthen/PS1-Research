@@ -13,10 +13,10 @@
 ## Current candidate status — 7 December 2026
 
 - **Manuscript:** first lean pass completed for the theoretical framework, LHV basis, conditional steam/boiler balance, uncertainty/statistical treatment, and repeated energy-boundary explanation. Current output is 46 A4 pages; page count is not a target.
-- **System diagram:** original editable `manuscript/figures/proposed-system-schematic.svg`, with literature figure audit and source-to-feature traceability in `quality/system-schematic-source-map.md`. No published figure was copied.
+- **System diagram:** original editable native Typst component `manuscript/figures/proposed-system-schematic.typ`, with literature figure audit and source-to-feature traceability in `quality/system-schematic-source-map.md`. No published figure was copied.
 - **Equation record:** `quality/equation-and-lean-audit.md` inventories the original mathematical content and records dispositions and changes.
 - **Presentation:** seven slides assign first-response speaking roles to Iman (Member 1), Neil (Member 2), Ernest (Member 3), and Malgapo (Member 4). Timing and explicit handoffs are in `quality/defense-presentation-notes.md`; the role charter is aligned.
-- **Build support:** the manuscript uses a project-root-anchored SVG path, so the main source and generated Chapter III extract resolve the same asset. The coursework generator and workflow remain unchanged.
+- **Build support:** the manuscript imports the native Typst schematic module; the source-synchronized coursework generator invokes its compact layout for the standalone Chapter III extract. Rendered-PDF typography and schematic geometry checks are included in the pinned Typst workflow.
 - **Independent challenge:** the current lean candidate has been re-challenged against all 27 existing panel questions plus five new diagram/equation/boundary questions in `quality/adversarial-defense-readiness.md` (M-193). The documentary challenge is complete; Phase 06 remains not passed.
 - **Remaining human gates:** all four members must individually understand the entire proposal, confirm their role, and rehearse the 4:55 sequence. The official PS1 template/rubric remains unprovided. Laboratory suitability, hydrogen reporting basis, facility, expander, boiler, burner/atomizer, brake, instrument/calibration, costs, and all site-specific safety/permit approvals remain unresolved.
 - **Scope boundary:** no equipment is selected, fabricated, tested, or commissioned. No numerical T1–T3, operating pressure, steam rate, output power, or experimental uncertainty is asserted. This is a proposal, not a validated prototype.
@@ -125,3 +125,12 @@ Chapters I–III are a mature, revisable baseline. Next-semester facility select
 - That a bibliography/reference count proves every claim is supported or that team comprehension is established by the written document.
 
 **Completion rule:** A defense-readiness conclusion must be grounded in researcher/team confirmation and institutional requirements actually supplied; document it in `PROJECT_CONTEXT.md` with evidence links. Rehearsal and delivery feedback remain tracked in standalone task #59. The lifecycle research can remain incomplete while the proposal is ready for this defense; those are different acceptance questions.
+
+
+## 8 December 2026 — Native Typst figure and typography regression correction
+
+The active manuscript candidate replaces the prior SVG with the native Typst module `manuscript/figures/proposed-system-schematic.typ`. The full manuscript uses its spacious layout and generated Chapter III uses the compact layout; both retain the same process paths, measurement planes, synchronized channels, energy boundary, caveats, caption, and literature citations. The source-to-feature map is authoritative for the detailed traceability.
+
+The cover-title wrap defect was traced to a 6 pt baseline interval inside an inline bold text run. It is now a paragraph block with explicit 16 pt leading. The institutional masthead is four fixed 14 pt rows, with zero inter-row spacing and logo frames measured from the resulting block. The four lines use one consistent face/weight so line metrics remain uniform; the supplied straight quotation marks are preserved.
+
+Pinned Typst 0.15.1 run [#48011116515](https://github.com/Afthen/PS1-Research/actions/runs/48011116515) passed at candidate head `a387786472452f597e97001a481674ff0e0c3cad`; artifact [#16145815754](https://github.com/Afthen/PS1-Research/actions/runs/48011116515/artifacts/16145815754). The new Poppler-backed PDF geometry gate verifies the masthead, wrapped title, both schematic pages, and Chapter III caption/footer clearance. Page-scale visual review covered the title page, manuscript Figure 1, generated Chapter III Figure 1, and a dense unaffected body-text page. No clipping or text collisions were observed. This does not establish institutional-format acceptance.
