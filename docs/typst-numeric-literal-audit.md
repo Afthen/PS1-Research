@@ -284,9 +284,9 @@ The following inventory records every numeric token on each non-comment source l
 | `manuscript/figures/proposed-system-schematic.typ` | 18 | `5pt` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let stage-bottom-gap = 5pt` |
 | `manuscript/figures/proposed-system-schematic.typ` | 19 | `3pt, 6pt` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let stage-cell-inset = compact => if compact { 3pt } else { 6pt }` |
 | `manuscript/figures/proposed-system-schematic.typ` | 20 | `0.25em` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let stage-number-gap = 0.25em` |
-| `manuscript/figures/proposed-system-schematic.typ` | 21 | `3pt` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let stage-sequence-gap = 3pt` |
+| `manuscript/figures/proposed-system-schematic.typ` | 21 | `2pt` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let stage-sequence-gap = 2pt` |
 | `manuscript/figures/proposed-system-schematic.typ` | 22 | `6pt` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let flow-arrow-size = 6pt` |
-| `manuscript/figures/proposed-system-schematic.typ` | 23 | `8pt` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let flow-arrow-height = 8pt` |
+| `manuscript/figures/proposed-system-schematic.typ` | 23 | `10pt` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let flow-arrow-height = 10pt` |
 | `manuscript/figures/proposed-system-schematic.typ` | 25 | `6pt` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let plane-horizontal-inset = 6pt` |
 | `manuscript/figures/proposed-system-schematic.typ` | 26 | `3pt, 6pt` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let plane-top-gap = compact => if compact { 3pt } else { 6pt }` |
 | `manuscript/figures/proposed-system-schematic.typ` | 27 | `5pt` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let plane-title-gap = 5pt` |
