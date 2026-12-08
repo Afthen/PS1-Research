@@ -44,6 +44,17 @@
 #let coursework-answer-gap = 8pt
 #let schedule-bar-height = 7pt
 #let schedule-bar-radius = 2pt
+#let gantt-margin-x = 13mm
+#let gantt-margin-y = 12mm
+#let gantt-leading = 0.18em
+#let gantt-paragraph-spacing = 0.4em
+#let gantt-title-gap = 3pt
+#let gantt-table-gap = 10pt
+#let gantt-column-gutter = 0.6em
+#let gantt-row-gutter = 0.9em
+#let gantt-cell-inset-x = 3pt
+#let gantt-cell-inset-y = 5pt
+#let gantt-header-top-inset = 1em
 #let no-table-cell-inset = 0pt
 
 // The table is composed from a non-breakable heading/first-row block, a breakable
