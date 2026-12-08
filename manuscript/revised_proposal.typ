@@ -120,7 +120,7 @@
     let school-masthead = [
       #set par(leading: 1em, spacing: 0pt, first-line-indent: 0pt)
       #text(size: 12pt, weight: "bold")[REPUBLIC OF THE PHILIPPINES] \
-      #text(size: 12pt, weight: "bold", smartquotes: false)[EULOGIO "AMANG" RODRIGUEZ INSTITUTE OF SCIENCE AND TECHNOLOGY] \
+      #text("EULOGIO \"AMANG\" RODRIGUEZ INSTITUTE OF SCIENCE AND TECHNOLOGY", size: 12pt, weight: "bold") \
       #text(size: 12pt)[Nagtahan, Sampaloc, Manila 1008] \
       #text(size: 12pt, weight: "bold")[COLLEGE OF ENGINEERING]
     ]
