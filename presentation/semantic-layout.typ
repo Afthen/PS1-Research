@@ -17,3 +17,12 @@
   content
   v(previous-fibonacci(last-size), weak: true)
 }
+
+
+// A rule occupies its stroke extent and declares layout clearance on both sides.
+#let rule-object(content, stroke-height, gap) = block(
+  above: gap,
+  below: gap,
+  width: 100%,
+  height: stroke-height,
+)[#content]
