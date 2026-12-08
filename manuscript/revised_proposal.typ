@@ -66,29 +66,6 @@
   assert(header-cells.len() == column-count, message: "Measured table header must contain one cell per column.")
   let header-cells = header-cells.map(cell => table.cell(inset: (top: 1em, bottom: 0.25em))[#cell])
   let first-data-row = data.slice(0, column-count).map(cell => table.cell(inset: (top: 0.25em))[#cell])
-  let row-count = calc.quo(data.len(), column-count)
-
-  // A zero-width guard column uses a two-row span to keep adjacent data rows
-  // together at page boundaries. Pair from the end so the final row always
-  // belongs to a protected pair whenever the table has at least two rows.
-  // The first gutter is zero, so the hidden structural column adds no width.
-  let guarded-data = data.slice(0, 0)
-  if calc.odd(row-count) {
-    guarded-data.push(table.cell(rowspan: 1, breakable: false, inset: 0pt, stroke: none)[])
-    for cell in first-data-row {
-      guarded-data.push(cell)
-    }
-  }
-  let first-pair = if calc.odd(row-count) { 1 } else { 0 }
-  for row-index in range(first-pair, row-count, step: 2) {
-    let span = calc.min(2, row-count - row-index)
-    guarded-data.push(table.cell(rowspan: span, breakable: false, inset: 0pt, stroke: none)[])
-    let start = row-index * column-count
-    let end = calc.min((row-index + span) * column-count, data.len())
-    for cell in data.slice(start, end) {
-      guarded-data.push(cell)
-    }
-  }
 
   set par(justify: false, leading: 0.5em, spacing: 0.5em, first-line-indent: 0pt)
 
@@ -98,16 +75,17 @@
   let rule-stroke = cap-height * float(sys.inputs.at("table-rule-stem-ratio"))
 
   table(
-      columns: (0pt, ..range(0, column-count).map(_ => auto)),
+      columns: column-count,
       table.hline(y: 0, position: top, stroke: rule-stroke),
       stroke: stroke,
-      column-gutter: (0pt, column-gutter),
+      column-gutter: column-gutter,
       row-gutter: row-gutter,
       inset: inset,
       align: align,
-      table.header(repeat: false, table.cell(inset: 0pt, stroke: none)[], ..header-cells),
+      table.header(repeat: false, ..header-cells),
       table.hline(y: 1, position: top, stroke: rule-stroke),
-      ..guarded-data,
+      ..first-data-row,
+      ..data.slice(column-count),
       table.hline(stroke: rule-stroke),
   )
 }
