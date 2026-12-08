@@ -56,7 +56,7 @@ The manuscript, defense deck, and generated Activity 3 response consume shared p
 
 ## Working rules
 
-1. Read [AGENTS.md](AGENTS.md) and [CORE_RULES.md](CORE_RULES.md) before every task. Read [PROJECT_CONTEXT.md](PROJECT_CONTEXT.md) before changing research direction or manuscript claims.
+1. Follow the canonical E-01 boot order: relevant candidate [MASTER PLAN] issue (if applicable), this dashboard and open-issue index; then [AGENTS.md](AGENTS.md); then [CORE_RULES.md](CORE_RULES.md); then the target issue and directly implicated files. Read [PROJECT_CONTEXT.md](PROJECT_CONTEXT.md) before changing research direction or manuscript claims.
 2. Treat `main` as the only permanent source of truth. Use temporary branches only for focused, reviewable work; do not maintain a parallel permanent development branch.
 3. Preserve provenance and keep unresolved decisions unresolved.
 4. Verify cited sources against the claims they support.
