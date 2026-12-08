@@ -135,10 +135,13 @@
   middle,
   right,
 )
-#let flow-stage(title, detail) = [
-  #align(center)[#card-title(title)]
-  #v(spacing.panel-title)
-  #align(center)[#small(detail)]
+#let flow-stage(title, detail) = align(center)[
+  #stack(
+    dir: ttb,
+    spacing: spacing.panel-title,
+    block[#card-title(title)],
+    block[#small(detail)],
+  )
 ]
 #let flow-row(left, left-arrow, middle, right-arrow, right) = grid(
   columns: (1fr, auto, 1fr, auto, 1fr),
