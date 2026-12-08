@@ -386,6 +386,7 @@ def main() -> None:
 
     chapter_preamble = preamble.replace("margin: 18mm", "margin: 20mm").replace("leading: 0.12em, spacing: 0.45em", "leading: 0.15em, spacing: 0.65em")
     chapter_preamble += "\n#show figure.where(kind: table): set block(breakable: true)\n"
+    chapter_preamble += '\n#import "/manuscript/figures/proposed-system-schematic.typ": proposed-system-schematic\n'
     section_preamble = preamble.replace("margin: 18mm", "margin: 15mm").replace("leading: 0.12em, spacing: 0.45em", "leading: 0.1em, spacing: 0.35em")
     activity_preamble = preamble.replace("margin: 18mm", "margin: 20mm")
 
