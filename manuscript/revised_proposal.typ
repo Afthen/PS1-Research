@@ -88,15 +88,16 @@
     // Equal side tracks keep the masthead's optical center on the page center.
     // Intrinsic image proportions are preserved; neither mark is cropped to a
     // guessed width multiplier or positioned in an independently sized table.
-    grid(
-      width: 100%,
-      columns: (1fr, auto, 1fr),
+    block(width: 100%)[
+      #grid(
+        columns: (1fr, auto, 1fr),
       gutter: 0.6em,
       align: center,
       [#align(right)[#earist-logo]],
       [#school-masthead],
-      [#align(left)[#psme-logo]],
-    )
+        [#align(left)[#psme-logo]],
+      )
+    ]
   }
   #v(25mm)
   // Use a paragraph block, not an inline text box: wrapped bold lines
