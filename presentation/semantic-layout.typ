@@ -5,6 +5,17 @@
   panic("No preceding Fibonacci spacing is defined for this text size.")
 }
 
+#let two-back-fibonacci(size) = if size == 55pt { 21pt } else if size == 21pt { 8pt } else if size == 13pt { 5pt } else if size == 8pt { 3pt } else {
+  panic("No two-step-back Fibonacci text spacing is defined for this text size.")
+}
+
+#let semantic-text-object(content, size) = {
+  let gap = two-back-fibonacci(size)
+  v(gap, weak: true)
+  content
+  v(gap, weak: true)
+}
+
 #let semantic-object(content, size) = {
   let gap = previous-fibonacci(size)
   v(gap, weak: true)
