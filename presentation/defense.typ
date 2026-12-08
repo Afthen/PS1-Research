@@ -45,7 +45,7 @@
 // Match the manuscript's owner-supplied Arial Narrow text face. Keep equations
 // in New Computer Modern Math so changing the prose face does not alter math.
 #set text(font: "Arial", size: type-scale.body, fill: rgb("#FFFFFF"), lang: "en")
-#show math.equation: set text(font: "New Computer Modern Math") // Size inherits from the connected semantic text object.
+// Equation font and size are set by equation-object from its connected text role.
 #let spacing = (
   // Prose leading is independently calibrated; object margins are derived from type size.
   zero: 0pt,
@@ -61,7 +61,7 @@
 // Centering is a presentation concern; the shared semantic-object owns its margins.
 #let centered-object(content, size) = semantic-object(align(center)[#content], size)
 #let equation-object(content, size, weight: "regular") = centered-object([
-  #set text(size: size, weight: weight)
+  #show math.equation: set text(font: "New Computer Modern Math", size: size, weight: weight)
   #content
 ], size)
 #let ink = palette.ink
