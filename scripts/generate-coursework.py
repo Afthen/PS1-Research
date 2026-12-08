@@ -61,7 +61,7 @@ def render_activity2(cover_blocks: list[tuple[str, str]]) -> str:
         raise SystemExit(f"Activity 2 manuscript roster does not contain the three owner-specified members: {members}.")
     lines = [
         "#align(center)[",
-        '  #text(size: 16pt, weight: "bold")[ACTIVITY 2 — LEADER AND MEMBERS]',
+        '  #text(size: 12pt, weight: "bold")[ACTIVITY 2 — LEADER AND MEMBERS]',
         "  #v(12pt)",
         '  #text(weight: "bold")[Project Title] #linebreak()',
         f"  {typst_text(' '.join(title.split()))}",
@@ -92,7 +92,7 @@ def render_activity3(template_path: Path, facts: dict[str, str]) -> str:
         if not match:
             raise SystemExit(f"Activity 3 answer {index} is missing its expected numbered prefix.")
         answers.append(typst_text(" ".join(match.group(1).split())))
-    lines = ['#text(size: 16pt, weight: "bold")[ACTIVITY 3 — ANSWERS]', "#v(8pt)"]
+    lines = ['#text(size: 12pt, weight: "bold")[ACTIVITY 3 — ANSWERS]', "#v(8pt)"]
     lines.extend(f"+ {answer}" for answer in answers)
     return "\n".join(lines) + "\n"
 
@@ -204,7 +204,7 @@ def main() -> None:
   paper: "a4",
   margin: 18mm,
   numbering: "1",
-  footer: context align(center)[#text(size: 8pt)[Page #counter(page).display("1")]],
+  footer: context align(center)[#text(size: 12pt)[Page #counter(page).display("1")]],
 )
 #set text(font: "Arial", size: 12pt, lang: "en", hyphenate: false, top-edge: "ascender", bottom-edge: "descender")
 #show math.equation: set text(font: "New Computer Modern Math", size: 12pt)
@@ -232,8 +232,8 @@ def main() -> None:
         raise SystemExit(f"Manuscript cover extraction found only {len(cover_blocks)} text blocks.")
 
     chapter_preamble = preamble.replace("margin: 18mm", "margin: 20mm").replace("leading: 0.12em, spacing: 0.45em", "leading: 0.15em, spacing: 0.65em")
-    section_preamble = preamble.replace("size: 12pt", "size: 10pt").replace("margin: 18mm", "margin: 15mm").replace("leading: 0.12em, spacing: 0.45em", "leading: 0.1em, spacing: 0.35em")
-    activity_preamble = preamble.replace("size: 12pt", "size: 11pt").replace("margin: 18mm", "margin: 20mm")
+    section_preamble = preamble.replace("margin: 18mm", "margin: 15mm").replace("leading: 0.12em, spacing: 0.45em", "leading: 0.1em, spacing: 0.35em")
+    activity_preamble = preamble.replace("margin: 18mm", "margin: 20mm")
 
     facts = contract_values(args.research_contract)
     task_rows = render_schedule(args.schedule)
