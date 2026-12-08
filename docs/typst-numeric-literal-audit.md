@@ -63,7 +63,7 @@ These are deliberately left unchanged, as authorized:
 The following inventory records every numeric token on each non-comment source line. Line numbers are relative to the source revision used for this snapshot.
 
 | Source | Line | Literal(s) | Classification | Rationale | Source excerpt |
-|---|---:|---|---|---|---|---|
+|---|---:|---|---|---|---|
 | `manuscript/revised_proposal.typ` | 32 | `1` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `#show heading.where(level: 1): set block(above: heading-block-above, below: chapter-heading-block-below)` |
 | `manuscript/revised_proposal.typ` | 39 | `1` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `#show heading.where(level: 1): set text(size: body-text-size, weight: "bold")` |
 | `manuscript/revised_proposal.typ` | 40 | `2` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `#show heading.where(level: 2): set text(size: body-text-size, weight: "bold")` |
