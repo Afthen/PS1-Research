@@ -8,11 +8,14 @@ This `AGENTS.md` extends the universal rules with research-specific authority, c
 
 ## 2. Start Every Task Here
 
-1. Read this file and [`README.md`](README.md), including its current dashboard links.
-2. Inspect the open issue index for new owner requests, priority items, and the active task thread. If a `[MASTER PLAN]` issue exists, read its body as the structural map; never comment on it.
-3. Read [`CORE_RULES.md`](CORE_RULES.md), then [`PROJECT_CONTEXT.md`](PROJECT_CONTEXT.md) before changing research direction, experimental scope, manuscript claims, apparatus design, or project status.
-4. Read only the task issue and directly implicated research, engineering, manuscript, workflow, or verification files. Widen discovery only when the diagnosed dependency requires it.
-5. Confirm the exact repository, branch, current commit, working tree, and relevant open PRs before making changes. Preserve unrelated work and do not assume an old development branch remains authoritative.
+Follow canonical E-01 in this exact order before scanning implementation files:
+
+1. Identify and read the relevant candidate's [`[MASTER PLAN]`] issue when the task belongs to an independently mergeable candidate. Read the dashboard [`README.md`](README.md) and inspect the open-issue index for new owner requests, priority items, and replies. Resolve the target issue through its canonical parent links; a repository may have multiple candidate roots. A Master Plan is body-only: never comment on it.
+2. Read this [`AGENTS.md`](AGENTS.md).
+3. Read [`CORE_RULES.md`](CORE_RULES.md).
+4. Read the target issue and only the directly implicated files. Read [`PROJECT_CONTEXT.md`](PROJECT_CONTEXT.md) before changing research direction, experimental scope, manuscript claims, apparatus design, or project status. Widen discovery only when the diagnosed dependency requires it.
+
+Confirm the exact repository, branch, current commit, working tree, and relevant open PRs before making changes. Preserve unrelated work and do not assume an old development branch remains authoritative.
 
 ## 3. Authority and Source of Truth
 
@@ -74,7 +77,7 @@ The canonical live work queue is the branch-independent GitHub Issue **[WORK QUE
 ### Candidate registration and required fields
 
 - Every independently mergeable candidate gets exactly one `[MASTER PLAN]` issue before implementation, following M-05. Register that root in the queue before implementation proceeds. The candidate root owns its own four-field scope/invariants/dependencies/exit criteria; the queue does not duplicate its plan.
-- **One merge candidate at a time:** keep at most one non-draft, independently mergeable candidate PR open. Other work remains in task/workstream issues or focused branches; a draft PR may be retained for review preparation but is not a merge candidate. Do not mark a second PR ready until the current non-draft candidate is merged or withdrawn and its Master Plan is closed. This local sequencing rule strengthens E-12 and does not change its single active-integration slot.
+- **One active integration slot, not one open candidate:** preserve exactly one global active-integration designation, as required by canonical E-12. Multiple independent focused branches and open PRs may coexist, including multiple non-draft PRs in queued or blocked status, alongside draft PRs. Do not require an unrelated PR to merge or close before another independent PR can become ready for review. Only the single deliberately selected candidate may occupy the active-integration slot and undergo final integration sequencing/merge preparation. Dependencies in a genuine PR stack must still be respected; child PRs do not advance ahead of their parents. Candidate readiness never promotes automatically, and slot selection is not merge approval.
 - Each queue row must identify: Master Plan issue; PR URL/number (or `Not opened yet`); branch and intended target/base; candidate status; exact current branch/PR head SHA (or `Not created yet`); and one concise blocker or next permitted transition. Keep the global slot field separate from the candidate rows.
 - Allowed status values:
   - `focused` — implementation is underway on an isolated branch; no PR is being finalized.
