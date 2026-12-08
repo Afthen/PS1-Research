@@ -178,15 +178,12 @@ def caption_and_footer_texts(page: ET.Element):
     return caption_texts, footer_texts
 
 
-def check_no_line_collisions(page: ET.Element, label: str):
+def check_no_line_collisions(page: ET.Element, label: str, pdf: Path, page_number: int):
     # pdftotext's line rectangles include font ascender/descender extents, so
     # adjacent lines can have intersecting rectangles without intersecting
     # glyphs. Compare the actual character boxes emitted by the PDF text trace.
-    pdf_path = page.attrib.get("source-pdf")
-    require(pdf_path is not None, "rendered page is missing its PDF geometry source")
-    document = fitz.open(pdf_path)
-    page_number = int(page.attrib["number"]) - 1
-    trace_page = document[page_number]
+    document = fitz.open(pdf)
+    trace_page = document[page_number - 1]
     glyphs = []
     for span in trace_page.get_texttrace():
         for char_code, glyph_id, origin, bbox in span["chars"]:
@@ -238,7 +235,7 @@ def check_caption_footer_clearance(page: ET.Element, label: str):
     )
 
 
-def check_schematic(manuscript_pages, chapter_iii: Path):
+def check_schematic(manuscript_pages, manuscript_pdf: Path, chapter_iii: Path):
     main_index = next(
         (
             i for i, page in enumerate(manuscript_pages)
@@ -249,12 +246,12 @@ def check_schematic(manuscript_pages, chapter_iii: Path):
     require(main_index is not None, "native schematic is missing from the manuscript PDF")
     main_page = manuscript_pages[main_index]
     for page_number, page in enumerate(manuscript_pages, start=1):
-        check_no_line_collisions(page, f"manuscript page {page_number}")
+        check_no_line_collisions(page, f"manuscript page {page_number}", manuscript_pdf, page_number)
     check_caption_footer_clearance(main_page, f"manuscript page {main_index + 1}")
 
     chapter_pages = read_pages(chapter_iii)
     for page_number, page in enumerate(chapter_pages, start=1):
-        check_no_line_collisions(page, f"Chapter III page {page_number}")
+        check_no_line_collisions(page, f"Chapter III page {page_number}", chapter_iii, page_number)
     chapter_index = next(
         (
             i for i, page in enumerate(chapter_pages)
@@ -672,7 +669,7 @@ def main():
     check_shared_table_source(source, module)
     manuscript_pages = check_cover(manuscript)
     check_outline_font_size(manuscript)
-    check_schematic(manuscript_pages, chapter_iii)
+    check_schematic(manuscript_pages, manuscript, chapter_iii)
     check_bold_wrap_fixture(bold_fixture)
     check_manuscript_typography_tokens(source)
     check_coursework_typography_contract(repo_root)
