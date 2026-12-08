@@ -16,9 +16,10 @@
 #let stage-top-gap = compact => if compact { 1pt } else { 3pt }
 #let stage-title-gap = compact => if compact { 2pt } else { 5pt }
 #let stage-bottom-gap = 5pt
+#let stage-top-inset = compact => if compact { 9pt } else { 12pt }
 #let stage-cell-inset = compact => if compact { 3pt } else { 6pt }
 #let stage-number-gap = 0.25em
-#let stage-sequence-gap = 2pt
+#let stage-sequence-gap = 0pt
 #let flow-arrow-size = 6pt
 #let flow-arrow-height = 10pt
 #let flow-arrow-optical-offset = 2pt
@@ -27,7 +28,8 @@
 #let plane-top-gap = compact => if compact { 3pt } else { 6pt }
 #let plane-title-gap = 5pt
 #let plane-bottom-gap = compact => if compact { 2pt } else { 4pt }
-#let plane-grid-gap = 5pt
+#let plane-grid-gap = 3pt
+#let plane-top-inset = compact => if compact { 6pt } else { 7pt }
 #let plane-cell-inset = compact => if compact { 3pt } else { 7pt }
 
 #let section-title-above = compact => if compact { 2pt } else { 6pt }
@@ -35,7 +37,7 @@
 #let boundary-horizontal-inset = 8pt
 #let boundary-top-gap = compact => if compact { 6pt } else { 8pt }
 #let boundary-cell-inset = compact => if compact { 6pt } else { 6pt }
-#let figure-leading = 14pt
+#let figure-leading = 11pt
 #let boundary-section-gap = compact => if compact { 2pt } else { 5pt }
 
 #let measurement-horizontal-inset = 7pt
@@ -51,7 +53,7 @@
   let stroke-width = cap-height * float(sys.inputs.at("table-rule-stem-ratio"))
   block(
     width: 100%,
-    inset: (x: stage-horizontal-inset, y: stage-cell-inset(compact)),
+    inset: (x: stage-horizontal-inset, top: stage-top-inset(compact), bottom: stage-cell-inset(compact)),
     stroke: stroke-width,
   )[
     #v(stage-top-gap(compact))
@@ -86,7 +88,7 @@
   }).height + stroke-width
   block(
     width: 100%,
-    inset: (x: plane-horizontal-inset, y: plane-cell-inset(compact)),
+    inset: (x: plane-horizontal-inset, top: plane-top-inset(compact), bottom: plane-cell-inset(compact)),
     stroke: stroke-width,
   )[
     #v(plane-top-gap(compact))
