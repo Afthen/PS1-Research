@@ -85,4 +85,5 @@
   <text x="140" y="1745">Output: directly measured net shaft power (P_b); count each input once.</text>
   <path d="M700 1495 V1535" class="signal"/>
 
+  <text x="700" y="1805" text-anchor="middle" style="font-size:25px">Concept only; not to scale; candidate equipment and operating limits remain subject to verification.</text>
 </svg>
