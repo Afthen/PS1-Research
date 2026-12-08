@@ -108,10 +108,23 @@ def check_cover(manuscript: Path):
     return pages
 
 
+def caption_and_footer_texts(page: ET.Element):
+    caption_texts = set()
+    footer_texts = set()
+    for block in descendants(page, "block"):
+        texts = [text_of_line(line) for line in descendants(block, "line") if text_of_line(line)]
+        if any(text.startswith("Figure 1:") for text in texts):
+            caption_texts.update(texts)
+        if any(text.startswith("Page ") or text.isdigit() for text in texts):
+            footer_texts.update(texts)
+    return caption_texts, footer_texts
+
+
 def check_no_line_collisions(page: ET.Element, label: str):
+    caption_texts, footer_texts = caption_and_footer_texts(page)
     records = [
         (text, geometry) for text, geometry in page_lines(page)
-        if not text.startswith(("Figure 1:", "informed by ", "components and limits ", "Page "))
+        if text not in caption_texts and text not in footer_texts
     ]
     for i, (left_text, left) in enumerate(records):
         for right_text, right in records[i + 1 :]:
@@ -124,6 +137,43 @@ def check_no_line_collisions(page: ET.Element, label: str):
                 )
 
 
+def check_caption_footer_clearance(page: ET.Element, label: str):
+    caption_block = next(
+        (
+            block for block in descendants(page, "block")
+            if any(text_of_line(line).startswith("Figure 1:") for line in descendants(block, "line"))
+        ),
+        None,
+    )
+    footer_block = next(
+        (
+            block for block in descendants(page, "block")
+            if any(
+                text_of_line(line).startswith("Page ") or text_of_line(line).isdigit()
+                for line in descendants(block, "line")
+            )
+        ),
+        None,
+    )
+    require(caption_block is not None, f"{label} Figure 1 caption is missing")
+    require(footer_block is not None, f"{label} page-number footer is missing")
+    caption_lines = [
+        line_geometry(line)
+        for line in descendants(caption_block, "line")
+        if text_of_line(line)
+    ]
+    footer_lines = [
+        line_geometry(line)
+        for line in descendants(footer_block, "line")
+        if text_of_line(line)
+    ]
+    require(
+        bool(caption_lines) and bool(footer_lines)
+        and caption_lines[-1][3] + 6 <= footer_lines[0][1],
+        f"{label} Figure 1 caption collides with the page-number footer",
+    )
+
+
 def check_schematic(manuscript_pages, chapter_iii: Path):
     main_index = next(
         (
@@ -133,7 +183,9 @@ def check_schematic(manuscript_pages, chapter_iii: Path):
         None,
     )
     require(main_index is not None, "native schematic is missing from the manuscript PDF")
-    check_no_line_collisions(manuscript_pages[main_index], f"manuscript page {main_index + 1}")
+    main_page = manuscript_pages[main_index]
+    check_no_line_collisions(main_page, f"manuscript page {main_index + 1}")
+    check_caption_footer_clearance(main_page, f"manuscript page {main_index + 1}")
 
     chapter_pages = read_pages(chapter_iii)
     chapter_index = next(
@@ -144,32 +196,9 @@ def check_schematic(manuscript_pages, chapter_iii: Path):
         None,
     )
     require(chapter_index is not None, "native schematic is missing from the generated Chapter III PDF")
-    page = chapter_pages[chapter_index]
-    lines = page_lines(page)
-    check_no_line_collisions(page, f"Chapter III page {chapter_index + 1}")
-
-    caption_block = next(
-        (
-            block for block in descendants(page, "block")
-            if any(text_of_line(line).startswith("Figure 1:") for line in descendants(block, "line"))
-        ),
-        None,
-    )
-    require(caption_block is not None, "Chapter III Figure 1 caption is missing")
-    caption_lines = [
-        line_geometry(line)
-        for line in descendants(caption_block, "line")
-        if text_of_line(line)
-    ]
-    footer = [
-        geometry for text, geometry in lines
-        if text.startswith("Page ")
-    ]
-    require(bool(caption_lines) and bool(footer), "Chapter III figure caption or page footer is missing")
-    require(
-        caption_lines[-1][3] + 6 <= footer[0][1],
-        "Chapter III schematic caption collides with the page-number footer",
-    )
+    chapter_page = chapter_pages[chapter_index]
+    check_no_line_collisions(chapter_page, f"Chapter III page {chapter_index + 1}")
+    check_caption_footer_clearance(chapter_page, f"Chapter III page {chapter_index + 1}")
 
 
 def main():
