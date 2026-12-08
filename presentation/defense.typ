@@ -88,13 +88,17 @@
 }
 #let card-title(value) = semantic-object(text(size: type-scale.card-title, weight: "bold", fill: ink)[#value], type-scale.card-title)
 #let paragraph-stack(value, size, color) = {
-  let parts = value.split("\n\n")
-  block(width: 100%)[
-    #for part in parts {
-      set par(leading: spacing.line)
-      semantic-object(text(size: size, fill: color)[#part], size)
-    }
-  ]
+  let parts = value.split("\\n\\n")
+  semantic-object(
+    block(width: 100%)[
+      #for part in parts {
+        set par(leading: spacing.line, spacing: spacing.zero)
+        text(size: size, fill: color)[#part]
+        v(previous-fibonacci(size), weak: true)
+      }
+    ],
+    size,
+  )
 }
 #let body(value) = paragraph-stack(value, type-scale.body, ink)
 #let small(value) = paragraph-stack(value, type-scale.supporting, palette.faint)
