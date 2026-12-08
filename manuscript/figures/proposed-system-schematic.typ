@@ -45,7 +45,7 @@
 #let footnote-gap = 2pt
 
 #let stage = (number, title, detail, compact: false) => context {
-  let cap-height = measure({ set text(size: 10pt, top-edge: "bounds", bottom-edge: "bounds"); [M] }).height
+  let cap-height = measure({ set text(size: stage-title-size, top-edge: "bounds", bottom-edge: "bounds"); [M] }).height
   let stroke-width = cap-height * float(sys.inputs.at("table-rule-stem-ratio"))
   block(
     width: 100%,
@@ -67,7 +67,7 @@
 #let flow-arrow = align(center)[#text(size: stage-title-size)[↓]]
 
 #let plane = (title, detail, compact: false) => context {
-  let cap-height = measure({ set text(size: 10pt, top-edge: "bounds", bottom-edge: "bounds"); [M] }).height
+  let cap-height = measure({ set text(size: panel-title-size, top-edge: "bounds", bottom-edge: "bounds"); [M] }).height
   let stroke-width = cap-height * float(sys.inputs.at("table-rule-stem-ratio"))
   let safe-inset = (font-size) => measure({
     set text(size: font-size, top-edge: "bounds", bottom-edge: "bounds")
@@ -99,7 +99,7 @@
 ]
 
 #let proposed-system-schematic = (compact: false) => context {
-  let cap-height = measure({ set text(size: 10pt, top-edge: "bounds", bottom-edge: "bounds"); [M] }).height
+  let cap-height = measure({ set text(size: panel-title-size, top-edge: "bounds", bottom-edge: "bounds"); [M] }).height
   let stroke-width = cap-height * float(sys.inputs.at("table-rule-stem-ratio"))
   let safe-inset = (font-size) => measure({
     set text(size: font-size, top-edge: "bounds", bottom-edge: "bounds")
@@ -181,6 +181,5 @@
 
     #v(footnote-gap)
     #align(center)[#text(size: footnote-size)[Concept only; not to scale; candidate equipment and operating limits remain subject to verification and qualified review.]]
-    #v(0pt)
   ]
 }
