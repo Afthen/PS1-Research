@@ -60,7 +60,7 @@
   #v(spacing.micro)
   #grid(
     columns: (1fr, auto),
-    gutter: 12pt,
+    gutter: spacing.standard,
     [#text(size: 8pt, fill: muted)[PRESENTER · #speaker]],
     [#align(right)[#text(size: 8pt, fill: muted)[PROJECT STUDY 1  ·  10-MINUTE PROPOSAL DEFENSE  ·  #n / 12]]],
   )
@@ -200,7 +200,7 @@
 #v(spacing.standard)
 #rule()
 #v(spacing.standard)
-#align(center)[#text(size: 12pt, weight: "bold")[No fabrication, pressure testing or firing before qualified review, applicable approvals, inspection and approved commissioning.]]
+#align(center)[#text(size: type-scale.supporting, weight: "bold")[No fabrication, pressure testing or firing before qualified review, applicable approvals, inspection and approved commissioning.]]
 ], "03", "IMAN")
 #pagebreak()
 
@@ -282,7 +282,7 @@
 #v(spacing.large)
 #rule()
 #v(spacing.standard)
-#align(center)[#text(size: 12pt, weight: "bold")[No claim that the architecture, WCO preheating or individual components are new.]]
+#align(center)[#text(size: type-scale.supporting, weight: "bold")[No claim that the architecture, WCO preheating or individual components are new.]]
 #v(spacing.micro)
 #align(center)[#small("Contribution is limited to one characterized batch, the selected apparatus and the tested safe operating range.")]
 ], "06", "NEIL")
@@ -408,19 +408,19 @@
 #two-col(
   [
     #kicker("PROPOSED RUN")
-    #v(9pt)
+    #v(spacing.compact)
     #body("1. Characterize and prepare one batch.\n2. Validate the fuel circuit without ignition.\n3. Establish the approved treatment temperature.\n4. Operate through the same brake-load sequence.\n5. Record synchronized steady-state data.\n6. Shut down; restore documented starting conditions for the next independent run.")
   ],
   [
     #kicker("MEASUREMENT INTEGRITY")
-    #v(9pt)
+    #v(spacing.compact)
     #body("Measure fuel mass flow at the relevant delivery plane; pump speed is not mass flow.\n\nSynchronize torque, speed, fuel input and auxiliary inputs over the same accepted interval.\n\nA new independent run requires a separate startup–steady-state–shutdown cycle. Multiple time samples within one run are not independent replicates.")
   ],
 )
 #v(spacing.standard)
 #rule()
 #v(spacing.standard)
-#align(center)[#text(size: 12pt, weight: "bold")[Calibration, repeatability, uncertainty and deviations must be documented before interpreting differences.]]
+#align(center)[#text(size: type-scale.supporting, weight: "bold")[Calibration, repeatability, uncertainty and deviations must be documented before interpreting differences.]]
 ], "11", "MALGAPO")
 #pagebreak()
 
@@ -451,7 +451,7 @@
 #v(spacing.standard)
 #rule()
 #v(spacing.compact)
-#align(center)[#text(size: 15pt, weight: "bold")[One characterized batch · one controlled temperature variable · measured mechanical output]]
+#align(center)[#text(size: type-scale.body, weight: "bold")[One characterized batch · one controlled temperature variable · measured mechanical output]]
 #v(spacing.large)
-#align(center)[#text(size: 16pt, weight: "bold")[Thank you. We welcome your questions.]]
+#align(center)[#text(size: type-scale.body, weight: "bold")[Thank you. We welcome your questions.]]
 ], "12", "MALGAPO")
