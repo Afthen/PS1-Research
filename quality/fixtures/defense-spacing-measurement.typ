@@ -3,6 +3,8 @@
 // with the raster/PDF measurements recorded by check-defense-spacing.py.
 #set page(width: 520pt, height: 360pt, margin: 24pt)
 #set text(font: "Arial", fill: black)
+#set par(leading: 10.5pt, spacing: 13pt)
+#let measure-width = 478pt
 #let kicker = text(size: 8pt, weight: "bold")[FUEL & COMBUSTION]
 #let title = text(size: 21pt, weight: "bold")[WCO properties and preheating]
 #let detail = text(size: 13pt)[Studies address waste-oil variability, fuel conditioning, preheating, viscosity and combustion behavior.]
@@ -12,7 +14,7 @@
   let k = measure(grid(columns: (1fr,), [#kicker]))
   let t = measure(grid(columns: (1fr,), [#title]))
   let d = measure(grid(columns: (1fr,), [#detail]))
-  let l = measure(par[#line])
+  let l = measure(block(width: measure-width)[#par[#line]])
   let kt = measure(stack(dir: ttb, spacing: 25pt, grid(columns: (1fr,), [#kicker]), grid(columns: (1fr,), [#title])))
   let td = measure(stack(dir: ttb, spacing: 4.5pt, grid(columns: (1fr,), [#title]), grid(columns: (1fr,), [#detail])))
   let flow = measure(stack(dir: ttb, spacing: 17.5pt, grid(columns: (1fr,), [#title]), grid(columns: (1fr,), [#detail])))
