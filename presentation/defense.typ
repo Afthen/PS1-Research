@@ -132,7 +132,6 @@
 // 01 — 0:15 — IMAN
 #title-slide([
 #align(center)[
-  #v(1fr)
   #kicker("PROJECT STUDY 1  ·  9 DECEMBER 2026")
   #v(27pt)
   #text(size: 38pt, weight: "bold", fill: ink)[From waste cooking oil#linebreak()to measured shaft power]
@@ -142,7 +141,6 @@
   #text(size: 19pt, fill: ink)[Effect of atomizer-inlet WCO temperature#linebreak()in a proposed boiler–steam-expander system]
   #v(30pt)
   #text(size: 12pt)[Barotilla  ·  Dangka  ·  Enriquez  ·  Malgapo]
-  #v(1fr)
 ]
 #foot("01", "IMAN")
 ], "01", "IMAN")
