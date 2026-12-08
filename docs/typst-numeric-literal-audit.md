@@ -50,6 +50,7 @@ These are deliberately left unchanged, as authorized:
 - `presentation/defense.typ:204` — `1fr, 1fr, 1fr`
 
 ## Interpretation and disposition
+
 - **Named layout/design tokens:** values centralized in the manuscript, schematic, shared table module, Gantt template, and defense presentation. Their purpose is visible at the definition site; repeated spacing and typography are referenced by name rather than repeated inline.
 - **Structural or inline layout values:** Typst indices, counts, page-flow geometry, and proportional dimensions such as `100%`. These are structural constraints rather than physical spacing measurements.
 - **Unexplained layout magic numbers:** any unit-bearing typography or spacing literal still embedded at a use site rather than expressed through a named token or derived measurement. This category is a release blocker and should be empty after remediation.
