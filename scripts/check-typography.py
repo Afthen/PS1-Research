@@ -375,6 +375,55 @@ def check_logo_source_contract(source: Path):
             "logo placement must not use independent offsets or crop-to-cover frames")
 
 
+def check_logo_masthead_alignment(pdf: Path):
+    document = fitz.open(pdf)
+    page = document[0]
+    masthead_lines = [
+        "REPUBLIC OF THE PHILIPPINES",
+        'EULOGIO "AMANG" RODRIGUEZ INSTITUTE OF SCIENCE AND TECHNOLOGY',
+        "Nagtahan, Sampaloc, Manila 1008",
+        "COLLEGE OF ENGINEERING",
+    ]
+    boxes = [page.search_for(line) for line in masthead_lines]
+    require(all(boxes), "cover masthead text must remain searchable for alignment checks")
+    masthead = fitz.Rect(boxes[0][0])
+    for group in boxes[1:]:
+        masthead |= fitz.Rect(group[0])
+    masthead_center = (masthead.y0 + masthead.y1) / 2
+    scale = 2.0
+    pixmap = page.get_pixmap(matrix=fitz.Matrix(scale, scale), alpha=False)
+    samples = pixmap.samples
+    channels = pixmap.n
+    page_margin = 20 * 72 / 25.4
+    y0 = max(0, int((masthead.y0 - 5) * scale))
+    y1 = min(pixmap.height, int((masthead.y1 + 5) * scale))
+    regions = {
+        "EARIST": (int((page.rect.x0 + page_margin) * scale), int((masthead.x0 - 8) * scale)),
+        "PSME": (int((masthead.x1 + 8) * scale), int((page.rect.x1 - page_margin) * scale)),
+    }
+    for name, (x0, x1) in regions.items():
+        min_x, min_y = pixmap.width, pixmap.height
+        max_x = max_y = -1
+        visible_count = 0
+        for y in range(y0, y1):
+            for x in range(max(0, x0), min(pixmap.width, x1)):
+                offset = (y * pixmap.width + x) * channels
+                if min(samples[offset], samples[offset + 1], samples[offset + 2]) < 245:
+                    visible_count += 1
+                    min_x = min(min_x, x)
+                    max_x = max(max_x, x)
+                    min_y = min(min_y, y)
+                    max_y = max(max_y, y)
+        require(visible_count >= 50, f"{name} logo is not visibly rendered beside the cover masthead")
+        visible_center = (min_y + max_y + 1) / (2 * scale)
+        require(
+            abs(visible_center - masthead_center) <= 2.5,
+            f"{name} visible logo mark is vertically misaligned with masthead: "
+            f"visible_center={visible_center:.2f} pt, masthead_center={masthead_center:.2f} pt",
+        )
+    pixmap = None
+    document.close()
+
 def check_literal_header_rules(source: Path):
     text = source.read_text(encoding="utf-8")
     require("table.header(repeat: true" not in text,
@@ -436,6 +485,7 @@ def main():
     check_schematic(manuscript_pages, chapter_iii)
     check_bold_wrap_fixture(bold_fixture)
     check_logo_source_contract(source)
+    check_logo_masthead_alignment(manuscript)
     manuscript_strokes = check_rendered_geometry(manuscript, "manuscript")
     chapter_strokes = check_rendered_geometry(chapter_iii, "Chapter III")
     check_table_fixture(table_fixture)
@@ -448,6 +498,11 @@ def main():
         "misaligned cover logo source",
         lambda: check_logo_source_contract(repo_root / "quality/fixtures/typography-logo-negative.typ"),
         "independent offsets",
+    )
+    expect_failure(
+        "misaligned rendered cover logo",
+        lambda: check_logo_masthead_alignment(bad_logo_fixture),
+        "vertically misaligned",
     )
     print(
         "Rendered typography checks passed: shared Typst table contract, masthead pitch, "
