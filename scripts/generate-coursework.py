@@ -286,9 +286,6 @@ def main() -> None:
         return
 
     source = args.source.read_text(encoding="utf-8")
-    helper_start = unique_index(source, "#let measured-table(", "shared measured-table helper")
-    helper_end = unique_index(source, "#set list(", "post-helper list configuration")
-    helper_definition = source[helper_start:helper_end].strip()
 
 
     chapter_i = unique_index(source, "#align(center)[#heading(level: 1, numbering: none)[CHAPTER I:", "Chapter I")
@@ -341,23 +338,24 @@ def main() -> None:
 
     preamble = '''// Generated classroom document layout.
 #import "../../research/research-contract.typ": *
+#import "../../manuscript/typography.typ": *
 #set page(
   paper: "a4",
-  margin: 18mm,
+  margin: coursework-page-margin,
   numbering: "1",
-  footer: context align(center)[#text(size: 12pt)[Page #counter(page).display("1")]],
+  footer: context align(center)[#text(size: coursework-font-size)[Page #counter(page).display("1")]],
 )
-#set text(font: "Arial", size: 12pt, lang: "en", hyphenate: false, top-edge: "ascender", bottom-edge: "descender")
-#show math.equation: set text(font: "New Computer Modern Math", size: 12pt)
+#set text(font: "Arial", size: coursework-font-size, lang: "en", hyphenate: false, top-edge: "ascender", bottom-edge: "descender")
+#show math.equation: set text(font: "New Computer Modern Math", size: coursework-font-size)
 #show math.frac: it => math.display(it)
-#set par(justify: false, leading: 0.12em, spacing: 0.45em, first-line-indent: 1em)
+#set par(justify: false, leading: coursework-leading, spacing: coursework-spacing, first-line-indent: coursework-first-line-indent)
 #set heading(numbering: none)
-#show heading.where(level: 1): set text(size: 12pt, weight: "bold")
-#show heading.where(level: 2): set text(size: 12pt, weight: "bold")
-#show heading.where(level: 3): set text(size: 12pt, weight: "bold", style: "italic")
-#set table(stroke: none, column-gutter: 1em, row-gutter: 1em, inset: (x: 2pt, y: 1pt), align: left)
+#show heading.where(level: 1): set text(size: coursework-font-size, weight: "bold")
+#show heading.where(level: 2): set text(size: coursework-font-size, weight: "bold")
+#show heading.where(level: 3): set text(size: coursework-font-size, weight: "bold", style: "italic")
+#set table(stroke: none, column-gutter: coursework-table-column-gutter, row-gutter: coursework-table-row-gutter, inset: (x: coursework-table-cell-inset-x, y: coursework-table-cell-inset-y), align: left)
 #set table.cell(breakable: false)
-#set list(marker: "–", indent: 1.2em, body-indent: 0.45em)
+#set list(marker: "–", indent: coursework-list-indent, body-indent: coursework-list-body-indent)
 #set enum(numbering: "1.")
 '''
     cover_match = re.search(r"#align\(center\)\[\s*#v\(18mm\)", source[:chapter_i])
