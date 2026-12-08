@@ -3,7 +3,7 @@
   <title id="title">Proposed WCO-fired steam-to-shaft system and measurement boundary</title>
   <desc id="desc">Monochrome functional schematic showing six process stages, external streams, three measurement planes, synchronized data acquisition, and the complete system energy boundary.</desc>
   <defs>
-    <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0 0 L11 6 L0 12 Z" fill="#000"/></marker>
+    <marker id="arrow" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" refX="12" refY="7" orient="auto"><path d="M0 0 L14 7 L0 14 Z" fill="#000"/></marker>
     <style>
       text{font-family:Arial,sans-serif;font-size:35px;fill:#000}
       .bold{font-weight:700}
