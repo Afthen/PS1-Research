@@ -84,7 +84,7 @@
       row-gutter: row-gutter,
       inset: inset,
       align: align,
-      ..header-cells,
+      table.header(repeat: false, ..header-cells),
       table.hline(y: 1, position: top, stroke: rule-stroke),
       ..first-data-row,
       ..remaining-data,
