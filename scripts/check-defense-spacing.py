@@ -215,16 +215,22 @@ def check_semantic_spacing_fixture(pdf: Path) -> None:
         image = Image.open(rendered[0]).convert("L")
         lines = page_lines(pdf, 2)
         cases = (
-            ("PAIR89-A", "PAIR55-B", 55.0),
-            ("PAIR34-A", "PAIR21-B", 21.0),
-            ("PAIR21-C", "PAIR13-D", 13.0),
-            ("PAIR13-E", "PAIR8-F", 8.0),
-            ("PAIR21-G", "PAIR21-H", 13.0),
-            ("PAIR34-I", "PAIR34-J", 21.0),
+            ("PAIR89-A", "PAIR55-B", 89.0, 55.0, 55.0),
+            ("PAIR34-A", "PAIR21-B", 34.0, 21.0, 21.0),
+            ("PAIR21-C", "PAIR13-D", 21.0, 13.0, 13.0),
+            ("PAIR13-E", "PAIR8-F", 13.0, 8.0, 8.0),
+            ("PAIR21-G", "PAIR21-H", 21.0, 21.0, 13.0),
+            ("PAIR34-I", "PAIR34-J", 34.0, 34.0, 21.0),
         )
-        for first_prefix, second_prefix, target in cases:
+        for first_prefix, second_prefix, first_size, second_size, target in cases:
             first = find(lines, first_prefix)
             second = find(lines, second_prefix)
+            actual_first_size = matching_line_size(pdf, 2, first_prefix)
+            actual_second_size = matching_line_size(pdf, 2, second_prefix)
+            require(actual_first_size == first_size,
+                    f"{first_prefix} expected {first_size} pt but rendered at {actual_first_size} pt")
+            require(actual_second_size == second_size,
+                    f"{second_prefix} expected {second_size} pt but rendered at {actual_second_size} pt")
             report_gap(
                 f"Semantic text pair {first_prefix} → {second_prefix}",
                 first,
