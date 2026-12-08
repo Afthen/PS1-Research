@@ -8,10 +8,12 @@
   margin: (x: 0.72in, y: 0.52in),
   fill: rgb("#000000"),
 )
-#set text(font: "Libertinus Serif", size: 14pt, fill: rgb("#FFFFFF"), lang: "en")
-#set par(leading: 0.92em, spacing: 0.25em)
+// Match the manuscript's owner-supplied Arial Narrow text face. Keep equations
+// in New Computer Modern Math so changing the prose face does not alter math.
+#set text(font: "Arial Narrow", size: 14pt, fill: rgb("#FFFFFF"), lang: "en")
+#show math.equation: set text(font: "New Computer Modern Math", size: 24pt)
+#set par(leading: 0.98em, spacing: 0.3em)
 #set heading(numbering: none)
-#show math.equation: set text(size: 24pt)
 
 #let ink = rgb("#FFFFFF")
 #let muted = rgb("#858585")
@@ -35,9 +37,9 @@
 ]
 #let head(section, title) = [
   #kicker(section)
-  #v(12pt)
+  #v(10pt)
   #slide-title(title)
-  #v(16pt)
+  #v(14pt)
 ]
 #let panel(label, title, detail) = [
   #kicker(label)
@@ -67,7 +69,7 @@
 #head("01  /  PROBLEM & ENGINEERING RATIONALE", "The fuel condition affects the whole conversion chain.")
 #grid(
   columns: (1fr, 1fr, 1fr),
-  gutter: 20pt,
+  gutter: 18pt,
   [
     #panel("FEEDSTOCK", "Variable WCO", "Used cooking oil can vary in viscosity, density, moisture and residual solids. Its actual batch properties must be characterized.")
   ],
@@ -93,7 +95,7 @@
 #head("02  /  OBJECTIVES & BOUNDARIES", "A focused question, not a broad fuel comparison.")
 #grid(
   columns: (1.05fr, 0.95fr),
-  gutter: 26pt,
+  gutter: 18pt,
   [
     #kicker("WHAT THE STUDY WILL DETERMINE")
     #v(10pt)
@@ -124,7 +126,7 @@
 #head("03  /  LITERATURE SYNTHESIS", "The building blocks already exist in prior research.")
 #grid(
   columns: (1fr, 1fr),
-  gutter: 22pt,
+  gutter: 18pt,
   [
     #panel("FUEL & COMBUSTION", "WCO properties and preheating", "Studies address waste-oil variability, fuel conditioning, preheating, viscosity and combustion behavior. These establish why feedstock characterization and controlled delivery matter.")
     #v(18pt)
@@ -187,7 +189,7 @@
 #head("05  /  BOUNDED RESEARCH GAP", "The contribution is the controlled measurement.")
 #grid(
   columns: (1fr, 1fr),
-  gutter: 26pt,
+  gutter: 18pt,
   [
     #kicker("ALREADY COVERED")
     #v(10pt)
@@ -216,7 +218,7 @@
 #head("06  /  PROPOSED SYSTEM", "Follow the energy from the feedstock to the brake.")
 #grid(
   columns: (1fr, 1fr, 1fr),
-  gutter: 15pt,
+  gutter: 18pt,
   [
     #panel("01", "WCO storage", "One traceable, characterized batch")
     #v(15pt)
@@ -246,7 +248,7 @@
 #head("07  /  ENGINEERING BASIS", "Each stage has to match the next stage.")
 #grid(
   columns: (1fr, 1fr),
-  gutter: 24pt,
+  gutter: 18pt,
   [
     #panel("FUEL SIDE", "Condition and atomize", "Measured WCO properties guide filtration, heating, pump and atomizer selection. Temperature affects density and viscosity, so volumetric settings alone cannot establish equal fuel mass flow.")
     #v(18pt)
@@ -320,7 +322,7 @@
 #v(14pt)
 #grid(
   columns: (1fr, 1fr),
-  gutter: 24pt,
+  gutter: 18pt,
   [
     #kicker("HOLD CONSISTENT")
     #v(8pt)
@@ -341,7 +343,7 @@
 #head("10  /  TEST SEQUENCE & DATA QUALITY", "A valid comparison depends on valid measurements.")
 #grid(
   columns: (1fr, 1fr),
-  gutter: 24pt,
+  gutter: 18pt,
   [
     #kicker("PROPOSED RUN")
     #v(9pt)
@@ -370,7 +372,7 @@
 #v(18pt)
 #grid(
   columns: (1fr, 1fr),
-  gutter: 24pt,
+  gutter: 18pt,
   [
     #kicker("PRIMARY OUTCOME")
     #v(7pt)
