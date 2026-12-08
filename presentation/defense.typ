@@ -48,7 +48,6 @@
   flow-stage: 17.5pt,
   flow-arrow-track: 13pt,
   flow-turn-optical-y: -4.7pt,
-  flow-turn-optical-y: -4.7pt,
   line: 10.5pt,
   columns: 13pt,
   flow: 13pt,
