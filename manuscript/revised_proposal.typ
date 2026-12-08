@@ -1011,3 +1011,5 @@ Weerasinghe, R., & Hounsham, S. (2017). Small engines as bottoming cycle steam e
 Wibowo, C. T. (2025). _Desain rancang bangun tungku pembakaran berbahan bakar minyak jelantah dengan sistem pemanasan awal_ [Other thesis, Universitas 17 Agustus 1945 Cirebon]. Repository UNTAG Cirebon. https://eprints.untagcirebon.ac.id/id/eprint/280/
 
 Wirawan, I. K. G., Ghurri, A., & Septiadi, W. N. (2017). Effect of pressure and preheating temperature on droplet measure of waste cooking oil. _International Journal of Engineering and Technology, 9_(4), 3253–3258. https://doi.org/10.21817/ijet/2017/v9i4/170904250
+
+// Rebuild trigger: republish the verified main-branch preview.
