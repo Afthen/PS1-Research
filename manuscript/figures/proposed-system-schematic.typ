@@ -4,10 +4,10 @@
 
 #let stage = (number, title, detail, compact: false) => block(
   width: 100%,
-  inset: (x: 7pt, y: if compact { 3pt } else { 8pt }),
+  inset: (x: 7pt, y: if compact { 3pt } else { 6pt }),
   stroke: 0.8pt,
 )[
-  #v(if compact { 1pt } else { 5pt })
+  #v(if compact { 1pt } else { 3pt })
   #align(center)[
     #set text(size: 11pt, weight: "bold")
     #number#text()[.] #h(0.25em)#title
@@ -101,7 +101,7 @@
       #text(size: 10pt, weight: "bold")[SYSTEM-INPUT-TO-SHAFT ENERGY BOUNDARY]
       #v(5pt)
       Inputs: WCO chemical-energy rate + auxiliary real electrical power ($P_"aux"$)
-      #linebreak()
+      #if not compact { linebreak() }
       and optional measured external thermal input ($Q_"ext"$).
       #v(if compact { 4pt } else { 5pt })
       Output: directly measured net shaft power ($P_b$); count each input once.
