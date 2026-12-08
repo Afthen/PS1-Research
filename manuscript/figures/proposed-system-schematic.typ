@@ -32,6 +32,14 @@
   #detail
 ]
 
+#let section-title = label => box(
+  width: 100%,
+  height: 28pt,
+  inset: 0pt,
+)[
+  #align(center)[#text(size: 10pt, weight: "bold")[#label]]
+]
+
 #let proposed-system-schematic = {
   set text(font: "Arial", size: 9pt, lang: "en")
   set par(justify: false, leading: 14pt, spacing: 0pt, first-line-indent: 0pt)
@@ -58,8 +66,7 @@
       stage(6, [Brake / dynamometer], [Apply load; measure shaft torque and rotational speed directly]),
     )
 
-    #v(28pt)
-    #align(center)[#text(size: 10pt, weight: "bold")[PROCESS AND SUPPORTING STREAMS]]
+    section-title([PROCESS AND SUPPORTING STREAMS])
     #grid(
       columns: (1fr, 1fr),
       gutter: 5pt,
@@ -67,8 +74,7 @@
       plane([WATER / STEAM / SHAFT], [Feedwater → boiler; steam → expander; mechanical shaft → brake]),
     )
 
-    #v(28pt)
-    #align(center)[#text(size: 10pt, weight: "bold")[MEASUREMENT PLANES]]
+    section-title([MEASUREMENT PLANES])
     #grid(
       columns: (1fr, 1fr, 1fr),
       gutter: 5pt,
@@ -77,7 +83,7 @@
       plane([SHAFT PLANE], [Synchronized torque and speed measurement; #align(center)[$P_b = tau omega$]]),
     )
 
-    #v(28pt)
+    section-title([SYNCHRONIZED MEASUREMENT AND RAW-DATA RECORD])
     #box(width: 100%, inset: 7pt, stroke: 0.8pt)[
       #align(center)[#text(size: 10pt, weight: "bold")[SYNCHRONIZED MEASUREMENT AND RAW-DATA RECORD]]
       #v(3pt)
