@@ -136,6 +136,19 @@ def check_rule_element_gap(image: Image.Image) -> None:
     require(abs(lower_gap - 13.0) <= 1.5, f"divider lower visible clearance {lower_gap:.2f} pt is not 13 ± 1.5 pt")
 
 
+def line_ink_band(image: Image.Image, line: Line) -> tuple[int, int]:
+    x0 = max(0, int((line.x0 - 2) * SCALE))
+    x1 = min(image.width, int((line.x1 + 2) * SCALE) + 1)
+    y0 = max(0, int((line.y0 - 2) * SCALE))
+    y1 = min(image.height, int((line.y1 + 2) * SCALE) + 1)
+    active = [
+        y for y in range(y0, y1)
+        if any(image.getpixel((x, y)) >= INK_THRESHOLD for x in range(x0, x1))
+    ]
+    require(bool(active), f"no raster glyph ink found for {line.text!r}")
+    return active[0], active[-1]
+
+
 def main() -> None:
     if len(sys.argv) != 2:
         raise SystemExit("Usage: check-defense-spacing.py presentation.pdf")
@@ -144,6 +157,18 @@ def main() -> None:
     check_page_geometry(pdf)
 
     with tempfile.TemporaryDirectory(prefix="defense-spacing-") as temp:
+        slide1_prefix = str(Path(temp) / "slide1")
+        subprocess.run(
+            ["pdftoppm", "-f", "1", "-l", "1", "-png", "-r", str(DPI), str(pdf), slide1_prefix],
+            check=True, capture_output=True,
+        )
+        slide1 = Image.open(f"{slide1_prefix}-01.png").convert("L")
+        p1 = page_lines(pdf, 1)
+        report_gap("Hero title line", find(p1, "From waste cooking oil"),
+                   find(p1, "to measured shaft power"),
+                   line_ink_band(slide1, find(p1, "From waste cooking oil")),
+                   line_ink_band(slide1, find(p1, "to measured shaft power")), 8.0, 1.0)
+
         slide2_prefix = str(Path(temp) / "slide2")
         subprocess.run(
             ["pdftoppm", "-f", "2", "-l", "2", "-png", "-r", str(DPI), str(pdf), slide2_prefix],
