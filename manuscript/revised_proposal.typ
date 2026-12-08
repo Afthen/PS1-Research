@@ -167,7 +167,9 @@
           table.hline(stroke: rule-stroke, position: bottom),
         ),
         ..data,
-        table.footer(repeat: false, table.hline(stroke: rule-stroke)),
+        // Attach the closing rule to the final data row; a footer wrapper can
+        // place its line on a page-fragment boundary when the table continues.
+        table.hline(stroke: rule-stroke, position: bottom),
       ),
       width: size.width,
     ).height
@@ -295,7 +297,8 @@
         table.hline(stroke: rule-stroke, position: bottom),
       ),
       ..data,
-      table.footer(repeat: false, table.hline(stroke: rule-stroke)),
+      // Attach the closing rule to the final data row, not a page fragment.
+      table.hline(stroke: rule-stroke, position: bottom),
     )
   })
 }
