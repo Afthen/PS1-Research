@@ -6,12 +6,12 @@ The deterministic inventory covers six compiled Typst sources: the revised manus
 
 | Classification | Occurrences |
 |---|---:|
-| Structural or inline layout value | 120 |
+| Structural or inline layout value | 121 |
 | Semantic/research content | 463 |
-| Permitted fractional track | 60 |
+| Permitted fractional track | 63 |
 | Formula, physical, statistical, or regulatory constant | 159 |
-| Named layout/design token | 170 |
-| **Total** | **972** |
+| Named layout/design token | 177 |
+| **Total** | **983** |
 
 The **unexplained layout magic-number category is 0**. CI fails if it is nonzero. The 60 fractional-track literals are recorded in the generated inventory and remain owner-deferred; no existing `fr` allocation was changed.
 
@@ -25,7 +25,7 @@ The **unexplained layout magic-number category is 0**. CI fails if it is nonzero
 - The manuscript enforces 12 pt ordinary text, 0.5 em leading and paragraph spacing, 2 em first-line indentation, and named hierarchy/cover/list/reference/table tokens. The cover masthead and table of contents retain their documented 10 pt exceptions.
 - Generated chapter text inherits the shared chapter page preamble without local glyph-metric overrides; chapter leading is set to 0.35 em to prevent adjacent-line glyph collisions.
 - The standalone Gantt and generated coursework pages import the same shared typography contract for common type, spacing, margins, and table-cell tokens; the Gantt's existing fractional column allocations remain unchanged.
-- The defense presentation preserves the latest main-branch type scale and spacing hierarchy. Page geometry, paragraph leading, and primary/footer rule strokes are named tokens.
+- The defense presentation preserves the latest main-branch type scale and measured spacing hierarchy. Page geometry and primary/footer rule strokes are named tokens; hero-line gap and flow-turn row height are also explicit spacing tokens.
 
 ## Hard-rule checks
 
