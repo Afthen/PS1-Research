@@ -41,7 +41,6 @@
   kicker: 13pt,
   metadata: 13pt,
   symbol: 21pt,
-  equation: 34pt,
 )
 // Match the manuscript's owner-supplied Arial Narrow text face. Keep equations
 // in New Computer Modern Math so changing the prose face does not alter math.
@@ -61,6 +60,10 @@
 #set par(leading: spacing.line, spacing: spacing.zero)
 // Centering is a presentation concern; the shared semantic-object owns its margins.
 #let centered-object(content, size) = semantic-object(align(center)[#content], size)
+#let equation-object(content, size, weight: "regular") = centered-object([
+  #set text(size: size, weight: weight)
+  #content
+], size)
 #let ink = palette.ink
 #let muted = palette.muted
 #let faint = palette.faint
@@ -374,8 +377,8 @@
 
 // 09 — 0:40 — ERNEST
 #slide("08  /  DIRECT OUTPUT MEASUREMENT", "Measure torque and speed at the shaft.", [
-#centered-object(text(size: type-scale.equation, weight: "bold")[$P_b = tau omega$], type-scale.equation)
-#centered-object(text(size: type-scale.supporting)[$omega = (2 pi N) / 60$], type-scale.supporting)
+#equation-object($P_b = tau omega$, type-scale.title, weight: "bold")
+#equation-object($omega = (2 pi N) / 60$, type-scale.supporting)
 
 #three-col(
   [
@@ -453,7 +456,7 @@
 
 // 12 — 0:40 — MALGAPO
 #slide("11  /  PERFORMANCE EVALUATION", "Count every input once. Compare synchronized output.", [
-#centered-object(text(size: type-scale.equation, weight: "bold")[$eta_"sys" = P_b / dot(E)_"in" times 100%$], type-scale.equation)
+#equation-object($eta_"sys" = P_b / dot(E)_"in" times 100%$, type-scale.title, weight: "bold")
 #centered-object(text(size: type-scale.supporting)[Fuel energy + auxiliary electrical real power + external thermal input], type-scale.supporting)
 
 #two-col(
