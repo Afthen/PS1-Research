@@ -213,15 +213,18 @@ def check_semantic_spacing_fixture(pdf: Path) -> None:
         image = Image.open(f"{prefix}-2.png").convert("L")
         lines = page_lines(pdf, 2)
         cases = (
-            ("PAIR-34-TO-21-FIRST", "PAIR-34-TO-21-SECOND", 21.0),
-            ("PAIR-21-TO-13-FIRST", "PAIR-21-TO-13-SECOND", 13.0),
-            ("PAIR-21-TO-21-FIRST", "PAIR-21-TO-21-SECOND", 13.0),
+            ("PAIR89-A", "PAIR55-B", 55.0),
+            ("PAIR34-A", "PAIR21-B", 21.0),
+            ("PAIR21-C", "PAIR13-D", 13.0),
+            ("PAIR13-E", "PAIR8-F", 8.0),
+            ("PAIR21-G", "PAIR21-H", 13.0),
+            ("PAIR34-I", "PAIR34-J", 21.0),
         )
         for first_prefix, second_prefix, target in cases:
             first = find(lines, first_prefix)
             second = find(lines, second_prefix)
             report_gap(
-                f"Semantic text pair {first_prefix.removesuffix('-FIRST')} ",
+                f"Semantic text pair {first_prefix} → {second_prefix}",
                 first,
                 second,
                 line_ink_band(image, first, RULE_SCALE),
@@ -230,7 +233,7 @@ def check_semantic_spacing_fixture(pdf: Path) -> None:
                 0.25,
                 RULE_SCALE,
             )
-    print("Production semantic-object fixture: visible text margins collapse by max at 34→21, 21→13, and 21→21 pt.")
+    print("Production semantic-object fixture: all Fibonacci text-size transitions and equal-size pairs match max-collapsing visible margins.")
 
 def check_slide_six_content(pdf: Path) -> None:
     lines = page_lines(pdf, 6)
