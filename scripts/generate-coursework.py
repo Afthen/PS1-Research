@@ -212,7 +212,7 @@ def render_activity3(template_path: Path, facts: dict[str, str]) -> str:
         if not match:
             raise SystemExit(f"Activity 3 answer {index} is missing its expected numbered prefix.")
         answers.append(typst_text(" ".join(match.group(1).split())))
-    lines = ['#text(size: 12pt, weight: "bold")[ACTIVITY 3 — ANSWERS]', "#v(8pt)"]
+    lines = ['#text(size: coursework-font-size, weight: "bold")[ACTIVITY 3 — ANSWERS]', "#v(coursework-answer-gap)"]
     lines.extend(f"+ {answer}" for answer in answers)
     return "\n".join(lines) + "\n"
 
@@ -240,7 +240,7 @@ def render_schedule(schedule_path: Path) -> str:
             raise SystemExit(f"Task weeks must be an inclusive range within Week 1–Week 4: {item}")
         covered_weeks.update(range(start, end + 1))
         week_cells = [
-            '#rect(width: 100%, height: 7pt, fill: rgb("#333333"), radius: 2pt)' if start <= week <= end else ""
+            '#rect(width: 100%, height: coursework-gantt-bar-height, fill: rgb("#333333"), radius: coursework-gantt-bar-radius)' if start <= week <= end else ""
             for week in range(1, 5)
         ]
         cells = [typst_cell(title)] + week_cells + [typst_cell(deliverable)]
