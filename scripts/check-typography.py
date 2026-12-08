@@ -216,7 +216,10 @@ def check_caption_footer_clearance(page: ET.Element, label: str):
     require(
         bool(caption_lines) and bool(footer_lines)
         and caption_lines[-1][3] + 3 <= footer_lines[0][1],
-        f"{label} Figure 1 caption collides with the page-number footer",
+        f"{label} Figure 1 caption collides with the page-number footer: " 
+        f"caption-bottom={caption_lines[-1][3]:.2f} pt, " 
+        f"footer-top={footer_lines[0][1]:.2f} pt, " 
+        f"clearance={footer_lines[0][1] - caption_lines[-1][3]:.2f} pt",
     )
 
 
