@@ -181,14 +181,14 @@ def render_activity2(cover_blocks: list[tuple[str, str]]) -> str:
         raise SystemExit(f"Activity 2 manuscript roster does not contain the three owner-specified members: {members}.")
     lines = [
         "#align(center)[",
-        '  #text(size: 12pt, weight: "bold")[ACTIVITY 2 — LEADER AND MEMBERS]',
-        "  #v(12pt)",
+        '  #text(size: body-text-size, weight: "bold")[ACTIVITY 2 — LEADER AND MEMBERS]',
+        "  #v(coursework-title-gap)",
         '  #text(weight: "bold")[Project Title] #linebreak()',
         f"  {typst_text(' '.join(title.split()))}",
-        "  #v(14pt)",
+        "  #v(coursework-section-gap)",
         '  #text(weight: "bold")[Leader] #linebreak()',
         f"  {typst_text(leader)}",
-        "  #v(10pt)",
+        "  #v(coursework-member-gap)",
         '  #text(weight: "bold")[Members] #linebreak()',
     ]
     lines.extend(f"  {typst_text(name)} #linebreak()" for name in members)
@@ -212,7 +212,7 @@ def render_activity3(template_path: Path, facts: dict[str, str]) -> str:
         if not match:
             raise SystemExit(f"Activity 3 answer {index} is missing its expected numbered prefix.")
         answers.append(typst_text(" ".join(match.group(1).split())))
-    lines = ['#text(size: 12pt, weight: "bold")[ACTIVITY 3 — ANSWERS]', "#v(8pt)"]
+    lines = ['#text(size: body-text-size, weight: "bold")[ACTIVITY 3 — ANSWERS]', "#v(coursework-answer-gap)"]
     lines.extend(f"+ {answer}" for answer in answers)
     return "\n".join(lines) + "\n"
 
@@ -240,7 +240,7 @@ def render_schedule(schedule_path: Path) -> str:
             raise SystemExit(f"Task weeks must be an inclusive range within Week 1–Week 4: {item}")
         covered_weeks.update(range(start, end + 1))
         week_cells = [
-            '#rect(width: 100%, height: 7pt, fill: rgb("#333333"), radius: 2pt)' if start <= week <= end else ""
+            '#rect(width: 100%, height: schedule-bar-height, fill: rgb("#333333"), radius: schedule-bar-radius)' if start <= week <= end else ""
             for week in range(1, 5)
         ]
         cells = [typst_cell(title)] + week_cells + [typst_cell(deliverable)]
@@ -340,16 +340,16 @@ def main() -> None:
   paper: "a4",
   margin: 18mm,
   numbering: "1",
-  footer: context align(center)[#text(size: 12pt)[Page #counter(page).display("1")]],
+  footer: context align(center)[#text(size: body-text-size)[Page #counter(page).display("1")]],
 )
-#set text(font: "Arial", size: 12pt, lang: "en", hyphenate: false, top-edge: "ascender", bottom-edge: "descender")
-#show math.equation: set text(font: "New Computer Modern Math", size: 12pt)
+#set text(font: "Arial", size: body-text-size, lang: "en", hyphenate: false, top-edge: "ascender", bottom-edge: "descender")
+#show math.equation: set text(font: "New Computer Modern Math", size: body-text-size)
 #show math.frac: it => math.display(it)
 #set par(justify: false, leading: 0.12em, spacing: 0.45em, first-line-indent: 1em)
 #set heading(numbering: none)
-#show heading.where(level: 1): set text(size: 12pt, weight: "bold")
-#show heading.where(level: 2): set text(size: 12pt, weight: "bold")
-#show heading.where(level: 3): set text(size: 12pt, weight: "bold", style: "italic")
+#show heading.where(level: 1): set text(size: body-text-size, weight: "bold")
+#show heading.where(level: 2): set text(size: body-text-size, weight: "bold")
+#show heading.where(level: 3): set text(size: body-text-size, weight: "bold", style: "italic")
 #set table(stroke: none, column-gutter: 1em, row-gutter: 1em, inset: (x: 2pt, y: 1pt), align: left)
 #set table.cell(breakable: false)
 #set list(marker: "–", indent: 1.2em, body-indent: 0.45em)
@@ -367,7 +367,7 @@ def main() -> None:
     # The title now lives in a paragraph block so Typst applies proper wrapped-line
     # metrics. Extract it as the same semantic title record used by Activity 2.
     title_block_start = cover_source.find("#block(width: 100%)[")
-    title_style = '#set text(size: 12pt, weight: "bold", hyphenate: false)'
+    title_style = '#set text(size: body-text-size, weight: "bold", hyphenate: false)'
     title_style_end = cover_source.find(title_style, title_block_start)
     paragraph_style_start = cover_source.find("#set par(", title_style_end)
     paragraph_style_end = cover_source.find(")", paragraph_style_start)
