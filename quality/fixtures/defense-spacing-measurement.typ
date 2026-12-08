@@ -16,7 +16,7 @@
   let kt = measure(block(stack(dir: ttb, spacing: 25pt, block(kicker), block(title))))
   let td = measure(block(stack(dir: ttb, spacing: 14pt, block(title), block(detail))))
   let flow = measure(block(stack(dir: ttb, spacing: 17.5pt, block(title), block(detail))))
-  let body = measure(block(stack(dir: ttb, spacing: 3.5pt, block(detail), block(line))))
+  let body = measure(block(stack(dir: ttb, spacing: 16pt, block(detail), block(line))))
   [
     = Typst 0.15.1 layout measurements — defense spacing baseline
 
@@ -27,6 +27,6 @@
     - Body (13 pt): width #d.width; height #d.height.
     - Kicker + title with 25 pt stack spacing: total height #kt.height.
     - Panel title + body with 14 pt stack spacing: total height #td.height.
-    - Flow title + detail with 17.5 pt stack spacing: total height #flow.height.\n    - Body block pair with 3.5 pt paragraph spacing: total height #body.height.
+    - Flow title + detail with 17.5 pt stack spacing: total height #flow.height.\n    - Body block pair with 16 pt paragraph stack spacing: total height #body.height.
   ]
 }
