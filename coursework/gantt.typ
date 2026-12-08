@@ -29,7 +29,12 @@
       row-gutter: 0.9em,
       inset: (x: 3pt, y: 5pt),
       align: left,
-      [*Activity / workstream*], [*Week 1*], [*Week 2*], [*Week 3*], [*Week 4*], [*Expected output*],
+      table.cell(inset: (top: 0.5em))[*Activity / workstream*],
+      table.cell(inset: (top: 0.5em))[*Week 1*],
+      table.cell(inset: (top: 0.5em))[*Week 2*],
+      table.cell(inset: (top: 0.5em))[*Week 3*],
+      table.cell(inset: (top: 0.5em))[*Week 4*],
+      table.cell(inset: (top: 0.5em))[*Expected output*],
       table.hline(y: 1, position: top, stroke: rule-stroke),
       __TASK_ROWS__
       table.hline(stroke: rule-stroke),
