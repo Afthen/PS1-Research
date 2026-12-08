@@ -118,6 +118,12 @@
     set text(size: font-size, top-edge: "bounds", bottom-edge: "bounds")
     [M]
   }).height + stroke-width
+  // Reserve a full measured line box plus rule-derived clearance between a
+  // section heading and the next row; font-size alone is not a safe gap.
+  let section-heading-clearance = measure({
+    set text(size: panel-title-size, top-edge: "ascender", bottom-edge: "descender")
+    [M]
+  }).height + stroke-width
 
   set text(font: "Arial", size: panel-detail-size, lang: "en")
   set par(justify: false, leading: figure-leading, spacing: zero-spacing, first-line-indent: no-first-line-indent)
@@ -154,7 +160,7 @@
     )
 
     #section-title([PROCESS AND SUPPORTING STREAMS], compact: compact)
-    #block(height: section-title-below(compact))[]
+    #block(height: section-heading-clearance)[]
     #grid(
       columns: (1fr, 1fr),
       gutter: plane-grid-gap,
@@ -163,7 +169,7 @@
     )
 
     #section-title([MEASUREMENT PLANES], compact: compact)
-    #block(height: section-title-below(compact))[]
+    #block(height: section-heading-clearance)[]
     #grid(
       columns: (1fr, 1fr, 1fr),
       gutter: plane-grid-gap,
@@ -173,7 +179,7 @@
     )
 
     #section-title([SYNCHRONIZED MEASUREMENT AND RAW-DATA RECORD], compact: compact)
-    #block(height: section-title-below(compact))[]
+    #block(height: section-heading-clearance)[]
     #block(
       width: 100%,
       inset: (x: measurement-horizontal-inset, y: measurement-vertical-inset(compact)),
