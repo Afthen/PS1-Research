@@ -148,40 +148,63 @@ def matching_line_size(pdf: Path, page_number: int, prefix: str) -> float:
     return matching[0]
 
 
+def math_size_for_line(pdf: Path, page_number: int, line: Line) -> float:
+    spans = pdf_page_spans(pdf, page_number)
+    matching = []
+    line_center_y = (line.y0 + line.y1) / 2
+    for _, span in spans:
+        if "math" not in span.get("font", "").casefold():
+            continue
+        x0, y0, x1, y1 = span["bbox"]
+        horizontal_overlap = min(x1, line.x1) - max(x0, line.x0)
+        span_center_y = (y0 + y1) / 2
+        if horizontal_overlap > 0.5 and abs(span_center_y - line_center_y) <= 2.0:
+            matching.append(round(span["size"], 1))
+    sizes = set(matching)
+    require(bool(sizes), f"no math-font spans align with equation line {line.text!r}")
+    require(len(sizes) == 1, f"equation line has mixed math font sizes: {line.text!r}: {sorted(sizes)}")
+    return next(iter(sizes))
+
+
+def math_lines(pdf: Path, page_number: int) -> list[tuple[Line, float]]:
+    output = []
+    for line in page_lines(pdf, page_number):
+        spans = pdf_page_spans(pdf, page_number)
+        center = (line.y0 + line.y1) / 2
+        if any(
+            "math" in span.get("font", "").casefold()
+            and min(span["bbox"][2], line.x1) - max(span["bbox"][0], line.x0) > 0.5
+            and abs((span["bbox"][1] + span["bbox"][3]) / 2 - center) <= 2.0
+            for _, span in spans
+        ):
+            output.append((line, math_size_for_line(pdf, page_number, line)))
+    return sorted(output, key=lambda item: item[0].y0)
+
+
 def check_math_size_matches_connected_text(pdf: Path) -> None:
-    # Page 9 contains a 34 pt primary equation and a 21 pt supporting equation.
-    page9 = pdf_page_spans(pdf, 9)
-    math9 = [
-        (value, round(span["size"], 1))
-        for value, span in page9
-        if "math" in span.get("font", "").casefold()
-    ]
-    require(bool(math9), "slide 9 New Computer Modern Math glyphs were not found in PDF font spans")
+    # Map each equation to its own extracted PDF line; do not merely check that
+    # the page contains both sizes somewhere, which could allow swapped formulas.
+    equations9 = math_lines(pdf, 9)
+    require(len(equations9) == 2, f"slide 9 must contain exactly two math lines; found {len(equations9)}")
     title_size = matching_line_size(pdf, 9, "Measure torque and speed at the shaft.")
     support_size = matching_line_size(pdf, 9, "Measure force at")
-    math_sizes9 = {size for _, size in math9}
+    primary_math_size = equations9[0][1]
+    supporting_math_size = equations9[1][1]
     require(
-        title_size in math_sizes9,
-        f"primary equation size does not match its connected title: title={title_size} pt, math={sorted(math_sizes9)} pt",
+        primary_math_size == title_size,
+        f"primary equation size does not match its connected title: equation={primary_math_size} pt, title={title_size} pt",
     )
     require(
-        support_size in math_sizes9,
-        f"supporting equation size does not match its connected text: text={support_size} pt, math={sorted(math_sizes9)} pt",
+        supporting_math_size == support_size,
+        f"supporting equation size does not match its connected supporting text: equation={supporting_math_size} pt, text={support_size} pt",
     )
 
-    # Page 12's efficiency equation is paired with the 34 pt slide title.
-    page12 = pdf_page_spans(pdf, 12)
-    math12 = [
-        (value, round(span["size"], 1))
-        for value, span in page12
-        if "math" in span.get("font", "").casefold()
-    ]
-    require(bool(math12), "slide 12 New Computer Modern Math glyphs were not found in PDF font spans")
+    equations12 = math_lines(pdf, 12)
+    require(len(equations12) == 1, f"slide 12 must contain exactly one math line; found {len(equations12)}")
     title12_size = matching_line_size(pdf, 12, "Count every input once. Compare synchronized output.")
-    math_sizes12 = {size for _, size in math12}
     require(
-        title12_size in math_sizes12,
-        f"efficiency equation size does not match its connected title: title={title12_size} pt, math={sorted(math_sizes12)} pt",
+        equations12[0][1] == title12_size,
+        f"efficiency equation size does not match its connected title: equation={equations12[0][1]} pt, title={title12_size} pt",
     )
     print(
         "Equation font-size pairing: slide 9 primary/supporting equations match "
