@@ -545,10 +545,18 @@ def check_schematic_heading_flow(repo_root: Path):
 def check_coursework_typography_contract(repo_root: Path):
     generator = (repo_root / "scripts/generate-coursework.py").read_text(encoding="utf-8")
     gantt = (repo_root / "coursework/gantt.typ").read_text(encoding="utf-8")
-    shared_import = '#import "/manuscript/typography.typ": *'
-    for label, text in (("coursework generator", generator), ("Gantt template", gantt)):
-        require(shared_import in text, f"{label} must import the shared typography module")
-        require("size: body-text-size" in text, f"{label} must inherit the shared body-text-size token")
+    require(
+        '#import "../../manuscript/typography.typ": *' in generator,
+        "generated coursework must import the shared typography and table contract",
+    )
+    require(
+        '#import "/manuscript/typography.typ": *' in gantt,
+        "standalone Gantt template must import the shared typography contract",
+    )
+    require("size: coursework-font-size" in generator,
+            "generated coursework must inherit the shared coursework-font-size token")
+    require("size: body-text-size" in gantt,
+            "standalone Gantt template must inherit the shared body-text-size token")
     for token in (
         "margin: page-margin",
         "leading: body-leading",
