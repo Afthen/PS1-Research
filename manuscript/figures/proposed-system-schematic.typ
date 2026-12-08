@@ -232,3 +232,5 @@
 // The sequence reserves ten-point arrow rows while preserving the overall diagram height.
 
 // Flow arrows are block-level rows so their geometry contributes to sequence height.
+
+// Arrow optical offset keeps the directional cue clear of the following stage title.
