@@ -368,7 +368,16 @@ def main() -> None:
     if cover_break < 0:
         raise SystemExit("The manuscript cover page has no terminating page break.")
     cover_source = source[cover_start:cover_break]
-    cover_blocks = re.findall(r"#text\(([^)]*)\)\[([\s\S]*?)\]", cover_source)
+    cover_blocks = re.findall(r"#text\\(([^)]*)\\)\\[([\\s\\S]*?)\\]", cover_source)
+    # The title now lives in a paragraph block so Typst applies proper wrapped-line
+    # metrics. Extract that block as the same semantic title record used by Activity 2.
+    title_block = re.search(
+        r'#block\\(width:\\s*100%\\)\\[\\s*#set text\\((?P<options>[^)]*hyphenate:\\s*false[^)]*)\\)\\s*#set par\\([^)]*\\)\\s*(?P<title>[\\s\\S]*?)\\n\\s*\\]',
+        cover_source,
+    )
+    if title_block is None:
+        raise SystemExit("Could not derive the project title from the manuscript's paragraph-block cover title.")
+    cover_blocks.append(("hyphenate: false", title_block.group("title")))
     if len(cover_blocks) < 10:
         raise SystemExit(f"Manuscript cover extraction found only {len(cover_blocks)} text blocks.")
 
