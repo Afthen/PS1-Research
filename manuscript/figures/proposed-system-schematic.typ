@@ -10,7 +10,7 @@
   #align(center)[
     #set text(size: 11pt, weight: "bold")
     #number #text()[.] #title
-    #parbreak()
+    #v(5pt)
     #set text(size: 9pt, weight: "regular")
     #detail
   ]
@@ -27,7 +27,7 @@
     #set text(size: 10pt, weight: "bold")
     #title
   ]
-  #parbreak()
+  #v(5pt)
   #set text(size: 9pt, weight: "regular")
   #detail
 ]
@@ -38,9 +38,9 @@
 
   box(width: 100%, inset: 8pt, stroke: 1pt)[
     #text(size: 10pt, weight: "bold")[DECLARED SYSTEM BOUNDARY]
-    #v(3pt)
+    #v(8pt)
     #align(center)[#text(size: 11pt, weight: "bold")[PROPOSED PROCESS SEQUENCE]]
-    #v(4pt)
+    #v(8pt)
 
     #grid(
       columns: 1,
@@ -58,7 +58,7 @@
       stage(6, [Brake / dynamometer], [Apply load; measure shaft torque and rotational speed directly]),
     )
 
-    #v(7pt)
+    #v(10pt)
     #align(center)[#text(size: 10pt, weight: "bold")[PROCESS AND SUPPORTING STREAMS]]
     #grid(
       columns: (1fr, 1fr),
@@ -67,7 +67,7 @@
       plane([WATER / STEAM / SHAFT], [Feedwater → boiler; steam → expander; mechanical shaft → brake]),
     )
 
-    #v(7pt)
+    #v(10pt)
     #align(center)[#text(size: 10pt, weight: "bold")[MEASUREMENT PLANES]]
     #grid(
       columns: (1fr, 1fr, 1fr),
@@ -77,7 +77,7 @@
       plane([SHAFT PLANE], [Synchronized torque and speed measurement; #align(center)[$P_b = tau omega$]]),
     )
 
-    #v(7pt)
+    #v(10pt)
     #box(width: 100%, inset: 7pt, stroke: 0.8pt)[
       #align(center)[#text(size: 10pt, weight: "bold")[SYNCHRONIZED MEASUREMENT AND RAW-DATA RECORD]]
       #v(3pt)
@@ -92,7 +92,7 @@
       #parbreak()
       Inputs: fuel chemical-energy rate + auxiliary real electrical power ($P_"aux"$)
       #linebreak()
-      + optional measured external thermal input ($Q_"ext"$).
+      and optional measured external thermal input ($Q_"ext"$).
       #parbreak()
       Output: directly measured net shaft power ($P_b$); count each input once.
     ]
