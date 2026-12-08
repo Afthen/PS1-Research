@@ -46,11 +46,11 @@ if ! python3 -c 'import fitz' >/dev/null 2>&1; then
   python3 -m pip install --disable-pip-version-check --no-input -r "$repo_root/scripts/requirements-layout.txt"
 fi
 # The deck checker validates Typst-native layout-spacing assertions and PDF point-size roles.
-# Semantic text objects use weak vertical spacing; adjacent clearances collapse by maximum.
-# Divider and footer rules use the shared stroke-aware rule-object with explicit above/below layout gaps.
-# The fixture exercises unequal/equal block margins, hero-line spacing, divider stroke extent, and footer-rule spacing.
+# Shared Fibonacci roles define 55/21/13/8 pt type sizes, one-step element gaps, and two-step text gaps.
+# All semantic gaps use weak Typst vertical spacing so adjacent clearances collapse by maximum.
+# Divider/footer rules are stroke-aware; the footer uses a 13 pt upper and 5 pt lower layout clearance.
+# The fixture checks equal/unequal block margins, 21 pt hero spacing, mixed text-role collapse, and footer/divider strokes.
 # The 13 pt body role uses its preceding 8 pt Fibonacci step for internal line leading.
-# Paragraphs remain semantic text objects; adjacent paragraph clearances collapse by maximum.
 
 python3 "$repo_root/scripts/generate-coursework.py" --source "$repo_root/manuscript/revised_proposal.typ" --gantt-template "$repo_root/coursework/gantt.typ" --activity3-template "$repo_root/coursework/templates/activity-3-prototype-validation.md.in" --schedule "$repo_root/coursework/schedule.json" --research-contract "$repo_root/research/research-contract.typ" --output-dir "$repo_root/build/coursework"
 
