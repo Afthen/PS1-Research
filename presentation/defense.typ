@@ -271,7 +271,7 @@
   #v(12pt)
   #text(size: 28pt, weight: "bold")[$P_b = tau omega$]
   #v(10pt)
-  #text(size: 18pt)[$omega = 2 pi N / 60$]
+  #text(size: 18pt)[$omega = (2 pi N) / 60$]
 ]
 #v(16pt)
 #grid(
