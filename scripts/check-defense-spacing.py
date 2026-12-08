@@ -148,36 +148,23 @@ def matching_line_size(pdf: Path, page_number: int, prefix: str) -> float:
     return matching[0]
 
 
-def math_size_for_line(pdf: Path, page_number: int, line: Line) -> float:
-    spans = pdf_page_spans(pdf, page_number)
-    matching = []
-    line_center_y = (line.y0 + line.y1) / 2
-    for _, span in spans:
-        if "math" not in span.get("font", "").casefold():
-            continue
-        x0, y0, x1, y1 = span["bbox"]
-        horizontal_overlap = min(x1, line.x1) - max(x0, line.x0)
-        span_center_y = (y0 + y1) / 2
-        if horizontal_overlap > 0.5 and abs(span_center_y - line_center_y) <= 2.0:
-            matching.append(round(span["size"], 1))
-    sizes = set(matching)
-    require(bool(sizes), f"no math-font spans align with equation line {line.text!r}")
-    require(len(sizes) == 1, f"equation line has mixed math font sizes: {line.text!r}: {sorted(sizes)}")
-    return next(iter(sizes))
-
-
 def math_lines(pdf: Path, page_number: int) -> list[tuple[Line, float]]:
+    lines = page_lines(pdf, page_number)
+    spans = pdf_page_spans(pdf, page_number)
     output = []
-    for line in page_lines(pdf, page_number):
-        spans = pdf_page_spans(pdf, page_number)
+    for line in lines:
         center = (line.y0 + line.y1) / 2
-        if any(
-            "math" in span.get("font", "").casefold()
+        matching = [
+            round(span["size"], 1)
+            for _, span in spans
+            if "math" in span.get("font", "").casefold()
             and min(span["bbox"][2], line.x1) - max(span["bbox"][0], line.x0) > 0.5
             and abs((span["bbox"][1] + span["bbox"][3]) / 2 - center) <= 2.0
-            for _, span in spans
-        ):
-            output.append((line, math_size_for_line(pdf, page_number, line)))
+        ]
+        sizes = set(matching)
+        if sizes:
+            require(len(sizes) == 1, f"equation line has mixed math font sizes: {line.text!r}: {sorted(sizes)}")
+            output.append((line, next(iter(sizes))))
     return sorted(output, key=lambda item: item[0].y0)
 
 
