@@ -42,7 +42,7 @@
   section: 13pt,
   page-title: 25pt,
   panel-label: 25pt,
-  panel-title: 9pt,
+  panel-title: 14pt,
   paragraph: 3.5pt,
   line: 10.5pt,
   columns: 13pt,
