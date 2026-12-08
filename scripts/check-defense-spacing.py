@@ -219,7 +219,11 @@ def check_rule_element_gap(pdf: Path, image: Image.Image, scale: float = SCALE) 
     # Find the actual full-width divider stroke, then measure the nearest text
     # glyph above and below it. Decorative panel borders are not glyph targets.
     x0, x1 = int(45 * scale), int(1107 * scale)
-    y_start, y_end = int(150 * scale), min(image.height, int(1100 * scale))
+    anchors = page_lines(pdf, 2)
+    upper_anchor = find(anchors, "characterized.")
+    lower_anchor = find(anchors, "Does atomizer-inlet WCO temperature")
+    y_start = max(0, int((upper_anchor.y0 - 10) * scale))
+    y_end = min(image.height, int((lower_anchor.y1 + 10) * scale))
     candidates = []
     for y in range(y_start, y_end):
         run = longest = 0
@@ -265,7 +269,9 @@ def next_line_in_column(lines: list[Line], current: Line) -> Line:
 def line_ink_band(image: Image.Image, line: Line, scale: float = SCALE) -> tuple[int, int]:
     # PDF line boxes can overlap vertically; identify the raster band nearest
     # the text line's PDF-box center rather than treating its box as glyph ink.
-    bands = pixel_bands(image, line.x0 - 2, line.x1 + 2, 0, image.height, scale)
+    y0 = max(0, int((line.y0 - 5) * scale))
+    y1 = min(image.height, int((line.y1 + 5) * scale) + 1)
+    bands = pixel_bands(image, line.x0 - 2, line.x1 + 2, y0, y1, scale)
     require(bool(bands), f"no raster glyph bands found for {line.text!r}")
     target = (line.y0 + line.y1) * scale / 2
     band = min(bands, key=lambda item: abs((item[0] + item[1]) / 2 - target))
