@@ -9,13 +9,13 @@
 #let line = text(size: 13pt)[The next line uses the same body role and paragraph leading.]
 
 #context {
-  let k = measure(kicker)
-  let t = measure(title)
-  let d = measure(detail)
+  let k = measure(block(kicker))
+  let t = measure(block(title))
+  let d = measure(block(detail))
   let l = measure(line)
-  let kt = measure(stack(dir: ttb, spacing: 13pt, kicker, title))
-  let td = measure(stack(dir: ttb, spacing: 13pt, title, detail))
-  let body = measure(stack(dir: ttb, spacing: 13pt, detail, line))
+  let kt = measure(block(stack(dir: ttb, spacing: 13pt, kicker, title)))
+  let td = measure(block(stack(dir: ttb, spacing: 13pt, title, detail)))
+  let body = measure(block(stack(dir: ttb, spacing: 13pt, detail, line)))
   [
     = Typst 0.15.1 layout measurements — defense spacing baseline
 
