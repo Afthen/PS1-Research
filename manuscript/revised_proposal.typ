@@ -126,7 +126,7 @@
       inset: 0pt,
     )[
       #align(center)[
-        #set text(size: 12pt, weight: weight)
+        #set text(size: 10pt, weight: weight)
         #content
       ]
     ]
@@ -140,20 +140,20 @@
     )
     let masthead-height = measure(school-masthead).height
     table(
-      columns: (masthead-height * 1.01, 1fr, masthead-height * 1.08),
+      columns: (masthead-height * 0.72, 1fr, masthead-height * 0.72),
       align: (center, center, center),
       column-gutter: 0.6em,
       row-gutter: 0pt,
       inset: 0pt,
       stroke: none,
       table.cell(align: center, inset: 0pt)[
-        #box(width: masthead-height * 1.01, height: masthead-height, clip: true)[
-          #image("../logos/earist.png", width: masthead-height * 1.01, height: masthead-height, fit: "cover")
+        #box(width: masthead-height * 0.72, height: masthead-height, clip: true)[
+          #image("../logos/earist.png", width: masthead-height * 0.72, height: masthead-height, fit: "cover")
         ]
       ],
       table.cell(align: center, inset: 0pt)[#school-masthead],
       table.cell(align: center, inset: 0pt)[
-        #box(width: masthead-height * 1.08, height: masthead-height, clip: true)[
+        #box(width: masthead-height * 0.72, height: masthead-height, clip: true)[
           #image("../logos/psme.jpg", width: masthead-height * 1.08, height: masthead-height, fit: "cover")
         ]
       ],
@@ -164,7 +164,7 @@
   // must inherit the paragraph's full font metrics and baseline leading.
   #block(width: 100%)[
     #set text(size: 12pt, weight: "bold", hyphenate: false)
-    #set par(justify: false, leading: 0.5em, spacing: 0pt, first-line-indent: 0pt)
+    #set par(justify: false, leading: 16pt, spacing: 0pt, first-line-indent: 0pt)
     DESIGN, FABRICATION, AND EXPERIMENTAL EVALUATION OF AN INTEGRATED WASTE COOKING OIL-FIRED BOILER–STEAM-EXPANDER SYSTEM: EFFECT OF ATOMIZER-INLET WCO TEMPERATURE ON SHAFT POWER
   ]
   #v(12mm)
