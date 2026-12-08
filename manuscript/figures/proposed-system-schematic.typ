@@ -31,7 +31,6 @@
 
 #let boundary-horizontal-inset = 8pt
 #let boundary-top-gap = compact => if compact { 6pt } else { 8pt }
-#let boundary-title-gap = compact => if compact { 6pt } else { 16pt }
 #let boundary-cell-inset = compact => if compact { 6pt } else { 8pt }
 #let figure-leading = 14pt
 #let boundary-section-gap = compact => if compact { 2pt } else { 7pt }
@@ -69,6 +68,7 @@
 #let plane = (title, detail, compact: false) => context {
   let cap-height = measure({ set text(size: panel-title-size, top-edge: "bounds", bottom-edge: "bounds"); [M] }).height
   let stroke-width = cap-height * float(sys.inputs.at("table-rule-stem-ratio"))
+  let boundary-title-gap = measure({ set text(size: panel-title-size, top-edge: "bounds", bottom-edge: "bounds"); [M] }).height + measure({ set text(size: stage-title-size, top-edge: "bounds", bottom-edge: "bounds"); [M] }).height
   let safe-inset = (font-size) => measure({
     set text(size: font-size, top-edge: "bounds", bottom-edge: "bounds")
     [M]
@@ -118,7 +118,7 @@
     #block(width: 100%)[
       #text(size: panel-title-size, weight: "bold")[DECLARED SYSTEM BOUNDARY]
     ]
-    #v(boundary-title-gap(compact))
+    #v(boundary-title-gap)
     #block(width: 100%)[
       #align(center)[#text(size: stage-title-size, weight: "bold")[PROPOSED PROCESS SEQUENCE]]
     ]
