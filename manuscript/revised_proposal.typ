@@ -157,12 +157,14 @@
           columns: columns-for(candidate),
           stroke: stroke,
           column-gutter: column-gutter,
-          row-gutter: row-gutter,
+          row-gutter: (0pt,) + range(0, row-count + 1).map(_ => row-gutter),
           inset: inset,
           align: align,
-          table.hline(y: 0, stroke: rule-stroke),
           table.header(
             repeat: false,
+            // A spanning header sentinel carries the top rule with the
+            // non-repeating header instead of placing it before the table.
+            table.cell(colspan: column-count, stroke: (bottom: rule-stroke), fill: none, inset: 0pt)[],
             ..header-cells,
             table.hline(y: 0, stroke: rule-stroke, position: bottom),
           ),
@@ -286,12 +288,14 @@
         columns: columns-for(selected.weights),
         stroke: stroke,
         column-gutter: column-gutter,
-        row-gutter: row-gutter,
+        row-gutter: (0pt,) + range(0, row-count + 1).map(_ => row-gutter),
         inset: inset,
         align: align,
-        table.hline(y: 0, stroke: rule-stroke),
         table.header(
           repeat: false,
+          // A spanning header sentinel carries the top rule with the
+          // non-repeating header instead of placing it before the table.
+          table.cell(colspan: column-count, stroke: (bottom: rule-stroke), fill: none, inset: 0pt)[],
           ..header-cells,
           table.hline(y: 0, stroke: rule-stroke, position: bottom),
         ),
