@@ -27,6 +27,10 @@ for relative in (
     source = root / relative
     compile(source.read_text(encoding="utf-8"), str(source), "exec")
 PY
+if ! grep -Fq '"presentation/semantic-layout.typ"' "$repo_root/scripts/audit-typst-numeric-literals.py"; then
+  echo "::error::The shared defense semantic-layout module must be included in the numeric-literal audit."
+  exit 1
+fi
 python3 "$repo_root/scripts/audit-typst-numeric-literals.py" --check "$repo_root/docs/typst-numeric-literal-audit.md"
 printf "Committed Typst numeric-literal audit matches all source files.\\n"
 
