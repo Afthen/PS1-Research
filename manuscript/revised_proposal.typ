@@ -432,7 +432,7 @@ The Philippine studies below are grouped by their contribution to the proposed w
   set text(size: 12pt)
   set table.cell(breakable: false)
   block(above: 1em, below: 1em)[
-    measured-table(
+    #measured-table(
       column-count: 3,
   table.header(repeat: true, [*Study / setting*], [*Method or reported evidence*], [*Relevance and limitation*]),
   [Abrajano et al. (2023), Subic Bay, Olongapo, and Zambales], [Surveyed WCO disposal practices among 78 restaurants; reported collection routes and disposal behaviour.], [Supports Philippine commercial-WCO supply context; does not characterize fuel or test combustion.],
@@ -455,7 +455,7 @@ The Philippine studies below are grouped by their contribution to the proposed w
   set text(size: 12pt)
   set table.cell(breakable: false)
   block(above: 1em, below: 1em)[
-    measured-table(
+    #measured-table(
       column-count: 3,
   table.header(repeat: true, [*Study / setting*], [*Method or reported evidence*], [*Relevance and limitation*]),
   [Namoco et al. (2017), Cagayan de Oro], [Modified a commercial pressurized kerosene stove for restaurant-derived WCO; tested kerosene/WCO blends at a stated 30 psi fuel-tank pressure.], [Direct local WCO-stove precedent; 30 psi is fuel pressure, not boiler pressure; no useful-steam measurement.],
@@ -479,7 +479,7 @@ International studies provide additional detail on atomization, burner design, s
   set text(size: 12pt)
   set table.cell(breakable: false)
   block(above: 1em, below: 1em)[
-    measured-table(
+    #measured-table(
       column-count: 3,
   table.header(repeat: true, [*Study*], [*Method or reported evidence*], [*Relevance and limitation*]),
   
@@ -500,7 +500,7 @@ International studies provide additional detail on atomization, burner design, s
   set text(size: 12pt)
   set table.cell(breakable: false)
   block(above: 1em, below: 1em)[
-    measured-table(
+    #measured-table(
       column-count: 3,
   table.header(repeat: true, [*Study*], [*Method or reported evidence*], [*Relevance and limitation*]),
   
