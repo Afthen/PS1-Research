@@ -24,6 +24,7 @@
 )
 // Paragraph-to-heading spacing is 2 em; heading-to-paragraph spacing is 0.5 em.
 // Chapter headings leave 1 em before their first section heading.
+#show heading: set par(first-line-indent: 0pt)
 #show heading: set block(above: 2em, below: 0.75em)
 #show heading.where(level: 1): set block(above: 2em, below: 1em)
 // Keep equation text at the same nominal 12 pt size as the body font.
@@ -173,7 +174,7 @@ The researchers gratefully acknowledge the guidance of their project adviser and
 #set page(numbering: "1", footer: context align(center)[#text(size: 12pt)[#counter(page).display("1")]])
 #counter(page).update(1)
 
-#align(center)[#set par(first-line-indent: 0pt)#heading(level: 1, numbering: none)[CHAPTER I: THE PROBLEM AND ITS BACKGROUND]]
+#align(center)[#heading(level: 1, numbering: none)[CHAPTER I: THE PROBLEM AND ITS BACKGROUND]]
 
 == Introduction
 
@@ -330,7 +331,7 @@ The study will not include an electrical generator, grid connection, or electric
 )
 
 #pagebreak()
-#align(center)[#set par(first-line-indent: 0pt)#heading(level: 1, numbering: none)[CHAPTER II: REVIEW OF RELATED LITERATURE AND STUDIES]]
+#align(center)[#heading(level: 1, numbering: none)[CHAPTER II: REVIEW OF RELATED LITERATURE AND STUDIES]]
 
 This chapter reviews Philippine and international studies published within the ten-year literature window for this proposal (publication years 2016 through 2026, inclusive). The cutoff is applied by publication year, not by month or day; a source dated only by year is eligible when its year is 2016 or later. Philippine literature is presented first because the availability, handling, and conversion of locally generated WCO are central to the project context. The review distinguishes direct burner/steam comparators from studies that provide local feedstock, resource-recovery, or adjacent engineering context. A catalogue record is not treated as evidence of technical findings where the underlying thesis is unavailable.
 
@@ -458,7 +459,7 @@ Ali (2024), Kaushik and Muthukumar (2020), Feri et al. (2025), Gaitan et al. (20
 The core review of related literature contains 8 Philippine/local and 7 international pursued studies. Only sources with sufficiently inspected technical content and a material role in the core argument are counted; incomplete records, patents, and method-only sources remain separately identified.
 
 #pagebreak()
-#align(center)[#set par(first-line-indent: 0pt)#heading(level: 1, numbering: none)[CHAPTER III: METHODOLOGY]]
+#align(center)[#heading(level: 1, numbering: none)[CHAPTER III: METHODOLOGY]]
 
 This chapter sets out the planned experimental design, feedstock preparation, system boundary, instruments, procedures, calculations, quality controls, and safety requirements. All fabrication and testing remain planned activities; no experimental results are claimed.
 
@@ -858,7 +859,7 @@ Republic Act No. 8495 (1998), particularly Sections 33(a) and 35, treats enginee
 The final system must include pressure-relief devices with independently verified sizing and independent pressure indication and an independent high-pressure limit/shutdown device separate from the normal operating pressure controller, adequate feedwater, visible boiler water-level indication, and an independent low-water cutoff with fail-safe fuel shutdown, safe ignition and flame supervision, emergency fuel shutoff, electrical protection, effective general ventilation, local exhaust that captures combustion products at source, and maintenance of the manufacturer/PME-approved furnace draft or combustion-chamber pressure condition. Route boiler safety-valve discharge, steam-expander atmospheric exhaust, blowdown, and vents to safe locations away from personnel and occupied areas. The responsible PME/manufacturer must review discharge-line sizing, support, drainage, termination, and any backpressure imposed on relief devices; prevent discharge restrictions and manage hot steam/condensate to avoid scalding. Where the selected design requires negative draft, monitor it with a suitable low-range differential-pressure instrument and stop operation on loss or reversal of draft according to the approved safety procedure. Also provide shielding from hot surfaces, safe fuel storage, and an accessible emergency shutdown procedure. Rotating machinery introduces separate hazards: guard the expander shaft, coupling, brake, and all exposed rotating parts; provide independent overspeed protection and secure mounting; and provide appropriate containment if a flywheel or other high-energy rotating mass is used. Verify the brake's thermal capacity and safe heat-rejection arrangement. Provide a fail-safe fuel shutoff and an independent preheater overtemperature cutout separate from the normal temperature controller; do not rely on the controller setpoint alone. Define and review stop/trip criteria for overspeed, abnormal vibration, guard failure, loss of required cooling, loss of fuel flow during heating, sensor failure, and uncontrolled load or shaft behavior before operation. A licensed PME must review these provisions as part of the final mechanical design. Combustion gases, vapors, and mists must be captured at source and discharged to a safe location so they do not permeate occupied work areas. DOLE's Occupational Safety and Health Standards require suitable air supply, removal of work-generated gases/vapors/mists at their point of origin, and workplace measurement that includes ventilation and substance concentrations; such measurements are to be performed by safety/medical personnel with adequate training and experience (DOLE, n.d., Rules 1076.02–1076.03 and 1077.03). Before indoor or near-occupied testing, an OSH professional must approve the local-exhaust/general-ventilation and workplace-monitoring plan; use calibrated ambient CO or other relevant contaminant measurements where warranted, and establish stop/evacuation criteria against applicable exposure limits. Do not operate if exhaust capture or ventilation fails or the approved exposure criteria are exceeded. This is worker-safety monitoring, not an emissions-performance assessment. The test area must have appropriate fire protection and restricted access. Testing must not proceed if safety devices are unavailable, bypassed, or unverified. Commissioning and pressure testing must be performed by qualified personnel using an approved procedure; this proposal does not certify that any prototype is code-compliant or safe.
 
 #pagebreak()
-#align(center)[#set par(first-line-indent: 0pt)#heading(level: 1, numbering: none)[REFERENCES]]
+#align(center)[#heading(level: 1, numbering: none)[REFERENCES]]
 #v(8pt)
 #set par(justify: false, first-line-indent: 0pt, hanging-indent: 2em, leading: 0.5em, spacing: 0.5em)
 
