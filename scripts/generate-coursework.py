@@ -369,11 +369,24 @@ def main() -> None:
         raise SystemExit("The manuscript cover page has no terminating page break.")
     cover_source = source[cover_start:cover_break]
     cover_blocks = re.findall(r"#text\(([^)]*)\)\[([\s\S]*?)\]", cover_source)
+    # The title now lives in a paragraph block so Typst applies proper wrapped-line
+    # metrics. Extract it as the same semantic title record used by Activity 2.
+    title_block_start = cover_source.find("#block(width: 100%)[")
+    title_style = '#set text(size: 12pt, weight: "bold", hyphenate: false)'
+    title_style_end = cover_source.find(title_style, title_block_start)
+    paragraph_style_start = cover_source.find("#set par(", title_style_end)
+    paragraph_style_end = cover_source.find(")", paragraph_style_start)
+    title_content_start = cover_source.find("\n", paragraph_style_end) + 1 if paragraph_style_end >= 0 else -1
+    title_content_end = cover_source.find("\n  ]", title_content_start) if title_content_start >= 0 else -1
+    if min(title_block_start, title_style_end, paragraph_style_end, title_content_start, title_content_end) < 0:
+        raise SystemExit("Could not derive the project title from the manuscript's paragraph-block cover title.")
+    cover_blocks.insert(0, ("hyphenate: false", cover_source[title_content_start:title_content_end].strip()))
     if len(cover_blocks) < 10:
         raise SystemExit(f"Manuscript cover extraction found only {len(cover_blocks)} text blocks.")
 
     chapter_preamble = preamble.replace("margin: 18mm", "margin: 20mm").replace("leading: 0.12em, spacing: 0.45em", "leading: 0.15em, spacing: 0.65em")
     chapter_preamble += "\n#show figure.where(kind: table): set block(breakable: true)\n"
+    chapter_preamble += '\n#import "/manuscript/figures/proposed-system-schematic.typ": proposed-system-schematic\n'
     section_preamble = preamble.replace("margin: 18mm", "margin: 15mm").replace("leading: 0.12em, spacing: 0.45em", "leading: 0.1em, spacing: 0.35em")
     activity_preamble = preamble.replace("margin: 18mm", "margin: 20mm")
 
@@ -398,6 +411,13 @@ def main() -> None:
 
     for name in ("chapter-i", "chapter-ii", "chapter-iii"):
         chunk = chunks[name]
+        if name == "chapter-iii":
+            # The full manuscript uses the spacious layout; the standalone chapter
+            # has tighter margins and uses the compact layout without shrinking text.
+            chunk = chunk.replace(
+                "proposed-system-schematic(),",
+                "proposed-system-schematic(compact: true),",
+            )
         body = f'''#context {{
   let small_o_width = measure(text()[o]).width
   let small_o_height = measure({{ set text(top-edge: "bounds", bottom-edge: "bounds"); [o] }}).height

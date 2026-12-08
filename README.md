@@ -14,6 +14,7 @@
 | Research context | [PROJECT_CONTEXT.md](PROJECT_CONTEXT.md) |
 | Lifecycle plan | [Master execution plan](quality/master-execution-plan.md) |
 | Current proposal | [Revised Chapters I–III](manuscript/revised_proposal.typ) |
+| Typography / Figure 1 candidate | [Master Plan #174](https://github.com/Afthen/PS1-Research/issues/174) · [PR #176](https://github.com/Afthen/PS1-Research/pull/176) — wrapped-bold cover typography corrected; four-line masthead normalized; Figure 1 authored in native Typst; pinned build and rendered-PDF geometry checks pass. Candidate remains unmerged. |
 | Coursework package | [Activity 1 Gantt source](coursework/gantt.typ) · [Activity 3 answer template](coursework/templates/activity-3-prototype-validation.md.in) · [Source-synchronized PDF generator](scripts/generate-coursework.py) · archived candidate records [#97](https://github.com/Afthen/PS1-Research/issues/97) and [#101](https://github.com/Afthen/PS1-Research/issues/101) · integration history [#47](https://github.com/Afthen/PS1-Research/issues/47) |
 | Defense presentation | [Eight-slide, five-minute deck](presentation/defense.typ) · [Presenter notes](quality/defense-presentation-notes.md) · [Merged candidate PR #130](https://github.com/Afthen/PS1-Research/pull/130) |
 | Shared research contract | [Canonical Typst definitions](research/research-contract.typ) |
