@@ -369,6 +369,8 @@ def check_logo_source_contract(source: Path):
             "cover logos must preserve intrinsic proportions at the measured masthead height")
     require("masthead-height = measure(school-masthead).height" in text,
             "logo frame height must derive from the measured masthead")
+    require("assert(measure(earist-logo).height == masthead-height" in text and "assert(measure(psme-logo).height == masthead-height" in text,
+            "Typst must assert both logo frames equal the measured masthead height")
     require("move(" not in text and 'fit: "cover"' not in text,
             "logo placement must not use independent offsets or crop-to-cover frames")
 
