@@ -545,7 +545,7 @@ def main():
     expect_failure(
         "misaligned cover logo source",
         lambda: check_logo_source_contract(repo_root / "quality/fixtures/typography-logo-negative.typ"),
-        "literal optical offsets",
+        "offsets measured from the neutral rendered PDF",
     )
     expect_failure(
         "misaligned rendered cover logo",
