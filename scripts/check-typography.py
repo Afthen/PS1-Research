@@ -645,6 +645,11 @@ def main():
     bad_table_fixture = Path(sys.argv[5])
     bad_logo_fixture = Path(sys.argv[6])
     text_overlap_fixture = Path(sys.argv[7])
+    fixture_source = text_overlap_fixture.with_suffix(".typ").read_text(encoding="utf-8")
+    require(
+        "FIRST-OVERLAP-UNIQUE" in fixture_source and "SECOND-OVERLAP-UNIQUE" in fixture_source,
+        "adversarial text-overlap fixture must preserve both independently searchable markers",
+    )
     repo_root = Path(__file__).resolve().parents[1]
     source = repo_root / "manuscript/revised_proposal.typ"
     module = repo_root / "manuscript/typography.typ"
