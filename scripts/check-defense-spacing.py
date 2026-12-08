@@ -188,33 +188,29 @@ def main() -> None:
         slide11 = Image.open(f"{prefix11}-11.png").convert("L")
         p11 = page_lines(pdf, 11)
 
-        bands4 = pixel_bands(slide4, 40, 420, 220, 520)
-        require(len(bands4) >= 5, f"unexpected slide-4 left-column ink bands: {bands4!r}")
-        report_gap("Body line", find(p4, "Studies address waste-oil variability"),
-                   find(p4, "combustion behavior. These establish"),
-                   bands4[2], bands4[3], 8.0, 1.0)
-        report_gap("Kicker to card title", find(p4, "FUEL & COMBUSTION"),
-                   find(p4, "WCO properties and preheating"),
-                   bands4[0], bands4[1], 13.0, 1.5)
-        report_gap("Card title to body", find(p4, "WCO properties and preheating"),
-                   find(p4, "Studies address waste-oil variability"),
-                   bands4[1], bands4[2], 13.0, 1.5)
+        kicker4 = find(p4, "FUEL & COMBUSTION")
+        title4 = find(p4, "WCO properties and preheating")
+        body4 = find(p4, "Studies address waste-oil variability")
+        body4_next = find(p4, "combustion behavior. These establish")
+        report_gap("Body line", body4, body4_next,
+                   line_ink_band(slide4, body4), line_ink_band(slide4, body4_next), 8.0, 1.0)
+        report_gap("Kicker to card title", kicker4, title4,
+                   line_ink_band(slide4, kicker4), line_ink_band(slide4, title4), 13.0, 1.5)
+        report_gap("Card title to body", title4, body4,
+                   line_ink_band(slide4, title4), line_ink_band(slide4, body4), 13.0, 1.5)
 
-        bands5 = pixel_bands(slide5, 90, 250, 280, 480)
-        require(len(bands5) >= 2, f"unexpected slide-5 first-stage ink bands: {bands5!r}")
-        report_gap("Flow title to detail", find(p5, "WCO temperature"),
-                   find(p5, "Measured before atomizer"),
-                   bands5[0], bands5[1], 13.0, 1.5)
+        flow_title = find(p5, "WCO temperature")
+        flow_detail = find(p5, "Measured before atomizer")
+        report_gap("Flow title to detail", flow_title, flow_detail,
+                   line_ink_band(slide5, flow_title), line_ink_band(slide5, flow_detail), 13.0, 1.5)
 
-        bands11 = pixel_bands(slide11, 480, 920, 430, 700)
-        print(f"Slide 11 right-column raster bands: {bands11!r}")
-        require(len(bands11) >= 4, f"unexpected slide-11 paragraph ink bands: {bands11!r}")
-        report_gap("Paragraph separation", find(p11, "Measure fuel mass flow"),
-                   find(p11, "Synchronize torque"),
-                   bands11[0], bands11[1], 13.0, 1.5)
-        report_gap("Paragraph separation 2", find(p11, "Synchronize torque"),
-                   find(p11, "A new independent run"),
-                   bands11[1], bands11[2], 13.0, 1.5)
+        paragraph1 = find(p11, "Measure fuel mass flow")
+        paragraph2 = find(p11, "Synchronize torque")
+        paragraph3 = find(p11, "A new independent run")
+        report_gap("Paragraph separation", paragraph1, paragraph2,
+                   line_ink_band(slide11, paragraph1), line_ink_band(slide11, paragraph2), 13.0, 1.5)
+        report_gap("Paragraph separation 2", paragraph2, paragraph3,
+                   line_ink_band(slide11, paragraph2), line_ink_band(slide11, paragraph3), 13.0, 1.5)
 
         down = find(p5, "↓")
         top = find(p5, "Delivery + spray")
