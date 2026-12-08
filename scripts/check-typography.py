@@ -145,12 +145,6 @@ def check_schematic(manuscript_pages, chapter_iii: Path):
     lines = page_lines(page)
     check_no_line_collisions(page, f"Chapter III page {chapter_index + 1}")
 
-    caption = [
-        geometry for text, geometry in lines
-        if text.startswith("Figure 1:") or (
-            caption_started(lines, text) and False
-        )
-    ]
     caption_block = next(
         (
             block for block in descendants(page, "block")
@@ -173,11 +167,6 @@ def check_schematic(manuscript_pages, chapter_iii: Path):
         caption_lines[-1][3] + 6 <= footer[0][1],
         "Chapter III schematic caption collides with the page-number footer",
     )
-
-
-def caption_started(_lines, _text):
-    # Kept deliberately inert; caption grouping is handled from the PDF block below.
-    return False
 
 
 def main():
