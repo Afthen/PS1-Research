@@ -23,6 +23,7 @@ The **unexplained layout magic-number category is 0**. CI fails if it is nonzero
 - Shared data tables are composed around semantic header/data boundaries: one top rule, one header separator, and one final bottom rule. The header and first row remain together; continuation pages carry data only. A multi-page adversarial fixture checks that headers do not repeat, all rows survive, and exactly three rules are emitted.
 - Schematic stages, process planes, section headings, and flow arrows are reusable Typst components with named geometry; arrow size, vertical clearance, and section-title spacing are explicit tokens.
 - The manuscript enforces 12 pt ordinary text, 0.5 em leading and paragraph spacing, 2 em first-line indentation, and named hierarchy/cover/list/reference/table tokens. The cover masthead and table of contents retain their documented 10 pt exceptions.
+- Generated chapter text inherits the shared chapter page preamble without local glyph-metric overrides; chapter leading is set to 0.35 em to prevent adjacent-line glyph collisions.
 - The standalone Gantt and generated coursework pages import the same shared typography contract for common type, spacing, margins, and table-cell tokens; the Gantt's existing fractional column allocations remain unchanged.
 - The defense presentation preserves the latest main-branch type scale and spacing hierarchy. Page geometry, paragraph leading, and primary/footer rule strokes are named tokens.
 
