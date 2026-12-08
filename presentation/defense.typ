@@ -14,7 +14,7 @@
 
 #import "../research/research-contract.typ": feedstock_scope, independent_variable, primary_outcome, secondary_outcome, independent_variable_label, primary_outcome_label, secondary_outcome_label, input_boundary, no_generator_scope, budget_ceiling, base_case_target, expander_candidate, expander_alternative
 #import "../manuscript/figures/proposed-system-schematic.typ": proposed-system-schematic
-#import "semantic-layout.typ": previous-fibonacci, semantic-object
+#import "semantic-layout.typ": previous-fibonacci, semantic-object, semantic-container
 
 #set page(
   width: page-geometry.width,
@@ -138,11 +138,7 @@
   #body(detail)
 ]
 
-#let semantic-grid(content, top-size, bottom-size) = {
-  v(previous-fibonacci(top-size), weak: true)
-  content
-  v(previous-fibonacci(bottom-size), weak: true)
-}
+#let semantic-grid(content, top-size, bottom-size) = semantic-container(content, top-size, bottom-size)
 #let two-col(left, right, columns: (1fr, 1fr), top-size: type-scale.kicker, bottom-size: type-scale.body) = semantic-grid(
   grid(
     columns: columns,
