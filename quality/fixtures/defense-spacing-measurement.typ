@@ -24,11 +24,11 @@
 
     These are Typst layout-box dimensions. They are not pixel glyph bounds.
 
-    - Kicker (8 pt): width #k.width; height #k.height.
-    - Card title (21 pt): width #t.width; height #t.height.
-    - Body (13 pt): width #d.width; height #d.height.
+    - Kicker (8 pt) inline advance: #k.width.
+    - Card title (21 pt) inline advance: #t.width.
+    - Body (13 pt) measured layout box: width #d.width; height #d.height.
     - Kicker + title with 25 pt stack spacing: total height #kt.height.
     - Panel title + body with 4.5 pt stack spacing: total height #td.height.
-    - Flow title + detail with 17.5 pt stack spacing: total height #flow.height.\n    - Body block pair with 16 pt paragraph stack spacing: total height #body.height.
+    - Flow title + detail with 17.5 pt stack spacing: total height #flow.height.\n    - Two body blocks with 16 pt paragraph stack spacing: total height #body.height.
   ]
 }
