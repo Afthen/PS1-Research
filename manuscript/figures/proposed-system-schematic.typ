@@ -115,7 +115,7 @@
   #align(center)[#text(size: panel-title-size, weight: "bold")[#label]]
 ]
 
-#let proposed-system-schematic = (compact: false) => context {
+#let proposed-system-schematic = (compact: false, landscape: false) => context {
   let cap-height = measure({ set text(size: panel-title-size, top-edge: "bounds", bottom-edge: "bounds"); [M] }).height
   let stroke-width = cap-height * float(sys.inputs.at("table-rule-stem-ratio"))
   let boundary-title-gap = measure({ set text(size: panel-title-size, top-edge: "bounds", bottom-edge: "bounds"); [M] }).height + measure({ set text(size: stage-title-size, top-edge: "bounds", bottom-edge: "bounds"); [M] }).height
@@ -148,21 +148,39 @@
     ]
     #v(boundary-title-gap)
 
-    #stack(
-      dir: ttb,
-      spacing: stage-sequence-gap,
-      stage(1, [WCO conditioning], [One traceable batch; characterize, dewater, homogenize, and store], compact: compact),
-      flow-arrow,
-      stage(2, [Preheat and fuel delivery], [Condition to each test temperature; pump, meter, and verify WCO mass flow], compact: compact),
-      flow-arrow,
-      stage(3, [Burner and atomizer], [Atomize WCO with controlled combustion air; monitor flame and fuel stability], compact: compact),
-      flow-arrow,
-      stage(4, [Boiler / steam generator], [Feedwater enters; steam state and flow are measured; flue gas exits], compact: compact),
-      flow-arrow,
-      stage(5, [Steam expander], [Candidate equipment only; verify inlet state and exhaust conditions], compact: compact),
-      flow-arrow,
-      stage(6, [Brake / dynamometer], [Apply load; measure shaft torque and rotational speed directly], compact: compact),
-    )
+    #if landscape [
+      #grid(
+        columns: (1fr, 8pt, 1fr, 8pt, 1fr, 8pt, 1fr, 8pt, 1fr, 8pt, 1fr),
+        gutter: 2pt,
+        stage(1, [WCO conditioning], [Characterize, dewater, homogenize, and store one traceable batch], compact: true),
+        align(center + horizon)[→],
+        stage(2, [Preheat and delivery], [Set treatment temperature; meter and verify WCO mass flow], compact: true),
+        align(center + horizon)[→],
+        stage(3, [Burner and atomizer], [Atomize WCO with controlled combustion air], compact: true),
+        align(center + horizon)[→],
+        stage(4, [Boiler / steam generator], [Transfer heat to feedwater; measure steam state and flow], compact: true),
+        align(center + horizon)[→],
+        stage(5, [Steam expander], [Candidate equipment; verify inlet and exhaust conditions], compact: true),
+        align(center + horizon)[→],
+        stage(6, [Brake / dynamometer], [Apply load; measure shaft torque and rotational speed], compact: true),
+      )
+    ] else [
+      #stack(
+        dir: ttb,
+        spacing: stage-sequence-gap,
+        stage(1, [WCO conditioning], [One traceable batch; characterize, dewater, homogenize, and store], compact: compact),
+        flow-arrow,
+        stage(2, [Preheat and fuel delivery], [Condition to each test temperature; pump, meter, and verify WCO mass flow], compact: compact),
+        flow-arrow,
+        stage(3, [Burner and atomizer], [Atomize WCO with controlled combustion air; monitor flame and fuel stability], compact: compact),
+        flow-arrow,
+        stage(4, [Boiler / steam generator], [Feedwater enters; steam state and flow are measured; flue gas exits], compact: compact),
+        flow-arrow,
+        stage(5, [Steam expander], [Candidate equipment only; verify inlet state and exhaust conditions], compact: compact),
+        flow-arrow,
+        stage(6, [Brake / dynamometer], [Apply load; measure shaft torque and rotational speed directly], compact: compact),
+      )
+    ]
 
     #section-title([PROCESS AND SUPPORTING STREAMS], compact: compact)
     #block(height: section-heading-clearance)[]
