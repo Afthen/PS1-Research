@@ -231,14 +231,14 @@ def main() -> None:
         arrow_middle = (down.y0 + down.y1) / 2
         y_delta = arrow_middle - middle
         y_error = abs(y_delta)
-        right_bands = pixel_bands(slide5, 760, 900, 260, 600)
-        print(f"Right-stage raster ink bands: {right_bands!r}")
-        require(len(right_bands) >= 5, f"right-stage raster bands missing arrow or stage labels: {right_bands!r}")
-        detail_band, arrow_band, next_title_band = right_bands[1], right_bands[2], right_bands[3]
+        detail_line = find(p5, "Mass flow + atomization")
+        detail_band = line_ink_band(slide5, detail_line)
+        arrow_band = line_ink_band(slide5, down)
+        next_title_band = line_ink_band(slide5, bottom)
         gap_midpoint = (detail_band[1] + next_title_band[0]) / 2
         arrow_pixel_midpoint = (arrow_band[0] + arrow_band[1]) / 2
         arrow_pixel_delta_pt = (arrow_pixel_midpoint - gap_midpoint) / SCALE
-        print(f"Down arrow: horizontal PDF-box error={x_error:.2f} pt; vertical raster delta={arrow_pixel_delta_pt:.2f} pt")
+        print(f"Down arrow: horizontal PDF-box error={x_error:.2f} pt; visible raster delta={arrow_pixel_delta_pt:.2f} pt")
         require(x_error <= 5.0, "down arrow is not centered on the right-hand stage column (PDF glyph-box side bearings allowed)")
         require(abs(arrow_pixel_delta_pt) <= 1.0, "down arrow visible ink is not centered in the inter-stage gap")
 
