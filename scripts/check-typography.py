@@ -428,6 +428,25 @@ def measure_rendered_logo_optical_offsets(pdf: Path) -> tuple[float, float]:
     document.close()
     return tuple(offsets)
 
+def check_manuscript_typography_tokens(source: Path):
+    text = source.read_text(encoding="utf-8")
+    required = (
+        "#let body-text-size = 12pt",
+        "#let body-leading = 0.5em",
+        "#let body-paragraph-spacing = 0.5em",
+        "#let body-first-line-indent = 2em",
+        "#let heading-block-above = 2em",
+        "#let heading-block-below = 0.5em",
+        "#let chapter-heading-block-below = 1em",
+        "#let post-table-gap = 2em",
+        "#let cover-masthead-font-size = 10pt",
+        "#let outline-text-size = 10pt",
+        "below: post-table-gap",
+        "#set text(size: outline-text-size)",
+    )
+    for token in required:
+        require(token in text, f"owner typography contract is missing or changed: {token}")
+
 def check_logo_source_contract(source: Path):
     text = source.read_text(encoding="utf-8")
     require("page-margin = 20mm" in text and "width: 100% - 2 * page-margin" in text and "columns: (1fr, auto, 1fr)" in text and "align: horizon + center" in text,
@@ -561,6 +580,7 @@ def main():
     check_outline_font_size(manuscript)
     check_schematic(manuscript_pages, chapter_iii)
     check_bold_wrap_fixture(bold_fixture)
+    check_manuscript_typography_tokens(source)
     check_logo_source_contract(source)
     check_logo_masthead_alignment(manuscript)
     manuscript_strokes = check_rendered_geometry(manuscript, "manuscript")
