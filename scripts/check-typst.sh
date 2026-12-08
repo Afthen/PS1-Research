@@ -47,15 +47,19 @@ if ! [[ "$rule_stem_ratio" =~ ^[0-9]+([.][0-9]+)?$ ]]; then
   exit 1
 fi
 printf 'Derived table-rule stem ratio: %s\\n' "$rule_stem_ratio"
-logo_offsets="$(python3 "$repo_root/scripts/check-typography.py" --measure-logo-optical-offsets "$repo_root/logos/earist.png" "$repo_root/logos/psme.jpg")"
-read -r earist_logo_offset_ratio psme_logo_offset_ratio <<< "$logo_offsets"
-for ratio in "$earist_logo_offset_ratio" "$psme_logo_offset_ratio"; do
-  if ! [[ "$ratio" =~ ^-?[0-9]+([.][0-9]+)?$ ]]; then
-    echo "::error::Could not derive numeric optical offsets from the institutional logo assets."
+# Calibrate optical logo placement from the actual neutral PDF, not asset-only pixel ratios.
+calibration_pdf="$output_root/calibration/revised_proposal.pdf"
+mkdir -p "$(dirname "$calibration_pdf")"
+typst compile --input "table-rule-stem-ratio=$rule_stem_ratio" --input "earist-logo-optical-offset-pt=0" --input "psme-logo-optical-offset-pt=0" --font-path "$font_path" --root "$repo_root" "$repo_root/manuscript/revised_proposal.typ" "$calibration_pdf"
+logo_offsets="$(python3 "$repo_root/scripts/check-typography.py" --measure-rendered-logo-optical-offsets "$calibration_pdf")"
+read -r earist_logo_offset_pt psme_logo_offset_pt <<< "$logo_offsets"
+for offset in "$earist_logo_offset_pt" "$psme_logo_offset_pt"; do
+  if ! [[ "$offset" =~ ^-?[0-9]+([.][0-9]+)?$ ]]; then
+    echo "::error::Could not derive numeric optical offsets from the neutral rendered PDF."
     exit 1
   fi
 done
-printf 'Derived logo optical offset ratios: EARIST=%s PSME=%s\\n' "$earist_logo_offset_ratio" "$psme_logo_offset_ratio"
+printf 'Measured rendered-PDF logo corrections: EARIST=%s pt PSME=%s pt\\n' "$earist_logo_offset_pt" "$psme_logo_offset_pt"
 font_inventory="$(typst fonts --font-path "$font_path" --variants)"
 if ! grep -Fqi "Arial" <<< "$font_inventory"; then
   echo "::error::Owner-provided Arial Narrow font family was not discovered at $font_path."
@@ -86,7 +90,7 @@ for source in "${sources[@]}"; do
   mkdir -p "$(dirname "$output")"
 
   echo "::group::Compile $relative"
-  typst compile --input "table-rule-stem-ratio=$rule_stem_ratio" --input "earist-logo-optical-offset-ratio=$earist_logo_offset_ratio" --input "psme-logo-optical-offset-ratio=$psme_logo_offset_ratio" --font-path "$repo_root/fonts/Arial Narrow" --root "$repo_root" "$source" "$output"
+  typst compile --input "table-rule-stem-ratio=$rule_stem_ratio" --input "earist-logo-optical-offset-pt=$earist_logo_offset_pt" --input "psme-logo-optical-offset-pt=$psme_logo_offset_pt" --font-path "$repo_root/fonts/Arial Narrow" --root "$repo_root" "$source" "$output"
   test -s "$output"
   echo "Compiled: $output"
   echo "::endgroup::"
