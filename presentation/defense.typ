@@ -50,6 +50,7 @@
   // Prose leading is independently calibrated; object margins are derived from type size.
   zero: 0pt,
   line: 13pt,
+  paragraph-ink-adjustment: -9pt,
   standard: 13pt,
   columns: 13pt,
   flow: 13pt,
@@ -57,7 +58,7 @@
   flow-turn-optical-y: -4.7pt,
   flow-turn-row-height: 39pt,
 )
-#set par(leading: spacing.line, spacing: spacing.zero)
+#set par(leading: spacing.line, spacing: spacing.paragraph-ink-adjustment)
 // Typst block above/below spacing collapses between adjacent blocks by maximum.
 // This is the shared composition rule: neighboring margins never add together.
 #let previous-fibonacci(size) = if size == 89pt { 55pt } else if size == 55pt { 34pt } else if size == 34pt { 21pt } else if size == 21pt { 13pt } else if size == 13pt { 8pt } else { panic("No preceding Fibonacci spacing is defined for this text size.") }
@@ -94,7 +95,7 @@
       #set par(leading: spacing.line, spacing: spacing.zero)
       #for part in parts {
         text(size: size, fill: color)[#part]
-        if part != parts.last() { linebreak() }
+        if part != parts.last() { parbreak() }
       }
     ],
     size,
