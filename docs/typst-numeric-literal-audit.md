@@ -38,16 +38,16 @@ These are deliberately left unchanged, as authorized:
 - `manuscript/figures/proposed-system-schematic.typ:227` — `1fr, 1fr, 1fr`
 - `manuscript/typography.typ:114` — `1fr, 1fr`
 - `coursework/gantt.typ:27` — `3.1fr, 0.62fr, 0.62fr, 0.62fr, 0.62fr, 2.3fr`
-- `presentation/defense.typ:112` — `1fr`
-- `presentation/defense.typ:128` — `1fr`
+- `presentation/defense.typ:113` — `1fr`
 - `presentation/defense.typ:129` — `1fr`
-- `presentation/defense.typ:140` — `1fr`
+- `presentation/defense.typ:130` — `1fr`
 - `presentation/defense.typ:141` — `1fr`
-- `presentation/defense.typ:159` — `1fr, 1fr`
-- `presentation/defense.typ:171` — `1.05fr, 0.95fr`
-- `presentation/defense.typ:181` — `1fr, 1fr, 1fr`
-- `presentation/defense.typ:196` — `1fr, 1fr, 1fr`
-- `presentation/defense.typ:217` — `1fr, 1fr, 1fr`
+- `presentation/defense.typ:142` — `1fr`
+- `presentation/defense.typ:160` — `1fr, 1fr`
+- `presentation/defense.typ:172` — `1.05fr, 0.95fr`
+- `presentation/defense.typ:182` — `1fr, 1fr, 1fr`
+- `presentation/defense.typ:197` — `1fr, 1fr, 1fr`
+- `presentation/defense.typ:218` — `1fr, 1fr, 1fr`
 
 ## Interpretation and disposition
 
@@ -63,7 +63,7 @@ These are deliberately left unchanged, as authorized:
 The following inventory records every numeric token on each non-comment source line. Line numbers are relative to the source revision used for this snapshot.
 
 | Source | Line | Literal(s) | Classification | Rationale | Source excerpt |
-|---|---:|---|---|---|---|
+|---|---:|---|---|---|---|---|
 | `manuscript/revised_proposal.typ` | 32 | `1` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `#show heading.where(level: 1): set block(above: heading-block-above, below: chapter-heading-block-below)` |
 | `manuscript/revised_proposal.typ` | 39 | `1` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `#show heading.where(level: 1): set text(size: body-text-size, weight: "bold")` |
 | `manuscript/revised_proposal.typ` | 40 | `2` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `#show heading.where(level: 2): set text(size: body-text-size, weight: "bold")` |
