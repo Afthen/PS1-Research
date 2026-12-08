@@ -152,11 +152,15 @@
 #align(center)[
   #kicker("PROJECT STUDY 1  ·  9 DECEMBER 2026")
   #v(spacing.section)
-  // The 55 pt display face needs proportional leading; 8 pt would collide
-  // because Typst leading is the added baseline distance, not line height.
-  #set par(leading: 0.8em, spacing: 13pt)
-  #text(size: type-scale.hero, weight: "bold", fill: ink)[From waste cooking oil#linebreak()to measured shaft power]
-  #set par(leading: 8pt, spacing: 13pt)
+  // Separate measured rows preserve an exact 8 pt gap without compressing
+  // the 55 pt glyphs into an 8 pt baseline lead.
+  #grid(
+    columns: 1fr,
+    rows: (auto, auto),
+    row-gutter: 8pt,
+    [#align(center)[#text(size: type-scale.hero, weight: "bold", fill: ink)[From waste cooking oil]]],
+    [#align(center)[#text(size: type-scale.hero, weight: "bold", fill: ink)[to measured shaft power]]],
+  )
   #v(spacing.large)
   #rule()
   #v(spacing.large)
