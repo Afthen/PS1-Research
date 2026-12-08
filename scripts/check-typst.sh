@@ -37,7 +37,11 @@ python3 "$repo_root/scripts/audit-typst-numeric-literals.py" --write "$repo_root
 mkdir -p "$output_root/quality"
 cp "$repo_root/docs/typst-numeric-literal-audit.md" "$output_root/quality/"
 
-# PDF font-size and text geometry checks use Poppler's XML extractor.
+# The manuscript typography checker still uses the repository-pinned PyMuPDF.
+if ! python3 -c 'import fitz' >/dev/null 2>&1; then
+  python3 -m pip install --disable-pip-version-check --no-input -r "$repo_root/scripts/requirements-layout.txt"
+fi
+# Equation-size and rendered text checks also use Poppler's XML extractor.
 command -v pdftohtml >/dev/null || {
   echo "::error::pdftohtml is required for rendered PDF typography verification."
   exit 1
