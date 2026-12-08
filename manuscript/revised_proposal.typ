@@ -52,9 +52,10 @@
 // widths together against the available table width instead of a custom search.
 #let measured-table(
   column-count: 3,
+  column-widths: auto,
   stroke: none,
   column-gutter: 1em,
-  row-gutter: 1em,
+  row-gutter: 0.5em,
   inset: (x: 0pt, y: 0pt),
   align: left,
   ..cells,
@@ -67,8 +68,8 @@
   assert(calc.rem(data.len(), column-count) == 0, message: "Measured table data cells must form complete rows.")
   let header-cells = if header.has("children") { header.children } else { () }
   assert(header-cells.len() == column-count, message: "Measured table header must contain one cell per column.")
-  let header-cells = header-cells.map(cell => table.cell(inset: (top: 0.75em, bottom: 0.75em))[#v(0.25em) #cell])
-  let first-data-row = data.slice(0, column-count).map(cell => table.cell(inset: (top: 0.25em, bottom: 0.25em))[#cell])
+  let header-cells = header-cells.map(cell => table.cell(inset: (top: 0.5em, bottom: 0.5em))[#v(0.15em) #cell])
+  let first-data-row = data.slice(0, column-count).map(cell => table.cell(inset: (top: 0.65em, bottom: 0.25em))[#cell])
   let middle-data = if data.len() > 2 * column-count {
     data.slice(column-count, data.len() - column-count)
   } else {
@@ -88,7 +89,7 @@
   let rule-stroke = cap-height * float(sys.inputs.at("table-rule-stem-ratio"))
 
   table(
-      columns: column-count,
+      columns: if column-widths == auto { column-count } else { column-widths },
       stroke: stroke,
       column-gutter: column-gutter,
       row-gutter: row-gutter,
@@ -135,9 +136,6 @@
   #text(size: 12pt, weight: "bold")[Submitted by:]
   #v(2mm)
   #context {
-    // Measure the narrower glyph advance in the active 12 pt Arial face.
-    let cap-height = measure({ set text(top-edge: "bounds", bottom-edge: "bounds"); [M] }).height
-    let rule-stroke = cap-height * float(sys.inputs.at("table-rule-stem-ratio"))
     table(
       columns: (auto, auto),
       align: (right, left),
@@ -145,13 +143,10 @@
       row-gutter: 2pt,
       inset: (top: 0.25em, bottom: 0.25em),
       stroke: none,
-      table.hline(y: 0, position: top, stroke: rule-stroke),
       [#align(right)[#text(size: 12pt)[Barotilla,]]], [#align(left)[#text(size: 12pt)[Mark Neil C.]]],
-      table.hline(y: 1, stroke: rule-stroke),
       [#align(right)[#text(size: 12pt)[Dangka,]]], [#align(left)[#text(size: 12pt)[Iman E.]]],
       [#align(right)[#text(size: 12pt)[Enriquez,]]], [#align(left)[#text(size: 12pt)[Ernest Jan G.]]],
       [#align(right)[#text(size: 12pt)[Malgapo,]]], [#align(left)[#text(size: 12pt)[Mark Justin]]],
-      table.hline(y: 4, stroke: rule-stroke),
     )
   }
   #v(16mm)
@@ -239,6 +234,7 @@ The conceptual framework treats measured WCO temperature immediately upstream of
 #figure(
   measured-table(
   column-count: 3,
+  column-widths: (1.2fr, 1.0fr, 1.8fr),
   table.header(repeat: true, [*Controlled conditions*], [*WCO temperature*], [*Measured responses*]),
   [One traceable WCO source and standardized preparation; fixed burner/atomizer; controlled WCO mass flow and combustion-air setting; common approved steam-expander inlet-state target; identical brake-load sequence and measurement interval. Steam mass flow is measured as a process response.],
   [WCO temperature measured immediately upstream of the burner atomizer at three empirically selected levels: $T_1$, $T_2$, and $T_3$.],
@@ -314,6 +310,7 @@ The study will not include an electrical generator, grid connection, or electric
 #figure(
   measured-table(
   column-count: 2,
+  column-widths: (0.8fr, 2.2fr),
   row-gutter: 0.25em,
   table.header(repeat: true, [*Term*], [*Operational definition in this study*]),
   [Auxiliary power input], [Measured real electrical power consumed by supporting equipment included within the declared system boundary, such as the preheater, blower, fuel/feedwater pumps, cooling-water pump or condenser fan if used, ignition, and controls.],
@@ -351,6 +348,7 @@ The Philippine studies below are grouped by their contribution to the proposed w
   figure(
     measured-table(
       column-count: 3,
+      column-widths: (1.0fr, 1.35fr, 1.65fr),
   table.header(repeat: true, [*Study / setting*], [*Method or reported evidence*], [*Relevance and limitation*]),
   [Abrajano et al. (2023), Subic Bay, Olongapo, and Zambales], [Surveyed WCO disposal practices among 78 restaurants; reported collection routes and disposal behavior.], [Supports Philippine commercial-WCO supply context; does not characterize fuel or test combustion.],
   [Balaria et al. (2021), Cabanatuan City], [Used interviews and observations to examine restaurant and eatery cooking-oil/grease disposal.], [Shows local disposal-practice variation; does not establish a specific supplier's volume or fuel quality.],
@@ -377,6 +375,7 @@ The Philippine studies below are grouped by their contribution to the proposed w
   figure(
     measured-table(
       column-count: 3,
+      column-widths: (1.0fr, 1.3fr, 1.7fr),
   table.header(repeat: true, [*Study / setting*], [*Method or reported evidence*], [*Relevance and limitation*]),
   [Namoco et al. (2017), Cagayan de Oro], [Modified a commercial pressurized kerosene stove for restaurant-derived WCO; tested kerosene/WCO blends at a stated 30 psi fuel-tank pressure.], [Direct local WCO-stove precedent; 30 psi is fuel pressure, not boiler pressure; no useful-steam measurement.],
   
@@ -404,6 +403,7 @@ International studies provide additional detail on atomization, burner design, s
   figure(
     measured-table(
       column-count: 3,
+      column-widths: (0.9fr, 1.35fr, 1.75fr),
   table.header(repeat: true, [*Study*], [*Method or reported evidence*], [*Relevance and limitation*]),
   
   
@@ -428,6 +428,7 @@ International studies provide additional detail on atomization, burner design, s
   figure(
     measured-table(
       column-count: 3,
+      column-widths: (0.9fr, 1.35fr, 1.75fr),
   table.header(repeat: true, [*Study*], [*Method or reported evidence*], [*Relevance and limitation*]),
   
   [Sudarno et al. (2025)], [Tested a preheated WCO stove; reported 1.697 g/s steam production, 0.213 g/s fuel use, and 54.51% thermal efficiency using an open-vessel water-boiling test.], [Closest WCO/steam-output comparator; compares fuel types, not inlet temperature, and does not establish pressurized delivery or auxiliary-power-inclusive efficiency.],
@@ -504,6 +505,7 @@ Oil from households, unrelated restaurants, engine-oil sources, mineral-oil sour
 #figure(
   measured-table(
   column-count: 3,
+  column-widths: (1.15fr, 1.2fr, 1.65fr),
   table.header(repeat: true, [*Property*], [*Purpose in the experiment*], [*Proposed method*]),
   [Density at the actual pump-inlet temperature and each candidate treatment temperature (if distinct)], [Converts gravimetric fuel mass flow to volumetric flow for pump sizing and actual-temperature shear-rate, Reynolds-number, and hydraulic calculations.], [Use a calibrated pycnometer in a temperature-controlled bath or a validated temperature-controlled density meter at the actual pump-inlet temperature and each candidate treatment temperature. If the pump-inlet temperature coincides with a treatment temperature, do not duplicate the point. Record sample temperature, calibration, repeatability, and uncertainty; do not substitute ambient-temperature density.],
   [Apparent dynamic viscosity versus shear rate at $T_1$–$T_3$ and actual pump-inlet temperature if distinct], [Establishes the WCO flow curve and temperature dependence relevant to pump, line, filter, and atomizer operation; the pump-inlet point supports pump sizing while $T_1$–$T_3$ inform feasible treatment levels.], [Use temperature-controlled steady-shear rotational rheometry in controlled-rate mode with coaxial-cylinder/concentric-cylinder (cup-and-bob) geometry under International Organization for Standardization (ISO) standards 3219-2:2021 and 3219-3:2026. After a documented pre-shear/rest sequence, run log-spaced increasing/decreasing shear-rate sweeps. Record torque, stress, geometry/gap, rpm, shear rate, apparent viscosity, actual sample temperature, conditioning, repeatability, and calibration. The provider must establish the upper valid laminar shear-rate limit at each temperature; do not substitute a single-speed spindle or unvalidated geometry.],
@@ -538,6 +540,7 @@ For proposal-level apparatus planning, the leading candidate is a #expander_cand
 #figure(
   measured-table(
   column-count: 3,
+  column-widths: (0.85fr, 1.25fr, 1.9fr),
   table.header(repeat: true, [*Stage*], [*Function*], [*Key measurements or controls*]),
   [Fuel conditioning], [Prepare one traceable WCO batch using standardized settling, filtration, and dehydration.], [Batch ID, density, viscosity, moisture, solids, acid value, HHV/LHV, flash point.],
   [Preheating and delivery], [Bring WCO to the treatment temperature and deliver it to the atomizer at controlled mass flow.], [Measured atomizer-inlet temperature, WCO mass-flow rate, auxiliary electrical input.],
@@ -561,6 +564,7 @@ Any thermal stream crossing the declared boundary must be quantified over the sa
 #figure(
   measured-table(
   column-count: 3,
+  column-widths: (0.85fr, 1.0fr, 2.15fr),
   table.header(repeat: true, [*Variable role*], [*Variable*], [*Operational definition / treatment*]),
   [Independent], [Atomizer-inlet WCO temperature], [Three measured levels ($T_1$, $T_2$, $T_3$) measured immediately upstream of the atomizer; selected from feedstock characterization and qualified preliminary operation.],
   [Primary dependent], [Maximum sustained brake/shaft power], [Highest valid torque-times-speed power maintained over the prescribed brake-load sweep within the approved safe continuous operating envelope.],
@@ -595,6 +599,7 @@ Any thermal stream crossing the declared boundary must be quantified over the sa
 #figure(
   measured-table(
   column-count: 3,
+  column-widths: (1.15fr, 1.2fr, 1.65fr),
   table.header(repeat: true, [*Instrument / equipment*], [*Measurement or function*], [*Minimum requirement*]),
   [Calibrated temperature sensors (e.g., thermocouples or RTDs)], [WCO immediately upstream of the atomizer, heater outlet, exhaust gas, feedwater, boiler steam outlet, expander inlet, and condenser cooling-water inlet/outlet if a condenser is used.], [Range and accuracy suitable for the application; where boiler outlet and expander inlet are separate planes, provide separate calibrated measurements; one set may serve both only when the same physical plane is established. Document sensor location and response time.],
   [Calibrated pressure gauges/transducers and barometer (as required)], [Boiler steam-outlet and steam-expander inlet pressure (separately if distinct), expander exhaust/condenser backpressure, furnace draft/combustion-chamber pressure if draft-controlled, relevant fuel/air pressures, atomizing-air pressure if selected, and local atmospheric pressure for gauge-to-absolute conversion.], [Use absolute pressure for steam-property calculations; if gauge pressure is used, record simultaneous local atmospheric pressure and convert using $p_("abs") = p_g + p_("atm")$. If a condenser produces subatmospheric exhaust pressure, use an absolute-pressure or suitably ranged vacuum transducer. When boiler outlet and expander inlet are separate planes, measure both; one sensor set may serve both only if the same physical plane is established. Retain independent rated pressure indication and overpressure protection.],
@@ -689,6 +694,7 @@ The following is an indicative, relative 12-week implementation sequence for pla
 #figure(
   measured-table(
   column-count: 3,
+  column-widths: (0.6fr, 1.9fr, 1.5fr),
   stroke: none,
   column-gutter: 1em,
   row-gutter: 1em,
