@@ -52,7 +52,7 @@
 #sample("PAIR13-D", 13pt)
 
 #sample("PAIR13-E", 13pt)
-#sample("PAIR8-F", 8pt)
+#sample("PAIR13-F", 13pt)
 
 #sample("PAIR21-G", 21pt)
 #sample("PAIR21-H", 21pt)
