@@ -342,12 +342,14 @@ def main() -> None:
                    line_ink_band(slide5, flow_title), line_ink_band(slide5, flow_detail), 21.0, 0.5)
 
         paragraph1 = find(p11, "Measure fuel mass flow")
+        paragraph1_last = next_line_in_column(p11, paragraph1)
         paragraph2 = find(p11, "Synchronize torque")
+        paragraph2_last = next_line_in_column(p11, paragraph2)
         paragraph3 = find(p11, "A new independent run")
-        report_gap("Paragraph separation", paragraph1, paragraph2,
-                   line_ink_band(slide11, paragraph1), line_ink_band(slide11, paragraph2), 13.0, 0.5)
-        report_gap("Paragraph separation 2", paragraph2, paragraph3,
-                   line_ink_band(slide11, paragraph2), line_ink_band(slide11, paragraph3), 13.0, 0.5)
+        report_gap("Paragraph separation", paragraph1_last, paragraph2,
+                   line_ink_band(slide11, paragraph1_last), line_ink_band(slide11, paragraph2), 13.0, 0.5)
+        report_gap("Paragraph separation 2", paragraph2_last, paragraph3,
+                   line_ink_band(slide11, paragraph2_last), line_ink_band(slide11, paragraph3), 13.0, 0.5)
 
         down = find(p5, "↓")
         top = find(p5, "Delivery + spray")
