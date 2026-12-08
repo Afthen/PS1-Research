@@ -19,7 +19,7 @@ MASTHEAD_GAP_PT = 1.0
 TITLE_PITCH_PT = 16.0
 PITCH_TOLERANCE_PT = 0.25
 GAP_TOLERANCE_PT = 0.25
-PDF_TEXT_BBOX_MARGIN_TOLERANCE_PT = 5.25
+PDF_GLYPH_MARGIN_TOLERANCE_PT = 0.5
 
 
 def local_name(tag: str) -> str:
@@ -316,6 +316,15 @@ def pdf_text_spans(page):
                     spans.append((text, fitz.Rect(span["bbox"])))
     return spans
 
+
+def pdf_text_glyphs(page):
+    glyphs = []
+    for span in page.get_texttrace():
+        for char_code, glyph_id, origin, bbox in span["chars"]:
+            if char_code <= 32:
+                continue
+            glyphs.append((chr(char_code), fitz.Rect(bbox), span["seqno"]))
+    return glyphs
 
 def horizontal_strokes(page, minimum_length=150.0):
     raw = []
