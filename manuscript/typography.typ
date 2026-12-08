@@ -54,7 +54,7 @@
     first-line-indent: 0pt,
   )
 
-  block(width: 100%, breakable: false)[
+  let header-block = block(width: 100%, breakable: false)[
     #line(length: 100%, stroke: rule-stroke)
     #table(
       columns: columns,
@@ -77,9 +77,8 @@
       ..first-data-row,
     )
   ]
-  #if remaining-data.len() > 0 [
-    #v(row-gutter)
-    #block(width: 100%, breakable: true)[
+  let continuation-block = if remaining-data.len() > 0 {
+    v(row-gutter) + block(width: 100%, breakable: true)[
       #table(
         columns: columns,
         stroke: none,
@@ -90,6 +89,8 @@
         ..remaining-data,
       )
     ]
-  ]
-  #line(length: 100%, stroke: rule-stroke)
+  } else {
+    []
+  }
+  header-block + continuation-block + line(length: 100%, stroke: rule-stroke)
 }
