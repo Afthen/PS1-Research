@@ -274,10 +274,16 @@ def check_schematic_box_clearance(pdf: Path, page_number: int):
                 continue
             for edge_name, edge_y in (("top", rect.y0), ("bottom", rect.y1)):
                 if glyph.y0 - clearance <= edge_y <= glyph.y1 + clearance:
+                    nearby_lines = [
+                        (line_text, tuple(line_rect))
+                        for line_text, line_rect in pdf_text_spans(page)
+                        if abs(line_rect.y0 - glyph.y0) < 2.0
+                    ]
                     raise SystemExit(
                         f"Typography regression: schematic panel {panel_index} {edge_name} border "
                         f"intersects or crowds {text!r}; edge_y={edge_y:.2f} pt, "
-                        f"panel_rect={tuple(rect)!r}, glyph_bbox={tuple(glyph)!r}, clearance={clearance:.2f} pt"
+                        f"panel_rect={tuple(rect)!r}, glyph_bbox={tuple(glyph)!r}, "
+                        f"nearby_lines={nearby_lines!r}, clearance={clearance:.2f} pt"
                     )
     document.close()
 
