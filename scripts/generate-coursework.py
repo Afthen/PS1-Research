@@ -145,7 +145,7 @@ def main() -> None:
     args = parser.parse_args()
 
     source = args.source.read_text(encoding="utf-8")
-    optimizer_start = unique_index(source, "#let measured-table(", "measured-table optimizer")
+    optimizer_start = unique_index(source, "#let cell-tokens(", "cell token measurement helper and measured-table optimizer")
     optimizer_end = unique_index(source, "#set list(", "post-optimizer list configuration")
     optimizer_definition = source[optimizer_start:optimizer_end].strip()
 
@@ -256,7 +256,7 @@ def main() -> None:
 
     for name in ("chapter-i", "chapter-ii", "chapter-iii"):
         chunk = chunks[name]
-        chapter_optimizer = optimizer_definition.replace("#let measured-table(", "let measured-table(", 1)
+        chapter_optimizer = optimizer_definition.replace("#let cell-tokens(", "let cell-tokens(", 1).replace("#let measured-table(", "let measured-table(", 1)
         body = f'''#context {{
 {chapter_optimizer}
   let small_o_width = measure(text()[o]).width
