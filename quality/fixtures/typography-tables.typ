@@ -32,7 +32,7 @@
 #figure(
   measured-table(
     column-count: 2,
-    table.header([*SHORT-HEADER-A-UNIQUE*], [*SHORT-HEADER-B-UNIQUE*]),
+    table.header([*SHORT-COL-A-UNIQUE*], [*SHORT-COL-B-UNIQUE*]),
     [SHORT-TABLE-DATA-UNIQUE], [#lorem(3)],
   ),
   kind: table,
