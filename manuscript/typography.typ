@@ -1,4 +1,51 @@
 // Shared Typst-native table contract for the manuscript and source-derived coursework.
+#let page-margin = 20mm
+#let body-text-size = 12pt
+#let body-leading = 0.5em
+#let body-paragraph-spacing = 0.5em
+#let body-first-line-indent = 2em
+#let heading-paragraph-indent = 0pt
+#let no-first-line-indent = 0pt
+#let heading-block-above = 2em
+#let heading-block-below = 0.5em
+#let chapter-heading-block-below = 1em
+#let table-figure-above = 1.5em
+#let figure-caption-below = 1em
+#let post-table-gap = 2em
+#let list-indent = 2em
+#let list-body-indent = 0.5em
+#let cover-top-space = 18mm
+#let cover-masthead-font-size = 10pt
+#let cover-masthead-line-height = 14pt
+#let cover-masthead-stack-spacing = 0pt
+#let cover-logo-column-gutter = 0.6em
+#let cover-title-gap = 25mm
+#let cover-title-leading = 16pt
+#let cover-subtitle-gap = 12mm
+#let cover-submission-gap = 16mm
+#let cover-label-gap = 2mm
+#let cover-author-gap = 8mm
+#let cover-author-column-gutter = 0.5em
+#let cover-author-row-gutter = 2pt
+#let cover-author-cell-inset = 0.25em
+#let acknowledgment-heading-gap = 8pt
+#let references-heading-gap = 8pt
+#let outline-text-size = 10pt
+#let outline-indent = 1em
+#let definition-table-row-gutter = 0.25em
+#let definition-table-gap = 0.35em
+#let section-table-gap = 0.5em
+#let reference-leading = 0.5em
+#let reference-paragraph-spacing = 0.5em
+#let reference-hanging-indent = 2em
+#let coursework-title-gap = 12pt
+#let coursework-section-gap = 14pt
+#let coursework-member-gap = 10pt
+#let coursework-answer-gap = 8pt
+#let schedule-bar-height = 7pt
+#let schedule-bar-radius = 2pt
+#let no-table-cell-inset = 0pt
+
 // The table is composed from a non-breakable heading/first-row block, a breakable
 // data-only table, and a final rule after that table. The header is never repeated.
 // This makes the three rules one-time page-flow elements rather than per-fragment
