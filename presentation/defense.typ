@@ -380,7 +380,7 @@
   [
     #kicker("PROPOSED RUN")
     #v(9pt)
-    #body("1. Characterize and prepare one batch.\n2. Validate the fuel circuit without ignition.\n3. Establish the approved treatment temperature.\n4. Operate through the same brake-load sequence.\n5. Record synchronized steady-state data.\n6. Shut down and return to documented starting conditions before the next independent run.")
+    #body("1. Characterize and prepare one batch.\n2. Validate the fuel circuit without ignition.\n3. Establish the approved treatment temperature.\n4. Operate through the same brake-load sequence.\n5. Record synchronized steady-state data.\n6. Shut down; restore documented starting conditions for the next independent run.")
   ],
   [
     #kicker("MEASUREMENT INTEGRITY")
