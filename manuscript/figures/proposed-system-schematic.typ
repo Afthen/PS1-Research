@@ -225,3 +225,5 @@
 // The compact layout uses a fixed-height section gap before each following grid.
 
 // Flow arrows occupy fixed-height centered rows instead of relying on collapsible spacing.
+
+// The vertical process sequence is stacked so each arrow row reserves its own height.
