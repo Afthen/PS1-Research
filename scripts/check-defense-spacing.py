@@ -132,7 +132,8 @@ def check_slide_six_content(pdf: Path) -> None:
     )
     missing = [item for item in required if item not in content]
     require(not missing, f"slide 6 lost approved research-gap content: {missing}")
-    page = fitz.open(pdf)[5]
+    document = fitz.open(pdf)
+    page = document[5]
     width, height = page.rect.width, page.rect.height
     out_of_page = []
     for block in page.get_text("dict")["blocks"]:
