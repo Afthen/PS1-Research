@@ -41,12 +41,7 @@ cp "$repo_root/docs/typst-numeric-literal-audit.md" "$output_root/quality/"
 if ! python3 -c 'import fitz' >/dev/null 2>&1; then
   python3 -m pip install --disable-pip-version-check --no-input -r "$repo_root/scripts/requirements-layout.txt"
 fi
-# Equation-size and rendered text checks also use Poppler's XML extractor.
-# The deck fixture and semantic-object primitive both exercise weak v() spacing.
-command -v pdftohtml >/dev/null || {
-  echo "::error::pdftohtml is required for rendered PDF typography verification."
-  exit 1
-}
+# The deck spacing and equation checks use the same pinned PyMuPDF already installed above.
 
 python3 "$repo_root/scripts/generate-coursework.py" --source "$repo_root/manuscript/revised_proposal.typ" --gantt-template "$repo_root/coursework/gantt.typ" --activity3-template "$repo_root/coursework/templates/activity-3-prototype-validation.md.in" --schedule "$repo_root/coursework/schedule.json" --research-contract "$repo_root/research/research-contract.typ" --output-dir "$repo_root/build/coursework"
 
