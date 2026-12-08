@@ -48,7 +48,7 @@ def classify(path: str, line: str, tokens: list[str]) -> tuple[str, str]:
         "typography" in path or "schematic" in path or "presentation" in path or bool(LAYOUT_RE.search(line))
     )
     if is_layout:
-        if re.match(r"^(#let|let )", line.strip()):
+        if re.match(r"^#let ", line.strip()):
             return "Named layout/design token", "Named design or layout token; purpose is visible at its definition."
         unit_values = [token for token in tokens if re.search(r"(?:pt|mm|cm|in|em|%)$", token)]
         if any(value == "100%" for value in unit_values):
