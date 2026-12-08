@@ -368,7 +368,7 @@ def main() -> None:
     if cover_break < 0:
         raise SystemExit("The manuscript cover page has no terminating page break.")
     cover_source = source[cover_start:cover_break]
-    cover_blocks = re.findall(r"#text\\(([^)]*)\\)\\[([\\s\\S]*?)\\]", cover_source)
+    cover_blocks = re.findall(r"#text\(([^)]*)\)\[([\s\S]*?)\]", cover_source)
     # The title now lives in a paragraph block so Typst applies proper wrapped-line
     # metrics. Extract that block as the same semantic title record used by Activity 2.
     title_block = re.search(
