@@ -600,8 +600,8 @@ def check_logo_source_contract(source: Path):
             and "assert(measure(psme-logo).height == masthead-height" in module_text,
             "Typst must assert both logo frames equal the measured masthead height")
     require(
-        'let earist-logo-optical-offset = float(sys.inputs.at("earist-logo-optical-offset-pt")) * 1pt' in module_text
-        and 'let psme-logo-optical-offset = float(sys.inputs.at("psme-logo-optical-offset-pt")) * 1pt' in module_text
+        'let earist-logo-optical-offset = float(sys.inputs.at("earist-logo-optical-offset-pt")) * point-unit' in module_text
+        and 'let psme-logo-optical-offset = float(sys.inputs.at("psme-logo-optical-offset-pt")) * point-unit' in module_text
         and "move(dy: -earist-logo-optical-offset)" in module_text
         and "move(dy: -psme-logo-optical-offset)" in module_text,
         "logo placement must use offsets measured from the neutral rendered PDF",
