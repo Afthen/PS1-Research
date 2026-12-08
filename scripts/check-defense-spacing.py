@@ -70,7 +70,7 @@ def pdf_page_spans(pdf: Path, page_number: int):
 
 def check_page_geometry(pdf: Path) -> None:
     result = subprocess.run(["pdfinfo", str(pdf)], check=True, capture_output=True, text=True)
-    pages = re.search(r"^Pages:\s+(\\d+)$", result.stdout, re.MULTILINE)
+    pages = re.search(r"^Pages:\s+(\d+)$", result.stdout, re.MULTILINE)
     size = re.search(r"^Page size:\s+([0-9.]+) x ([0-9.]+) pts$", result.stdout, re.MULTILINE)
     require(pages is not None and int(pages.group(1)) == 12, "defense deck must contain exactly 12 slides")
     require(size is not None, "PDF page dimensions could not be read")
@@ -182,7 +182,7 @@ def check_math_size_matches_connected_text(pdf: Path) -> None:
 
 def check_semantic_spacing_fixture(pdf: Path) -> None:
     info = subprocess.run(["pdfinfo", str(pdf)], check=True, capture_output=True, text=True).stdout
-    pages = re.search(r"^Pages:\s+(\\d+)$", info, re.MULTILINE)
+    pages = re.search(r"^Pages:\s+(\d+)$", info, re.MULTILINE)
     require(pages is not None and int(pages.group(1)) == 2,
             "semantic-spacing fixture must contain the layout assertions and production-object page")
     extracted = subprocess.run(
