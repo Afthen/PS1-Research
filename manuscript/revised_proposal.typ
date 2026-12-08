@@ -30,6 +30,7 @@
 #show math.equation: set text(font: "New Computer Modern Math", size: 12pt)
 #set heading(numbering: none)
 #show figure.where(kind: table): set block(above: 1.5em, breakable: true, below: 1em)
+#show figure.caption: set par(first-line-indent: 0pt)
 #show heading.where(level: 1): set text(size: 12pt, weight: "bold")
 #show heading.where(level: 2): set text(size: 12pt, weight: "bold")
 #show heading.where(level: 3): set text(size: 12pt, weight: "bold", style: "italic")
@@ -64,28 +65,42 @@
   assert(calc.rem(data.len(), column-count) == 0, message: "Measured table data cells must form complete rows.")
   let header-cells = if header.has("children") { header.children } else { () }
   assert(header-cells.len() == column-count, message: "Measured table header must contain one cell per column.")
-  let header-cells = header-cells.map(cell => table.cell(inset: (top: 1em, bottom: 0.25em))[#cell])
-  let first-data-row = data.slice(0, column-count).map(cell => table.cell(inset: (top: 0.25em))[#cell])
+  let header-cells = header-cells.map(cell => table.cell(inset: (top: 0.25em, bottom: 0.25em))[#cell])
+  let first-data-row = data.slice(0, column-count).map(cell => table.cell(inset: (top: 0.25em, bottom: 0.25em))[#cell])
+  let middle-data = if data.len() > 2 * column-count {
+    data.slice(column-count, data.len() - column-count)
+  } else {
+    ()
+  }
+  let last-data-row = if data.len() > column-count {
+    data.slice(data.len() - column-count).map(cell => table.cell(inset: (bottom: 0.25em))[#cell])
+  } else {
+    ()
+  }
 
   set par(justify: false, leading: 0.5em, spacing: 0.5em, first-line-indent: 0pt)
 
-  // Match all three rules to the narrower TrueType outline width of lowercase
-  // `l` or uppercase `I`, normalized by cap height and scaled to the active font.
+  // Derive the three horizontal rules from the active font's narrower l/I stem
+  // relative to cap height. Keep both header rules inside the repeatable header.
   let cap-height = measure({ set text(top-edge: "bounds", bottom-edge: "bounds"); [M] }).height
   let rule-stroke = cap-height * float(sys.inputs.at("table-rule-stem-ratio"))
 
   table(
       columns: column-count,
-      table.hline(y: 0, position: top, stroke: rule-stroke),
       stroke: stroke,
       column-gutter: column-gutter,
       row-gutter: row-gutter,
       inset: inset,
       align: align,
-      table.header(repeat: false, ..header-cells),
-      table.hline(y: 1, position: top, stroke: rule-stroke),
+      table.header(
+        repeat: true,
+        table.hline(y: 0, position: top, stroke: rule-stroke),
+        ..header-cells,
+        table.hline(y: 1, position: top, stroke: rule-stroke),
+      ),
       ..first-data-row,
-      ..data.slice(column-count),
+      ..middle-data,
+      ..last-data-row,
       table.hline(stroke: rule-stroke),
   )
 }
@@ -93,6 +108,7 @@
 #set enum(numbering: "1.", indent: 2em, body-indent: 0.5em)
 
 #align(center)[
+  #set par(first-line-indent: 0pt)
   #v(18mm)
   // The title-page masthead and long title contain explicit stacked lines;
   // use a 1 em baseline gap here to prevent the font's multi-line boxes colliding.
@@ -620,7 +636,7 @@ Louis (2017) documents a small reciprocating steam engine tested with a rope-bra
    #parbreak()
    #set par(leading: 0.5em, spacing: 0.5em, first-line-indent: 2em)
    In an approved, enclosed non-ignition test arrangement, measure WCO density at the actual pump-inlet temperature and each test temperature using a calibrated pycnometer or validated density meter, then measure nozzle-inlet WCO temperature, pump speed, pump-discharge and nozzle-inlet pressure, filter pressure drop, and gravimetric WCO mass flow over a timed interval. Use one predeclared pump-speed control rule to maintain the same target WCO mass flow within tolerance; record the pump speed and pressure required to achieve it. If air-assisted atomization is used, hold and record atomizing-air pressure/flow separately. Reconcile reservoir mass loss with any return/leak/catch flow so the measured mass rate represents fuel delivered to the nozzle. Do not conduct a heated-oil spray test without a qualified enclosure, ventilation, fire-protection, and professional safety review. Use the measured rheology and circuit results to select pump capacity, pressure margin, and three feasible atomizer-inlet WCO temperatures. Apply a predeclared separation rule to each adjacent pair of achieved treatment levels:
-   #align(center)[$Delta T_("ij") > U_(Delta T,95) + (C_(95,i) + C_(95,j))/2$]
+   #align(center)[#set par(first-line-indent: 0pt)$Delta T_("ij") > U_(Delta T,95) + (C_(95,i) + C_(95,j))/2 $]
    where $Delta T_("ij")$ is the absolute difference between the measured mean atomizer-inlet temperatures for adjacent levels $i$ and $j$; $U_(Delta T,95)$ is the expanded 95% uncertainty of that difference from measurement components not already represented in the within-level bands, such as residual calibration, resolution, drift, and covariance terms; and $C_(95,i)$ is the full width of the 95% within-level band of achieved steady-state temperature for level $i$. Exclude repeatability and within-window control variation from $U_(Delta T,95)$ when those components are already represented in $C_(95,i)$; do not count any uncertainty component twice (use an empirical 2.5th–97.5th percentile band or a justified distribution model; for an approximately normal distribution, this is $3.92 s_i$). The rule requires the adjacent treatment bands to remain separated after measurement uncertainty is accounted for; it is an operational resolution check, not an inferential significance test. If the criterion is not met, widen the treatment spacing or improve the measurement/control system before definitive trials. Calculate the bands from the same stable operating windows used for the outcomes, excluding startup and transitions. Select a temperature sensor with suitable range, resolution, calibration, and response for the chosen levels. Flash point alone must not be treated as the maximum safe preheat temperature; the final operating envelope must be established through the qualified PME/process-safety review, considering vapor generation, hot surfaces, oxygen ingress, ignition sources, pressure, and material compatibility.
 
 === Phase 3. Instrument Calibration and Preliminary Operation
@@ -687,11 +703,11 @@ The week ranges are planning estimates, not measured task durations or guarantee
 
 For a calibrated torque transducer, use its corrected torque reading after applying the documented zero and calibration corrections. For a reaction-arm arrangement:
 
-#align(center)[$tau = F r_("perp")$]
+#align(center)[#set par(first-line-indent: 0pt)$tau = F r_("perp") $]
 
 where $F$ is the calibrated force component perpendicular to the arm (N) and $r_("perp")$ is the measured perpendicular distance from the shaft axis to the force line of action (m). For a rope-brake arrangement with two measured rope-side forces:
 
-#align(center)[$tau = (F_1 - F_2) r$]
+#align(center)[#set par(first-line-indent: 0pt)$tau = (F_1 - F_2) r $]
 
 where $F_1$ and $F_2$ are the calibrated force readings (N) and $r$ is the effective brake radius (m). Use only the equation that matches the final brake geometry. The force and radius measurement uncertainties will be included in the torque uncertainty.
 
@@ -699,7 +715,7 @@ where $F_1$ and $F_2$ are the calibrated force readings (N) and $r$ is the effec
 
 Brake/shaft power will be calculated for each synchronized torque and speed observation:
 
-#align(center)[$P_b = tau omega = tau (2 pi N / 60)$]
+#align(center)[#set par(first-line-indent: 0pt)$P_b = tau omega = tau (2 pi N / 60) $]
 
 where $P_b$ is brake/shaft power (W), $tau$ is torque (N m), and $N$ is rotational speed (rev/min). Power in kW is obtained by dividing watts by 1000. For each load point, calculate instantaneous power from matched torque and speed samples, then average those instantaneous values over the predeclared steady-state interval. Do not multiply separately averaged torque and speed when both fluctuate, because the mean of their product need not equal the product of their means. If synchronized samples are unavailable, document the approximation and its effect on uncertainty. The measurement refers to mechanical power at the expander shaft before any generator; generator electrical output is outside the study boundary.
 
@@ -711,13 +727,13 @@ For each temperature treatment, maximum sustained shaft power is the highest val
 
 WCO mass-consumption rate will be determined gravimetrically:
 
-#align(center)[$dot(m)_("WCO") = (m_("initial") - m_("final")) / t$]
+#align(center)[#set par(first-line-indent: 0pt)$dot(m)_("WCO") = (m_("initial") - m_("final")) / t $]
 
 where the masses are the measured fuel-supply masses before and after the interval and $t$ is the measurement time. The reservoir mass-loss rate may be used as the atomizer-inlet WCO mass flow only after preliminary checks show no material moisture/volatile loss across the preheater and a downstream gravimetric check confirms delivery equivalence. If material loss occurs, use the measured post-preheater/atomizer-inlet mass flow or a reconciled mass balance for the removed stream. The LHV basis must match the fuel condition at the selected mass-flow plane. Any return flow, leakage, or fuel remaining in a non-weighed part of the system must also be considered.
 
 Specific WCO consumption will be calculated as:
 
-#align(center)[$upright("SFC")_("WCO") = dot(m)_("WCO") / P_b$]
+#align(center)[#set par(first-line-indent: 0pt)$upright("SFC")_("WCO") = dot(m)_("WCO") / P_b $]
 
 Express mass flow in kg/h and brake power in kW to obtain kg/kWh. If the measured mass rate is in kg/s, multiply it by 3600 to convert to kg/h before dividing by brake power. If other time or power units are used, convert them consistently to kg/kWh. Preserve the raw mass/time observation and the unit conversion in the calculation record. If additional fuel continues during steady-state operation, its consumption and energy rate will also be reported; WCO-specific consumption will not be misrepresented as total fuel consumption.
 
@@ -727,7 +743,7 @@ The laboratory will report the bomb-calorimeter gross calorific value (GCV/HHV),
 
 For as-received GCV and as-received combustible hydrogen (hydrogen excluding the hydrogen in sample moisture), the conversion can be written as:
 
-#align(center)[$upright("NCV")_("ar") = upright("GCV")_("ar") - (2.442 times (8.936 H_("ar,comb") + m_("ar"))) / 100$]
+#align(center)[#set par(first-line-indent: 0pt)$upright("NCV")_("ar") = upright("GCV")_("ar") - (2.442 times (8.936 H_("ar,comb") + m_("ar"))) / 100 $]
 
 Here $H_("ar,comb")$ and $m_("ar")$ are mass percentages on the as-received basis; GCV and NCV are in MJ/kg. If the laboratory's as-received hydrogen includes moisture-bound hydrogen, obtain combustible hydrogen by subtracting $0.1119 m_("ar")$ before using the equation. Do not subtract it again if the laboratory has already excluded moisture-bound hydrogen. If GCV or hydrogen is reported on a dry, air-dried, or dry-ash-free basis, convert it to the as-received basis using the applicable published relationship and the measured moisture/ash data before calculating NCV. Record the actual conversion path and all inputs in the calculation record; do not reproduce or apply every alternative basis equation to the same sample.
 
@@ -737,13 +753,13 @@ The 2.442 term is the latent heat of vaporization of water at 25 °C (MJ/kg), an
 
 The steady-state fuel-energy input rate will be calculated as:
 
-#align(center)[$dot(E)_("fuel") = sum_j dot(m)_(f,j) upright("LHV")_j$]
+#align(center)[#set par(first-line-indent: 0pt)$dot(E)_("fuel") = sum_j dot(m)_(f,j) upright("LHV")_j $]
 
 where $j$ indexes every fuel consumed during the steady-state interval, including WCO and any pilot/co-fuel. Use a laboratory-reported as-fired NCV/LHV determined by a validated method, or calculate it from measured GCV/HHV, hydrogen, moisture, and ash on consistent bases; any cited co-fuel value must be traceable and appropriate to the fuel's as-fired basis. For WCO, the mass-flow rate and NCV/LHV paired in this sum must represent the same fuel condition at the atomizer-inlet measurement plane, unless pilot verification demonstrates that conditioned-reservoir values are equivalent within measurement uncertainty. Startup-only pilot fuel will be reported separately and excluded from the steady-state denominator only when it has ended before the measurement window; any fuel that continues during the window must be included. When mass flow is in kg/h and NCV/LHV is in MJ/kg, the product is MJ/h and must be divided by 3.6 to obtain kW. When mass flow is in kg/s, the product is MJ/s (MW) and must be multiplied by 1000 to obtain kW. Convert every fuel-energy rate, auxiliary-power term, and shaft-power term to the same power unit before calculating efficiency.
 
 External auxiliary electrical input will be the sum of measured real power for each included device:
 
-#align(center)[$dot(E)_("aux") = sum_i P_("aux,i")$]
+#align(center)[#set par(first-line-indent: 0pt)$dot(E)_("aux") = sum_i P_("aux,i") $]
 
 The devices included in the boundary will be identified before testing. Real power will be measured with a suitable true-power analyzer during the same interval as torque, speed, and fuel mass measurements. Nameplate ratings will not be substituted for measured electrical input.
 
@@ -751,7 +767,7 @@ The devices included in the boundary will be identified before testing. Real pow
 
 The general system-input-to-shaft efficiency expression includes all steady-state fuel-energy input, external auxiliary electrical input, and any external thermal-energy input crossing the boundary. When no external thermal input is used, the thermal-input term is zero, but all active auxiliary electrical inputs remain in the denominator. The fuel-qualified reporting label identifies the steady-state fuel mix; it does not exclude auxiliary electricity from the calculation:
 
-#align(center)[$eta_("input-to-shaft") = (P_b / (dot(E)_("fuel") + dot(E)_("aux") + dot(Q)_("ext"))) times 100%$]
+#align(center)[#set par(first-line-indent: 0pt)$eta_("input-to-shaft") = (P_b / (dot(E)_("fuel") + dot(E)_("aux") + dot(Q)_("ext"))) times 100% $]
 
 When external thermal energy is absent, name the result WCO-to-shaft efficiency if WCO is the sole steady-state fuel, or mixed-fuel fuel-to-shaft efficiency if another fuel continues and its energy rate is included. When external thermal energy is supplied, name the result total-input-to-shaft efficiency regardless of the fuel mix. Efficiency will be calculated at the maximum-power operating point for each temperature treatment; values across other load points may also be reported as supporting operating maps. All terms must be expressed in consistent power units. Here $dot(Q)_("ext")$ is the measured rate of external thermal energy crossing the system boundary and is zero when no external thermal input is used. When $dot(Q)_("ext")=0$, the result is the defined steady-state system-input-to-shaft efficiency; when external heat is supplied, include it in the denominator and label the result total-input-to-shaft efficiency. An unmeasured external thermal input invalidates the efficiency calculation.
 
@@ -759,25 +775,25 @@ When external thermal energy is absent, name the result WCO-to-shaft efficiency 
 
 Steam mass flow entering the expander will be measured with a calibrated meter at or immediately upstream of the expander inlet, or determined from a validated mass balance reconciled to that plane:
 
-#align(center)[$dot(m)_s = m_s / t$]
+#align(center)[#set par(first-line-indent: 0pt)$dot(m)_s = m_s / t $]
 
 If condensate is collected and weighed after the expander, it represents expander-inlet steam flow only when complete capture is demonstrated and leakage, drains, vents, sample branches, and changes in line/boiler inventory are reconciled. If a calorimeter sample branch is used, measure the main flow downstream of the takeoff or subtract the sampled mass over the same interval. Use the same measurement boundary for all trials and record feedwater, condensate, blowdown, venting, leakage, and boiler-inventory changes.
 
 A supporting feedwater-to-expander-inlet enthalpy-rise rate may be calculated from synchronized steam mass flow and state measurements:
 
-#align(center)[$dot(E)_("s,rel") = dot(m)_s (h_s - h_("fw"))$]
+#align(center)[#set par(first-line-indent: 0pt)$dot(E)_("s,rel") = dot(m)_s (h_s - h_("fw")) $]
 
 Here $h_s$ is the specific enthalpy at the measured expander-inlet pressure, temperature, and quality/superheat condition; $h_("fw")$ is feedwater specific enthalpy immediately before the boiler. With mass flow in kg/s and enthalpy in kJ/kg, the result is kW. This is a supporting enthalpy-rise indicator, not shaft power or a general boiler heat-transfer rate. It represents the simplified water-side enthalpy rise only when the steady-state water balance shows feedwater flow equals expander-inlet steam flow within measurement uncertainty and all other outlets are negligible.
 
 If blowdown, vents, drains, leakage, or another outlet is material, calculate a boiler water-side duty only from the complete boiler control-volume balance:
 
-#align(center)[$dot(Q)_("water") = dot(m)_("bo") h_("bo,out") + sum_k dot(m)_k h_k - dot(m)_("fw") h_("fw") + dot(U)_("boiler")$]
+#align(center)[#set par(first-line-indent: 0pt)$dot(Q)_("water") = dot(m)_("bo") h_("bo,out") + sum_k dot(m)_k h_k - dot(m)_("fw") h_("fw") + dot(U)_("boiler") $]
 
 The balance requires the boiler-outlet steam flow/state, feedwater flow/state, every material outlet stream, and boiler water/metal inventory change. At verified steady state, the inventory accumulation term is zero. Use a consistent enthalpy reference and synchronized measurements at the corresponding planes. If any material term or required state is unavailable, omit the derived boiler water-side duty rather than closing the balance with an assumption. Boiler-outlet state $h_("bo,out")$ and expander-inlet state $h_s$ are not interchangeable when pressure drop, heat loss, drains, or other state changes occur between them.
 
 Measure steam quality at the same plane as the enthalpy calculation whenever wet steam is possible. If boiler outlet and expander inlet are distinct, use separate representative samples at those planes; do not use one plane's quality to infer the other. A separator/throttling calorimeter is only a candidate when its sample arrangement is validated for the selected plane and the throttled sample is demonstrably superheated. Set its acceptance criterion from the selected instrument, uncertainty, and operating range. If quality cannot be established at the required plane, omit the corresponding enthalpy-based calculation. Obtain properties from recognized steam tables using absolute pressure; when an instrument reports gauge pressure, record local atmospheric pressure and convert once using:
 
-#align(center)[$p_("abs") = p_g + p_("atm")$]
+#align(center)[#set par(first-line-indent: 0pt)$p_("abs") = p_g + p_("atm") $]
 
 Use an absolute-pressure or suitably ranged vacuum instrument where condenser exhaust pressure is subatmospheric. Steam-side quantities remain supporting measures and do not replace direct torque-times-speed measurement of useful output.
 
@@ -801,7 +817,7 @@ When inputs share a calibration standard, sensor, balance, reference quantity, o
 
 Use synchronized, equally spaced torque and rotational-speed samples. At each sample, calculate shaft power from the matched torque and speed, then take the arithmetic mean of those paired power values over the accepted steady-state window:
 
-#align(center)[$bar(P)_b = (1/n) sum_(k=1)^n tau_k (2 pi N_k / 60)$]
+#align(center)[#set par(first-line-indent: 0pt)$overline(P)_b = (1/n) sum_(k=1)^n tau_k (2 pi N_k / 60) $]
 
 Here $n$ is the number of accepted synchronized samples, $tau_k$ is torque at sample $k$, and $N_k$ is the matching rotational speed in rev/min. Do not multiply separately averaged torque and speed when both fluctuate. If timestamps are irregular or samples are missing, do not treat all observations as equally weighted; use a documented time-weighted reduction or reject the affected window. Use the same accepted time window for every numerator and denominator input.
 
@@ -829,7 +845,7 @@ When comparing two treatment results, combine the uncertainty contributions for 
 
 == Safety Considerations
 
-Pressurized steam-generation equipment presents risks of rupture, scalding, fire, and stored-energy release. DOLE Rule 1160 defines a steam boiler as a closed vessel in which steam or other vapor is intended to be generated above atmospheric pressure by fire, combustion products, electricity, or another heat source (Department of Labor and Employment [DOLE], 2001). Rule 1161 classifies a power boiler as a steam boiler with a working pressure exceeding 1.055 kg/cm² gauge (15 psig). This threshold distinguishes boiler classes; it must not be treated as an exemption from Rule 1162's installation/operation permit requirements. Because the proposed system is intended to generate steam in a closed vessel, it appears likely to fall within the steam-boiler definition; the researchers must obtain confirmation of its classification and the applicable permit pathway from the DOLE Regional Office before design finalization or fabrication. Rule 1162 requires a permit before a boiler is installed or operated and requires applications for locally fabricated boilers to include design drawings, computations, and specifications. Rule 1162.01 adopts the latest revisions of the ASME Boiler and Pressure Vessel Code, ASME Code for Pressure Piping, API Code for Petroleum Gases and Liquids, ISO Code, and PSME Code for relevant fabrication, inspection, and testing. The inspection and test provisions in Rule 1162.02 were amended by DOLE Department Order No. 74-05; the applicable current inspection, testing, and permit requirements must be confirmed with the DOLE Regional Office before proceeding (DOLE, 2005). Rule 1162(7) refers minimum boiler-operating personnel to the Philippine Mechanical Engineering Act. The 2001 Supreme Court E-Library text cites Section 34, which RA 8495 identifies as *Personnel Required in Mechanical Plant*. The OSHC-hosted consolidated Occupational Safety and Health Standards PDF instead prints Section 36; RA 8495 identifies Section 36 as *Practice Not Allowed for Firms and Corporations*. This apparent cross-reference discrepancy is not resolved by the sources reviewed. Because the prototype's rated capacity and legal classification are not yet established, the applicability of any operator/personnel requirement must be confirmed with the DOLE Regional Office before operation (DOLE, 2001, n.d.; Republic Act No. 8495, 1998).
+Pressurized steam-generation equipment presents risks of rupture, scalding, fire, and stored-energy release. DOLE Rule 1160 defines a steam boiler as a closed vessel in which steam or other vapor is intended to be generated above atmospheric pressure by fire, combustion products, electricity, or another heat source (Department of Labor and Employment [DOLE], 2001). Rule 1161 classifies a power boiler as a steam boiler with a working pressure exceeding 1.055 kg/cm² gauge (15 psig). This threshold distinguishes boiler classes; it must not be treated as an exemption from Rule 1162’s installation/operation permit requirements. Because the proposed system is intended to generate steam in a closed vessel, it appears likely to fall within the steam-boiler definition; the researchers must obtain confirmation of its classification and the applicable permit pathway from the DOLE Regional Office before design finalization or fabrication. Rule 1162 requires a permit before a boiler is installed or operated and requires applications for locally fabricated boilers to include design drawings, computations, and specifications. Rule 1162.01 adopts the latest revisions of the ASME Boiler and Pressure Vessel Code, ASME Code for Pressure Piping, API Code for Petroleum Gases and Liquids, ISO Code, and PSME Code for relevant fabrication, inspection, and testing. The inspection and test provisions in Rule 1162.02 were amended by DOLE Department Order No. 74-05; the applicable current inspection, testing, and permit requirements must be confirmed with the DOLE Regional Office before proceeding (DOLE, 2005). Rule 1162(7) refers minimum boiler-operating personnel to the Philippine Mechanical Engineering Act. The 2001 Supreme Court E-Library text cites Section 34, which RA 8495 identifies as *Personnel Required in Mechanical Plant*. The OSHC-hosted consolidated Occupational Safety and Health Standards PDF instead prints Section 36; RA 8495 identifies Section 36 as *Practice Not Allowed for Firms and Corporations*. This apparent cross-reference discrepancy is not resolved by the sources reviewed. Because the prototype's rated capacity and legal classification are not yet established, the applicability of any operator/personnel requirement must be confirmed with the DOLE Regional Office before operation (DOLE, 2001, n.d.; Republic Act No. 8495, 1998).
 
 Republic Act No. 8495 (1998), particularly Sections 33(a) and 35, treats engineering design and preparation of plans/specifications for mechanical equipment as regulated mechanical-engineering work. Section 35 requires designs, plans, layouts, and specifications for mechanical equipment to be prepared by or under the responsible charge of, and duly signed and sealed by, a Professional Mechanical Engineer (PME). The student researchers may contribute to the design and analysis under appropriate supervision, but a licensed PME must take the legally required responsible charge and provide the required professional review, signature, and seal. The adviser’s role alone does not establish this requirement unless the adviser is a licensed PME acting in that capacity. The project must not proceed to fabrication on unsigned student drawings or assume that academic approval replaces statutory professional responsibility (Republic Act No. 8495, 1998).
 
@@ -840,100 +856,100 @@ The final system must include pressure relief devices with independently verifie
 #v(8pt)
 #set par(first-line-indent: 0pt, hanging-indent: 2em, leading: 0.5em, spacing: 0.5em)
 
-Abrajano, R. M. C., Gaspar, L. A. G., Fabro, G. S. R., Ramos, J. N., & Rabago, R. M. A. (2023). Waste cooking oil disposal practices of selected restaurants in Subic Bay, Olongapo and Zambales. *International Journal of Multidisciplinary: Applied Business and Education Research, 4*(4), 1173–1181. https://doi.org/10.11594/ijmaber.04.04.15
+Abrajano, R. M. C., Gaspar, L. A. G., Fabro, G. S. R., Ramos, J. N., & Rabago, R. M. A. (2023). Waste cooking oil disposal practices of selected restaurants in Subic Bay, Olongapo and Zambales. _International Journal of Multidisciplinary: Applied Business and Education Research, 4_(4), 1173–1181. https://doi.org/10.11594/ijmaber.04.04.15
 
-Ali, I. F. (2024). *Pengaruh penggunaan filter zeolit pada minyak jelantah terhadap hasil pembakaran* [Undergraduate thesis, Universitas Lampung]. Digital Library Universitas Lampung. https://digilib.unila.ac.id/83292/3/digilib%20ali%20imrhan%20tanpa%20pembahasan%20-%20Ali%20Imrhan.pdf
+Ali, I. F. (2024). _Pengaruh penggunaan filter zeolit pada minyak jelantah terhadap hasil pembakaran_ [Undergraduate thesis, Universitas Lampung]. Digital Library Universitas Lampung. https://digilib.unila.ac.id/83292/3/digilib%20ali%20imrhan%20tanpa%20pembahasan%20-%20Ali%20Imrhan.pdf
 
-Anton Paar. (n.d.). *Avoid measurement errors in rheometry*. Anton Paar Wiki. https://wiki.anton-paar.com/us-en/avoid-measurement-errors-in-rheometry/
+Anton Paar. (n.d.). _Avoid measurement errors in rheometry_. Anton Paar Wiki. https://wiki.anton-paar.com/us-en/avoid-measurement-errors-in-rheometry/
 
-Asmoro, P. T., Usman, D., Hadisantoso, F. S., Nurcahyo, D., & Sopanji, G. S. (2025). Efficiency and electrical power consumption of Prototype-2 gasification stove fueled by used cooking oil. *R.E.M. (Rekayasa Energi Manufaktur) Jurnal, 10*(2), 187–194. https://doi.org/10.21070/rem.v10i2.1779
+Asmoro, P. T., Usman, D., Hadisantoso, F. S., Nurcahyo, D., & Sopanji, G. S. (2025). Efficiency and electrical power consumption of Prototype-2 gasification stove fueled by used cooking oil. _R.E.M. (Rekayasa Energi Manufaktur) Jurnal, 10_(2), 187–194. https://doi.org/10.21070/rem.v10i2.1779
 
-Awogbemi, O., & Von Kallon, D. V. (2024). Conversion of hazardous waste cooking oil into non-fuel value added products. *International Journal of Ambient Energy, 45*(1), Article 2345253. https://doi.org/10.1080/01430750.2024.2345253
+Awogbemi, O., & Von Kallon, D. V. (2024). Conversion of hazardous waste cooking oil into non-fuel value added products. _International Journal of Ambient Energy, 45_(1), Article 2345253. https://doi.org/10.1080/01430750.2024.2345253
 
-Balaria, F. E., Pascual, M. P., Crisostomo, V. S., Reyes, C. J., & Cawagas, G. D. (2021). Disposal of waste cooking oil of restaurants and eateries: A potential hazard to the environment. *International Journal of Advanced Engineering, Management and Science, 7*(1), 16–18. https://doi.org/10.22161/ijaems.71.3
+Balaria, F. E., Pascual, M. P., Crisostomo, V. S., Reyes, C. J., & Cawagas, G. D. (2021). Disposal of waste cooking oil of restaurants and eateries: A potential hazard to the environment. _International Journal of Advanced Engineering, Management and Science, 7_(1), 16–18. https://doi.org/10.22161/ijaems.71.3
 
-Bassett, T. E. (2013). *Waste oil electrical generation systems* (U.S. Patent No. 8,344,528 B2). United States Patent and Trademark Office. https://patents.google.com/patent/US8344528B2/en
+Bassett, T. E. (2013). _Waste oil electrical generation systems_ (U.S. Patent No. 8,344,528 B2). United States Patent and Trademark Office. https://patents.google.com/patent/US8344528B2/en
 
-Beron, G. C., Faina, A. J. M., Onal, M. K. S., Joco, R. A., & Paralejas, F. A., Jr. (2024). Potentials of waste cooking oil from vacuum fryer as biodiesel. *Agricultural Engineering International: CIGR Journal, 26*(4), 105–116. https://cigrjournal.org/index.php/Ejounral/article/view/9299
+Beron, G. C., Faina, A. J. M., Onal, M. K. S., Joco, R. A., & Paralejas, F. A., Jr. (2024). Potentials of waste cooking oil from vacuum fryer as biodiesel. _Agricultural Engineering International: CIGR Journal, 26_(4), 105–116. https://cigrjournal.org/index.php/Ejounral/article/view/9299
 
-Bureau of Agriculture and Fisheries Standards. (2020). *Production machinery—Four-wheel tractors—Methods of test* (PNS/BAFS PABES 302:2020). Department of Agriculture. https://amtec.uplb.edu.ph/wp-content/uploads/2021/01/BPS-End_FWT_MoT.pdf
+Bureau of Agriculture and Fisheries Standards. (2020). _Production machinery—Four-wheel tractors—Methods of test_ (PNS/BAFS PABES 302:2020). Department of Agriculture. https://amtec.uplb.edu.ph/wp-content/uploads/2021/01/BPS-End_FWT_MoT.pdf
 
-Bureau of Agriculture and Fisheries Standards. (2024). *Internal combustion engine—Methods of test* (PNS/BAFS 397:2024). Department of Agriculture. https://amtec.uplb.edu.ph/wp-content/uploads/2025/01/PNS-BAFS-397-2024-Internal-Combustion-Engine-%E2%80%94-Methods-of-Test.pdf
+Bureau of Agriculture and Fisheries Standards. (2024). _Internal combustion engine—Methods of test_ (PNS/BAFS 397:2024). Department of Agriculture. https://amtec.uplb.edu.ph/wp-content/uploads/2025/01/PNS-BAFS-397-2024-Internal-Combustion-Engine-%E2%80%94-Methods-of-Test.pdf
 
-Çengel, Y. A., Boles, M. A., & Kanoğlu, M. (2019). *Thermodynamics: An engineering approach* (9th ed.). McGraw-Hill Education.
+Çengel, Y. A., Boles, M. A., & Kanoğlu, M. (2019). _Thermodynamics: An engineering approach_ (9th ed.). McGraw-Hill Education.
 
-Chhabra, R. P., & Patel, S. A. (2025). *Non-Newtonian flow and applied rheology: Engineering applications* (3rd ed.). Elsevier. https://shop.elsevier.com/books/non-newtonian-flow-and-applied-rheology/chhabra/978-0-443-19243-2
+Chhabra, R. P., & Patel, S. A. (2025). _Non-Newtonian flow and applied rheology: Engineering applications_ (3rd ed.). Elsevier. https://shop.elsevier.com/books/non-newtonian-flow-and-applied-rheology/chhabra/978-0-443-19243-2
 
-Danfoss. (n.d.). *Oil pump BFP 11 L3L* (Product No. 071N7141). Danfoss Climate Solutions Design Center. https://designcenter.danfoss.com/products/climate-solutions-for-heating/burner-components/pumps/bfp-10-11/p/071N7141
+Danfoss. (n.d.). _Oil pump BFP 11 L3L_ (Product No. 071N7141). Danfoss Climate Solutions Design Center. https://designcenter.danfoss.com/products/climate-solutions-for-heating/burner-components/pumps/bfp-10-11/p/071N7141
 
-Department for Energy Security and Net Zero. (2026). *CHPQA Guidance Note 29: Alternative Fuels—Energy Inputs* (Version 3). UK Government. https://assets.publishing.service.gov.uk/media/699f53dd6457311dafbbcd17/chpqa-guidance-note-29-alternative-fuels-energy-inputs.pdf
+Department for Energy Security and Net Zero. (2026). _CHPQA Guidance Note 29: Alternative Fuels—Energy Inputs_ (Version 3). UK Government. https://assets.publishing.service.gov.uk/media/699f53dd6457311dafbbcd17/chpqa-guidance-note-29-alternative-fuels-energy-inputs.pdf
 
-Department of Labor and Employment. (2001, December 18). *DOLE Rule 1160: Boiler* (Occupational Safety and Health Standards). Supreme Court E-Library. https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/10/39869
+Department of Labor and Employment. (2001, December 18). _DOLE Rule 1160: Boiler_ (Occupational Safety and Health Standards). Supreme Court E-Library. https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/10/39869
 
-Department of Labor and Employment. (2005, November 18). *Department Order No. 74-05: Amended Rule 1162.02 of Rule 1160 on Boiler of the Occupational Safety and Health Standards*. Supreme Court E-Library. https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/11/52457
+Department of Labor and Employment. (2005, November 18). _Department Order No. 74-05: Amended Rule 1162.02 of Rule 1160 on Boiler of the Occupational Safety and Health Standards_. Supreme Court E-Library. https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/11/52457
 
-Department of Labor and Employment. (n.d.). *Occupational Safety and Health Standards (as amended)*. Occupational Safety and Health Center. https://oshc.dole.gov.ph/wp-content/uploads/2020/12/OSH-Standard-2020.pdf
+Department of Labor and Employment. (n.d.). _Occupational Safety and Health Standards (as amended)_. Occupational Safety and Health Center. https://oshc.dole.gov.ph/wp-content/uploads/2020/12/OSH-Standard-2020.pdf
 
-Department of Science and Technology–Philippine Council for Industry, Energy and Emerging Technology Research and Development. (2024). *List of PCIEERD-funded projects for 2024* [Project listing]. https://pcieerd.dost.gov.ph/images/pdf/Transparency_Seal/2024/IV/2024_List_of_Projects.pdf
+Department of Science and Technology–Philippine Council for Industry, Energy and Emerging Technology Research and Development. (2024). _List of PCIEERD-funded projects for 2024_ [Project listing]. https://pcieerd.dost.gov.ph/images/pdf/Transparency_Seal/2024/IV/2024_List_of_Projects.pdf
 
-Feri, F., Yahaya, H. B. I., Aleihydro, A. A., & Prakoso, B. (2025). Design and build boilers for modernization in the tofu industry using Autodesk Inventor. *JIM: Jurnal Inovasi Mesin, 7*(1), 33–39. https://doi.org/10.15294/jim.v7i1.12472
+Feri, F., Yahaya, H. B. I., Aleihydro, A. A., & Prakoso, B. (2025). Design and build boilers for modernization in the tofu industry using Autodesk Inventor. _JIM: Jurnal Inovasi Mesin, 7_(1), 33–39. https://doi.org/10.15294/jim.v7i1.12472
 
-Gad, M. S., Mahfouz, A., & Emara, A. (2021). Spray and combustion characteristics for light diesel/waste cooking oils blended with fuel additives inside an industrial boiler. *Fuel, 286*, 119247. https://doi.org/10.1016/j.fuel.2020.119247
+Gad, M. S., Mahfouz, A., & Emara, A. (2021). Spray and combustion characteristics for light diesel/waste cooking oils blended with fuel additives inside an industrial boiler. _Fuel, 286_, 119247. https://doi.org/10.1016/j.fuel.2020.119247
 
-Gaitan, A. D. J. F., Pardilla, K. S., & Porras, A. M. B. (2024). *Pressurized used cooking oil stove* [Undergraduate thesis, Iloilo Science and Technology University]. ISAT U Library Catalogue. https://library.isatu.edu.ph/undergraduate-theses/
+Gaitan, A. D. J. F., Pardilla, K. S., & Porras, A. M. B. (2024). _Pressurized used cooking oil stove_ [Undergraduate thesis, Iloilo Science and Technology University]. ISAT U Library Catalogue. https://library.isatu.edu.ph/undergraduate-theses/
 
-Gerhart, A. L., Hochstein, J. I., & Gerhart, P. M. (2020). *Munson, Young and Okiishi's fundamentals of fluid mechanics* (9th ed.). Wiley. https://www.wiley.com/en-us/Munson%2C%2BYoung%2Band%2BOkiishi%27s%2BFundamentals%2Bof%2BFluid%2BMechanics%2C%2B9th%2BEdition-p-9781119597308
+Gerhart, A. L., Hochstein, J. I., & Gerhart, P. M. (2020). _Munson, Young and Okiishi's fundamentals of fluid mechanics_ (9th ed.). Wiley. https://www.wiley.com/en-us/Munson%2C%2BYoung%2Band%2BOkiishi%27s%2BFundamentals%2Bof%2BFluid%2BMechanics%2C%2B9th%2BEdition-p-9781119597308
 
-Hikmah, N. (2022). Pengolahan minyak jelantah sebagai pengganti bahan bakar minyak pada kompor minyak bertekanan [Processing used cooking oil as a substitute fuel in a pressurized oil stove]. *EduMatSains: Jurnal Pendidikan, Matematika, dan Sains, 7*(1), 65–76. https://doi.org/10.33541/edumatsains.v7i1.3869
+Hikmah, N. (2022). Pengolahan minyak jelantah sebagai pengganti bahan bakar minyak pada kompor minyak bertekanan [Processing used cooking oil as a substitute fuel in a pressurized oil stove]. _EduMatSains: Jurnal Pendidikan, Matematika, dan Sains, 7_(1), 65–76. https://doi.org/10.33541/edumatsains.v7i1.3869
 
-Ho, C. K., Ghurri, A., & Parwata, I. M. (2024). Pengaruh penggunaan cerobong pemanas fuel spray terhadap atomisasi minyak jelantah sebagai bahan bakar dengan atomizer berbasis air-assist [Effect of using a fuel-spray heating funnel on waste cooking oil atomization as fuel with an air-assist atomizer]. *Teknik Desain Mekanika, 13*(3). https://ojs.unud.ac.id/index.php/mekanika/article/view/118504
+Ho, C. K., Ghurri, A., & Parwata, I. M. (2024). Pengaruh penggunaan cerobong pemanas fuel spray terhadap atomisasi minyak jelantah sebagai bahan bakar dengan atomizer berbasis air-assist [Effect of using a fuel-spray heating funnel on waste cooking oil atomization as fuel with an air-assist atomizer]. _Teknik Desain Mekanika, 13_(3). https://ojs.unud.ac.id/index.php/mekanika/article/view/118504
 
-Ino, T. (2022). *Boiler system and boiler operation method* (Japanese Patent Application Publication No. JP2022141525A; granted as JP7619847B2 in 2025). Japan Patent Office. https://patents.google.com/patent/JP7619847B2/en
+Ino, T. (2022). _Boiler system and boiler operation method_ (Japanese Patent Application Publication No. JP2022141525A; granted as JP7619847B2 in 2025). Japan Patent Office. https://patents.google.com/patent/JP7619847B2/en
 
-International Organization for Standardization. (2021). *Rheology—Part 2: General principles of rotational and oscillatory rheometry* (ISO 3219-2:2021). https://www.iso.org/standard/76033.html
+International Organization for Standardization. (2021). _Rheology—Part 2: General principles of rotational and oscillatory rheometry_ (ISO 3219-2:2021). https://www.iso.org/standard/76033.html
 
-International Organization for Standardization. (2026). *Rheology—Part 3: Test procedure and examples for the evaluation of results when using rotational and oscillatory rheometry* (ISO 3219-3:2026). https://www.iso.org/standard/88798.html
+International Organization for Standardization. (2026). _Rheology—Part 3: Test procedure and examples for the evaluation of results when using rotational and oscillatory rheometry_ (ISO 3219-3:2026). https://www.iso.org/standard/88798.html
 
-Intertek. (n.d.). *PIP REEP006:2020—Pump selection guidelines*. Intertek Inform. https://www.intertekinform.com/en-us/standards/pip-reep006-2020-920116_saig_pip_pip_2840516/
+Intertek. (n.d.). _PIP REEP006:2020—Pump selection guidelines_. Intertek Inform. https://www.intertekinform.com/en-us/standards/pip-reep006-2020-920116_saig_pip_pip_2840516/
 
-Joint Committee for Guides in Metrology. (2026). *GUMsuite:2026—Guide to the expression of uncertainty in measurement*. Bureau International des Poids et Mesures. https://www.bipm.org/en/committees/jc/jcgm/publications/
+Joint Committee for Guides in Metrology. (2026). _GUMsuite:2026—Guide to the expression of uncertainty in measurement_. Bureau International des Poids et Mesures. https://www.bipm.org/en/committees/jc/jcgm/publications/
 
-Kaushik, L. K., & Muthukumar, P. (2020). Thermal and economic performance assessments of waste cooking oil/kerosene blend operated pressure cook-stove with porous radiant burner. *Energy, 206*, 118102. https://doi.org/10.1016/j.energy.2020.118102
+Kaushik, L. K., & Muthukumar, P. (2020). Thermal and economic performance assessments of waste cooking oil/kerosene blend operated pressure cook-stove with porous radiant burner. _Energy, 206_, 118102. https://doi.org/10.1016/j.energy.2020.118102
 
-Khalighi, S., Ferreira, A. G. M., Santos, J. B., Cruz, P. F., & Brito, R. M. M. (2025). Correlation and prediction of waste cooking oil and biodiesel viscosities. *ACS Omega, 10*(26), 27699–27721. https://doi.org/10.1021/acsomega.4c09412
+Khalighi, S., Ferreira, A. G. M., Santos, J. B., Cruz, P. F., & Brito, R. M. M. (2025). Correlation and prediction of waste cooking oil and biodiesel viscosities. _ACS Omega, 10_(26), 27699–27721. https://doi.org/10.1021/acsomega.4c09412
 
-Lefebvre, A. H., & McDonell, V. G. (2017). *Atomization and sprays* (2nd ed.). CRC Press.
+Lefebvre, A. H., & McDonell, V. G. (2017). _Atomization and sprays_ (2nd ed.). CRC Press.
 
-Louis, M. S. A. R. (2017). *Performance of micro steam engine* [Bachelor of Engineering project report, Universiti Sains Malaysia]. USM Institutional Repository. https://eprints.usm.my/53848/
+Louis, M. S. A. R. (2017). _Performance of micro steam engine_ [Bachelor of Engineering project report, Universiti Sains Malaysia]. USM Institutional Repository. https://eprints.usm.my/53848/
 
-Magnaye, R. C., Briones, C. F. B., Fillartos, W. R. L., Otsuki, M. E., & Rada, F. A. (2024). Optimization of aerated biodiesel production from selected waste cooking oils using a CuO/CaO catalyst derived from kuhol (Sulcospira) shells. *International Research Journal on Innovations in Engineering, Science and Technology, 10*(2), 45–55. https://ojs.batstate-u.edu.ph/index.php/IRJIEST/article/view/115
+Magnaye, R. C., Briones, C. F. B., Fillartos, W. R. L., Otsuki, M. E., & Rada, F. A. (2024). Optimization of aerated biodiesel production from selected waste cooking oils using a CuO/CaO catalyst derived from kuhol (Sulcospira) shells. _International Research Journal on Innovations in Engineering, Science and Technology, 10_(2), 45–55. https://ojs.batstate-u.edu.ph/index.php/IRJIEST/article/view/115
 
-Magnaye, R. C., Repollo, N. A. M., Manarin, S. M. P., Mendoza, D. M. Z., & Regondola, E. D. (2023). Design and development of a portable biodiesel reactor using aeration-assisted alkali catalyzed transesterification of waste cooking oil. *International Research Journal on Innovations in Engineering, Science and Technology, 9*, 6–12. https://ojs.batstate-u.edu.ph/index.php/IRJIEST/article/view/91
+Magnaye, R. C., Repollo, N. A. M., Manarin, S. M. P., Mendoza, D. M. Z., & Regondola, E. D. (2023). Design and development of a portable biodiesel reactor using aeration-assisted alkali catalyzed transesterification of waste cooking oil. _International Research Journal on Innovations in Engineering, Science and Technology, 9_, 6–12. https://ojs.batstate-u.edu.ph/index.php/IRJIEST/article/view/91
 
-Marwanto, M. (2025). *Pengujian tungku pembakaran berbahan bakar minyak jelantah dengan sistem pemanas awal* [Other thesis, Universitas 17 Agustus 1945 Cirebon]. Repository UNTAG Cirebon. https://eprints.untagcirebon.ac.id/id/eprint/243/
+Marwanto, M. (2025). _Pengujian tungku pembakaran berbahan bakar minyak jelantah dengan sistem pemanas awal_ [Other thesis, Universitas 17 Agustus 1945 Cirebon]. Repository UNTAG Cirebon. https://eprints.untagcirebon.ac.id/id/eprint/243/
 
-Morimoto, N., Shimizu, N., Nozawa, S., Ishizaka, H., & Kobayashi, K. (2004). *Combustion apparatus and power plant using the same* (Japanese Patent Application Publication No. JP2004190935A). Japan Patent Office. https://patents.google.com/patent/JP2004190935A/en
+Morimoto, N., Shimizu, N., Nozawa, S., Ishizaka, H., & Kobayashi, K. (2004). _Combustion apparatus and power plant using the same_ (Japanese Patent Application Publication No. JP2004190935A). Japan Patent Office. https://patents.google.com/patent/JP2004190935A/en
 
-Namoco, C. S., Jr., Comaling, V. C., & Buna, C. C., Jr. (2017). Utilization of used cooking oil as an alternative cooking fuel resource. *ARPN Journal of Engineering and Applied Sciences, 12*(2), 435–442. https://www.arpnjournals.org/jeas/research_papers/rp_2017/jeas_0117_5637.pdf
+Namoco, C. S., Jr., Comaling, V. C., & Buna, C. C., Jr. (2017). Utilization of used cooking oil as an alternative cooking fuel resource. _ARPN Journal of Engineering and Applied Sciences, 12_(2), 435–442. https://www.arpnjournals.org/jeas/research_papers/rp_2017/jeas_0117_5637.pdf
 
-Pepito, M. L. M. B., Acierto, J. V., Raiz, K. M. S., Sambaan, L. E. J., & Tabasa, A. M. S. (2026). Performance evaluation of ethanol-derived waste cooking oil biodiesel in a forced-draft commercial burner system. *Innovation in Engineering, 3*(1), 55–68. https://doi.org/10.58712/ie.v3i1.44
+Pepito, M. L. M. B., Acierto, J. V., Raiz, K. M. S., Sambaan, L. E. J., & Tabasa, A. M. S. (2026). Performance evaluation of ethanol-derived waste cooking oil biodiesel in a forced-draft commercial burner system. _Innovation in Engineering, 3_(1), 55–68. https://doi.org/10.58712/ie.v3i1.44
 
 Republic Act No. 8495, Philippine Mechanical Engineering Act of 1998, 10th Cong. (1998). Professional Regulation Commission. https://www.prc.gov.ph/sites/default/files/RA%208495%20Phil%20Mechanical%20Eng%20Act%20of%201998.PDF
 
-Saputro, B. A., Khoirina, N., Aji Nugroho, R. A., Richard, R., Wang, W.-C., & Surjosatyo, A. (2026). Optimization of preheated diesel–waste cooking oil blend on performance and fuel consumption in 4-stroke diesel engines using response surface methodology. *Fuel, 416*, Article 138536. https://doi.org/10.1016/j.fuel.2026.138536
+Saputro, B. A., Khoirina, N., Aji Nugroho, R. A., Richard, R., Wang, W.-C., & Surjosatyo, A. (2026). Optimization of preheated diesel–waste cooking oil blend on performance and fuel consumption in 4-stroke diesel engines using response surface methodology. _Fuel, 416_, Article 138536. https://doi.org/10.1016/j.fuel.2026.138536
 
-Simpao, F., Estrera, A., Despares, P., & Deluao, J. V. (2026). Experimental study on the use of blended waste oils as TOYA stove fuel: Emission and efficiency analysis. *E3S Web of Conferences, 691*, 02005. https://doi.org/10.1051/e3sconf/202669102005
+Simpao, F., Estrera, A., Despares, P., & Deluao, J. V. (2026). Experimental study on the use of blended waste oils as TOYA stove fuel: Emission and efficiency analysis. _E3S Web of Conferences, 691_, 02005. https://doi.org/10.1051/e3sconf/202669102005
 
-Siricharoenpanich, A., Juntarakod, P., & Naphon, P. (2026). The model and burner development for crude glycerol and used vegetable mixing: Cube mushroom steaming oven. *Eng, 7*(2), 56. https://doi.org/10.3390/eng7020056
+Siricharoenpanich, A., Juntarakod, P., & Naphon, P. (2026). The model and burner development for crude glycerol and used vegetable mixing: Cube mushroom steaming oven. _Eng, 7_(2), 56. https://doi.org/10.3390/eng7020056
 
-Sudarno, S., Wahyuni, N. S., & Rahmatulloh, A. E. (2025). Optimizing used oil stove performance with various fuel types and preheating systems. *TURBO: Jurnal Program Studi Teknik Mesin, 14*(1), 180–189. https://doi.org/10.24127/trb.v14i1.4106
+Sudarno, S., Wahyuni, N. S., & Rahmatulloh, A. E. (2025). Optimizing used oil stove performance with various fuel types and preheating systems. _TURBO: Jurnal Program Studi Teknik Mesin, 14_(1), 180–189. https://doi.org/10.24127/trb.v14i1.4106
 
-Thillen, T. V. (2012). *External combustion steam engine electrical generator* (International patent publication No. WO2012178081A1). World Intellectual Property Organization. https://patents.google.com/patent/WO2012178081A1/en
+Thillen, T. V. (2012). _External combustion steam engine electrical generator_ (International patent publication No. WO2012178081A1). World Intellectual Property Organization. https://patents.google.com/patent/WO2012178081A1/en
 
-Turns, S. R., & Haworth, D. C. (2021). *An introduction to combustion: Concepts and applications* (4th ed.). McGraw Hill. https://www.mheducation.com/highered/product/An-Introduction-to-Combustion-Concepts-and-Applications-Turns.html
+Turns, S. R., & Haworth, D. C. (2021). _An introduction to combustion: Concepts and applications_ (4th ed.). McGraw Hill. https://www.mheducation.com/highered/product/An-Introduction-to-Combustion-Concepts-and-Applications-Turns.html
 
-Weerasinghe, R., & Hounsham, S. (2017). Small engines as bottoming cycle steam expanders for internal combustion engines. *Journal of Combustion, 2017*, Article 1742138. https://doi.org/10.1155/2017/1742138
+Weerasinghe, R., & Hounsham, S. (2017). Small engines as bottoming cycle steam expanders for internal combustion engines. _Journal of Combustion, 2017_, Article 1742138. https://doi.org/10.1155/2017/1742138
 
-Wibowo, C. T. (2025). *Desain rancang bangun tungku pembakaran berbahan bakar minyak jelantah dengan sistem pemanasan awal* [Other thesis, Universitas 17 Agustus 1945 Cirebon]. Repository UNTAG Cirebon. https://eprints.untagcirebon.ac.id/id/eprint/280/
+Wibowo, C. T. (2025). _Desain rancang bangun tungku pembakaran berbahan bakar minyak jelantah dengan sistem pemanasan awal_ [Other thesis, Universitas 17 Agustus 1945 Cirebon]. Repository UNTAG Cirebon. https://eprints.untagcirebon.ac.id/id/eprint/280/
 
-Wirawan, I. K. G., Ghurri, A., & Septiadi, W. N. (2017). Effect of pressure and preheating temperature on droplet measure of waste cooking oil. *International Journal of Engineering and Technology, 9*(4), 3253–3258. https://doi.org/10.21817/ijet/2017/v9i4/170904250
+Wirawan, I. K. G., Ghurri, A., & Septiadi, W. N. (2017). Effect of pressure and preheating temperature on droplet measure of waste cooking oil. _International Journal of Engineering and Technology, 9_(4), 3253–3258. https://doi.org/10.21817/ijet/2017/v9i4/170904250
