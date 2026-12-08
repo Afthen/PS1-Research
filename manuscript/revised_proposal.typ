@@ -153,7 +153,7 @@
     let columns-for = candidate => candidate.map(share => share * 1fr)
     let height-of = candidate => measure(
       [
-        #block(width: 100%, above: 0pt, below: 0pt)[#line(length: 100%, stroke: rule-stroke)]
+        #block(width: 100%, above: 0pt, below: 0.5em)[#line(length: 100%, stroke: rule-stroke)]
         #table(
           columns: columns-for(candidate),
           stroke: stroke,
