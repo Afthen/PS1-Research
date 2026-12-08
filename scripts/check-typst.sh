@@ -70,22 +70,6 @@ if ! [[ "$rule_stem_ratio" =~ ^[0-9]+([.][0-9]+)?$ ]]; then
   exit 1
 fi
 printf 'Derived table-rule stem ratio: %s\\n' "$rule_stem_ratio"
-# Measure presentation strokes against the actual Libertinus Serif outline, not the manuscript font.
-if ! command -v fc-match >/dev/null 2>&1; then
-  echo "::error::fontconfig fc-match is required to resolve the presentation font."
-  exit 1
-fi
-presentation_font_path="$(fc-match -f '%{file}' 'Libertinus Serif:style=Regular')"
-if [[ -z "$presentation_font_path" || ! -f "$presentation_font_path" || "$presentation_font_path" != *.ttf ]]; then
-  echo "::error::Could not resolve a TrueType Libertinus Serif font for presentation stem measurement: $presentation_font_path"
-  exit 1
-fi
-presentation_rule_stem_ratio="$(python3 "$repo_root/scripts/generate-coursework.py" --source "$repo_root/manuscript/revised_proposal.typ" --gantt-template "$repo_root/coursework/gantt.typ" --activity3-template "$repo_root/coursework/templates/activity-3-prototype-validation.md.in" --schedule "$repo_root/coursework/schedule.json" --research-contract "$repo_root/research/research-contract.typ" --output-dir "$repo_root/build/coursework" --measure-font-stem "$presentation_font_path")"
-if ! [[ "$presentation_rule_stem_ratio" =~ ^[0-9]+([.][0-9]+)?$ ]]; then
-  echo "::error::Could not derive a presentation-rule stem ratio from Libertinus Serif."
-  exit 1
-fi
-printf 'Derived Libertinus Serif rule-stem ratio: %s\\n' "$presentation_rule_stem_ratio"
 # Calibrate optical logo placement from the actual neutral PDF, not asset-only pixel ratios.
 calibration_pdf="$output_root/calibration/revised_proposal.pdf"
 mkdir -p "$(dirname "$calibration_pdf")"
@@ -129,7 +113,7 @@ for source in "${sources[@]}"; do
   mkdir -p "$(dirname "$output")"
 
   echo "::group::Compile $relative"
-  typst compile --input "table-rule-stem-ratio=$rule_stem_ratio" --input "earist-logo-optical-offset-pt=$earist_logo_offset_pt" --input "psme-logo-optical-offset-pt=$psme_logo_offset_pt" --input "presentation-rule-stem-ratio=$presentation_rule_stem_ratio" --font-path "$repo_root/fonts/Arial Narrow" --font-path "$(dirname "$presentation_font_path")" --root "$repo_root" "$source" "$output"
+  typst compile --input "table-rule-stem-ratio=$rule_stem_ratio" --input "earist-logo-optical-offset-pt=$earist_logo_offset_pt" --input "psme-logo-optical-offset-pt=$psme_logo_offset_pt" --font-path "$repo_root/fonts/Arial Narrow" --root "$repo_root" "$source" "$output"
   test -s "$output"
   echo "Compiled: $output"
   echo "::endgroup::"
