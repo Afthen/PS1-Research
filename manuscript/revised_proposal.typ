@@ -689,7 +689,7 @@ The following is an indicative, relative 12-week implementation sequence for pla
   stroke: none,
   column-gutter: table-default-column-gutter,
   row-gutter: table-default-row-gutter,
-  inset: (x: 0pt, y: 0pt),
+  inset: (x: zero-inset, y: zero-inset),
   align: left,
   table.header([*Period*], [*Planned work package*], [*Output / completion gate*]),
   [Week 1], [Finalize the host-specific test scope under the written access/service agreement; confirm available apparatus, utilities, supervision, operating envelope, and itemized cost.], [Confirmed host-specific test plan and cost baseline within the approved ceiling.],
