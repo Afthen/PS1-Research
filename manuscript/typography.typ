@@ -9,7 +9,6 @@
 
 #let table-default-column-gutter = 1em
 #let table-default-row-gutter = 0.5em
-#let table-header-vertical-inset = 0.5em
 #let table-data-vertical-inset = 0.25em
 #let table-paragraph-leading = 0.5em
 #let table-paragraph-spacing = 0.5em
@@ -36,10 +35,11 @@
   let final-row-index = row-count - 1
   let cap-height = measure({ set text(top-edge: "bounds", bottom-edge: "bounds"); [M] }).height
   let rule-stroke = cap-height * float(sys.inputs.at("table-rule-stem-ratio"))
+  let header-vertical-inset = cap-height * 2
   let horizontal-inset = column-gutter / 2
 
   let header-row = header-cells.map(cell => table.cell(
-    inset: (x: horizontal-inset, top: table-header-vertical-inset, bottom: table-header-vertical-inset),
+    inset: (x: horizontal-inset, top: header-vertical-inset, bottom: header-vertical-inset),
   )[#text(weight: "bold")[#cell]])
   let data-cells = data.map(cell => table.cell(
     inset: (x: horizontal-inset, y: table-data-vertical-inset),
