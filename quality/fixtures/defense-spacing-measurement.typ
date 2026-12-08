@@ -11,9 +11,9 @@
 #let line = text(size: 13pt)[The next line uses the same body role and paragraph leading.]
 
 #context {
-  let k = measure(grid(columns: (auto,), [#kicker]))
-  let t = measure(grid(columns: (auto,), [#title]))
-  let d = measure(grid(columns: (auto,), [#detail]))
+  let k = measure(grid(columns: (measure-width,), [#par[#kicker]]))
+  let t = measure(grid(columns: (measure-width,), [#par[#title]]))
+  let d = measure(grid(columns: (measure-width,), [#par[#detail]]))
   let l = measure(block(width: measure-width)[#par[#line]])
   let kt = measure(stack(dir: ttb, spacing: 25pt, grid(columns: (auto,), [#kicker]), grid(columns: (auto,), [#title])))
   let td = measure(stack(dir: ttb, spacing: 4.5pt, grid(columns: (auto,), [#title]), grid(columns: (auto,), [#detail])))
