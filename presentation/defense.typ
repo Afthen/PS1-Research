@@ -231,9 +231,7 @@
     #panel("SYSTEM RESPONSE", "Output is coupled", "Atomization and combustion affect heat transfer to the boiler, steam expansion and ultimately mechanical shaft output.")
   ],
 )
-#v(spacing.large)
-#rule()
-#v(spacing.large)
+#rule-element()
 #align(center)[
   #text(size: type-scale.card-title, weight: "bold")[Does atomizer-inlet WCO temperature change shaft-power performance?]
   #v(spacing.standard)
@@ -264,9 +262,7 @@
     #small("Facility access, equipment, calibration, costs and regulatory approvals remain to be verified.")
   ],
 )
-#v(spacing.standard)
-#rule()
-#v(spacing.standard)
+#rule-element()
 #align(center)[#text(size: type-scale.supporting, weight: "bold")[No fabrication, pressure testing or firing before qualified review, applicable approvals, inspection and approved commissioning.]]
 ], "03", "IMAN")
 #pagebreak()
@@ -285,9 +281,7 @@
     #panel("MECHANICAL OUTPUT", "Steam expanders", "Steam-engine and expander precedents support the use of a mechanical load and torque/speed measurement to characterize shaft output.")
   ],
 )
-#v(spacing.standard)
-#rule()
-#v(spacing.compact)
+#rule-element()
 #small("The review includes experimental studies, method precedents, patents and standards. These source types are not interchangeable; patent disclosures do not prove tested performance.")
 ], "04", "NEIL")
 #pagebreak()
@@ -309,9 +303,7 @@
   [#align(center)[ #text(size: type-scale.symbol, weight: "bold")[←]]],
   flow-stage("Combustion", "Heat release"),
 )
-#v(spacing.large)
-#rule()
-#v(spacing.standard)
+#rule-element()
 #align(center)[#text(size: type-scale.supporting)[The study tests the system-level response while holding the other declared operating conditions as consistent as practicable.]]
 ], "05", "NEIL")
 #pagebreak()
@@ -334,9 +326,7 @@
     #text(size: type-scale.supporting)[With synchronized all-input energy accounting]
   ],
 )
-#v(spacing.large)
-#rule()
-#v(spacing.standard)
+#rule-element()
 #align(center)[#text(size: type-scale.supporting, weight: "bold")[No claim that the architecture, WCO preheating or individual components are new.]]
 #v(spacing.micro)
 #align(center)[#small("Contribution is limited to one characterized batch, the selected apparatus and the tested safe operating range.")]
@@ -365,9 +355,7 @@
     #panel("DESIGN STATUS", "Selection remains conditional", "The small reciprocating steam engine is a candidate; an impulse turbine is an alternative. Ratings, pressure, flow and setpoints depend on verified equipment, facility capability, calculations and qualified review.")
   ],
 )
-#v(spacing.standard)
-#rule()
-#v(spacing.compact)
+#rule-element()
 #align(center)[#small("The system is a proposal. No component is represented as procured, fabricated, commissioned or safety-approved.")]
 ], "08", "ERNEST")
 #pagebreak()
@@ -392,9 +380,7 @@
     #panel("POWER", "Synchronized product", "Calculate power from synchronized torque and angular-speed samples over the accepted interval.")
   ],
 )
-#v(spacing.standard)
-#rule()
-#v(spacing.compact)
+#rule-element()
 #align(center)[#small("Useful output is mechanical shaft power—not inferred steam power and not generator-terminal electricity.")]
 ], "09", "ERNEST")
 #pagebreak()
@@ -418,9 +404,7 @@
     #align(center)[ #text(size: type-scale.card-title, weight: "bold")[T3] #v(spacing.micro) #small("Higher feasible level")]
   ],
 )
-#v(spacing.large)
-#rule()
-#v(spacing.standard)
+#rule-element()
 #two-col(
   [
     #kicker("HOLD CONSISTENT")
@@ -452,9 +436,7 @@
     #body("Measure fuel mass flow at the relevant delivery plane; pump speed is not mass flow.\n\nSynchronize torque, speed, fuel input and auxiliary inputs over the same accepted interval.\n\nA new independent run requires a separate startup–steady-state–shutdown cycle. Multiple time samples within one run are not independent replicates.")
   ],
 )
-#v(spacing.standard)
-#rule()
-#v(spacing.standard)
+#rule-element()
 #align(center)[#text(size: type-scale.supporting, weight: "bold")[Calibration, repeatability, uncertainty and deviations must be documented before interpreting differences.]]
 ], "11", "MALGAPO")
 #pagebreak()
@@ -483,9 +465,7 @@
     #body("System-input-to-shaft efficiency at synchronized operating conditions.")
   ],
 )
-#v(spacing.standard)
-#rule()
-#v(spacing.compact)
+#rule-element()
 #align(center)[#text(size: type-scale.body, weight: "bold")[One characterized batch · one controlled temperature variable · measured mechanical output]]
 #v(spacing.large)
 #align(center)[#text(size: type-scale.body, weight: "bold")[Thank you. We welcome your questions.]]
