@@ -413,7 +413,7 @@ The following inventory records every numeric token on each non-comment source l
 | `manuscript/typography.typ` | 24 | `0` | Named layout/design token | Typst structural index, count, or geometry expression. | `let header = positional.at(0)` |
 | `manuscript/typography.typ` | 25 | `1` | Named layout/design token | Typst structural index, count, or geometry expression. | `let data = positional.slice(1)` |
 | `manuscript/typography.typ` | 26 | `0` | Structural or inline layout value | Typst structural index, count, or geometry expression. | `assert(calc.rem(data.len(), column-count) == 0, message: "Measured table data cells must form complete rows.")` |
-| `manuscript/typography.typ` | 32 | `2, 1fr, 1fr, 1fr, 1fr, 1fr` | Structural or inline layout value | FR allocation retained as permitted. | `if column-count == 2 { (1fr, 1fr) } else { (1fr, 1fr, 1fr) }` |
+| `manuscript/typography.typ` | 32 | `2, 1fr, 1fr, 1fr, 1fr, 1fr` | Structural or inline layout value | Typst structural index, count, or geometry expression. | `if column-count == 2 { (1fr, 1fr) } else { (1fr, 1fr, 1fr) }` |
 | `manuscript/typography.typ` | 38 | `2` | Named layout/design token | Typst structural index, count, or geometry expression. | `let header-vertical-inset = cap-height * 2` |
 | `manuscript/typography.typ` | 39 | `2` | Named layout/design token | Typst structural index, count, or geometry expression. | `let horizontal-inset = column-gutter / 2` |
 | `manuscript/typography.typ` | 43 | `0` | Named layout/design token | Typst structural index, count, or geometry expression. | `let first-data-row = data.slice(0, column-count).map(cell => table.cell(` |
