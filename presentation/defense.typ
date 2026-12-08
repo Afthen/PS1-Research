@@ -143,7 +143,14 @@
 )
 #let flow-turn() = [
   #v(spacing.flow-turn-top)
-  #align(right)[ #text(size: type-scale.symbol, weight: "bold")[↓]]
+  // The turn belongs to the third stage column, not the page's right edge.
+  #grid(
+    columns: (1fr, 1fr, 1fr),
+    gutter: spacing.columns,
+    [],
+    [],
+    align(center)[#text(size: type-scale.symbol, weight: "bold")[↓]],
+  )
   #v(spacing.flow-turn-bottom)
 ]
 
