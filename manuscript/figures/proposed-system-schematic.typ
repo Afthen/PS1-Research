@@ -115,9 +115,13 @@
     stroke: stroke-width,
   )[
     #v(boundary-top-gap(compact))
-    #text(size: panel-title-size, weight: "bold")[DECLARED SYSTEM BOUNDARY]
+    #block(width: 100%)[
+      #text(size: panel-title-size, weight: "bold")[DECLARED SYSTEM BOUNDARY]
+    ]
     #v(boundary-title-gap(compact))
-    #align(center)[#text(size: stage-title-size, weight: "bold")[PROPOSED PROCESS SEQUENCE]]
+    #block(width: 100%)[
+      #align(center)[#text(size: stage-title-size, weight: "bold")[PROPOSED PROCESS SEQUENCE]]
+    ]
     #v(boundary-title-gap(compact))
 
     #grid(
