@@ -262,10 +262,14 @@ def validate_coursework_text_sizes(paths: list[Path]) -> None:
         raise SystemExit("Shared coursework typography contract must define coursework-font-size = 12pt.")
     for path in paths:
         source = path.read_text(encoding="utf-8")
-        if '#import "../../manuscript/typography.typ": *' not in source:
-            raise SystemExit(f"{path.name} does not import the shared typography and table contract.")
-        if "coursework-font-size" not in source:
-            raise SystemExit(f"{path.name} does not use the shared coursework font-size token.")
+        if path.name == "activity-1-gantt.typ":
+            if "#let gantt-body-font-size = 12pt" not in source:
+                raise SystemExit("The standalone Gantt template must retain its named 12 pt body-font token.")
+        else:
+            if '#import "../../manuscript/typography.typ": *' not in source:
+                raise SystemExit(f"{path.name} does not import the shared typography and table contract.")
+            if "coursework-font-size" not in source:
+                raise SystemExit(f"{path.name} does not use the shared coursework font-size token.")
         declared = set(re.findall(r"\bsize\s*:\s*([0-9]+(?:\.[0-9]+)?pt)\b", source))
         unexpected = sorted(declared - {"12pt"})
         if unexpected:
