@@ -380,7 +380,7 @@ def main() -> None:
     title_content_end = cover_source.find("\n  ]", title_content_start) if title_content_start >= 0 else -1
     if min(title_block_start, title_style_end, paragraph_style_end, title_content_start, title_content_end) < 0:
         raise SystemExit("Could not derive the project title from the manuscript's paragraph-block cover title.")
-    cover_blocks.append(("hyphenate: false", cover_source[title_content_start:title_content_end].strip()))
+    cover_blocks.insert(0, ("hyphenate: false", cover_source[title_content_start:title_content_end].strip()))
     if len(cover_blocks) < 10:
         raise SystemExit(f"Manuscript cover extraction found only {len(cover_blocks)} text blocks.")
 
