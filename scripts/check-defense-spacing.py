@@ -14,8 +14,10 @@ from pathlib import Path
 from PIL import Image
 import fitz
 
-DPI = 600
+DPI = 300
 SCALE = DPI / 72
+RULE_DPI = 600
+RULE_SCALE = RULE_DPI / 72
 INK_THRESHOLD = 80
 
 
@@ -56,9 +58,9 @@ def find(lines: list[Line], prefix: str) -> Line:
     return line
 
 
-def pixel_bands(image: Image.Image, x0_pt: float, x1_pt: float, y0_px: int, y1_px: int) -> list[tuple[int, int]]:
-    x0 = max(0, int(x0_pt * SCALE))
-    x1 = min(image.width, int(x1_pt * SCALE) + 1)
+def pixel_bands(image: Image.Image, x0_pt: float, x1_pt: float, y0_px: int, y1_px: int, scale: float = SCALE) -> list[tuple[int, int]]:
+    x0 = max(0, int(x0_pt * scale))
+    x1 = min(image.width, int(x1_pt * scale) + 1)
     crop = image.crop((x0, y0_px, x1, y1_px)).convert("L")
     active = [
         y for y in range(crop.height)
@@ -213,11 +215,11 @@ def check_slide_six_content(pdf: Path) -> None:
     print("Slide 6 content audit: all five prior-work areas, study measurement, and both scope caveats retained.")
 
 
-def check_rule_element_gap(pdf: Path, image: Image.Image) -> None:
+def check_rule_element_gap(pdf: Path, image: Image.Image, scale: float = SCALE) -> None:
     # Find the actual full-width divider stroke, then measure the nearest text
     # glyph above and below it. Decorative panel borders are not glyph targets.
-    x0, x1 = int(45 * SCALE), int(1107 * SCALE)
-    y_start, y_end = int(150 * SCALE), min(image.height, int(1100 * SCALE))
+    x0, x1 = int(45 * scale), int(1107 * scale)
+    y_start, y_end = int(150 * scale), min(image.height, int(1100 * scale))
     candidates = []
     for y in range(y_start, y_end):
         run = longest = 0
@@ -237,14 +239,14 @@ def check_rule_element_gap(pdf: Path, image: Image.Image) -> None:
     rule_group = max(groups, key=lambda group: (max(item[1] for item in group), len(group)))
     rule_top, rule_bottom = rule_group[0][0], rule_group[-1][0]
 
-    text_bands = [(line, line_ink_band(image, line)) for line in page_lines(pdf, 2)]
+    text_bands = [(line, line_ink_band(image, line, scale)) for line in page_lines(pdf, 2)]
     above = [(line, band) for line, band in text_bands if band[1] < rule_top]
     below = [(line, band) for line, band in text_bands if band[0] > rule_bottom]
     require(above and below, "slide 2 divider must have text glyphs on both sides")
     above_line, above_band = max(above, key=lambda item: item[1][1])
     below_line, below_band = min(below, key=lambda item: item[1][0])
-    upper_gap = (rule_top - above_band[1] - 1) / SCALE
-    lower_gap = (below_band[0] - rule_bottom - 1) / SCALE
+    upper_gap = (rule_top - above_band[1] - 1) / scale
+    lower_gap = (below_band[0] - rule_bottom - 1) / scale
     print(f"Divider row band: {rule_top}–{rule_bottom}px; nearest upper glyph={above_line.text!r} {above_band}; lower glyph={below_line.text!r} {below_band}")
     print(f"Divider element: upper visible clearance={upper_gap:.2f} pt; lower visible clearance={lower_gap:.2f} pt")
     require(abs(upper_gap - 13.0) <= 0.5, f"divider upper visible clearance {upper_gap:.2f} pt is not 13 ± 0.5 pt")
@@ -260,12 +262,12 @@ def next_line_in_column(lines: list[Line], current: Line) -> Line:
     return min(candidates, key=lambda item: item.y0)
 
 
-def line_ink_band(image: Image.Image, line: Line) -> tuple[int, int]:
+def line_ink_band(image: Image.Image, line: Line, scale: float = SCALE) -> tuple[int, int]:
     # PDF line boxes can overlap vertically; identify the raster band nearest
     # the text line's PDF-box center rather than treating its box as glyph ink.
-    bands = pixel_bands(image, line.x0 - 2, line.x1 + 2, 0, image.height)
+    bands = pixel_bands(image, line.x0 - 2, line.x1 + 2, 0, image.height, scale)
     require(bool(bands), f"no raster glyph bands found for {line.text!r}")
-    target = (line.y0 + line.y1) * SCALE / 2
+    target = (line.y0 + line.y1) * scale / 2
     band = min(bands, key=lambda item: abs((item[0] + item[1]) / 2 - target))
     print(f"Glyph line {line.text!r}: PDF box=({line.y0:.2f}, {line.y1:.2f}) pt; selected raster band={band}")
     return band
@@ -296,10 +298,10 @@ def main() -> None:
 
         slide2_prefix = str(Path(temp) / "slide2")
         subprocess.run(
-            ["pdftoppm", "-f", "2", "-l", "2", "-png", "-r", str(DPI), str(pdf), slide2_prefix],
+            ["pdftoppm", "-f", "2", "-l", "2", "-png", "-r", str(RULE_DPI), str(pdf), slide2_prefix],
             check=True, capture_output=True,
         )
-        check_rule_element_gap(pdf, Image.open(f"{slide2_prefix}-02.png").convert("L"))
+        check_rule_element_gap(pdf, Image.open(f"{slide2_prefix}-02.png").convert("L"), RULE_SCALE)
         prefix = str(Path(temp) / "slide")
         subprocess.run(
             ["pdftoppm", "-f", "4", "-l", "5", "-png", "-r", str(DPI), str(pdf), prefix],
