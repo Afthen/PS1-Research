@@ -4,6 +4,21 @@ set -euo pipefail
 
 repo_root="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 
+# Check source tooling and the committed numeric inventory before compiling.
+python3 - "$repo_root" <<'PY'
+from pathlib import Path
+import sys
+root = Path(sys.argv[1])
+for relative in (
+    "scripts/check-typography.py",
+    "scripts/generate-coursework.py",
+    "scripts/audit-typst-numeric-literals.py",
+):
+    source = root / relative
+    compile(source.read_text(encoding="utf-8"), str(source), "exec")
+PY
+python3 "$repo_root/scripts/audit-typst-numeric-literals.py" --check "$repo_root/docs/typst-numeric-literal-audit.md"
+
 output_root="${TYPST_OUTPUT_DIR:-${RUNNER_TEMP:-${TMPDIR:-/tmp}}/ps1-research-typst}"
 
 # Temporarily regenerate and export the categorized numeric-literal inventory for review.
