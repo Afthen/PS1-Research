@@ -1,6 +1,6 @@
 # Typst numeric-literal audit
 
-**Scope:** the manuscript, its imported Typst/layout modules, the standalone coursework Gantt template, and the defense presentation. Adversarial fixtures and generated PDFs are excluded from the literal inventory.
+**Scope:** the manuscript, its imported Typst/layout modules, the standalone coursework Gantt template, and the current defense presentation. Adversarial fixtures and generated PDFs are excluded from the literal inventory.
 
 **Baseline:** the audit is generated from the candidate source tree rebased on the current `main` revision. It classifies numeric occurrences by source context; it does not infer physical correctness from a literal alone.
 
