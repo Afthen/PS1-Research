@@ -26,6 +26,7 @@ on:
       - 'coursework/**'
       - 'scripts/check-typst.sh'
       - 'scripts/check-typography.py'
+      - 'scripts/check-defense-spacing.py'
       - 'scripts/generate-coursework.py'
       - 'scripts/render-preview-readme.sh'
       - '.github/workflows/typst.yml'
