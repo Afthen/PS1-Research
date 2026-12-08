@@ -14,7 +14,7 @@
 
 #import "../research/research-contract.typ": feedstock_scope, independent_variable, primary_outcome, secondary_outcome, independent_variable_label, primary_outcome_label, secondary_outcome_label, input_boundary, no_generator_scope, budget_ceiling, base_case_target, expander_candidate, expander_alternative
 #import "../manuscript/figures/proposed-system-schematic.typ": proposed-system-schematic
-#import "semantic-layout.typ": previous-fibonacci, semantic-object, semantic-text-object, semantic-container, rule-object
+#import "semantic-layout.typ": fibonacci-roles, previous-fibonacci, semantic-object, semantic-text-object, semantic-container, rule-object
 
 #set page(
   width: page-geometry.width,
@@ -33,14 +33,14 @@
 )
 #let type-scale = (
   // Restore the preceding Fibonacci hierarchy for presentation-scale legibility.
-  hero: 55pt,
-  title: 21pt,
-  card-title: 21pt,
-  body: 13pt,
-  supporting: 13pt,
-  kicker: 8pt,
-  metadata: 8pt,
-  symbol: 13pt,
+  hero: fibonacci-roles.hero.size,
+  title: fibonacci-roles.title.size,
+  card-title: fibonacci-roles.title.size,
+  body: fibonacci-roles.body.size,
+  supporting: fibonacci-roles.body.size,
+  kicker: fibonacci-roles.metadata.size,
+  metadata: fibonacci-roles.metadata.size,
+  symbol: fibonacci-roles.body.size,
 )
 // Match the manuscript's owner-supplied Arial Narrow text face. Keep equations
 // in New Computer Modern Math so changing the prose face does not alter math.
