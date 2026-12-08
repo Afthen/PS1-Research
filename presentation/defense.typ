@@ -79,6 +79,10 @@
 #let faint = palette.faint
 #let kicker(value) = text(size: type-scale.kicker, weight: "bold", fill: palette.muted)[#value]
 #let slide-title(value) = text(size: type-scale.title, weight: "bold", fill: ink)[#value]
+#let hero-line(value) = context {
+  let glyph = text(size: type-scale.hero, weight: "bold", fill: ink, top-edge: "bounds", bottom-edge: "bounds")[#value]
+  block(width: 100%, height: measure(glyph).height)[#align(center)[#glyph]]
+}
 #let card-title(value) = text(size: type-scale.card-title, weight: "bold", fill: ink)[#value]
 #let paragraph-stack(value, size, color) = {
   let parts = value.split("\n\n")
@@ -205,8 +209,8 @@
   #stack(
     dir: ttb,
     spacing: spacing.hero-line-gap,
-    block(width: 100%, height: type-scale.hero * 1.3)[#align(center)[#text(size: type-scale.hero, weight: "bold", fill: ink)[From waste cooking oil]]],
-    block(width: 100%, height: type-scale.hero * 1.3)[#align(center)[#text(size: type-scale.hero, weight: "bold", fill: ink)[to measured shaft power]]],
+    hero-line("From waste cooking oil"),
+    hero-line("to measured shaft power"),
   )
   #v(spacing.large)
   #rule()
