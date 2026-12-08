@@ -15,14 +15,33 @@
 #set par(leading: 0.98em, spacing: 0.3em)
 #set heading(numbering: none)
 
-#let ink = rgb("#FFFFFF")
-#let muted = rgb("#858585")
-#let faint = rgb("#BDBDBD")
-#let kicker(value) = text(size: 9pt, weight: "bold", fill: muted)[#value]
-#let slide-title(value) = text(size: 30pt, weight: "bold", fill: ink)[#value]
-#let card-title(value) = text(size: 17pt, weight: "bold", fill: ink)[#value]
-#let body(value) = text(size: 13pt, fill: ink)[#value]
-#let small(value) = text(size: 10.5pt, fill: faint)[#value]
+// Design tokens: change the visual system here, not slide-by-slide geometry.
+#let palette = (
+  ink: rgb("#FFFFFF"),
+  muted: rgb("#858585"),
+  faint: rgb("#BDBDBD"),
+)
+#let type = (
+  title: 30pt,
+  card-title: 17pt,
+  body: 13pt,
+  supporting: 10.5pt,
+  kicker: 9pt,
+)
+#let spacing = (
+  page-title: 18pt,
+  panel-label: 14pt,
+  panel-title: 10pt,
+  columns: 18pt,
+  flow: 10pt,
+  section-bottom: 1fr,
+)
+#let ink = palette.ink
+#let kicker(value) = text(size: type.kicker, weight: "bold", fill: palette.muted)[#value]
+#let slide-title(value) = text(size: type.title, weight: "bold", fill: ink)[#value]
+#let card-title(value) = text(size: type.card-title, weight: "bold", fill: ink)[#value]
+#let body(value) = text(size: type.body, fill: ink)[#value]
+#let small(value) = text(size: type.supporting, fill: palette.faint)[#value]
 #let rule() = line(length: 100%, stroke: 0.8pt + muted)
 #let foot(n, speaker) = [
   #v(1fr)
@@ -37,17 +56,39 @@
 ]
 #let head(section, title) = [
   #kicker(section)
-  #v(18pt)
+  #v(spacing.page-title)
   #slide-title(title)
-  #v(1fr)
+  #v(spacing.section-bottom)
 ]
 #let panel(label, title, detail) = [
   #kicker(label)
-  #v(14pt)
+  #v(spacing.panel-label)
   #card-title(title)
-  #v(10pt)
+  #v(spacing.panel-title)
   #body(detail)
 ]
+
+#let two-col(left, right, columns: (1fr, 1fr)) = grid(
+  columns: columns,
+  gutter: spacing.columns,
+  left,
+  right,
+)
+#let three-col(left, middle, right) = grid(
+  columns: (1fr, 1fr, 1fr),
+  gutter: spacing.columns,
+  left,
+  middle,
+  right,
+)
+#let flow-row(left, left-arrow, middle, right-arrow, right) = grid(
+  columns: (1fr, auto, 1fr, auto, 1fr),
+  gutter: spacing.flow,
+  left,
+  left-arrow,
+  middle,
+  right-arrow,
+)
 
 // 01 — 0:15 — IMAN
 #align(center)[
@@ -67,9 +108,7 @@
 
 // 02 — 1:00 — IMAN
 #head("01  /  PROBLEM & ENGINEERING RATIONALE", "The fuel condition affects the whole conversion chain.")
-#grid(
-  columns: (1fr, 1fr, 1fr),
-  gutter: 18pt,
+#three-col(
   [
     #panel("FEEDSTOCK", "Variable WCO", "Used cooking oil can vary in viscosity, density, moisture and residual solids. Its actual batch properties must be characterized.")
   ],
@@ -93,9 +132,8 @@
 
 // 03 — 1:15 — IMAN
 #head("02  /  OBJECTIVES & BOUNDARIES", "A focused question, not a broad fuel comparison.")
-#grid(
+#two-col(
   columns: (1.05fr, 0.95fr),
-  gutter: 18pt,
   [
     #kicker("WHAT THE STUDY WILL DETERMINE")
     #v(10pt)
@@ -124,9 +162,7 @@
 
 // 04 — 0:55 — NEIL
 #head("03  /  LITERATURE SYNTHESIS", "The building blocks already exist in prior research.")
-#grid(
-  columns: (1fr, 1fr),
-  gutter: 18pt,
+#two-col(
   [
     #panel("FUEL & COMBUSTION", "WCO properties and preheating", "Studies address waste-oil variability, fuel conditioning, preheating, viscosity and combustion behavior. These establish why feedstock characterization and controlled delivery matter.")
     #v(18pt)
@@ -147,9 +183,7 @@
 
 // 05 — 0:55 — NEIL
 #head("04  /  THEORETICAL & CONCEPTUAL LOGIC", "Trace the effect from fuel temperature to shaft output.")
-#grid(
-  columns: (1fr, auto, 1fr, auto, 1fr),
-  gutter: 10pt,
+#flow-row(
   [
     #align(center)[#card-title("WCO temperature") #v(8pt) #small("Measured before atomizer")]
   ],
@@ -163,9 +197,7 @@
   ],
 )
 #grid(columns: (1fr, 1fr, 1fr), gutter: 18pt, [], [], [#align(center)[#block(above: 26pt, below: 26pt)[#text(size: 24pt, weight: "bold")[↓]]]])
-#grid(
-  columns: (1fr, auto, 1fr, auto, 1fr),
-  gutter: 10pt,
+#flow-row(
   [
     #align(center)[#card-title("Shaft output") #v(8pt) #small("Torque × speed")]
   ],
@@ -187,9 +219,7 @@
 
 // 06 — 0:40 — NEIL
 #head("05  /  BOUNDED RESEARCH GAP", "The contribution is the controlled measurement.")
-#grid(
-  columns: (1fr, 1fr),
-  gutter: 18pt,
+#two-col(
   [
     #kicker("ALREADY COVERED")
     #v(10pt)
@@ -216,9 +246,7 @@
 
 // 07 — 0:55 — ERNEST
 #head("06  /  PROPOSED SYSTEM", "Follow the energy from the feedstock to the brake.")
-#grid(
-  columns: (1fr, 1fr, 1fr),
-  gutter: 18pt,
+#three-col(
   [
     #panel("01", "WCO storage", "One traceable, characterized batch")
     #v(15pt)
@@ -246,9 +274,7 @@
 
 // 08 — 0:55 — ERNEST
 #head("07  /  ENGINEERING BASIS", "Each stage has to match the next stage.")
-#grid(
-  columns: (1fr, 1fr),
-  gutter: 18pt,
+#two-col(
   [
     #panel("FUEL SIDE", "Condition and atomize", "Measured WCO properties guide filtration, heating, pump and atomizer selection. Temperature affects density and viscosity, so volumetric settings alone cannot establish equal fuel mass flow.")
     #v(18pt)
@@ -276,9 +302,7 @@
   #text(size: 18pt)[$omega = (2 pi N) / 60$]
 ]
 #v(16pt)
-#grid(
-  columns: (1fr, 1fr, 1fr),
-  gutter: 18pt,
+#three-col(
   [
     #panel("TORQUE", "Mechanical moment", "Measure force at a verified perpendicular arm, or use a calibrated torque transducer.")
   ],
@@ -304,9 +328,7 @@
   #text(size: 24pt, weight: "bold")[#independent_variable]
 ]
 #v(18pt)
-#grid(
-  columns: (1fr, 1fr, 1fr),
-  gutter: 18pt,
+#three-col(
   [
     #align(center)[#text(size: 26pt, weight: "bold")[T1] #v(5pt) #small("Lower feasible level")]
   ],
@@ -320,9 +342,7 @@
 #v(18pt)
 #rule()
 #v(14pt)
-#grid(
-  columns: (1fr, 1fr),
-  gutter: 18pt,
+#two-col(
   [
     #kicker("HOLD CONSISTENT")
     #v(8pt)
@@ -341,9 +361,7 @@
 
 // 11 — 0:55 — MALGAPO
 #head("10  /  TEST SEQUENCE & DATA QUALITY", "A valid comparison depends on valid measurements.")
-#grid(
-  columns: (1fr, 1fr),
-  gutter: 18pt,
+#two-col(
   [
     #kicker("PROPOSED RUN")
     #v(9pt)
@@ -370,9 +388,7 @@
   #text(size: 12pt)[Fuel energy + auxiliary electrical real power + external thermal input]
 ]
 #v(18pt)
-#grid(
-  columns: (1fr, 1fr),
-  gutter: 18pt,
+#two-col(
   [
     #kicker("PRIMARY OUTCOME")
     #v(14pt)
