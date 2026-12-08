@@ -4,6 +4,7 @@
 //
 // Border weight and text clearance derive from the active typeface's measured
 // narrow l/I stem and the actual cap height of each panel's heading size.
+#import "/manuscript/typography.typ": zero-spacing, no-first-line-indent
 
 #let stage-title-size = 11pt
 #let stage-detail-size = 9pt
@@ -117,7 +118,7 @@
   }).height + stroke-width
 
   set text(font: "Arial", size: panel-detail-size, lang: "en")
-  set par(justify: false, leading: figure-leading, spacing: 0pt, first-line-indent: 0pt)
+  set par(justify: false, leading: figure-leading, spacing: zero-spacing, first-line-indent: no-first-line-indent)
 
   block(
     width: 100%,
