@@ -260,7 +260,7 @@ def validate_coursework_text_sizes(paths: list[Path]) -> None:
         source = path.read_text(encoding="utf-8")
         if '#import "/manuscript/typography.typ": *' not in source:
             raise SystemExit(f"{path.name} does not import the shared Typst typography contract.")
-        declared = sorted(set(re.findall(r"\\bsize\\s*:\\s*([0-9]+(?:\\.[0-9]+)?pt)\\b", source)))
+        declared = sorted(set(re.findall(r"\bsize\s*:\s*([0-9]+(?:\.[0-9]+)?pt)\b", source)))
         if declared:
             raise SystemExit(
                 f"{path.name} declares literal font sizes {declared}; use shared body-text-size or a named exception token."
