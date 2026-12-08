@@ -191,14 +191,14 @@
   [
     #kicker("ALREADY COVERED")
     #v(10pt)
-    #text(size: 16pt)[WCO preheating\nAtomization and spray\nWaste-oil combustion\nBoiler and steam systems\nExternal-combustion power concepts]
+    #body("WCO preheating\nAtomization and spray\nWaste-oil combustion\nBoiler and steam systems\nExternal-combustion power concepts")
   ],
   [
     #kicker("WHAT THIS STUDY WILL TEST")
     #v(10pt)
     #text(size: 21pt, weight: "bold")[Measured raw-WCO atomizer-inlet temperature]
     #v(8pt)
-    #text(size: 16pt)[↓\nDirect shaft-power-versus-load response]
+    #body("↓\nDirect shaft-power-versus-load response")
     #v(8pt)
     #text(size: 12pt)[With synchronized all-input energy accounting]
   ],
@@ -345,12 +345,12 @@
   [
     #kicker("PROPOSED RUN")
     #v(9pt)
-    #text(size: 14pt)[1. Characterize and prepare one batch.\n2. Validate the fuel circuit without ignition.\n3. Establish the approved treatment temperature.\n4. Operate through the same brake-load sequence.\n5. Record synchronized steady-state data.\n6. Shut down and return to documented starting conditions before the next independent run.]
+    #body("1. Characterize and prepare one batch.\n2. Validate the fuel circuit without ignition.\n3. Establish the approved treatment temperature.\n4. Operate through the same brake-load sequence.\n5. Record synchronized steady-state data.\n6. Shut down and return to documented starting conditions before the next independent run.")
   ],
   [
     #kicker("MEASUREMENT INTEGRITY")
     #v(9pt)
-    #text(size: 14pt)[Measure fuel mass flow at the relevant delivery plane; pump speed is not mass flow.\n\nSynchronize torque, speed, fuel input and auxiliary inputs over the same accepted interval.\n\nA new independent run requires a separate startup–steady-state–shutdown cycle. Multiple time samples within one run are not independent replicates.]
+    #body("Measure fuel mass flow at the relevant delivery plane; pump speed is not mass flow.\n\nSynchronize torque, speed, fuel input and auxiliary inputs over the same accepted interval.\n\nA new independent run requires a separate startup–steady-state–shutdown cycle. Multiple time samples within one run are not independent replicates.")
   ],
 )
 #v(17pt)
