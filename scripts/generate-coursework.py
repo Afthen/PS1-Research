@@ -143,7 +143,7 @@ def validate_coursework_text_sizes(paths: list[Path]) -> None:
     """
     for path in paths:
         source = path.read_text(encoding="utf-8")
-        declared = set(re.findall(r"\\bsize\\s*:\\s*([0-9]+(?:\\.[0-9]+)?pt)\\b", source))
+        declared = set(re.findall(r"\bsize\s*:\s*([0-9]+(?:\.[0-9]+)?pt)\b", source))
         unexpected = sorted(declared - {"12pt"})
         if unexpected:
             raise SystemExit(
