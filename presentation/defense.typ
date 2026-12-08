@@ -152,12 +152,12 @@
 #align(center)[
   #kicker("PROJECT STUDY 1  ·  9 DECEMBER 2026")
   #v(spacing.section)
-  #stack(
-    dir: ttb,
-    spacing: 8pt,
-    block(width: 100%)[#align(center)[#text(size: type-scale.hero, weight: "bold", fill: ink)[From waste cooking oil]]],
-    block(width: 100%)[#align(center)[#text(size: type-scale.hero, weight: "bold", fill: ink)[to measured shaft power]]],
-  )
+  #block[
+    // The 55 pt display face needs proportional leading; 8 pt would collide
+    // because Typst leading is the added baseline distance, not line height.
+    #set par(leading: 0.8em, spacing: 13pt)
+    #text(size: type-scale.hero, weight: "bold", fill: ink)[From waste cooking oil#linebreak()to measured shaft power]
+  ]
   #v(spacing.large)
   #rule()
   #v(spacing.large)
