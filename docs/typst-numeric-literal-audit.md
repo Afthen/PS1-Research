@@ -8,12 +8,12 @@
 
 | Category | Numeric occurrences |
 |---|---:|
-| Structural or inline layout value | 78 |
+| Structural or inline layout value | 75 |
 | Semantic/research content | 465 |
 | Permitted fractional track | 45 |
 | Formula, physical, statistical, or regulatory constant | 154 |
-| Named layout/design token | 117 |
-| **Total** | **859** |
+| Named layout/design token | 118 |
+| **Total** | **857** |
 
 ## Permitted fractional-track values
 
@@ -53,7 +53,6 @@ The following inventory records every numeric token on each non-comment source l
 | `manuscript/revised_proposal.typ` | 39 | `1` | Structural or inline layout value | Typst structural index, count, or geometry expression. | `#show heading.where(level: 1): set text(size: body-text-size, weight: "bold")` |
 | `manuscript/revised_proposal.typ` | 40 | `2` | Structural or inline layout value | Typst structural index, count, or geometry expression. | `#show heading.where(level: 2): set text(size: body-text-size, weight: "bold")` |
 | `manuscript/revised_proposal.typ` | 41 | `3` | Structural or inline layout value | Typst structural index, count, or geometry expression. | `#show heading.where(level: 3): set text(size: body-text-size, weight: "bold", style: "italic")` |
-| `manuscript/revised_proposal.typ` | 47 | `0pt, 0pt` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `inset: (x: 0pt, y: 0pt),` |
 | `manuscript/revised_proposal.typ` | 57 | `1` | Structural or inline layout value | Typst structural index, count, or geometry expression. | `#set enum(numbering: "1.", indent: list-indent, body-indent: list-body-indent)` |
 | `manuscript/revised_proposal.typ` | 73 | `100%` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `width: 100%,` |
 | `manuscript/revised_proposal.typ` | 81 | `1008` | Structural or inline layout value | Typst structural index, count, or geometry expression. | `masthead-line([#text(size: cover-masthead-font-size, weight: "bold")[Nagtahan, Sampaloc, Manila 1008]]),` |
@@ -62,12 +61,11 @@ The following inventory records every numeric token on each non-comment source l
 | `manuscript/revised_proposal.typ` | 95 | `100%, 2` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `#block(width: 100% - 2 * page-margin)[` |
 | `manuscript/revised_proposal.typ` | 97 | `1fr, 1fr` | Permitted fractional track | Explicitly retained under owner direction; allocation is recorded, not refactored. | `columns: (1fr, auto, 1fr),` |
 | `manuscript/revised_proposal.typ` | 110 | `100%` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `#block(width: 100%)[` |
-| `manuscript/revised_proposal.typ` | 112 | `0pt` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `#set par(justify: false, leading: cover-title-leading, spacing: 0pt, first-line-indent: no-first-line-indent)` |
 | `manuscript/revised_proposal.typ` | 116 | `1` | Structural or inline layout value | Typst structural index, count, or geometry expression. | `#text(size: body-text-size)[A Project Study 1 Proposal]` |
 | `manuscript/revised_proposal.typ` | 118 | `1` | Structural or inline layout value | Typst structural index, count, or geometry expression. | `#text(size: body-text-size)[In Partial Fulfillment of the Requirements for the Course Project Study 1]` |
 | `manuscript/revised_proposal.typ` | 141 | `2026` | Structural or inline layout value | Typst structural index, count, or geometry expression. | `#text(size: body-text-size)[December 2026]` |
 | `manuscript/revised_proposal.typ` | 146 | `1` | Semantic/research content | Year, identifier, count, measured/reported value, standard number, or other research content—not a layout parameter. | `#counter(page).update(1)` |
-| `manuscript/revised_proposal.typ` | 155 | `3` | Structural or inline layout value | Typst structural index, count, or geometry expression. | `#outline(title: [TABLE OF CONTENTS], depth: 3, indent: outline-indent)` |
+| `manuscript/revised_proposal.typ` | 155 | `3` | Structural or inline layout value | Typst structural index, count, or geometry expression. | `#outline(title: [#text(size: outline-text-size)[TABLE OF CONTENTS]], depth: 3, indent: outline-indent)` |
 | `manuscript/revised_proposal.typ` | 162 | `1, 1` | Structural or inline layout value | Typst structural index, count, or geometry expression. | `#set page(numbering: "1", footer: context align(center)[#text(size: body-text-size)[#counter(page).display("1")]])` |
 | `manuscript/revised_proposal.typ` | 163 | `1` | Semantic/research content | Year, identifier, count, measured/reported value, standard number, or other research content—not a layout parameter. | `#counter(page).update(1)` |
 | `manuscript/revised_proposal.typ` | 165 | `1` | Structural or inline layout value | Typst structural index, count, or geometry expression. | `#align(center)[#heading(level: 1, numbering: none)[CHAPTER I: THE PROBLEM AND ITS BACKGROUND]]` |
@@ -340,74 +338,75 @@ The following inventory records every numeric token on each non-comment source l
 | `manuscript/typography.typ` | 18 | `10pt` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let cover-masthead-font-size = 10pt` |
 | `manuscript/typography.typ` | 19 | `14pt` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let cover-masthead-line-height = 14pt` |
 | `manuscript/typography.typ` | 20 | `0pt` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let cover-masthead-stack-spacing = 0pt` |
-| `manuscript/typography.typ` | 21 | `0.6em` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let cover-logo-column-gutter = 0.6em` |
-| `manuscript/typography.typ` | 22 | `25mm` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let cover-title-gap = 25mm` |
-| `manuscript/typography.typ` | 23 | `16pt` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let cover-title-leading = 16pt` |
-| `manuscript/typography.typ` | 24 | `12mm` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let cover-subtitle-gap = 12mm` |
-| `manuscript/typography.typ` | 25 | `16mm` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let cover-submission-gap = 16mm` |
-| `manuscript/typography.typ` | 26 | `2mm` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let cover-label-gap = 2mm` |
-| `manuscript/typography.typ` | 27 | `8mm` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let cover-author-gap = 8mm` |
-| `manuscript/typography.typ` | 28 | `0.5em` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let cover-author-column-gutter = 0.5em` |
-| `manuscript/typography.typ` | 29 | `2pt` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let cover-author-row-gutter = 2pt` |
-| `manuscript/typography.typ` | 30 | `0.25em` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let cover-author-cell-inset = 0.25em` |
-| `manuscript/typography.typ` | 31 | `8pt` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let acknowledgment-heading-gap = 8pt` |
-| `manuscript/typography.typ` | 32 | `8pt` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let references-heading-gap = 8pt` |
-| `manuscript/typography.typ` | 33 | `10pt` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let outline-text-size = 10pt` |
-| `manuscript/typography.typ` | 34 | `1em` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let outline-indent = 1em` |
-| `manuscript/typography.typ` | 35 | `0.25em` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let definition-table-row-gutter = 0.25em` |
-| `manuscript/typography.typ` | 36 | `0.35em` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let definition-table-gap = 0.35em` |
-| `manuscript/typography.typ` | 37 | `0.5em` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let section-table-gap = 0.5em` |
-| `manuscript/typography.typ` | 38 | `0.5em` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let reference-leading = 0.5em` |
-| `manuscript/typography.typ` | 39 | `0.5em` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let reference-paragraph-spacing = 0.5em` |
-| `manuscript/typography.typ` | 40 | `2em` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let reference-hanging-indent = 2em` |
-| `manuscript/typography.typ` | 41 | `12pt` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let coursework-title-gap = 12pt` |
-| `manuscript/typography.typ` | 42 | `14pt` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let coursework-section-gap = 14pt` |
-| `manuscript/typography.typ` | 43 | `10pt` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let coursework-member-gap = 10pt` |
-| `manuscript/typography.typ` | 44 | `8pt` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let coursework-answer-gap = 8pt` |
-| `manuscript/typography.typ` | 45 | `7pt` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let schedule-bar-height = 7pt` |
-| `manuscript/typography.typ` | 46 | `2pt` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let schedule-bar-radius = 2pt` |
-| `manuscript/typography.typ` | 47 | `13mm` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let gantt-margin-x = 13mm` |
-| `manuscript/typography.typ` | 48 | `12mm` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let gantt-margin-y = 12mm` |
-| `manuscript/typography.typ` | 49 | `0.18em` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let gantt-leading = 0.18em` |
-| `manuscript/typography.typ` | 50 | `0.4em` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let gantt-paragraph-spacing = 0.4em` |
-| `manuscript/typography.typ` | 51 | `3pt` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let gantt-title-gap = 3pt` |
-| `manuscript/typography.typ` | 52 | `10pt` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let gantt-table-gap = 10pt` |
-| `manuscript/typography.typ` | 53 | `0.6em` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let gantt-column-gutter = 0.6em` |
-| `manuscript/typography.typ` | 54 | `0.9em` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let gantt-row-gutter = 0.9em` |
-| `manuscript/typography.typ` | 55 | `3pt` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let gantt-cell-inset-x = 3pt` |
-| `manuscript/typography.typ` | 56 | `5pt` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let gantt-cell-inset-y = 5pt` |
-| `manuscript/typography.typ` | 57 | `1em` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let gantt-header-top-inset = 1em` |
-| `manuscript/typography.typ` | 58 | `0pt` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let no-table-cell-inset = 0pt` |
-| `manuscript/typography.typ` | 65 | `1em` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let table-default-column-gutter = 1em` |
-| `manuscript/typography.typ` | 66 | `0.5em` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let table-default-row-gutter = 0.5em` |
-| `manuscript/typography.typ` | 67 | `0.25em` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let table-data-vertical-inset = 0.25em` |
-| `manuscript/typography.typ` | 68 | `0.5em` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let table-paragraph-leading = 0.5em` |
-| `manuscript/typography.typ` | 69 | `0.5em` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let table-paragraph-spacing = 0.5em` |
-| `manuscript/typography.typ` | 70 | `2` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let table-header-clearance-in-cap-heights = 2` |
-| `manuscript/typography.typ` | 73 | `3` | Structural or inline layout value | Typst structural index, count, or geometry expression. | `column-count: 3,` |
-| `manuscript/typography.typ` | 80 | `2, 3` | Structural or inline layout value | Typst structural index, count, or geometry expression. | `assert(column-count == 2 or column-count == 3, message: "Measured table supports two or three columns.")` |
-| `manuscript/typography.typ` | 82 | `1` | Structural or inline layout value | Typst structural index, count, or geometry expression. | `assert(positional.len() > 1, message: "Measured table requires a header and at least one data row.")` |
-| `manuscript/typography.typ` | 83 | `0` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `let header = positional.at(0)` |
-| `manuscript/typography.typ` | 84 | `1` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `let data = positional.slice(1)` |
-| `manuscript/typography.typ` | 85 | `0` | Structural or inline layout value | Typst structural index, count, or geometry expression. | `assert(calc.rem(data.len(), column-count) == 0, message: "Measured table data cells must form complete rows.")` |
-| `manuscript/typography.typ` | 91 | `2, 1fr, 1fr, 1fr, 1fr, 1fr` | Structural or inline layout value | Typst structural index, count, or geometry expression. | `if column-count == 2 { (1fr, 1fr) } else { (1fr, 1fr, 1fr) }` |
-| `manuscript/typography.typ` | 98 | `2` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `let horizontal-inset = column-gutter / 2` |
-| `manuscript/typography.typ` | 102 | `0` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `let first-data-row = data.slice(0, column-count).map(cell => table.cell(` |
-| `manuscript/typography.typ` | 113 | `0pt` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `first-line-indent: 0pt,` |
-| `manuscript/typography.typ` | 116 | `100%` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `let header-block = block(width: 100%, breakable: false)[` |
-| `manuscript/typography.typ` | 117 | `100%` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `#line(length: 100%, stroke: rule-stroke)` |
-| `manuscript/typography.typ` | 121 | `0pt` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `column-gutter: 0pt,` |
-| `manuscript/typography.typ` | 122 | `0pt` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `row-gutter: 0pt,` |
-| `manuscript/typography.typ` | 123 | `0pt` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `inset: 0pt,` |
-| `manuscript/typography.typ` | 127 | `100%` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `#line(length: 100%, stroke: rule-stroke)` |
-| `manuscript/typography.typ` | 132 | `0pt` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `column-gutter: 0pt,` |
-| `manuscript/typography.typ` | 133 | `0pt` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `row-gutter: 0pt,` |
-| `manuscript/typography.typ` | 134 | `0pt` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `inset: 0pt,` |
-| `manuscript/typography.typ` | 139 | `0` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `let continuation-block = if remaining-data.len() > 0 {` |
-| `manuscript/typography.typ` | 140 | `100%` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `v(row-gutter) + block(width: 100%, breakable: true)[` |
-| `manuscript/typography.typ` | 144 | `0pt` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `column-gutter: 0pt,` |
-| `manuscript/typography.typ` | 146 | `0pt` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `inset: 0pt,` |
-| `manuscript/typography.typ` | 154 | `100%` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `header-block + continuation-block + line(length: 100%, stroke: rule-stroke)` |
+| `manuscript/typography.typ` | 21 | `0pt` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let cover-title-paragraph-spacing = 0pt` |
+| `manuscript/typography.typ` | 22 | `0.6em` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let cover-logo-column-gutter = 0.6em` |
+| `manuscript/typography.typ` | 23 | `25mm` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let cover-title-gap = 25mm` |
+| `manuscript/typography.typ` | 24 | `16pt` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let cover-title-leading = 16pt` |
+| `manuscript/typography.typ` | 25 | `12mm` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let cover-subtitle-gap = 12mm` |
+| `manuscript/typography.typ` | 26 | `16mm` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let cover-submission-gap = 16mm` |
+| `manuscript/typography.typ` | 27 | `2mm` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let cover-label-gap = 2mm` |
+| `manuscript/typography.typ` | 28 | `8mm` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let cover-author-gap = 8mm` |
+| `manuscript/typography.typ` | 29 | `0.5em` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let cover-author-column-gutter = 0.5em` |
+| `manuscript/typography.typ` | 30 | `2pt` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let cover-author-row-gutter = 2pt` |
+| `manuscript/typography.typ` | 31 | `0.25em` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let cover-author-cell-inset = 0.25em` |
+| `manuscript/typography.typ` | 32 | `8pt` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let acknowledgment-heading-gap = 8pt` |
+| `manuscript/typography.typ` | 33 | `8pt` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let references-heading-gap = 8pt` |
+| `manuscript/typography.typ` | 34 | `10pt` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let outline-text-size = 10pt` |
+| `manuscript/typography.typ` | 35 | `1em` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let outline-indent = 1em` |
+| `manuscript/typography.typ` | 36 | `0.25em` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let definition-table-row-gutter = 0.25em` |
+| `manuscript/typography.typ` | 37 | `0.35em` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let definition-table-gap = 0.35em` |
+| `manuscript/typography.typ` | 38 | `0.5em` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let section-table-gap = 0.5em` |
+| `manuscript/typography.typ` | 39 | `0.5em` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let reference-leading = 0.5em` |
+| `manuscript/typography.typ` | 40 | `0.5em` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let reference-paragraph-spacing = 0.5em` |
+| `manuscript/typography.typ` | 41 | `2em` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let reference-hanging-indent = 2em` |
+| `manuscript/typography.typ` | 42 | `12pt` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let coursework-title-gap = 12pt` |
+| `manuscript/typography.typ` | 43 | `14pt` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let coursework-section-gap = 14pt` |
+| `manuscript/typography.typ` | 44 | `10pt` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let coursework-member-gap = 10pt` |
+| `manuscript/typography.typ` | 45 | `8pt` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let coursework-answer-gap = 8pt` |
+| `manuscript/typography.typ` | 46 | `7pt` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let schedule-bar-height = 7pt` |
+| `manuscript/typography.typ` | 47 | `2pt` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let schedule-bar-radius = 2pt` |
+| `manuscript/typography.typ` | 48 | `13mm` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let gantt-margin-x = 13mm` |
+| `manuscript/typography.typ` | 49 | `12mm` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let gantt-margin-y = 12mm` |
+| `manuscript/typography.typ` | 50 | `0.18em` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let gantt-leading = 0.18em` |
+| `manuscript/typography.typ` | 51 | `0.4em` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let gantt-paragraph-spacing = 0.4em` |
+| `manuscript/typography.typ` | 52 | `3pt` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let gantt-title-gap = 3pt` |
+| `manuscript/typography.typ` | 53 | `10pt` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let gantt-table-gap = 10pt` |
+| `manuscript/typography.typ` | 54 | `0.6em` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let gantt-column-gutter = 0.6em` |
+| `manuscript/typography.typ` | 55 | `0.9em` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let gantt-row-gutter = 0.9em` |
+| `manuscript/typography.typ` | 56 | `3pt` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let gantt-cell-inset-x = 3pt` |
+| `manuscript/typography.typ` | 57 | `5pt` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let gantt-cell-inset-y = 5pt` |
+| `manuscript/typography.typ` | 58 | `1em` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let gantt-header-top-inset = 1em` |
+| `manuscript/typography.typ` | 59 | `0pt` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let no-table-cell-inset = 0pt` |
+| `manuscript/typography.typ` | 66 | `1em` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let table-default-column-gutter = 1em` |
+| `manuscript/typography.typ` | 67 | `0.5em` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let table-default-row-gutter = 0.5em` |
+| `manuscript/typography.typ` | 68 | `0.25em` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let table-data-vertical-inset = 0.25em` |
+| `manuscript/typography.typ` | 69 | `0.5em` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let table-paragraph-leading = 0.5em` |
+| `manuscript/typography.typ` | 70 | `0.5em` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let table-paragraph-spacing = 0.5em` |
+| `manuscript/typography.typ` | 71 | `2` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let table-header-clearance-in-cap-heights = 2` |
+| `manuscript/typography.typ` | 74 | `3` | Structural or inline layout value | Typst structural index, count, or geometry expression. | `column-count: 3,` |
+| `manuscript/typography.typ` | 81 | `2, 3` | Structural or inline layout value | Typst structural index, count, or geometry expression. | `assert(column-count == 2 or column-count == 3, message: "Measured table supports two or three columns.")` |
+| `manuscript/typography.typ` | 83 | `1` | Structural or inline layout value | Typst structural index, count, or geometry expression. | `assert(positional.len() > 1, message: "Measured table requires a header and at least one data row.")` |
+| `manuscript/typography.typ` | 84 | `0` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `let header = positional.at(0)` |
+| `manuscript/typography.typ` | 85 | `1` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `let data = positional.slice(1)` |
+| `manuscript/typography.typ` | 86 | `0` | Structural or inline layout value | Typst structural index, count, or geometry expression. | `assert(calc.rem(data.len(), column-count) == 0, message: "Measured table data cells must form complete rows.")` |
+| `manuscript/typography.typ` | 92 | `2, 1fr, 1fr, 1fr, 1fr, 1fr` | Structural or inline layout value | Typst structural index, count, or geometry expression. | `if column-count == 2 { (1fr, 1fr) } else { (1fr, 1fr, 1fr) }` |
+| `manuscript/typography.typ` | 99 | `2` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `let horizontal-inset = column-gutter / 2` |
+| `manuscript/typography.typ` | 103 | `0` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `let first-data-row = data.slice(0, column-count).map(cell => table.cell(` |
+| `manuscript/typography.typ` | 114 | `0pt` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `first-line-indent: 0pt,` |
+| `manuscript/typography.typ` | 117 | `100%` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `let header-block = block(width: 100%, breakable: false)[` |
+| `manuscript/typography.typ` | 118 | `100%` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `#line(length: 100%, stroke: rule-stroke)` |
+| `manuscript/typography.typ` | 122 | `0pt` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `column-gutter: 0pt,` |
+| `manuscript/typography.typ` | 123 | `0pt` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `row-gutter: 0pt,` |
+| `manuscript/typography.typ` | 124 | `0pt` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `inset: 0pt,` |
+| `manuscript/typography.typ` | 128 | `100%` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `#line(length: 100%, stroke: rule-stroke)` |
+| `manuscript/typography.typ` | 133 | `0pt` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `column-gutter: 0pt,` |
+| `manuscript/typography.typ` | 134 | `0pt` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `row-gutter: 0pt,` |
+| `manuscript/typography.typ` | 135 | `0pt` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `inset: 0pt,` |
+| `manuscript/typography.typ` | 140 | `0` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `let continuation-block = if remaining-data.len() > 0 {` |
+| `manuscript/typography.typ` | 141 | `100%` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `v(row-gutter) + block(width: 100%, breakable: true)[` |
+| `manuscript/typography.typ` | 145 | `0pt` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `column-gutter: 0pt,` |
+| `manuscript/typography.typ` | 147 | `0pt` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `inset: 0pt,` |
+| `manuscript/typography.typ` | 155 | `100%` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `header-block + continuation-block + line(length: 100%, stroke: rule-stroke)` |
 | `research/research-contract.typ` | 16 | `40, 000` | Semantic/research content | Year, identifier, count, measured/reported value, standard number, or other research content—not a layout parameter. | `#let budget_ceiling = "₱40,000"` |
 | `research/research-contract.typ` | 17 | `20, 000` | Semantic/research content | Year, identifier, count, measured/reported value, standard number, or other research content—not a layout parameter. | `#let base_case_target = "₱20,000"` |
 | `coursework/gantt.typ` | 7 | `1` | Semantic/research content | Year, identifier, count, measured/reported value, standard number, or other research content—not a layout parameter. | `numbering: "1",` |
