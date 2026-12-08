@@ -32,13 +32,13 @@
 #let plane-top-inset = compact => if compact { 6pt } else { 7pt }
 #let plane-cell-inset = compact => if compact { 3pt } else { 7pt }
 
-#let section-title-above = compact => if compact { 2pt } else { 6pt }
+#let section-title-above = compact => if compact { 13pt } else { 6pt }
 
 #let boundary-horizontal-inset = 8pt
 #let boundary-top-gap = compact => if compact { 6pt } else { 8pt }
 #let boundary-cell-inset = compact => if compact { 6pt } else { 6pt }
 #let figure-leading = 11pt
-#let boundary-section-gap = compact => if compact { 2pt } else { 5pt }
+#let boundary-section-gap = compact => if compact { 13pt } else { 5pt }
 
 #let measurement-horizontal-inset = 7pt
 #let measurement-vertical-inset = compact => if compact { 3pt } else { 5pt }
@@ -46,7 +46,9 @@
 #let energy-bottom-inset = compact => if compact { 4pt } else { 5pt }
 #let energy-title-gap = 5pt
 #let energy-detail-gap = compact => if compact { 4pt } else { 5pt }
-#let footnote-gap = 2pt
+#let footnote-gap = 13pt
+#let landscape-arrow-track = 8pt
+#let landscape-grid-gutter = 2pt
 
 #let stage = (number, title, detail, compact: false) => context {
   let cap-height = measure({ set text(size: stage-title-size, top-edge: "bounds", bottom-edge: "bounds"); [M] }).height
@@ -111,7 +113,7 @@
   #align(center)[#text(size: panel-title-size, weight: "bold")[#label]]
 ]
 
-#let proposed-system-schematic = (compact: false) => context {
+#let proposed-system-schematic = (compact: false, landscape: false) => context {
   let cap-height = measure({ set text(size: panel-title-size, top-edge: "bounds", bottom-edge: "bounds"); [M] }).height
   let stroke-width = cap-height * float(sys.inputs.at("table-rule-stem-ratio"))
   let boundary-title-gap = measure({ set text(size: panel-title-size, top-edge: "bounds", bottom-edge: "bounds"); [M] }).height + measure({ set text(size: stage-title-size, top-edge: "bounds", bottom-edge: "bounds"); [M] }).height
@@ -146,40 +148,89 @@
     ]
     #v(boundary-title-gap)
 
-    #stack(
-      dir: ttb,
-      spacing: stage-sequence-gap,
-      stage(1, [WCO conditioning], [One traceable batch; characterize, dewater, homogenize, and store], compact: compact),
-      flow-arrow,
-      stage(2, [Preheat and fuel delivery], [Condition to each test temperature; pump, meter, and verify WCO mass flow], compact: compact),
-      flow-arrow,
-      stage(3, [Burner and atomizer], [Atomize WCO with controlled combustion air; monitor flame and fuel stability], compact: compact),
-      flow-arrow,
-      stage(4, [Boiler / steam generator], [Feedwater enters; steam state and flow are measured; flue gas exits], compact: compact),
-      flow-arrow,
-      stage(5, [Steam expander], [Candidate equipment only; verify inlet state and exhaust conditions], compact: compact),
-      flow-arrow,
-      stage(6, [Brake / dynamometer], [Apply load; measure shaft torque and rotational speed directly], compact: compact),
-    )
+    #if landscape [
+      #grid(
+        columns: (1fr, landscape-arrow-track, 1fr, landscape-arrow-track, 1fr, landscape-arrow-track, 1fr, landscape-arrow-track, 1fr, landscape-arrow-track, 1fr),
+        gutter: landscape-grid-gutter,
+        stage(1, [WCO conditioning], [Characterize, dewater, homogenize, and store one traceable batch], compact: true),
+        align(center + horizon)[→],
+        stage(2, [Preheat and delivery], [Set treatment temperature; meter and verify WCO mass flow], compact: true),
+        align(center + horizon)[→],
+        stage(3, [Burner and atomizer], [Atomize WCO with controlled combustion air], compact: true),
+        align(center + horizon)[→],
+        stage(4, [Boiler / steam generator], [Transfer heat to feedwater; measure steam state and flow], compact: true),
+        align(center + horizon)[→],
+        stage(5, [Steam expander], [Candidate equipment; verify inlet and exhaust conditions], compact: true),
+        align(center + horizon)[→],
+        stage(6, [Brake / dynamometer], [Apply load; measure shaft torque and rotational speed], compact: true),
+      )
+    ] else [
+      #stack(
+        dir: ttb,
+        spacing: stage-sequence-gap,
+        stage(1, [WCO conditioning], [One traceable batch; characterize, dewater, homogenize, and store], compact: compact),
+        flow-arrow,
+        stage(2, [Preheat and fuel delivery], [Condition to each test temperature; pump, meter, and verify WCO mass flow], compact: compact),
+        flow-arrow,
+        stage(3, [Burner and atomizer], [Atomize WCO with controlled combustion air; monitor flame and fuel stability], compact: compact),
+        flow-arrow,
+        stage(4, [Boiler / steam generator], [Feedwater enters; steam state and flow are measured; flue gas exits], compact: compact),
+        flow-arrow,
+        stage(5, [Steam expander], [Candidate equipment only; verify inlet state and exhaust conditions], compact: compact),
+        flow-arrow,
+        stage(6, [Brake / dynamometer], [Apply load; measure shaft torque and rotational speed directly], compact: compact),
+      )
+    ]
 
-    #section-title([PROCESS AND SUPPORTING STREAMS], compact: compact)
-    #v(section-heading-clearance, weak: false)
-    #grid(
-      columns: (1fr, 1fr),
-      gutter: plane-grid-gap,
-      plane([COMBUSTION / FLUE GAS], [Combustion air → burner; flue gas and transferred heat → exhaust path], compact: compact),
-      plane([WATER / STEAM / SHAFT], [Feedwater → boiler; steam → expander; mechanical shaft → brake], compact: compact),
-    )
+    #if landscape [
+      #v(section-heading-clearance, weak: false)
+      #grid(
+        columns: (1fr, 1fr),
+        gutter: plane-grid-gap,
+        stack(
+          dir: ttb,
+          spacing: section-heading-clearance,
+          section-title([PROCESS AND SUPPORTING STREAMS], compact: true),
+          grid(
+            columns: (1fr, 1fr),
+            gutter: plane-grid-gap,
+            plane([COMBUSTION / FLUE GAS], [Combustion air → burner; flue gas and transferred heat → exhaust path], compact: true),
+            plane([WATER / STEAM / SHAFT], [Feedwater → boiler; steam → expander; mechanical shaft → brake], compact: true),
+          ),
+        ),
+        stack(
+          dir: ttb,
+          spacing: section-heading-clearance,
+          section-title([MEASUREMENT PLANES], compact: true),
+          grid(
+            columns: (1fr, 1fr, 1fr),
+            gutter: plane-grid-gap,
+            plane([FUEL PLANE], [Immediately upstream of atomizer: WCO temperature and mass flow], compact: true),
+            plane([STEAM PLANES], [Boiler outlet and expander inlet: mass flow, pressure, temperature, and quality if wet], compact: true),
+            plane([SHAFT PLANE], [Synchronized torque and speed measurement; #align(center)[$P_b = tau omega$]], compact: true),
+          ),
+        ),
+      )
+    ] else [
+      #section-title([PROCESS AND SUPPORTING STREAMS], compact: compact)
+      #v(section-heading-clearance, weak: false)
+      #grid(
+        columns: (1fr, 1fr),
+        gutter: plane-grid-gap,
+        plane([COMBUSTION / FLUE GAS], [Combustion air → burner; flue gas and transferred heat → exhaust path], compact: compact),
+        plane([WATER / STEAM / SHAFT], [Feedwater → boiler; steam → expander; mechanical shaft → brake], compact: compact),
+      )
 
-    #section-title([MEASUREMENT PLANES], compact: compact)
-    #v(section-heading-clearance, weak: false)
-    #grid(
-      columns: (1fr, 1fr, 1fr),
-      gutter: plane-grid-gap,
-      plane([FUEL PLANE], [Immediately upstream of atomizer: WCO temperature and mass flow], compact: compact),
-      plane([STEAM PLANES], [Boiler outlet and expander inlet: mass flow, pressure, temperature, and quality if wet], compact: compact),
-      plane([SHAFT PLANE], [Synchronized torque and speed measurement; #align(center)[$P_b = tau omega$]], compact: compact),
-    )
+      #section-title([MEASUREMENT PLANES], compact: compact)
+      #v(section-heading-clearance, weak: false)
+      #grid(
+        columns: (1fr, 1fr, 1fr),
+        gutter: plane-grid-gap,
+        plane([FUEL PLANE], [Immediately upstream of atomizer: WCO temperature and mass flow], compact: compact),
+        plane([STEAM PLANES], [Boiler outlet and expander inlet: mass flow, pressure, temperature, and quality if wet], compact: compact),
+        plane([SHAFT PLANE], [Synchronized torque and speed measurement; #align(center)[$P_b = tau omega$]], compact: compact),
+      )
+    ]
 
     #section-title([SYNCHRONIZED MEASUREMENT AND RAW-DATA RECORD], compact: compact)
     #v(section-heading-clearance, weak: false)
