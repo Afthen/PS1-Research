@@ -221,6 +221,8 @@ def check_semantic_spacing_fixture(pdf: Path) -> None:
             ("PAIR13-E", "PAIR8-F", 13.0, 8.0, 8.0),
             ("PAIR21-G", "PAIR21-H", 21.0, 21.0, 13.0),
             ("PAIR34-I", "PAIR34-J", 34.0, 34.0, 21.0),
+            ("GRID-OUTSIDE-FIRST", "GRID-FIRST", 34.0, 21.0, 21.0),
+            ("GRID-LAST", "GRID-OUTSIDE-LAST", 13.0, 21.0, 13.0),
         )
         for first_prefix, second_prefix, first_size, second_size, target in cases:
             first = find(lines, first_prefix)
