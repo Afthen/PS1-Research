@@ -21,7 +21,7 @@ TOKEN_RE = re.compile(
     r"(?<![A-Za-z_])(?:\d+(?:\.\d+)?|\.\d+)(?:%|pt|mm|cm|in|em|fr|deg|rad)?(?![A-Za-z_])"
 )
 LAYOUT_RE = re.compile(
-    r"(#(?:set|show|v|h|grid|table|block|stack|line|rect|circle|image|box|align|text|par|outline|figure|heading|page)"
+    r"(#(?:let|set|show|v|h|grid|table|block|stack|line|rect|circle|image|box|align|text|par|outline|figure|heading|page)"
     r"|\b(?:size|width|height|margin|leading|spacing|first-line-indent|indent|body-indent|above|below|inset|gutter|row-gutter|column-gutter|stroke|columns|radius|gap|offset)\s*:)"
 )
 
@@ -34,21 +34,7 @@ def classify(path: str, line: str, tokens: list[str]) -> tuple[str, str]:
             "Explicitly retained under owner direction; allocation is recorded, not refactored.",
         )
 
-    is_layout = path != "research/research-contract.typ" and (
-        "typography" in path or "schematic" in path or bool(LAYOUT_RE.search(line))
-    )
-    if is_layout:
-        if re.match(r"^(#let|let )", line.strip()):
-            return "Named layout/design token", "Named design or layout token; purpose is visible at its definition."
-        has_unit = any(re.search(r"\d+(?:\.\d+)?(?:pt|mm|cm|in|em|%)", token) for token in tokens)
-        rationale = (
-            "Typography, spacing, or geometry; explicit design value."
-            if has_unit
-            else "Typst structural index, count, or geometry expression."
-        )
-        return "Structural or inline layout value", rationale
-
-    is_formula = bool(re.search(r"\$|\\\(|\\\[", line)) or (
+    is_formula = bool(re.search(r"\\$|\\\\\\(|\\\\\\[", line)) or (
         bool(re.search(r"(?:divide|multipl|convert|factor|uncertainty|95%|psig|kg/cm²|kg/cm2|MJ/h|kg/s|rpm)", line, re.I))
         and any(not token.endswith(("pt", "mm", "em", "fr")) for token in tokens)
     )
@@ -57,6 +43,26 @@ def classify(path: str, line: str, tokens: list[str]) -> tuple[str, str]:
             "Formula, physical, statistical, or regulatory constant",
             "Part of a stated calculation, unit conversion, uncertainty rule, or cited regulatory threshold; retain with its stated basis.",
         )
+
+    is_layout = path != "research/research-contract.typ" and (
+        "typography" in path or "schematic" in path or "presentation" in path or bool(LAYOUT_RE.search(line))
+    )
+    if is_layout:
+        if re.match(r"^(#let|let )", line.strip()):
+            return "Named layout/design token", "Named design or layout token; purpose is visible at its definition."
+        unit_values = [token for token in tokens if re.search(r"(?:pt|mm|cm|in|em|%)$", token)]
+        if any(value == "100%" for value in unit_values):
+            unit_values = [value for value in unit_values if value != "100%"]
+        if unit_values:
+            return (
+                "Unexplained layout magic number",
+                "A physical typography or spacing value is embedded at its use site instead of being named, derived, or justified.",
+            )
+        return (
+            "Structural or inline layout value",
+            "Typst structural index, count, or geometry expression; not a physical spacing or typography measurement.",
+        )
+
     return (
         "Semantic/research content",
         "Year, identifier, count, measured/reported value, standard number, or other research content—not a layout parameter.",
@@ -88,7 +94,7 @@ def generate() -> tuple[str, dict[str, int]]:
     lines = [
         "# Typst numeric-literal audit",
         "",
-        "**Scope:** `manuscript/revised_proposal.typ` and its imported Typst/layout modules `manuscript/typography.typ`, `manuscript/figures/proposed-system-schematic.typ`, and `research/research-contract.typ`, plus the standalone `coursework/gantt.typ` template.",
+        "**Scope:** the manuscript, its imported Typst/layout modules, the standalone coursework Gantt template, and the defense presentation. Adversarial fixtures and generated PDFs are excluded from the literal inventory.",
         "",
         "**Baseline:** `main` source is the proposal source of truth; this audit snapshot is generated from branch `typography/deterministic-typst-assurance`. The checker treats source text as data and classifies each numeric occurrence by its surrounding Typst construct. It does not infer physical correctness from the literal itself.",
         "",
@@ -112,6 +118,7 @@ def generate() -> tuple[str, dict[str, int]]:
             "",
             "- **Named layout/design tokens:** values centralized in the manuscript, schematic, shared table module, and Gantt template. Their purpose is visible at the definition site; cover, heading, list, reference, table, and coursework spacing are tokenized rather than repeated inline.",
             "- **Structural or inline layout values:** Typst indices, counts, page-flow geometry, explicit zero resets, and proportional dimensions such as `100%`. These are structural constraints, not unexplained spacing choices.",
+            "- **Unexplained layout magic numbers:** any unit-bearing typography or spacing literal still embedded at a use site rather than expressed through a named token or derived measurement. This category is a release blocker and should be empty after remediation.",
             "- **Formula, physical, statistical, or regulatory constants:** conversion factors and equation constants (for example angular-speed conversion, time/power conversions, moisture/hydrogen correction, confidence-band width), plus cited statutory thresholds. They are retained with their equation, unit, or source context; they must not be removed as if they were layout magic numbers.",
             "- **Semantic/research content:** publication years, standard and patent identifiers, cited measurements, sample counts, budget values, and study-specific values. These belong to the research record and are not candidates for typographic tokenization.",
             "- The 10 pt table-of-contents exception and 2 em post-table spacing are enforced by the source contract and rendered-PDF checks. No `fr` value was changed in this workstream. Any future column-width optimization is a separate layout decision and must preserve the documented allocations unless explicitly authorized.",
