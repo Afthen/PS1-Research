@@ -116,11 +116,11 @@
   let stroke-width = cap-height * float(sys.inputs.at("table-rule-stem-ratio"))
   let boundary-title-gap = measure({ set text(size: panel-title-size, top-edge: "bounds", bottom-edge: "bounds"); [M] }).height + measure({ set text(size: stage-title-size, top-edge: "bounds", bottom-edge: "bounds"); [M] }).height
   // Measure the bold title glyph envelope, not the regular body face, and
-  // reserve two rule widths so the panel's top stroke cannot cross the title.
+  // reserve three rule widths so the panel's top stroke cannot cross the title.
   let safe-inset = (font-size) => measure({
     set text(size: font-size, weight: "bold", top-edge: "bounds", bottom-edge: "bounds")
     [M]
-  }).height + 2 * stroke-width
+  }).height + 3 * stroke-width
   // Reserve a full measured line box plus rule-derived clearance between a
   // section heading and the next row; font-size alone is not a safe gap.
   let section-heading-clearance = measure({
@@ -223,5 +223,5 @@
 //   same glyph envelope and two rule widths; weak/collapsible spacing is forbidden.
 // - Fixed-height arrow rows and one shared optical offset keep each connector
 //   clear of both adjacent stage borders.
-// - The energy-boundary inset measures the bold title face and reserves two
+// - The energy-boundary inset measures the bold title face and reserves three
 //   rule widths; regular-body metrics are not a safe substitute for bold glyphs.
