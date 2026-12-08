@@ -1,6 +1,6 @@
 # Typst numeric-literal audit
 
-**Scope:** the manuscript, its imported Typst/layout modules, the standalone coursework Gantt template, and the current defense presentation. Adversarial fixtures and generated PDFs are excluded from the literal inventory.
+**Scope:** the manuscript, its imported Typst/layout modules, the standalone coursework Gantt template, and the defense presentation. Adversarial fixtures and generated PDFs are excluded from the literal inventory.
 
 **Baseline:** the audit is generated from the candidate source tree rebased on the current `main` revision. It classifies numeric occurrences by source context; it does not infer physical correctness from a literal alone.
 
@@ -55,7 +55,7 @@ These are deliberately left unchanged, as authorized:
 
 ## Full occurrence inventory
 
-The following inventory records every numeric token on each non-comment source line. Line numbers are relative to the exact source revision used for this snapshot.
+The following inventory records every numeric token on each non-comment source line. Line numbers are relative to the source revision used for this snapshot.
 
 | Source | Line | Literal(s) | Classification | Rationale | Source excerpt |
 |---|---:|---|---|---|---|
