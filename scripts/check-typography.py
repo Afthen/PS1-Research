@@ -521,7 +521,7 @@ def check_shared_table_source(source: Path, module: Path):
     require("block(width: 100%, breakable: false)" in module_text
             and "block(width: 100%, breakable: true)" in module_text,
             "header/first-row and continuation data must have distinct page-flow contracts")
-    require("header-vertical-inset = cap-height * 2" in module_text,
+    require("header-vertical-inset = cap-height * table-header-clearance-in-cap-heights" in module_text and "table-header-clearance-in-cap-heights = 2" in module_text,
             "header text clearance must derive from measured cap height")
     require('rule-stroke = cap-height * float(sys.inputs.at("table-rule-stem-ratio"))' in module_text,
             "table rule thickness must derive from the measured font stem")
