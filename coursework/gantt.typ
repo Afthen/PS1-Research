@@ -22,6 +22,7 @@
   let rule-stroke = cap-height * float(sys.inputs.at("table-rule-stem-ratio"))
   [
     #block(width: 100%, above: 0pt, below: 0pt)[#line(length: 100%, stroke: rule-stroke)]
+    #v(0.25em)
     #table(
       columns: (3.1fr, 0.62fr, 0.62fr, 0.62fr, 0.62fr, 2.3fr),
       stroke: none,
@@ -29,8 +30,8 @@
       row-gutter: 0.9em,
       inset: (x: 3pt, y: 5pt),
       align: left,
-      table.header(repeat: false, [*Activity / workstream*], [*Week 1*], [*Week 2*], [*Week 3*], [*Week 4*], [*Expected output*]),
-      table.hline(y: 1, stroke: rule-stroke),
+      [*Activity / workstream*], [*Week 1*], [*Week 2*], [*Week 3*], [*Week 4*], [*Expected output*],
+      table.hline(y: 0, position: bottom, stroke: rule-stroke),
       __TASK_ROWS__
       table.hline(stroke: rule-stroke),
       table.cell(colspan: 6, stroke: none, fill: none, inset: 0pt)[],

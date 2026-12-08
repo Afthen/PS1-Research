@@ -83,7 +83,7 @@
       row-gutter: row-gutter,
       inset: inset,
       align: align,
-      table.header(repeat: false, ..header-cells),
+      ..header-cells,
       table.hline(y: 0, position: bottom, stroke: rule-stroke),
       ..data,
       table.hline(y: row-count, position: bottom, stroke: rule-stroke),
