@@ -362,14 +362,15 @@ def main() -> None:
 #set list(marker: "–", indent: list-indent, body-indent: list-body-indent)
 #set enum(numbering: "1.", indent: list-indent, body-indent: list-body-indent)
 '''
-    cover_match = re.search(r"#align\(center\)\[\s*#v\(18mm\)", source[:chapter_i])
-    cover_start = cover_match.start() if cover_match else -1
-    if cover_start < 0 or cover_start >= chapter_i:
-        raise SystemExit("Could not locate the manuscript cover before Chapter I.")
-    cover_break = source.find("#pagebreak()", cover_start)
-    if cover_break < 0:
-        raise SystemExit("The manuscript cover page has no terminating page break.")
-    cover_source = source[cover_start:cover_break]
+    cover_start_marker = "// BEGIN COURSEWORK COVER EXTRACTION"
+    cover_end_marker = "// END COURSEWORK COVER EXTRACTION"
+    if source.count(cover_start_marker) != 1 or source.count(cover_end_marker) != 1:
+        raise SystemExit("The manuscript must delimit its coursework-extractable cover with one pair of semantic markers.")
+    cover_start = source.find(cover_start_marker)
+    cover_end = source.find(cover_end_marker, cover_start + len(cover_start_marker))
+    if cover_start < 0 or cover_end < 0:
+        raise SystemExit("The manuscript coursework cover markers are missing or out of order.")
+    cover_source = source[cover_start + len(cover_start_marker):cover_end]
     cover_blocks = re.findall(r"#text\(([^)]*)\)\[([\s\S]*?)\]", cover_source)
     # The title now lives in a paragraph block so Typst applies proper wrapped-line
     # metrics. Extract it as the same semantic title record used by Activity 2.
