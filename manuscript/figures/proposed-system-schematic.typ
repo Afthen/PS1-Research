@@ -4,10 +4,10 @@
 
 #let stage = (number, title, detail, compact: false) => block(
   width: 100%,
-  inset: (x: 7pt, y: if compact { 5pt } else { 8pt }),
+  inset: (x: 7pt, y: if compact { 3pt } else { 8pt }),
   stroke: 0.8pt,
 )[
-  #v(if compact { 2pt } else { 5pt })
+  #v(if compact { 1pt } else { 5pt })
   #align(center)[
     #set text(size: 11pt, weight: "bold")
     #number#text()[.] #h(0.25em)#title
@@ -22,7 +22,7 @@
 
 #let plane = (title, detail, compact: false) => block(
   width: 100%,
-  inset: (x: 6pt, y: if compact { 5pt } else { 8pt }),
+  inset: (x: 6pt, y: if compact { 3pt } else { 8pt }),
   stroke: 0.8pt,
 )[
   #v(5pt)
@@ -38,8 +38,8 @@
 
 #let section-title = (label, compact: false) => block(
   width: 100%,
-  above: if compact { 3pt } else { 9pt },
-  below: if compact { 2pt } else { 7pt },
+  above: if compact { 2pt } else { 9pt },
+  below: if compact { 1pt } else { 7pt },
 )[
   #align(center)[#text(size: 10pt, weight: "bold")[#label]]
 ]
@@ -89,7 +89,7 @@
     )
 
     #section-title([SYNCHRONIZED MEASUREMENT AND RAW-DATA RECORD], compact: compact)
-    #block(width: 100%, inset: if compact { 4pt } else { 7pt }, stroke: 0.8pt)[
+    #block(width: 100%, inset: if compact { 3pt } else { 7pt }, stroke: 0.8pt)[
       #v(if compact { 1pt } else { 3pt })
       #align(center)[
         $T_"in"$ · WCO mass flow · steam flow/state · torque · speed · $P_"aux"$ · exhaust temperature
