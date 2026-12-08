@@ -125,7 +125,6 @@
       width: 100%,
       height: 14pt,
     )[ #align(center)[body] ]
-    )
     let school-masthead = stack(
       dir: ttb,
       spacing: 0pt,
