@@ -19,6 +19,8 @@
 ]
 #v(gantt-table-gap)
 #context {
+  let bar-height = schedule-bar-height
+  let bar-radius = schedule-bar-radius
   let cap-height = measure({ set text(top-edge: "bounds", bottom-edge: "bounds"); [M] }).height
   let rule-stroke = cap-height * float(sys.inputs.at("table-rule-stem-ratio"))
   [
