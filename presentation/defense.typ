@@ -14,6 +14,7 @@
 
 #import "../research/research-contract.typ": feedstock_scope, independent_variable, primary_outcome, secondary_outcome, independent_variable_label, primary_outcome_label, secondary_outcome_label, input_boundary, no_generator_scope, budget_ceiling, base_case_target, expander_candidate, expander_alternative
 #import "../manuscript/figures/proposed-system-schematic.typ": proposed-system-schematic
+#import "semantic-layout.typ": previous-fibonacci, semantic-object
 
 #set page(
   width: page-geometry.width,
@@ -50,7 +51,6 @@
   // Prose leading is independently calibrated; object margins are derived from type size.
   zero: 0pt,
   line: 13pt,
-  paragraph-ink-adjustment: -9pt,
   standard: 13pt,
   columns: 13pt,
   flow: 13pt,
@@ -59,23 +59,8 @@
   flow-turn-row-height: 39pt,
 )
 #set par(leading: spacing.line, spacing: spacing.zero)
-// Typst block above/below spacing collapses between adjacent blocks by maximum.
-// This is the shared composition rule: neighboring margins never add together.
-#let previous-fibonacci(size) = if size == 89pt { 55pt } else if size == 55pt { 34pt } else if size == 34pt { 21pt } else if size == 21pt { 13pt } else if size == 13pt { 8pt } else { panic("No preceding Fibonacci spacing is defined for this text size.") }
-#let semantic-object(content, size) = {
-  v(previous-fibonacci(size), weak: true)
-  set text(top-edge: "bounds", bottom-edge: "bounds")
-  content
-  v(previous-fibonacci(size), weak: true)
-}
-#let centered-object(content, size) = {
-  v(previous-fibonacci(size), weak: true)
-  align(center)[
-    #set text(top-edge: "bounds", bottom-edge: "bounds")
-    #content
-  ]
-  v(previous-fibonacci(size), weak: true)
-}
+// Centering is a presentation concern; the shared semantic-object owns its margins.
+#let centered-object(content, size) = semantic-object(align(center)[#content], size)
 #let ink = palette.ink
 #let muted = palette.muted
 #let faint = palette.faint
@@ -89,17 +74,18 @@
 }
 #let card-title(value) = semantic-object(text(size: type-scale.card-title, weight: "bold", fill: ink)[#value], type-scale.card-title)
 #let paragraph-stack(value, size, color) = {
-  let parts = value.split("\\n\\n")
-  semantic-object(
-    block(width: 100%)[
-      #set par(leading: spacing.line, spacing: spacing.zero)
-      #for part in parts {
-        text(size: size, fill: color)[#part]
-        if part != parts.last() { parbreak(); v(spacing.paragraph-ink-adjustment, weak: true) }
-      }
-    ],
-    size,
-  )
+  // Each paragraph is a semantic text object with its own symmetric margin.
+  // Single newlines remain line breaks inside a paragraph; blank lines split objects.
+  let paragraphs = value.split("\\n\\n")
+  for paragraph in paragraphs {
+    semantic-object(
+      block(width: 100%)[
+        #set par(leading: spacing.line, spacing: spacing.zero)
+        text(size: size, fill: color)[#paragraph]
+      ],
+      size,
+    )
+  }
 }
 #let body(value) = paragraph-stack(value, type-scale.body, ink)
 #let small(value) = paragraph-stack(value, type-scale.supporting, palette.faint)
