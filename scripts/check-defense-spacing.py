@@ -191,7 +191,7 @@ def check_math_size_matches_connected_text(pdf: Path) -> None:
 
 def check_semantic_spacing_fixture(pdf: Path) -> None:
     info = subprocess.run(["pdfinfo", str(pdf)], check=True, capture_output=True, text=True).stdout
-    pages = re.search(r"^Pages:\\s+(\\d+)$", info, re.MULTILINE)
+    pages = re.search(r"^Pages:\s+(\d+)$", info, re.MULTILINE)
     require(pages is not None and int(pages.group(1)) == 2,
             "semantic-spacing fixture must contain the measurement page and rendered-text page")
     with tempfile.TemporaryDirectory(prefix="semantic-spacing-") as temp:
