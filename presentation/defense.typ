@@ -92,7 +92,7 @@
   let parts = value.split("\\n\\n")
   semantic-object(
     block(width: 100%)[
-      #set par(leading: spacing.line, spacing: spacing.paragraph-ink-adjustment)
+      #set par(leading: spacing.line, spacing: spacing.zero)
       #for part in parts {
         text(size: size, fill: color)[#part]
         if part != parts.last() { parbreak(); v(spacing.paragraph-ink-adjustment, weak: true) }
