@@ -4,7 +4,7 @@
 
 #let stage = (number, title, detail) => box(
   width: 100%,
-  inset: (x: 7pt, y: 5pt),
+  inset: (x: 7pt, y: 3pt),
   stroke: 0.8pt,
 )[
   #align(center)[
@@ -20,7 +20,7 @@
 
 #let plane = (title, detail) => box(
   width: 100%,
-  inset: (x: 6pt, y: 6pt),
+  inset: (x: 6pt, y: 4pt),
   stroke: 0.8pt,
 )[
   #align(center)[
@@ -34,7 +34,7 @@
 
 #let section-title = label => box(
   width: 100%,
-  height: 16pt,
+  height: 12pt,
   inset: 0pt,
 )[
   #align(center)[#text(size: 10pt, weight: "bold")[#label]]
@@ -44,15 +44,15 @@
   set text(font: "Arial", size: 9pt, lang: "en")
   set par(justify: false, leading: 14pt, spacing: 0pt, first-line-indent: 0pt)
 
-  box(width: 100%, inset: 6pt, stroke: 1pt)[
+  box(width: 100%, inset: 4pt, stroke: 1pt)[
     #text(size: 10pt, weight: "bold")[DECLARED SYSTEM BOUNDARY]
-    #v(10pt)
+    #v(6pt)
     #align(center)[#text(size: 11pt, weight: "bold")[PROPOSED PROCESS SEQUENCE]]
-    #v(10pt)
+    #v(6pt)
 
     #grid(
       columns: 1,
-      gutter: 1pt,
+      gutter: 0pt,
       stage(1, [WCO conditioning], [One traceable batch; characterize, dewater, homogenize, and store]),
       flow-arrow,
       stage(2, [Preheat and fuel delivery], [Condition to each test temperature; pump, meter, and verify WCO mass flow]),
