@@ -12,7 +12,7 @@
   let k = measure(grid(columns: (1fr,), [#kicker]))
   let t = measure(grid(columns: (1fr,), [#title]))
   let d = measure(grid(columns: (1fr,), [#detail]))
-  let l = measure(line)
+  let l = measure(par[#line])
   let kt = measure(stack(dir: ttb, spacing: 25pt, grid(columns: (1fr,), [#kicker]), grid(columns: (1fr,), [#title])))
   let td = measure(stack(dir: ttb, spacing: 4.5pt, grid(columns: (1fr,), [#title]), grid(columns: (1fr,), [#detail])))
   let flow = measure(stack(dir: ttb, spacing: 17.5pt, grid(columns: (1fr,), [#title]), grid(columns: (1fr,), [#detail])))
