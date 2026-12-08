@@ -37,15 +37,15 @@
 ]
 #let head(section, title) = [
   #kicker(section)
-  #v(10pt)
+  #v(18pt)
   #slide-title(title)
   #v(1fr)
 ]
 #let panel(label, title, detail) = [
   #kicker(label)
-  #v(8pt)
+  #v(14pt)
   #card-title(title)
-  #v(7pt)
+  #v(10pt)
   #body(detail)
 ]
 
@@ -300,7 +300,7 @@
 #head("09  /  EXPERIMENTAL DESIGN", "Change one factor. Keep the comparison fair.")
 #align(center)[
   #kicker("SOLE INDEPENDENT VARIABLE · MEASURED IMMEDIATELY BEFORE THE ATOMIZER")
-  #v(8pt)
+  #v(18pt)
   #text(size: 24pt, weight: "bold")[#independent_variable]
 ]
 #v(18pt)
@@ -392,6 +392,6 @@
 #rule()
 #v(10pt)
 #align(center)[#text(size: 15pt, weight: "bold")[One characterized batch · one controlled temperature variable · measured mechanical output]]
-#v(7pt)
+#v(16pt)
 #align(center)[#text(size: 16pt, weight: "bold")[Thank you. We welcome your questions.]]
 #foot("12", "MALGAPO")
