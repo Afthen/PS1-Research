@@ -13,8 +13,7 @@
 | Permitted fractional track | 60 |
 | Formula, physical, statistical, or regulatory constant | 159 |
 | Named layout/design token | 180 |
-| Unexplained layout magic number | 1 |
-| **Total** | **986** |
+| **Total** | **985** |
 
 ## Permitted fractional-track values
 
@@ -499,7 +498,6 @@ The following inventory records every numeric token on each non-comment source l
 | `presentation/defense.typ` | 60 | `13pt` | Named layout/design token | Member of a named multi-line design-token tuple; purpose is visible at the enclosing definition. | `section-bottom: 13pt,` |
 | `presentation/defense.typ` | 61 | `13pt` | Named layout/design token | Member of a named multi-line design-token tuple; purpose is visible at the enclosing definition. | `flow-turn-top: 13pt,` |
 | `presentation/defense.typ` | 62 | `13pt` | Named layout/design token | Member of a named multi-line design-token tuple; purpose is visible at the enclosing definition. | `flow-turn-bottom: 13pt,` |
-| `presentation/defense.typ` | 78 | `8pt` | Unexplained layout magic number | A physical typography or spacing value is embedded at its use site instead of being named, derived, or justified. | `#set par(leading: 8pt, spacing: spacing.standard)` |
 | `presentation/defense.typ` | 81 | `100%` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let rule() = line(length: 100%, stroke: rule-strokes.primary + muted)` |
 | `presentation/defense.typ` | 83 | `100%` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `#line(length: 100%, stroke: rule-strokes.footer + muted)` |
 | `presentation/defense.typ` | 86 | `1fr` | Permitted fractional track | Explicitly retained under owner direction; allocation is recorded, not refactored. | `columns: (1fr, auto),` |
