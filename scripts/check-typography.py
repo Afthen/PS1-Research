@@ -361,28 +361,44 @@ def check_table_fixture(fixture: Path):
     document.close()
 
 
-def measure_logo_optical_offset(path: Path) -> float:
-    pixmap = fitz.Pixmap(str(path))
-    if pixmap.colorspace and pixmap.colorspace.n not in (1, 3):
-        pixmap = fitz.Pixmap(fitz.csRGB, pixmap)
-    channels = pixmap.n
-    color_channels = channels - (1 if pixmap.alpha else 0)
-    samples = pixmap.samples
-    min_y, max_y = pixmap.height, -1
-    for y in range(pixmap.height):
-        for x in range(pixmap.width):
-            offset = (y * pixmap.width + x) * channels
-            if pixmap.alpha and samples[offset + channels - 1] <= 8:
-                continue
-            if color_channels == 1:
-                visible = samples[offset] < 245
-            else:
-                visible = min(samples[offset], samples[offset + 1], samples[offset + 2]) < 245
-            if visible:
-                min_y = min(min_y, y)
-                max_y = max(max_y, y)
-    require(max_y >= min_y, f"logo asset has no detectable visible mark: {path}")
-    return (min_y + max_y + 1) / (2 * pixmap.height) - 0.5
+def measure_rendered_logo_optical_offsets(pdf: Path) -> tuple[float, float]:
+    document = fitz.open(pdf)
+    page = document[0]
+    masthead_lines = [
+        "REPUBLIC OF THE PHILIPPINES",
+        'EULOGIO "AMANG" RODRIGUEZ INSTITUTE OF SCIENCE AND TECHNOLOGY',
+        "Nagtahan, Sampaloc, Manila 1008",
+        "COLLEGE OF ENGINEERING",
+    ]
+    boxes = [page.search_for(line) for line in masthead_lines]
+    require(all(boxes), "calibration PDF masthead text must remain searchable")
+    masthead = fitz.Rect(boxes[0][0])
+    for group in boxes[1:]:
+        masthead |= fitz.Rect(group[0])
+    masthead_center = (masthead.y0 + masthead.y1) / 2
+    image_rects = [rect for image in page.get_images(full=True) for rect in page.get_image_rects(image[0])]
+    require(len(image_rects) >= 2, "calibration PDF must contain two logo image placements")
+    left = [rect for rect in image_rects if (rect.x0 + rect.x1) / 2 < page.rect.width / 2]
+    right = [rect for rect in image_rects if (rect.x0 + rect.x1) / 2 > page.rect.width / 2]
+    require(left and right, "calibration logo placements must flank the masthead")
+    pixmap = page.get_pixmap(matrix=fitz.Matrix(3, 3), alpha=False)
+    samples, channels = pixmap.samples, pixmap.n
+    offsets = []
+    for name, candidates in (("EARIST", left), ("PSME", right)):
+        frame = max(candidates, key=lambda rect: rect.width * rect.height)
+        x0, x1 = max(0, int(frame.x0 * 3)), min(pixmap.width, int(frame.x1 * 3 + 0.999))
+        y0, y1 = max(0, int(frame.y0 * 3)), min(pixmap.height, int(frame.y1 * 3 + 0.999))
+        visible_y = []
+        for y in range(y0, y1):
+            for x in range(x0, x1):
+                index = (y * pixmap.width + x) * channels
+                if min(samples[index], samples[index + 1], samples[index + 2]) < 245:
+                    visible_y.append(y)
+        require(len(visible_y) >= 50, f"{name} logo mark is not visible in the calibration PDF")
+        visible_center = (min(visible_y) + max(visible_y) + 1) / 6
+        offsets.append(visible_center - masthead_center)
+    document.close()
+    return tuple(offsets)
 
 def check_logo_source_contract(source: Path):
     text = source.read_text(encoding="utf-8")
@@ -397,11 +413,11 @@ def check_logo_source_contract(source: Path):
     require("assert(measure(earist-logo).height == masthead-height" in text and "assert(measure(psme-logo).height == masthead-height" in text,
             "Typst must assert both logo frames equal the measured masthead height")
     require(
-        'let earist-logo-optical-offset = float(sys.inputs.at("earist-logo-optical-offset-ratio")) * masthead-height' in text
-        and 'let psme-logo-optical-offset = float(sys.inputs.at("psme-logo-optical-offset-ratio")) * masthead-height' in text
+        'let earist-logo-optical-offset = float(sys.inputs.at("earist-logo-optical-offset-pt")) * 1pt' in text
+        and 'let psme-logo-optical-offset = float(sys.inputs.at("psme-logo-optical-offset-pt")) * 1pt' in text
         and "move(dy: -earist-logo-optical-offset)" in text
         and "move(dy: -psme-logo-optical-offset)" in text,
-        "logo placement must use offsets measured from the source image pixels",
+        "logo placement must use offsets measured from the neutral rendered PDF",
     )
     require('fit: "cover"' not in text and "move(dy: 8pt)" not in text,
             "logo placement must not crop-to-cover or use literal optical offsets")
@@ -493,9 +509,9 @@ def expect_failure(label, check, expected_fragment):
         raise SystemExit(f"Typography regression: negative fixture was not rejected: {label}")
 
 def main():
-    if len(sys.argv) == 4 and sys.argv[1] == "--measure-logo-optical-offsets":
-        ratios = [measure_logo_optical_offset(Path(path)) for path in sys.argv[2:]]
-        print(" ".join(f"{ratio:.8f}" for ratio in ratios))
+    if len(sys.argv) == 3 and sys.argv[1] == "--measure-rendered-logo-optical-offsets":
+        offsets = measure_rendered_logo_optical_offsets(Path(sys.argv[2]))
+        print(" ".join(f"{offset:.6f}" for offset in offsets))
         return
     if len(sys.argv) != 7:
         raise SystemExit(
