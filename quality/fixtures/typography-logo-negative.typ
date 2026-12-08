@@ -30,7 +30,7 @@
         align: horizon + center,
         [#align(right)[#move(dy: -earist-logo-optical-offset)[#earist-logo]]],
         [#school-masthead],
-        [#align(left)[#move(dy: 8pt - psme-logo-optical-offset)[#psme-logo]]],
+        [#align(left)[#move(dy: 8pt)[#move(dy: -psme-logo-optical-offset)[#psme-logo]]]],
       )
     ]
   ]
