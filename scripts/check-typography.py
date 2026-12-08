@@ -394,8 +394,15 @@ def check_logo_source_contract(source: Path):
             "logo frame height must derive from the measured masthead")
     require("assert(measure(earist-logo).height == masthead-height" in text and "assert(measure(psme-logo).height == masthead-height" in text,
             "Typst must assert both logo frames equal the measured masthead height")
-    require("move(" not in text and 'fit: "cover"' not in text,
-            "logo placement must not use independent offsets or crop-to-cover frames")
+    require(
+        'let earist-logo-optical-offset = float(sys.inputs.at("earist-logo-optical-offset-ratio")) * masthead-height' in text
+        and 'let psme-logo-optical-offset = float(sys.inputs.at("psme-logo-optical-offset-ratio")) * masthead-height' in text
+        and "move(dy: -earist-logo-optical-offset)" in text
+        and "move(dy: -psme-logo-optical-offset)" in text,
+        "logo placement must use offsets measured from the source image pixels",
+    )
+    require('fit: "cover"' not in text and "move(dy: 8pt)" not in text,
+            "logo placement must not crop-to-cover or use literal optical offsets")
 
 
 def check_logo_masthead_alignment(pdf: Path):
@@ -520,7 +527,7 @@ def main():
     expect_failure(
         "misaligned cover logo source",
         lambda: check_logo_source_contract(repo_root / "quality/fixtures/typography-logo-negative.typ"),
-        "independent offsets",
+        "offsets measured from the source image pixels",
     )
     expect_failure(
         "misaligned rendered cover logo",
