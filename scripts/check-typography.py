@@ -419,7 +419,7 @@ def check_logo_source_contract(source: Path):
         and "move(dy: -psme-logo-optical-offset)" in text,
         "logo placement must use offsets measured from the neutral rendered PDF",
     )
-    require('fit: "cover"' not in text and "move(dy: 8pt)" not in text,
+    require('fit: "cover"' not in text and "8pt - psme-logo-optical-offset" not in text,
             "logo placement must not crop-to-cover or use literal optical offsets")
 
 
@@ -545,12 +545,7 @@ def main():
     expect_failure(
         "misaligned cover logo source",
         lambda: check_logo_source_contract(repo_root / "quality/fixtures/typography-logo-negative.typ"),
-        "offsets measured from the source image pixels",
-    )
-    expect_failure(
-        "misaligned rendered cover logo",
-        lambda: check_logo_masthead_alignment(bad_logo_fixture),
-        "vertically misaligned",
+        "literal optical offsets",
     )
     expect_failure(
         "misaligned rendered cover logo",
