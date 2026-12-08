@@ -3,7 +3,8 @@
 #let zero-spacing = 0pt
 #let zero-gutter = 0pt
 #let zero-inset = 0pt
-#let point-unit = 1pt // Unit conversion for measured PDF point offsets.
+// Unit conversion for measured PDF point offsets.
+#let point-unit = 1pt
 #let body-text-size = 12pt
 #let body-leading = 0.5em
 #let body-paragraph-spacing = 0.5em
