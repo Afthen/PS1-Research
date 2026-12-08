@@ -213,3 +213,5 @@
 // Section-title spacing is explicit so the following grid cannot collapse into its heading.
 
 // Parent-flow gaps remain separate from block spacing to prevent layout collapse.
+
+// The compact layout uses a fixed-height section gap before each following grid.
