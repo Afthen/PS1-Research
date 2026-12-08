@@ -20,9 +20,8 @@
 
 
 // A rule occupies its stroke extent and declares layout clearance on both sides.
-#let rule-object(content, stroke-height, gap) = block(
-  above: gap,
-  below: gap,
-  width: 100%,
-  height: stroke-height,
-)[#content]
+#let rule-object(content, stroke-height, gap) = {
+  v(gap, weak: true)
+  block(width: 100%, height: stroke-height)[#content]
+  v(gap, weak: true)
+}
