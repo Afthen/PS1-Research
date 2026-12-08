@@ -184,8 +184,9 @@ def caption_and_footer_texts(page: ET.Element):
 
 def check_no_line_collisions(page: ET.Element, label: str, pdf: Path, page_number: int):
     # PDF line rectangles include font ascender/descender extents. Compare glyph
-    # boxes instead, while allowing intentional super/subscript overlap across
-    # different font sizes (for example italic T with a lowered numeric index).
+    # boxes instead; only different-size glyph pairs are exempt for intentional
+    # mathematical super/subscripts. Same-size glyph overlap across baselines is
+    # a real line collision and must remain visible to this check.
     document = fitz.open(pdf)
     trace_page = document[page_number - 1]
     glyphs = [
@@ -200,11 +201,7 @@ def check_no_line_collisions(page: ET.Element, label: str, pdf: Path, page_numbe
         for right_text, right, right_seq, right_size, right_origin in glyphs[index + 1:]:
             if right.y0 >= left.y1:
                 break
-            if (
-                left_seq == right_seq
-                or abs(left_size - right_size) > 0.25
-                or abs(left_origin[1] - right_origin[1]) > 0.5
-            ):
+            if left_seq == right_seq or abs(left_size - right_size) > 0.25:
                 continue
             intersection = left & right
             if intersection.is_empty or intersection.width <= GLYPH_INTERSECTION_TOLERANCE_PT or intersection.height <= 0.5:
