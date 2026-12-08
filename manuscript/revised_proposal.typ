@@ -128,7 +128,13 @@
     let resolved-gutter = measure(rect(width: column-gutter, height: 0pt)).width
     let track-space = size.width - (column-count - 1) * resolved-gutter
     assert(track-space > 0pt, message: "Table gutters consume the available width.")
-    let safe-minimums = token-widths.map(width => (width + 2 * inset.x + 1pt) / track-space)
+    // Keep each header on one line. Besides preventing cramped two-line
+    // header leading, this gives every candidate a stable, readable column
+    // label before the body-cell objectives are optimized.
+    let header-widths = header-cells.map(cell => measure(cell).width)
+    let safe-minimums = range(0, column-count).map(column =>
+      (calc.max(token-widths.at(column), header-widths.at(column)) + 2 * inset.x + 1pt) / track-space
+    )
     let floor-share = 0.06
     let minimum-shares = safe-minimums.map(share => calc.max(floor-share, share))
     assert(total-of(minimum-shares) <= 1, message: "Table is infeasible: measured unbreakable-token widths plus cell insets exceed the available width.")
