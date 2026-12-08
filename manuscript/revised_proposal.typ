@@ -153,8 +153,8 @@
     let columns-for = candidate => candidate.map(share => share * 1fr)
     let height-of = candidate => measure(
       [
-        block(above: 0pt, below: 0pt)[line(length: 100%, stroke: rule-stroke)]
-        table(
+        #block(above: 0pt, below: 0pt)[#line(length: 100%, stroke: rule-stroke)]
+        #table(
           columns: columns-for(candidate),
           stroke: stroke,
           column-gutter: column-gutter,
@@ -168,7 +168,7 @@
           ),
           ..data,
         )
-        block(above: 0pt, below: 0pt)[line(length: 100%, stroke: rule-stroke)]
+        #block(above: 0pt, below: 0pt)[#line(length: 100%, stroke: rule-stroke)]
       ],
       width: size.width,
     ).height
@@ -282,8 +282,8 @@
     )
     assert(selected.height > 0pt, message: "Measured table height must be positive.")
     [
-      block(above: 0pt, below: 0pt)[line(length: 100%, stroke: rule-stroke)]
-      table(
+      #block(above: 0pt, below: 0pt)[#line(length: 100%, stroke: rule-stroke)]
+      #table(
         columns: columns-for(selected.weights),
         stroke: stroke,
         column-gutter: column-gutter,
@@ -297,7 +297,7 @@
         ),
         ..data,
       )
-      block(above: 0pt, below: 0pt)[line(length: 100%, stroke: rule-stroke)]
+      #block(above: 0pt, below: 0pt)[#line(length: 100%, stroke: rule-stroke)]
     ]
   })
 }
