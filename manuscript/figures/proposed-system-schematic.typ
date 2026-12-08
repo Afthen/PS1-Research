@@ -122,7 +122,7 @@
     #block(width: 100%)[
       #align(center)[#text(size: stage-title-size, weight: "bold")[PROPOSED PROCESS SEQUENCE]]
     ]
-    #v(boundary-title-gap(compact))
+    #v(boundary-title-gap)
 
     #grid(
       columns: 1,
