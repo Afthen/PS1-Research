@@ -128,7 +128,7 @@
   let section-heading-clearance = measure({
     set text(size: panel-title-size, top-edge: "ascender", bottom-edge: "descender")
     [M]
-  }).height + stroke-width
+  }).height + 2 * stroke-width
 
   set text(font: "Arial", size: panel-detail-size, lang: "en")
   set par(justify: false, leading: figure-leading, spacing: zero-spacing, first-line-indent: no-first-line-indent)
