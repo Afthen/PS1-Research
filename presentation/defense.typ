@@ -43,7 +43,8 @@
   page-title: 25pt,
   panel-label: 25pt,
   panel-title: 14pt,
-  paragraph: 0pt,
+  paragraph: 3.5pt,
+  body-paragraph: 0pt,
   flow-stage: 17.5pt,
   flow-arrow-track: 13pt,
   flow-turn-optical-y: -4.7pt,
@@ -65,7 +66,7 @@
 #let slide-title(value) = text(size: type-scale.title, weight: "bold", fill: ink)[#value]
 #let card-title(value) = text(size: type-scale.card-title, weight: "bold", fill: ink)[#value]
 #let body(value) = [
-  #set par(leading: spacing.line, spacing: spacing.paragraph)
+  #set par(leading: spacing.line, spacing: spacing.body-paragraph)
   #text(size: type-scale.body, fill: ink)[#value]
 ]
 #let small(value) = [
