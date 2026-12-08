@@ -132,7 +132,7 @@
         #linebreak()
         #text(weight: "bold")[COLLEGE OF ENGINEERING]
       ]
-    )
+    ]
     let masthead-height = measure(school-masthead).height
     table(
       columns: (masthead-height * 1.01, 1fr, masthead-height * 1.08),
