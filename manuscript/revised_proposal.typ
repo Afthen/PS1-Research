@@ -29,7 +29,7 @@
 // Keep equation text at the same nominal 12 pt size as the body font.
 #show math.equation: set text(font: "New Computer Modern Math", size: 12pt)
 #set heading(numbering: none)
-#show figure.where(kind: table): set block(above: 1em, breakable: true, below: 2em)
+#show figure.where(kind: table): set block(above: 1.5em, breakable: true, below: 1em)
 #show heading.where(level: 1): set text(size: 12pt, weight: "bold")
 #show heading.where(level: 2): set text(size: 12pt, weight: "bold")
 #show heading.where(level: 3): set text(size: 12pt, weight: "bold", style: "italic")
@@ -37,8 +37,8 @@
 #set table(
   stroke: none,
   column-gutter: 1em,
-  row-gutter: 0.5em,
-  inset: (x: 2pt, y: 1pt),
+  row-gutter: 1em,
+  inset: (x: 0pt, y: 0pt),
   align: left,
 )
 // Keep each table row intact across page breaks; repeated headers identify continuations.
@@ -74,8 +74,8 @@
   baseline: (1, 1, 1),
   stroke: none,
   column-gutter: 1em,
-  row-gutter: 0.5em,
-  inset: (x: 2pt, y: 1pt),
+  row-gutter: 1em,
+  inset: (x: 0pt, y: 0pt),
   align: left,
   ..cells,
 ) = context {
@@ -431,8 +431,9 @@ The Philippine studies below are grouped by their contribution to the proposed w
 #{
   set text(size: 12pt)
   set table.cell(breakable: false)
-  table(
-    columns: (1.35fr, 2.25fr, 2.6fr),
+  block(above: 1em, below: 1em)[
+    measured-table(
+      column-count: 3,
   table.header(repeat: true, [*Study / setting*], [*Method or reported evidence*], [*Relevance and limitation*]),
   [Abrajano et al. (2023), Subic Bay, Olongapo, and Zambales], [Surveyed WCO disposal practices among 78 restaurants; reported collection routes and disposal behaviour.], [Supports Philippine commercial-WCO supply context; does not characterize fuel or test combustion.],
   [Balaria et al. (2021), Cabanatuan City], [Used interviews and observations to examine restaurant and eatery cooking-oil/grease disposal.], [Shows local disposal-practice variation; does not establish a specific supplier's volume or fuel quality.],
@@ -443,7 +444,8 @@ The Philippine studies below are grouped by their contribution to the proposed w
   [Magnaye et al. (2024), Batangas State University], [Studied selected WCOs and a kuhol-shell-derived CuO/CaO catalyst; raw oil was filtered/preheated at 55–60 °C before biodiesel conversion.], [Full publisher PDF inspected; 55–60 °C is a biodiesel-preparation condition, not a burner setpoint.],
   [Beron et al. (2024), Mindoro State University MIMAROPA], [Used vacuum-fryer WCO from the Food Innovation Center; applied activated-charcoal filtration and biodiesel processing/characterization.], [Defined local food-processing feedstock; biodiesel pathway, not direct WCO combustion.],
   [Pepito et al. (2026), University of Science and Technology of Southern Philippines], [Evaluated ethanol-derived WCO biodiesel in a forced-draft commercial burner against LPG; reported 19.46% fuel-only thermal efficiency.], [Local burner/WBT comparator; fuel is biodiesel, not raw WCO. Blower electricity is excluded from the reported efficiency; no pressurized steam or shaft output was measured.],
-  )
+    )
+  ]
 }
 #set text(size: 12pt)
 
@@ -452,8 +454,9 @@ The Philippine studies below are grouped by their contribution to the proposed w
 #{
   set text(size: 12pt)
   set table.cell(breakable: false)
-  table(
-    columns: (1.35fr, 2.25fr, 2.6fr),
+  block(above: 1em, below: 1em)[
+    measured-table(
+      column-count: 3,
   table.header(repeat: true, [*Study / setting*], [*Method or reported evidence*], [*Relevance and limitation*]),
   [Namoco et al. (2017), Cagayan de Oro], [Modified a commercial pressurized kerosene stove for restaurant-derived WCO; tested kerosene/WCO blends at a stated 30 psi fuel-tank pressure.], [Direct local WCO-stove precedent; 30 psi is fuel pressure, not boiler pressure; no useful-steam measurement.],
   
@@ -461,7 +464,8 @@ The Philippine studies below are grouped by their contribution to the proposed w
   
   
   [Simpao et al. (2026), University of Southeastern Philippines], [Compared WCO, waste engine oil, and a 50:50 blend in a commercial TOYA stove; assessed WBT performance, combustion, and emissions.], [Recent local raw-WCO burner/WBT study; no WCO temperature factor or steam output. Reported CO values are below the sensor's stated ±100 ppm accuracy, and 15-minute PM samples are not comparable to 24-hour WHO limits.],
-  )
+    )
+  ]
 }
 #set text(size: 12pt)
 
@@ -474,8 +478,9 @@ International studies provide additional detail on atomization, burner design, s
 #{
   set text(size: 12pt)
   set table.cell(breakable: false)
-  table(
-    columns: (1.35fr, 2.25fr, 2.6fr),
+  block(above: 1em, below: 1em)[
+    measured-table(
+      column-count: 3,
   table.header(repeat: true, [*Study*], [*Method or reported evidence*], [*Relevance and limitation*]),
   
   
@@ -484,7 +489,8 @@ International studies provide additional detail on atomization, burner design, s
   [Hikmah (2022)], [Tested WCO in a pressurized stove; a compressor receiver charged to 5 atm supplied pressurizing/atomizing air, kerosene heated a coil and stabilization chamber, and rotameter/flowmeter settings varied primary air–fuel ratio. Thermocouples recorded burner/flame temperatures and a gas analyzer measured exhaust species.], [Direct pressurized-WCO burner and preheating precedent; measured nozzle/burner temperatures (Tspuyer up to 224 °C) are not controlled WCO-inlet-temperature levels—the factor is AFR. Fuel-tank pressure is not separately reported, and no steam output, full energy balance, uncertainty, or repeatability is reported.],
   [Ho et al. (2024)], [Compared air-assisted WCO atomization with and without a heating funnel; atomization percentage increased from 71.2% to 82.9%.], [Supports heating/atomization relevance; does not establish an optimum or safe burner setpoint.],
   [Asmoro et al. (2025)], [Tested a WCO gasification stove using a water-boiling test; reported 54.4% mean thermal efficiency and 430.1 W electrical consumption separately from fuel-only thermal efficiency.], [Useful energy-boundary comparator: auxiliary electricity is reported but excluded from the WBT efficiency denominator. Its reported fuel-consumption rate conflicts with timed fuel-volume data; it is not a steam/shaft system and its performance values are not design benchmarks.],
-  )
+    )
+  ]
 }
 #set text(size: 12pt)
 
@@ -493,15 +499,17 @@ International studies provide additional detail on atomization, burner design, s
 #{
   set text(size: 12pt)
   set table.cell(breakable: false)
-  table(
-    columns: (1.35fr, 2.25fr, 2.6fr),
+  block(above: 1em, below: 1em)[
+    measured-table(
+      column-count: 3,
   table.header(repeat: true, [*Study*], [*Method or reported evidence*], [*Relevance and limitation*]),
   
   [Sudarno et al. (2025)], [Tested a preheated WCO stove; reported 1.697 g/s steam production, 0.213 g/s fuel use, and 54.51% thermal efficiency using an open-vessel water-boiling test.], [Closest WCO/steam-output comparator; compares fuel types, not inlet temperature, and does not establish pressurized delivery or auxiliary-power-inclusive efficiency.],
   [Siricharoenpanich et al. (2026)], [Developed and experimentally tested a burner/furnace and 100 L boiler for mushroom-substrate steaming using 100% used vegetable oil and glycerol/oil blends. Reports a 3 kg water-boiling test, steam-outlet temperature 112–115 °C, 6.0–6.1 m³/min steam flow, and 72.2–73.1% boiler thermal efficiency.], [Direct used-vegetable-oil boiler/steam-output precedent. No boiler pressure is reported; WBT mass totals 6 kg against the stated 3 kg method, enthalpies correspond to 100°C despite 112–115°C reported steam, and the 6.0–6.1 m³/min flow method is unexplained. Blower electricity is excluded from thermal efficiency.],
   
   
-  )
+    )
+  ]
 }
 #set text(size: 12pt)
 
@@ -515,7 +523,12 @@ The literature and prior-art records can be compared across five distinct functi
 - *Steam-to-mechanical power architecture and shaft measurement:* Bassett (2013) discloses a waste-oil electrical-generation system using an external-combustion/steam-power pathway and includes vegetable oils within its waste-oil scope. Thillen (2012) describes an external-combustion steam engine electrical generator and expressly identifies WCO among possible fuels. Morimoto et al. (2004) separately discloses WCO/heavy-oil mixed fuel for a diesel engine or boiler and notes steam-turbine generation from boiler steam as an alternative, but its detailed embodiment is a diesel-generator system and does not establish raw-WCO steam-expander performance. These patent disclosures defeat novelty claims for the general waste-oil/WCO-to-steam-to-mechanical-power architecture; they are not experimental validation of the proposed temperature-response test. Louis (2017) documents an LPG-fired micro reciprocating steam engine tested with a rope-brake dynamometer, force-difference/effective-radius torque calculation, and torque-times-speed brake-power calculation. Weerasinghe and Hounsham (2017) tested small reciprocating and Wankel steam expanders on a table-top dynamometer using an inline torque transducer, optical pulse encoder, synchronized steam pressure/temperature acquisition, and condensate mass measurement; their reheater-based analyzer also demonstrates that wet-steam condition cannot be inferred from pressure and temperature alone. Both are methods precedents only, not WCO-fuel studies or performance targets. Asmoro et al. (2025) separately measures auxiliary electrical consumption in a WCO-related burner system, demonstrating why auxiliary input must be reported rather than ignored.
 - *System energy boundary:* The core WCO studies do not demonstrate the exact combination of raw-WCO burner fuel, steam-expander shaft measurement, controlled measured atomizer-inlet temperature, and an energy boundary that includes all steady-state fuels, external auxiliary electricity, and any external thermal input. The proposed study will calculate steady-state system-input-to-shaft efficiency from measured brake power, every fuel-energy input, and active auxiliary electrical input over the same synchronized window; it will not use steam enthalpy or generator output as a substitute for shaft measurement. When external thermal input is absent, use WCO-to-shaft terminology only if WCO is the sole steady-state fuel; if another fuel continues, use mixed-fuel fuel-to-shaft terminology and include its energy rate. When external thermal input is present, use total-input-to-shaft terminology regardless of the fuel mix.
 
-*Research gap and comparative synthesis.* Prior art already includes WCO preheating and atomization, pressurized WCO combustion, WCO-related steam production, a patent disclosure of waste-edible-oil-fired process-steam boiler operation with integrated fuel heating/circulation and sensor-controlled line heating (without a reported numerical fuel setpoint or measured atomizer-inlet-temperature series), preheated diesel/WCO blends linked to engine torque and power, and patent disclosures of waste-oil/WCO-capable external-combustion steam-power architectures. The architecture itself and the generic preheating-to-engine-performance relationship are not novel. The researchers establish the bounded contribution as the controlled empirical relationship between measured raw-WCO temperature immediately upstream of the atomizer and maximum sustained brake/shaft power from the proposed external-combustion boiler/steam-expander system, together with steady-state system-input-to-shaft efficiency under a synchronized and explicitly bounded all-input energy-accounting method covering fuel chemical energy, external auxiliary electricity, and any external thermal input. When external thermal input is absent, use WCO-to-shaft or mixed-fuel fuel-to-shaft terminology according to the steady-state fuel mix; when external thermal input is present, use total-input-to-shaft terminology. The gap is grounded in the documented accessible-source audit; inaccessible and unauthenticated leads are disclosed as evidence limitations. Reopen it only if authenticated exact prior art or a material scope change defeats the distinction. Expander/facility feasibility, safety, calibration, pilot limits, and budget are separate execution gates, not prerequisites for declaring the literature gap. No "first" or national-absence claim is made.
+#block(above: 0.5em, below: 0.5em)[
+  #set par(first-line-indent: 0pt)
+  #strong[Research gap and comparative synthesis.]
+]
+
+Prior art already includes WCO preheating and atomization, pressurized WCO combustion, WCO-related steam production, a patent disclosure of waste-edible-oil-fired process-steam boiler operation with integrated fuel heating/circulation and sensor-controlled line heating (without a reported numerical fuel setpoint or measured atomizer-inlet-temperature series), preheated diesel/WCO blends linked to engine torque and power, and patent disclosures of waste-oil/WCO-capable external-combustion steam-power architectures. The architecture itself and the generic preheating-to-engine-performance relationship are not novel. The researchers establish the bounded contribution as the controlled empirical relationship between measured raw-WCO temperature immediately upstream of the atomizer and maximum sustained brake/shaft power from the proposed external-combustion boiler/steam-expander system, together with steady-state system-input-to-shaft efficiency under a synchronized and explicitly bounded all-input energy-accounting method covering fuel chemical energy, external auxiliary electricity, and any external thermal input. When external thermal input is absent, use WCO-to-shaft or mixed-fuel fuel-to-shaft terminology according to the steady-state fuel mix; when external thermal input is present, use total-input-to-shaft terminology. The gap is grounded in the documented accessible-source audit; inaccessible and unauthenticated leads are disclosed as evidence limitations. Reopen it only if authenticated exact prior art or a material scope change defeats the distinction. Expander/facility feasibility, safety, calibration, pilot limits, and budget are separate execution gates, not prerequisites for declaring the literature gap. No "first" or national-absence claim is made.
 
 *Additional prior-art and methods records disclosed for transparency, not counted as core RRL.* Ali (2024), Kaushik and Muthukumar (2020), Feri et al. (2025), Gaitan et al. (2024), and the DOST-PCIEERD (2024) project listing provide adjacent WCO-stove, boiler, or burner context with the access limitations recorded in the internal audits. The official UNTAG Cirebon abstracts by Marwanto (2025) and Wibowo (2025) describe WCO-preheated stove theses, but do not establish the proposed shaft-power measurement chain. The separate University of Southern Mindanao–Kidapawan City Campus Churchill C. Lacumbo outline remains unauthenticated and is not cited. The core RRL remains 8 Philippine/local and 7 international pursued studies; the Saputro article is an abstract/introduction-level prior-art comparator, Ino (2022) and the other patent records are patent disclosures, and Louis (2017) is a method source, so none is counted as an additional core RRL study.
 
@@ -708,7 +721,14 @@ Louis (2017) documents a small reciprocating steam engine tested with a rope-bra
 2. Record source information and collection history. Assign a batch identifier to each collection.
 3. Apply the same settling, filtration, dehydration, homogenization, and storage procedure to the experimental batch.
 4. Measure WCO density at the actual pump-inlet temperature and each candidate treatment temperature using a calibrated pycnometer in a temperature-controlled bath or a validated temperature-controlled density meter; record the actual sample temperature, calibration, repeatability, and uncertainty. Also measure apparent dynamic-viscosity flow curves at T1–T3 and the actual pump-inlet temperature if distinct, moisture, insoluble solids, acid value, GCV/HHV, elemental hydrogen, and flash point using documented laboratory methods. For rheology, use a temperature-controlled rotational rheometer in steady-shear controlled-rate mode, with coaxial-cylinder (cup-and-bob) geometry as the selected measurement geometry under ISO 3219-2:2021 and ISO 3219-3:2026. At each characterization temperature (T1–T3 plus the actual pump-inlet temperature if distinct), equilibrate the sample, apply a consistent documented pre-shear/rest protocol, and run log-spaced increasing/decreasing shear-rate sweeps. Record torque, shear stress, rotational speed, shear rate, geometry/gap, actual sample temperature, sample conditioning, repeatability, and calibration. Confirm the gap against measured residual particle size and check for wall slip, end effects, evaporation, and thermal degradation. The selected protocol requires valid coaxial-cylinder measurement across the required range. If the laboratory cannot provide it, do not book that service or substitute a single-speed viscosity number. Consider another geometry only after a separate engineering review validates its shear field, torque/rate range, sample compatibility, and equivalence, and the protocol is revised before testing. Determine GCV/HHV calorimetrically and derive as-fired NCV/LHV from measured hydrogen and moisture on consistent bases, with measured ash if a dry-ash-free result must be converted; use direct NCV only if the laboratory confirms a validated raw-WCO method. Record exact reporting bases and method suitability.
-5. Calculate the expected shear-rate ranges in the candidate pump passages and circular fuel lines from their dimensions and expected flow rates. For a straight circular tube under steady, fully developed laminar flow, calculate the nominal apparent wall shear rate as $dot(gamma)_(text("app")) = 8V/D = 32Q/(pi D^3)$. Treat this as a screening estimate for that ideal tube geometry only; do not apply a local logarithmic-slope correction. Compare the estimated range with the measured rheometer flow curves, and rely on the required direct pressure–flow and gravimetric validation of the assembled circuit at each candidate treatment temperature. Determine pump-clearance, filter, and atomizer ranges from manufacturer geometry, suitable geometry-specific analysis, or direct pressure–flow characterization; do not assign the tube formula to those components. Compare these ranges with the measured rheometer flow curves. Fit a Cross or Carreau–Yasuda generalized-Newtonian model only when residuals and parameter identifiability support it; otherwise use interpolation only within the measured range. If the nozzle range exceeds the rheometer's validated range, do not extrapolate the laboratory curve; use a suitable high-shear method or use the actual-circuit test to establish the high-shear pressure–flow response. #strong[Regardless of rheometer coverage, validate the assembled pump/filter/line/nozzle circuit at each candidate treatment temperature before combustion trials.] In an approved, enclosed non-ignition test arrangement, measure WCO density at the actual pump-inlet temperature and each test temperature using a calibrated pycnometer or validated density meter, then measure nozzle-inlet WCO temperature, pump speed, pump-discharge and nozzle-inlet pressure, filter pressure drop, and gravimetric WCO mass flow over a timed interval. Use one predeclared pump-speed control rule to maintain the same target WCO mass flow within tolerance; record the pump speed and pressure required to achieve it. If air-assisted atomization is used, hold and record atomizing-air pressure/flow separately. Reconcile reservoir mass loss with any return/leak/catch flow so the measured mass rate represents fuel delivered to the nozzle. Do not conduct a heated-oil spray test without a qualified enclosure, ventilation, fire-protection, and professional safety review. Use the measured rheology and circuit results to select pump capacity, pressure margin, and three feasible atomizer-inlet WCO temperatures. Apply a predeclared separation rule to each adjacent pair of achieved treatment levels:
+5. Calculate the expected shear-rate ranges in the candidate pump passages and circular fuel lines from their dimensions and expected flow rates. For a straight circular tube under steady, fully developed laminar flow, calculate the nominal apparent wall shear rate as $dot(gamma)_(text("app")) = 8V/D = 32Q/(pi D^3)$. Treat this as a screening estimate for that ideal tube geometry only; do not apply a local logarithmic-slope correction. Compare the estimated range with the measured rheometer flow curves, and rely on the required direct pressure–flow and gravimetric validation of the assembled circuit at each candidate treatment temperature. Determine pump-clearance, filter, and atomizer ranges from manufacturer geometry, suitable geometry-specific analysis, or direct pressure–flow characterization; do not assign the tube formula to those components. Compare these ranges with the measured rheometer flow curves. Fit a Cross or Carreau–Yasuda generalized-Newtonian model only when residuals and parameter identifiability support it; otherwise use interpolation only within the measured range. If the nozzle range exceeds the rheometer's validated range, do not extrapolate the laboratory curve; use a suitable high-shear method or use the actual-circuit test to establish the high-shear pressure–flow response.
+
+#block(above: 0.5em, below: 0.5em)[
+  #set par(first-line-indent: 0pt)
+  #strong[Regardless of rheometer coverage, validate the assembled pump/filter/line/nozzle circuit at each candidate treatment temperature before combustion trials.]
+]
+
+In an approved, enclosed non-ignition test arrangement, measure WCO density at the actual pump-inlet temperature and each test temperature using a calibrated pycnometer or validated density meter, then measure nozzle-inlet WCO temperature, pump speed, pump-discharge and nozzle-inlet pressure, filter pressure drop, and gravimetric WCO mass flow over a timed interval. Use one predeclared pump-speed control rule to maintain the same target WCO mass flow within tolerance; record the pump speed and pressure required to achieve it. If air-assisted atomization is used, hold and record atomizing-air pressure/flow separately. Reconcile reservoir mass loss with any return/leak/catch flow so the measured mass rate represents fuel delivered to the nozzle. Do not conduct a heated-oil spray test without a qualified enclosure, ventilation, fire-protection, and professional safety review. Use the measured rheology and circuit results to select pump capacity, pressure margin, and three feasible atomizer-inlet WCO temperatures. Apply a predeclared separation rule to each adjacent pair of achieved treatment levels:
    #align(center)[$Delta T_("ij") > U_(Delta T,95) + (C_(95,i) + C_(95,j))/2$]
    where $Delta T_("ij")$ is the absolute difference between the measured mean atomizer-inlet temperatures for adjacent levels $i$ and $j$; $U_(Delta T,95)$ is the expanded 95% uncertainty of that difference from measurement components not already represented in the within-level bands, such as residual calibration, resolution, drift, and covariance terms; and $C_(95,i)$ is the full width of the 95% within-level band of achieved steady-state temperature for level $i$. Exclude repeatability and within-window control variation from $U_(Delta T,95)$ when those components are already represented in $C_(95,i)$; do not count any uncertainty component twice (use an empirical 2.5th–97.5th percentile band or a justified distribution model; for an approximately normal distribution, this is $3.92 s_i$). The rule requires the adjacent treatment bands to remain separated after measurement uncertainty is accounted for; it is an operational resolution check, not an inferential significance test. If the criterion is not met, widen the treatment spacing or improve the measurement/control system before definitive trials. Calculate the bands from the same stable operating windows used for the outcomes, excluding startup and transitions. Select a temperature sensor with suitable range, resolution, calibration, and response for the chosen levels. Flash point alone must not be treated as the maximum safe preheat temperature; the final operating envelope must be established through the qualified PME/process-safety review, considering vapor generation, hot surfaces, oxygen ingress, ignition sources, pressure, and material compatibility.
 
@@ -751,9 +771,9 @@ The following is an indicative, relative 12-week implementation sequence for pla
   column-count: 3,
   baseline: (0.9, 2.5, 3.8),
   stroke: none,
-  column-gutter: 0.8em,
-  row-gutter: 0.5em,
-  inset: (x: 3pt, y: 4pt),
+  column-gutter: 1em,
+  row-gutter: 1em,
+  inset: (x: 0pt, y: 0pt),
   align: left,
   table.header([*Period*], [*Planned work package*], [*Output / completion gate*]),
   [Week 1], [Finalize the host-specific test scope under the written access/service agreement; confirm available apparatus, utilities, supervision, operating envelope, and itemized cost.], [Confirmed host-specific test plan and cost baseline within the approved ceiling.],
