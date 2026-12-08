@@ -119,7 +119,7 @@
   #v(slide-gap-18)
   #text(size: slide-cover-subtitle-font-size, fill: ink)[Effect of atomizer-inlet WCO temperature#linebreak()in a proposed boiler–steam-expander system]
   #v(slide-gap-30)
-  #text(size: slide-body-font-size-compact)[Barotilla  ·  Dangka  ·  Enriquez  ·  Malgapo]
+  #text(size: slide-cover-author-font-size)[Barotilla  ·  Dangka  ·  Enriquez  ·  Malgapo]
 ]
 #foot("01", "IMAN")
 #pagebreak()
