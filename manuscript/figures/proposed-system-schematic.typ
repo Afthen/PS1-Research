@@ -20,11 +20,7 @@
   }).height + stroke-width
   block(
     width: 100%,
-    inset: (
-      x: 7pt,
-      top: safe-inset(stage-title-size),
-      bottom: safe-inset(stage-detail-size),
-    ),
+    inset: (x: 7pt, y: if compact { 3pt } else { 6pt }),
     stroke: stroke-width,
   )[
     #v(if compact { 1pt } else { 3pt })
@@ -50,11 +46,7 @@
   }).height + stroke-width
   block(
     width: 100%,
-    inset: (
-      x: 6pt,
-      top: safe-inset(panel-title-size),
-      bottom: safe-inset(panel-detail-size),
-    ),
+    inset: (x: 6pt, y: if compact { 3pt } else { 8pt }),
     stroke: stroke-width,
   )[
     #v(5pt)
@@ -90,7 +82,7 @@
 
   block(
     width: 100%,
-    inset: (x: 8pt, top: safe-inset(panel-title-size), bottom: safe-inset(footnote-size)),
+    inset: (x: 8pt, y: if compact { 6pt } else { 8pt }),
     stroke: stroke-width,
   )[
     #v(if compact { 2pt } else { 8pt })
@@ -135,7 +127,7 @@
     #section-title([SYNCHRONIZED MEASUREMENT AND RAW-DATA RECORD], compact: compact)
     #block(
       width: 100%,
-      inset: (x: 7pt, top: safe-inset(panel-detail-size), bottom: safe-inset(panel-detail-size)),
+      inset: (x: 7pt, y: if compact { 3pt } else { 7pt }),
       stroke: stroke-width,
     )[
       #align(center)[
@@ -146,7 +138,7 @@
     #v(if compact { 2pt } else { 7pt })
     #block(
       width: 100%,
-      inset: (x: 7pt, top: safe-inset(panel-title-size), bottom: safe-inset(panel-detail-size)),
+      inset: (x: 7pt, top: safe-inset(panel-title-size), bottom: if compact { 4pt } else { 7pt }),
       stroke: stroke-width,
     )[
       #text(size: panel-title-size, weight: "bold")[SYSTEM-INPUT-TO-SHAFT ENERGY BOUNDARY]
