@@ -398,7 +398,7 @@ def main() -> None:
 
     for name in ("chapter-i", "chapter-ii", "chapter-iii"):
         chunk = chunks[name]
-        body = f'''#context {{
+        body = f'''#show par: it => context {{
   let small_o_width = measure(text()[o]).width
   let small_o_height = measure({{ set text(top-edge: "bounds", bottom-edge: "bounds"); [o] }}).height
   let capital_o_height = measure({{ set text(top-edge: "bounds", bottom-edge: "bounds"); [O] }}).height
@@ -410,10 +410,9 @@ def main() -> None:
     message: "Measured chapter font line edges must be positive.")
   set text(spacing: small_o_width, top-edge: regular_ascender, bottom-edge: -regular_descender)
   set par(justify: false, leading: small_o_height, spacing: capital_o_height, first-line-indent: 1.15em)
-  [
-{chunk}
-  ]
-}}'''
+  it
+}}
+{chunk}'''
         (args.output_dir / f"{name}.typ").write_text(chapter_preamble + helper_definition + "\n\n" + body, encoding="utf-8")
 
     expected_typst = {
