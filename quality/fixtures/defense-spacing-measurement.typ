@@ -89,7 +89,7 @@
     panic("Two-step text gaps must be 8/5/3 pt for 21/13/8 pt text.")
   }
   if element-55.height != 54pt or element-21.height != 33pt or element-13.height != 28pt or element-8.height != 25pt {
-    panic("One-step element gaps must be 34/13/8/5 pt for 55/21/13/8 pt roles.")
+    panic("One-step element pair heights were " + repr(element-55.height) + "/" + repr(element-21.height) + "/" + repr(element-13.height) + "/" + repr(element-8.height) + "; expected 54/33/28/23 pt.")
   }
   if footer.height < 33.43pt or footer.height > 33.47pt {
     panic("Footer sequence measured " + repr(footer.height) + "; expected 33.45 ± 0.02 pt.")
