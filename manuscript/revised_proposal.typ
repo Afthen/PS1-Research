@@ -60,50 +60,7 @@
 #align(center)[
   #v(cover-top-space)
   #set par(first-line-indent: no-first-line-indent)
-  // The four-line school masthead defines the logo frame height. The source
-  // images retain their intrinsic proportions; visible-mark alignment is
-  // calibrated from a neutral PDF render and checked against the final PDF.
-  #context {
-    // The cover masthead is a deliberate 10 pt bold exception to 12 pt ordinary
-    // text so the supplied institutional name fits on one line. Four 14 pt
-    // line boxes with zero stack spacing preserve the fixed vertical pitch.
-    // Disable smart quotes to preserve the supplied punctuation.
-    set smartquote(enabled: false)
-    let masthead-line = body => box(
-      width: 100%,
-      height: cover-masthead-line-height,
-    )[#align(horizon + center)[#body]]
-    let school-masthead = stack(
-      dir: ttb,
-      spacing: cover-masthead-stack-spacing,
-      masthead-line([#text(size: cover-masthead-font-size, weight: "bold")[REPUBLIC OF THE PHILIPPINES]]),
-      masthead-line([#text(size: cover-masthead-font-size, weight: "bold")[EULOGIO "AMANG" RODRIGUEZ INSTITUTE OF SCIENCE AND TECHNOLOGY]]),
-      masthead-line([#text(size: cover-masthead-font-size, weight: "bold")[Nagtahan, Sampaloc, Manila 1008]]),
-      masthead-line([#text(size: cover-masthead-font-size, weight: "bold")[COLLEGE OF ENGINEERING]]),
-    )
-    let masthead-height = measure(school-masthead).height
-    let earist-logo-optical-offset = float(sys.inputs.at("earist-logo-optical-offset-pt")) * 1pt
-    let psme-logo-optical-offset = float(sys.inputs.at("psme-logo-optical-offset-pt")) * 1pt
-    let earist-logo = image("../logos/earist.png", width: masthead-height, height: masthead-height, fit: "contain")
-    let psme-logo = image("../logos/psme.jpg", width: masthead-height, height: masthead-height, fit: "contain")
-    assert(measure(earist-logo).height == masthead-height, message: "EARIST logo height must match the measured masthead height.")
-    assert(measure(psme-logo).height == masthead-height, message: "PSME logo height must match the measured masthead height.")
-    // Equal side tracks keep the masthead's optical center on the page center.
-    // Intrinsic image proportions are preserved; neither mark is cropped to a
-    // guessed width multiplier or positioned in an independently sized table.
-    align(center)[
-      #block(width: 100% - 2 * page-margin)[
-        #grid(
-          columns: (1fr, auto, 1fr),
-          gutter: cover-logo-column-gutter,
-          align: horizon + center,
-          [#align(right)[#move(dy: -earist-logo-optical-offset)[#earist-logo]]],
-          [#school-masthead],
-          [#align(left)[#move(dy: -psme-logo-optical-offset)[#psme-logo]]],
-        )
-      ]
-    ]
-  }
+  #institutional-masthead()
   #v(cover-title-gap)
   // Use a paragraph block, not an inline text box: wrapped bold lines
   // must inherit the paragraph's full font metrics and baseline leading.
