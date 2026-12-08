@@ -44,7 +44,7 @@
   stroke: none,
   column-gutter: table-default-column-gutter,
   row-gutter: table-default-row-gutter,
-  inset: (x: 0pt, y: 0pt),
+  inset: (x: no-table-cell-inset, y: no-table-cell-inset),
   align: left,
 )
 // Keep each table row intact across page breaks. Headers appear once; continuation pages carry data rows only.
@@ -109,7 +109,7 @@
   // must inherit the paragraph's full font metrics and baseline leading.
   #block(width: 100%)[
     #set text(size: body-text-size, weight: "bold", hyphenate: false)
-    #set par(justify: false, leading: cover-title-leading, spacing: 0pt, first-line-indent: no-first-line-indent)
+    #set par(justify: false, leading: cover-title-leading, spacing: cover-title-paragraph-spacing, first-line-indent: no-first-line-indent)
     DESIGN, FABRICATION, AND EXPERIMENTAL EVALUATION OF AN INTEGRATED WASTE COOKING OIL-FIRED BOILER–STEAM-EXPANDER SYSTEM: EFFECT OF ATOMIZER-INLET WCO TEMPERATURE ON SHAFT POWER
   ]
   #v(cover-subtitle-gap)
