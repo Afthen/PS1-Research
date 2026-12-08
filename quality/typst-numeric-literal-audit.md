@@ -6,12 +6,12 @@ The deterministic inventory covers six compiled Typst sources: the revised manus
 
 | Classification | Occurrences |
 |---|---:|
-| Structural or inline layout value | 121 |
+| Structural or inline layout value | 120 |
 | Semantic/research content | 463 |
 | Permitted fractional track | 60 |
 | Formula, physical, statistical, or regulatory constant | 159 |
-| Named layout/design token | 172 |
-| **Total** | **975** |
+| Named layout/design token | 169 |
+| **Total** | **971** |
 
 The **unexplained layout magic-number category is 0**. CI fails if it is nonzero. The 60 fractional-track literals are recorded in the generated inventory and remain owner-deferred; no existing `fr` allocation was changed.
 
