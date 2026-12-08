@@ -82,10 +82,6 @@
 #let plane = (title, detail, compact: false) => context {
   let cap-height = measure({ set text(size: panel-title-size, top-edge: "bounds", bottom-edge: "bounds"); [M] }).height
   let stroke-width = cap-height * float(sys.inputs.at("table-rule-stem-ratio"))
-  let safe-inset = (font-size) => measure({
-    set text(size: font-size, top-edge: "bounds", bottom-edge: "bounds")
-    [M]
-  }).height + stroke-width
   block(
     width: 100%,
     inset: (x: plane-horizontal-inset, top: plane-top-inset(compact), bottom: plane-cell-inset(compact)),
@@ -119,10 +115,12 @@
   let cap-height = measure({ set text(size: panel-title-size, top-edge: "bounds", bottom-edge: "bounds"); [M] }).height
   let stroke-width = cap-height * float(sys.inputs.at("table-rule-stem-ratio"))
   let boundary-title-gap = measure({ set text(size: panel-title-size, top-edge: "bounds", bottom-edge: "bounds"); [M] }).height + measure({ set text(size: stage-title-size, top-edge: "bounds", bottom-edge: "bounds"); [M] }).height
+  // Measure the bold title glyph envelope, not the regular body face, and
+  // reserve two rule widths so the panel's top stroke cannot cross the title.
   let safe-inset = (font-size) => measure({
-    set text(size: font-size, top-edge: "bounds", bottom-edge: "bounds")
+    set text(size: font-size, weight: "bold", top-edge: "bounds", bottom-edge: "bounds")
     [M]
-  }).height + stroke-width
+  }).height + 2 * stroke-width
   // Reserve a full measured line box plus rule-derived clearance between a
   // section heading and the next row; font-size alone is not a safe gap.
   let section-heading-clearance = measure({
