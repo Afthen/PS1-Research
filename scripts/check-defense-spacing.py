@@ -100,6 +100,13 @@ def main() -> None:
         slide5 = Image.open(f"{prefix}-05.png").convert("L")
         p4 = page_lines(pdf, 4)
         p5 = page_lines(pdf, 5)
+        prefix11 = str(Path(temp) / "slide11")
+        subprocess.run(
+            ["pdftoppm", "-f", "11", "-l", "11", "-png", "-r", str(DPI), str(pdf), prefix11],
+            check=True, capture_output=True,
+        )
+        slide11 = Image.open(f"{prefix11}-11.png").convert("L")
+        p11 = page_lines(pdf, 11)
 
         bands4 = pixel_bands(slide4, 40, 420, 220, 520)
         require(len(bands4) >= 5, f"unexpected slide-4 left-column ink bands: {bands4!r}")
@@ -118,6 +125,15 @@ def main() -> None:
         report_gap("Flow title to detail", find(p5, "WCO temperature"),
                    find(p5, "Measured before atomizer"),
                    bands5[0], bands5[1], 13.0, 1.5)
+
+        bands11 = pixel_bands(slide11, 480, 920, 400, 700)
+        require(len(bands11) >= 3, f"unexpected slide-11 paragraph ink bands: {bands11!r}")
+        report_gap("Paragraph separation", find(p11, "Measure fuel mass flow"),
+                   find(p11, "Synchronize torque"),
+                   bands11[0], bands11[1], 13.0, 1.5)
+        report_gap("Paragraph separation 2", find(p11, "Synchronize torque"),
+                   find(p11, "A new independent run"),
+                   bands11[1], bands11[2], 13.0, 1.5)
 
         down = find(p5, "↓")
         top = find(p5, "Delivery + spray")
