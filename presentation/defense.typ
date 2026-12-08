@@ -52,7 +52,7 @@
 )
 // Fixed physical leading avoids em-scaled line gaps that grow with font size.
 // A 5 pt line lead and 8 pt paragraph gap provide one repeatable rhythm.
-#set par(leading: 0.4em, spacing: spacing.compact)
+#set par(leading: 0.8em, spacing: spacing.compact)
 #let ink = palette.ink
 #let muted = palette.muted
 #let faint = palette.faint
