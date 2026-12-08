@@ -63,7 +63,7 @@
     panic("Two 55 pt hero blocks must retain one explicit 8 pt layout gap.")
   }
   if footer.height != 41.45pt {
-    panic("Footer rule must contribute its 0.45 pt stroke extent and 13 pt clearances on both sides.")
+    panic("Footer sequence measured " + repr(footer.height) + "; expected 41.45 pt.")
   }
   if divider.height != 46.8pt {
     panic("Ordinary divider must contribute its 0.8 pt stroke extent and 13 pt clearances on both sides.")
