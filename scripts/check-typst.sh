@@ -44,11 +44,11 @@ fi
 # The deck spacing and equation checks use pinned PyMuPDF point spans aligned by PDF line baseline and horizontal extent.
 # Centered semantic objects keep weak vertical margins in the outer document flow.
 # Text edge bounds make those margins measurable as visible glyph-to-glyph clearances.
-# The fixture imports the exact production semantic-object primitive and checks 34→21, 21→13, and 21→21 pt pairs at 600 dpi.
+# The fixture imports the production semantic-object/container primitives and checks every Fibonacci transition plus nested-grid boundaries at 600 dpi.
 # Only the divider is rendered at 600 dpi; line-region-bounded scans keep the check efficient.
 # Grid components must propagate their first/last semantic text roles into outer flow margins.
 # The 21 pt body role uses its preceding 13 pt Fibonacci step for internal line leading.
-# Multi-paragraph text is one semantic object; internal paragraph separators collapse to the same 13 pt maximum.
+# Each paragraph is a semantic text object; adjacent paragraph margins collapse to the 13 pt maximum.
 
 python3 "$repo_root/scripts/generate-coursework.py" --source "$repo_root/manuscript/revised_proposal.typ" --gantt-template "$repo_root/coursework/gantt.typ" --activity3-template "$repo_root/coursework/templates/activity-3-prototype-validation.md.in" --schedule "$repo_root/coursework/schedule.json" --research-contract "$repo_root/research/research-contract.typ" --output-dir "$repo_root/build/coursework"
 
