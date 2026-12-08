@@ -45,9 +45,7 @@
 // Match the manuscript's owner-supplied Arial Narrow text face. Keep equations
 // in New Computer Modern Math so changing the prose face does not alter math.
 #set text(font: "Arial", size: type-scale.body, fill: rgb("#FFFFFF"), lang: "en")
-// Preserve the surrounding semantic text size. The enclosing text(size: ...)
-// selects 34 pt or 21 pt per equation; this rule changes only the math face.
-#show math.equation: set text(font: "New Computer Modern Math")
+#show math.equation: set text(font: "New Computer Modern Math") // Size inherits from the connected semantic text object.
 #let spacing = (
   // Prose leading is independently calibrated; object margins are derived from type size.
   zero: 0pt,
