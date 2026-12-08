@@ -15,6 +15,8 @@
 #let stage-top-gap = compact => if compact { 1pt } else { 3pt }
 #let stage-title-gap = compact => if compact { 2pt } else { 5pt }
 #let stage-bottom-gap = 5pt
+#let stage-cell-inset = compact => if compact { 3pt } else { 6pt }
+#let stage-number-gap = 0.25em
 #let stage-grid-gap = 3pt
 
 #let plane-horizontal-inset = 6pt
@@ -22,6 +24,7 @@
 #let plane-title-gap = 5pt
 #let plane-bottom-gap = compact => if compact { 2pt } else { 5pt }
 #let plane-grid-gap = 5pt
+#let plane-cell-inset = compact => if compact { 3pt } else { 8pt }
 
 #let section-title-above = compact => if compact { 2pt } else { 9pt }
 #let section-title-below = compact => if compact { 1pt } else { 7pt }
@@ -29,30 +32,30 @@
 #let boundary-horizontal-inset = 8pt
 #let boundary-top-gap = compact => if compact { 6pt } else { 8pt }
 #let boundary-title-gap = compact => if compact { 6pt } else { 16pt }
+#let boundary-cell-inset = compact => if compact { 6pt } else { 8pt }
+#let figure-leading = 14pt
 #let boundary-section-gap = compact => if compact { 2pt } else { 7pt }
 
 #let measurement-horizontal-inset = 7pt
 #let measurement-vertical-inset = compact => if compact { 3pt } else { 7pt }
 #let energy-horizontal-inset = 7pt
 #let energy-bottom-inset = compact => if compact { 4pt } else { 7pt }
+#let energy-title-gap = 5pt
+#let energy-detail-gap = compact => if compact { 4pt } else { 5pt }
 #let footnote-gap = 2pt
 
 #let stage = (number, title, detail, compact: false) => context {
   let cap-height = measure({ set text(size: 10pt, top-edge: "bounds", bottom-edge: "bounds"); [M] }).height
   let stroke-width = cap-height * float(sys.inputs.at("table-rule-stem-ratio"))
-  let safe-inset = (font-size) => measure({
-    set text(size: font-size, top-edge: "bounds", bottom-edge: "bounds")
-    [M]
-  }).height + stroke-width
   block(
     width: 100%,
-    inset: (x: stage-horizontal-inset, y: if compact { 3pt } else { 6pt }),
+    inset: (x: stage-horizontal-inset, y: stage-cell-inset(compact)),
     stroke: stroke-width,
   )[
     #v(stage-top-gap(compact))
     #align(center)[
       #set text(size: stage-title-size, weight: "bold")
-      #number#text()[.] #h(0.25em)#title
+      #number#text()[.] #h(stage-number-gap)#title
       #v(stage-title-gap(compact))
       #set text(size: stage-detail-size, weight: "regular")
       #detail
@@ -72,7 +75,7 @@
   }).height + stroke-width
   block(
     width: 100%,
-    inset: (x: plane-horizontal-inset, y: if compact { 3pt } else { 8pt }),
+    inset: (x: plane-horizontal-inset, y: plane-cell-inset(compact)),
     stroke: stroke-width,
   )[
     #v(plane-top-gap(compact))
@@ -104,18 +107,18 @@
   }).height + stroke-width
 
   set text(font: "Arial", size: panel-detail-size, lang: "en")
-  set par(justify: false, leading: 14pt, spacing: 0pt, first-line-indent: 0pt)
+  set par(justify: false, leading: figure-leading, spacing: 0pt, first-line-indent: 0pt)
 
   block(
     width: 100%,
-    inset: (x: boundary-horizontal-inset, y: if compact { 6pt } else { 8pt }),
+    inset: (x: boundary-horizontal-inset, y: boundary-cell-inset(compact)),
     stroke: stroke-width,
   )[
     #v(boundary-top-gap(compact))
     #text(size: panel-title-size, weight: "bold")[DECLARED SYSTEM BOUNDARY]
     #v(boundary-title-gap(compact))
     #align(center)[#text(size: stage-title-size, weight: "bold")[PROPOSED PROCESS SEQUENCE]]
-    #v(if compact { 6pt } else { 16pt })
+    #v(boundary-title-gap(compact))
 
     #grid(
       columns: 1,
@@ -144,7 +147,7 @@
     #section-title([MEASUREMENT PLANES], compact: compact)
     #grid(
       columns: (1fr, 1fr, 1fr),
-      gutter: 5pt,
+      gutter: plane-grid-gap,
       plane([FUEL PLANE], [Immediately upstream of atomizer: WCO temperature and mass flow], compact: compact),
       plane([STEAM PLANES], [Boiler outlet and expander inlet: mass flow, pressure, temperature, and quality if wet], compact: compact),
       plane([SHAFT PLANE], [Synchronized torque and speed measurement; #align(center)[$P_b = tau omega$]], compact: compact),
@@ -168,11 +171,11 @@
       stroke: stroke-width,
     )[
       #text(size: panel-title-size, weight: "bold")[SYSTEM-INPUT-TO-SHAFT ENERGY BOUNDARY]
-      #v(5pt)
+       #v(energy-title-gap)
       Inputs: WCO chemical-energy rate; auxiliary real electrical power ($P_"aux"$).
       #linebreak()
       Optional external thermal input, if measured ($Q_"ext"$).
-      #v(if compact { 4pt } else { 5pt })
+      #v(energy-detail-gap(compact))
       Output: directly measured net shaft power ($P_b$); count each input once.
     ]
 
