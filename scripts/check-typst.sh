@@ -42,6 +42,7 @@ if ! python3 -c 'import fitz' >/dev/null 2>&1; then
   python3 -m pip install --disable-pip-version-check --no-input -r "$repo_root/scripts/requirements-layout.txt"
 fi
 # The deck spacing and equation checks use pinned PyMuPDF point spans aligned by PDF line baseline and horizontal extent.
+# Centered semantic objects keep weak vertical margins in the outer document flow.
 
 python3 "$repo_root/scripts/generate-coursework.py" --source "$repo_root/manuscript/revised_proposal.typ" --gantt-template "$repo_root/coursework/gantt.typ" --activity3-template "$repo_root/coursework/templates/activity-3-prototype-validation.md.in" --schedule "$repo_root/coursework/schedule.json" --research-contract "$repo_root/research/research-contract.typ" --output-dir "$repo_root/build/coursework"
 
