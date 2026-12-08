@@ -12,7 +12,6 @@ from dataclasses import dataclass
 from pathlib import Path
 
 from PIL import Image
-import fitz
 
 DPI = 300
 SCALE = DPI / 72
@@ -98,21 +97,90 @@ def check_page_geometry(pdf: Path) -> None:
 
 
 
-def check_type_scale(pdf: Path) -> None:
-    document = fitz.open(pdf)
-    observed = {
-        round(span["size"], 1)
-        for page in document
-        for block in page.get_text("dict")["blocks"]
-        if "lines" in block
-        for line in block["lines"]
-        for span in line["spans"]
-        if span.get("text", "").strip()
+def pdf_xml_page(pdf: Path, page_number: int):
+    result = subprocess.run(
+        [
+            "pdftohtml", "-xml", "-stdout", "-i",
+            "-f", str(page_number), "-l", str(page_number),
+            str(pdf), "-",
+        ],
+        check=True, capture_output=True, text=True, encoding="utf-8",
+    )
+    root = ET.fromstring(result.stdout)
+    fonts = {
+        node.attrib["id"]: {
+            "size": float(node.attrib["size"]),
+            "family": node.attrib.get("family", ""),
+        }
+        for node in root.iter()
+        if node.tag.endswith("fontspec")
     }
+    spans = []
+    for node in root.iter():
+        if node.tag.endswith("text"):
+            value = "".join(node.itertext()).strip()
+            font_id = node.attrib.get("font")
+            if value and font_id in fonts:
+                spans.append((value, fonts[font_id]))
+    return fonts, spans
+
+
+def check_type_scale(pdf: Path) -> None:
+    observed = set()
+    for page_number in range(1, 13):
+        fonts, _ = pdf_xml_page(pdf, page_number)
+        observed.update(round(font["size"], 1) for font in fonts.values())
     required = {13.0, 21.0, 34.0, 89.0}
     missing = required - observed
-    require(not missing, f"next-Fibonacci text roles missing from PDF spans: {sorted(missing)}; observed {sorted(observed)}")
-    print(f"PDF text-size roles: {sorted(required)} pt; additional intrinsic math sizes: {sorted(observed - required)}")
+    require(not missing, f"next-Fibonacci PDF font sizes missing: {sorted(missing)}; observed {sorted(observed)}")
+    print(f"PDF font-size roles: {sorted(required)} pt; additional extracted sizes: {sorted(observed - required)}")
+
+
+def matching_text_size(spans, phrase: str) -> float:
+    matches = [font["size"] for value, font in spans if phrase.casefold() in value.casefold()]
+    require(bool(matches), f"could not locate PDF text used to pair with equation: {phrase!r}")
+    return matches[0]
+
+
+def check_math_size_matches_connected_text(pdf: Path) -> None:
+    # Page 9 contains a 34 pt primary equation and a 21 pt supporting equation.
+    _, page9 = pdf_xml_page(pdf, 9)
+    math9 = [
+        (value, font["size"])
+        for value, font in page9
+        if "math" in font["family"].casefold()
+    ]
+    require(bool(math9), "slide 9 New Computer Modern Math glyphs were not found in PDF font spans")
+    title_size = matching_text_size(page9, "Measure torque and speed at the shaft.")
+    support_size = matching_text_size(page9, "Measure force at a verified perpendicular arm")
+    math_sizes9 = {size for _, size in math9}
+    require(
+        title_size in math_sizes9,
+        f"primary equation size does not match its connected 34 pt title: title={title_size}, math={sorted(math_sizes9)}",
+    )
+    require(
+        support_size in math_sizes9,
+        f"supporting equation size does not match its connected 21 pt text: text={support_size}, math={sorted(math_sizes9)}",
+    )
+
+    # Page 12's efficiency equation is paired with the 34 pt slide title.
+    _, page12 = pdf_xml_page(pdf, 12)
+    math12 = [
+        (value, font["size"])
+        for value, font in page12
+        if "math" in font["family"].casefold()
+    ]
+    require(bool(math12), "slide 12 New Computer Modern Math glyphs were not found in PDF font spans")
+    title12_size = matching_text_size(page12, "Count every input once. Compare synchronized output.")
+    math_sizes12 = {size for _, size in math12}
+    require(
+        title12_size in math_sizes12,
+        f"efficiency equation size does not match its connected 34 pt title: title={title12_size}, math={sorted(math_sizes12)}",
+    )
+    print(
+        "Equation font-size pairing: slide 9 primary/supporting equations match "
+        f"{title_size:g}/{support_size:g} pt connected text; slide 12 equation matches {title12_size:g} pt title."
+    )
 
 
 def check_slide_six_content(pdf: Path) -> None:
@@ -132,20 +200,14 @@ def check_slide_six_content(pdf: Path) -> None:
     )
     missing = [item for item in required if item not in content]
     require(not missing, f"slide 6 lost approved research-gap content: {missing}")
-    document = fitz.open(pdf)
-    page = document[5]
-    width, height = page.rect.width, page.rect.height
-    out_of_page = []
-    for block in page.get_text("dict")["blocks"]:
-        if "lines" not in block:
-            continue
-        for line in block["lines"]:
-            for span in line["spans"]:
-                x0, y0, x1, y1 = span["bbox"]
-                if x0 < -0.5 or y0 < -0.5 or x1 > width + 0.5 or y1 > height + 0.5:
-                    out_of_page.append((span.get("text", ""), span["bbox"]))
+    out_of_page = [
+        (line.text, (line.x0, line.y0, line.x1, line.y1))
+        for line in lines
+        if line.x0 < -0.5 or line.y0 < -0.5 or line.x1 > 1152.5 or line.y1 > 648.5
+    ]
     require(not out_of_page, f"slide 6 has text outside the page: {out_of_page[:3]}")
     print("Slide 6 content audit: all five prior-work areas, study measurement, and both scope caveats retained.")
+
 
 def check_rule_element_gap(pdf: Path, image: Image.Image) -> None:
     # Find the actual full-width divider stroke, then measure the nearest text
@@ -212,6 +274,7 @@ def main() -> None:
     require(pdf.is_file() and pdf.stat().st_size > 0, f"missing PDF: {pdf}")
     check_page_geometry(pdf)
     check_type_scale(pdf)
+    check_math_size_matches_connected_text(pdf)
     check_slide_six_content(pdf)
 
     with tempfile.TemporaryDirectory(prefix="defense-spacing-") as temp:
