@@ -397,22 +397,22 @@ def main() -> None:
 
     for name in ("chapter-i", "chapter-ii", "chapter-iii"):
         chunk = chunks[name]
-        body = f'''#context {{
+        body = f'''#show par: it => {{
   let small_o_width = measure(text()[o]).width
-  let small_o_height = measure({{ set text(top-edge: "bounds", bottom-edge: "bounds"); [o] }}).height
-  let capital_o_height = measure({{ set text(top-edge: "bounds", bottom-edge: "bounds"); [O] }}).height
-  let regular_ascender = measure({{ set text(weight: "regular", top-edge: "ascender", bottom-edge: "baseline"); [H] }}).height
-  let regular_descender = measure({{ set text(weight: "regular", top-edge: "baseline", bottom-edge: "descender"); [g] }}).height
+  let small_o_height = measure(text(top-edge: "bounds", bottom-edge: "bounds")[o]).height
+  let capital_o_height = measure(text(top-edge: "bounds", bottom-edge: "bounds")[O]).height
+  let regular_ascender = measure(text(weight: "regular", top-edge: "ascender", bottom-edge: "baseline")[H]).height
+  let regular_descender = measure(text(weight: "regular", top-edge: "baseline", bottom-edge: "descender")[g]).height
   assert(small_o_width > 0pt and small_o_height > 0pt and capital_o_height > small_o_height,
     message: "Measured chapter optical metrics must be positive and correctly ordered.")
   assert(regular_ascender > 0pt and regular_descender > 0pt,
     message: "Measured chapter font line edges must be positive.")
   set text(spacing: small_o_width, top-edge: regular_ascender, bottom-edge: -regular_descender)
-  set par(justify: false, leading: small_o_height, spacing: capital_o_height, first-line-indent: 1.15em)
-  [
-{chunk}
-  ]
-}}'''
+  set par(justify: false, leading: small_o_height, spacing: capital_o_height)
+  it
+}}
+#set par(first-line-indent: 1.15em)
+{chunk}'''
         (args.output_dir / f"{name}.typ").write_text(chapter_preamble + helper_definition + "\n\n" + body, encoding="utf-8")
 
     expected_typst = {
