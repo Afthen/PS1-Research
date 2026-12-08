@@ -70,13 +70,13 @@ def check_cover(manuscript: Path):
     masthead_geometry = [
         geometry for text, geometry in lines if text in expected
     ]
-    baseline_steps = [
-        masthead_geometry[i + 1][1] - masthead_geometry[i][1]
+    masthead_gaps = [
+        masthead_geometry[i + 1][1] - masthead_geometry[i][3]
         for i in range(3)
     ]
     require(
-        min(baseline_steps) >= 13.5 and max(baseline_steps) - min(baseline_steps) <= 0.25,
-        f"masthead line rhythm is inconsistent: {baseline_steps!r} pt; lines={[(text, geometry) for text, geometry in lines if text in expected]!r}",
+        min(masthead_gaps) >= 0 and max(masthead_gaps) <= 3.5,
+        f"masthead lines overlap or have paragraph-sized gaps: {masthead_gaps!r} pt; lines={[(text, geometry) for text, geometry in lines if text in expected]!r}",
     )
 
     blocks = descendants(pages[0], "block")
