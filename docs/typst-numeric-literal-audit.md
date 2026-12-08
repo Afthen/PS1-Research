@@ -499,7 +499,7 @@ The following inventory records every numeric token on each non-comment source l
 | `presentation/defense.typ` | 43 | `34pt` | Named layout/design token | Member of a named multi-line design-token tuple; purpose is visible at the enclosing definition. | `equation: 34pt,` |
 | `presentation/defense.typ` | 51 | `0pt` | Named layout/design token | Member of a named multi-line design-token tuple; purpose is visible at the enclosing definition. | `zero: 0pt,` |
 | `presentation/defense.typ` | 52 | `13pt` | Named layout/design token | Member of a named multi-line design-token tuple; purpose is visible at the enclosing definition. | `line: 13pt,` |
-| `presentation/defense.typ` | 53 | `-9pt` | Named layout/design token | Member of a named multi-line design-token tuple; purpose is visible at the enclosing definition. | `paragraph-ink-adjustment: -9pt,` |
+| `presentation/defense.typ` | 53 | `9pt` | Named layout/design token | Member of a named multi-line design-token tuple; purpose is visible at the enclosing definition. | `paragraph-ink-adjustment: -9pt,` |
 | `presentation/defense.typ` | 54 | `13pt` | Named layout/design token | Member of a named multi-line design-token tuple; purpose is visible at the enclosing definition. | `standard: 13pt,` |
 | `presentation/defense.typ` | 55 | `13pt` | Named layout/design token | Member of a named multi-line design-token tuple; purpose is visible at the enclosing definition. | `columns: 13pt,` |
 | `presentation/defense.typ` | 56 | `13pt` | Named layout/design token | Member of a named multi-line design-token tuple; purpose is visible at the enclosing definition. | `flow: 13pt,` |
