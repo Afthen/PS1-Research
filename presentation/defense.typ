@@ -147,37 +147,58 @@
   #body(detail)
 ]
 
-#let two-col(left, right, columns: (1fr, 1fr)) = grid(
-  columns: columns,
-  gutter: spacing.columns,
-  left,
-  right,
+#let semantic-grid(content, top-size, bottom-size) = {
+  v(previous-fibonacci(top-size), weak: true)
+  content
+  v(previous-fibonacci(bottom-size), weak: true)
+}
+#let two-col(left, right, columns: (1fr, 1fr)) = semantic-grid(
+  grid(
+    columns: columns,
+    gutter: spacing.columns,
+    left,
+    right,
+  ),
+  type-scale.kicker,
+  type-scale.body,
 )
-#let weighted-two-col(left, right) = grid(
-  columns: (1.05fr, 0.95fr),
-  gutter: spacing.columns,
-  left,
-  right,
+#let weighted-two-col(left, right) = semantic-grid(
+  grid(
+    columns: (1.05fr, 0.95fr),
+    gutter: spacing.columns,
+    left,
+    right,
+  ),
+  type-scale.kicker,
+  type-scale.body,
 )
-#let three-col(left, middle, right) = grid(
-  columns: (1fr, 1fr, 1fr),
-  gutter: spacing.columns,
-  left,
-  middle,
-  right,
+#let three-col(left, middle, right) = semantic-grid(
+  grid(
+    columns: (1fr, 1fr, 1fr),
+    gutter: spacing.columns,
+    left,
+    middle,
+    right,
+  ),
+  type-scale.kicker,
+  type-scale.body,
 )
 #let flow-stage(title, detail) = [
   #centered-object(text(size: type-scale.card-title, weight: "bold", fill: ink)[#title], type-scale.card-title)
   #centered-object(text(size: type-scale.supporting, fill: palette.faint)[#detail], type-scale.supporting)
 ]
-#let flow-row(left, left-arrow, middle, right-arrow, right) = grid(
-  columns: (1fr, spacing.flow-arrow-track, 1fr, spacing.flow-arrow-track, 1fr),
-  gutter: spacing.flow,
-  left,
-  left-arrow,
-  middle,
-  right-arrow,
-  right,
+#let flow-row(left, left-arrow, middle, right-arrow, right) = semantic-grid(
+  grid(
+    columns: (1fr, spacing.flow-arrow-track, 1fr, spacing.flow-arrow-track, 1fr),
+    gutter: spacing.flow,
+    left,
+    left-arrow,
+    middle,
+    right-arrow,
+    right,
+  ),
+  type-scale.card-title,
+  type-scale.supporting,
 )
 #let flow-turn() = block(
   width: 100%,
