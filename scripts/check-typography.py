@@ -469,11 +469,13 @@ def check_manuscript_typography_tokens(source: Path):
         "#let post-table-gap = 2em",
         "#let cover-masthead-font-size = 10pt",
         "#let cover-title-paragraph-spacing = 0pt",
+        "#let cover-title-paragraph-spacing = 0pt",
         "#let outline-text-size = 10pt",
     )
     for token in required_module_tokens:
         require(token in module_text, f"owner typography contract is missing or changed: {token}")
     require("below: post-table-gap" in text, "the manuscript must apply the owner-approved 2 em post-table gap")
+    require("spacing: cover-title-paragraph-spacing" in text, "the cover title must use its named paragraph-spacing reset")
     require("#set text(size: outline-text-size)" in text, "the table of contents must use the shared 10 pt token")
 
 def check_coursework_typography_contract(repo_root: Path):
