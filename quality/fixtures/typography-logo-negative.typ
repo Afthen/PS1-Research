@@ -21,6 +21,6 @@
     align: center,
     [#align(right)[#image("../../logos/earist.png", height: masthead-height, fit: "contain")]],
     [#school-masthead],
-    [#align(left)[#move(dy: 8pt)[#image("../../logos/psme.jpg", height: height, fit: "contain")]]],
+    [#align(left)[#move(dy: 8pt)[#image("../../logos/psme.jpg", height: masthead-height, fit: "contain")]]],
   )
 }
