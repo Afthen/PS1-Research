@@ -4,17 +4,17 @@
   flipped: true,
   margin: (x: 13mm, y: 12mm),
   numbering: "1",
-  header: context align(right)[#text(size: 8pt, fill: luma(90))[PROJECT STUDY 1 | ACTIVITY 1]],
-  footer: context align(center)[#text(size: 8pt, fill: luma(90))[Idealized four-week plan · Page #counter(page).display("1")]],
+  header: context align(right)[#text(size: 12pt, fill: luma(90))[PROJECT STUDY 1 | ACTIVITY 1]],
+  footer: context align(center)[#text(size: 12pt, fill: luma(90))[Idealized four-week plan · Page #counter(page).display("1")]],
 )
-#set text(font: "Arial", size: 11pt, lang: "en", hyphenate: false)
+#set text(font: "Arial", size: 12pt, lang: "en", hyphenate: false)
 #set par(justify: false, leading: 0.18em, spacing: 0.4em)
 #align(center)[
-  #text(size: 18pt, weight: "bold")[PROJECT STUDY 1 — RESEARCH WORK PLAN]
+  #text(size: 12pt, weight: "bold")[PROJECT STUDY 1 — RESEARCH WORK PLAN]
   #v(3pt)
-  #text(size: 11pt)[Design, fabrication, and experimental evaluation of a waste-cooking-oil-fired steam system]
+  #text(size: 12pt)[Design, fabrication, and experimental evaluation of a waste-cooking-oil-fired steam system]
   #v(3pt)
-  #text(size: 9.5pt, fill: rgb("#555555"))[Idealized, continuous work plan from initial research planning through proposal defense]
+  #text(size: 12pt, fill: rgb("#555555"))[Idealized, continuous work plan from initial research planning through proposal defense]
 ]
 #v(10pt)
 #table(
@@ -28,4 +28,4 @@
   __TASK_ROWS__
 )
 #v(10pt)
-#text(size: 9pt, fill: rgb("#555555"))[The bars indicate planned periods of active work. Activities overlap intentionally to represent steady progress, review, and refinement throughout the four-week period.]
+#text(size: 12pt, fill: rgb("#555555"))[The bars indicate planned periods of active work. Activities overlap intentionally to represent steady progress, review, and refinement throughout the four-week period.]
