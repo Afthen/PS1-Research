@@ -1,5 +1,5 @@
 // Regression for both weak-space composition and production semantic text objects.
-#set page(width: 520pt, height: 480pt, margin: 24pt, fill: black)
+#set page(width: 520pt, height: 900pt, margin: 24pt, fill: black)
 #set text(font: "Arial", fill: white)
 
 #import "../../presentation/semantic-layout.typ": semantic-object
@@ -42,11 +42,20 @@
 )
 
 // These are the actual production text objects, not a spacer-only surrogate.
-#sample("PAIR-34-TO-21-FIRST", 34pt)
-#sample("PAIR-34-TO-21-SECOND", 21pt)
+#sample("PAIR89-A", 89pt)
+#sample("PAIR55-B", 55pt)
 
-#sample("PAIR-21-TO-13-FIRST", 21pt)
-#sample("PAIR-21-TO-13-SECOND", 13pt)
+#sample("PAIR34-A", 34pt)
+#sample("PAIR21-B", 21pt)
 
-#sample("PAIR-21-TO-21-FIRST", 21pt)
-#sample("PAIR-21-TO-21-SECOND", 21pt)
+#sample("PAIR21-C", 21pt)
+#sample("PAIR13-D", 13pt)
+
+#sample("PAIR13-E", 13pt)
+#sample("PAIR8-F", 8pt)
+
+#sample("PAIR21-G", 21pt)
+#sample("PAIR21-H", 21pt)
+
+#sample("PAIR34-I", 34pt)
+#sample("PAIR34-J", 34pt)
