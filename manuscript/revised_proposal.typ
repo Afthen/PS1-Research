@@ -126,8 +126,8 @@
   })
 
   layout(size => {
-    // Match the rule weight to the narrower measured character advance in the active typeface.
-    // This keeps the rule proportional to the manuscript font and size rather than a fixed point value.
+    // Match the rule weight to the narrower TrueType outline width of lowercase `l` or uppercase `I`.
+    // Normalize by the capital-M outline height, then scale by the active typeface's measured cap height.
     let cap-height = measure({ set text(top-edge: "bounds", bottom-edge: "bounds"); [M] }).height
     let rule-stroke = cap-height * float(sys.inputs.at("table-rule-stem-ratio"))
     let resolved-gutter = measure(rect(width: column-gutter, height: 0pt)).width
