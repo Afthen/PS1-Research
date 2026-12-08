@@ -162,9 +162,9 @@
           align: align,
           table.header(
             repeat: false,
-            // Put the top rule on the header cells themselves so it cannot
-            // detach during pagination or collide with the header divider.
-            ..header-cells.map(cell => table.cell(stroke: (top: rule-stroke), inset: inset, fill: none)[cell]),
+            // Place the top rule at the start of the non-repeating header.
+            table.hline(stroke: rule-stroke, position: top),
+            ..header-cells,
             table.hline(y: 0, stroke: rule-stroke, position: bottom),
           ),
           ..data,
@@ -292,9 +292,9 @@
         align: align,
         table.header(
           repeat: false,
-          // Put the top rule on the header cells themselves so it cannot
-          // detach during pagination or collide with the header divider.
-          ..header-cells.map(cell => table.cell(stroke: (top: rule-stroke), inset: inset, fill: none)[cell]),
+          // Place the top rule at the start of the non-repeating header.
+          table.hline(stroke: rule-stroke, position: top),
+          ..header-cells,
           table.hline(y: 0, stroke: rule-stroke, position: bottom),
         ),
         ..data,
