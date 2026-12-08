@@ -375,14 +375,14 @@
   gutter: 18pt,
   [
     #kicker("PRIMARY OUTCOME")
-    #v(7pt)
+    #v(14pt)
     #card-title(primary_outcome_label)
     #v(8pt)
     #body("Maximum valid sustained shaft power over the common load sweep.")
   ],
   [
     #kicker("SECONDARY OUTCOME")
-    #v(7pt)
+    #v(14pt)
     #card-title(secondary_outcome_label)
     #v(8pt)
     #body("System-input-to-shaft efficiency at synchronized operating conditions.")
@@ -392,6 +392,6 @@
 #rule()
 #v(10pt)
 #align(center)[#text(size: 15pt, weight: "bold")[One characterized batch · one controlled temperature variable · measured mechanical output]]
-#v(16pt)
+#v(24pt)
 #align(center)[#text(size: 16pt, weight: "bold")[Thank you. We welcome your questions.]]
 #foot("12", "MALGAPO")
