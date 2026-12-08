@@ -64,6 +64,7 @@
 #let semantic-object(content, size) = block(
   above: previous-fibonacci(size),
   below: previous-fibonacci(size),
+  weak: true,
 )[#content]
 #let ink = palette.ink
 #let muted = palette.muted
@@ -72,7 +73,7 @@
 #let slide-title(value) = semantic-object(text(size: type-scale.title, weight: "bold", fill: ink)[#value], type-scale.title)
 #let hero-line(value) = context {
   let glyph = text(size: type-scale.hero, weight: "bold", fill: ink, top-edge: "bounds", bottom-edge: "bounds")[#value]
-  block(above: previous-fibonacci(type-scale.hero), below: previous-fibonacci(type-scale.hero), width: 100%, height: measure(glyph).height)[#align(center)[#glyph]]
+  block(above: previous-fibonacci(type-scale.hero), below: previous-fibonacci(type-scale.hero), weak: true, width: 100%, height: measure(glyph).height)[#align(center)[#glyph]]
 }
 #let card-title(value) = semantic-object(text(size: type-scale.card-title, weight: "bold", fill: ink)[#value], type-scale.card-title)
 #let paragraph-stack(value, size, color) = {
