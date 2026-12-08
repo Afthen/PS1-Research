@@ -30,7 +30,7 @@
 #let plane-cell-inset = compact => if compact { 3pt } else { 7pt }
 
 #let section-title-above = compact => if compact { 2pt } else { 6pt }
-#let section-title-below = compact => if compact { 1pt } else { 5pt }
+#let section-title-below = compact => if compact { 4pt } else { 5pt }
 
 #let boundary-horizontal-inset = 8pt
 #let boundary-top-gap = compact => if compact { 6pt } else { 8pt }
@@ -154,7 +154,7 @@
     )
 
     #section-title([PROCESS AND SUPPORTING STREAMS], compact: compact)
-    #v(section-title-below(compact))
+    #block(height: section-title-below(compact))[]
     #grid(
       columns: (1fr, 1fr),
       gutter: plane-grid-gap,
@@ -163,7 +163,7 @@
     )
 
     #section-title([MEASUREMENT PLANES], compact: compact)
-    #v(section-title-below(compact))
+    #block(height: section-title-below(compact))[]
     #grid(
       columns: (1fr, 1fr, 1fr),
       gutter: plane-grid-gap,
@@ -173,7 +173,7 @@
     )
 
     #section-title([SYNCHRONIZED MEASUREMENT AND RAW-DATA RECORD], compact: compact)
-    #v(section-title-below(compact))
+    #block(height: section-title-below(compact))[]
     #block(
       width: 100%,
       inset: (x: measurement-horizontal-inset, y: measurement-vertical-inset(compact)),
