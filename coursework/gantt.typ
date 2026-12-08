@@ -20,20 +20,22 @@
 #context {
   let cap-height = measure({ set text(top-edge: "bounds", bottom-edge: "bounds"); [M] }).height
   let rule-stroke = cap-height * float(sys.inputs.at("table-rule-stem-ratio"))
-  table(
-    columns: (3.1fr, 0.62fr, 0.62fr, 0.62fr, 0.62fr, 2.3fr),
-    stroke: none,
-    column-gutter: 0.6em,
-    row-gutter: 0.9em,
-    inset: (x: 3pt, y: 5pt),
-    align: left,
-    table.hline(y: 0, stroke: rule-stroke),
-    table.header(repeat: false, [*Activity / workstream*], [*Week 1*], [*Week 2*], [*Week 3*], [*Week 4*], [*Expected output*]),
-    table.hline(y: 1, stroke: rule-stroke),
-    __TASK_ROWS__
-    table.hline(stroke: rule-stroke),
-    table.cell(colspan: 6, stroke: none, fill: none, inset: 0pt)[],
-  )
+  [
+    #block(width: 100%, above: 0pt, below: 0pt)[#line(length: 100%, stroke: rule-stroke)]
+    #table(
+      columns: (3.1fr, 0.62fr, 0.62fr, 0.62fr, 0.62fr, 2.3fr),
+      stroke: none,
+      column-gutter: 0.6em,
+      row-gutter: 0.9em,
+      inset: (x: 3pt, y: 5pt),
+      align: left,
+      table.header(repeat: false, [*Activity / workstream*], [*Week 1*], [*Week 2*], [*Week 3*], [*Week 4*], [*Expected output*]),
+      table.hline(y: 1, stroke: rule-stroke),
+      __TASK_ROWS__
+      table.hline(stroke: rule-stroke),
+      table.cell(colspan: 6, stroke: none, fill: none, inset: 0pt)[],
+    )
+  ]
 }
 #v(10pt)
 #text(size: 12pt, fill: rgb("#555555"))[The bars indicate planned periods of active work. Activities overlap intentionally to represent steady progress, review, and refinement throughout the four-week period.]
