@@ -15,6 +15,7 @@ SOURCES = (
     "manuscript/typography.typ",
     "research/research-contract.typ",
     "coursework/gantt.typ",
+    "presentation/defense.typ",
 )
 TOKEN_RE = re.compile(
     r"(?<![A-Za-z_])(?:\d+(?:\.\d+)?|\.\d+)(?:%|pt|mm|cm|in|em|fr|deg|rad)?(?![A-Za-z_])"
