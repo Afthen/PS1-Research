@@ -146,6 +146,13 @@ def main() -> int:
     report, counts = generate()
     if args.write:
         args.write.write_text(report, encoding="utf-8")
+    if args.check and counts.get("Unexplained layout magic number", 0):
+        print(
+            "Typst numeric-literal audit found "
+            f"{counts['Unexplained layout magic number']} unexplained layout magic-number occurrence(s).",
+            file=sys.stderr,
+        )
+        return 1
     if args.check:
         existing = args.check.read_text(encoding="utf-8")
         if existing != report:
