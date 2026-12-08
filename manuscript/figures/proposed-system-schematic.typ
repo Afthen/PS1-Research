@@ -52,12 +52,18 @@
     stroke: stroke-width,
   )[
     #v(stage-top-gap(compact))
-    #align(center)[
-      #set text(size: stage-title-size, weight: "bold")
-      #number#text()[.] #h(stage-number-gap)#title
-      #v(stage-title-gap(compact))
-      #set text(size: stage-detail-size, weight: "regular")
-      #detail
+    #block(width: 100%)[
+      #align(center)[
+        #set text(size: stage-title-size, weight: "bold")
+        #number#text()[.] #h(stage-number-gap)#title
+      ]
+    ]
+    #v(stage-title-gap(compact))
+    #block(width: 100%)[
+      #align(center)[
+        #set text(size: stage-detail-size, weight: "regular")
+        #detail
+      ]
     ]
     #v(stage-bottom-gap)
   ]
@@ -78,13 +84,17 @@
     stroke: stroke-width,
   )[
     #v(plane-top-gap(compact))
-    #align(center)[
-      #set text(size: panel-title-size, weight: "bold")
-      #title
+    #block(width: 100%)[
+      #align(center)[
+        #set text(size: panel-title-size, weight: "bold")
+        #title
+      ]
     ]
     #v(plane-title-gap)
-    #set text(size: panel-detail-size, weight: "regular")
-    #detail
+    #block(width: 100%)[
+      #set text(size: panel-detail-size, weight: "regular")
+      #detail
+    ]
     #v(plane-bottom-gap(compact))
   ]
 }
@@ -174,13 +184,17 @@
       inset: (x: energy-horizontal-inset, top: safe-inset(panel-title-size), bottom: energy-bottom-inset(compact)),
       stroke: stroke-width,
     )[
-      #text(size: panel-title-size, weight: "bold")[SYSTEM-INPUT-TO-SHAFT ENERGY BOUNDARY]
-       #v(energy-title-gap)
-      Inputs: WCO chemical-energy rate; auxiliary real electrical power ($P_"aux"$).
-      #linebreak()
-      Optional external thermal input, if measured ($Q_"ext"$).
-      #v(energy-detail-gap(compact))
-      Output: directly measured net shaft power ($P_b$); count each input once.
+      #block(width: 100%)[
+        #text(size: panel-title-size, weight: "bold")[SYSTEM-INPUT-TO-SHAFT ENERGY BOUNDARY]
+      ]
+      #v(energy-title-gap)
+      #block(width: 100%)[
+        Inputs: WCO chemical-energy rate; auxiliary real electrical power ($P_"aux"$).
+        #linebreak()
+        Optional external thermal input, if measured ($Q_"ext"$).
+        #v(energy-detail-gap(compact))
+        Output: directly measured net shaft power ($P_b$); count each input once.
+      ]
     ]
 
     #v(footnote-gap)
