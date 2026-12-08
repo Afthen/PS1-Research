@@ -72,9 +72,10 @@
 #let kicker(value) = semantic-object(text(size: type-scale.kicker, weight: "bold", fill: palette.muted)[#value], type-scale.kicker)
 #let slide-title(value) = semantic-object(text(size: type-scale.title, weight: "bold", fill: ink)[#value], type-scale.title)
 #let hero-line(value) = context {
-  block(above: spacing.hero-line-gap, below: spacing.hero-line-gap, width: 100%)[
-    #align(center)[#text(size: type-scale.hero, weight: "bold", fill: ink)[#value]]
-  ]
+  let glyph = text(size: type-scale.hero, weight: "bold", fill: ink)[#value]
+  v(spacing.hero-line-gap, weak: true)
+  block(width: 100%, height: measure(glyph).height)[#align(center)[#glyph]]
+  v(spacing.hero-line-gap, weak: true)
 }
 #let card-title(value) = semantic-object(text(size: type-scale.card-title, weight: "bold", fill: ink)[#value], type-scale.card-title)
 #let paragraph-stack(value, size, color) = {
@@ -192,13 +193,12 @@
   type-scale.supporting,
 )
 #let flow-turn() = {
+  v(previous-fibonacci(type-scale.symbol), weak: true)
   block(
-    above: previous-fibonacci(type-scale.symbol),
-    below: previous-fibonacci(type-scale.symbol),
     width: 100%,
     height: spacing.flow-turn-row-height,
   )[
-    // The row owns its layout interval; center the symbol without optical offsets.
+    // The row owns its 39 pt layout track; center the symbol without optical offsets.
     #align(center + horizon)[
       #grid(
         columns: (1fr, spacing.flow-arrow-track, 1fr, spacing.flow-arrow-track, 1fr),
@@ -211,6 +211,7 @@
       )
     ]
   ]
+  v(previous-fibonacci(type-scale.symbol), weak: true)
 }
 
 // 01 — 0:15 — IMAN
