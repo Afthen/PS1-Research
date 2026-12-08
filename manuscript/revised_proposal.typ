@@ -108,7 +108,6 @@
 #set enum(numbering: "1.", indent: 2em, body-indent: 0.5em)
 
 #align(center)[#set par(first-line-indent: 0pt)
-  #set par(first-line-indent: 0pt)
   #v(18mm)
   // The title-page masthead and long title contain explicit stacked lines;
   // use a 1 em baseline gap here to prevent the font's multi-line boxes colliding.
@@ -342,8 +341,8 @@ The Philippine studies below are grouped by their contribution to the proposed w
 #{
   set text(size: 12pt)
   set table.cell(breakable: false)
-  block(above: 1em, below: 1em)[
-    #measured-table(
+  figure(
+    measured-table(
       column-count: 3,
   table.header(repeat: true, [*Study / setting*], [*Method or reported evidence*], [*Relevance and limitation*]),
   [Abrajano et al. (2023), Subic Bay, Olongapo, and Zambales], [Surveyed WCO disposal practices among 78 restaurants; reported collection routes and disposal behaviour.], [Supports Philippine commercial-WCO supply context; does not characterize fuel or test combustion.],
@@ -355,8 +354,11 @@ The Philippine studies below are grouped by their contribution to the proposed w
   [Magnaye et al. (2024), Batangas State University], [Studied selected WCOs and a kuhol-shell-derived CuO/CaO catalyst; raw oil was filtered/preheated at 55–60 °C before biodiesel conversion.], [Full publisher PDF inspected; 55–60 °C is a biodiesel-preparation condition, not a burner setpoint.],
   [Beron et al. (2024), Mindoro State University MIMAROPA], [Used vacuum-fryer WCO from the Food Innovation Center; applied activated-charcoal filtration and biodiesel processing/characterization.], [Defined local food-processing feedstock; biodiesel pathway, not direct WCO combustion.],
   [Pepito et al. (2026), University of Science and Technology of Southern Philippines], [Evaluated ethanol-derived WCO biodiesel in a forced-draft commercial burner against LPG; reported 19.46% fuel-only thermal efficiency.], [Local burner/WBT comparator; fuel is biodiesel, not raw WCO. Blower electricity is excluded from the reported efficiency; no pressurized steam or shaft output was measured.],
-    )
-  ]
+    ),
+    kind: table,
+    placement: none,
+    caption: [Comparative Philippine literature on WCO supply, feedstock, and conversion context.],
+  )
 }
 #set text(size: 12pt)
 
@@ -365,8 +367,8 @@ The Philippine studies below are grouped by their contribution to the proposed w
 #{
   set text(size: 12pt)
   set table.cell(breakable: false)
-  block(above: 1em, below: 1em)[
-    #measured-table(
+  figure(
+    measured-table(
       column-count: 3,
   table.header(repeat: true, [*Study / setting*], [*Method or reported evidence*], [*Relevance and limitation*]),
   [Namoco et al. (2017), Cagayan de Oro], [Modified a commercial pressurized kerosene stove for restaurant-derived WCO; tested kerosene/WCO blends at a stated 30 psi fuel-tank pressure.], [Direct local WCO-stove precedent; 30 psi is fuel pressure, not boiler pressure; no useful-steam measurement.],
@@ -375,8 +377,11 @@ The Philippine studies below are grouped by their contribution to the proposed w
   
   
   [Simpao et al. (2026), University of Southeastern Philippines], [Compared WCO, waste engine oil, and a 50:50 blend in a commercial TOYA stove; assessed WBT performance, combustion, and emissions.], [Recent local raw-WCO burner/WBT study; no WCO temperature factor or steam output. Reported CO values are below the sensor's stated ±100 ppm accuracy, and 15-minute PM samples are not comparable to 24-hour WHO limits.],
-    )
-  ]
+    ),
+    kind: table,
+    placement: none,
+    caption: [Comparative Philippine literature on WCO stove, burner, and industrial R&D.],
+  )
 }
 #set text(size: 12pt)
 
@@ -389,8 +394,8 @@ International studies provide additional detail on atomization, burner design, s
 #{
   set text(size: 12pt)
   set table.cell(breakable: false)
-  block(above: 1em, below: 1em)[
-    #measured-table(
+  figure(
+    measured-table(
       column-count: 3,
   table.header(repeat: true, [*Study*], [*Method or reported evidence*], [*Relevance and limitation*]),
   
@@ -400,8 +405,11 @@ International studies provide additional detail on atomization, burner design, s
   [Hikmah (2022)], [Tested WCO in a pressurized stove; a compressor receiver charged to 5 atm supplied pressurizing/atomizing air, kerosene heated a coil and stabilization chamber, and rotameter/flowmeter settings varied primary air–fuel ratio. Thermocouples recorded burner/flame temperatures and a gas analyzer measured exhaust species.], [Direct pressurized-WCO burner and preheating precedent; measured nozzle/burner temperatures (Tspuyer up to 224 °C) are not controlled WCO-inlet-temperature levels—the factor is AFR. Fuel-tank pressure is not separately reported, and no steam output, full energy balance, uncertainty, or repeatability is reported.],
   [Ho et al. (2024)], [Compared air-assisted WCO atomization with and without a heating funnel; atomization percentage increased from 71.2% to 82.9%.], [Supports heating/atomization relevance; does not establish an optimum or safe burner setpoint.],
   [Asmoro et al. (2025)], [Tested a WCO gasification stove using a water-boiling test; reported 54.4% mean thermal efficiency and 430.1 W electrical consumption separately from fuel-only thermal efficiency.], [Useful energy-boundary comparator: auxiliary electricity is reported but excluded from the WBT efficiency denominator. Its reported fuel-consumption rate conflicts with timed fuel-volume data; it is not a steam/shaft system and its performance values are not design benchmarks.],
-    )
-  ]
+    ),
+    kind: table,
+    placement: none,
+    caption: [Comparative international literature on WCO conditioning, atomization, and burner design.],
+  )
 }
 #set text(size: 12pt)
 
@@ -410,17 +418,18 @@ International studies provide additional detail on atomization, burner design, s
 #{
   set text(size: 12pt)
   set table.cell(breakable: false)
-  block(above: 1em, below: 1em)[
-    #measured-table(
+  figure(
+    measured-table(
       column-count: 3,
   table.header(repeat: true, [*Study*], [*Method or reported evidence*], [*Relevance and limitation*]),
   
   [Sudarno et al. (2025)], [Tested a preheated WCO stove; reported 1.697 g/s steam production, 0.213 g/s fuel use, and 54.51% thermal efficiency using an open-vessel water-boiling test.], [Closest WCO/steam-output comparator; compares fuel types, not inlet temperature, and does not establish pressurized delivery or auxiliary-power-inclusive efficiency.],
   [Siricharoenpanich et al. (2026)], [Developed and experimentally tested a burner/furnace and 100 L boiler for mushroom-substrate steaming using 100% used vegetable oil and glycerol/oil blends. Reports a 3 kg water-boiling test, steam-outlet temperature 112–115 °C, 6.0–6.1 m³/min steam flow, and 72.2–73.1% boiler thermal efficiency.], [Direct used-vegetable-oil boiler/steam-output precedent. No boiler pressure is reported; WBT mass totals 6 kg against the stated 3 kg method, enthalpies correspond to 100°C despite 112–115°C reported steam, and the 6.0–6.1 m³/min flow method is unexplained. Blower electricity is excluded from thermal efficiency.],
-  
-  
-    )
-  ]
+    ),
+    kind: table,
+    placement: none,
+    caption: [Comparative international literature on WCO steam production and boiler performance.],
+  )
 }
 #set text(size: 12pt)
 
