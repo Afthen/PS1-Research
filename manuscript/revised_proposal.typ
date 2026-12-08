@@ -153,42 +153,96 @@
       width: size.width,
     ).height
 
-    let seed-height = height-of(initial)
-    // Bounded coordinate descent over complete-table height. Each pass tests
-    // every feasible pairwise transfer; step sizes halve to a 0.25% share.
-    // Convergence is local, not a proof of global minimum table height.
-    let steps = (0.08, 0.04, 0.02, 0.01, 0.005, 0.0025)
-    let refined = steps.fold(
-      (weights: initial, height: seed-height),
-      (best, step) => {
-        let w = best.weights
-        let neighbors = if column-count == 2 {
-          (
-            (w.at(0) + step, w.at(1) - step),
-            (w.at(0) - step, w.at(1) + step),
-          )
-        } else {
-          (
-            (w.at(0) + step, w.at(1) - step, w.at(2)),
-            (w.at(0) - step, w.at(1) + step, w.at(2)),
-            (w.at(0) + step, w.at(1), w.at(2) - step),
-            (w.at(0) - step, w.at(1), w.at(2) + step),
-            (w.at(0), w.at(1) + step, w.at(2) - step),
-            (w.at(0), w.at(1) - step, w.at(2) + step),
-          )
-        }
-        let trials = neighbors.filter(valid-weights).map(candidate => (
-          weights: candidate,
-          height: height-of(candidate),
-        ))
-        trials.fold(best, (winner, trial) =>
-          if trial.height < winner.height { trial } else { winner }
+    // Typst exposes measured block geometry, not a direct count of rendered
+    // glyph baselines per table cell. Normalize each cell's measured wrapped
+    // height by the active body line box, round to the nearest line-equivalent,
+    // then sum by column. This is a layout-derived line-equivalent metric:
+    // paragraph spacing and non-text blocks can contribute, so PDF inspection
+    // remains the independent visual check.
+    let line-height = measure(par(leading: 0.5em)[M]).height
+    assert(line-height > 0pt, message: "Measured body line height must be positive.")
+    let evaluate = candidate => {
+      let column-line-loads = range(0, column-count).map(column => {
+        let cell-width = candidate.at(column) * track-space - 2 * inset.x
+        let indices = range(0, all-cells.len()).filter(index =>
+          calc.rem(index, column-count) == column
         )
+        indices.map(index =>
+          calc.round(measure(all-cells.at(index), width: cell-width).height / line-height)
+        ).fold(0, (sum, count) => sum + count)
+      })
+      (
+        weights: candidate,
+        height: height-of(candidate),
+        disparity: calc.max(..column-line-loads) - calc.min(..column-line-loads),
+      )
+    }
+    let dominates = (a, b) =>
+      a.height <= b.height and a.disparity <= b.disparity and
+      (a.height < b.height or a.disparity < b.disparity)
+    let normalized-distance = (candidate, candidates) => {
+      let heights = candidates.map(item => item.height)
+      let disparities = candidates.map(item => item.disparity)
+      let min-height = calc.min(..heights)
+      let max-height = calc.max(..heights)
+      let min-disparity = calc.min(..disparities)
+      let max-disparity = calc.max(..disparities)
+      let height-range = max-height - min-height
+      let disparity-range = max-disparity - min-disparity
+      let height-loss = if height-range == 0pt { 0 } else
+        (candidate.height - min-height) / height-range
+      let disparity-loss = if disparity-range == 0 { 0 } else
+        (candidate.disparity - min-disparity) / disparity-range
+      calc.sqrt(height-loss * height-loss + disparity-loss * disparity-loss)
+    }
+    // Retain a bounded Pareto beam. Neither objective dominates by fiat:
+    // candidates survive when no other candidate is at least as good in both
+    // complete-table height and line-count disparity. The normalized
+    // utopia-distance is used only to keep the beam bounded and select its
+    // deterministic final member; it gives both objectives equal normalized
+    // standing without an arbitrary physical-unit weighting coefficient.
+    let beam-limit = 8
+    let steps = (0.08, 0.04, 0.02, 0.01, 0.005, 0.0025)
+    let frontier = steps.fold(
+      (evaluate(initial),),
+      (current, step) => {
+        let expanded = current + current.map(item => {
+          let w = item.weights
+          let neighbors = if column-count == 2 {
+            (
+              (w.at(0) + step, w.at(1) - step),
+              (w.at(0) - step, w.at(1) + step),
+            )
+          } else {
+            (
+              (w.at(0) + step, w.at(1) - step, w.at(2)),
+              (w.at(0) - step, w.at(1) + step, w.at(2)),
+              (w.at(0) + step, w.at(1), w.at(2) - step),
+              (w.at(0) - step, w.at(1), w.at(2) + step),
+              (w.at(0), w.at(1) + step, w.at(2) - step),
+              (w.at(0), w.at(1) - step, w.at(2) + step),
+            )
+          }
+          neighbors.filter(valid-weights).map(evaluate)
+        }).flatten()
+        let pareto = expanded.filter(candidate =>
+          not expanded.any(other => dominates(other, candidate))
+        )
+        pareto.sorted(key: candidate => normalized-distance(candidate, pareto))
+          .slice(0, calc.min(beam-limit, pareto.len()))
       },
     )
-    assert(refined.height > 0pt, message: "Measured table height must be positive.")
+    let selected = frontier.fold(frontier.at(0), (best, candidate) =>
+      if normalized-distance(candidate, frontier) <
+        normalized-distance(best, frontier) {
+        candidate
+      } else {
+        best
+      }
+    )
+    assert(selected.height > 0pt, message: "Measured table height must be positive.")
     table(
-      columns: columns-for(refined.weights),
+      columns: columns-for(selected.weights),
       stroke: stroke,
       column-gutter: column-gutter,
       row-gutter: row-gutter,
