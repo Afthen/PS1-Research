@@ -12,6 +12,7 @@
 #let slide-title-font-size = 29pt
 #let slide-card-title-font-size = 16pt
 #let slide-body-font-size-compact = 12pt
+#let slide-equation-detail-font-size = 18pt
 #let slide-small-font-size = 10pt
 #let slide-footer-font-size = 8pt
 #let slide-cover-title-font-size = 38pt
@@ -64,7 +65,7 @@
 #set text(font: "Libertinus Serif", size: slide-body-font-size, fill: rgb("#FFFFFF"), lang: "en")
 #set par(leading: slide-body-leading, spacing: slide-paragraph-spacing)
 #set heading(numbering: none)
-#show math.equation: set text(size: slide-flow-conclusion-font-size)
+#show math.equation: set text(size: slide-equation-font-size)
 
 #let ink = rgb("#FFFFFF")
 #let muted = rgb("#858585")
@@ -90,7 +91,7 @@
     columns: (1fr, auto),
     gutter: slide-grid-gutter-12,
     [#text(size: slide-footer-font-size, fill: muted)[PRESENTER · #speaker]],
-    [#align(right)[#text(size: 8pt, fill: muted)[PROJECT STUDY 1  ·  10-MINUTE PROPOSAL DEFENSE  ·  #n / 12]]],
+    [#align(right)[#text(size: slide-footer-font-size, fill: muted)[PROJECT STUDY 1  ·  10-MINUTE PROPOSAL DEFENSE  ·  #n / 12]]],
   )
 ]
 #let head(section, title) = [
@@ -118,7 +119,7 @@
   #v(slide-gap-18)
   #text(size: slide-cover-subtitle-font-size, fill: ink)[Effect of atomizer-inlet WCO temperature#linebreak()in a proposed boiler–steam-expander system]
   #v(slide-gap-30)
-  #text(size: 12pt)[Barotilla  ·  Dangka  ·  Enriquez  ·  Malgapo]
+  #text(size: slide-body-font-size-compact)[Barotilla  ·  Dangka  ·  Enriquez  ·  Malgapo]
 ]
 #foot("01", "IMAN")
 #pagebreak()
@@ -143,7 +144,7 @@
 #v(slide-gap-18)
 #align(center)[
   #text(size: slide-emphasis-font-size, weight: "bold")[Does atomizer-inlet WCO temperature change shaft-power performance?]
-  #v(12pt)
+  #v(slide-gap-12)
   #small("The net effect must be measured; improved atomization or hotter fuel does not automatically mean higher useful output.")
 ]
 #foot("02", "IMAN")
@@ -160,7 +161,7 @@
     #card-title("Characterize → compare → evaluate")
     #v(slide-gap-10)
     #body("1. Characterize one traceable WCO batch.\n2. Compare shaft-power-versus-load maps at three feasible atomizer-inlet temperatures.\n3. Evaluate system-input-to-shaft efficiency and supporting operating responses.\n4. Identify the best valid tested temperature condition.")
-    #v(12pt)
+    #v(slide-gap-12)
     #small("The best tested condition is selected from the measured maps; it is not a fourth treatment.")
   ],
   [
@@ -169,14 +170,14 @@
     #card-title("Bounded scope")
     #v(slide-gap-10)
     #body("One characterized raw-WCO batch · one independent variable · the tested apparatus and safe operating envelope.\n\nNo generator, multi-feedstock comparison, emissions-performance claim, commercial-readiness claim or population-wide conclusion.")
-    #v(12pt)
+    #v(slide-gap-12)
     #small("Facility access, equipment, calibration, costs and regulatory approvals remain to be verified.")
   ],
 )
-#v(16pt)
+#v(slide-gap-16)
 #rule()
-#v(12pt)
-#align(center)[#text(size: 12pt, weight: "bold")[No fabrication, pressure testing or firing before qualified review, applicable approvals, inspection and approved commissioning.]]
+#v(slide-gap-12)
+#align(center)[#text(size: slide-body-font-size-compact, weight: "bold")[No fabrication, pressure testing or firing before qualified review, applicable approvals, inspection and approved commissioning.]]
 #foot("03", "IMAN")
 #pagebreak()
 
@@ -196,7 +197,7 @@
     #panel("MECHANICAL OUTPUT", "Steam expanders", "Steam-engine and expander precedents support the use of a mechanical load and torque/speed measurement to characterize shaft output.")
   ],
 )
-#v(16pt)
+#v(slide-gap-16)
 #rule()
 #v(slide-gap-10)
 #small("The review includes experimental studies, method precedents, patents and standards. These source types are not interchangeable; patent disclosures do not prove tested performance.")
@@ -209,37 +210,37 @@
   columns: (1fr, auto, 1fr, auto, 1fr),
   gutter: slide-grid-gutter-10,
   [
-    #align(center)[#card-title("WCO temperature") #v(8pt) #small("Measured before atomizer")]
+    #align(center)[#card-title("WCO temperature") #v(slide-gap-8) #small("Measured before atomizer")]
   ],
   [#align(center)[#text(size: slide-flow-label-font-size, weight: "bold")[→]]],
   [
-    #align(center)[#card-title("Fuel properties") #v(8pt) #small("Viscosity + density")]
+    #align(center)[#card-title("Fuel properties") #v(slide-gap-8) #small("Viscosity + density")]
   ],
-  [#align(center)[#text(size: 22pt, weight: "bold")[→]]],
+  [#align(center)[#text(size: slide-flow-label-font-size, weight: "bold")[→]]],
   [
-    #align(center)[#card-title("Delivery + spray") #v(8pt) #small("Mass flow + atomization")]
+    #align(center)[#card-title("Delivery + spray") #v(slide-gap-8) #small("Mass flow + atomization")]
   ],
 )
-#align(center)[#text(size: 24pt, weight: "bold")[↓]]
+#align(center)[#text(size: slide-flow-conclusion-font-size, weight: "bold")[↓]]
 #grid(
   columns: (1fr, auto, 1fr, auto, 1fr),
   gutter: slide-grid-gutter-10,
   [
-    #align(center)[#card-title("Combustion") #v(8pt) #small("Heat release")]
+    #align(center)[#card-title("Combustion") #v(slide-gap-8) #small("Heat release")]
   ],
-  [#align(center)[#text(size: 22pt, weight: "bold")[→]]],
+  [#align(center)[#text(size: slide-flow-label-font-size, weight: "bold")[→]]],
   [
-    #align(center)[#card-title("Steam generation") #v(8pt) #small("Boiler heat transfer")]
+    #align(center)[#card-title("Steam generation") #v(slide-gap-8) #small("Boiler heat transfer")]
   ],
-  [#align(center)[#text(size: 22pt, weight: "bold")[→]]],
+  [#align(center)[#text(size: slide-flow-label-font-size, weight: "bold")[→]]],
   [
-    #align(center)[#card-title("Shaft output") #v(8pt) #small("Torque × speed")]
+    #align(center)[#card-title("Shaft output") #v(slide-gap-8) #small("Torque × speed")]
   ],
 )
 #v(slide-gap-18)
 #rule()
-#v(12pt)
-#align(center)[#text(size: 12pt)[The study tests the system-level response while holding the other declared operating conditions as consistent as practicable.]]
+#v(slide-gap-12)
+#align(center)[#text(size: slide-body-font-size-compact)[The study tests the system-level response while holding the other declared operating conditions as consistent as practicable.]]
 #foot("05", "NEIL")
 #pagebreak()
 
@@ -256,18 +257,18 @@
   [
     #kicker("WHAT THIS STUDY WILL TEST")
     #v(slide-gap-10)
-    #text(size: 21pt, weight: "bold")[Measured raw-WCO atomizer-inlet temperature]
-    #v(8pt)
+    #text(size: slide-emphasis-font-size, weight: "bold")[Measured raw-WCO atomizer-inlet temperature]
+    #v(slide-gap-8)
     #body("↓\nDirect shaft-power-versus-load response")
-    #v(8pt)
-    #text(size: 12pt)[With synchronized all-input energy accounting]
+    #v(slide-gap-8)
+    #text(size: slide-body-font-size-compact)[With synchronized all-input energy accounting]
   ],
 )
 #v(slide-gap-18)
 #rule()
-#v(12pt)
-#align(center)[#text(size: 12pt, weight: "bold")[No claim that the architecture, WCO preheating or individual components are new.]]
-#v(7pt)
+#v(slide-gap-12)
+#align(center)[#text(size: slide-body-font-size-compact, weight: "bold")[No claim that the architecture, WCO preheating or individual components are new.]]
+#v(slide-gap-7)
 #align(center)[#small("Contribution is limited to one characterized batch, the selected apparatus and the tested safe operating range.")]
 #foot("06", "NEIL")
 #pagebreak()
@@ -328,12 +329,12 @@
 // 09 — 0:40 — ERNEST
 #head("08  /  DIRECT OUTPUT MEASUREMENT", "Measure torque and speed at the shaft.")
 #align(center)[
-  #v(12pt)
+  #v(slide-gap-12)
   #text(size: slide-output-equation-font-size, weight: "bold")[$P_b = tau omega$]
   #v(slide-gap-10)
-  #text(size: 18pt)[$omega = (2 pi N) / 60$]
+  #text(size: slide-equation-detail-font-size)[$omega = (2 pi N) / 60$]
 ]
-#v(16pt)
+#v(slide-gap-16)
 #grid(
   columns: (1fr, 1fr, 1fr),
   gutter: slide-grid-gutter-18,
@@ -358,21 +359,21 @@
 #head("09  /  EXPERIMENTAL DESIGN", "Change one factor. Keep the comparison fair.")
 #align(center)[
   #kicker("SOLE INDEPENDENT VARIABLE · MEASURED IMMEDIATELY BEFORE THE ATOMIZER")
-  #v(8pt)
-  #text(size: 24pt, weight: "bold")[#independent_variable]
+  #v(slide-gap-8)
+  #text(size: slide-flow-conclusion-font-size, weight: "bold")[#independent_variable]
 ]
 #v(slide-gap-18)
 #grid(
   columns: (1fr, 1fr, 1fr),
   gutter: slide-grid-gutter-18,
   [
-    #align(center)[#text(size: slide-treatment-font-size, weight: "bold")[T1] #v(5pt) #small("Lower feasible level")]
+    #align(center)[#text(size: slide-treatment-font-size, weight: "bold")[T1] #v(slide-gap-5) #small("Lower feasible level")]
   ],
   [
-    #align(center)[#text(size: 26pt, weight: "bold")[T2] #v(5pt) #small("Intermediate level")]
+    #align(center)[#text(size: slide-treatment-font-size, weight: "bold")[T2] #v(slide-gap-5) #small("Intermediate level")]
   ],
   [
-    #align(center)[#text(size: 26pt, weight: "bold")[T3] #v(5pt) #small("Higher feasible level")]
+    #align(center)[#text(size: slide-treatment-font-size, weight: "bold")[T3] #v(slide-gap-5) #small("Higher feasible level")]
   ],
 )
 #v(slide-gap-18)
@@ -383,12 +384,12 @@
   gutter: slide-grid-gutter-24,
   [
     #kicker("HOLD CONSISTENT")
-    #v(8pt)
+    #v(slide-gap-8)
     #body("Same characterized batch\nTarget fuel mass flow\nCombustion-air condition\nBurner/atomizer configuration")
   ],
   [
     #kicker("REPEAT THE SAME SEQUENCE")
-    #v(8pt)
+    #v(slide-gap-8)
     #body("Approved expander-inlet state target\nCommon brake-load sweep\nSame steady-state acceptance rules")
   ],
 )
@@ -415,17 +416,17 @@
 )
 #v(slide-gap-17)
 #rule()
-#v(12pt)
-#align(center)[#text(size: 12pt, weight: "bold")[Calibration, repeatability, uncertainty and deviations must be documented before interpreting differences.]]
+#v(slide-gap-12)
+#align(center)[#text(size: slide-body-font-size-compact, weight: "bold")[Calibration, repeatability, uncertainty and deviations must be documented before interpreting differences.]]
 #foot("11", "MALGAPO")
 #pagebreak()
 
 // 12 — 0:40 — MALGAPO
 #head("11  /  PERFORMANCE EVALUATION", "Count every input once. Compare synchronized output.")
 #align(center)[
-  #text(size: 24pt, weight: "bold")[$eta_"sys" = P_b / dot(E)_"in" times 100%$]
+  #text(size: slide-flow-conclusion-font-size, weight: "bold")[$eta_"sys" = P_b / dot(E)_"in" times 100%$]
   #v(slide-gap-10)
-  #text(size: 12pt)[Fuel energy + auxiliary electrical real power + external thermal input]
+  #text(size: slide-body-font-size-compact)[Fuel energy + auxiliary electrical real power + external thermal input]
 ]
 #v(slide-gap-18)
 #grid(
@@ -433,16 +434,16 @@
   gutter: slide-grid-gutter-24,
   [
     #kicker("PRIMARY OUTCOME")
-    #v(7pt)
+    #v(slide-gap-7)
     #card-title(primary_outcome_label)
-    #v(8pt)
+    #v(slide-gap-8)
     #body("Maximum valid sustained shaft power over the common load sweep.")
   ],
   [
     #kicker("SECONDARY OUTCOME")
-    #v(7pt)
+    #v(slide-gap-7)
     #card-title(secondary_outcome_label)
-    #v(8pt)
+    #v(slide-gap-8)
     #body("System-input-to-shaft efficiency at synchronized operating conditions.")
   ],
 )
@@ -450,6 +451,6 @@
 #rule()
 #v(slide-gap-10)
 #align(center)[#text(size: slide-closing-font-size, weight: "bold")[One characterized batch · one controlled temperature variable · measured mechanical output]]
-#v(7pt)
+#v(slide-gap-7)
 #align(center)[#text(size: 16pt, weight: "bold")[Thank you. We welcome your questions.]]
 #foot("12", "MALGAPO")
