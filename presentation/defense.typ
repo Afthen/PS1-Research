@@ -474,3 +474,5 @@
 #v(spacing.large)
 #align(center)[#text(size: type-scale.body, weight: "bold")[Thank you. We welcome your questions.]]
 ], "12", "MALGAPO")
+
+// Keep the PDF raster-spacing regression coupled to this presentation source.
