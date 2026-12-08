@@ -124,13 +124,13 @@
     let masthead-line = body => box(
       width: 100%,
       height: 14pt,
-    )[ #align(center)[body] ]
+    )[#align(center)[#body]]
     let school-masthead = stack(
       dir: ttb,
       spacing: 0pt,
       masthead-line([#text(size: 10pt, weight: "bold")[REPUBLIC OF THE PHILIPPINES]]),
-      masthead-line([#text("EULOGIO \u{22}AMANG\u{22} RODRIGUEZ INSTITUTE OF SCIENCE AND TECHNOLOGY", size: 10pt, weight: "bold")]),
-      masthead-line([#text(size: 10pt, weight: "regular")[Nagtahan, Sampaloc, Manila 1008]]),
+      masthead-line([#text(size: 10pt, weight: "bold")[EULOGIO "AMANG" RODRIGUEZ INSTITUTE OF SCIENCE AND TECHNOLOGY]]),
+      masthead-line([#text(size: 10pt, weight: "bold")[Nagtahan, Sampaloc, Manila 1008]]),
       masthead-line([#text(size: 10pt, weight: "bold")[COLLEGE OF ENGINEERING]]),
     )
     let masthead-height = measure(school-masthead).height
