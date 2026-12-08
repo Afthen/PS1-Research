@@ -81,7 +81,7 @@
     semantic-object(
       block(width: 100%)[
         #set par(leading: spacing.line, spacing: spacing.zero)
-        text(size: size, fill: color)[#paragraph]
+        #text(size: size, fill: color)[#paragraph]
       ],
       size,
     )
