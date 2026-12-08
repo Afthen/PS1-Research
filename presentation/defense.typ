@@ -172,7 +172,7 @@
   type-scale.kicker,
   type-scale.body,
 )
-#let three-col(left, middle, right) = semantic-grid(
+#let three-col(left, middle, right, top-size: type-scale.kicker, bottom-size: type-scale.body) = semantic-grid(
   grid(
     columns: (1fr, 1fr, 1fr),
     gutter: spacing.columns,
@@ -180,8 +180,8 @@
     middle,
     right,
   ),
-  type-scale.kicker,
-  type-scale.body,
+  top-size,
+  bottom-size,
 )
 #let flow-stage(title, detail) = [
   #centered-object(text(size: type-scale.card-title, weight: "bold", fill: ink)[#title], type-scale.card-title)
@@ -418,6 +418,8 @@
     #centered-object(text(size: type-scale.card-title, weight: "bold")[T3], type-scale.card-title)
     #centered-object(text(size: type-scale.supporting, fill: palette.faint)[Higher feasible level], type-scale.supporting)
   ],
+  top-size: type-scale.card-title,
+  bottom-size: type-scale.supporting,
 )
 #rule-element()
 #two-col(
