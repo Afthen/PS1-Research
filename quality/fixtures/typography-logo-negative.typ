@@ -20,6 +20,7 @@
   assert(measure(earist-logo).height == masthead-height, message: "EARIST logo height must match the measured masthead height.")
   assert(measure(psme-logo).height == masthead-height, message: "PSME logo height must match the measured masthead height.")
   grid(
+    width: 100%,
     columns: (1fr, auto, 1fr),
     gutter: 0.6em,
     align: center,
