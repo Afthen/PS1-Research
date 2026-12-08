@@ -1,5 +1,8 @@
 // Shared Typst-native table contract for the manuscript and source-derived coursework.
 #let page-margin = 20mm
+#let zero-spacing = 0pt
+#let zero-gutter = 0pt
+#let zero-inset = 0pt
 #let body-text-size = 12pt
 #let body-leading = 0.5em
 #let body-paragraph-spacing = 0.5em
@@ -111,7 +114,7 @@
     justify: false,
     leading: table-paragraph-leading,
     spacing: table-paragraph-spacing,
-    first-line-indent: 0pt,
+    first-line-indent: no-first-line-indent,
   )
 
   let header-block = block(width: 100%, breakable: false)[
@@ -119,9 +122,9 @@
     #table(
       columns: columns,
       stroke: none,
-      column-gutter: 0pt,
-      row-gutter: 0pt,
-      inset: 0pt,
+      column-gutter: zero-gutter,
+      row-gutter: zero-gutter,
+      inset: zero-inset,
       align: align,
       ..header-row,
     )
@@ -130,9 +133,9 @@
     #table(
       columns: columns,
       stroke: none,
-      column-gutter: 0pt,
-      row-gutter: 0pt,
-      inset: 0pt,
+      column-gutter: zero-gutter,
+      row-gutter: zero-gutter,
+      inset: zero-inset,
       align: align,
       ..first-data-row,
     )
@@ -142,9 +145,9 @@
       #table(
         columns: columns,
         stroke: none,
-        column-gutter: 0pt,
+        column-gutter: zero-gutter,
         row-gutter: row-gutter,
-        inset: 0pt,
+        inset: zero-inset,
         align: align,
         ..remaining-data,
       )
