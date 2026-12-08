@@ -159,16 +159,18 @@
         row-gutter: row-gutter,
         inset: inset,
         align: align,
+        // Empty spanning sentinel rows move the outer rules inside the grid.
+        // Typst repeats outer-edge rules at page fragments; internal rules do not.
+        table.cell(colspan: column-count, stroke: none, fill: none, inset: 0pt)[],
+        table.hline(stroke: rule-stroke),
         table.header(
           repeat: false,
-          table.hline(stroke: rule-stroke),
           ..header-cells,
-          // Anchor the divider to the last header row, not the first body row.
           table.hline(stroke: rule-stroke, position: bottom),
         ),
         ..data,
-        // Place the terminal rule after all data rows, at the table boundary.
-        table.hline(stroke: rule-stroke, position: top),
+        table.hline(stroke: rule-stroke),
+        table.cell(colspan: column-count, stroke: none, fill: none, inset: 0pt)[],
       ),
       width: size.width,
     ).height
@@ -288,16 +290,18 @@
       row-gutter: row-gutter,
       inset: inset,
       align: align,
+      // Empty spanning sentinel rows move the outer rules inside the grid.
+      // Typst repeats outer-edge rules at page fragments; internal rules do not.
+      table.cell(colspan: column-count, stroke: none, fill: none, inset: 0pt)[],
+      table.hline(stroke: rule-stroke),
       table.header(
         repeat: false,
-        table.hline(stroke: rule-stroke),
         ..header-cells,
-        // Anchor the divider to the last header row, not the first body row.
         table.hline(stroke: rule-stroke, position: bottom),
       ),
       ..data,
-      // Place the terminal rule after all data rows, at the table boundary.
-      table.hline(stroke: rule-stroke, position: top),
+      table.hline(stroke: rule-stroke),
+      table.cell(colspan: column-count, stroke: none, fill: none, inset: 0pt)[],
     )
   })
 }
