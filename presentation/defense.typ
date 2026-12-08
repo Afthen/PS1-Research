@@ -2,8 +2,8 @@
 // Four uninterrupted speaker blocks; 2:30 per member. Q&A follows the prepared talk.
 // Reusable page-frame and rule primitives; slide-specific rhythm remains in semantic tokens.
 #let page-geometry = (
-  width: 13.333in,
-  height: 7.5in,
+  width: 16in,
+  height: 9in,
   margin-x: 0.62in,
   margin-y: 0.42in,
 )
@@ -13,6 +13,7 @@
 )
 
 #import "../research/research-contract.typ": feedstock_scope, independent_variable, primary_outcome, secondary_outcome, independent_variable_label, primary_outcome_label, secondary_outcome_label, input_boundary, no_generator_scope, budget_ceiling, base_case_target, expander_candidate, expander_alternative
+#import "../manuscript/figures/proposed-system-schematic.typ": proposed-system-schematic
 
 #set page(
   width: page-geometry.width,
@@ -343,30 +344,10 @@
 #pagebreak()
 
 // 07 — 0:55 — ERNEST
-#slide("06  /  PROPOSED SYSTEM", "Follow the energy from the feedstock to the brake.", [
-#three-col(
-  [
-    #panel("01", "WCO storage", "One traceable, characterized batch")
-    #v(spacing.standard)
-    #panel("02", "Condition + deliver", "Prepare, heat and meter fuel")
-  ],
-  [
-    #panel("03", "Burner + atomizer", "Mix fuel spray with combustion air")
-    #v(spacing.standard)
-    #panel("04", "Boiler", "Transfer heat to water and generate steam")
-  ],
-  [
-    #panel("05", "Steam expander", "Convert steam energy to shaft work")
-    #v(spacing.standard)
-    #panel("06", "Brake / dynamometer", "Apply load and measure mechanical output")
-  ],
-)
-#v(spacing.large)
-#rule()
-#v(spacing.standard)
-#align(center)[#text(size: type-scale.body, weight: "bold")[Fuel chemical energy → heat → steam energy → mechanical shaft output]]
-#v(spacing.compact)
-#align(center)[#small("Original proposed functional arrangement · not an as-built drawing · no generator included")]
+#slide("06  /  PROPOSED SYSTEM", "The proposed prototype follows this process boundary.", [
+  #proposed-system-schematic(compact: true, landscape: true)
+  #v(spacing.standard)
+  #align(center)[#small("Manuscript Figure 1 · proposed design representation · not fabricated or as-built · no generator included")]
 ], "07", "ERNEST")
 #pagebreak()
 
