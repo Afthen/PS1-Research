@@ -170,6 +170,20 @@
   let remaining-data = data.slice(column-count).map(cell => table.cell(
     inset: (x: horizontal-inset, y: table-data-vertical-inset),
   )[#cell])
+  // Keep the final data row and bottom rule in one unbreakable fragment. Without
+  // this boundary, a short table can leave its final rule/caption stranded alone
+  // at the top of the following page even though its last data row fit above.
+  let has-continuation = remaining-data.len() > 0
+  let earlier-continuation-data = if has-continuation {
+    remaining-data.slice(0, calc.max(0, remaining-data.len() - column-count))
+  } else {
+    ()
+  }
+  let final-data-row = if has-continuation {
+    remaining-data.slice(remaining-data.len() - column-count)
+  } else {
+    ()
+  }
 
   set par(
     justify: false,
@@ -200,8 +214,11 @@
       align: align,
       ..first-data-row,
     )
+    #if not has-continuation {
+      line(length: 100%, stroke: rule-stroke)
+    }
   ]
-  let continuation-block = if remaining-data.len() > 0 {
+  let continuation-block = if earlier-continuation-data.len() > 0 {
     v(row-gutter) + block(width: 100%, breakable: true)[
       #table(
         columns: columns,
@@ -210,13 +227,29 @@
         row-gutter: row-gutter,
         inset: zero-inset,
         align: align,
-        ..remaining-data,
+        ..earlier-continuation-data,
       )
     ]
   } else {
     []
   }
-  header-block + continuation-block + line(length: 100%, stroke: rule-stroke)
+  let final-block = if has-continuation {
+    v(row-gutter) + block(width: 100%, breakable: false)[
+      #table(
+        columns: columns,
+        stroke: none,
+        column-gutter: zero-gutter,
+        row-gutter: zero-gutter,
+        inset: zero-inset,
+        align: align,
+        ..final-data-row,
+      )
+      #line(length: 100%, stroke: rule-stroke)
+    ]
+  } else {
+    []
+  }
+  header-block + continuation-block + final-block
 }
 
 // Shared page-element components are the authoritative layout layer for manuscript composition.
