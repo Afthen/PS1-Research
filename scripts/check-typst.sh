@@ -10,6 +10,7 @@ repo_root="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 # The audit reports the full set of line-level mismatches for reproducible diagnosis.
 # Local let bindings are not treated as top-level design-token declarations.
 # The committed audit text is regenerated whenever source inventory wording changes.
+# This wrapper check must run against the same commit that owns the generated inventory.
 # Check source tooling and the committed numeric inventory before compiling.
 python3 - "$repo_root" <<'PY'
 from pathlib import Path
