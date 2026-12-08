@@ -179,20 +179,35 @@ def caption_and_footer_texts(page: ET.Element):
 
 
 def check_no_line_collisions(page: ET.Element, label: str):
-    caption_texts, footer_texts = caption_and_footer_texts(page)
-    records = [
-        (text, geometry) for text, geometry in page_lines(page)
-        if text not in caption_texts and text not in footer_texts
-    ]
-    for i, (left_text, left) in enumerate(records):
-        for right_text, right in records[i + 1 :]:
-            x_overlap = min(left[2], right[2]) - max(left[0], right[0])
-            y_overlap = min(left[3], right[3]) - max(left[1], right[1])
-            if x_overlap > 2 and y_overlap > 0.5:
-                raise SystemExit(
-                    f"Typography regression: overlapping rendered lines on {label}: "
-                    f"{left_text!r} / {right_text!r} (x-overlap {x_overlap:.2f} pt; y-overlap {y_overlap:.2f} pt; left={left!r}; right={right!r})"
-                )
+    # pdftotext's line rectangles include font ascender/descender extents, so
+    # adjacent lines can have intersecting rectangles without intersecting
+    # glyphs. Compare the actual character boxes emitted by the PDF text trace.
+    pdf_path = page.attrib.get("source-pdf")
+    require(pdf_path is not None, "rendered page is missing its PDF geometry source")
+    document = fitz.open(pdf_path)
+    page_number = int(page.attrib["number"]) - 1
+    trace_page = document[page_number]
+    glyphs = []
+    for span in trace_page.get_texttrace():
+        for char_code, glyph_id, origin, bbox in span["chars"]:
+            if char_code <= 32:
+                continue
+            glyphs.append((chr(char_code), fitz.Rect(bbox), span["seqno"]))
+    document.close()
+
+    for index, (left_text, left, left_seq) in enumerate(glyphs):
+        for right_text, right, right_seq in glyphs[index + 1:]:
+            if left_seq == right_seq:
+                continue
+            intersection = left & right
+            if intersection.is_empty or intersection.width <= 0 or intersection.height <= 0.5:
+                continue
+            raise SystemExit(
+                f"Typography regression: intersecting glyphs on {label}: "
+                f"{left_text!r} / {right_text!r}; "
+                f"intersection={tuple(intersection)!r}; "
+                f"left={tuple(left)!r}; right={tuple(right)!r}"
+            )
 
 
 def check_caption_footer_clearance(page: ET.Element, label: str):
