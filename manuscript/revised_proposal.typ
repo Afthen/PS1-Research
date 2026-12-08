@@ -178,8 +178,11 @@
       )
     }
     let dominates = (a, b) => {
-      a.height <= b.height and a.disparity <= b.disparity and
-      (a.height < b.height or a.disparity < b.disparity)
+      (
+        a.height <= b.height and
+        a.disparity <= b.disparity and
+        (a.height < b.height or a.disparity < b.disparity)
+      )
     }
     let normalized-distance = (candidate, candidates) => {
       let heights = candidates.map(item => item.height)
