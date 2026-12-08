@@ -160,11 +160,11 @@
           row-gutter: row-gutter,
           inset: inset,
           align: align,
+          // The table's y=0 grid boundary is the actual top edge; it is not
+          // a separate row and therefore cannot detach from the header.
+          table.hline(y: 0, stroke: rule-stroke),
           table.header(
             repeat: false,
-            // Anchor the top rule to the header row itself. This avoids a
-            // separate sentinel row that could paginate independently.
-            table.hline(y: 0, stroke: rule-stroke, position: top),
             ..header-cells,
             table.hline(y: 0, stroke: rule-stroke, position: bottom),
           ),
@@ -291,11 +291,11 @@
         row-gutter: row-gutter,
         inset: inset,
         align: align,
+        // The table's y=0 grid boundary is the actual top edge; it is not
+        // a separate row and therefore cannot detach from the header.
+        table.hline(y: 0, stroke: rule-stroke),
         table.header(
           repeat: false,
-          // Anchor the top rule to the header row itself. This avoids a
-          // separate sentinel row that could paginate independently.
-          table.hline(y: 0, stroke: rule-stroke, position: top),
           ..header-cells,
           table.hline(y: 0, stroke: rule-stroke, position: bottom),
         ),
