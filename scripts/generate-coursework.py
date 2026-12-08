@@ -373,11 +373,11 @@ def main() -> None:
     # metrics. Extract it as the same semantic title record used by Activity 2.
     title_block_start = cover_source.find("#block(width: 100%)[")
     title_style = '#set text(size: 12pt, weight: "bold", hyphenate: false)'
-    paragraph_style = '#set par(justify: false, leading: 0.5em, spacing: 0pt, first-line-indent: 0pt)'
     title_style_end = cover_source.find(title_style, title_block_start)
-    paragraph_style_end = cover_source.find(paragraph_style, title_style_end)
-    title_content_start = paragraph_style_end + len(paragraph_style) if paragraph_style_end >= 0 else -1
-    title_content_end = cover_source.find("\n  ]", title_content_start) if title_content_start >= 0 else -1
+    paragraph_style_start = cover_source.find("#set par(", title_style_end)
+    paragraph_style_end = cover_source.find(")", paragraph_style_start)
+    title_content_start = cover_source.find("\\n", paragraph_style_end) + 1 if paragraph_style_end >= 0 else -1
+    title_content_end = cover_source.find("\\n  ]", title_content_start) if title_content_start >= 0 else -1
     if min(title_block_start, title_style_end, paragraph_style_end, title_content_start, title_content_end) < 0:
         raise SystemExit("Could not derive the project title from the manuscript's paragraph-block cover title.")
     cover_blocks.insert(0, ("hyphenate: false", cover_source[title_content_start:title_content_end].strip()))
