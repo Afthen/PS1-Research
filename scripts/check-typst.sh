@@ -3,6 +3,9 @@
 set -euo pipefail
 
 repo_root="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+
+# Keep the categorized numeric-literal inventory synchronized with every imported layout source.
+python3 "$repo_root/scripts/audit-typst-numeric-literals.py" --check "$repo_root/docs/typst-numeric-literal-audit.md"
 output_root="${TYPST_OUTPUT_DIR:-${RUNNER_TEMP:-${TMPDIR:-/tmp}}/ps1-research-typst}"
 
 # The independent rendered-PDF geometry checker uses the repository-pinned PyMuPDF.
