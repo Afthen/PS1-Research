@@ -23,3 +23,18 @@
   kind: table,
   caption: [Multi-page table-rule and non-repeating-header regression fixture.],
 )
+
+// Place a one-row table at the foot of a page with insufficient remaining
+// height. Its final row, bottom rule, and caption must move as one fragment.
+#pagebreak()
+#text(size: 8pt)[SHORT-TABLE-ANCHOR]
+#v(130mm)
+#figure(
+  measured-table(
+    column-count: 2,
+    table.header([*SHORT-HEADER-A-UNIQUE*], [*SHORT-HEADER-B-UNIQUE*]),
+    [SHORT-TABLE-DATA-UNIQUE], [#lorem(3)],
+  ),
+  kind: table,
+  caption: [SHORT-TABLE-CAPTION-UNIQUE],
+)
