@@ -165,7 +165,7 @@
     )
 
     #section-title([PROCESS AND SUPPORTING STREAMS], compact: compact)
-    #block(height: section-heading-clearance)[]
+    #v(section-heading-clearance)
     #grid(
       columns: (1fr, 1fr),
       gutter: plane-grid-gap,
@@ -174,7 +174,7 @@
     )
 
     #section-title([MEASUREMENT PLANES], compact: compact)
-    #block(height: section-heading-clearance)[]
+    #v(section-heading-clearance)
     #grid(
       columns: (1fr, 1fr, 1fr),
       gutter: plane-grid-gap,
@@ -184,7 +184,7 @@
     )
 
     #section-title([SYNCHRONIZED MEASUREMENT AND RAW-DATA RECORD], compact: compact)
-    #block(height: section-heading-clearance)[]
+    #v(section-heading-clearance)
     #block(
       width: 100%,
       inset: (x: measurement-horizontal-inset, y: measurement-vertical-inset(compact)),
