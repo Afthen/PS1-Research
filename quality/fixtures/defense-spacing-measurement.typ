@@ -1,8 +1,8 @@
 // Regression for both weak-space composition and production semantic text objects.
-#set page(width: 520pt, height: 900pt, margin: 24pt, fill: black)
+#set page(width: 520pt, height: 1200pt, margin: 24pt, fill: black)
 #set text(font: "Arial", fill: white)
 
-#import "../../presentation/semantic-layout.typ": semantic-object
+#import "../../presentation/semantic-layout.typ": semantic-object, semantic-container
 
 #let object(top, bottom) = [
   #v(top, weak: true)
@@ -59,3 +59,15 @@
 
 #sample("PAIR34-I", 34pt)
 #sample("PAIR34-J", 34pt)
+
+#sample("GRID-OUTSIDE-FIRST", 34pt)
+#semantic-container(
+  grid(
+    columns: 1fr,
+    [#sample("GRID-FIRST", 21pt)],
+    [#sample("GRID-LAST", 13pt)],
+  ),
+  21pt,
+  13pt,
+)
+#sample("GRID-OUTSIDE-LAST", 21pt)
