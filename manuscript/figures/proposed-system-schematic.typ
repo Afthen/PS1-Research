@@ -223,3 +223,5 @@
 //   same glyph envelope and two rule widths; weak/collapsible spacing is forbidden.
 // - Fixed-height arrow rows and one shared optical offset keep each connector
 //   clear of both adjacent stage borders.
+// - The energy-boundary inset measures the bold title face and reserves two
+//   rule widths; regular-body metrics are not a safe substitute for bold glyphs.
