@@ -75,8 +75,7 @@
   let cap-height = measure({ set text(top-edge: "bounds", bottom-edge: "bounds"); [M] }).height
   let rule-stroke = cap-height * float(sys.inputs.at("table-rule-stem-ratio"))
 
-  [
-    #table(
+  table(
       columns: column-count,
       table.hline(y: 0, position: top, stroke: rule-stroke),
       stroke: stroke,
@@ -89,8 +88,7 @@
       ..first-data-row,
       ..remaining-data,
       table.hline(stroke: rule-stroke),
-    )
-  ]
+  )
 }
 #set list(marker: "–", indent: 2em, body-indent: 0.5em)
 #set enum(numbering: "1.", indent: 2em, body-indent: 0.5em)
