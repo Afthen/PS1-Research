@@ -1,8 +1,8 @@
 // Shared Typst-native table contract for the manuscript and source-derived coursework.
-// The header is a single non-repeating table.header row. Its top and bottom
-// rules live inside that row, so they are emitted once. The final rule is a
-// separate block after the breakable table, so it is emitted only after the
-// final continuation fragment. No per-fragment row strokes are used.
+// The table is composed from a non-breakable heading/first-row block, a breakable
+// data-only table, and a final rule after that table. The header is never repeated.
+// This makes the three rules one-time page-flow elements rather than per-fragment
+// table strokes: top, below header, and final bottom.
 
 #let table-default-column-gutter = 1em
 #let table-default-row-gutter = 0.5em
@@ -26,15 +26,24 @@
   assert(calc.rem(data.len(), column-count) == 0, message: "Measured table data cells must form complete rows.")
   let header-cells = if header.has("children") { header.children } else { () }
   assert(header-cells.len() == column-count, message: "Measured table header must contain one cell per column.")
+  assert(data.len() >= column-count, message: "Measured table requires at least one complete data row.")
 
+  let columns = if column-widths == auto {
+    if column-count == 2 { (1fr, 1fr) } else { (1fr, 1fr, 1fr) }
+  } else {
+    column-widths
+  }
   let cap-height = measure({ set text(top-edge: "bounds", bottom-edge: "bounds"); [M] }).height
   let rule-stroke = cap-height * float(sys.inputs.at("table-rule-stem-ratio"))
   let header-vertical-inset = cap-height * 2
   let horizontal-inset = column-gutter / 2
   let header-row = header-cells.map(cell => table.cell(
-    inset: (x: horizontal-inset),
-  )[#v(header-vertical-inset) #text(weight: "bold")[#cell] #v(header-vertical-inset)])
-  let data-cells = data.map(cell => table.cell(
+    inset: (x: horizontal-inset, top: header-vertical-inset, bottom: header-vertical-inset),
+  )[#text(weight: "bold")[#cell]])
+  let first-data-row = data.slice(0, column-count).map(cell => table.cell(
+    inset: (x: horizontal-inset, y: table-data-vertical-inset),
+  )[#cell])
+  let remaining-data = data.slice(column-count).map(cell => table.cell(
     inset: (x: horizontal-inset, y: table-data-vertical-inset),
   )[#cell])
 
@@ -45,22 +54,42 @@
     first-line-indent: 0pt,
   )
 
-  block(width: 100%, breakable: true)[
+  block(width: 100%, breakable: false)[
+    #line(length: 100%, stroke: rule-stroke)
     #table(
-      columns: if column-widths == auto { column-count } else { column-widths },
+      columns: columns,
       stroke: none,
       column-gutter: 0pt,
-      row-gutter: row-gutter,
+      row-gutter: 0pt,
       inset: 0pt,
       align: align,
-      table.header(
-        repeat: false,
-        table.hline(stroke: rule-stroke),
-        ..header-row,
-        table.hline(y: 0, position: bottom, stroke: rule-stroke),
-      ),
-      ..data-cells,
+      ..header-row,
     )
+    #line(length: 100%, stroke: rule-stroke)
+    #v(row-gutter)
+    #table(
+      columns: columns,
+      stroke: none,
+      column-gutter: 0pt,
+      row-gutter: 0pt,
+      inset: 0pt,
+      align: align,
+      ..first-data-row,
+    )
+  ]
+  #if remaining-data.len() > 0 [
+    #v(row-gutter)
+    #block(width: 100%, breakable: true)[
+      #table(
+        columns: columns,
+        stroke: none,
+        column-gutter: 0pt,
+        row-gutter: row-gutter,
+        inset: 0pt,
+        align: align,
+        ..remaining-data,
+      )
+    ]
   ]
   #line(length: 100%, stroke: rule-stroke)
 }
