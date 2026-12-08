@@ -3,6 +3,7 @@
 
 from __future__ import annotations
 
+import re
 import subprocess
 import sys
 import tempfile
@@ -84,13 +85,92 @@ def report_gap(label: str, first: Line, second: Line,
     )
 
 
+def check_page_geometry(pdf: Path) -> None:
+    result = subprocess.run(["pdfinfo", str(pdf)], check=True, capture_output=True, text=True)
+    pages = re.search(r"^Pages:\s+(\d+)$", result.stdout, re.MULTILINE)
+    size = re.search(r"^Page size:\s+([0-9.]+) x ([0-9.]+) pts$", result.stdout, re.MULTILINE)
+    require(pages is not None and int(pages.group(1)) == 12, "defense deck must contain exactly 12 slides")
+    require(size is not None, "PDF page dimensions could not be read")
+    width, height = map(float, size.groups())
+    require(abs(width - 1152.0) <= 0.05 and abs(height - 648.0) <= 0.05,
+            f"defense page must be exactly 16 × 9 in (1152 × 648 pt); got {width:.3f} × {height:.3f} pt")
+
+
+def check_rule_element_gap(image: Image.Image) -> None:
+    # Measure visible glyph-ink clearance to both edges of the full-width rule.
+    x0, x1 = int(45 * SCALE), int(1107 * SCALE)
+    y_start, y_end = int(150 * SCALE), min(image.height, int(1100 * SCALE))
+    candidates = []
+    for y in range(y_start, y_end):
+        run = longest = 0
+        for x in range(x0, x1):
+            active = image.getpixel((x, y)) >= INK_THRESHOLD
+            run = run + 1 if active else 0
+            longest = max(longest, run)
+        if longest >= int((x1 - x0) * 0.75):
+            candidates.append(y)
+    require(bool(candidates), "slide 2 full-width divider was not found in rendered pixels")
+    groups = []
+    for y in candidates:
+        if not groups or y > groups[-1][-1] + 1:
+            groups.append([y])
+        else:
+            groups[-1].append(y)
+    rule_group = max(groups, key=len)
+    rule_top, rule_bottom = rule_group[0], rule_group[-1]
+    active_rows = [
+        y for y in range(y_start, y_end)
+        if any(image.getpixel((x, y)) >= INK_THRESHOLD for x in range(x0, x1))
+    ]
+    above = [y for y in active_rows if y < rule_top]
+    below = [y for y in active_rows if y > rule_bottom]
+    require(above and below, "slide 2 divider must have visible content on both sides")
+    upper_gap = (rule_top - max(above) - 1) / SCALE
+    lower_gap = (min(below) - rule_bottom - 1) / SCALE
+    print(f"Divider element: upper visible clearance={upper_gap:.2f} pt; lower visible clearance={lower_gap:.2f} pt")
+    require(abs(upper_gap - 13.0) <= 1.5, f"divider upper visible clearance {upper_gap:.2f} pt is not 13 ± 1.5 pt")
+    require(abs(lower_gap - 13.0) <= 1.5, f"divider lower visible clearance {lower_gap:.2f} pt is not 13 ± 1.5 pt")
+
+
+def line_ink_band(image: Image.Image, line: Line) -> tuple[int, int]:
+    x0 = max(0, int((line.x0 - 2) * SCALE))
+    x1 = min(image.width, int((line.x1 + 2) * SCALE) + 1)
+    y0 = max(0, int((line.y0 - 2) * SCALE))
+    y1 = min(image.height, int((line.y1 + 2) * SCALE) + 1)
+    active = [
+        y for y in range(y0, y1)
+        if any(image.getpixel((x, y)) >= INK_THRESHOLD for x in range(x0, x1))
+    ]
+    require(bool(active), f"no raster glyph ink found for {line.text!r}")
+    return active[0], active[-1]
+
+
 def main() -> None:
     if len(sys.argv) != 2:
         raise SystemExit("Usage: check-defense-spacing.py presentation.pdf")
     pdf = Path(sys.argv[1])
     require(pdf.is_file() and pdf.stat().st_size > 0, f"missing PDF: {pdf}")
+    check_page_geometry(pdf)
 
     with tempfile.TemporaryDirectory(prefix="defense-spacing-") as temp:
+        slide1_prefix = str(Path(temp) / "slide1")
+        subprocess.run(
+            ["pdftoppm", "-f", "1", "-l", "1", "-png", "-r", str(DPI), str(pdf), slide1_prefix],
+            check=True, capture_output=True,
+        )
+        slide1 = Image.open(f"{slide1_prefix}-01.png").convert("L")
+        p1 = page_lines(pdf, 1)
+        hero_first = find(p1, "From waste cooking oil")
+        hero_second = find(p1, "to measured shaft power")
+        report_gap("Hero title line", hero_first, hero_second,
+                   line_ink_band(slide1, hero_first), line_ink_band(slide1, hero_second), 8.0, 1.0)
+
+        slide2_prefix = str(Path(temp) / "slide2")
+        subprocess.run(
+            ["pdftoppm", "-f", "2", "-l", "2", "-png", "-r", str(DPI), str(pdf), slide2_prefix],
+            check=True, capture_output=True,
+        )
+        check_rule_element_gap(Image.open(f"{slide2_prefix}-02.png").convert("L"))
         prefix = str(Path(temp) / "slide")
         subprocess.run(
             ["pdftoppm", "-f", "4", "-l", "5", "-png", "-r", str(DPI), str(pdf), prefix],
