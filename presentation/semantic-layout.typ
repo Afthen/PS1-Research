@@ -12,3 +12,9 @@
   content
   v(margin, weak: true)
 }
+
+#let semantic-container(content, first-size, last-size) = {
+  v(previous-fibonacci(first-size), weak: true)
+  content
+  v(previous-fibonacci(last-size), weak: true)
+}
