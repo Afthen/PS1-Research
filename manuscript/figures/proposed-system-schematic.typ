@@ -108,7 +108,6 @@
   below: zero-spacing,
 )[
   #align(center)[#text(size: panel-title-size, weight: "bold")[#label]]
-  #v(section-title-below(compact))
 ]
 
 #let proposed-system-schematic = (compact: false) => context {
@@ -155,6 +154,7 @@
     )
 
     #section-title([PROCESS AND SUPPORTING STREAMS], compact: compact)
+    #v(section-title-below(compact))
     #grid(
       columns: (1fr, 1fr),
       gutter: plane-grid-gap,
@@ -163,6 +163,7 @@
     )
 
     #section-title([MEASUREMENT PLANES], compact: compact)
+    #v(section-title-below(compact))
     #grid(
       columns: (1fr, 1fr, 1fr),
       gutter: plane-grid-gap,
@@ -172,6 +173,7 @@
     )
 
     #section-title([SYNCHRONIZED MEASUREMENT AND RAW-DATA RECORD], compact: compact)
+    #v(section-title-below(compact))
     #block(
       width: 100%,
       inset: (x: measurement-horizontal-inset, y: measurement-vertical-inset(compact)),
