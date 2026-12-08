@@ -401,11 +401,11 @@ def main() -> None:
   let small_o_width = measure(text()[o]).width
   let small_o_height = measure(text(top-edge: "bounds", bottom-edge: "bounds")[o]).height
   let capital_o_height = measure(text(top-edge: "bounds", bottom-edge: "bounds")[O]).height
-  let regular_ascender = measure(text(weight: "regular", top-edge: "ascender", bottom-edge: "baseline")[H]).height
-  let regular_descender = measure(text(weight: "regular", top-edge: "baseline", bottom-edge: "descender")[g]).height
+  let regular_ascender = calc.abs(measure(text(weight: "regular", top-edge: "ascender", bottom-edge: "baseline")[H]).height)
+  let regular_descender = calc.abs(measure(text(weight: "regular", top-edge: "baseline", bottom-edge: "descender")[g]).height)
   assert(small_o_width > 0pt and small_o_height > 0pt and capital_o_height > small_o_height,
     message: "Measured chapter optical metrics must be positive and correctly ordered.")
-  assert(regular_ascender > 0pt and regular_descender < 0pt,
+  assert(regular_ascender > 0pt and regular_descender > 0pt,
     message: "Measured chapter font line edges must be positive.")
   set text(spacing: small_o_width, top-edge: regular_ascender, bottom-edge: -regular_descender)
   set par(justify: false, leading: small_o_height, spacing: capital_o_height)
