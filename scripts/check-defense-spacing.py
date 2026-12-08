@@ -149,8 +149,8 @@ def main() -> None:
         stage_center = margin + 2 * (stage_width + arrow_track + gutter) + stage_width / 2
         arrow_center = (down.x0 + down.x1) / 2
         x_error = abs(arrow_center - stage_center)
-        bottom = find(p5, "Combustion")
-        middle = (find(p5, "Mass flow + atomization").y1 + bottom.y0) / 2
+        bottom_stage_line = find(p5, "Combustion")
+        middle = (find(p5, "Mass flow + atomization").y1 + bottom_stage_line.y0) / 2
         arrow_middle = (down.y0 + down.y1) / 2
         y_delta = arrow_middle - middle
         y_error = abs(y_delta)
