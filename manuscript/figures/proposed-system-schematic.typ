@@ -32,10 +32,10 @@
   #detail
 ]
 
-#let section-title = (label, compact: false) => block(
+#let section-title = (label, compact: false) => box(
   width: 100%,
-  above: if compact { 6pt } else { 12pt },
-  below: if compact { 4pt } else { 8pt },
+  height: if compact { 12pt } else { 28pt },
+  inset: 0pt,
 )[
   #align(center)[#text(size: 10pt, weight: "bold")[#label]]
 ]
