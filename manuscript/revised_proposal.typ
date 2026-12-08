@@ -157,15 +157,17 @@
           columns: columns-for(candidate),
           stroke: stroke,
           column-gutter: column-gutter,
-          row-gutter: row-gutter,
+          row-gutter: (0pt,) + range(0, row-count + 1).map(_ => row-gutter),
           inset: inset,
           align: align,
           table.header(
             repeat: false,
-            // Place the top rule at the start of the non-repeating header.
-            table.hline(stroke: rule-stroke, position: top),
+            // A zero-content spanning row carries the top rule as its bottom
+            // edge. The rule is therefore attached to the non-repeating header.
+            table.cell(colspan: column-count, fill: none, inset: 0pt)[],
+            table.hline(stroke: rule-stroke, position: bottom),
             ..header-cells,
-            table.hline(y: 1, stroke: rule-stroke),
+            table.hline(y: 1, stroke: rule-stroke, position: bottom),
           ),
           ..data,
         )
@@ -287,15 +289,17 @@
         columns: columns-for(selected.weights),
         stroke: stroke,
         column-gutter: column-gutter,
-        row-gutter: row-gutter,
+        row-gutter: (0pt,) + range(0, row-count + 1).map(_ => row-gutter),
         inset: inset,
         align: align,
         table.header(
           repeat: false,
-          // Place the top rule at the start of the non-repeating header.
-          table.hline(stroke: rule-stroke, position: top),
+          // A zero-content spanning row carries the top rule as its bottom
+          // edge. The rule is therefore attached to the non-repeating header.
+          table.cell(colspan: column-count, fill: none, inset: 0pt)[],
+          table.hline(stroke: rule-stroke, position: bottom),
           ..header-cells,
-          table.hline(y: 1, stroke: rule-stroke),
+          table.hline(y: 1, stroke: rule-stroke, position: bottom),
         ),
         ..data,
       )
