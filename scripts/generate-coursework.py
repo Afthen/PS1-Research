@@ -181,14 +181,14 @@ def render_activity2(cover_blocks: list[tuple[str, str]]) -> str:
         raise SystemExit(f"Activity 2 manuscript roster does not contain the three owner-specified members: {members}.")
     lines = [
         "#align(center)[",
-        '  #text(size: 12pt, weight: "bold")[ACTIVITY 2 — LEADER AND MEMBERS]',
-        "  #v(12pt)",
+        '  #text(size: coursework-font-size, weight: "bold")[ACTIVITY 2 — LEADER AND MEMBERS]',
+        "  #v(coursework-activity-title-gap)",
         '  #text(weight: "bold")[Project Title] #linebreak()',
         f"  {typst_text(' '.join(title.split()))}",
-        "  #v(14pt)",
+        "  #v(coursework-project-title-gap)",
         '  #text(weight: "bold")[Leader] #linebreak()',
         f"  {typst_text(leader)}",
-        "  #v(10pt)",
+        "  #v(coursework-leader-gap)",
         '  #text(weight: "bold")[Members] #linebreak()',
     ]
     lines.extend(f"  {typst_text(name)} #linebreak()" for name in members)
