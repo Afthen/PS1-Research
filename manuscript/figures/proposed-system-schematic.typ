@@ -211,3 +211,5 @@
 // Flow arrows reserve explicit clearance within the vertical process sequence.
 
 // Section-title spacing is explicit so the following grid cannot collapse into its heading.
+
+// Parent-flow gaps remain separate from block spacing to prevent layout collapse.
