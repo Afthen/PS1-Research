@@ -361,6 +361,29 @@ def check_table_fixture(fixture: Path):
     document.close()
 
 
+def measure_logo_optical_offset(path: Path) -> float:
+    pixmap = fitz.Pixmap(str(path))
+    if pixmap.colorspace and pixmap.colorspace.n not in (1, 3):
+        pixmap = fitz.Pixmap(fitz.csRGB, pixmap)
+    channels = pixmap.n
+    color_channels = channels - (1 if pixmap.alpha else 0)
+    samples = pixmap.samples
+    min_y, max_y = pixmap.height, -1
+    for y in range(pixmap.height):
+        for x in range(pixmap.width):
+            offset = (y * pixmap.width + x) * channels
+            if pixmap.alpha and samples[offset + channels - 1] <= 8:
+                continue
+            if color_channels == 1:
+                visible = samples[offset] < 245
+            else:
+                visible = min(samples[offset], samples[offset + 1], samples[offset + 2]) < 245
+            if visible:
+                min_y = min(min_y, y)
+                max_y = max(max_y, y)
+    require(max_y >= min_y, f"logo asset has no detectable visible mark: {path}")
+    return (min_y + max_y + 1) / (2 * pixmap.height) - 0.5
+
 def check_logo_source_contract(source: Path):
     text = source.read_text(encoding="utf-8")
     require("page-margin = 20mm" in text and "width: 100% - 2 * page-margin" in text and "columns: (1fr, auto, 1fr)" in text and "align: horizon + center" in text,
@@ -461,6 +484,10 @@ def expect_failure(label, check, expected_fragment):
         raise SystemExit(f"Typography regression: negative fixture was not rejected: {label}")
 
 def main():
+    if len(sys.argv) == 4 and sys.argv[1] == "--measure-logo-optical-offsets":
+        ratios = [measure_logo_optical_offset(Path(path)) for path in sys.argv[2:]]
+        print(" ".join(f"{ratio:.8f}" for ratio in ratios))
+        return
     if len(sys.argv) != 7:
         raise SystemExit(
             "Usage: check-typography.py MANUSCRIPT.pdf CHAPTER-III.pdf "
