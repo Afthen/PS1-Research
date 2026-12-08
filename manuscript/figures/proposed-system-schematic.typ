@@ -85,7 +85,6 @@
 
     section-title([SYNCHRONIZED MEASUREMENT AND RAW-DATA RECORD])
     #box(width: 100%, inset: 7pt, stroke: 0.8pt)[
-      #align(center)[#text(size: 10pt, weight: "bold")[SYNCHRONIZED MEASUREMENT AND RAW-DATA RECORD]]
       #v(3pt)
       #align(center)[
         $T_"in"$ · WCO mass flow · steam flow/state · torque · speed · $P_"aux"$ · exhaust temperature
@@ -95,11 +94,9 @@
     #v(7pt)
     #box(width: 100%, inset: 7pt, stroke: 0.8pt)[
       #text(size: 10pt, weight: "bold")[SYSTEM-INPUT-TO-SHAFT ENERGY BOUNDARY]
-      #parbreak()
-      Inputs: fuel chemical-energy rate + auxiliary real electrical power ($P_"aux"$)
-      #linebreak()
-      and optional measured external thermal input ($Q_"ext"$).
-      #parbreak()
+      #v(5pt)
+      Inputs: fuel chemical-energy rate + auxiliary real electrical power ($P_"aux"$) + optional measured external thermal input ($Q_"ext"$).
+      #v(5pt)
       Output: directly measured net shaft power ($P_b$); count each input once.
     ]
 
