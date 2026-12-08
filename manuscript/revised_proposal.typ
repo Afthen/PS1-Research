@@ -566,7 +566,7 @@ The proposed system will comprise the following functional stages: (1) WCO stora
 Figure 1 presents the original functional synthesis of the process flow and measurement boundary. The cited literature supplies measurement-method precedents; the schematic does not reproduce a published apparatus drawing and does not imply that the proposed system has been fabricated.
 
 #figure(
-  proposed-system-schematic,
+  proposed-system-schematic(),
   caption: [Proposed WCO-fired steam-to-shaft system and measurement boundary. Original synthesis informed by Weerasinghe and Hounsham (2017) and Louis (2017); not to scale, with final components and limits subject to qualified review.],
 )
 
