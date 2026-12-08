@@ -3,6 +3,7 @@
 #let zero-spacing = 0pt
 #let zero-gutter = 0pt
 #let zero-inset = 0pt
+#let point-unit = 1pt
 #let body-text-size = 12pt
 #let body-leading = 0.5em
 #let body-paragraph-spacing = 0.5em
@@ -100,7 +101,7 @@
     masthead-line([#text(size: cover-masthead-font-size, weight: "bold")[COLLEGE OF ENGINEERING]]),
   )
   let masthead-height = measure(school-masthead).height
-  let earist-logo-optical-offset = float(sys.inputs.at("earist-logo-optical-offset-pt")) * 1pt
+  let earist-logo-optical-offset = float(sys.inputs.at("earist-logo-optical-offset-pt")) * point-unit
   let psme-logo-optical-offset = float(sys.inputs.at("psme-logo-optical-offset-pt")) * 1pt
   let earist-logo = image("../logos/earist.png", width: masthead-height, height: masthead-height, fit: "contain")
   let psme-logo = image("../logos/psme.jpg", width: masthead-height, height: masthead-height, fit: "contain")
