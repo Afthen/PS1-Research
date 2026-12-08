@@ -69,6 +69,8 @@
   flow-turn-bottom: 13pt,
   flow-turn-row-height: 39pt,
   hero-line-gap: 8pt,
+  hero-line-leading: 0pt,
+  hero-line-paragraph-spacing: 0pt,
 )
 // Calibrated against rendered glyph ink: 10.5 pt additional Typst leading
 // produces an 8 pt visible body-line gap; 3.5 pt paragraph spacing produces
@@ -80,7 +82,7 @@
 #let kicker(value) = text(size: type-scale.kicker, weight: "bold", fill: palette.muted)[#value]
 #let slide-title(value) = text(size: type-scale.title, weight: "bold", fill: ink)[#value]
 #let hero-line(value) = context {
-  set par(leading: 0pt, spacing: 0pt)
+  set par(leading: spacing.hero-line-leading, spacing: spacing.hero-line-paragraph-spacing)
   let glyph = text(size: type-scale.hero, weight: "bold", fill: ink, top-edge: "bounds", bottom-edge: "bounds")[#value]
   block(width: 100%, height: measure(glyph).height)[#align(center)[#glyph]]
 }
