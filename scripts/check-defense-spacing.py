@@ -210,7 +210,9 @@ def check_semantic_spacing_fixture(pdf: Path) -> None:
             ["pdftoppm", "-f", "2", "-l", "2", "-png", "-r", str(RULE_DPI), str(pdf), prefix],
             check=True, capture_output=True,
         )
-        image = Image.open(f"{prefix}-2.png").convert("L")
+        rendered = list(Path(temp).glob("fixture-*.png"))
+        require(len(rendered) == 1, f"expected one rendered fixture page, found {len(rendered)}")
+        image = Image.open(rendered[0]).convert("L")
         lines = page_lines(pdf, 2)
         cases = (
             ("PAIR89-A", "PAIR55-B", 55.0),
