@@ -49,7 +49,7 @@
 #let spacing = (
   // Prose leading is independently calibrated; object margins are derived from type size.
   zero: 0pt,
-  line: 15.5pt,
+  line: 13pt,
   standard: 13pt,
   columns: 13pt,
   flow: 13pt,
