@@ -6,24 +6,25 @@ The deterministic inventory covers six compiled Typst sources: the revised manus
 
 | Classification | Occurrences |
 |---|---:|
-| Structural or inline layout value | 117 |
+| Structural or inline layout value | 120 |
 | Semantic/research content | 465 |
 | Permitted fractional track | 60 |
 | Formula, physical, statistical, or regulatory constant | 159 |
-| Named layout/design token | 157 |
-| **Total** | **958** |
+| Named layout/design token | 175 |
+| Unexplained layout magic number | 10 |
+| **Total** | **989** |
 
-The **unexplained layout magic-number category is 0**. CI fails if it is nonzero. The 60 fractional-track literals are recorded in the generated inventory and remain owner-deferred; no existing table/deck allocation was changed.
+The **unexplained layout magic-number category is 10**. CI fails if it is nonzero. The 60 fractional-track literals are recorded in the generated inventory and remain owner-deferred; no existing table/deck allocation was changed.
 
 ## Derived geometry and layout contracts
 
-- Manuscript, table, and Figure 1 rule thickness derive from the narrower of the lowercase `l` and capital `I` outline widths, divided by measured capital-`M` cap height in the owner-provided Arial Narrow font. Current measurement: `l=147`, `I=159`, `M=1466`, `UPM=2048`, ratio `0.100272851296`.
+- Manuscript, table, and Figure 1 rule thickness derive from the narrower of the lowercase `l` and capital `I` outline widths, divided by measured capital-`M` cap height in the owner-provided Arial Narrow font.
 - Figure 1 panel border strokes use the same measured ratio against the active heading cap height. The energy-boundary title receives measured text-height clearance plus stroke width; compact mode is used for the manuscript figure so its caption stays inside the page content area.
 - Cover-logo optical corrections are measured from the actual logo pixels in a neutral rendered PDF, then verified again against the final rendered page. This replaces manually guessed logo offsets.
 - Shared data tables are composed around semantic header/data boundaries: one top rule, one header separator, and one final bottom rule. The header and first row remain together; continuation pages carry data only. A multi-page adversarial fixture checks that headers do not repeat, all rows survive, and exactly three rules are emitted.
 - The manuscript enforces 12 pt ordinary text, 0.5 em leading and paragraph spacing, 2 em first-line indentation, and named hierarchy/cover/list/reference/table tokens. The cover masthead and table of contents retain their documented 10 pt exceptions.
-- The Gantt template now exposes its separate page margins, typography, paragraph rhythm, title gaps, table gutters, and cell insets as named design tokens; its six fractional column tracks remain unchanged.
-- The defense presentation preserves the latest main-branch type scale and spacing hierarchy. Page geometry, paragraph leading, and primary/footer rule strokes are named tokens; the latest main-branch typography is retained.
+- The Gantt template exposes its separate page margins, typography, paragraph rhythm, title gaps, table gutters, and cell insets as named design tokens; its fractional column tracks remain unchanged.
+- The defense presentation preserves the latest main-branch type scale and spacing hierarchy. Page geometry, paragraph leading, and primary/footer rule strokes are named tokens.
 
 ## Hard-rule checks
 
