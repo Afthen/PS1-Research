@@ -21,6 +21,7 @@
 #let stage-sequence-gap = 2pt
 #let flow-arrow-size = 6pt
 #let flow-arrow-height = 10pt
+#let flow-arrow-optical-offset = 2pt
 
 #let plane-horizontal-inset = 6pt
 #let plane-top-gap = compact => if compact { 3pt } else { 6pt }
@@ -73,7 +74,7 @@
 
 #let flow-arrow = block(width: 100%, height: flow-arrow-height)[
   #set par(leading: zero-spacing, spacing: zero-spacing)
-  #align(center + horizon)[#text(size: flow-arrow-size, top-edge: "bounds", bottom-edge: "bounds")[↓]]
+  #move(dy: -flow-arrow-optical-offset)[#align(center + horizon)[#text(size: flow-arrow-size, top-edge: "bounds", bottom-edge: "bounds")[↓]]]
 ]
 
 #let plane = (title, detail, compact: false) => context {
