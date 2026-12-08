@@ -17,7 +17,7 @@
 // 0.5 em leading and paragraph spacing, 2 em first-line indentation.
 #set text(font: "Arial", size: 12pt, lang: "en", hyphenate: false, top-edge: "ascender", bottom-edge: "descender")
 // Resolve table-rule weight from the active typeface and size; use the narrower of lowercase l and uppercase I.
-#let table-rule-stroke = context { calc.min(measure(text("l")).width, measure(text("I")).width) }
+#let table-rule-stroke = context calc.min(measure(text("l")).width, measure(text("I")).width)
 #set par(
   justify: true,
   leading: 0.5em,
