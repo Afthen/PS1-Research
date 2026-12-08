@@ -11,14 +11,14 @@
 #let line = text(size: 13pt)[The next line uses the same body role and paragraph leading.]
 
 #context {
-  let k = measure(grid(columns: (1fr,), [#kicker]))
-  let t = measure(grid(columns: (1fr,), [#title]))
-  let d = measure(grid(columns: (1fr,), [#detail]))
+  let k = measure(grid(columns: (1fr,), width: 100%, [#kicker]))
+  let t = measure(grid(columns: (1fr,), width: 100%, [#title]))
+  let d = measure(grid(columns: (1fr,), width: 100%, [#detail]))
   let l = measure(block(width: measure-width)[#par[#line]])
-  let kt = measure(stack(dir: ttb, spacing: 25pt, grid(columns: (1fr,), [#kicker]), grid(columns: (1fr,), [#title])))
-  let td = measure(stack(dir: ttb, spacing: 4.5pt, grid(columns: (1fr,), [#title]), grid(columns: (1fr,), [#detail])))
-  let flow = measure(stack(dir: ttb, spacing: 17.5pt, grid(columns: (1fr,), [#title]), grid(columns: (1fr,), [#detail])))
-  let body = measure(stack(dir: ttb, spacing: 16pt, grid(columns: (1fr,), [#detail]), grid(columns: (1fr,), [#line])))
+  let kt = measure(stack(dir: ttb, spacing: 25pt, grid(columns: (1fr,), width: 100%, [#kicker]), grid(columns: (1fr,), width: 100%, [#title])))
+  let td = measure(stack(dir: ttb, spacing: 4.5pt, grid(columns: (1fr,), width: 100%, [#title]), grid(columns: (1fr,), width: 100%, [#detail])))
+  let flow = measure(stack(dir: ttb, spacing: 17.5pt, grid(columns: (1fr,), width: 100%, [#title]), grid(columns: (1fr,), width: 100%, [#detail])))
+  let body = measure(stack(dir: ttb, spacing: 16pt, grid(columns: (1fr,), width: 100%, [#detail]), grid(columns: (1fr,), width: 100%, [#line])))
   [
     = Typst 0.15.1 layout measurements — defense spacing baseline
 
