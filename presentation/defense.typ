@@ -196,12 +196,8 @@
   
   // Reserve each 55 pt display line's measured glyph envelope, then add
   // the requested 8 pt inter-line gap as a separate layout interval.
-  #stack(
-    dir: ttb,
-    spacing: spacing.zero,
-    hero-line("From waste cooking oil"),
-    hero-line("to measured shaft power"),
-  )
+  #hero-line("From waste cooking oil")
+  #hero-line("to measured shaft power")
   
   #rule()
   
