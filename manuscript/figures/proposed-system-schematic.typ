@@ -105,9 +105,10 @@
 #let section-title = (label, compact: false) => block(
   width: 100%,
   above: section-title-above(compact),
-  below: section-title-below(compact),
+  below: zero-spacing,
 )[
   #align(center)[#text(size: panel-title-size, weight: "bold")[#label]]
+  #v(section-title-below(compact))
 ]
 
 #let proposed-system-schematic = (compact: false) => context {
