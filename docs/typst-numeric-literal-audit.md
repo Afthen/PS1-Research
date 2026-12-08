@@ -19,6 +19,7 @@
 
 These are deliberately left unchanged, as authorized:
 
+
 - `manuscript/revised_proposal.typ:185` — `1.2fr, 1.0fr, 1.8fr`
 - `manuscript/revised_proposal.typ:261` — `0.8fr, 2.2fr`
 - `manuscript/revised_proposal.typ:299` — `1.0fr, 1.35fr, 1.65fr`
@@ -516,7 +517,7 @@ The following inventory records every numeric token on each non-comment source l
 | `presentation/defense.typ` | 73 | `0pt` | Named layout/design token | Member of a named multi-line design-token tuple; purpose is visible at the enclosing definition. | `hero-line-paragraph-spacing: 0pt,` |
 | `presentation/defense.typ` | 87 | `100%` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `block(width: 100%, height: measure(glyph).height)[#align(center)[#glyph]]` |
 | `presentation/defense.typ` | 103 | `100%` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let rule() = line(length: 100%, stroke: rule-strokes.primary + muted)` |
-| `presentation/defense.typ` | 105 | `100%, 13pt, 13pt` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let rule-element() = block(width: 100%, above: 13pt, below: 13pt)[#rule()]` |
+| `presentation/defense.typ` | 105 | `100%, 13pt, 13pt` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let rule-element() = block(width: 100%, height: rule-strokes.primary, above: 13pt, below: 13pt)[#align(center + horizon)[#rule()]]` |
 | `presentation/defense.typ` | 107 | `100%` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `#line(length: 100%, stroke: rule-strokes.footer + muted)` |
 | `presentation/defense.typ` | 110 | `1fr` | Permitted fractional track | Explicitly retained under owner direction; allocation is recorded, not refactored. | `columns: (1fr, auto),` |
 | `presentation/defense.typ` | 113 | `1, 10, 12` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `[#align(right)[ #text(size: type-scale.metadata, fill: muted)[PROJECT STUDY 1  ·  10-MINUTE PROPOSAL DEFENSE  ·  #n / 12]]],` |
