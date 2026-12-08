@@ -411,6 +411,13 @@ def main() -> None:
 
     for name in ("chapter-i", "chapter-ii", "chapter-iii"):
         chunk = chunks[name]
+        if name == "chapter-iii":
+            # The full manuscript uses the spacious layout; the standalone chapter
+            # has tighter margins and uses the compact layout without shrinking text.
+            chunk = chunk.replace(
+                "proposed-system-schematic,",
+                "proposed-system-schematic(compact: true),",
+            )
         body = f'''#context {{
   let small_o_width = measure(text()[o]).width
   let small_o_height = measure({{ set text(top-edge: "bounds", bottom-edge: "bounds"); [o] }}).height
