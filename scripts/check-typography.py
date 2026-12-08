@@ -763,7 +763,7 @@ def main():
         "visible logo mark is vertically misaligned",
     )
     expect_failure(
-        "overlapping rendered text lines",
+        "intersecting same-size glyphs",
         lambda: check_no_line_collisions(read_pages(text_overlap_fixture)[0], "negative text-overlap fixture", text_overlap_fixture, 1),
         "intersecting glyphs",
     )
