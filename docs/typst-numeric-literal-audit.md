@@ -12,8 +12,8 @@
 | Semantic/research content | 463 |
 | Permitted fractional track | 76 |
 | Formula, physical, statistical, or regulatory constant | 158 |
-| Named layout/design token | 188 |
-| **Total** | **1013** |
+| Named layout/design token | 176 |
+| **Total** | **1001** |
 
 ## Permitted fractional-track values
 
@@ -488,28 +488,20 @@ The following inventory records every numeric token on each non-comment source l
 | `presentation/defense.typ` | 12 | `0.45pt` | Named layout/design token | Member of a named multi-line design-token tuple; purpose is visible at the enclosing definition. | `footer: 0.45pt,` |
 | `presentation/defense.typ` | 23 | `000000` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `fill: rgb("#000000"),` |
 | `presentation/defense.typ` | 31 | `858585` | Named layout/design token | Member of a named multi-line design-token tuple; purpose is visible at the enclosing definition. | `muted: rgb("#858585"),` |
-| `presentation/defense.typ` | 36 | `55pt` | Named layout/design token | Member of a named multi-line design-token tuple; purpose is visible at the enclosing definition. | `hero: 55pt,` |
-| `presentation/defense.typ` | 37 | `21pt` | Named layout/design token | Member of a named multi-line design-token tuple; purpose is visible at the enclosing definition. | `title: 21pt,` |
-| `presentation/defense.typ` | 38 | `21pt` | Named layout/design token | Member of a named multi-line design-token tuple; purpose is visible at the enclosing definition. | `card-title: 21pt,` |
-| `presentation/defense.typ` | 39 | `13pt` | Named layout/design token | Member of a named multi-line design-token tuple; purpose is visible at the enclosing definition. | `body: 13pt,` |
-| `presentation/defense.typ` | 40 | `13pt` | Named layout/design token | Member of a named multi-line design-token tuple; purpose is visible at the enclosing definition. | `supporting: 13pt,` |
-| `presentation/defense.typ` | 41 | `8pt` | Named layout/design token | Member of a named multi-line design-token tuple; purpose is visible at the enclosing definition. | `kicker: 8pt,` |
-| `presentation/defense.typ` | 42 | `8pt` | Named layout/design token | Member of a named multi-line design-token tuple; purpose is visible at the enclosing definition. | `metadata: 8pt,` |
-| `presentation/defense.typ` | 43 | `13pt` | Named layout/design token | Member of a named multi-line design-token tuple; purpose is visible at the enclosing definition. | `symbol: 13pt,` |
 | `presentation/defense.typ` | 51 | `0pt` | Named layout/design token | Member of a named multi-line design-token tuple; purpose is visible at the enclosing definition. | `zero: 0pt,` |
 | `presentation/defense.typ` | 52 | `8pt` | Named layout/design token | Member of a named multi-line design-token tuple; purpose is visible at the enclosing definition. | `line: 8pt,` |
 | `presentation/defense.typ` | 53 | `13pt` | Named layout/design token | Member of a named multi-line design-token tuple; purpose is visible at the enclosing definition. | `standard: 13pt,` |
 | `presentation/defense.typ` | 54 | `13pt` | Named layout/design token | Member of a named multi-line design-token tuple; purpose is visible at the enclosing definition. | `columns: 13pt,` |
 | `presentation/defense.typ` | 55 | `13pt` | Named layout/design token | Member of a named multi-line design-token tuple; purpose is visible at the enclosing definition. | `flow: 13pt,` |
 | `presentation/defense.typ` | 56 | `13pt` | Named layout/design token | Member of a named multi-line design-token tuple; purpose is visible at the enclosing definition. | `flow-arrow-track: 13pt,` |
-| `presentation/defense.typ` | 57 | `8pt` | Named layout/design token | Member of a named multi-line design-token tuple; purpose is visible at the enclosing definition. | `hero-line-gap: 8pt,` |
+| `presentation/defense.typ` | 57 | `21pt` | Named layout/design token | Member of a named multi-line design-token tuple; purpose is visible at the enclosing definition. | `hero-line-gap: 21pt,` |
 | `presentation/defense.typ` | 58 | `13pt` | Named layout/design token | Member of a named multi-line design-token tuple; purpose is visible at the enclosing definition. | `rule-gap: 13pt,` |
 | `presentation/defense.typ` | 59 | `13pt` | Named layout/design token | Member of a named multi-line design-token tuple; purpose is visible at the enclosing definition. | `footer-rule-gap: 13pt,` |
 | `presentation/defense.typ` | 60 | `39pt` | Named layout/design token | Member of a named multi-line design-token tuple; purpose is visible at the enclosing definition. | `flow-turn-row-height: 39pt,` |
 | `presentation/defense.typ` | 77 | `100%` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `block(width: 100%, height: measure(glyph).height)[#align(center)[#glyph]]` |
 | `presentation/defense.typ` | 87 | `100%` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `block(width: 100%)[` |
 | `presentation/defense.typ` | 97 | `100%` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let rule() = line(length: 100%, stroke: rule-strokes.primary + muted)` |
-| `presentation/defense.typ` | 100 | `100%` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let footer-rule() = rule-object(align(center + horizon)[#line(length: 100%, stroke: rule-strokes.footer + muted)], rule-strokes.footer, spacing.foote` |
+| `presentation/defense.typ` | 100 | `100%` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let footer-rule() = rule-object(align(center + horizon)[#line(length: 100%, stroke: rule-strokes.footer + muted)], rule-strokes.footer, spacing.rule-` |
 | `presentation/defense.typ` | 104 | `1fr` | Permitted fractional track | Explicitly retained under owner direction; allocation is recorded, not refactored. | `columns: (1fr, auto),` |
 | `presentation/defense.typ` | 107 | `1, 10, 12` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `[#align(right)[#text(size: type-scale.metadata, fill: muted)[PROJECT STUDY 1  ·  10-MINUTE PROPOSAL DEFENSE  ·  #n / 12]]],` |
 | `presentation/defense.typ` | 116 | `100%` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `width: 100%,` |
@@ -555,6 +547,8 @@ The following inventory records every numeric token on each non-comment source l
 | `presentation/defense.typ` | 458 | `11` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `#slide("11  /  PERFORMANCE EVALUATION", "Count every input once. Compare synchronized output.", [` |
 | `presentation/defense.typ` | 459 | `100%` | Formula, physical, statistical, or regulatory constant | Part of a stated calculation, unit conversion, uncertainty rule, or cited regulatory threshold; retain with its stated basis. | `#equation-object($eta_"sys" = P_b / dot(E)_"in" times 100%$, type-scale.title, weight: "bold")` |
 | `presentation/defense.typ` | 482 | `12` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `], "12", "MALGAPO")` |
-| `presentation/semantic-layout.typ` | 4 | `55pt, 34pt, 21pt, 13pt, 13pt, 8pt, 8pt, 5pt` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let previous-fibonacci(size) = if size == 55pt { 34pt } else if size == 21pt { 13pt } else if size == 13pt { 8pt } else if size == 8pt { 5pt } else {` |
-| `presentation/semantic-layout.typ` | 8 | `55pt, 21pt, 21pt, 8pt, 13pt, 5pt, 8pt, 3pt` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let two-back-fibonacci(size) = if size == 55pt { 21pt } else if size == 21pt { 8pt } else if size == 13pt { 5pt } else if size == 8pt { 3pt } else {` |
-| `presentation/semantic-layout.typ` | 36 | `100%` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `block(width: 100%, height: stroke-height)[#content]` |
+| `presentation/semantic-layout.typ` | 5 | `55pt, 34pt, 21pt` | Named layout/design token | Member of a named multi-line design-token tuple; purpose is visible at the enclosing definition. | `hero: (size: 55pt, element-gap: 34pt, text-gap: 21pt),` |
+| `presentation/semantic-layout.typ` | 6 | `21pt, 13pt, 8pt` | Named layout/design token | Member of a named multi-line design-token tuple; purpose is visible at the enclosing definition. | `title: (size: 21pt, element-gap: 13pt, text-gap: 8pt),` |
+| `presentation/semantic-layout.typ` | 7 | `13pt, 8pt, 5pt` | Named layout/design token | Member of a named multi-line design-token tuple; purpose is visible at the enclosing definition. | `body: (size: 13pt, element-gap: 8pt, text-gap: 5pt),` |
+| `presentation/semantic-layout.typ` | 8 | `8pt, 5pt, 3pt` | Named layout/design token | Member of a named multi-line design-token tuple; purpose is visible at the enclosing definition. | `metadata: (size: 8pt, element-gap: 5pt, text-gap: 3pt),` |
+| `presentation/semantic-layout.typ` | 43 | `100%` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `block(width: 100%, height: stroke-height)[#content]` |
