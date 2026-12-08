@@ -2,15 +2,15 @@
 // All manuscript data tables use this component so rule placement and cell geometry
 // cannot drift between individual tables.
 //
-// The supplied header is converted into an ordinary first row. It is not emitted
-// as Typst's repeating table.header element, so continuation pages cannot repeat it.
-// Three rules are generated as cell-edge strokes: top of row zero, bottom of row
-// zero, and bottom of the final data row. Column spacing is cell inset, preserving
-// continuous horizontal rules across the full table width.
+// The supplied header is emitted as an ordinary first row, not Typst's repeating
+// table.header element. Rules are attached to semantic row boundaries: top of row
+// zero, bottom of row zero, and bottom of the computed final row. No page-space
+// coordinates or page-specific offsets are used.
 
 #let table-default-column-gutter = 1em
 #let table-default-row-gutter = 0.5em
-#let table-cell-inset = 0.25em
+#let table-header-vertical-inset = 0.5em
+#let table-data-vertical-inset = 0.25em
 #let table-paragraph-leading = 0.5em
 #let table-paragraph-spacing = 0.5em
 
@@ -32,14 +32,18 @@
   assert(header-cells.len() == column-count, message: "Measured table header must contain one cell per column.")
 
   let row-count = calc.floor(data.len() / column-count) + 1
+  let header-row-index = 0
+  let final-row-index = row-count - 1
   let cap-height = measure({ set text(top-edge: "bounds", bottom-edge: "bounds"); [M] }).height
   let rule-stroke = cap-height * float(sys.inputs.at("table-rule-stem-ratio"))
-  let row-stroke = (x, y) => (
-    top: if y == 0 { rule-stroke } else { none },
-    bottom: if y == 0 or y == row-count - 1 { rule-stroke } else { none },
-  )
   let horizontal-inset = column-gutter / 2
-  let header-row = header-cells.map(cell => [#text(weight: "bold")[#cell]])
+
+  let header-row = header-cells.map(cell => table.cell(
+    inset: (x: horizontal-inset, top: table-header-vertical-inset, bottom: table-header-vertical-inset),
+  )[#text(weight: "bold")[#cell]])
+  let data-cells = data.map(cell => table.cell(
+    inset: (x: horizontal-inset, y: table-data-vertical-inset),
+  )[#cell])
 
   set par(
     justify: false,
@@ -50,12 +54,15 @@
 
   table(
     columns: if column-widths == auto { column-count } else { column-widths },
-    stroke: row-stroke,
+    stroke: none,
     column-gutter: 0pt,
     row-gutter: row-gutter,
-    inset: (x: horizontal-inset, y: table-cell-inset),
+    inset: 0pt,
     align: align,
+    table.hline(y: header-row-index, position: top, stroke: rule-stroke),
     ..header-row,
-    ..data,
+    table.hline(y: header-row-index, position: bottom, stroke: rule-stroke),
+    ..data-cells,
+    table.hline(y: final-row-index, position: bottom, stroke: rule-stroke),
   )
 }
