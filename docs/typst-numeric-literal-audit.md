@@ -8,12 +8,12 @@
 
 | Category | Numeric occurrences |
 |---|---:|
-| Structural or inline layout value | 121 |
+| Structural or inline layout value | 126 |
 | Semantic/research content | 463 |
 | Permitted fractional track | 63 |
 | Formula, physical, statistical, or regulatory constant | 159 |
 | Named layout/design token | 177 |
-| **Total** | **983** |
+| **Total** | **988** |
 
 ## Permitted fractional-track values
 
@@ -435,12 +435,16 @@ The following inventory records every numeric token on each non-comment source l
 | `manuscript/typography.typ` | 156 | `2, 1fr, 1fr, 1fr, 1fr, 1fr` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `if column-count == 2 { (1fr, 1fr) } else { (1fr, 1fr, 1fr) }` |
 | `manuscript/typography.typ` | 163 | `2` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `let horizontal-inset = column-gutter / 2` |
 | `manuscript/typography.typ` | 167 | `0` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `let first-data-row = data.slice(0, column-count).map(cell => table.cell(` |
-| `manuscript/typography.typ` | 181 | `100%` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `let header-block = block(width: 100%, breakable: false)[` |
-| `manuscript/typography.typ` | 182 | `100%` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `#line(length: 100%, stroke: rule-stroke)` |
-| `manuscript/typography.typ` | 192 | `100%` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `#line(length: 100%, stroke: rule-stroke)` |
-| `manuscript/typography.typ` | 204 | `0` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `let continuation-block = if remaining-data.len() > 0 {` |
-| `manuscript/typography.typ` | 205 | `100%` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `v(row-gutter) + block(width: 100%, breakable: true)[` |
-| `manuscript/typography.typ` | 219 | `100%` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `header-block + continuation-block + line(length: 100%, stroke: rule-stroke)` |
+| `manuscript/typography.typ` | 176 | `0` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `let has-continuation = remaining-data.len() > 0` |
+| `manuscript/typography.typ` | 178 | `0, 0` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `remaining-data.slice(0, calc.max(0, remaining-data.len() - column-count))` |
+| `manuscript/typography.typ` | 195 | `100%` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `let header-block = block(width: 100%, breakable: false)[` |
+| `manuscript/typography.typ` | 196 | `100%` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `#line(length: 100%, stroke: rule-stroke)` |
+| `manuscript/typography.typ` | 206 | `100%` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `#line(length: 100%, stroke: rule-stroke)` |
+| `manuscript/typography.typ` | 218 | `100%` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `line(length: 100%, stroke: rule-stroke)` |
+| `manuscript/typography.typ` | 221 | `0` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `let continuation-block = if earlier-continuation-data.len() > 0 {` |
+| `manuscript/typography.typ` | 222 | `100%` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `v(row-gutter) + block(width: 100%, breakable: true)[` |
+| `manuscript/typography.typ` | 237 | `100%` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `v(row-gutter) + block(width: 100%, breakable: false)[` |
+| `manuscript/typography.typ` | 247 | `100%` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `#line(length: 100%, stroke: rule-stroke)` |
 | `research/research-contract.typ` | 16 | `40, 000` | Semantic/research content | Year, identifier, count, measured/reported value, standard number, or other research content—not a layout parameter. | `#let budget_ceiling = "₱40,000"` |
 | `research/research-contract.typ` | 17 | `20, 000` | Semantic/research content | Year, identifier, count, measured/reported value, standard number, or other research content—not a layout parameter. | `#let base_case_target = "₱20,000"` |
 | `coursework/gantt.typ` | 8 | `1` | Semantic/research content | Year, identifier, count, measured/reported value, standard number, or other research content—not a layout parameter. | `numbering: "1",` |
