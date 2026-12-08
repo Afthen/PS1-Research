@@ -475,6 +475,27 @@ def check_manuscript_typography_tokens(source: Path):
     require("below: post-table-gap" in text, "the manuscript must apply the owner-approved 2 em post-table gap")
     require("#set text(size: outline-text-size)" in text, "the table of contents must use the shared 10 pt token")
 
+def check_coursework_typography_contract(repo_root: Path):
+    generator = (repo_root / "scripts/generate-coursework.py").read_text(encoding="utf-8")
+    gantt = (repo_root / "coursework/gantt.typ").read_text(encoding="utf-8")
+    shared_import = '#import "/manuscript/typography.typ": *'
+    for label, text in (("coursework generator", generator), ("Gantt template", gantt)):
+        require(shared_import in text, f"{label} must import the shared typography module")
+        require("size: body-text-size" in text, f"{label} must inherit the shared body-text-size token")
+    for token in (
+        "margin: page-margin",
+        "leading: body-leading",
+        "spacing: body-paragraph-spacing",
+        "first-line-indent: (amount: body-first-line-indent, all: true)",
+        "below: post-table-gap",
+    ):
+        require(token in generator, f"generated coursework preamble is missing shared token: {token}")
+    require("body = chunk" in generator, "generated chapter text must not be wrapped in independent optical-metric overrides")
+    require("small_o_width" not in generator and "capital_o_height" not in generator,
+            "generated coursework must not derive replacement typography from ad-hoc glyph metrics")
+    require("margin: 18mm" not in generator and "leading: 0.12em" not in generator,
+            "generated coursework must not retain its former divergent margins or line spacing")
+
 def check_logo_source_contract(source: Path):
     text = source.read_text(encoding="utf-8")
     module_text = (source.parent / "typography.typ").read_text(encoding="utf-8")
@@ -610,6 +631,7 @@ def main():
     check_schematic(manuscript_pages, chapter_iii)
     check_bold_wrap_fixture(bold_fixture)
     check_manuscript_typography_tokens(source)
+    check_coursework_typography_contract(repo_root)
     check_logo_source_contract(source)
     check_logo_masthead_alignment(manuscript)
     margin_match = re.search(r"#let page-margin = ([0-9.]+)mm", (source.parent / "typography.typ").read_text(encoding="utf-8"))
