@@ -220,3 +220,5 @@
 }
 
 // Shared page-element components are the authoritative layout layer for manuscript composition.
+
+// Chapter leading is calibrated against the rendered text-line glyph bounds.
