@@ -263,8 +263,8 @@ def validate_coursework_text_sizes(paths: list[Path]) -> None:
     for path in paths:
         source = path.read_text(encoding="utf-8")
         if path.name == "activity-1-gantt.typ":
-            if "#let gantt-body-font-size = 12pt" not in source:
-                raise SystemExit("The standalone Gantt template must retain its named 12 pt body-font token.")
+            if '#import "/manuscript/typography.typ": *' not in source or "size: body-text-size" not in source:
+                raise SystemExit("The standalone Gantt output must use the shared typography module and body-text-size token.")
         else:
             if '#import "../../manuscript/typography.typ": *' not in source:
                 raise SystemExit(f"{path.name} does not import the shared typography and table contract.")
