@@ -104,8 +104,8 @@
 #let small(value) = paragraph-stack(value, type-scale.supporting, palette.faint)
 #let rule() = line(length: 100%, stroke: rule-strokes.primary + muted)
 // Rules occupy explicit stroke-aware blocks with layout clearance on both sides.
-#let rule-element() = rule-object(align(center + horizon)[#rule()], rule-strokes.primary, spacing.rule-gap)
-#let footer-rule() = rule-object(align(center + horizon)[#line(length: 100%, stroke: rule-strokes.footer + muted)], rule-strokes.footer, spacing.rule-gap, below-gap: previous-fibonacci(type-scale.metadata))
+#let rule-element() = rule-object(align(center + horizon)[#rule()], rule-strokes.primary, spacing.rule-gap, spacing.rule-gap)
+#let footer-rule() = rule-object(align(center + horizon)[#line(length: 100%, stroke: rule-strokes.footer + muted)], rule-strokes.footer, spacing.rule-gap, previous-fibonacci(type-scale.metadata))
 #let foot(n, speaker) = [
   #footer-rule()
   #grid(
