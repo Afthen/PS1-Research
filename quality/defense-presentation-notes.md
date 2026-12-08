@@ -1,91 +1,150 @@
 <!-- authored-by:assistant -->
 
-# Five-minute defense presentation — presenter notes
+# Ten-minute defense presentation — presenter script and notes
 
 **Presentation source:** `presentation/defense.typ`  
 **Shared research definitions:** `research/research-contract.typ`  
 **Defense:** 9 December 2026  
-**Hard ceiling:** 5:00. Planned delivery: **4:55**, leaving five seconds of margin.
+**Prepared-talk target:** **10:00**. Questions begin after the final handoff and are not included in this timing.
 
-## Speaker sequence — no returns or shared slides
+## 1. Speaker sequence and exact time budget
 
-The four speakers present in one continuous sequence. Once a member hands off, that member does not speak again during the prepared presentation. There are no shared slides and no intra-slide handoffs.
+Four uninterrupted speaking blocks remain in the established order. Each member receives 2:30. No shared slides, intra-slide handoffs, or returns to the prepared presentation.
 
-| Slides | Time | Cumulative | Speaker | Continuous responsibility |
-|---|---:|---:|---|---|
-| 1–3 | 1:10 | 1:10 | **Iman — Member 1** | Title, problem/purpose, scope limits and safety holdpoints |
-| 4 | 0:45 | 1:55 | **Neil — Member 2** | Prior art and bounded research gap |
-| 5–6 | 1:25 | 3:20 | **Ernest — Member 3** | Proposed system and direct mechanical shaft-power measurement |
-| 7–8 | 1:35 | 4:55 | **Malgapo — Member 4** | Experimental logic, synchronized all-input accounting, conclusion and questions |
+| Slides | Slide times | Speaker | Responsibility | Block time | Cumulative |
+|---|---|---|---|---:|---:|
+| 1–3 | 0:15 + 1:00 + 1:15 | **Iman — Member 1** | Problem, rationale, objectives, significance, scope and limitations | **2:30** | 2:30 |
+| 4–6 | 0:55 + 0:55 + 0:40 | **Neil — Member 2** | Literature synthesis, conceptual logic and bounded gap | **2:30** | 5:00 |
+| 7–9 | 0:55 + 0:55 + 0:40 | **Ernest — Member 3** | Proposed system, engineering basis and shaft-power measurement | **2:30** | 7:30 |
+| 10–12 | 0:55 + 0:55 + 0:40 | **Malgapo — Member 4** | Experimental design, procedure, data quality and performance evaluation | **2:30** | **10:00** |
 
-The timing includes slide 1 at 0:05, slide 2 at 0:35, slide 3 at 0:30, slide 4 at 0:45, slide 5 at 0:50, slide 6 at 0:35, slide 7 at 0:55, and slide 8 at 0:40.
+The timing is a planned delivery budget, not evidence of a completed natural-pace rehearsal. The script is written for explanation, not word-for-word memorization. Each presenter should use their own natural phrasing while preserving the technical meaning and time allocation.
 
-Do not fill the five-second margin. If interrupted, answer the question and let the chair manage the remaining sequence. During Q&A, any member may answer a question; the no-return rule applies to the prepared presentation, not panel-directed answers.
+---
 
-## Slide-by-slide speaking cues
+## 2. Complete slide-by-slide script
 
-### 1 — Iman: Introduce the proposal (0:05)
+### Slide 1 — Iman: Title and framing (0:15)
 
-State the study title and identify it as a proposal investigating atomizer-inlet WCO temperature in a proposed boiler–steam-expander system. Do not imply the machine has been built or tested.
+Good day. Our proposal examines whether waste cooking oil temperature immediately before atomization affects the shaft-power performance of a proposed boiler and steam-expander system.
 
-### 2 — Iman: Problem and purpose (0:35)
+### Slide 2 — Iman: Problem and engineering rationale (1:00)
 
-WCO properties vary and must be characterized. Temperature changes viscosity and density, affecting fuel handling and atomization. It is not enough to show that WCO can burn or that preheating is possible: the net effect of controlled upstream temperature on useful mechanical shaft output must be measured. The study isolates one temperature variable using one characterized batch and does not assume hotter is automatically better.
+Waste cooking oil is not a uniform fuel. Its viscosity, density, moisture and residual solids vary with its source and use, so the batch must be characterized before testing.
 
-**Core line:** “We are not assuming preheating improves performance; we are measuring how controlled atomizer-inlet temperature relates to shaft-power performance.”
+Temperature matters because heating changes viscosity and density. That affects pumping, metering and atomization. A fixed pump speed or volumetric setting therefore cannot guarantee that the same fuel mass reaches the burner at each temperature.
 
-### 3 — Iman: Scope, limitations and safety holdpoints (0:30)
+The effect continues through the system: fuel delivery and spray formation affect combustion; combustion supplies heat to the boiler; the boiler generates steam; and the expander converts steam energy into mechanical output.
 
-The study is bounded to one characterized WCO batch and the tested apparatus. Host/facility access, expander and brake availability, WCO properties, fuel circuit and atomizer, calibration, and total cost remain open. Budget figures are planning limits, not proof of feasibility. No fabrication, pressure testing, or firing before qualified review, required approvals, inspection, protection, and approved commissioning. There is no generator and no emissions or commercial-readiness claim.
+Our question is not simply whether WCO can burn or whether it can be preheated. We want to measure whether the actual bulk oil temperature immediately upstream of the atomizer changes the useful shaft output of the complete proposed system.
+
+### Slide 3 — Iman: Objectives, significance and boundaries (1:15)
+
+We will first characterize one traceable batch of raw WCO. We will then compare shaft-power-versus-load maps at three feasible atomizer-inlet temperatures, evaluate system-input-to-shaft efficiency and supporting operating responses, and identify the tested temperature that produces the greatest valid sustained shaft power.
+
+This study can provide measured evidence about how one controllable fuel condition relates to mechanical performance. It can also reveal whether preheating creates fuel-delivery or measurement issues that must be addressed in the design.
+
+The scope is one characterized batch, one independent variable and the tested apparatus and safe operating range. We are not comparing multiple feedstocks, generating electricity, or claiming emissions reduction or commercial readiness. Facility access, equipment, calibration, cost and regulatory requirements remain unverified. No fabrication or firing should occur before qualified review, applicable approvals, inspection and approved commissioning.
 
 **Handoff to Neil:** “With the problem and boundaries established, Neil will explain what prior research already covers and the specific gap we are addressing.”
 
-### 4 — Neil: Prior art and bounded gap (0:45)
+---
 
-Prior work already covers WCO preheating, atomization, waste-oil boilers, and steam-power architectures. The project does not claim that these components or their integration are novel. Its bounded contribution is the controlled raw-WCO atomizer-inlet-temperature/direct shaft-power relationship in the proposed external-combustion steam-expander system, with synchronized all-input energy accounting. Distinguish experimental studies, patents, and method precedents. Do not claim first-ever or national absence.
+### Slide 4 — Neil: Literature synthesis (0:55)
 
-**Handoff to Ernest:** “That is the specific research question. Ernest will explain the proposed engineering system and how useful mechanical output is measured.”
+Prior research addresses several parts of this system. Studies examine WCO properties, conditioning and preheating; others investigate spray formation, atomization and combustion. Related work and technical disclosures cover waste-oil burners, boilers and steam generation. Separate steam-expander studies provide precedents for applying a mechanical load and measuring torque and speed.
 
-### 5 — Ernest: Proposed engineering system (0:50)
+These sources support the relevance of our components and methods, but their evidence types differ. Experimental studies report tested conditions. Patents disclose designs but do not prove performance. Standards and engineering references establish methods or requirements, not that our proposed apparatus will work.
 
-Trace the six functional stages: one characterized WCO batch; conditioning and fuel delivery; burner/atomizer with combustion air; boiler; steam expander; and brake/dynamometer. Explain the conversion: fuel chemical energy → heat → steam energy → mechanical shaft output. The small reciprocating expander and brake arrangement are provisional candidates, not selected or available equipment; alternatives remain conditional. The schematic is an original proposed synthesis, not an as-built drawing.
+### Slide 5 — Neil: Conceptual framework (0:55)
 
-### 6 — Ernest: Direct shaft-power measurement (0:35)
+Our framework follows the physical conversion chain. WCO temperature can change viscosity and density. Those properties influence fuel delivery and atomization. The spray and delivered mass flow affect combustion, which affects heat transfer to the boiler and the steam supplied to the expander. The expander response is observed through shaft torque and rotational speed.
 
-Torque is measured with the final calibrated arrangement selected after equipment verification; rotational speed is measured with an encoder or tachometer. Shaft power is the synchronized torque–angular-speed product. This is the useful mechanical output, not an estimate from steam enthalpy and not generator-terminal power. Do not present a provisional reaction arm or rope brake as installed.
+We therefore treat the machine as a coupled system while changing only the measured WCO temperature immediately upstream of the atomizer. Target fuel mass flow, combustion air, equipment configuration and the common brake-load sequence must remain consistent within the approved operating envelope.
 
-**Handoff to Malgapo:** “The system and its mechanical output measurement are defined. Malgapo will explain the controlled comparison and how the full input boundary is accounted for.”
+This is the causal basis for our experiment, not a claim that every intermediate effect has already been demonstrated on our apparatus.
 
-### 7 — Malgapo: Experimental logic (0:55)
+### Slide 6 — Neil: Bounded research gap (0:40)
 
-The sole independent variable is measured bulk WCO temperature immediately upstream of the atomizer. T1–T3 are labels, not numerical setpoints; feasible levels depend on feedstock characterization, rheology, non-ignition circuit validation, uncertainty review, and safety approval. Keep one traceable batch, target mass flow, combustion-air condition, burner/atomizer configuration, approved expander-inlet state target, common brake-load sequence, and measurement rules. The load sweep is an operating sequence, not a second factor. Primary outcome: maximum sustained shaft power. Secondary outcome: synchronized system-input-to-shaft efficiency.
+We do not claim that WCO preheating, atomization, waste-oil boilers or steam-power systems are new. Our narrower contribution is to measure how the temperature of one characterized raw-WCO batch at the atomizer inlet relates to the shaft-power-versus-load performance of this proposed boiler and steam-expander arrangement, with all concurrent energy inputs accounted for.
 
-### 8 — Malgapo: Complete energy accounting and close (0:40)
+The findings will apply only to the characterized batch, selected apparatus and tested safe operating range.
 
-The denominator includes all fuel continuing during the accepted steady-state interval, all included auxiliary electrical real power, and external thermal input crossing the boundary. Count an electric heater once as electrical input, not again as delivered heat. Synchronize output and inputs over the same interval. Reservoir mass loss is not automatically atomizer-inlet mass flow; delivery must be reconciled. If a material input cannot be quantified, do not claim complete system-input-to-shaft efficiency.
+**Handoff to Ernest:** “Ernest will now explain the proposed engineering system and how its useful mechanical output will be measured.”
 
-Close with the central scope: one characterized WCO batch, one controlled temperature variable, and measured shaft-power maps. Invite questions. Do not overstate the study as commissioned or experimentally validated.
+---
 
-## Likely panel challenges — answer route
+### Slide 7 — Ernest: Proposed system (0:55)
+
+The proposed system has six functional stages: WCO storage; fuel conditioning and delivery; a burner and atomizer supplied with combustion air; a boiler; a steam expander; and a brake or dynamometer.
+
+The energy path begins with the fuel's chemical energy. Combustion releases heat, the boiler transfers that heat to water to produce steam, and the expander converts steam energy into shaft work. The brake applies a load so that mechanical output can be measured.
+
+This is a functional proposal, not an as-built layout. The burner, boiler, fuel equipment, expander and brake have not been finalized or confirmed as available.
+
+### Slide 8 — Ernest: Engineering basis and design dependencies (0:55)
+
+The components must be selected as one connected system. Measured WCO properties will guide filtration, heating, pump and atomizer selection. Since temperature changes density as well as viscosity, equal pump speed does not establish equal fuel mass flow.
+
+The burner and boiler must be matched to the steam conditions required by the selected expander. Steam state and flow must be measured at defined locations; pressure and temperature alone do not establish quality in a two-phase region.
+
+A small reciprocating steam engine is the leading expander candidate, while an impulse turbine remains an alternative. Final ratings, pressure, flow and setpoints depend on verified equipment, facility capability, calculations, cost and qualified safety review. We will not invent those values.
+
+### Slide 9 — Ernest: Direct shaft-power measurement (0:40)
+
+Our useful output is mechanical shaft power, calculated as torque multiplied by angular speed. Torque may be measured using a verified force-and-reaction-arm arrangement or a calibrated torque transducer. A tachometer or encoder measures rotational speed.
+
+These measurements must be synchronized over the accepted interval. We measure shaft output directly rather than infer it from steam enthalpy. No electrical generator is included.
+
+**Handoff to Malgapo:** “The proposed system and its output measurement are defined. Malgapo will explain the controlled comparison and performance evaluation.”
+
+---
+
+### Slide 10 — Malgapo: Experimental design (0:55)
+
+The sole independent variable is the measured bulk WCO temperature immediately upstream of the atomizer. We will compare three feasible levels, labelled T1, T2 and T3. These are labels, not selected setpoints. Numerical temperatures will be chosen only after batch characterization, rheology review, non-ignition circuit validation, uncertainty assessment and safety approval.
+
+For a fair comparison, we will use the same batch and maintain target fuel mass flow, combustion-air condition, burner and atomizer configuration, approved expander-inlet state target and common brake-load sequence. The load sweep maps performance; it is not a second independent factor.
+
+### Slide 11 — Malgapo: Procedure and data quality (0:55)
+
+The proposed procedure is to characterize and prepare the batch, validate the fuel circuit without ignition, establish an approved temperature, and operate through the same brake-load sequence. We will record synchronized shaft torque, speed, fuel input and relevant auxiliary inputs, then shut down and return the system to documented starting conditions before another independent run.
+
+Fuel mass flow must be measured at the relevant delivery plane. Reservoir mass loss alone may not equal the mass reaching the atomizer if fuel remains in the circuit or moisture changes during heating.
+
+A separate startup, steady-state and shutdown cycle after returning to starting conditions is an independent run. Repeated sensor samples within one run are not independent replicates. Calibration, repeatability, uncertainty and deviations must be documented before comparing treatments.
+
+### Slide 12 — Malgapo: Performance evaluation and close (0:40)
+
+Our primary outcome is maximum sustained shaft power over the common load sweep. Our secondary outcome is system-input-to-shaft efficiency: measured shaft power divided by all fuel-energy inputs, auxiliary electrical real power and external thermal input crossing the boundary during the same interval. Each input is counted once.
+
+We are not assuming that hotter oil improves performance. We are proposing a controlled experiment to measure its actual relationship with shaft power and overall system efficiency.
+
+Thank you. We welcome your questions.
+
+---
+
+## 3. Likely panel challenges and answer routes
 
 | Challenge | Defensible response | Still unresolved |
 |---|---|---|
-| Why preheat WCO? | Temperature changes viscosity and density, affecting pumping and atomization; measure the net system response rather than assuming improvement. | Batch rheology, circuit response, safe treatment range |
-| How will fuel flow remain comparable? | Gravimetric mass-flow feedback and measurement-plane reconciliation; pump speed alone is not mass flow. | Selected pump/nozzle and validated non-ignition circuit |
-| Why direct shaft power? | It is the useful mechanical output; calculate from measured torque and speed, not inferred steam enthalpy or generator terminals. | Actual expander/brake and calibrated measurement chain |
-| Why all-input efficiency? | Fuel-only efficiency omits electrical auxiliaries and external heat; all concurrent inputs crossing the boundary must be synchronized and counted once. | Final utility inventory and instrument channels |
-| What about steam quality? | Measure the state at the physical plane needed for each balance; pressure and temperature alone do not establish quality in the two-phase region. | Facility, sampling method, qualified instrument arrangement |
-| Is the system safe? | The proposal does not claim that it is. No fabrication, pressure testing, or firing before qualified PME responsibility, applicable DOLE/host approvals, inspection, protection, and commissioning. | Site-specific approvals and physical acceptance |
-| Can it fit the budget? | The ceiling is ₱40,000; the conservative base-case target is ≤₱20,000. Feasibility is not yet established. | Facility, apparatus, rheology, calibration, fabrication, inspection, service costs |
-| Why only one WCO batch? | It bounds feedstock variability so the study can investigate one controlled temperature variable. | Results generalize only to the characterized batch and tested apparatus |
+| Why preheat WCO? | Temperature changes viscosity and density, which affect fuel delivery and atomization. The net system response must be measured rather than assumed. | Batch rheology, circuit response and safe treatment range |
+| How will fuel flow remain comparable? | Use gravimetric mass-flow measurement and reconcile the measurement plane with fuel delivered at the atomizer. Pump speed alone is not mass flow. | Selected pump/nozzle and validated non-ignition circuit |
+| Why only one WCO batch? | It bounds feedstock variability so the experiment can isolate one temperature variable. | Generalization is limited to the characterized batch and tested apparatus |
+| Why direct shaft power? | Torque and rotational speed measure useful mechanical output directly. Steam-side calculations are not a substitute for the shaft measurement. | Final expander/brake and calibrated measurement chain |
+| Why all-input efficiency? | Fuel-only efficiency omits electrical auxiliaries and external heat. Concurrent inputs crossing the declared boundary must be synchronized and counted once. | Final utility inventory and instrument channels |
+| What about steam quality? | Measure the state at the physical plane needed for each balance. Pressure and temperature alone do not establish quality in a two-phase region. | Facility, sampling method and qualified instrument arrangement |
+| Is the system safe? | The proposal does not claim that it is. Qualified PME responsibility, applicable DOLE/host approvals, inspection, protective devices and approved commissioning are required before operation. | Site-specific approvals and physical acceptance |
+| Can it fit the budget? | The planning ceiling is ₱40,000, with a conservative base-case target of no more than ₱20,000. Feasibility is not established until quotes and facility requirements are verified. | Facility, apparatus, characterization, calibration, fabrication and inspection costs |
 
-## Delivery checks
+## 4. Delivery and rehearsal checks
 
-- Each presenter personally verifies their name, assigned sections, and actual contribution.
-- Each member understands the entire proposal, including the independent variable, outcomes, shaft-power equation, and complete energy boundary.
-- No speaker returns after handing off during the prepared talk; each has one contiguous block.
-- During Q&A, answer by expertise when invited; all members should be able to defend the whole study.
-- Do not state that a facility, apparatus, instrument, WCO source, quote, calibration, approval, or test result is confirmed without evidence.
-- Do not invent T1–T3, pressure, steam flow, expander rating, output power, run count, or uncertainty values.
-- Do not promise emissions reduction, environmental superiority, industrial deployment, or population-level significance.
-- This deck does not establish researcher comprehension, institutional acceptance, or physical feasibility. Record actual rehearsal observations separately in issue #59.
+- Each presenter confirms their own name, assigned slides and actual contribution.
+- Each member understands the entire proposal, including the independent variable, outcomes, shaft-power equation and complete energy boundary.
+- Keep the prepared presentation to four contiguous blocks; do not return to speak after handing off.
+- During Q&A, any member may answer when invited. The no-return rule applies only to the prepared talk.
+- Do not state that a facility, apparatus, instrument, WCO source, quote, calibration, approval or test result is confirmed without evidence.
+- Do not invent T1–T3, pressure, steam flow, expander rating, output power, run count or uncertainty values.
+- Do not promise emissions reduction, environmental superiority, industrial deployment or population-level significance.
+- Rehearse with a timer at natural speaking pace. If a speaker consistently exceeds their 2:30 block, shorten wording without removing a necessary technical qualification.
+- Record actual rehearsal date, attendees, elapsed time, missed/unclear points, panel-style questions and agreed corrections in issue #59. Do not mark rehearsal complete before it occurs.
