@@ -62,7 +62,7 @@ Our framework follows the physical conversion chain. WCO temperature can change 
 
 We therefore treat the machine as a coupled system while changing only the measured WCO temperature immediately upstream of the atomizer. Target fuel mass flow, combustion air, equipment configuration and the common brake-load sequence must remain consistent within the approved operating envelope.
 
-This is the causal basis for our experiment, not a claim that every intermediate effect has already been demonstrated on our apparatus.
+For the comparison, we will also keep the target fuel mass flow, combustion-air condition, burner and atomizer configuration, approved expander-inlet state target, common brake-load sequence and steady-state acceptance rules consistent within the approved operating envelope. This is the causal basis for our experiment, not a claim that every intermediate effect has already been demonstrated on our apparatus.
 
 ### Slide 6 — Neil: Bounded research gap (0:40)
 
@@ -92,7 +92,7 @@ A small reciprocating steam engine is the leading expander candidate, while an i
 
 ### Slide 9 — Ernest: Direct shaft-power measurement (0:40)
 
-Our useful output is mechanical shaft power, calculated as torque multiplied by angular speed. Torque may be measured using a verified force-and-reaction-arm arrangement or a calibrated torque transducer. A tachometer or encoder measures rotational speed.
+Our useful output is mechanical shaft power, calculated as torque multiplied by angular speed: the brake power is torque times angular speed. The deck also expresses angular speed as two pi times rotational speed in revolutions per minute, divided by sixty, giving radians per second. Torque may be measured using a verified force-and-reaction-arm arrangement or a calibrated torque transducer. A tachometer or encoder measures rotational speed.
 
 These measurements must be synchronized over the accepted interval. We measure shaft output directly rather than infer it from steam enthalpy. No electrical generator is included.
 
@@ -116,7 +116,7 @@ A separate startup, steady-state and shutdown cycle after returning to starting 
 
 ### Slide 12 — Malgapo: Performance evaluation and close (0:40)
 
-Our primary outcome is maximum sustained shaft power over the common load sweep. Our secondary outcome is system-input-to-shaft efficiency: measured shaft power divided by all fuel-energy inputs, auxiliary electrical real power and external thermal input crossing the boundary during the same interval. Each input is counted once.
+Our primary outcome is maximum valid sustained shaft power over the common load sweep. Our secondary outcome is system-input-to-shaft efficiency: measured shaft power divided by the sum of fuel-energy input, auxiliary electrical real power and external thermal input crossing the declared boundary during the same synchronized interval. Express the ratio as a percentage, and count each input once.
 
 We are not assuming that hotter oil improves performance. We are proposing a controlled experiment to measure its actual relationship with shaft power and overall system efficiency.
 
