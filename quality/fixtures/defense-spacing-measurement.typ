@@ -2,7 +2,7 @@
 #set page(width: 520pt, height: 1800pt, margin: 24pt, fill: black)
 #set text(font: "Arial", fill: white)
 
-#import "../../presentation/semantic-layout.typ": previous-fibonacci, semantic-object, semantic-container, rule-object
+#import "../../presentation/semantic-layout.typ": previous-fibonacci, two-back-fibonacci, semantic-object, semantic-text-object, semantic-container, rule-object
 
 #let weak-object(top, bottom, height: 10pt) = [
   #v(top, weak: true)
@@ -24,8 +24,12 @@
   #layout-block(second-above, second-below, 10pt)
 ]
 #let hero-pair() = block(width: 100%)[
-  #layout-block(8pt, 8pt, 55pt)
-  #layout-block(8pt, 8pt, 55pt)
+  #semantic-text-object(rect(width: 1pt, height: 55pt, fill: white), 55pt)
+  #semantic-text-object(rect(width: 1pt, height: 55pt, fill: white), 55pt)
+]
+#let mixed-text-pair() = block(width: 100%)[
+  #semantic-text-object(rect(width: 1pt, height: 10pt, fill: white), 21pt)
+  #semantic-text-object(rect(width: 1pt, height: 10pt, fill: white), 13pt)
 ]
 #let footer-sequence() = block(width: 100%)[
   #weak-object(8pt, 8pt, 10pt)
@@ -44,6 +48,7 @@
   let direct-unequal = measure(block-pair(8pt, 13pt, 21pt, 5pt))
   let direct-equal = measure(block-pair(13pt, 13pt, 13pt, 13pt))
   let hero = measure(hero-pair())
+  let mixed-text = measure(mixed-text-pair())
   let footer = measure(footer-sequence())
   let divider = measure(divider-sequence())
 
@@ -59,8 +64,11 @@
   if direct-equal.height != 33pt {
     panic("Typst block above/below spacing must collapse equal adjacent clearances to one 13 pt gap.")
   }
-  if hero.height != 118pt {
-    panic("Two 55 pt hero blocks must retain one explicit 8 pt layout gap.")
+  if hero.height != 83pt {
+    panic("Two 55 pt text objects must use the two-step-back 21 pt gap.")
+  }
+  if mixed-text.height != 41pt {
+    panic("Adjacent 21 pt and 13 pt text objects must collapse their 8 pt and 5 pt clearances to max(8 pt, 5 pt).")
   }
   if footer.height < 41.43pt or footer.height > 41.47pt {
     panic("Footer sequence measured " + repr(footer.height) + "; expected 41.45 ± 0.02 pt.")
@@ -76,7 +84,9 @@
 
     BLOCK_MAX_COLLAPSE_PASS
 
-    HERO_8PT_LAYOUT_GAP_PASS
+    TEXT_TWO_STEP_FIBONACCI_GAP_PASS
+
+    MIXED_TEXT_MAX_COLLAPSE_PASS
 
     FOOTER_RULE_STROKE_AND_CLEARANCE_PASS
 
@@ -84,7 +94,8 @@
 
     - Weak unequal/equal pair heights: #weak-unequal.height / #weak-equal.height.
     - Block unequal/equal pair heights: #direct-unequal.height / #direct-equal.height.
-    - Hero pair height: #hero.height.
+    - Hero pair height (two 55 pt objects with 21 pt clearances): #hero.height.
+    - Mixed 21/13 pt text pair height: #mixed-text.height.
     - Footer sequence height: #footer.height.
     - Divider sequence height: #divider.height.
   ]
@@ -92,7 +103,7 @@
 
 #pagebreak()
 
-#let sample(label, size) = semantic-object(
+#let sample(label, size) = semantic-text-object(
   text(size: size, weight: "bold", fill: white)[#label],
   size,
 )
