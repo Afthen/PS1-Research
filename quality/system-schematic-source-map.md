@@ -3,7 +3,7 @@
 **Authoritative source:** `manuscript/figures/proposed-system-schematic.typ`  
 **Rendered output:** Figure 1 in `manuscript/revised_proposal.typ` and the generated Chapter III coursework PDF.  
 **Type:** Original editable Typst-native synthesis; all labels, process paths, measurement planes, and equations are authored as Typst content.  
-**Status:** Proposed functional arrangement only. It does not establish that equipment is available, selected, fabricated, or approved. Native Typst source, rendered geometry checks, and page-scale visual review are complete for candidate head `ddd5eebaf2b06c282de5fd300add08f2bed45066` (run #48012404148, artifact #16146591476).
+**Status:** Proposed functional arrangement only. It does not establish that equipment is available, selected, fabricated, or approved. Native Typst source, rendered geometry checks, and page-scale visual review are complete for candidate head `c50a706e66113f49c1bdd0f9dfe3df2b30471823` (run #48013172645, artifact #16146836700).
 
 ## Native Typst implementation and verification
 
