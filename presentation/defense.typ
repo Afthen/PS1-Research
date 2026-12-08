@@ -162,20 +162,20 @@
     #align(center)[#card-title("Delivery + spray") #v(8pt) #small("Mass flow + atomization")]
   ],
 )
-#align(center)[#block(above: 26pt, below: 26pt)[#text(size: 24pt, weight: "bold")[↓]]]
+#grid(columns: (1fr, 1fr, 1fr), gutter: 18pt, [], [], [#align(center)[#block(above: 26pt, below: 26pt)[#text(size: 24pt, weight: "bold")[↓]]]])
 #grid(
   columns: (1fr, auto, 1fr, auto, 1fr),
   gutter: 10pt,
   [
-    #align(center)[#card-title("Combustion") #v(8pt) #small("Heat release")]
+    #align(center)[#card-title("Shaft output") #v(8pt) #small("Torque × speed")]
   ],
-  [#align(center)[#text(size: 22pt, weight: "bold")[→]]],
+  [#align(center)[#text(size: 22pt, weight: "bold")[←]]],
   [
     #align(center)[#card-title("Steam generation") #v(8pt) #small("Boiler heat transfer")]
   ],
-  [#align(center)[#text(size: 22pt, weight: "bold")[→]]],
+  [#align(center)[#text(size: 22pt, weight: "bold")[←]]],
   [
-    #align(center)[#card-title("Shaft output") #v(8pt) #small("Torque × speed")]
+    #align(center)[#card-title("Combustion") #v(8pt) #small("Heat release")]
   ],
 )
 #v(18pt)
