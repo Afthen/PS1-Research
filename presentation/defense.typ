@@ -66,6 +66,8 @@
   section-bottom: 13pt,
   flow-turn-top: 13pt,
   flow-turn-bottom: 13pt,
+  flow-turn-row-height: spacing.flow-turn-row-height,
+  hero-line-gap: 8pt,
 )
 // Calibrated against rendered glyph ink: 10.5 pt additional Typst leading
 // produces an 8 pt visible body-line gap; 3.5 pt paragraph spacing produces
@@ -201,7 +203,7 @@
   // the requested 8 pt inter-line gap as a separate layout interval.
   #stack(
     dir: ttb,
-    spacing: 8pt,
+    spacing: spacing.hero-line-gap,
     block(width: 100%, height: type-scale.hero * 1.3)[#align(center)[#text(size: type-scale.hero, weight: "bold", fill: ink)[From waste cooking oil]]],
     block(width: 100%, height: type-scale.hero * 1.3)[#align(center)[#text(size: type-scale.hero, weight: "bold", fill: ink)[to measured shaft power]]],
   )
