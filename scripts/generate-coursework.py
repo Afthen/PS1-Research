@@ -415,7 +415,7 @@ def main() -> None:
             # The full manuscript uses the spacious layout; the standalone chapter
             # has tighter margins and uses the compact layout without shrinking text.
             chunk = chunk.replace(
-                "proposed-system-schematic,",
+                "proposed-system-schematic(),",
                 "proposed-system-schematic(compact: true),",
             )
         body = f'''#context {{
