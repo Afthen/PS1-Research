@@ -134,6 +134,23 @@ def render_schedule(schedule_path: Path) -> str:
     return "\n".join(rows)
 
 
+def validate_coursework_text_sizes(paths: list[Path]) -> None:
+    """Reject explicit non-12 pt text sizes in generated classroom Typst sources.
+
+    Mathematical script sizing is intrinsic to the math font and is not an
+    explicit document text-size override; embedded vector artwork is audited
+    separately at the rendered-PDF stage.
+    """
+    for path in paths:
+        source = path.read_text(encoding="utf-8")
+        declared = set(re.findall(r"\\bsize\\s*:\\s*([0-9]+(?:\\.[0-9]+)?pt)\\b", source))
+        unexpected = sorted(declared - {"12pt"})
+        if unexpected:
+            raise SystemExit(
+                f"{path.name} declares nonstandard coursework text sizes: {unexpected}; expected 12pt only."
+            )
+
+
 def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("--source", type=Path, required=True)
@@ -283,13 +300,15 @@ def main() -> None:
     generated_typst = {path.stem for path in args.output_dir.glob("*.typ")}
     if generated_typst != expected_typst:
         raise SystemExit(f"Generated Typst source set mismatch: expected {sorted(expected_typst)}, got {sorted(generated_typst)}")
-    for path in args.output_dir.glob("*.typ"):
+    generated_sources = sorted(args.output_dir.glob("*.typ"))
+    for path in generated_sources:
         generated = path.read_text(encoding="utf-8")
         if "SOURCE-SYNCHRONIZED EXTRACT" in generated or "Source commit:" in generated or ("source" + "_commit") in generated:
             raise SystemExit(f"Internal build metadata leaked into classroom output {path.name}")
         if "__TASK_ROWS__" in generated or "__SOURCE_COMMIT__" in generated:
             raise SystemExit(f"Unresolved generated token in {path.name}")
-    print("Generated seven classroom coursework documents.")
+    validate_coursework_text_sizes(generated_sources)
+    print("Generated seven classroom coursework documents with 12 pt text sizing.")
 
 
 if __name__ == "__main__":
