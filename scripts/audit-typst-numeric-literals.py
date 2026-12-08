@@ -34,7 +34,7 @@ def classify(path: str, line: str, tokens: list[str]) -> tuple[str, str]:
             "Explicitly retained under owner direction; allocation is recorded, not refactored.",
         )
 
-    is_formula = bool(re.search(r"\\$|\\\\\\(|\\\\\\[", line)) or (
+    is_formula = bool(re.search(r"\$|\\\(|\\\[", line)) or (
         bool(re.search(r"(?:divide|multipl|convert|factor|uncertainty|95%|psig|kg/cm²|kg/cm2|MJ/h|kg/s|rpm)", line, re.I))
         and any(not token.endswith(("pt", "mm", "em", "fr")) for token in tokens)
     )
