@@ -44,6 +44,7 @@
   panel-label: 25pt,
   panel-title: 14pt,
   paragraph: 3.5pt,
+  flow-stage: 17.5pt,
   line: 10.5pt,
   columns: 13pt,
   flow: 13pt,
@@ -138,7 +139,7 @@
 #let flow-stage(title, detail) = align(center)[
   #stack(
     dir: ttb,
-    spacing: spacing.panel-title,
+    spacing: spacing.flow-stage,
     block[#card-title(title)],
     block[#small(detail)],
   )
