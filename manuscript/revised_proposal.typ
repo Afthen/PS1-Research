@@ -68,19 +68,19 @@
 #show heading: set block(above: heading-block-above, below: heading-block-below)
 #show heading.where(level: 1): set block(above: heading-block-above, below: chapter-heading-block-below)
 // Keep equation text at the same nominal 12 pt size as the body font.
-#show math.equation: set text(font: "New Computer Modern Math", size: 12pt)
+#show math.equation: set text(font: "New Computer Modern Math", size: body-text-size)
 #set heading(numbering: none)
 #show figure.where(kind: table): set block(above: table-figure-above, breakable: true, below: figure-caption-below)
 #show figure.where(kind: image): set block(below: figure-caption-below)
 #show figure.caption: set par(first-line-indent: 0pt)
-#show heading.where(level: 1): set text(size: 12pt, weight: "bold")
-#show heading.where(level: 2): set text(size: 12pt, weight: "bold")
-#show heading.where(level: 3): set text(size: 12pt, weight: "bold", style: "italic")
+#show heading.where(level: 1): set text(size: body-text-size, weight: "bold")
+#show heading.where(level: 2): set text(size: body-text-size, weight: "bold")
+#show heading.where(level: 3): set text(size: body-text-size, weight: "bold", style: "italic")
 // Borderless Swiss-style tables: whitespace defines the cell grid.
 #set table(
   stroke: none,
-  column-gutter: 1em,
-  row-gutter: 1em,
+  column-gutter: table-default-column-gutter,
+  row-gutter: table-default-row-gutter,
   inset: (x: 0pt, y: 0pt),
   align: left,
 )
@@ -96,9 +96,9 @@
 #align(center)[
   #v(cover-top-space)
   #set par(first-line-indent: 0pt)
-  // The four-line school masthead defines the logo frame height. Both source
-  // marks are cropped by cover-fitting them into aspect-ratio frames, removing
-  // their outer whitespace while preserving the full visible mark.
+  // The four-line school masthead defines the logo frame height. The source
+  // images retain their intrinsic proportions; visible-mark alignment is
+  // calibrated from a neutral PDF render and checked against the final PDF.
   #context {
     // The cover masthead is a deliberate 10 pt bold exception to 12 pt ordinary
     // text so the supplied institutional name fits on one line. Four 14 pt
@@ -111,11 +111,11 @@
     )[#align(horizon + center)[#body]]
     let school-masthead = stack(
       dir: ttb,
-      spacing: 0pt,
+      spacing: cover-masthead-stack-spacing,
       masthead-line([#text(size: cover-masthead-font-size, weight: "bold")[REPUBLIC OF THE PHILIPPINES]]),
-      masthead-line([#text(size: 10pt, weight: "bold")[EULOGIO "AMANG" RODRIGUEZ INSTITUTE OF SCIENCE AND TECHNOLOGY]]),
-      masthead-line([#text(size: 10pt, weight: "bold")[Nagtahan, Sampaloc, Manila 1008]]),
-      masthead-line([#text(size: 10pt, weight: "bold")[COLLEGE OF ENGINEERING]]),
+      masthead-line([#text(size: cover-masthead-font-size, weight: "bold")[EULOGIO "AMANG" RODRIGUEZ INSTITUTE OF SCIENCE AND TECHNOLOGY]]),
+      masthead-line([#text(size: cover-masthead-font-size, weight: "bold")[Nagtahan, Sampaloc, Manila 1008]]),
+      masthead-line([#text(size: cover-masthead-font-size, weight: "bold")[COLLEGE OF ENGINEERING]]),
     )
     let masthead-height = measure(school-masthead).height
     let earist-logo-optical-offset = float(sys.inputs.at("earist-logo-optical-offset-pt")) * 1pt
@@ -144,20 +144,20 @@
   // Use a paragraph block, not an inline text box: wrapped bold lines
   // must inherit the paragraph's full font metrics and baseline leading.
   #block(width: 100%)[
-    #set text(size: 12pt, weight: "bold", hyphenate: false)
+    #set text(size: body-text-size, weight: "bold", hyphenate: false)
     #set par(justify: false, leading: cover-title-leading, spacing: 0pt, first-line-indent: 0pt)
     DESIGN, FABRICATION, AND EXPERIMENTAL EVALUATION OF AN INTEGRATED WASTE COOKING OIL-FIRED BOILER–STEAM-EXPANDER SYSTEM: EFFECT OF ATOMIZER-INLET WCO TEMPERATURE ON SHAFT POWER
   ]
   #v(cover-subtitle-gap)
-  #text(size: 12pt)[A Project Study 1 Proposal]
+  #text(size: body-text-size)[A Project Study 1 Proposal]
   #parbreak()
-  #text(size: 12pt)[In Partial Fulfillment of the Requirements for the Course Project Study 1]
+  #text(size: body-text-size)[In Partial Fulfillment of the Requirements for the Course Project Study 1]
   #v(cover-submission-gap)
-  #text(size: 12pt, weight: "bold")[Submitted to:]
+  #text(size: body-text-size, weight: "bold")[Submitted to:]
   #v(cover-label-gap)
-  #text(size: 12pt)[Engr. Mark Nino Javier]
+  #text(size: body-text-size)[Engr. Mark Nino Javier]
   #v(cover-author-gap)
-  #text(size: 12pt, weight: "bold")[Submitted by:]
+  #text(size: body-text-size, weight: "bold")[Submitted by:]
   #v(2mm)
   #context {
     table(
@@ -167,21 +167,21 @@
       row-gutter: cover-author-row-gutter,
       inset: (top: cover-author-cell-inset, bottom: cover-author-cell-inset),
       stroke: none,
-      [#align(right)[#text(size: 12pt)[Barotilla,]]], [#align(left)[#text(size: 12pt)[Mark Neil C.]]],
-      [#align(right)[#text(size: 12pt)[Dangka,]]], [#align(left)[#text(size: 12pt)[Iman E.]]],
-      [#align(right)[#text(size: 12pt)[Enriquez,]]], [#align(left)[#text(size: 12pt)[Ernest Jan G.]]],
-      [#align(right)[#text(size: 12pt)[Malgapo,]]], [#align(left)[#text(size: 12pt)[Mark Justin]]],
+      [#align(right)[#text(size: body-text-size)[Barotilla,]]], [#align(left)[#text(size: body-text-size)[Mark Neil C.]]],
+      [#align(right)[#text(size: body-text-size)[Dangka,]]], [#align(left)[#text(size: body-text-size)[Iman E.]]],
+      [#align(right)[#text(size: body-text-size)[Enriquez,]]], [#align(left)[#text(size: body-text-size)[Ernest Jan G.]]],
+      [#align(right)[#text(size: body-text-size)[Malgapo,]]], [#align(left)[#text(size: body-text-size)[Mark Justin]]],
     )
   }
   #v(16mm)
-  #text(size: 12pt)[December 2026]
+  #text(size: body-text-size)[December 2026]
 ]
 #pagebreak()
-#set page(numbering: "i", footer: context align(center)[#text(size: 12pt)[#counter(page).display("i")]])
+#set page(numbering: "i", footer: context align(center)[#text(size: body-text-size)[#counter(page).display("i")]])
 #counter(page).update(1)
 
 #align(center)[#set par(first-line-indent: 0pt)
-#text(size: 12pt, weight: "bold")[ACKNOWLEDGMENT]]
+#text(size: body-text-size, weight: "bold")[ACKNOWLEDGMENT]]
 #v(acknowledgment-heading-gap)
 The researchers gratefully acknowledge the guidance of their project adviser and the support of the College of Engineering faculty and staff during the preparation of this proposal. They also thank their families for their encouragement. Any external establishment, laboratory, or personnel who provide material or technical assistance during the study will be acknowledged in the final manuscript after their contributions are confirmed.
 #pagebreak()
@@ -192,7 +192,7 @@ The researchers gratefully acknowledge the guidance of their project adviser and
 #pagebreak()
 #outline(target: figure.where(kind: table), title: [LIST OF TABLES], indent: 1em)
 #pagebreak()
-#set page(numbering: "1", footer: context align(center)[#text(size: 12pt)[#counter(page).display("1")]])
+#set page(numbering: "1", footer: context align(center)[#text(size: body-text-size)[#counter(page).display("1")]])
 #counter(page).update(1)
 
 #align(center)[#heading(level: 1, numbering: none)[CHAPTER I: THE PROBLEM AND ITS BACKGROUND]]
@@ -367,7 +367,7 @@ The Philippine studies below are grouped by their contribution to the proposed w
 === WCO Supply, Feedstock, and Conversion Context
 
 #{
-  set text(size: 12pt)
+  set text(size: body-text-size)
   set table.cell(breakable: false)
   figure(
     measured-table(
@@ -389,12 +389,12 @@ The Philippine studies below are grouped by their contribution to the proposed w
     caption: [Comparative Philippine literature on WCO supply, feedstock, and conversion context.],
   )
 }
-#set text(size: 12pt)
+#set text(size: body-text-size)
 
 === Philippine Stove, Burner, and Industrial R&D
 
 #{
-  set text(size: 12pt)
+  set text(size: body-text-size)
   set table.cell(breakable: false)
   figure(
     measured-table(
@@ -413,7 +413,7 @@ The Philippine studies below are grouped by their contribution to the proposed w
     caption: [Comparative Philippine literature on WCO stove, burner, and industrial R&D.],
   )
 }
-#set text(size: 12pt)
+#set text(size: body-text-size)
 
 == International Literature and Studies
 
@@ -422,7 +422,7 @@ International studies provide additional detail on atomization, burner design, s
 === Fuel Conditioning, Atomization, and Burner Design
 
 #{
-  set text(size: 12pt)
+  set text(size: body-text-size)
   set table.cell(breakable: false)
   figure(
     measured-table(
@@ -442,12 +442,12 @@ International studies provide additional detail on atomization, burner design, s
     caption: [Comparative international literature on WCO conditioning, atomization, and burner design.],
   )
 }
-#set text(size: 12pt)
+#set text(size: body-text-size)
 
 === WCO Steam Production and Boiler Performance
 
 #{
-  set text(size: 12pt)
+  set text(size: body-text-size)
   set table.cell(breakable: false)
   figure(
     measured-table(
@@ -463,7 +463,7 @@ International studies provide additional detail on atomization, burner design, s
     caption: [Comparative international literature on WCO steam production and boiler performance.],
   )
 }
-#set text(size: 12pt)
+#set text(size: body-text-size)
 
 == Comparative Synthesis
 
