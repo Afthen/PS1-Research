@@ -109,7 +109,7 @@ def generate() -> tuple[str, dict[str, int]]:
             "",
             "## Interpretation and disposition",
             "",
-            "- **Named layout/design tokens:** values already centralized as named parameters in the schematic and shared table module. Their purpose is visible at the definition site.",
+            "- **Named layout/design tokens:** values centralized in the manuscript, schematic, shared table module, and Gantt template. Their purpose is visible at the definition site; cover, heading, list, reference, table, and coursework spacing are tokenized rather than repeated inline.",
             "- **Structural or inline layout values:** Typst indices, counts, page-flow geometry, explicit zero resets, and proportional dimensions such as `100%`. These are structural constraints, not unexplained spacing choices.",
             "- **Formula, physical, statistical, or regulatory constants:** conversion factors and equation constants (for example angular-speed conversion, time/power conversions, moisture/hydrogen correction, confidence-band width), plus cited statutory thresholds. They are retained with their equation, unit, or source context; they must not be removed as if they were layout magic numbers.",
             "- **Semantic/research content:** publication years, standard and patent identifiers, cited measurements, sample counts, budget values, and study-specific values. These belong to the research record and are not candidates for typographic tokenization.",
