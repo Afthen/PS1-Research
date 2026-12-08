@@ -14,6 +14,7 @@ SOURCES = (
     "manuscript/figures/proposed-system-schematic.typ",
     "manuscript/typography.typ",
     "research/research-contract.typ",
+    "coursework/gantt.typ",
 )
 TOKEN_RE = re.compile(
     r"(?<![A-Za-z_])(?:\d+(?:\.\d+)?|\.\d+)(?:%|pt|mm|cm|in|em|fr|deg|rad)?(?![A-Za-z_])"
@@ -86,7 +87,7 @@ def generate() -> tuple[str, dict[str, int]]:
     lines = [
         "# Typst numeric-literal audit",
         "",
-        "**Scope:** `manuscript/revised_proposal.typ` and its imported Typst/layout modules `manuscript/typography.typ`, `manuscript/figures/proposed-system-schematic.typ`, and `research/research-contract.typ`.",
+        "**Scope:** `manuscript/revised_proposal.typ` and its imported Typst/layout modules `manuscript/typography.typ`, `manuscript/figures/proposed-system-schematic.typ`, and `research/research-contract.typ`, plus the standalone `coursework/gantt.typ` template.",
         "",
         "**Baseline:** `main` source is the proposal source of truth; this audit snapshot is generated from branch `typography/deterministic-typst-assurance`. The checker treats source text as data and classifies each numeric occurrence by its surrounding Typst construct. It does not infer physical correctness from the literal itself.",
         "",
