@@ -419,7 +419,7 @@ def check_logo_source_contract(source: Path):
         and "move(dy: -psme-logo-optical-offset)" in text,
         "logo placement must use offsets measured from the neutral rendered PDF",
     )
-    require('fit: "cover"' not in text and "8pt - psme-logo-optical-offset" not in text,
+    require('fit: "cover"' not in text and "move(dy: 8pt)" not in text,
             "logo placement must not crop-to-cover or use literal optical offsets")
 
 
