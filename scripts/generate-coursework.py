@@ -383,15 +383,16 @@ def main() -> None:
         raise SystemExit(f"Manuscript cover extraction found only {len(cover_blocks)} text blocks.")
 
     chapter_preamble = preamble.replace("margin: coursework-page-margin", "margin: chapter-page-margin").replace(
-        "\"leading: coursework-leading, spacing: coursework-spacing\",
-        "\"leading: chapter-leading, spacing: chapter-spacing\",
+        "leading: coursework-leading, spacing: coursework-spacing",
+        "leading: chapter-leading, spacing: chapter-spacing",
     )
     chapter_preamble += "\n#show figure.where(kind: table): set block(breakable: true)\n"
     chapter_preamble += '\n#import "/manuscript/figures/proposed-system-schematic.typ": proposed-system-schematic\n'
     section_preamble = preamble.replace("margin: coursework-page-margin", "margin: section-page-margin").replace(
-        "\"leading: coursework-leading, spacing: coursework-spacing\",
-        "\"leading: section-leading, spacing: section-spacing\",
+        "leading: coursework-leading, spacing: coursework-spacing",
+        "leading: section-leading, spacing: section-spacing",
     )
+    activity_preamble = preamble.replace("margin: coursework-page-margin", "margin: chapter-page-margin")
     activity_preamble = preamble.replace("margin: coursework-page-margin", "margin: chapter-page-margin")
 
     facts = contract_values(args.research_contract)
