@@ -81,24 +81,18 @@
       masthead-line([#text(size: 10pt, weight: "bold")[COLLEGE OF ENGINEERING]]),
     )
     let masthead-height = measure(school-masthead).height
-    table(
-      columns: (masthead-height * 1.01, 1fr, masthead-height * 1.08),
-      align: (center, center, center),
-      column-gutter: 0.6em,
-      row-gutter: 0pt,
-      inset: 0pt,
-      stroke: none,
-      table.cell(align: center, inset: 0pt)[
-        #box(width: masthead-height * 1.01, height: masthead-height, clip: true)[
-          #image("../logos/earist.png", width: masthead-height * 1.01, height: masthead-height, fit: "cover")
-        ]
-      ],
-      table.cell(align: center, inset: 0pt)[#school-masthead],
-      table.cell(align: center, inset: 0pt)[
-        #box(width: masthead-height * 1.08, height: masthead-height, clip: true)[
-          #image("../logos/psme.jpg", width: masthead-height * 1.08, height: masthead-height, fit: "cover")
-        ]
-      ],
+    let earist-logo = image("../logos/earist.png", height: masthead-height, fit: "contain")
+    let psme-logo = image("../logos/psme.jpg", height: masthead-height, fit: "contain")
+    // Equal side tracks keep the masthead's optical center on the page center.
+    // Intrinsic image proportions are preserved; neither mark is cropped to a
+    // guessed width multiplier or positioned in an independently sized table.
+    grid(
+      columns: (1fr, auto, 1fr),
+      gutter: 0.6em,
+      align: center,
+      [#align(right)[#earist-logo]],
+      [#school-masthead],
+      [#align(left)[#psme-logo]],
     )
   }
   #v(25mm)
