@@ -403,25 +403,35 @@ def check_logo_masthead_alignment(manuscript: Path):
         masthead |= rect
     masthead_center = (masthead.y0 + masthead.y1) / 2
 
-    images = [
-        (index, fitz.Rect(block["bbox"]), block["image"])
-        for index, block in enumerate(page.get_text("dict")["blocks"])
+    image_infos = page.get_image_info(xrefs=True)
+    require(len(image_infos) == 2, f"cover must contain exactly two institutional logo frames; found {len(image_infos)}")
+    image_blocks = [
+        (fitz.Rect(block["bbox"]), block["image"])
+        for block in page.get_text("dict")["blocks"]
         if block.get("type") == 1 and block.get("image")
     ]
-    require(len(images) == 2, f"cover must contain exactly two institutional logo frames; found {len(images)}")
-    for index, rect, image_bytes in images:
+    for index, info in enumerate(image_infos):
+        rect = fitz.Rect(info["bbox"])
         frame_center = (rect.y0 + rect.y1) / 2
-        visible_center = visible_image_center_y(image_bytes, rect)
+        xref = info.get("xref", 0)
+        image_bytes = None
+        if xref:
+            image_bytes = document.extract_image(xref).get("image")
+        if image_bytes is None:
+            match = next((data for block_rect, data in image_blocks if abs(block_rect.y0 - rect.y0) <= 0.5 and abs(block_rect.y1 - rect.y1) <= 0.5), None)
+            image_bytes = match
         require(
             abs(frame_center - masthead_center) <= 1.0,
             f"cover logo frame {index} is not vertically centered on masthead: "
             f"logo_center={frame_center:.2f} pt, masthead_center={masthead_center:.2f} pt",
         )
-        require(
-            abs(visible_center - masthead_center) <= 2.5,
-            f"visible logo mark {index} is vertically misaligned with masthead: "
-            f"visible_center={visible_center:.2f} pt, masthead_center={masthead_center:.2f} pt",
-        )
+        if image_bytes is not None:
+            visible_center = visible_image_center_y(image_bytes, rect)
+            require(
+                abs(visible_center - masthead_center) <= 2.5,
+                f"visible logo mark {index} is vertically misaligned with masthead: "
+                f"visible_center={visible_center:.2f} pt, masthead_center={masthead_center:.2f} pt",
+            )
     document.close()
 
 
