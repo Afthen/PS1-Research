@@ -14,7 +14,7 @@
 
 #import "../research/research-contract.typ": feedstock_scope, independent_variable, primary_outcome, secondary_outcome, independent_variable_label, primary_outcome_label, secondary_outcome_label, input_boundary, no_generator_scope, budget_ceiling, base_case_target, expander_candidate, expander_alternative
 #import "../manuscript/figures/proposed-system-schematic.typ": proposed-system-schematic
-#import "semantic-layout.typ": fibonacci-roles, previous-fibonacci, two-back-fibonacci, semantic-object, semantic-text-object, semantic-container, rule-object
+#import "semantic-layout.typ": fibonacci-roles, previous-fibonacci, two-back-fibonacci, semantic-text-object, semantic-container, rule-object
 
 #set page(
   width: page-geometry.width,
@@ -54,9 +54,7 @@
   columns: 13pt,
   flow: 13pt,
   flow-arrow-track: 13pt,
-  hero-line-gap: 21pt,
   rule-gap: 13pt,
-  footer-rule-gap: 13pt,
   flow-turn-row-height: 39pt,
 )
 #set par(leading: spacing.line, spacing: spacing.zero)
