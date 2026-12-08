@@ -21,7 +21,6 @@
 #let stage-sequence-gap = 3pt
 #let flow-arrow-size = 6pt
 #let flow-arrow-height = 8pt
-#let flow-arrow-clearance = 2pt
 
 #let plane-horizontal-inset = 6pt
 #let plane-top-gap = compact => if compact { 3pt } else { 6pt }
@@ -31,7 +30,6 @@
 #let plane-cell-inset = compact => if compact { 3pt } else { 7pt }
 
 #let section-title-above = compact => if compact { 2pt } else { 6pt }
-#let section-title-below = compact => if compact { 4pt } else { 5pt }
 
 #let boundary-horizontal-inset = 8pt
 #let boundary-top-gap = compact => if compact { 6pt } else { 8pt }
