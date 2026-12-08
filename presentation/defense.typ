@@ -34,7 +34,9 @@
   panel-title: 10pt,
   columns: 18pt,
   flow: 10pt,
-  section-bottom: 1fr,
+  section-bottom: 24pt,
+  flow-turn-top: 24pt,
+  flow-turn-bottom: 24pt,
 )
 #let ink = palette.ink
 #let muted = palette.muted
@@ -96,7 +98,13 @@
   left-arrow,
   middle,
   right-arrow,
+  right,
 )
+#let flow-turn() = [
+  #v(spacing.flow-turn-top)
+  #align(right)[#text(size: 24pt, weight: "bold")[↓]]
+  #v(spacing.flow-turn-bottom)
+]
 
 // 01 — 0:15 — IMAN
 #align(center)[
@@ -203,7 +211,7 @@
     #align(center)[#card-title("Delivery + spray") #v(8pt) #small("Mass flow + atomization")]
   ],
 )
-#grid(columns: (1fr, 1fr, 1fr), gutter: 18pt, [], [], [#align(center)[#block(above: 26pt, below: 26pt)[#text(size: 24pt, weight: "bold")[↓]]]])
+#flow-turn()
 #flow-row(
   [
     #align(center)[#card-title("Shaft output") #v(8pt) #small("Torque × speed")]
