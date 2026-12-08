@@ -22,14 +22,14 @@
   faint: rgb("#BDBDBD"),
 )
 #let type-scale = (
-  // Golden-ratio progression from an 11 pt base: 11 → 18 → 29 → 47.
-  // Intermediate roles use the nearest legible semantic size, not forced rounding.
-  hero: 47pt,
-  title: 29pt,
-  card-title: 22pt,
-  body: 18pt,
-  supporting: 14pt,
-  kicker: 11pt,
+  // Lower-Fibonacci typography: each role uses the greatest Fibonacci point size
+  // not greater than its previous size (47→34, 29→21, 22→21, 18→13, 14→13, 11→8).
+  hero: 34pt,
+  title: 21pt,
+  card-title: 21pt,
+  body: 13pt,
+  supporting: 13pt,
+  kicker: 8pt,
 )
 #let spacing = (
   // Fibonacci spacing progression in points: 5, 8, 13, 21, 34.
@@ -62,8 +62,8 @@
   #grid(
     columns: (1fr, auto),
     gutter: spacing.standard,
-    [#text(size: 8pt, fill: muted)[PRESENTER · #speaker]],
-    [#align(right)[#text(size: 8pt, fill: muted)[PROJECT STUDY 1  ·  10-MINUTE PROPOSAL DEFENSE  ·  #n / 12]]],
+    [ #text(size: 8pt, fill: muted)[PRESENTER · #speaker]],
+    [#align(right)[ #text(size: 8pt, fill: muted)[PROJECT STUDY 1  ·  10-MINUTE PROPOSAL DEFENSE  ·  #n / 12]]],
   )
 ]
 #let head(section, title) = [
@@ -132,7 +132,7 @@
 )
 #let flow-turn() = [
   #v(spacing.flow-turn-top)
-  #align(right)[#text(size: 24pt, weight: "bold")[↓]]
+  #align(right)[ #text(size: 21pt, weight: "bold")[↓]]
   #v(spacing.flow-turn-bottom)
 ]
 
@@ -145,7 +145,7 @@
   #v(spacing.large)
   #rule()
   #v(spacing.large)
-  #text(size: 18pt, fill: ink)[Effect of atomizer-inlet WCO temperature#linebreak()in a proposed boiler–steam-expander system]
+   #text(size: 13pt, fill: ink)[Effect of atomizer-inlet WCO temperature#linebreak()in a proposed boiler–steam-expander system]
   #v(spacing.section)
   #text(size: 14pt)[Barotilla  ·  Dangka  ·  Enriquez  ·  Malgapo]
 ]
@@ -232,11 +232,11 @@
   [
     #align(center)[#card-title("WCO temperature") #v(spacing.compact) #small("Measured before atomizer")]
   ],
-  [#align(center)[#text(size: 22pt, weight: "bold")[→]]],
+  [#align(center)[ #text(size: 21pt, weight: "bold")[→]]],
   [
     #align(center)[#card-title("Fuel properties") #v(spacing.compact) #small("Viscosity + density")]
   ],
-  [#align(center)[#text(size: 22pt, weight: "bold")[→]]],
+  [#align(center)[ #text(size: 21pt, weight: "bold")[→]]],
   [
     #align(center)[#card-title("Delivery + spray") #v(spacing.compact) #small("Mass flow + atomization")]
   ],
@@ -246,11 +246,11 @@
   [
     #align(center)[#card-title("Shaft output") #v(spacing.compact) #small("Torque × speed")]
   ],
-  [#align(center)[#text(size: 22pt, weight: "bold")[←]]],
+  [#align(center)[ #text(size: 21pt, weight: "bold")[←]]],
   [
     #align(center)[#card-title("Steam generation") #v(spacing.compact) #small("Boiler heat transfer")]
   ],
-  [#align(center)[#text(size: 22pt, weight: "bold")[←]]],
+  [#align(center)[ #text(size: 21pt, weight: "bold")[←]]],
   [
     #align(center)[#card-title("Combustion") #v(spacing.compact) #small("Heat release")]
   ],
@@ -342,7 +342,7 @@
 #slide("08  /  DIRECT OUTPUT MEASUREMENT", "Measure torque and speed at the shaft.", [
 #align(center)[
   #v(spacing.standard)
-  #text(size: 28pt, weight: "bold")[$P_b = tau omega$]
+   #text(size: 21pt, weight: "bold")[$P_b = tau omega$]
   #v(spacing.compact)
   #text(size: 18pt)[$omega = (2 pi N) / 60$]
 ]
@@ -370,18 +370,18 @@
 #align(center)[
   #kicker("SOLE INDEPENDENT VARIABLE · MEASURED IMMEDIATELY BEFORE THE ATOMIZER")
   #v(spacing.large)
-  #text(size: 24pt, weight: "bold")[#independent_variable]
+   #text(size: 21pt, weight: "bold")[#independent_variable]
 ]
 #v(spacing.large)
 #three-col(
   [
-    #align(center)[#text(size: 26pt, weight: "bold")[T1] #v(spacing.micro) #small("Lower feasible level")]
+    #align(center)[ #text(size: 21pt, weight: "bold")[T1] #v(spacing.micro) #small("Lower feasible level")]
   ],
   [
-    #align(center)[#text(size: 26pt, weight: "bold")[T2] #v(spacing.micro) #small("Intermediate level")]
+    #align(center)[ #text(size: 21pt, weight: "bold")[T2] #v(spacing.micro) #small("Intermediate level")]
   ],
   [
-    #align(center)[#text(size: 26pt, weight: "bold")[T3] #v(spacing.micro) #small("Higher feasible level")]
+    #align(center)[ #text(size: 21pt, weight: "bold")[T3] #v(spacing.micro) #small("Higher feasible level")]
   ],
 )
 #v(spacing.large)
@@ -428,7 +428,7 @@
 // 12 — 0:40 — MALGAPO
 #slide("11  /  PERFORMANCE EVALUATION", "Count every input once. Compare synchronized output.", [
 #align(center)[
-  #text(size: 24pt, weight: "bold")[$eta_"sys" = P_b / dot(E)_"in" times 100%$]
+   #text(size: 21pt, weight: "bold")[$eta_"sys" = P_b / dot(E)_"in" times 100%$]
   #v(spacing.compact)
   #text(size: type-scale.supporting)[Fuel energy + auxiliary electrical real power + external thermal input]
 ]
