@@ -128,7 +128,7 @@
       align: center,
       [#text(size: 10pt, weight: "bold")[REPUBLIC OF THE PHILIPPINES]],
       [#text(size: 10pt, weight: "bold")[EULOGIO "AMANG" RODRIGUEZ INSTITUTE OF SCIENCE AND TECHNOLOGY]],
-      [#text(size: 10pt, weight: "regular")[Nagtahan, Sampaloc, Manila 1008]],
+      [#text(size: 10pt, weight: "bold")[Nagtahan, Sampaloc, Manila 1008]],
       [#text(size: 10pt, weight: "bold")[COLLEGE OF ENGINEERING]],
     )
     let masthead-height = measure(school-masthead).height
