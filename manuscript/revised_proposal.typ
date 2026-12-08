@@ -89,6 +89,7 @@
     // Intrinsic image proportions are preserved; neither mark is cropped to a
     // guessed width multiplier or positioned in an independently sized table.
     grid(
+      width: 100%,
       columns: (1fr, auto, 1fr),
       gutter: 0.6em,
       align: center,
