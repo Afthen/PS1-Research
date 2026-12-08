@@ -166,7 +166,7 @@
 
             ..header-cells.map(cell => table.cell(stroke: (top: rule-stroke))[#cell]),
 
-            table.hline(y: 1, stroke: rule-stroke),
+            table.hline(y: 0, position: bottom, stroke: rule-stroke),
 
           ),
           ..data,
@@ -298,7 +298,7 @@
 
           ..header-cells.map(cell => table.cell(stroke: (top: rule-stroke))[#cell]),
 
-          table.hline(y: 1, stroke: rule-stroke),
+          table.hline(y: 0, position: bottom, stroke: rule-stroke),
 
         ),
         ..data,
