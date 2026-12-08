@@ -76,7 +76,7 @@
 #let paragraph-stack(value, size, color) = {
   // Each paragraph is a semantic text object with its own symmetric margin.
   // Single newlines remain line breaks inside a paragraph; blank lines split objects.
-  let paragraphs = value.split("\\n\\n")
+  let paragraphs = value.split("\n\n")
   for paragraph in paragraphs {
     semantic-object(
       block(width: 100%)[
