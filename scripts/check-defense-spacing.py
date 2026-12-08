@@ -134,6 +134,15 @@ def check_rule_element_gap(pdf: Path, image: Image.Image) -> None:
     require(abs(lower_gap - 13.0) <= 1.5, f"divider lower visible clearance {lower_gap:.2f} pt is not 13 ± 1.5 pt")
 
 
+def next_line_in_column(lines: list[Line], current: Line) -> Line:
+    candidates = [
+        item for item in lines
+        if item.y0 > current.y0 + 1.0 and abs(item.x0 - current.x0) <= 3.0
+    ]
+    require(bool(candidates), f"no following line found in the same text column after {current.text!r}")
+    return min(candidates, key=lambda item: item.y0)
+
+
 def line_ink_band(image: Image.Image, line: Line) -> tuple[int, int]:
     # PDF line boxes can overlap vertically; identify the raster band nearest
     # the text line's PDF-box center rather than treating its box as glyph ink.
@@ -191,7 +200,7 @@ def main() -> None:
         kicker4 = find(p4, "FUEL & COMBUSTION")
         title4 = find(p4, "WCO properties and preheating")
         body4 = find(p4, "Studies address waste-oil variability")
-        body4_next = find(p4, "combustion behavior. These establish")
+        body4_next = next_line_in_column(p4, body4)
         report_gap("Body line", body4, body4_next,
                    line_ink_band(slide4, body4), line_ink_band(slide4, body4_next), 8.0, 1.0)
         report_gap("Kicker to card title", kicker4, title4,
