@@ -10,8 +10,8 @@ The deterministic inventory covers six compiled Typst sources: the revised manus
 | Semantic/research content | 463 |
 | Permitted fractional track | 60 |
 | Formula, physical, statistical, or regulatory constant | 159 |
-| Named layout/design token | 181 |
-| **Total** | **984** |
+| Named layout/design token | 168 |
+| **Total** | **971** |
 
 The **unexplained layout magic-number category is 0**. CI fails if it is nonzero. The 60 fractional-track literals are recorded in the generated inventory and remain owner-deferred; no existing table/deck allocation was changed.
 
@@ -22,7 +22,7 @@ The **unexplained layout magic-number category is 0**. CI fails if it is nonzero
 - The cover's reusable `institutional-masthead` component owns the four-line text block, measured logo frame, equal side tracks, and calibrated optical offsets; the manuscript composes the page by invoking that component.
 - Shared data tables are composed around semantic header/data boundaries: one top rule, one header separator, and one final bottom rule. The header and first row remain together; continuation pages carry data only. A multi-page adversarial fixture checks that headers do not repeat, all rows survive, and exactly three rules are emitted.
 - The manuscript enforces 12 pt ordinary text, 0.5 em leading and paragraph spacing, 2 em first-line indentation, and named hierarchy/cover/list/reference/table tokens. The cover masthead and table of contents retain their documented 10 pt exceptions.
-- The Gantt template exposes its separate page margins, typography, paragraph rhythm, title gaps, table gutters, and cell insets as named design tokens; its fractional column tracks remain unchanged.
+- The standalone Gantt and generated coursework pages import the same shared typography contract for common type, spacing, margins, and table-cell tokens; the Gantt's existing fractional column allocations remain unchanged.
 - The defense presentation preserves the latest main-branch type scale and spacing hierarchy. Page geometry, paragraph leading, and primary/footer rule strokes are named tokens.
 
 ## Hard-rule checks
