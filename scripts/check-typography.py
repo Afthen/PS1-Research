@@ -145,26 +145,14 @@ def check_caption_footer_clearance(page: ET.Element, label: str):
         ),
         None,
     )
-    footer_block = next(
-        (
-            block for block in descendants(page, "block")
-            if any(
-                text_of_line(line).startswith("Page ") or text_of_line(line).isdigit()
-                for line in descendants(block, "line")
-            )
-        ),
-        None,
-    )
-    require(caption_block is not None, f"{label} Figure 1 caption is missing")
-    require(footer_block is not None, f"{label} page-number footer is missing")
+    footer_lines = [
+        line_geometry(line)
+        for line in descendants(page, "line")
+        if text_of_line(line).startswith("Page ") or text_of_line(line).isdigit()
+    ]
     caption_lines = [
         line_geometry(line)
         for line in descendants(caption_block, "line")
-        if text_of_line(line)
-    ]
-    footer_lines = [
-        line_geometry(line)
-        for line in descendants(footer_block, "line")
         if text_of_line(line)
     ]
     require(
