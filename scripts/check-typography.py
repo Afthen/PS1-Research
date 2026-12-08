@@ -532,6 +532,11 @@ def main():
     expect_failure(
         "misaligned rendered cover logo",
         lambda: check_logo_masthead_alignment(bad_logo_fixture),
+        "vertically misaligned",
+    )
+    expect_failure(
+        "misaligned rendered cover logo",
+        lambda: check_logo_masthead_alignment(bad_logo_fixture),
         "visible logo mark is vertically misaligned",
     )
 
