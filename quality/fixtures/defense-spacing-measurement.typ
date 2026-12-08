@@ -2,7 +2,7 @@
 #set page(width: 520pt, height: 1800pt, margin: 24pt, fill: black)
 #set text(font: "Arial", fill: white)
 
-#import "../../presentation/semantic-layout.typ": previous-fibonacci, semantic-object, semantic-container
+#import "../../presentation/semantic-layout.typ": previous-fibonacci, semantic-object, semantic-container, rule-object
 
 #let weak-object(top, bottom) = [
   #v(top, weak: true)
@@ -29,16 +29,12 @@
 ]
 #let footer-sequence() = block(width: 100%)[
   #layout-block(8pt, 8pt, 10pt)
-  #block(above: 13pt, below: 13pt, width: 100%, height: 0.45pt)[
-    #rect(width: 100%, height: 0.45pt, fill: white)
-  ]
+  #rule-object(rect(width: 100%, height: 0.45pt, fill: white), 0.45pt, 13pt)
   #layout-block(5pt, 5pt, 5pt)
 ]
 #let divider-sequence() = block(width: 100%)[
   #layout-block(8pt, 8pt, 10pt)
-  #block(above: 13pt, below: 13pt, width: 100%, height: 0.8pt)[
-    #rect(width: 100%, height: 0.8pt, fill: white)
-  ]
+  #rule-object(rect(width: 100%, height: 0.8pt, fill: white), 0.8pt, 13pt)
   #layout-block(5pt, 5pt, 10pt)
 ]
 
