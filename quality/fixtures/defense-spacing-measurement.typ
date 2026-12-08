@@ -9,12 +9,12 @@
 #let line = text(size: 13pt)[The next line uses the same body role and paragraph leading.]
 
 #context {
-  let k = measure(par(leading: 0pt)[#kicker])
-  let t = measure(par(leading: 0pt)[#title])
-  let d = measure(par(leading: 0pt)[#detail])
+  let k = measure([#kicker])
+  let t = measure([#title])
+  let d = measure([#detail])
   let l = measure(line)
-  let kt = measure(stack(dir: ttb, spacing: 25pt, par(leading: 0pt)[#kicker], par(leading: 0pt)[#title]))
-  let td = measure(stack(dir: ttb, spacing: 4.5pt, par(leading: 0pt)[#title], par(leading: 0pt)[#detail]))
+  let kt = measure(stack(dir: ttb, spacing: 25pt, [#kicker], [#title]))
+  let td = measure(stack(dir: ttb, spacing: 4.5pt, [#title], [#detail]))
   let flow = measure(stack(dir: ttb, spacing: 17.5pt, par(leading: 0pt)[#title], par(leading: 0pt)[#detail]))
   let body = measure(stack(dir: ttb, spacing: 16pt, par(leading: 0pt)[#detail], par(leading: 0pt)[#line]))
   [
