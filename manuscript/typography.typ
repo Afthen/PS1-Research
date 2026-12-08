@@ -2,9 +2,11 @@
 // All manuscript data tables use this component so rule placement and cell geometry
 // cannot drift between individual tables.
 //
-// Three rules are generated as cell-edge strokes: the header's top and bottom
-// edges, and the final data row's bottom edge. Column spacing is cell inset,
-// keeping each horizontal rule continuous across the full table width.
+// The supplied header is converted into an ordinary first row. It is not emitted
+// as Typst's repeating table.header element, so continuation pages cannot repeat it.
+// Three rules are generated as cell-edge strokes: top of row zero, bottom of row
+// zero, and bottom of the final data row. Column spacing is cell inset, preserving
+// continuous horizontal rules across the full table width.
 
 #let table-default-column-gutter = 1em
 #let table-default-row-gutter = 0.5em
@@ -37,6 +39,7 @@
     bottom: if y == 0 or y == row-count - 1 { rule-stroke } else { none },
   )
   let horizontal-inset = column-gutter / 2
+  let header-row = header-cells.map(cell => [#text(weight: "bold")[#cell]])
 
   set par(
     justify: false,
@@ -52,7 +55,7 @@
     row-gutter: row-gutter,
     inset: (x: horizontal-inset, y: table-cell-inset),
     align: align,
-    table.header(repeat: false, ..header-cells),
+    ..header-row,
     ..data,
   )
 }
