@@ -218,3 +218,5 @@
   }
   header-block + continuation-block + line(length: 100%, stroke: rule-stroke)
 }
+
+// Shared page-element components are the authoritative layout layer for manuscript composition.
