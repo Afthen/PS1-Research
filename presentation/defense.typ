@@ -14,6 +14,7 @@
 
 #import "../research/research-contract.typ": feedstock_scope, independent_variable, primary_outcome, secondary_outcome, independent_variable_label, primary_outcome_label, secondary_outcome_label, input_boundary, no_generator_scope, budget_ceiling, base_case_target, expander_candidate, expander_alternative
 #import "../manuscript/figures/proposed-system-schematic.typ": proposed-system-schematic
+#import "semantic-layout.typ": previous-fibonacci, semantic-object, semantic-container
 
 #set page(
   width: page-geometry.width,
@@ -31,100 +32,83 @@
   faint: rgb("#BDBDBD"),
 )
 #let type-scale = (
-  // Fibonacci hierarchy: the section slide title returns to 21 pt.
-  hero: 55pt,
-  title: 21pt,
-  card-title: 21pt,
-  body: 13pt,
-  supporting: 13pt,
-  kicker: 8pt,
-  metadata: 8pt,
-  symbol: 13pt,
-  equation: 21pt,
+  // Every semantic role advances exactly one Fibonacci step.
+  hero: 89pt,
+  title: 34pt,
+  card-title: 34pt,
+  body: 21pt,
+  supporting: 21pt,
+  kicker: 13pt,
+  metadata: 13pt,
+  symbol: 21pt,
 )
 // Match the manuscript's owner-supplied Arial Narrow text face. Keep equations
 // in New Computer Modern Math so changing the prose face does not alter math.
 #set text(font: "Arial", size: type-scale.body, fill: rgb("#FFFFFF"), lang: "en")
-#show math.equation: set text(font: "New Computer Modern Math", size: type-scale.equation)
+// Equation font and size are set by equation-object from its connected text role.
 #let spacing = (
-  // Layout distances are calibrated against visible glyph gaps, not treated as glyph gaps.
-  micro: 13pt,
-  compact: 13pt,
+  // Prose leading is independently calibrated; object margins are derived from type size.
+  zero: 0pt,
+  line: 13pt,
   standard: 13pt,
-  large: 13pt,
-  section: 13pt,
-  page-title: 15.5pt,
-  panel-label: 15.5pt,
-  panel-title: 4.5pt,
-  paragraph: 13pt,
-  body-paragraph: 16pt,
-  flow-stage: 17.5pt,
-  flow-arrow-track: 13pt,
-  flow-turn-optical-y: -4.7pt,
-  line: 10.5pt,
   columns: 13pt,
   flow: 13pt,
-  section-bottom: 13pt,
-  flow-turn-top: 13pt,
-  flow-turn-bottom: 13pt,
+  flow-arrow-track: 13pt,
+  // The 21 pt semantic arrow's visible ink was 10.44 pt above the gap midpoint; offset it by the measured correction from the prior -4.7 pt setting.
+  flow-turn-optical-y: 5.74pt,
   flow-turn-row-height: 39pt,
-  hero-line-gap: 8pt,
-  hero-line-leading: 0pt,
-  hero-line-paragraph-spacing: 0pt,
-  rule-stack-spacing: 0pt,
-  rule-above-layout: 3pt,
-  rule-below-layout: 15.5pt,
 )
-// Calibrated against rendered glyph ink: 10.5 pt additional Typst leading
-// produces an 8 pt visible body-line gap; 3.5 pt paragraph spacing produces
-// a 13 pt visible paragraph-to-paragraph gap in the pinned font/compiler.
-#set par(leading: spacing.line, spacing: spacing.paragraph)
+#set par(leading: spacing.line, spacing: spacing.zero)
+// Centering is a presentation concern; the shared semantic-object owns its margins.
+#let centered-object(content, size) = semantic-object(align(center)[#content], size)
+#let equation-object(content, size, weight: "regular") = centered-object([
+  #show math.equation: set text(font: "New Computer Modern Math", size: size, weight: weight)
+  #content
+], size)
 #let ink = palette.ink
 #let muted = palette.muted
 #let faint = palette.faint
-#let kicker(value) = text(size: type-scale.kicker, weight: "bold", fill: palette.muted)[#value]
-#let slide-title(value) = text(size: type-scale.title, weight: "bold", fill: ink)[#value]
+#let kicker(value) = semantic-object(text(size: type-scale.kicker, weight: "bold", fill: palette.muted)[#value], type-scale.kicker)
+#let slide-title(value) = semantic-object(text(size: type-scale.title, weight: "bold", fill: ink)[#value], type-scale.title)
 #let hero-line(value) = context {
-  set par(leading: spacing.hero-line-leading, spacing: spacing.hero-line-paragraph-spacing)
   let glyph = text(size: type-scale.hero, weight: "bold", fill: ink, top-edge: "bounds", bottom-edge: "bounds")[#value]
+  v(previous-fibonacci(type-scale.hero), weak: true)
   block(width: 100%, height: measure(glyph).height)[#align(center)[#glyph]]
+  v(previous-fibonacci(type-scale.hero), weak: true)
 }
-#let card-title(value) = text(size: type-scale.card-title, weight: "bold", fill: ink)[#value]
+#let card-title(value) = semantic-object(text(size: type-scale.card-title, weight: "bold", fill: ink)[#value], type-scale.card-title)
 #let paragraph-stack(value, size, color) = {
-  let parts = value.split("\n\n")
-  stack(
-    dir: ttb,
-    spacing: spacing.body-paragraph,
-    ..parts.map(part => block[
-      #set par(leading: spacing.line)
-      #text(size: size, fill: color)[#part]
-    ]),
-  )
+  // Each paragraph is a semantic text object with its own symmetric margin.
+  // Single newlines remain line breaks inside a paragraph; blank lines split objects.
+  let paragraphs = value.split("\n\n")
+  for paragraph in paragraphs {
+    semantic-object(
+      block(width: 100%)[
+        #set par(leading: spacing.line, spacing: spacing.zero)
+        #text(size: size, fill: color)[#paragraph]
+      ],
+      size,
+    )
+  }
 }
 #let body(value) = paragraph-stack(value, type-scale.body, ink)
 #let small(value) = paragraph-stack(value, type-scale.supporting, palette.faint)
 #let rule() = line(length: 100%, stroke: rule-strokes.primary + muted)
 // The divider is a semantic element; visible clearance is checked against rendered glyph ink.
-#let rule-element() = stack(
-  dir: ttb,
-  spacing: spacing.rule-stack-spacing,
-  v(spacing.rule-above-layout, weak: false),
-  block(width: 100%, height: rule-strokes.primary)[#align(center + horizon)[#rule()]],
-  v(spacing.rule-below-layout, weak: false),
-)
+#let rule-element() = block(above: spacing.zero, below: spacing.zero, width: 100%, height: rule-strokes.primary)[#align(center + horizon)[#rule()]]
 #let foot(n, speaker) = [
   #line(length: 100%, stroke: rule-strokes.footer + muted)
-  #v(spacing.micro)
+  
   #grid(
     columns: (1fr, auto),
     gutter: spacing.standard,
-    [ #text(size: type-scale.metadata, fill: muted)[PRESENTER · #speaker]],
-    [#align(right)[ #text(size: type-scale.metadata, fill: muted)[PROJECT STUDY 1  ·  10-MINUTE PROPOSAL DEFENSE  ·  #n / 12]]],
+    [ #semantic-object(text(size: type-scale.metadata, fill: muted)[PRESENTER · #speaker], type-scale.metadata)],
+    [#align(right)[ #semantic-object(text(size: type-scale.metadata, fill: muted)[PROJECT STUDY 1  ·  10-MINUTE PROPOSAL DEFENSE  ·  #n / 12], type-scale.metadata)]],
   )
 ]
 #let head(section, title) = [
   #kicker(section)
-  #v(spacing.page-title)
+  
   #slide-title(title)
 ]
 #let slide(section, title, content, n, speaker) = block(
@@ -152,86 +136,99 @@
 ]
 #let panel(label, title, detail) = [
   #kicker(label)
-  #v(spacing.panel-label)
+  
   #card-title(title)
-  #v(spacing.panel-title)
+  
   #body(detail)
 ]
 
-#let two-col(left, right, columns: (1fr, 1fr)) = grid(
-  columns: columns,
-  gutter: spacing.columns,
-  left,
-  right,
+#let semantic-grid(content, top-size, bottom-size) = semantic-container(content, top-size, bottom-size)
+#let two-col(left, right, columns: (1fr, 1fr), top-size: type-scale.kicker, bottom-size: type-scale.body) = semantic-grid(
+  grid(
+    columns: columns,
+    gutter: spacing.columns,
+    left,
+    right,
+  ),
+  top-size,
+  bottom-size,
 )
-#let weighted-two-col(left, right) = grid(
-  columns: (1.05fr, 0.95fr),
-  gutter: spacing.columns,
-  left,
-  right,
+#let weighted-two-col(left, right, top-size: type-scale.kicker, bottom-size: type-scale.body) = semantic-grid(
+  grid(
+    columns: (1.05fr, 0.95fr),
+    gutter: spacing.columns,
+    left,
+    right,
+  ),
+  top-size,
+  bottom-size,
 )
-#let three-col(left, middle, right) = grid(
-  columns: (1fr, 1fr, 1fr),
-  gutter: spacing.columns,
-  left,
-  middle,
-  right,
+#let three-col(left, middle, right, top-size: type-scale.kicker, bottom-size: type-scale.body) = semantic-grid(
+  grid(
+    columns: (1fr, 1fr, 1fr),
+    gutter: spacing.columns,
+    left,
+    middle,
+    right,
+  ),
+  top-size,
+  bottom-size,
 )
-#let flow-stage(title, detail) = align(center)[
-  #stack(
-    dir: ttb,
-    spacing: spacing.flow-stage,
-    block[#card-title(title)],
-    block[#small(detail)],
-  )
+#let flow-stage(title, detail) = [
+  #centered-object(text(size: type-scale.card-title, weight: "bold", fill: ink)[#title], type-scale.card-title)
+  #centered-object(text(size: type-scale.supporting, fill: palette.faint)[#detail], type-scale.supporting)
 ]
-#let flow-row(left, left-arrow, middle, right-arrow, right) = grid(
-  columns: (1fr, spacing.flow-arrow-track, 1fr, spacing.flow-arrow-track, 1fr),
-  gutter: spacing.flow,
-  left,
-  left-arrow,
-  middle,
-  right-arrow,
-  right,
+#let flow-row(left, left-arrow, middle, right-arrow, right) = semantic-grid(
+  grid(
+    columns: (1fr, spacing.flow-arrow-track, 1fr, spacing.flow-arrow-track, 1fr),
+    gutter: spacing.flow,
+    left,
+    left-arrow,
+    middle,
+    right-arrow,
+    right,
+  ),
+  type-scale.card-title,
+  type-scale.supporting,
 )
-#let flow-turn() = block(
-  width: 100%,
-  height: spacing.flow-turn-row-height,
-)[
-  // Reserve a real inter-row track; center the turn on the third stage column.
-  #align(center + horizon)[
-    #grid(
-      // Match the exact column and gutter geometry of the two flow rows.
-      columns: (1fr, spacing.flow-arrow-track, 1fr, spacing.flow-arrow-track, 1fr),
-      gutter: spacing.flow,
-      [],
-      [],
-      [],
-      [],
-      align(center + horizon)[#move(dy: spacing.flow-turn-optical-y)[#text(size: type-scale.symbol, weight: "bold")[↓]]],
-    )
+#let flow-turn() = {
+  v(previous-fibonacci(type-scale.symbol), weak: true)
+  block(
+    width: 100%,
+    height: spacing.flow-turn-row-height,
+  )[
+    // Reserve a real inter-row track; center the turn on the third stage column.
+    #align(center + horizon)[
+      #grid(
+        // Match the exact column and gutter geometry of the two flow rows.
+        columns: (1fr, spacing.flow-arrow-track, 1fr, spacing.flow-arrow-track, 1fr),
+        gutter: spacing.flow,
+        [],
+        [],
+        [],
+        [],
+        align(center + horizon)[#move(dy: spacing.flow-turn-optical-y)[#semantic-object(text(size: type-scale.symbol, weight: "bold")[↓], type-scale.symbol)]],
+      )
+    ]
   ]
-]
+  v(previous-fibonacci(type-scale.symbol), weak: true)
+}
 
 // 01 — 0:15 — IMAN
 #title-slide([
 #align(center)[
   #kicker("PROJECT STUDY 1  ·  9 DECEMBER 2026")
-  #v(spacing.section)
+  
   // Reserve each 55 pt display line's measured glyph envelope, then add
   // the requested 8 pt inter-line gap as a separate layout interval.
-  #stack(
-    dir: ttb,
-    spacing: spacing.hero-line-gap,
-    hero-line("From waste cooking oil"),
-    hero-line("to measured shaft power"),
-  )
-  #v(spacing.large)
+  #hero-line("From waste cooking oil")
+  #hero-line("to measured shaft power")
+  
   #rule()
-  #v(spacing.large)
-   #text(size: type-scale.supporting, fill: ink)[Effect of atomizer-inlet WCO temperature#linebreak()in a proposed boiler–steam-expander system]
-  #v(spacing.section)
-  #text(size: type-scale.supporting)[Barotilla  ·  Dangka  ·  Enriquez  ·  Malgapo]
+  
+   #semantic-object(text(size: type-scale.supporting, fill: ink)[Effect of atomizer-inlet WCO temperature#linebreak()in a proposed boiler–steam-expander system], type-scale.supporting)
+  
+  #semantic-object(text(size: type-scale.supporting)[Barotilla  ·  Dangka  ·  Enriquez  ·  Malgapo], type-scale.supporting)
 ]
 ], "01", "IMAN")
 #pagebreak()
@@ -250,11 +247,8 @@
   ],
 )
 #rule-element()
-#align(center)[
-  #text(size: type-scale.card-title, weight: "bold")[Does atomizer-inlet WCO temperature change shaft-power performance?]
-  #v(spacing.standard)
-  #small("The net effect must be measured; improved atomization or hotter fuel does not automatically mean higher useful output.")
-]
+#centered-object(text(size: type-scale.card-title, weight: "bold")[Does atomizer-inlet WCO temperature change shaft-power performance?], type-scale.card-title)
+#centered-object(text(size: type-scale.supporting, fill: palette.faint)[The net effect must be measured; improved atomization or hotter fuel does not automatically mean higher useful output.], type-scale.supporting)
 ], "02", "IMAN")
 #pagebreak()
 
@@ -263,25 +257,25 @@
 #weighted-two-col(
   [
     #kicker("WHAT THE STUDY WILL DETERMINE")
-    #v(spacing.compact)
+    
     #card-title("Characterize → compare → evaluate")
-    #v(spacing.compact)
+    
     #body("1. Characterize one traceable WCO batch.\n2. Compare shaft-power-versus-load maps at three feasible atomizer-inlet temperatures.\n3. Evaluate system-input-to-shaft efficiency and supporting operating responses.\n4. Identify the best valid tested temperature condition.")
-    #v(spacing.standard)
+    
     #small("The best tested condition is selected from the measured maps; it is not a fourth treatment.")
   ],
   [
     #kicker("WHAT THE STUDY DOES NOT CLAIM")
-    #v(spacing.compact)
+    
     #card-title("Bounded scope")
-    #v(spacing.compact)
+    
     #body("One characterized raw-WCO batch · one independent variable · the tested apparatus and safe operating envelope.\n\nNo generator, multi-feedstock comparison, emissions-performance claim, commercial-readiness claim or population-wide conclusion.")
-    #v(spacing.standard)
+    
     #small("Facility access, equipment, calibration, costs and regulatory approvals remain to be verified.")
   ],
 )
 #rule-element()
-#align(center)[#text(size: type-scale.supporting, weight: "bold")[No fabrication, pressure testing or firing before qualified review, applicable approvals, inspection and approved commissioning.]]
+#centered-object(text(size: type-scale.supporting, weight: "bold")[No fabrication, pressure testing or firing before qualified review, applicable approvals, inspection and approved commissioning.], type-scale.supporting)
 ], "03", "IMAN")
 #pagebreak()
 
@@ -290,12 +284,12 @@
 #two-col(
   [
     #panel("FUEL & COMBUSTION", "WCO properties and preheating", "Studies address waste-oil variability, fuel conditioning, preheating, viscosity and combustion behavior. These establish why feedstock characterization and controlled delivery matter.")
-    #v(spacing.large)
+    
     #panel("ATOMIZATION", "Spray formation", "Research on spray and atomization shows that fuel properties and operating conditions influence how liquid fuel is dispersed and prepared for combustion.")
   ],
   [
     #panel("THERMAL SYSTEMS", "Boilers and steam", "Prior work and technical disclosures cover waste-oil combustion, boiler heat transfer and steam-generation arrangements.")
-    #v(spacing.large)
+    
     #panel("MECHANICAL OUTPUT", "Steam expanders", "Steam-engine and expander precedents support the use of a mechanical load and torque/speed measurement to characterize shaft output.")
   ],
 )
@@ -308,21 +302,21 @@
 #slide("04  /  THEORETICAL & CONCEPTUAL LOGIC", "Trace the effect from fuel temperature to shaft output.", [
 #flow-row(
   flow-stage("WCO temperature", "Measured before atomizer"),
-  [#align(center)[ #text(size: type-scale.symbol, weight: "bold")[→]]],
+  [#centered-object(text(size: type-scale.symbol, weight: "bold")[→], type-scale.symbol)],
   flow-stage("Fuel properties", "Viscosity + density"),
-  [#align(center)[ #text(size: type-scale.symbol, weight: "bold")[→]]],
+  [#centered-object(text(size: type-scale.symbol, weight: "bold")[→], type-scale.symbol)],
   flow-stage("Delivery + spray", "Mass flow + atomization"),
 )
 #flow-turn()
 #flow-row(
   flow-stage("Shaft output", "Torque × speed"),
-  [#align(center)[ #text(size: type-scale.symbol, weight: "bold")[←]]],
+  [#centered-object(text(size: type-scale.symbol, weight: "bold")[←], type-scale.symbol)],
   flow-stage("Steam generation", "Boiler heat transfer"),
-  [#align(center)[ #text(size: type-scale.symbol, weight: "bold")[←]]],
+  [#centered-object(text(size: type-scale.symbol, weight: "bold")[←], type-scale.symbol)],
   flow-stage("Combustion", "Heat release"),
 )
 #rule-element()
-#align(center)[#text(size: type-scale.supporting)[The study tests the system-level response while holding the other declared operating conditions as consistent as practicable.]]
+#centered-object(text(size: type-scale.supporting)[The study tests the system-level response while holding the other declared operating conditions as consistent as practicable.], type-scale.supporting)
 ], "05", "NEIL")
 #pagebreak()
 
@@ -330,32 +324,36 @@
 #slide("05  /  BOUNDED RESEARCH GAP", "The contribution is the controlled measurement.", [
 #two-col(
   [
-    #kicker("ALREADY COVERED")
-    #v(spacing.compact)
+    #kicker("ESTABLISHED FOUNDATIONS")
+    #card-title("Prior work covers the components")
     #body("WCO preheating\nAtomization and spray\nWaste-oil combustion\nBoiler and steam systems\nExternal-combustion power concepts")
   ],
   [
-    #kicker("WHAT THIS STUDY WILL TEST")
-    #v(spacing.standard)
-    #text(size: type-scale.card-title, weight: "bold")[Measured raw-WCO atomizer-inlet temperature]
-    #v(spacing.panel-title)
+    #kicker("WHAT THIS STUDY MEASURES")
+    #card-title("Measured raw-WCO atomizer-inlet temperature")
     #body("↓\nDirect shaft-power-versus-load response")
-    #v(spacing.panel-title)
-    #text(size: type-scale.supporting)[With synchronized all-input energy accounting]
+    #small("With synchronized all-input energy accounting")
   ],
 )
 #rule-element()
-#align(center)[#text(size: type-scale.supporting, weight: "bold")[No claim that the architecture, WCO preheating or individual components are new.]]
-#v(spacing.micro)
-#align(center)[#small("Contribution is limited to one characterized batch, the selected apparatus and the tested safe operating range.")]
+#two-col(
+  [
+    #small("No claim that the architecture, WCO preheating or individual components are new.")
+  ],
+  [
+    #small("Contribution is limited to one characterized batch, the selected apparatus and the tested safe operating range.")
+  ],
+  top-size: type-scale.supporting,
+  bottom-size: type-scale.supporting,
+)
 ], "06", "NEIL")
 #pagebreak()
 
 // 07 — 0:55 — ERNEST
 #slide("06  /  PROPOSED SYSTEM", "The proposed prototype follows this process boundary.", [
   #proposed-system-schematic(compact: true, landscape: true)
-  #v(spacing.standard)
-  #align(center)[#small("Manuscript Figure 1 · proposed design representation · not fabricated or as-built · no generator included")]
+  
+  #centered-object(text(size: type-scale.supporting, fill: palette.faint)[Manuscript Figure 1 · proposed design representation · not fabricated or as-built · no generator included], type-scale.supporting)
 ], "07", "ERNEST")
 #pagebreak()
 
@@ -364,29 +362,25 @@
 #two-col(
   [
     #panel("FUEL SIDE", "Condition and atomize", "Measured WCO properties guide filtration, heating, pump and atomizer selection. Temperature affects density and viscosity, so volumetric settings alone cannot establish equal fuel mass flow.")
-    #v(spacing.large)
+    
     #panel("THERMAL SIDE", "Combustion and steam", "The burner supplies heat to the boiler. Steam state and flow must be measured at defined physical planes; pressure and temperature alone do not establish quality in a two-phase region.")
   ],
   [
     #panel("MECHANICAL SIDE", "Expander and load", "The expander converts steam energy into rotation. A brake/dynamometer applies a controlled load while torque and rotational speed are measured.")
-    #v(spacing.large)
+    
     #panel("DESIGN STATUS", "Selection remains conditional", "The small reciprocating steam engine is a candidate; an impulse turbine is an alternative. Ratings, pressure, flow and setpoints depend on verified equipment, facility capability, calculations and qualified review.")
   ],
 )
 #rule-element()
-#align(center)[#small("The system is a proposal. No component is represented as procured, fabricated, commissioned or safety-approved.")]
+#centered-object(text(size: type-scale.supporting, fill: palette.faint)[The system is a proposal. No component is represented as procured, fabricated, commissioned or safety-approved.], type-scale.supporting)
 ], "08", "ERNEST")
 #pagebreak()
 
 // 09 — 0:40 — ERNEST
 #slide("08  /  DIRECT OUTPUT MEASUREMENT", "Measure torque and speed at the shaft.", [
-#align(center)[
-  #v(spacing.standard)
-   #text(size: type-scale.equation, weight: "bold")[$P_b = tau omega$]
-  #v(spacing.compact)
-  #text(size: type-scale.supporting)[$omega = (2 pi N) / 60$]
-]
-#v(spacing.standard)
+#equation-object($P_b = tau omega$, type-scale.title, weight: "bold")
+#equation-object($omega = (2 pi N) / 60$, type-scale.supporting)
+
 #three-col(
   [
     #panel("TORQUE", "Mechanical moment", "Measure force at a verified perpendicular arm, or use a calibrated torque transducer.")
@@ -399,44 +393,46 @@
   ],
 )
 #rule-element()
-#align(center)[#small("Useful output is mechanical shaft power—not inferred steam power and not generator-terminal electricity.")]
+#centered-object(text(size: type-scale.supporting, fill: palette.faint)[Useful output is mechanical shaft power—not inferred steam power and not generator-terminal electricity.], type-scale.supporting)
 ], "09", "ERNEST")
 #pagebreak()
 
 // 10 — 0:55 — MALGAPO
 #slide("09  /  EXPERIMENTAL DESIGN", "Change one factor. Keep the comparison fair.", [
-#align(center)[
-  #kicker("SOLE INDEPENDENT VARIABLE · MEASURED IMMEDIATELY BEFORE THE ATOMIZER")
-  #v(spacing.large)
-   #text(size: type-scale.card-title, weight: "bold")[#independent_variable]
-]
-#v(spacing.large)
+#centered-object(text(size: type-scale.kicker, weight: "bold", fill: palette.muted)[SOLE INDEPENDENT VARIABLE · MEASURED IMMEDIATELY BEFORE THE ATOMIZER], type-scale.kicker)
+#centered-object(text(size: type-scale.card-title, weight: "bold")[#independent_variable], type-scale.card-title)
+
 #three-col(
   [
-    #align(center)[ #text(size: type-scale.card-title, weight: "bold")[T1] #v(spacing.micro) #small("Lower feasible level")]
+    #centered-object(text(size: type-scale.card-title, weight: "bold")[T1], type-scale.card-title)
+    #centered-object(text(size: type-scale.supporting, fill: palette.faint)[Lower feasible level], type-scale.supporting)
   ],
   [
-    #align(center)[ #text(size: type-scale.card-title, weight: "bold")[T2] #v(spacing.micro) #small("Intermediate level")]
+    #centered-object(text(size: type-scale.card-title, weight: "bold")[T2], type-scale.card-title)
+    #centered-object(text(size: type-scale.supporting, fill: palette.faint)[Intermediate level], type-scale.supporting)
   ],
   [
-    #align(center)[ #text(size: type-scale.card-title, weight: "bold")[T3] #v(spacing.micro) #small("Higher feasible level")]
+    #centered-object(text(size: type-scale.card-title, weight: "bold")[T3], type-scale.card-title)
+    #centered-object(text(size: type-scale.supporting, fill: palette.faint)[Higher feasible level], type-scale.supporting)
   ],
+  top-size: type-scale.card-title,
+  bottom-size: type-scale.supporting,
 )
 #rule-element()
 #two-col(
   [
     #kicker("HOLD CONSISTENT")
-    #v(spacing.compact)
+    
     #body("Same characterized batch\nTarget fuel mass flow\nCombustion-air condition\nBurner/atomizer configuration")
   ],
   [
     #kicker("REPEAT THE SAME SEQUENCE")
-    #v(spacing.compact)
+    
     #body("Approved expander-inlet state target\nCommon brake-load sweep\nSame steady-state acceptance rules")
   ],
 )
-#v(spacing.compact)
-#align(center)[#small("T1–T3 are labels, not selected numerical setpoints. Feasible levels follow characterization, circuit validation, uncertainty review and safety approval.")]
+
+#centered-object(text(size: type-scale.supporting, fill: palette.faint)[T1–T3 are labels, not selected numerical setpoints. Feasible levels follow characterization, circuit validation, uncertainty review and safety approval.], type-scale.supporting)
 ], "10", "MALGAPO")
 #pagebreak()
 
@@ -445,46 +441,43 @@
 #two-col(
   [
     #kicker("PROPOSED RUN")
-    #v(spacing.compact)
+    
     #body("1. Characterize and prepare one batch.\n2. Validate the fuel circuit without ignition.\n3. Establish the approved treatment temperature.\n4. Operate through the same brake-load sequence.\n5. Record synchronized steady-state data.\n6. Shut down; restore documented starting conditions for the next independent run.")
   ],
   [
     #kicker("MEASUREMENT INTEGRITY")
-    #v(spacing.compact)
+    
     #body("Measure fuel mass flow at the relevant delivery plane; pump speed is not mass flow.\n\nSynchronize torque, speed, fuel input and auxiliary inputs over the same accepted interval.\n\nA new independent run requires a separate startup–steady-state–shutdown cycle. Multiple time samples within one run are not independent replicates.")
   ],
 )
 #rule-element()
-#align(center)[#text(size: type-scale.supporting, weight: "bold")[Calibration, repeatability, uncertainty and deviations must be documented before interpreting differences.]]
+#centered-object(text(size: type-scale.supporting, weight: "bold")[Calibration, repeatability, uncertainty and deviations must be documented before interpreting differences.], type-scale.supporting)
 ], "11", "MALGAPO")
 #pagebreak()
 
 // 12 — 0:40 — MALGAPO
 #slide("11  /  PERFORMANCE EVALUATION", "Count every input once. Compare synchronized output.", [
-#align(center)[
-   #text(size: type-scale.equation, weight: "bold")[$eta_"sys" = P_b / dot(E)_"in" times 100%$]
-  #v(spacing.compact)
-  #text(size: type-scale.supporting)[Fuel energy + auxiliary electrical real power + external thermal input]
-]
-#v(spacing.large)
+#equation-object($eta_"sys" = P_b / dot(E)_"in" times 100%$, type-scale.title, weight: "bold")
+#centered-object(text(size: type-scale.supporting)[Fuel energy + auxiliary electrical real power + external thermal input], type-scale.supporting)
+
 #two-col(
   [
     #kicker("PRIMARY OUTCOME")
-    #v(spacing.standard)
+    
     #card-title(primary_outcome_label)
-    #v(spacing.compact)
+    
     #body("Maximum valid sustained shaft power over the common load sweep.")
   ],
   [
     #kicker("SECONDARY OUTCOME")
-    #v(spacing.standard)
+    
     #card-title(secondary_outcome_label)
-    #v(spacing.compact)
+    
     #body("System-input-to-shaft efficiency at synchronized operating conditions.")
   ],
 )
 #rule-element()
-#align(center)[#text(size: type-scale.body, weight: "bold")[One characterized batch · one controlled temperature variable · measured mechanical output]]
-#v(spacing.large)
-#align(center)[#text(size: type-scale.body, weight: "bold")[Thank you. We welcome your questions.]]
+#centered-object(text(size: type-scale.body, weight: "bold")[One characterized batch · one controlled temperature variable · measured mechanical output], type-scale.body)
+
+#centered-object(text(size: type-scale.body, weight: "bold")[Thank you. We welcome your questions.], type-scale.body)
 ], "12", "MALGAPO")

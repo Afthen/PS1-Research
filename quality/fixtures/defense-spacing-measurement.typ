@@ -1,50 +1,73 @@
-// Typst-native baseline fixture for the defense deck's actual text roles.
-// The measured boxes are layout geometry, not glyph-ink bounds; compare them
-// with the raster/PDF measurements recorded by check-defense-spacing.py.
-#set page(width: 520pt, height: 360pt, margin: 24pt)
-#set text(font: "Arial", fill: black)
-#set par(leading: 10.5pt, spacing: 13pt)
-#let measure-width = 478pt
-#let kicker = text(size: 8pt, weight: "bold")[FUEL & COMBUSTION]
-#let title = text(size: 21pt, weight: "bold")[WCO properties and preheating]
-#let detail = text(size: 13pt)[Studies address waste-oil variability, fuel conditioning, preheating, viscosity and combustion behavior.]
-#let line = text(size: 13pt)[The next line uses the same body role and paragraph leading.]
+// Regression for both weak-space composition and production semantic text objects.
+#set page(width: 520pt, height: 1200pt, margin: 24pt, fill: black)
+#set text(font: "Arial", fill: white)
+
+#import "../../presentation/semantic-layout.typ": semantic-object, semantic-container
+
+#let object(top, bottom) = [
+  #v(top, weak: true)
+  #rect(width: 1pt, height: 10pt, fill: white)
+  #v(bottom, weak: true)
+]
+#let pair(first-top, first-bottom, second-top, second-bottom) = block(width: 100%)[
+  #object(first-top, first-bottom)
+  #object(second-top, second-bottom)
+]
 
 #context {
-  let k = measure(block(width: measure-width)[#par[#kicker]])
-  let t = measure(block(width: measure-width)[#par[#title]])
-  let d = measure(block(width: measure-width)[#par[#detail]])
-  let l = measure(block(width: measure-width)[#par[#line]])
-  let kt = measure(block(width: measure-width)[#stack(
-    dir: ttb, spacing: 25pt,
-    block(width: measure-width)[#par[#kicker]],
-    block(width: measure-width)[#par[#title]],
-  )])
-  let td = measure(block(width: measure-width)[#stack(
-    dir: ttb, spacing: 4.5pt,
-    block(width: measure-width)[#par[#title]],
-    block(width: measure-width)[#par[#detail]],
-  )])
-  let flow = measure(block(width: measure-width)[#stack(
-    dir: ttb, spacing: 17.5pt,
-    block(width: measure-width)[#par[#title]],
-    block(width: measure-width)[#par[#detail]],
-  )])
-  let body = measure(block(width: measure-width)[#stack(
-    dir: ttb, spacing: 16pt,
-    block(width: measure-width)[#par[#detail]],
-    block(width: measure-width)[#par[#line]],
-  )])
+  let unequal = measure(pair(8pt, 13pt, 21pt, 5pt))
+  let equal = measure(pair(13pt, 13pt, 13pt, 13pt))
+  // 10 + max(13, 21) + 10 = 41 pt.
+  if unequal.height != 41pt {
+    panic("Unequal adjacent weak vertical spaces did not collapse to max(13 pt, 21 pt).")
+  }
+  // 10 + max(13, 13) + 10 = 33 pt.
+  if equal.height != 33pt {
+    panic("Equal adjacent weak vertical spaces did not collapse to one 13 pt gap.")
+  }
   [
-    = Typst 0.15.1 layout measurements — defense spacing baseline
+    = Fibonacci spacing regression
 
-    These are Typst layout-box dimensions. They are not pixel glyph bounds.
-
-    - Kicker (8 pt) paragraph box: width #k.width; height #k.height.
-    - Card title (21 pt) paragraph box: width #t.width; height #t.height.
-    - Body (13 pt) paragraph box: width #d.width; height #d.height.
-    - Kicker + title with 25 pt stack spacing: total height #kt.height.
-    - Panel title + body with 4.5 pt stack spacing: total height #td.height.
-    - Flow title + detail with 17.5 pt stack spacing: total height #flow.height.\n    - Two body blocks with 16 pt paragraph stack spacing: total height #body.height.
+    - Unequal neighboring margins: #unequal.height (expected 41 pt).
+    - Equal neighboring margins: #equal.height (expected 33 pt).
+    - Both cases passed; adjacent weak vertical spaces compose by maximum, not addition.
   ]
 }
+
+#pagebreak()
+
+#let sample(label, size) = semantic-object(
+  text(size: size, weight: "bold", fill: white)[#label],
+  size,
+)
+
+// These are the actual production text objects, not a spacer-only surrogate.
+#sample("PAIR89-A", 89pt)
+#sample("PAIR55-B", 55pt)
+
+#sample("PAIR34-A", 34pt)
+#sample("PAIR21-B", 21pt)
+
+#sample("PAIR21-C", 21pt)
+#sample("PAIR13-D", 13pt)
+
+#sample("PAIR13-E", 13pt)
+#sample("PAIR13-F", 13pt)
+
+#sample("PAIR21-G", 21pt)
+#sample("PAIR21-H", 21pt)
+
+#sample("PAIR34-I", 34pt)
+#sample("PAIR34-J", 34pt)
+
+#sample("GRID-OUTSIDE-FIRST", 34pt)
+#semantic-container(
+  grid(
+    columns: 1fr,
+    [#sample("GRID-FIRST", 21pt)],
+    [#sample("GRID-LAST", 13pt)],
+  ),
+  21pt,
+  13pt,
+)
+#sample("GRID-OUTSIDE-LAST", 21pt)
