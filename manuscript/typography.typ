@@ -45,7 +45,6 @@
 #let coursework-title-gap = 12pt
 #let coursework-section-gap = 14pt
 #let coursework-member-gap = 10pt
-#let coursework-answer-gap = 8pt
 #let coursework-activity-title-gap = 12pt
 #let coursework-project-title-gap = 14pt
 #let coursework-leader-gap = 10pt
