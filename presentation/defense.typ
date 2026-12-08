@@ -80,6 +80,7 @@
 #let kicker(value) = text(size: type-scale.kicker, weight: "bold", fill: palette.muted)[#value]
 #let slide-title(value) = text(size: type-scale.title, weight: "bold", fill: ink)[#value]
 #let hero-line(value) = context {
+  set par(leading: 0pt, spacing: 0pt)
   let glyph = text(size: type-scale.hero, weight: "bold", fill: ink, top-edge: "bounds", bottom-edge: "bounds")[#value]
   block(width: 100%, height: measure(glyph).height)[#align(center)[#glyph]]
 }
