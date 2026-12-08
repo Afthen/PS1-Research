@@ -5,7 +5,7 @@
 // Visual/layout review authorized by the researcher on 7 December 2026; keep subsequent edits typographic and evidence-based.
 // Owner typography direction (8 December 2026): 12 pt throughout; default word spacing; 0.5 em leading and paragraph spacing; 2 em first-line indent and post-table spacing.
 #import "../research/research-contract.typ": feedstock_scope, independent_variable, primary_outcome, secondary_outcome, input_boundary, no_generator_scope, expander_candidate, expander_alternative
-#import "figures/proposed-system-schematic.typ": proposed-system-schematic
+#import "/manuscript/figures/proposed-system-schematic.typ": proposed-system-schematic
 
 #set page(
   paper: "a4",
