@@ -16,7 +16,7 @@
   ]
 ]
 
-#let flow-arrow = align(center)[#text(size: 15pt)[↓]]
+#let flow-arrow = align(center)[#text(size: 11pt)[↓]]
 
 #let plane = (title, detail, compact: false) => box(
   width: 100%,
@@ -52,7 +52,7 @@
 
     #grid(
       columns: 1,
-      gutter: if compact { 0pt } else { 1pt },
+      gutter: if compact { 3pt } else { 3pt },
       stage(1, [WCO conditioning], [One traceable batch; characterize, dewater, homogenize, and store], compact: compact),
       flow-arrow,
       stage(2, [Preheat and fuel delivery], [Condition to each test temperature; pump, meter, and verify WCO mass flow], compact: compact),
