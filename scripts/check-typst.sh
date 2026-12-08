@@ -5,6 +5,11 @@ set -euo pipefail
 repo_root="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 output_root="${TYPST_OUTPUT_DIR:-${RUNNER_TEMP:-${TMPDIR:-/tmp}}/ps1-research-typst}"
 
+# The independent rendered-PDF geometry checker uses the repository-pinned PyMuPDF.
+if ! python3 -c 'import fitz' >/dev/null 2>&1; then
+  python3 -m pip install --disable-pip-version-check --no-input -r "$repo_root/scripts/requirements-layout.txt"
+fi
+
 python3 "$repo_root/scripts/generate-coursework.py" --source "$repo_root/manuscript/revised_proposal.typ" --gantt-template "$repo_root/coursework/gantt.typ" --activity3-template "$repo_root/coursework/templates/activity-3-prototype-validation.md.in" --schedule "$repo_root/coursework/schedule.json" --research-contract "$repo_root/research/research-contract.typ" --output-dir "$repo_root/build/coursework"
 
 # The RQ2 pilot fixtures are shared by Python tooling and Typst; verify both with the standard-library JSON parser.
@@ -99,7 +104,8 @@ for required in \
   coursework/chapter-i.pdf \
   coursework/chapter-ii.pdf \
   coursework/chapter-iii.pdf \
-  quality/fixtures/typography-regression.pdf; do
+  quality/fixtures/typography-regression.pdf \
+  quality/fixtures/typography-tables.pdf; do
   test -s "$output_root/$required" || { echo "::error::Missing or empty required build output: $required"; exit 1; }
 done
 
@@ -110,6 +116,6 @@ if find "$output_root/coursework" -maxdepth 1 -type f -name '*.md' | grep -q .; 
   exit 1
 fi
 
-python3 "$repo_root/scripts/check-typography.py" "$output_root/manuscript/revised_proposal.pdf" "$output_root/coursework/chapter-iii.pdf" "$output_root/quality/fixtures/typography-regression.pdf"
+python3 "$repo_root/scripts/check-typography.py" "$output_root/manuscript/revised_proposal.pdf" "$output_root/coursework/chapter-iii.pdf" "$output_root/quality/fixtures/typography-regression.pdf" "$output_root/quality/fixtures/typography-tables.pdf"
 
 echo "All manuscript, presentation, and seven grouped source-derived coursework PDFs were produced successfully."
