@@ -235,8 +235,18 @@
           }
           neighbors.filter(valid-weights).map(evaluate)
         }).flatten()
-        let pareto = expanded.filter(candidate =>
-          not expanded.any(other => dominates(other, candidate))
+        // Pairwise search can reach the same allocation by different paths.
+        // Deduplicate before Pareto filtering so repeated candidates cannot
+        // consume the bounded beam and erase useful objective diversity.
+        let unique = expanded.fold((), (items, candidate) =>
+          if items.any(item => item.weights == candidate.weights) {
+            items
+          } else {
+            items + (candidate,)
+          }
+        )
+        let pareto = unique.filter(candidate =>
+          not unique.any(other => dominates(other, candidate))
         )
         pareto.sorted(key: candidate => normalized-distance(candidate, pareto))
           .slice(0, calc.min(beam-limit, pareto.len()))
