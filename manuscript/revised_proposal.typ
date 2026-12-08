@@ -98,7 +98,7 @@
         repeat: true,
         table.hline(stroke: rule-stroke),
         ..header-cells,
-        table.hline(stroke: rule-stroke),
+        table.hline(y: 0, position: bottom, stroke: rule-stroke),
       ),
       ..first-data-row,
       ..middle-data,
