@@ -21,7 +21,7 @@
   muted: rgb("#858585"),
   faint: rgb("#BDBDBD"),
 )
-#let type = (
+#let type-scale = (
   title: 30pt,
   card-title: 17pt,
   body: 13pt,
@@ -37,11 +37,13 @@
   section-bottom: 1fr,
 )
 #let ink = palette.ink
-#let kicker(value) = text(size: type.kicker, weight: "bold", fill: palette.muted)[#value]
-#let slide-title(value) = text(size: type.title, weight: "bold", fill: ink)[#value]
-#let card-title(value) = text(size: type.card-title, weight: "bold", fill: ink)[#value]
-#let body(value) = text(size: type.body, fill: ink)[#value]
-#let small(value) = text(size: type.supporting, fill: palette.faint)[#value]
+#let muted = palette.muted
+#let faint = palette.faint
+#let kicker(value) = text(size: type-scale.kicker, weight: "bold", fill: palette.muted)[#value]
+#let slide-title(value) = text(size: type-scale.title, weight: "bold", fill: ink)[#value]
+#let card-title(value) = text(size: type-scale.card-title, weight: "bold", fill: ink)[#value]
+#let body(value) = text(size: type-scale.body, fill: ink)[#value]
+#let small(value) = text(size: type-scale.supporting, fill: palette.faint)[#value]
 #let rule() = line(length: 100%, stroke: 0.8pt + muted)
 #let foot(n, speaker) = [
   #v(1fr)
@@ -70,6 +72,12 @@
 
 #let two-col(left, right, columns: (1fr, 1fr)) = grid(
   columns: columns,
+  gutter: spacing.columns,
+  left,
+  right,
+)
+#let weighted-two-col(left, right) = grid(
+  columns: (1.05fr, 0.95fr),
   gutter: spacing.columns,
   left,
   right,
@@ -132,8 +140,7 @@
 
 // 03 — 1:15 — IMAN
 #head("02  /  OBJECTIVES & BOUNDARIES", "A focused question, not a broad fuel comparison.")
-#two-col(
-  columns: (1.05fr, 0.95fr),
+#weighted-two-col(
   [
     #kicker("WHAT THE STUDY WILL DETERMINE")
     #v(10pt)
