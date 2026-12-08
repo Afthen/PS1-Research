@@ -120,40 +120,32 @@
   #context {
     // Four equal-height line boxes guarantee a fixed four-line masthead.
     // Each line is one typographic unit; there are no paragraph breaks or gaps.
-    let masthead-line = (content, weight) => box(
-      width: 100%,
-      height: 14pt,
-      inset: 0pt,
-    )[
-      #align(center)[
-        #set text(size: 10pt, weight: weight)
-        #content
-      ]
-    ]
-    let school-masthead = stack(
-      dir: ttb,
-      spacing: 0pt,
-      masthead-line([REPUBLIC OF THE PHILIPPINES], "bold"),
-      masthead-line([EULOGIO "AMANG" RODRIGUEZ INSTITUTE OF SCIENCE AND TECHNOLOGY], "bold"),
-      masthead-line([Nagtahan, Sampaloc, Manila 1008], "regular"),
-      masthead-line([COLLEGE OF ENGINEERING], "bold"),
+    let school-masthead = grid(
+      columns: 1,
+      rows: (14pt, 14pt, 14pt, 14pt),
+      gutter: 0pt,
+      align: center,
+      [#text(size: 10pt, weight: "bold")[REPUBLIC OF THE PHILIPPINES]],
+      [#text(size: 10pt, weight: "bold")[EULOGIO "AMANG" RODRIGUEZ INSTITUTE OF SCIENCE AND TECHNOLOGY]],
+      [#text(size: 10pt, weight: "regular")[Nagtahan, Sampaloc, Manila 1008]],
+      [#text(size: 10pt, weight: "bold")[COLLEGE OF ENGINEERING]],
     )
     let masthead-height = measure(school-masthead).height
     table(
-      columns: (masthead-height * 0.72, 1fr, masthead-height * 0.72),
+      columns: (masthead-height * 1.01, 1fr, masthead-height * 1.08),
       align: (center, center, center),
       column-gutter: 0.6em,
       row-gutter: 0pt,
       inset: 0pt,
       stroke: none,
       table.cell(align: center, inset: 0pt)[
-        #box(width: masthead-height * 0.72, height: masthead-height, clip: true)[
-          #image("../logos/earist.png", width: masthead-height * 0.72, height: masthead-height, fit: "cover")
+        #box(width: masthead-height * 1.01, height: masthead-height, clip: true)[
+          #image("../logos/earist.png", width: masthead-height * 1.01, height: masthead-height, fit: "cover")
         ]
       ],
       table.cell(align: center, inset: 0pt)[#school-masthead],
       table.cell(align: center, inset: 0pt)[
-        #box(width: masthead-height * 0.72, height: masthead-height, clip: true)[
+        #box(width: masthead-height * 1.08, height: masthead-height, clip: true)[
           #image("../logos/psme.jpg", width: masthead-height * 1.08, height: masthead-height, fit: "cover")
         ]
       ],
