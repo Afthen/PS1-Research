@@ -64,9 +64,9 @@
   assert(calc.rem(data.len(), column-count) == 0, message: "Measured table data cells must form complete rows.")
   let header-cells = if header.has("children") { header.children } else { () }
   assert(header-cells.len() == column-count, message: "Measured table header must contain one cell per column.")
-  let header-cells = header-cells.map(cell => table.cell(inset: (top: 1em, bottom: 0.25em))[#cell])
-  let first-data-row = data.slice(0, column-count).map(cell => table.cell(inset: (top: 0.25em))[#cell])
-  let remaining-data = data.slice(column-count)
+  let header-cells = header-cells.map(cell => table.cell(breakable: false, inset: (top: 1em, bottom: 0.25em))[#cell])
+  let first-data-row = data.slice(0, column-count).map(cell => table.cell(breakable: false, inset: (top: 0.25em))[#cell])
+  let remaining-data = data.slice(column-count).map(cell => table.cell(breakable: false)[#cell])
 
   set par(justify: false, leading: 0.5em, spacing: 0.5em, first-line-indent: 0pt)
 
