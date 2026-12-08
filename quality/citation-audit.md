@@ -391,7 +391,7 @@ The exact defense manuscript source commit `dc350ce31ab88f59efe1347aad7e9ec358db
 
 The owner clarified the cutoff as 2016+ inclusive: scholarly studies, textbooks, and technical/method references published in 2016 or later are eligible. No 2016 source is disqualified merely for being dated only by year. The ten-year window is calculated by publication-year number (2026 minus 10 = 2016), not by month/day. Retain only indispensable legal authorities and original patent records from before 2016 as explicitly identified primary-source exceptions. This does not authorize false publication dates or removal of prior art that would broaden the novelty claim.
 
-**Current submission bibliography:** 49 entries. The exact branch-head source-only citation scan and author/year reconciliation are complete; all 49 current bibliography entries have in-text author/year or institutional-alias matches. The Chapter II ten-year window is publication years 2016–2026 inclusive; month/day is not used, and year-only records dated 2016 are eligible.
+**Current submission bibliography at 7 December 2026 reconciliation:** 49 entries. The exact branch-head source-only citation scan and author/year reconciliation are complete; all 49 current bibliography entries have in-text author/year or institutional-alias matches. The Chapter II ten-year window is publication years 2016–2026 inclusive; month/day is not used, and year-only records dated 2016 are eligible.
 
 ### Replacements and removals
 
@@ -422,3 +422,13 @@ The owner clarified the cutoff as 2016+ inclusive: scholarly studies, textbooks,
 - PIP REEP006:2020 current-edition metadata (not full-text technical verification): https://www.intertekinform.com/en-us/standards/pip-reep006-2020-920116_saig_pip_pip_2840516/
 
 **Production/visual-review control:** No manual Typst compile or PDF visual inspection was performed by the agent. The PR's automatic GitHub Actions `Compile Typst documents` check nevertheless ran and passed on head `7399945f419812e9fec1801b00f4c5645db1fe42` (run [47731045166](https://github.com/Afthen/PS1-Research/actions/runs/47731045166)); `Publish Typst preview` was skipped. This automatic compile was triggered by the PR workflow, not by a deliberate manual validation step. Issue #22 continues to prohibit PDF/page/layout visual inspection until the researcher explicitly locks the manuscript.
+
+
+## 2026-12-08 — Chapter I external-combustion rationale sources
+
+Two sources were added to the manuscript bibliography and cited in the Chapter I comparison:
+
+- **Ulusoy et al. (2016), *International Journal of Green Energy*, 13(1), 40–48, DOI 10.1080/15435075.2014.909360.** Publisher metadata and abstract were inspected. The abstract describes a direct-injection tractor diesel-engine study using WCO and diesel and reports engine torque changes during a 100-hour WCO endurance phase and injector-nozzle deposits. The full publisher text was not accessible during this review; claims are therefore restricted to the abstract and are explicitly configuration-specific.
+- **U.S. Department of Energy (2021), *Straight vegetable oil as a diesel fuel?*, DOE/GO-102021-5649 (NREL-hosted).** The official NREL-hosted U.S. DOE technical brief was inspected. It summarizes straight-vegetable-oil and waste-oil literature on viscosity, spray changes, wall wetting, lubricant contamination, coking, and the limited mitigation from preheating/blending. It is a secondary technical brief, not a WCO-specific controlled experiment; the manuscript labels it as broader vegetable-oil/waste-oil context.
+
+Both sources fall within the owner-confirmed 2016–2026 inclusive window. The revised manuscript bibliography now has 51 entries; both new author/year forms are used in the Introduction and Theoretical Framework and have corresponding claim–evidence-matrix records. This is a focused source-support check, not a complete re-audit of all 51 references.
