@@ -135,6 +135,11 @@
   middle,
   right,
 )
+#let flow-stage(title, detail) = [
+  #align(center)[#card-title(title)]
+  #v(spacing.panel-title)
+  #align(center)[#small(detail)]
+]
 #let flow-row(left, left-arrow, middle, right-arrow, right) = grid(
   columns: (1fr, auto, 1fr, auto, 1fr),
   gutter: spacing.flow,
@@ -260,31 +265,19 @@
 // 05 — 0:55 — NEIL
 #slide("04  /  THEORETICAL & CONCEPTUAL LOGIC", "Trace the effect from fuel temperature to shaft output.", [
 #flow-row(
-  [
-    #align(center)[#card-title("WCO temperature") #v(spacing.panel-title) #small("Measured before atomizer")]
-  ],
+  flow-stage("WCO temperature", "Measured before atomizer"),
   [#align(center)[ #text(size: type-scale.symbol, weight: "bold")[→]]],
-  [
-    #align(center)[#card-title("Fuel properties") #v(spacing.panel-title) #small("Viscosity + density")]
-  ],
+  flow-stage("Fuel properties", "Viscosity + density"),
   [#align(center)[ #text(size: type-scale.symbol, weight: "bold")[→]]],
-  [
-    #align(center)[#card-title("Delivery + spray") #v(spacing.panel-title) #small("Mass flow + atomization")]
-  ],
+  flow-stage("Delivery + spray", "Mass flow + atomization"),
 )
 #flow-turn()
 #flow-row(
-  [
-    #align(center)[#card-title("Shaft output") #v(spacing.panel-title) #small("Torque × speed")]
-  ],
+  flow-stage("Shaft output", "Torque × speed"),
   [#align(center)[ #text(size: type-scale.symbol, weight: "bold")[←]]],
-  [
-    #align(center)[#card-title("Steam generation") #v(spacing.panel-title) #small("Boiler heat transfer")]
-  ],
+  flow-stage("Steam generation", "Boiler heat transfer"),
   [#align(center)[ #text(size: type-scale.symbol, weight: "bold")[←]]],
-  [
-    #align(center)[#card-title("Combustion") #v(spacing.panel-title) #small("Heat release")]
-  ],
+  flow-stage("Combustion", "Heat release"),
 )
 #v(spacing.large)
 #rule()
