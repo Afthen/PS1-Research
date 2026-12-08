@@ -44,7 +44,7 @@
   panel-label: 25pt,
   panel-title: 14pt,
   paragraph: 3.5pt,
-  body-paragraph: 0pt,
+  body-paragraph: 13pt,
   flow-stage: 17.5pt,
   flow-arrow-track: 13pt,
   flow-turn-optical-y: -4.7pt,
@@ -65,14 +65,19 @@
 #let kicker(value) = text(size: type-scale.kicker, weight: "bold", fill: palette.muted)[#value]
 #let slide-title(value) = text(size: type-scale.title, weight: "bold", fill: ink)[#value]
 #let card-title(value) = text(size: type-scale.card-title, weight: "bold", fill: ink)[#value]
-#let body(value) = [
-  #set par(leading: spacing.line, spacing: spacing.body-paragraph)
-  #text(size: type-scale.body, fill: ink)[#value]
-]
-#let small(value) = [
-  #set par(leading: spacing.line, spacing: spacing.body-paragraph)
-  #text(size: type-scale.supporting, fill: palette.faint)[#value]
-]
+#let paragraph-stack(value, size, color) = {
+  let parts = value.split("\\n\\n")
+  stack(
+    dir: ttb,
+    spacing: spacing.body-paragraph,
+    ..parts.map(part => block[
+      #set par(leading: spacing.line)
+      #text(size: size, fill: color)[#part]
+    ]),
+  )
+}
+#let body(value) = paragraph-stack(value, type-scale.body, ink)
+#let small(value) = paragraph-stack(value, type-scale.supporting, palette.faint)
 #let rule() = line(length: 100%, stroke: 0.8pt + muted)
 #let foot(n, speaker) = [
   #line(length: 100%, stroke: 0.45pt + muted)
