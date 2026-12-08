@@ -136,6 +136,34 @@ def check_cover(manuscript: Path):
     return pages
 
 
+def check_outline_font_size(pdf: Path):
+    document = fitz.open(pdf)
+    active = False
+    checked_pages = 0
+    for page in document:
+        page_text = page.get_text()
+        if "TABLE OF CONTENTS" in page_text:
+            active = True
+        if active and "LIST OF FIGURES" in page_text:
+            break
+        if not active:
+            continue
+        checked_pages += 1
+        for block in page.get_text("dict")["blocks"]:
+            if block.get("type") != 0:
+                continue
+            for line in block.get("lines", []):
+                for span in line.get("spans", []):
+                    text = span.get("text", "").strip()
+                    if not text or span["bbox"][3] >= page.rect.height - 30:
+                        continue
+                    require(
+                        abs(span["size"] - 10.0) <= 0.15,
+                        f"table of contents must use its specified 10 pt exception; found {span['size']:.2f} pt in {text!r}",
+                    )
+    require(checked_pages >= 1, "table of contents section was not found")
+    document.close()
+
 def caption_and_footer_texts(page: ET.Element):
     caption_texts = set()
     footer_texts = set()
@@ -530,6 +558,7 @@ def main():
 
     check_shared_table_source(source, module)
     manuscript_pages = check_cover(manuscript)
+    check_outline_font_size(manuscript)
     check_schematic(manuscript_pages, chapter_iii)
     check_bold_wrap_fixture(bold_fixture)
     check_logo_source_contract(source)
