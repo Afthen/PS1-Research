@@ -167,7 +167,7 @@
             table.cell(colspan: column-count, fill: none, inset: 0pt)[],
             table.hline(stroke: rule-stroke, position: bottom),
             ..header-cells,
-            table.hline(y: 1, stroke: rule-stroke),
+            table.hline(y: 2, stroke: rule-stroke),
           ),
           ..data,
         )
@@ -299,7 +299,7 @@
           table.cell(colspan: column-count, fill: none, inset: 0pt)[],
           table.hline(stroke: rule-stroke, position: bottom),
           ..header-cells,
-          table.hline(y: 1, stroke: rule-stroke),
+          table.hline(y: 2, stroke: rule-stroke),
         ),
         ..data,
       )
