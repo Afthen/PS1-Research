@@ -42,7 +42,7 @@
   section: 13pt,
   page-title: 25pt,
   panel-label: 25pt,
-  panel-title: 4.5pt,
+  panel-title: 9pt,
   paragraph: 3.5pt,
   line: 10.5pt,
   columns: 13pt,
@@ -149,13 +149,15 @@
   height: 39pt,
 )[
   // Reserve a real inter-row track; center the turn on the third stage column.
-  #grid(
-    columns: (1fr, 1fr, 1fr),
-    gutter: spacing.columns,
-    [],
-    [],
-    align(center + horizon)[#text(size: type-scale.symbol, weight: "bold")[↓]],
-  )
+  #align(center + horizon)[
+    #grid(
+      columns: (1fr, 1fr, 1fr),
+      gutter: spacing.columns,
+      [],
+      [],
+      align(center + horizon)[#text(size: type-scale.symbol, weight: "bold")[↓]],
+    )
+  ]
 ]
 
 // 01 — 0:15 — IMAN
