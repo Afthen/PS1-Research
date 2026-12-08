@@ -452,5 +452,5 @@
 #v(slide-gap-10)
 #align(center)[#text(size: slide-closing-font-size, weight: "bold")[One characterized batch · one controlled temperature variable · measured mechanical output]]
 #v(slide-gap-7)
-#align(center)[#text(size: 16pt, weight: "bold")[Thank you. We welcome your questions.]]
+#align(center)[#text(size: slide-card-title-font-size, weight: "bold")[Thank you. We welcome your questions.]]
 #foot("12", "MALGAPO")
