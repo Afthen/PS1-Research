@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Measure visible defense-slide gaps in PDF points and rendered pixels."""
+"""Measure rendered defense-slide glyph gaps and flow-arrow placement."""
 
 from __future__ import annotations
 
@@ -31,7 +31,7 @@ def require(ok: bool, message: str) -> None:
         raise SystemExit(f"Defense spacing regression: {message}")
 
 
-def lines_for_page(pdf: Path, page_number: int) -> list[Line]:
+def page_lines(pdf: Path, page_number: int) -> list[Line]:
     result = subprocess.run(
         ["pdftotext", "-f", str(page_number), "-l", str(page_number), "-bbox-layout", str(pdf), "-"],
         check=True, capture_output=True, text=True, encoding="utf-8",
@@ -40,25 +40,24 @@ def lines_for_page(pdf: Path, page_number: int) -> list[Line]:
     page = next(node for node in root.iter() if node.tag.endswith("page"))
     output = []
     for node in page.iter():
-        if not node.tag.endswith("line"):
-            continue
-        words = [w.text or "" for w in node.iter() if w.tag.endswith("word")]
-        text = " ".join(words).strip()
-        if text:
-            output.append(Line(text, *(float(node.attrib[k]) for k in ("xMin", "yMin", "xMax", "yMax"))))
+        if node.tag.endswith("line"):
+            words = [word.text or "" for word in node.iter() if word.tag.endswith("word")]
+            text = " ".join(words).strip()
+            if text:
+                output.append(Line(text, *(float(node.attrib[key]) for key in ("xMin", "yMin", "xMax", "yMax"))))
     return output
 
 
 def find(lines: list[Line], prefix: str) -> Line:
-    found = next((line for line in lines if line.text.startswith(prefix)), None)
-    require(found is not None, f"could not locate PDF text line {prefix!r}")
-    return found
+    line = next((item for item in lines if item.text.startswith(prefix)), None)
+    require(line is not None, f"missing PDF text line {prefix!r}")
+    return line
 
 
-def ink_rows(image: Image.Image, line: Line) -> tuple[int, int]:
-    x0 = max(0, int((line.x0 - 2) * SCALE))
-    x1 = min(image.width, int((line.x1 + 2) * SCALE) + 1)
-    crop = image.crop((x0, 0, x1, image.height)).convert("L")
+def pixel_bands(image: Image.Image, x0_pt: float, x1_pt: float, y0_px: int, y1_px: int) -> list[tuple[int, int]]:
+    x0 = max(0, int(x0_pt * SCALE))
+    x1 = min(image.width, int(x1_pt * SCALE) + 1)
+    crop = image.crop((x0, y0_px, x1, y1_px)).convert("L")
     active = [
         y for y in range(crop.height)
         if any(crop.getpixel((x, y)) >= INK_THRESHOLD for x in range(crop.width))
@@ -69,21 +68,16 @@ def ink_rows(image: Image.Image, line: Line) -> tuple[int, int]:
             groups.append([y])
         else:
             groups[-1].append(y)
-    expected = line.y0 * SCALE
-    selected = min(groups, key=lambda group: abs((group[0] + group[-1]) / 2 - expected))
-    return selected[0], selected[-1]
+    return [(y0_px + group[0], y0_px + group[-1]) for group in groups]
 
-def report_gap(label: str, image: Image.Image, first: Line, second: Line, target_pt: float, tolerance_pt: float) -> None:
-    a0, a1 = ink_rows(image, first)
-    b0, b1 = ink_rows(image, second)
-    pixel_gap = b0 - a1 - 1
-    visible_pt = pixel_gap / SCALE
+
+def report_gap(label: str, first: Line, second: Line,
+               first_band: tuple[int, int], second_band: tuple[int, int],
+               target_pt: float, tolerance_pt: float) -> None:
+    pixels = second_band[0] - first_band[1] - 1
+    visible_pt = pixels / SCALE
     bbox_gap = second.y0 - first.y1
-    print(
-        f"{label}: visible={visible_pt:.2f} pt ({pixel_gap}px); "
-        f"PDF-text-box={bbox_gap:.2f} pt; "
-        f"raster-bounds=({a0}:{a1})→({b0}:{b1})"
-    )
+    print(f"{label}: visible={visible_pt:.2f} pt ({pixels}px); PDF-text-box={bbox_gap:.2f} pt")
     require(
         abs(visible_pt - target_pt) <= tolerance_pt,
         f"{label} visible gap {visible_pt:.2f} pt is outside {target_pt:.2f} ± {tolerance_pt:.2f} pt",
@@ -94,7 +88,7 @@ def main() -> None:
     if len(sys.argv) != 2:
         raise SystemExit("Usage: check-defense-spacing.py presentation.pdf")
     pdf = Path(sys.argv[1])
-    require(pdf.is_file() and pdf.stat().st_size > 0, f"missing presentation PDF: {pdf}")
+    require(pdf.is_file() and pdf.stat().st_size > 0, f"missing PDF: {pdf}")
 
     with tempfile.TemporaryDirectory(prefix="defense-spacing-") as temp:
         prefix = str(Path(temp) / "slide")
@@ -104,51 +98,39 @@ def main() -> None:
         )
         slide4 = Image.open(f"{prefix}-04.png").convert("L")
         slide5 = Image.open(f"{prefix}-05.png").convert("L")
-        p4 = lines_for_page(pdf, 4)
-        p5 = lines_for_page(pdf, 5)
+        p4 = page_lines(pdf, 4)
+        p5 = page_lines(pdf, 5)
 
-        report_gap(
-            "Body line gap", slide4,
-            find(p4, "Studies address waste-oil variability"),
-            find(p4, "combustion behavior. These establish"),
-            8.0, 1.0,
-        )
-        report_gap(
-            "Kicker-to-card-title gap", slide4,
-            find(p4, "FUEL & COMBUSTION"),
-            find(p4, "WCO properties and preheating"),
-            13.0, 1.5,
-        )
-        report_gap(
-            "Card-title-to-body gap", slide4,
-            find(p4, "WCO properties and preheating"),
-            find(p4, "Studies address waste-oil variability"),
-            13.0, 1.5,
-        )
-        report_gap(
-            "Flow-title-to-detail gap", slide5,
-            find(p5, "WCO temperature"),
-            find(p5, "Measured before atomizer"),
-            13.0, 1.5,
-        )
+        bands4 = pixel_bands(slide4, 40, 420, 220, 520)
+        require(len(bands4) >= 5, f"unexpected slide-4 left-column ink bands: {bands4!r}")
+        report_gap("Body line", find(p4, "Studies address waste-oil variability"),
+                   find(p4, "combustion behavior. These establish"),
+                   bands4[2], bands4[3], 8.0, 1.0)
+        report_gap("Kicker to card title", find(p4, "FUEL & COMBUSTION"),
+                   find(p4, "WCO properties and preheating"),
+                   bands4[0], bands4[1], 13.0, 1.5)
+        report_gap("Card title to body", find(p4, "WCO properties and preheating"),
+                   find(p4, "Studies address waste-oil variability"),
+                   bands4[1], bands4[2], 13.0, 1.5)
+
+        bands5 = pixel_bands(slide5, 90, 250, 280, 480)
+        require(len(bands5) >= 2, f"unexpected slide-5 first-stage ink bands: {bands5!r}")
+        report_gap("Flow title to detail", find(p5, "WCO temperature"),
+                   find(p5, "Measured before atomizer"),
+                   bands5[0], bands5[1], 13.0, 1.5)
 
         down = find(p5, "↓")
-        top_stage = find(p5, "Delivery + spray")
-        bottom_stage = find(p5, "Combustion")
-        stage_center = (top_stage.x0 + top_stage.x1 + bottom_stage.x0 + bottom_stage.x1) / 4
+        top = find(p5, "Delivery + spray")
+        bottom = find(p5, "Combustion")
+        stage_center = (top.x0 + top.x1 + bottom.x0 + bottom.x1) / 4
         arrow_center = (down.x0 + down.x1) / 2
-        horizontal_error = abs(arrow_center - stage_center)
-        turn_midpoint = (
-            find(p5, "Mass flow + atomization").y1 + bottom_stage.y0
-        ) / 2
-        arrow_midpoint = (down.y0 + down.y1) / 2
-        vertical_error = abs(arrow_midpoint - turn_midpoint)
-        print(
-            f"Down-arrow alignment: horizontal error={horizontal_error:.2f} pt; "
-            f"vertical error={vertical_error:.2f} pt"
-        )
-        require(horizontal_error <= 2.0, "down arrow is not centered on the right-hand stage column")
-        require(vertical_error <= 3.0, "down arrow is not centered in the inter-stage vertical gap")
+        x_error = abs(arrow_center - stage_center)
+        middle = (find(p5, "Mass flow + atomization").y1 + bottom.y0) / 2
+        arrow_middle = (down.y0 + down.y1) / 2
+        y_error = abs(arrow_middle - middle)
+        print(f"Down arrow: horizontal error={x_error:.2f} pt; vertical error={y_error:.2f} pt")
+        require(x_error <= 2.0, "down arrow is not centered on the right-hand stage column")
+        require(y_error <= 3.0, "down arrow is not centered in the vertical inter-stage gap")
 
 
 if __name__ == "__main__":
