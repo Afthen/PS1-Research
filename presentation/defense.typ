@@ -2,8 +2,8 @@
 // Four uninterrupted speaker blocks; 2:30 per member. Q&A follows the prepared talk.
 // Page geometry and repeated rule/leading values are defined once.
 #let page-geometry = (
-  width: page-geometry.width,
-  height: page-geometry.height,
+  width: 13.333in,
+  height: 7.5in,
   margin-x: 0.62in,
   margin-y: 0.42in,
 )
@@ -16,8 +16,8 @@
 #import "../research/research-contract.typ": feedstock_scope, independent_variable, primary_outcome, secondary_outcome, independent_variable_label, primary_outcome_label, secondary_outcome_label, input_boundary, no_generator_scope, budget_ceiling, base_case_target, expander_candidate, expander_alternative
 
 #set page(
-  width: 13.333in,
-  height: 7.5in,
+  width: page-geometry.width,
+  height: page-geometry.height,
   margin: (x: page-geometry.margin-x, y: page-geometry.margin-y),
   fill: rgb("#000000"),
 )
@@ -76,7 +76,7 @@
   #text(size: type-scale.body, fill: ink)[#value]
 ]
 #let small(value) = [
-  #set par(leading: 8pt, spacing: spacing.standard)
+  #set par(leading: paragraph-leading, spacing: spacing.standard)
   #text(size: type-scale.supporting, fill: palette.faint)[#value]
 ]
 #let rule() = line(length: 100%, stroke: rule-strokes.primary + muted)
