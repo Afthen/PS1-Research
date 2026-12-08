@@ -19,11 +19,11 @@
   let equal = measure(pair(13pt, 13pt, 13pt, 13pt))
   // 8 + 10 + max(13, 21) + 10 + 5 = 54 pt.
   if unequal.height != 54pt {
-    panic("Unequal adjacent margins did not collapse to max(13 pt, 21 pt): " + str(unequal.height))
+    panic("Unequal adjacent margins did not collapse to max(13 pt, 21 pt).")
   }
   // 13 + 10 + max(13, 13) + 10 + 13 = 59 pt.
   if equal.height != 59pt {
-    panic("Equal adjacent margins did not collapse to one 13 pt interface: " + str(equal.height))
+    panic("Equal adjacent margins did not collapse to one 13 pt interface.")
   }
   [
     = Fibonacci spacing regression
