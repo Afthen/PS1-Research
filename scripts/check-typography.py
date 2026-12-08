@@ -388,6 +388,8 @@ def check_logo_source_contract(source: Path):
     text = source.read_text(encoding="utf-8")
     require("page-margin = 20mm" in text and "width: 100% - 2 * page-margin" in text and "columns: (1fr, auto, 1fr)" in text and "align: horizon + center" in text,
             "cover logos and masthead must use equal side tracks around a centered masthead")
+    require(text.count("align(horizon + center)") >= 2,
+            "masthead glyphs and logo frames must both be vertically centered in their layout cells")
     require("width: masthead-height" in text and "height: masthead-height" in text and 'fit: "contain"' in text,
             "cover logos must preserve intrinsic proportions at the measured masthead height")
     require("masthead-height = measure(school-masthead).height" in text,
