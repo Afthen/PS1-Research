@@ -143,25 +143,25 @@
   content
   v(previous-fibonacci(bottom-size), weak: true)
 }
-#let two-col(left, right, columns: (1fr, 1fr)) = semantic-grid(
+#let two-col(left, right, columns: (1fr, 1fr), top-size: type-scale.kicker, bottom-size: type-scale.body) = semantic-grid(
   grid(
     columns: columns,
     gutter: spacing.columns,
     left,
     right,
   ),
-  type-scale.kicker,
-  type-scale.body,
+  top-size,
+  bottom-size,
 )
-#let weighted-two-col(left, right) = semantic-grid(
+#let weighted-two-col(left, right, top-size: type-scale.kicker, bottom-size: type-scale.body) = semantic-grid(
   grid(
     columns: (1.05fr, 0.95fr),
     gutter: spacing.columns,
     left,
     right,
   ),
-  type-scale.kicker,
-  type-scale.body,
+  top-size,
+  bottom-size,
 )
 #let three-col(left, middle, right, top-size: type-scale.kicker, bottom-size: type-scale.body) = semantic-grid(
   grid(
@@ -343,6 +343,8 @@
   [
     #small("Contribution is limited to one characterized batch, the selected apparatus and the tested safe operating range.")
   ],
+  top-size: type-scale.supporting,
+  bottom-size: type-scale.supporting,
 )
 ], "06", "NEIL")
 #pagebreak()
