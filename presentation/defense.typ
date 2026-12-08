@@ -22,11 +22,11 @@
   faint: rgb("#BDBDBD"),
 )
 #let type-scale = (
-  title: 30pt,
-  card-title: 17pt,
-  body: 13pt,
-  supporting: 10.5pt,
-  kicker: 9pt,
+  title: 34pt,
+  card-title: 20pt,
+  body: 15pt,
+  supporting: 12pt,
+  kicker: 10pt,
 )
 #let spacing = (
   page-title: 18pt,
@@ -63,6 +63,9 @@
   #v(spacing.page-title)
   #slide-title(title)
   #v(spacing.section-bottom)
+  // Shared vertical composition: content sits in the available field, not
+  // crowded beneath the heading with all residual space stranded at bottom.
+  #v(1fr)
 ]
 #let panel(label, title, detail) = [
   #kicker(label)
@@ -108,7 +111,7 @@
 
 // 01 — 0:15 — IMAN
 #align(center)[
-  #v(46pt)
+  #v(1fr)
   #kicker("PROJECT STUDY 1  ·  9 DECEMBER 2026")
   #v(27pt)
   #text(size: 38pt, weight: "bold", fill: ink)[From waste cooking oil#linebreak()to measured shaft power]
@@ -118,6 +121,7 @@
   #text(size: 19pt, fill: ink)[Effect of atomizer-inlet WCO temperature#linebreak()in a proposed boiler–steam-expander system]
   #v(30pt)
   #text(size: 12pt)[Barotilla  ·  Dangka  ·  Enriquez  ·  Malgapo]
+  #v(1fr)
 ]
 #foot("01", "IMAN")
 #pagebreak()
