@@ -62,7 +62,6 @@
   let header = positional.at(0)
   let data = positional.slice(1)
   assert(calc.rem(data.len(), column-count) == 0, message: "Measured table data cells must form complete rows.")
-  let row-count = calc.quo(data.len(), column-count)
   let header-cells = if header.has("children") { header.children } else { () }
   assert(header-cells.len() == column-count, message: "Measured table header must contain one cell per column.")
 
@@ -83,9 +82,9 @@
       inset: inset,
       align: align,
       ..header-cells,
-      table.hline(y: 0, position: bottom, stroke: rule-stroke),
+      table.hline(position: bottom, stroke: rule-stroke),
       ..data,
-      table.hline(y: row-count, position: bottom, stroke: rule-stroke),
+      table.hline(position: bottom, stroke: rule-stroke),
     )
   ]
 }
