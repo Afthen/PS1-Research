@@ -168,6 +168,7 @@ def main() -> int:
     if args.check:
         existing = args.check.read_text(encoding="utf-8")
         if existing != report:
+            print("Generated category totals: " + ", ".join(f"{name}={count}" for name, count in counts.items()), file=sys.stderr)
             expected_lines = existing.splitlines()
             generated_lines = report.splitlines()
             for index, (expected, generated) in enumerate(zip(expected_lines, generated_lines), start=1):
