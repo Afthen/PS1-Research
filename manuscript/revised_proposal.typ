@@ -158,7 +158,7 @@
   #text(size: body-text-size)[Engr. Mark Nino Javier]
   #v(cover-author-gap)
   #text(size: body-text-size, weight: "bold")[Submitted by:]
-  #v(2mm)
+  #v(cover-label-gap)
   #context {
     table(
       columns: (auto, auto),
@@ -173,7 +173,7 @@
       [#align(right)[#text(size: body-text-size)[Malgapo,]]], [#align(left)[#text(size: body-text-size)[Mark Justin]]],
     )
   }
-  #v(16mm)
+  #v(cover-submission-gap)
   #text(size: body-text-size)[December 2026]
 ]
 #pagebreak()
@@ -190,7 +190,7 @@ The researchers gratefully acknowledge the guidance of their project adviser and
 #pagebreak()
 #outline(target: figure.where(kind: image), title: [LIST OF FIGURES], indent: outline-indent)
 #pagebreak()
-#outline(target: figure.where(kind: table), title: [LIST OF TABLES], indent: 1em)
+#outline(target: figure.where(kind: table), title: [LIST OF TABLES], indent: outline-indent)
 #pagebreak()
 #set page(numbering: "1", footer: context align(center)[#text(size: body-text-size)[#counter(page).display("1")]])
 #counter(page).update(1)
