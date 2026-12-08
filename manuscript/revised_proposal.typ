@@ -16,6 +16,8 @@
 // Owner typography specification: normal font word spacing, 12 pt throughout,
 // 0.5 em leading and paragraph spacing, 2 em first-line indentation.
 #set text(font: "Arial", size: 12pt, lang: "en", hyphenate: false, top-edge: "ascender", bottom-edge: "descender")
+// Resolve table-rule weight from the active typeface and size; use the narrower of lowercase l and uppercase I.
+#let table-rule-stroke = context { calc.min(measure(text("l")).width, measure(text("I")).width) }
 #set par(
   justify: true,
   leading: 0.5em,
@@ -126,6 +128,9 @@
   })
 
   layout(size => {
+    // Match the rule weight to the narrower measured character advance in the active typeface.
+    // This keeps the rule proportional to the manuscript font and size rather than a fixed point value.
+    let rule-stroke = calc.min(measure(text("l")).width, measure(text("I")).width)
     let resolved-gutter = measure(rect(width: column-gutter, height: 0pt)).width
     let track-space = size.width - (column-count - 1) * resolved-gutter
     assert(track-space > 0pt, message: "Table gutters consume the available width.")
@@ -157,12 +162,12 @@
         align: align,
         table.header(
           repeat: false,
-          table.hline(stroke: 0.8pt),
+          table.hline(stroke: rule-stroke),
           ..header-cells,
-          table.hline(stroke: 0.8pt),
+          table.hline(stroke: rule-stroke),
         ),
         ..data,
-        table.footer(repeat: false, table.hline(stroke: 0.8pt)),
+        table.footer(repeat: false, table.hline(stroke: rule-stroke)),
       ),
       width: size.width,
     ).height
@@ -284,12 +289,12 @@
       align: align,
       table.header(
         repeat: false,
-        table.hline(stroke: 0.8pt),
+        table.hline(stroke: rule-stroke),
         ..header-cells,
-        table.hline(stroke: 0.8pt),
+        table.hline(stroke: rule-stroke),
       ),
       ..data,
-      table.footer(repeat: false, table.hline(stroke: 0.8pt)),
+      table.footer(repeat: false, table.hline(stroke: rule-stroke)),
     )
   })
 }
@@ -326,13 +331,13 @@
     column-gutter: 0.5em,
     row-gutter: 2pt,
     stroke: none,
-    table.hline(y: 0, stroke: 0.8pt),
+    table.hline(y: 0, stroke: table-rule-stroke),
     [#align(right)[#text(size: 12pt)[Barotilla,]]], [#align(left)[#text(size: 12pt)[Mark Neil C.]]],
-    table.hline(y: 1, stroke: 0.8pt),
+    table.hline(y: 1, stroke: table-rule-stroke),
     [#align(right)[#text(size: 12pt)[Dangka,]]], [#align(left)[#text(size: 12pt)[Iman E.]]],
     [#align(right)[#text(size: 12pt)[Enriquez,]]], [#align(left)[#text(size: 12pt)[Ernest Jan G.]]],
     [#align(right)[#text(size: 12pt)[Malgapo,]]], [#align(left)[#text(size: 12pt)[Mark Justin]]],
-    table.hline(y: 4, stroke: 0.8pt),
+    table.hline(y: 4, stroke: table-rule-stroke),
   )
   #v(16mm)
   #text(size: 12pt)[December 2026]
