@@ -32,13 +32,13 @@
 #let plane-top-inset = compact => if compact { 6pt } else { 7pt }
 #let plane-cell-inset = compact => if compact { 3pt } else { 7pt }
 
-#let section-title-above = compact => if compact { 2pt } else { 6pt }
+#let section-title-above = compact => if compact { 13pt } else { 6pt }
 
 #let boundary-horizontal-inset = 8pt
 #let boundary-top-gap = compact => if compact { 6pt } else { 8pt }
 #let boundary-cell-inset = compact => if compact { 6pt } else { 6pt }
 #let figure-leading = 11pt
-#let boundary-section-gap = compact => if compact { 2pt } else { 5pt }
+#let boundary-section-gap = compact => if compact { 13pt } else { 5pt }
 
 #let measurement-horizontal-inset = 7pt
 #let measurement-vertical-inset = compact => if compact { 3pt } else { 5pt }
@@ -46,7 +46,7 @@
 #let energy-bottom-inset = compact => if compact { 4pt } else { 5pt }
 #let energy-title-gap = 5pt
 #let energy-detail-gap = compact => if compact { 4pt } else { 5pt }
-#let footnote-gap = 2pt
+#let footnote-gap = 13pt
 #let landscape-arrow-track = 8pt
 #let landscape-grid-gutter = 2pt
 
@@ -182,24 +182,55 @@
       )
     ]
 
-    #section-title([PROCESS AND SUPPORTING STREAMS], compact: compact)
-    #v(section-heading-clearance, weak: false)
-    #grid(
-      columns: (1fr, 1fr),
-      gutter: plane-grid-gap,
-      plane([COMBUSTION / FLUE GAS], [Combustion air → burner; flue gas and transferred heat → exhaust path], compact: compact),
-      plane([WATER / STEAM / SHAFT], [Feedwater → boiler; steam → expander; mechanical shaft → brake], compact: compact),
-    )
+    #if landscape [
+      #v(section-heading-clearance, weak: false)
+      #grid(
+        columns: (1fr, 1fr),
+        gutter: plane-grid-gap,
+        stack(
+          dir: ttb,
+          spacing: section-heading-clearance,
+          section-title([PROCESS AND SUPPORTING STREAMS], compact: true),
+          grid(
+            columns: (1fr, 1fr),
+            gutter: plane-grid-gap,
+            plane([COMBUSTION / FLUE GAS], [Combustion air → burner; flue gas and transferred heat → exhaust path], compact: true),
+            plane([WATER / STEAM / SHAFT], [Feedwater → boiler; steam → expander; mechanical shaft → brake], compact: true),
+          ),
+        ),
+        stack(
+          dir: ttb,
+          spacing: section-heading-clearance,
+          section-title([MEASUREMENT PLANES], compact: true),
+          grid(
+            columns: (1fr, 1fr, 1fr),
+            gutter: plane-grid-gap,
+            plane([FUEL PLANE], [Immediately upstream of atomizer: WCO temperature and mass flow], compact: true),
+            plane([STEAM PLANES], [Boiler outlet and expander inlet: mass flow, pressure, temperature, and quality if wet], compact: true),
+            plane([SHAFT PLANE], [Synchronized torque and speed measurement; #align(center)[$P_b = tau omega$]], compact: true),
+          ),
+        ),
+      )
+    ] else [
+      #section-title([PROCESS AND SUPPORTING STREAMS], compact: compact)
+      #v(section-heading-clearance, weak: false)
+      #grid(
+        columns: (1fr, 1fr),
+        gutter: plane-grid-gap,
+        plane([COMBUSTION / FLUE GAS], [Combustion air → burner; flue gas and transferred heat → exhaust path], compact: compact),
+        plane([WATER / STEAM / SHAFT], [Feedwater → boiler; steam → expander; mechanical shaft → brake], compact: compact),
+      )
 
-    #section-title([MEASUREMENT PLANES], compact: compact)
-    #v(section-heading-clearance, weak: false)
-    #grid(
-      columns: (1fr, 1fr, 1fr),
-      gutter: plane-grid-gap,
-      plane([FUEL PLANE], [Immediately upstream of atomizer: WCO temperature and mass flow], compact: compact),
-      plane([STEAM PLANES], [Boiler outlet and expander inlet: mass flow, pressure, temperature, and quality if wet], compact: compact),
-      plane([SHAFT PLANE], [Synchronized torque and speed measurement; #align(center)[$P_b = tau omega$]], compact: compact),
-    )
+      #section-title([MEASUREMENT PLANES], compact: compact)
+      #v(section-heading-clearance, weak: false)
+      #grid(
+        columns: (1fr, 1fr, 1fr),
+        gutter: plane-grid-gap,
+        plane([FUEL PLANE], [Immediately upstream of atomizer: WCO temperature and mass flow], compact: compact),
+        plane([STEAM PLANES], [Boiler outlet and expander inlet: mass flow, pressure, temperature, and quality if wet], compact: compact),
+        plane([SHAFT PLANE], [Synchronized torque and speed measurement; #align(center)[$P_b = tau omega$]], compact: compact),
+      )
+    ]
 
     #section-title([SYNCHRONIZED MEASUREMENT AND RAW-DATA RECORD], compact: compact)
     #v(section-heading-clearance, weak: false)
