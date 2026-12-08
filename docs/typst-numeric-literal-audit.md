@@ -13,8 +13,7 @@
 | Permitted fractional track | 60 |
 | Formula, physical, statistical, or regulatory constant | 159 |
 | Named layout/design token | 181 |
-| Unexplained layout magic number | 1 |
-| **Total** | **985** |
+| **Total** | **984** |
 
 ## Permitted fractional-track values
 
@@ -416,7 +415,6 @@ The following inventory records every numeric token on each non-comment source l
 | `manuscript/typography.typ` | 86 | `0pt` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let no-table-cell-inset = 0pt` |
 | `manuscript/typography.typ` | 92 | `100%` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `width: 100%,` |
 | `manuscript/typography.typ` | 100 | `1008` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `masthead-line([#text(size: cover-masthead-font-size, weight: "bold")[Nagtahan, Sampaloc, Manila 1008]]),` |
-| `manuscript/typography.typ` | 105 | `1pt` | Unexplained layout magic number | A physical typography or spacing value is embedded at its use site instead of being named, derived, or justified. | `let psme-logo-optical-offset = float(sys.inputs.at("psme-logo-optical-offset-pt")) * 1pt` |
 | `manuscript/typography.typ` | 111 | `100%, 2` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `#block(width: 100% - 2 * page-margin)[` |
 | `manuscript/typography.typ` | 113 | `1fr, 1fr` | Permitted fractional track | Explicitly retained under owner direction; allocation is recorded, not refactored. | `columns: (1fr, auto, 1fr),` |
 | `manuscript/typography.typ` | 129 | `1em` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let table-default-column-gutter = 1em` |
