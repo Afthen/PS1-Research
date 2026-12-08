@@ -2,7 +2,7 @@
 #set page(width: 520pt, height: 480pt, margin: 24pt, fill: black)
 #set text(font: "Arial", fill: white)
 
-#import "../../presentation/semantic-layout.typ": previous-fibonacci, semantic-object
+#import "../../presentation/semantic-layout.typ": semantic-object
 
 #let object(top, bottom) = [
   #v(top, weak: true)
