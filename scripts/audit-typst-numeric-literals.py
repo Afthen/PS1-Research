@@ -74,16 +74,28 @@ def generate() -> tuple[str, dict[str, int]]:
     counts: dict[str, int] = {}
     for relative in SOURCES:
         source = ROOT / relative
+        inside_named_token_tuple = False
         for number, line in enumerate(source.read_text(encoding="utf-8").splitlines(), start=1):
-            if not line.strip() or line.strip().startswith("//"):
+            stripped = line.strip()
+            if not stripped or stripped.startswith("//"):
                 continue
             tokens = TOKEN_RE.findall(line)
             if not tokens:
+                if inside_named_token_tuple and stripped == ")":
+                    inside_named_token_tuple = False
+                elif re.match(r"^#let [\\w-]+ = \\($", stripped):
+                    inside_named_token_tuple = True
                 continue
-            category, rationale = classify(relative, line, tokens)
+            if inside_named_token_tuple:
+                category = "Named layout/design token"
+                rationale = "Member of a named multi-line design-token tuple; purpose is visible at the enclosing definition."
+            else:
+                category, rationale = classify(relative, line, tokens)
             counts[category] = counts.get(category, 0) + len(tokens)
             excerpt = line.strip().replace("|", "\\|")[:150].replace("`", "'")
             rows.append((relative, number, ", ".join(tokens), category, rationale, excerpt))
+            if re.match(r"^#let [\\w-]+ = \\($", stripped):
+                inside_named_token_tuple = True
 
     total = sum(counts.values())
     fractional = [
