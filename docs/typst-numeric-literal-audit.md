@@ -8,12 +8,12 @@
 
 | Category | Numeric occurrences |
 |---|---:|
-| Structural or inline layout value | 126 |
+| Structural or inline layout value | 127 |
 | Semantic/research content | 463 |
 | Permitted fractional track | 63 |
 | Formula, physical, statistical, or regulatory constant | 159 |
 | Named layout/design token | 181 |
-| **Total** | **992** |
+| **Total** | **993** |
 
 ## Permitted fractional-track values
 
@@ -318,6 +318,7 @@ The following inventory records every numeric token on each non-comment source l
 | `manuscript/figures/proposed-system-schematic.typ` | 95 | `100%` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `#block(width: 100%)[` |
 | `manuscript/figures/proposed-system-schematic.typ` | 102 | `100%` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `#block(width: 100%)[` |
 | `manuscript/figures/proposed-system-schematic.typ` | 111 | `100%` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `width: 100%,` |
+| `manuscript/figures/proposed-system-schematic.typ` | 131 | `2` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `}).height + 2 * stroke-width` |
 | `manuscript/figures/proposed-system-schematic.typ` | 137 | `100%` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `width: 100%,` |
 | `manuscript/figures/proposed-system-schematic.typ` | 142 | `100%` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `#block(width: 100%)[` |
 | `manuscript/figures/proposed-system-schematic.typ` | 146 | `100%` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `#block(width: 100%)[` |
