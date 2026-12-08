@@ -153,7 +153,8 @@ for required in \
   quality/fixtures/typography-tables.pdf \
   quality/fixtures/typography-table-negative.pdf \
   quality/fixtures/typography-logo-negative.pdf \
-  quality/fixtures/typography-text-overlap-negative.pdf; do
+  quality/fixtures/typography-text-overlap-negative.pdf \
+  quality/fixtures/defense-spacing-measurement.pdf; do
   test -s "$output_root/$required" || { echo "::error::Missing or empty required build output: $required"; exit 1; }
 done
 
