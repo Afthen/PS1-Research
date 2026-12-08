@@ -17,9 +17,10 @@
 #let heading-paragraph-indent = 0pt
 #let no-first-line-indent = 0pt
 #let heading-block-above = 2em
-#let heading-block-below = 0.75em
+#let heading-block-below = 0.5em
 #let chapter-heading-block-below = 1em
 #let table-figure-above = 1.5em
+#let post-table-gap = 2em
 #let figure-caption-below = 1em
 #let list-indent = 2em
 #let list-body-indent = 0.5em
@@ -72,7 +73,7 @@
 // Keep equation text at the same nominal 12 pt size as the body font.
 #show math.equation: set text(font: "New Computer Modern Math", size: body-text-size)
 #set heading(numbering: none)
-#show figure.where(kind: table): set block(above: table-figure-above, breakable: true, below: figure-caption-below)
+#show figure.where(kind: table): set block(above: table-figure-above, breakable: true, below: post-table-gap)
 #show figure.where(kind: image): set block(below: figure-caption-below)
 #show figure.caption: set par(first-line-indent: no-first-line-indent)
 #show heading.where(level: 1): set text(size: body-text-size, weight: "bold")
