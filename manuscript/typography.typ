@@ -18,6 +18,7 @@
 #let cover-masthead-font-size = 10pt
 #let cover-masthead-line-height = 14pt
 #let cover-masthead-stack-spacing = 0pt
+#let cover-title-paragraph-spacing = 0pt
 #let cover-logo-column-gutter = 0.6em
 #let cover-title-gap = 25mm
 #let cover-title-leading = 16pt
