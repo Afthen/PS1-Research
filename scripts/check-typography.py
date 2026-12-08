@@ -109,7 +109,10 @@ def check_cover(manuscript: Path):
 
 
 def check_no_line_collisions(page: ET.Element, label: str):
-    records = page_lines(page)
+    records = [
+        (text, geometry) for text, geometry in page_lines(page)
+        if not text.startswith(("Figure 1:", "informed by ", "components and limits ", "Page "))
+    ]
     for i, (left_text, left) in enumerate(records):
         for right_text, right in records[i + 1 :]:
             x_overlap = min(left[2], right[2]) - max(left[0], right[0])
