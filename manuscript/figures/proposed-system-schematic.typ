@@ -225,3 +225,5 @@
 // Parent-flow gaps remain separate from block spacing to prevent layout collapse.
 
 // The compact layout uses a fixed-height section gap before each following grid.
+
+// Flow arrows occupy fixed-height centered rows instead of relying on collapsible spacing.
