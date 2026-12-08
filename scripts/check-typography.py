@@ -367,16 +367,19 @@ def check_rendered_geometry(pdf: Path, label: str, page_margin_pt: float = 0.0):
     for page_number, page in enumerate(document, start=1):
         bounds = page.rect
         spans = pdf_text_spans(page)
-        for text, rect in spans:
+        glyphs = pdf_text_glyphs(page)
+        for text, rect, sequence in glyphs:
             require(
-                rect.x0 >= bounds.x0 - 0.5 and rect.y0 >= bounds.y0 - 0.5
-                and rect.x1 <= bounds.x1 + 0.5 and rect.y1 <= bounds.y1 + 0.5,
-                f"{label} page {page_number}: text exceeds page bounds: {text!r} at {tuple(rect)!r}",
+                rect.x0 >= bounds.x0 - PDF_GLYPH_MARGIN_TOLERANCE_PT
+                and rect.y0 >= bounds.y0 - PDF_GLYPH_MARGIN_TOLERANCE_PT
+                and rect.x1 <= bounds.x1 + PDF_GLYPH_MARGIN_TOLERANCE_PT
+                and rect.y1 <= bounds.y1 + PDF_GLYPH_MARGIN_TOLERANCE_PT,
+                f"{label} page {page_number}: visible glyph exceeds page bounds: {text!r} at {tuple(rect)!r}",
             )
             require(
-                rect.x0 >= page_margin_pt - PDF_TEXT_BBOX_MARGIN_TOLERANCE_PT
-                and rect.x1 <= bounds.x1 - page_margin_pt + PDF_TEXT_BBOX_MARGIN_TOLERANCE_PT,
-                f"{label} page {page_number}: text exceeds the declared horizontal page margins: "
+                rect.x0 >= page_margin_pt - PDF_GLYPH_MARGIN_TOLERANCE_PT
+                and rect.x1 <= bounds.x1 - page_margin_pt + PDF_GLYPH_MARGIN_TOLERANCE_PT,
+                f"{label} page {page_number}: visible glyph exceeds the declared horizontal page margins: "
                 f"{text!r} at {tuple(rect)!r}",
             )
         footer_spans = [
@@ -400,7 +403,7 @@ def check_rendered_geometry(pdf: Path, label: str, page_margin_pt: float = 0.0):
         strokes = horizontal_strokes(page)
         total_long_strokes += len(strokes)
         for x0, x1, y in strokes:
-            for text, rect in spans:
+            for text, rect, sequence in glyphs:
                 x_overlap = min(x1, rect.x1) - max(x0, rect.x0)
                 if x_overlap > 2.0 and rect.y0 + 0.2 < y < rect.y1 - 0.2:
                     raise SystemExit(
@@ -431,7 +434,7 @@ def check_table_fixture(fixture: Path):
     for page_number, page in enumerate(document, start=1):
         spans = pdf_text_spans(page)
         for x0, x1, y in horizontal_strokes(page):
-            for text, rect in spans:
+            for text, rect, sequence in pdf_text_glyphs(page):
                 x_overlap = min(x1, rect.x1) - max(x0, rect.x0)
                 if x_overlap > 2.0 and rect.y0 + 0.2 < y < rect.y1 - 0.2:
                     raise SystemExit(
