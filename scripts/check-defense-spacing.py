@@ -133,16 +133,14 @@ def check_rule_element_gap(image: Image.Image) -> None:
 
 
 def line_ink_band(image: Image.Image, line: Line) -> tuple[int, int]:
-    x0 = max(0, int((line.x0 - 2) * SCALE))
-    x1 = min(image.width, int((line.x1 + 2) * SCALE) + 1)
-    y0 = max(0, int((line.y0 - 2) * SCALE))
-    y1 = min(image.height, int((line.y1 + 2) * SCALE) + 1)
-    active = [
-        y for y in range(y0, y1)
-        if any(image.getpixel((x, y)) >= INK_THRESHOLD for x in range(x0, x1))
-    ]
-    require(bool(active), f"no raster glyph ink found for {line.text!r}")
-    return active[0], active[-1]
+    # PDF line boxes can overlap vertically; identify the raster band nearest
+    # the text line's PDF-box center rather than treating its box as glyph ink.
+    bands = pixel_bands(image, line.x0 - 2, line.x1 + 2, 0, image.height)
+    require(bool(bands), f"no raster glyph bands found for {line.text!r}")
+    target = (line.y0 + line.y1) * SCALE / 2
+    band = min(bands, key=lambda item: abs((item[0] + item[1]) / 2 - target))
+    print(f"Glyph line {line.text!r}: PDF box=({line.y0:.2f}, {line.y1:.2f}) pt; selected raster band={band}")
+    return band
 
 
 def main() -> None:
