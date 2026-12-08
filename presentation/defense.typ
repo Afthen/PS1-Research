@@ -88,7 +88,7 @@
 }
 #let card-title(value) = semantic-object(text(size: type-scale.card-title, weight: "bold", fill: ink)[#value], type-scale.card-title)
 #let paragraph-stack(value, size, color) = {
-  let parts = value.split("\\n\\n")
+  let parts = value.split("\n\n")
   semantic-object(
     block(width: 100%)[
       #for part in parts {
