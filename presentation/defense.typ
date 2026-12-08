@@ -43,7 +43,7 @@
   page-title: 25pt,
   panel-label: 25pt,
   panel-title: 14pt,
-  paragraph: 3.5pt,
+  paragraph: 13pt,
   body-paragraph: 16pt,
   flow-stage: 17.5pt,
   flow-arrow-track: 13pt,
