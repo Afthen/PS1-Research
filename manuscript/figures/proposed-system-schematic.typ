@@ -11,6 +11,32 @@
 #let panel-detail-size = 9pt
 #let footnote-size = 8pt
 
+#let stage-horizontal-inset = 7pt
+#let stage-top-gap = compact => if compact { 1pt } else { 3pt }
+#let stage-title-gap = compact => if compact { 2pt } else { 5pt }
+#let stage-bottom-gap = 5pt
+#let stage-grid-gap = 3pt
+
+#let plane-horizontal-inset = 6pt
+#let plane-top-gap = compact => if compact { 3pt } else { 8pt }
+#let plane-title-gap = 5pt
+#let plane-bottom-gap = compact => if compact { 2pt } else { 5pt }
+#let plane-grid-gap = 5pt
+
+#let section-title-above = compact => if compact { 2pt } else { 9pt }
+#let section-title-below = compact => if compact { 1pt } else { 7pt }
+
+#let boundary-horizontal-inset = 8pt
+#let boundary-top-gap = compact => if compact { 6pt } else { 8pt }
+#let boundary-title-gap = compact => if compact { 6pt } else { 16pt }
+#let boundary-section-gap = compact => if compact { 2pt } else { 7pt }
+
+#let measurement-horizontal-inset = 7pt
+#let measurement-vertical-inset = compact => if compact { 3pt } else { 7pt }
+#let energy-horizontal-inset = 7pt
+#let energy-bottom-inset = compact => if compact { 4pt } else { 7pt }
+#let footnote-gap = 2pt
+
 #let stage = (number, title, detail, compact: false) => context {
   let cap-height = measure({ set text(size: 10pt, top-edge: "bounds", bottom-edge: "bounds"); [M] }).height
   let stroke-width = cap-height * float(sys.inputs.at("table-rule-stem-ratio"))
@@ -20,18 +46,18 @@
   }).height + stroke-width
   block(
     width: 100%,
-    inset: (x: 7pt, y: if compact { 3pt } else { 6pt }),
+    inset: (x: stage-horizontal-inset, y: if compact { 3pt } else { 6pt }),
     stroke: stroke-width,
   )[
-    #v(if compact { 1pt } else { 3pt })
+    #v(stage-top-gap(compact))
     #align(center)[
       #set text(size: stage-title-size, weight: "bold")
       #number#text()[.] #h(0.25em)#title
-      #v(if compact { 2pt } else { 5pt })
+      #v(stage-title-gap(compact))
       #set text(size: stage-detail-size, weight: "regular")
       #detail
     ]
-    #v(5pt)
+    #v(stage-bottom-gap)
   ]
 }
 
@@ -46,25 +72,25 @@
   }).height + stroke-width
   block(
     width: 100%,
-    inset: (x: 6pt, y: if compact { 3pt } else { 8pt }),
+    inset: (x: plane-horizontal-inset, y: if compact { 3pt } else { 8pt }),
     stroke: stroke-width,
   )[
-    #v(5pt)
+    #v(plane-top-gap(compact))
     #align(center)[
       #set text(size: panel-title-size, weight: "bold")
       #title
     ]
-    #v(5pt)
+    #v(plane-title-gap)
     #set text(size: panel-detail-size, weight: "regular")
     #detail
-    #v(if compact { 2pt } else { 5pt })
+    #v(plane-bottom-gap(compact))
   ]
 }
 
 #let section-title = (label, compact: false) => block(
   width: 100%,
-  above: if compact { 2pt } else { 9pt },
-  below: if compact { 1pt } else { 7pt },
+  above: section-title-above(compact),
+  below: section-title-below(compact),
 )[
   #align(center)[#text(size: panel-title-size, weight: "bold")[#label]]
 ]
@@ -82,18 +108,18 @@
 
   block(
     width: 100%,
-    inset: (x: 8pt, y: if compact { 6pt } else { 8pt }),
+    inset: (x: boundary-horizontal-inset, y: if compact { 6pt } else { 8pt }),
     stroke: stroke-width,
   )[
-    #v(if compact { 2pt } else { 8pt })
+    #v(boundary-top-gap(compact))
     #text(size: panel-title-size, weight: "bold")[DECLARED SYSTEM BOUNDARY]
-    #v(if compact { 6pt } else { 16pt })
+    #v(boundary-title-gap(compact))
     #align(center)[#text(size: stage-title-size, weight: "bold")[PROPOSED PROCESS SEQUENCE]]
     #v(if compact { 6pt } else { 16pt })
 
     #grid(
       columns: 1,
-      gutter: 3pt,
+      gutter: stage-grid-gap,
       stage(1, [WCO conditioning], [One traceable batch; characterize, dewater, homogenize, and store], compact: compact),
       flow-arrow,
       stage(2, [Preheat and fuel delivery], [Condition to each test temperature; pump, meter, and verify WCO mass flow], compact: compact),
@@ -110,7 +136,7 @@
     #section-title([PROCESS AND SUPPORTING STREAMS], compact: compact)
     #grid(
       columns: (1fr, 1fr),
-      gutter: 5pt,
+      gutter: plane-grid-gap,
       plane([COMBUSTION / FLUE GAS], [Combustion air → burner; flue gas and transferred heat → exhaust path], compact: compact),
       plane([WATER / STEAM / SHAFT], [Feedwater → boiler; steam → expander; mechanical shaft → brake], compact: compact),
     )
@@ -127,7 +153,7 @@
     #section-title([SYNCHRONIZED MEASUREMENT AND RAW-DATA RECORD], compact: compact)
     #block(
       width: 100%,
-      inset: (x: 7pt, y: if compact { 3pt } else { 7pt }),
+      inset: (x: measurement-horizontal-inset, y: measurement-vertical-inset(compact)),
       stroke: stroke-width,
     )[
       #align(center)[
@@ -135,10 +161,10 @@
       ]
     ]
 
-    #v(if compact { 2pt } else { 7pt })
+    #v(boundary-section-gap(compact))
     #block(
       width: 100%,
-      inset: (x: 7pt, top: safe-inset(panel-title-size), bottom: if compact { 4pt } else { 7pt }),
+      inset: (x: energy-horizontal-inset, top: safe-inset(panel-title-size), bottom: energy-bottom-inset(compact)),
       stroke: stroke-width,
     )[
       #text(size: panel-title-size, weight: "bold")[SYSTEM-INPUT-TO-SHAFT ENERGY BOUNDARY]
@@ -150,7 +176,7 @@
       Output: directly measured net shaft power ($P_b$); count each input once.
     ]
 
-    #v(2pt)
+    #v(footnote-gap)
     #align(center)[#text(size: footnote-size)[Concept only; not to scale; candidate equipment and operating limits remain subject to verification and qualified review.]]
     #v(0pt)
   ]
