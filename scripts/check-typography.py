@@ -233,10 +233,13 @@ def check_schematic(manuscript_pages, chapter_iii: Path):
     )
     require(main_index is not None, "native schematic is missing from the manuscript PDF")
     main_page = manuscript_pages[main_index]
-    check_no_line_collisions(main_page, f"manuscript page {main_index + 1}")
+    for page_number, page in enumerate(manuscript_pages, start=1):
+        check_no_line_collisions(page, f"manuscript page {page_number}")
     check_caption_footer_clearance(main_page, f"manuscript page {main_index + 1}")
 
     chapter_pages = read_pages(chapter_iii)
+    for page_number, page in enumerate(chapter_pages, start=1):
+        check_no_line_collisions(page, f"Chapter III page {page_number}")
     chapter_index = next(
         (
             i for i, page in enumerate(chapter_pages)
@@ -246,7 +249,6 @@ def check_schematic(manuscript_pages, chapter_iii: Path):
     )
     require(chapter_index is not None, "native schematic is missing from the generated Chapter III PDF")
     chapter_page = chapter_pages[chapter_index]
-    check_no_line_collisions(chapter_page, f"Chapter III page {chapter_index + 1}")
     check_caption_footer_clearance(chapter_page, f"Chapter III page {chapter_index + 1}")
 
 
