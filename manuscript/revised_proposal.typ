@@ -5,6 +5,7 @@
 // Visual/layout review authorized by the researcher on 7 December 2026; keep subsequent edits typographic and evidence-based.
 // Owner typography direction (8 December 2026): 12 pt throughout; default word spacing; 0.5 em leading and paragraph spacing; 2 em first-line indent and post-table spacing.
 #import "../research/research-contract.typ": feedstock_scope, independent_variable, primary_outcome, secondary_outcome, input_boundary, no_generator_scope, expander_candidate, expander_alternative
+#import "figures/proposed-system-schematic.typ": proposed-system-schematic
 
 #set page(
   paper: "a4",
@@ -117,13 +118,26 @@
   // marks are cropped by cover-fitting them into aspect-ratio frames, removing
   // their outer whitespace while preserving the full visible mark.
   #context {
-    let school-masthead = [
-      #set par(leading: 1em, spacing: 0pt, first-line-indent: 0pt)
-      #text(size: 12pt, weight: "bold")[REPUBLIC OF THE PHILIPPINES] \
-      #text("EULOGIO \"AMANG\" RODRIGUEZ INSTITUTE OF SCIENCE AND TECHNOLOGY", size: 12pt, weight: "bold") \
-      #text(size: 12pt)[Nagtahan, Sampaloc, Manila 1008] \
-      #text(size: 12pt, weight: "bold")[COLLEGE OF ENGINEERING]
+    // Four equal-height line boxes guarantee a fixed four-line masthead.
+    // Each line is one typographic unit; there are no paragraph breaks or gaps.
+    let masthead-line = (content, weight) => box(
+      width: 100%,
+      height: 14pt,
+      inset: 0pt,
+    )[
+      #align(center)[
+        #set text(size: 12pt, weight: weight)
+        #content
+      ]
     ]
+    let school-masthead = stack(
+      dir: ttb,
+      spacing: 0pt,
+      masthead-line([REPUBLIC OF THE PHILIPPINES], "bold"),
+      masthead-line([EULOGIO "AMANG" RODRIGUEZ INSTITUTE OF SCIENCE AND TECHNOLOGY], "bold"),
+      masthead-line([Nagtahan, Sampaloc, Manila 1008], "regular"),
+      masthead-line([COLLEGE OF ENGINEERING], "bold"),
+    )
     let masthead-height = measure(school-masthead).height
     table(
       columns: (masthead-height * 1.01, 1fr, masthead-height * 1.08),
@@ -146,7 +160,11 @@
     )
   }
   #v(25mm)
-  #text(size: 12pt, weight: "bold", hyphenate: false)[
+  // Use a paragraph block, not an inline text box: wrapped bold lines
+  // must inherit the paragraph's full font metrics and baseline leading.
+  #block(width: 100%)[
+    #set text(size: 12pt, weight: "bold", hyphenate: false)
+    #set par(justify: false, leading: 0.5em, spacing: 0pt, first-line-indent: 0pt)
     DESIGN, FABRICATION, AND EXPERIMENTAL EVALUATION OF AN INTEGRATED WASTE COOKING OIL-FIRED BOILER–STEAM-EXPANDER SYSTEM: EFFECT OF ATOMIZER-INLET WCO TEMPERATURE ON SHAFT POWER
   ]
   #v(12mm)
@@ -556,7 +574,7 @@ The proposed system will comprise the following functional stages: (1) WCO stora
 Figure 1 presents the original functional synthesis of the process flow and measurement boundary. The cited literature supplies measurement-method precedents; the schematic does not reproduce a published apparatus drawing and does not imply that the proposed system has been fabricated.
 
 #figure(
-  image("/manuscript/figures/proposed-system-schematic.svg", width: 100%),
+  proposed-system-schematic,
   caption: [Proposed WCO-fired steam-to-shaft system and measurement boundary. Original synthesis informed by Weerasinghe and Hounsham (2017) and Louis (2017); not to scale, with final components and limits subject to qualified review.],
 )
 
