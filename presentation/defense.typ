@@ -152,14 +152,13 @@
 #align(center)[
   #kicker("PROJECT STUDY 1  ·  9 DECEMBER 2026")
   #v(spacing.section)
-  // Separate measured rows preserve an exact 8 pt gap without compressing
-  // the 55 pt glyphs into an 8 pt baseline lead.
-  #grid(
-    columns: 1fr,
-    rows: (auto, auto),
-    row-gutter: 8pt,
-    [#align(center)[#text(size: type-scale.hero, weight: "bold", fill: ink)[From waste cooking oil]]],
-    [#align(center)[#text(size: type-scale.hero, weight: "bold", fill: ink)[to measured shaft power]]],
+  // Reserve each 55 pt display line's measured glyph envelope, then add
+  // the requested 8 pt inter-line gap as a separate layout interval.
+  #stack(
+    dir: ttb,
+    spacing: 8pt,
+    block(width: 100%, height: type-scale.hero * 1.3)[#align(center)[#text(size: type-scale.hero, weight: "bold", fill: ink)[From waste cooking oil]]],
+    block(width: 100%, height: type-scale.hero * 1.3)[#align(center)[#text(size: type-scale.hero, weight: "bold", fill: ink)[to measured shaft power]]],
   )
   #v(spacing.large)
   #rule()
