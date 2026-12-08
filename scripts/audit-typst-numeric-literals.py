@@ -83,7 +83,7 @@ def generate() -> tuple[str, dict[str, int]]:
             if not tokens:
                 if inside_named_token_tuple and stripped == ")":
                     inside_named_token_tuple = False
-                elif re.match(r"^#let [\\w-]+ = \\($", stripped):
+                elif re.match(r"^#let [\w-]+ = \($", stripped):
                     inside_named_token_tuple = True
                 continue
             if inside_named_token_tuple:
@@ -94,7 +94,7 @@ def generate() -> tuple[str, dict[str, int]]:
             counts[category] = counts.get(category, 0) + len(tokens)
             excerpt = line.strip().replace("|", "\\|")[:150].replace("`", "'")
             rows.append((relative, number, ", ".join(tokens), category, rationale, excerpt))
-            if re.match(r"^#let [\\w-]+ = \\($", stripped):
+            if re.match(r"^#let [\w-]+ = \($", stripped):
                 inside_named_token_tuple = True
 
     total = sum(counts.values())
