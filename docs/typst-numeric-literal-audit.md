@@ -8,12 +8,12 @@
 
 | Category | Numeric occurrences |
 |---|---:|
-| Structural or inline layout value | 75 |
+| Structural or inline layout value | 77 |
 | Semantic/research content | 465 |
 | Permitted fractional track | 45 |
 | Formula, physical, statistical, or regulatory constant | 154 |
 | Named layout/design token | 118 |
-| **Total** | **857** |
+| **Total** | **859** |
 
 ## Permitted fractional-track values
 
@@ -31,8 +31,8 @@ These are deliberately left unchanged, as authorized:
 - `manuscript/revised_proposal.typ:558` — `0.85fr, 1.0fr, 2.15fr`
 - `manuscript/revised_proposal.typ:593` — `1.15fr, 1.2fr, 1.65fr`
 - `manuscript/revised_proposal.typ:688` — `0.6fr, 1.9fr, 1.5fr`
-- `manuscript/figures/proposed-system-schematic.typ:141` — `1fr, 1fr`
-- `manuscript/figures/proposed-system-schematic.typ:149` — `1fr, 1fr, 1fr`
+- `manuscript/figures/proposed-system-schematic.typ:145` — `1fr, 1fr`
+- `manuscript/figures/proposed-system-schematic.typ:153` — `1fr, 1fr, 1fr`
 - `coursework/gantt.typ:28` — `3.1fr, 0.62fr, 0.62fr, 0.62fr, 0.62fr, 2.3fr`
 
 ## Interpretation and disposition
@@ -308,17 +308,19 @@ The following inventory records every numeric token on each non-comment source l
 | `manuscript/figures/proposed-system-schematic.typ` | 94 | `100%` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `width: 100%,` |
 | `manuscript/figures/proposed-system-schematic.typ` | 110 | `0pt, 0pt` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `set par(justify: false, leading: figure-leading, spacing: 0pt, first-line-indent: 0pt)` |
 | `manuscript/figures/proposed-system-schematic.typ` | 113 | `100%` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `width: 100%,` |
-| `manuscript/figures/proposed-system-schematic.typ` | 124 | `1` | Structural or inline layout value | Typst structural index, count, or geometry expression. | `columns: 1,` |
-| `manuscript/figures/proposed-system-schematic.typ` | 126 | `1` | Structural or inline layout value | Typst structural index, count, or geometry expression. | `stage(1, [WCO conditioning], [One traceable batch; characterize, dewater, homogenize, and store], compact: compact),` |
-| `manuscript/figures/proposed-system-schematic.typ` | 128 | `2` | Structural or inline layout value | Typst structural index, count, or geometry expression. | `stage(2, [Preheat and fuel delivery], [Condition to each test temperature; pump, meter, and verify WCO mass flow], compact: compact),` |
-| `manuscript/figures/proposed-system-schematic.typ` | 130 | `3` | Structural or inline layout value | Typst structural index, count, or geometry expression. | `stage(3, [Burner and atomizer], [Atomize WCO with controlled combustion air; monitor flame and fuel stability], compact: compact),` |
-| `manuscript/figures/proposed-system-schematic.typ` | 132 | `4` | Structural or inline layout value | Typst structural index, count, or geometry expression. | `stage(4, [Boiler / steam generator], [Feedwater enters; steam state and flow are measured; flue gas exits], compact: compact),` |
-| `manuscript/figures/proposed-system-schematic.typ` | 134 | `5` | Structural or inline layout value | Typst structural index, count, or geometry expression. | `stage(5, [Steam expander], [Candidate equipment only; verify inlet state and exhaust conditions], compact: compact),` |
-| `manuscript/figures/proposed-system-schematic.typ` | 136 | `6` | Structural or inline layout value | Typst structural index, count, or geometry expression. | `stage(6, [Brake / dynamometer], [Apply load; measure shaft torque and rotational speed directly], compact: compact),` |
-| `manuscript/figures/proposed-system-schematic.typ` | 141 | `1fr, 1fr` | Permitted fractional track | Explicitly retained under owner direction; allocation is recorded, not refactored. | `columns: (1fr, 1fr),` |
-| `manuscript/figures/proposed-system-schematic.typ` | 149 | `1fr, 1fr, 1fr` | Permitted fractional track | Explicitly retained under owner direction; allocation is recorded, not refactored. | `columns: (1fr, 1fr, 1fr),` |
-| `manuscript/figures/proposed-system-schematic.typ` | 158 | `100%` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `width: 100%,` |
-| `manuscript/figures/proposed-system-schematic.typ` | 169 | `100%` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `width: 100%,` |
+| `manuscript/figures/proposed-system-schematic.typ` | 118 | `100%` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `#block(width: 100%)[` |
+| `manuscript/figures/proposed-system-schematic.typ` | 122 | `100%` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `#block(width: 100%)[` |
+| `manuscript/figures/proposed-system-schematic.typ` | 128 | `1` | Structural or inline layout value | Typst structural index, count, or geometry expression. | `columns: 1,` |
+| `manuscript/figures/proposed-system-schematic.typ` | 130 | `1` | Structural or inline layout value | Typst structural index, count, or geometry expression. | `stage(1, [WCO conditioning], [One traceable batch; characterize, dewater, homogenize, and store], compact: compact),` |
+| `manuscript/figures/proposed-system-schematic.typ` | 132 | `2` | Structural or inline layout value | Typst structural index, count, or geometry expression. | `stage(2, [Preheat and fuel delivery], [Condition to each test temperature; pump, meter, and verify WCO mass flow], compact: compact),` |
+| `manuscript/figures/proposed-system-schematic.typ` | 134 | `3` | Structural or inline layout value | Typst structural index, count, or geometry expression. | `stage(3, [Burner and atomizer], [Atomize WCO with controlled combustion air; monitor flame and fuel stability], compact: compact),` |
+| `manuscript/figures/proposed-system-schematic.typ` | 136 | `4` | Structural or inline layout value | Typst structural index, count, or geometry expression. | `stage(4, [Boiler / steam generator], [Feedwater enters; steam state and flow are measured; flue gas exits], compact: compact),` |
+| `manuscript/figures/proposed-system-schematic.typ` | 138 | `5` | Structural or inline layout value | Typst structural index, count, or geometry expression. | `stage(5, [Steam expander], [Candidate equipment only; verify inlet state and exhaust conditions], compact: compact),` |
+| `manuscript/figures/proposed-system-schematic.typ` | 140 | `6` | Structural or inline layout value | Typst structural index, count, or geometry expression. | `stage(6, [Brake / dynamometer], [Apply load; measure shaft torque and rotational speed directly], compact: compact),` |
+| `manuscript/figures/proposed-system-schematic.typ` | 145 | `1fr, 1fr` | Permitted fractional track | Explicitly retained under owner direction; allocation is recorded, not refactored. | `columns: (1fr, 1fr),` |
+| `manuscript/figures/proposed-system-schematic.typ` | 153 | `1fr, 1fr, 1fr` | Permitted fractional track | Explicitly retained under owner direction; allocation is recorded, not refactored. | `columns: (1fr, 1fr, 1fr),` |
+| `manuscript/figures/proposed-system-schematic.typ` | 162 | `100%` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `width: 100%,` |
+| `manuscript/figures/proposed-system-schematic.typ` | 173 | `100%` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `width: 100%,` |
 | `manuscript/typography.typ` | 2 | `20mm` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let page-margin = 20mm` |
 | `manuscript/typography.typ` | 3 | `12pt` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let body-text-size = 12pt` |
 | `manuscript/typography.typ` | 4 | `0.5em` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let body-leading = 0.5em` |
