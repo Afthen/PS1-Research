@@ -371,13 +371,18 @@ def main() -> None:
     cover_blocks = re.findall(r"#text\(([^)]*)\)\[([\s\S]*?)\]", cover_source)
     # The title now lives in a paragraph block so Typst applies proper wrapped-line
     # metrics. Extract that block as the same semantic title record used by Activity 2.
-    title_block = re.search(
-        r'#block\\(width:\\s*100%\\)\\[\\s*#set text\\((?P<options>[^)]*hyphenate:\\s*false[^)]*)\\)\\s*#set par\\([^)]*\\)\\s*(?P<title>[\\s\\S]*?)\\n\\s*\\]',
-        cover_source,
-    )
-    if title_block is None:
+    # The title now lives in a paragraph block so Typst applies proper wrapped-line
+    # metrics. Extract it as the same semantic title record used by Activity 2.
+    title_block_start = cover_source.find("#block(width: 100%)[")
+    title_style = '#set text(size: 12pt, weight: "bold", hyphenate: false)'
+    paragraph_style = '#set par(justify: false, leading: 0.5em, spacing: 0pt, first-line-indent: 0pt)'
+    title_style_end = cover_source.find(title_style, title_block_start)
+    paragraph_style_end = cover_source.find(paragraph_style, title_style_end)
+    title_content_start = paragraph_style_end + len(paragraph_style) if paragraph_style_end >= 0 else -1
+    title_content_end = cover_source.find("\\n  ]", title_content_start) if title_content_start >= 0 else -1
+    if min(title_block_start, title_style_end, paragraph_style_end, title_content_start, title_content_end) < 0:
         raise SystemExit("Could not derive the project title from the manuscript's paragraph-block cover title.")
-    cover_blocks.append(("hyphenate: false", title_block.group("title")))
+    cover_blocks.append(("hyphenate: false", cover_source[title_content_start:title_content_end].strip()))
     if len(cover_blocks) < 10:
         raise SystemExit(f"Manuscript cover extraction found only {len(cover_blocks)} text blocks.")
 
