@@ -1,8 +1,9 @@
 # Proposed-system schematic: source and feature traceability
 
-**Artifact:** `manuscript/figures/proposed-system-schematic.svg`  
-**Type:** Original editable vector synthesis; not a reproduction or tracing of a published figure.  
-**Status:** Proposed functional arrangement only. It does not establish that equipment is available, selected, fabricated, or approved.
+**Authoritative source:** `manuscript/figures/proposed-system-schematic.typ`  
+**Rendered output:** Figure 1 in `manuscript/revised_proposal.typ` and the generated Chapter III coursework PDF.  
+**Type:** Original editable Typst-native synthesis; all labels, process paths, measurement planes, and equations are authored as Typst content.  
+**Status:** Proposed functional arrangement only. It does not establish that equipment is available, selected, fabricated, or approved. Native-source replacement is implemented; visual/geometry verification remains in progress.
 
 ## Literature figure audit
 
@@ -61,4 +62,4 @@ Source: Louis, M. S. A. R. (2017). *Performance of Micro Steam Engine* [Bachelor
 - Auxiliary loads and power-meter placement.
 - Whether any external thermal input crosses the boundary.
 
-No numerical setpoints, dimensions, component models, performance values, or final equipment selections are represented in the SVG. The drawing is labelled as proposed, not to scale, and subject to verification and qualified review.
+No numerical setpoints, dimensions, component models, performance values, or final equipment selections are represented in the Typst figure. The drawing is labelled as proposed, not to scale, and subject to verification and qualified review.
