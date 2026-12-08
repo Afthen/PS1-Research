@@ -34,7 +34,7 @@
 
 #let proposed-system-schematic = {
   set text(font: "Arial", size: 9pt, lang: "en")
-  set par(justify: false, leading: 0.35em, spacing: 0pt, first-line-indent: 0pt)
+  set par(justify: false, leading: 14pt, spacing: 0pt, first-line-indent: 0pt)
 
   box(width: 100%, inset: 8pt, stroke: 1pt)[
     #text(size: 10pt, weight: "bold")[DECLARED SYSTEM BOUNDARY]
