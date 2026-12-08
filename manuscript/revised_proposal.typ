@@ -74,14 +74,15 @@
   let rule-stroke = cap-height * float(sys.inputs.at("table-rule-stem-ratio"))
 
   [
+    #block(width: 100%, above: 0pt, below: 0pt)[#line(length: 100%, stroke: rule-stroke)]
+    #v(0.25em)
     #table(
       columns: column-count,
       stroke: stroke,
       column-gutter: column-gutter,
-      row-gutter: (0pt,) + range(0, row-count + 1).map(_ => row-gutter),
+      row-gutter: row-gutter,
       inset: inset,
       align: align,
-      table.hline(y: 0, position: top, stroke: rule-stroke),
       table.header(repeat: false, ..header-cells),
       table.hline(y: 0, position: bottom, stroke: rule-stroke),
       ..data,
