@@ -12,6 +12,7 @@ from dataclasses import dataclass
 from pathlib import Path
 
 from PIL import Image
+import fitz
 
 DPI = 300
 SCALE = DPI / 72
@@ -96,6 +97,55 @@ def check_page_geometry(pdf: Path) -> None:
             f"defense page must be exactly 16 × 9 in (1152 × 648 pt); got {width:.3f} × {height:.3f} pt")
 
 
+
+def check_type_scale(pdf: Path) -> None:
+    document = fitz.open(pdf)
+    observed = {
+        round(span["size"], 1)
+        for page in document
+        for block in page.get_text("dict")["blocks"]
+        if "lines" in block
+        for line in block["lines"]
+        for span in line["spans"]
+        if span.get("text", "").strip()
+    }
+    required = {13.0, 21.0, 34.0, 89.0}
+    missing = required - observed
+    require(not missing, f"next-Fibonacci text roles missing from PDF spans: {sorted(missing)}; observed {sorted(observed)}")
+    print(f"PDF text-size roles: {sorted(required)} pt; additional intrinsic math sizes: {sorted(observed - required)}")
+
+
+def check_slide_six_content(pdf: Path) -> None:
+    lines = page_lines(pdf, 6)
+    content = " ".join(line.text for line in lines)
+    required = (
+        "WCO preheating",
+        "Atomization and spray",
+        "Waste-oil combustion",
+        "Boiler and steam systems",
+        "External-combustion power concepts",
+        "Measured raw-WCO atomizer-inlet temperature",
+        "Direct shaft-power-versus-load response",
+        "With synchronized all-input energy accounting",
+        "No claim that the architecture",
+        "Contribution is limited to one characterized batch",
+    )
+    missing = [item for item in required if item not in content]
+    require(not missing, f"slide 6 lost approved research-gap content: {missing}")
+    page = fitz.open(pdf)[5]
+    width, height = page.rect.width, page.rect.height
+    out_of_page = []
+    for block in page.get_text("dict")["blocks"]:
+        if "lines" not in block:
+            continue
+        for line in block["lines"]:
+            for span in line["spans"]:
+                x0, y0, x1, y1 = span["bbox"]
+                if x0 < -0.5 or y0 < -0.5 or x1 > width + 0.5 or y1 > height + 0.5:
+                    out_of_page.append((span.get("text", ""), span["bbox"]))
+    require(not out_of_page, f"slide 6 has text outside the page: {out_of_page[:3]}")
+    print("Slide 6 content audit: all five prior-work areas, study measurement, and both scope caveats retained.")
+
 def check_rule_element_gap(pdf: Path, image: Image.Image) -> None:
     # Find the actual full-width divider stroke, then measure the nearest text
     # glyph above and below it. Decorative panel borders are not glyph targets.
@@ -160,6 +210,8 @@ def main() -> None:
     pdf = Path(sys.argv[1])
     require(pdf.is_file() and pdf.stat().st_size > 0, f"missing PDF: {pdf}")
     check_page_geometry(pdf)
+    check_type_scale(pdf)
+    check_slide_six_content(pdf)
 
     with tempfile.TemporaryDirectory(prefix="defense-spacing-") as temp:
         slide1_prefix = str(Path(temp) / "slide1")
