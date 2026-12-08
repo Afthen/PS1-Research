@@ -61,6 +61,6 @@
       ),
       ..data-cells,
     )
-    #line(length: 100%, stroke: rule-stroke)
   ]
+  #line(length: 100%, stroke: rule-stroke)
 }
