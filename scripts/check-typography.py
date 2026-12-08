@@ -632,10 +632,11 @@ def main():
         offsets = measure_rendered_logo_optical_offsets(Path(sys.argv[2]))
         print(" ".join(f"{offset:.6f}" for offset in offsets))
         return
-    if len(sys.argv) != 7:
+    if len(sys.argv) != 8:
         raise SystemExit(
             "Usage: check-typography.py MANUSCRIPT.pdf CHAPTER-III.pdf "
-            "BOLD-WRAP-FIXTURE.pdf TABLE-FIXTURE.pdf BAD-TABLE-FIXTURE.pdf BAD-LOGO-FIXTURE.pdf"
+            "BOLD-WRAP-FIXTURE.pdf TABLE-FIXTURE.pdf BAD-TABLE-FIXTURE.pdf "
+            "BAD-LOGO-FIXTURE.pdf TEXT-OVERLAP-FIXTURE.pdf"
         )
     manuscript = Path(sys.argv[1])
     chapter_iii = Path(sys.argv[2])
@@ -643,6 +644,7 @@ def main():
     table_fixture = Path(sys.argv[4])
     bad_table_fixture = Path(sys.argv[5])
     bad_logo_fixture = Path(sys.argv[6])
+    text_overlap_fixture = Path(sys.argv[7])
     repo_root = Path(__file__).resolve().parents[1]
     source = repo_root / "manuscript/revised_proposal.typ"
     module = repo_root / "manuscript/typography.typ"
@@ -677,6 +679,11 @@ def main():
         "misaligned rendered cover logo",
         lambda: check_logo_masthead_alignment(bad_logo_fixture),
         "visible logo mark is vertically misaligned",
+    )
+    expect_failure(
+        "overlapping rendered text lines",
+        lambda: check_no_line_collisions(read_pages(text_overlap_fixture)[0], "negative text-overlap fixture"),
+        "overlapping rendered lines",
     )
 
     print(
