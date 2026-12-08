@@ -14,7 +14,7 @@
 
 #import "../research/research-contract.typ": feedstock_scope, independent_variable, primary_outcome, secondary_outcome, independent_variable_label, primary_outcome_label, secondary_outcome_label, input_boundary, no_generator_scope, budget_ceiling, base_case_target, expander_candidate, expander_alternative
 #import "../manuscript/figures/proposed-system-schematic.typ": proposed-system-schematic
-#import "semantic-layout.typ": previous-fibonacci, semantic-object, semantic-container
+#import "semantic-layout.typ": previous-fibonacci, semantic-object, semantic-container, rule-object
 
 #set page(
   width: page-geometry.width,
@@ -95,8 +95,8 @@
 #let small(value) = paragraph-stack(value, type-scale.supporting, palette.faint)
 #let rule() = line(length: 100%, stroke: rule-strokes.primary + muted)
 // Rules occupy explicit stroke-aware blocks with layout clearance on both sides.
-#let rule-element() = block(above: spacing.rule-gap, below: spacing.rule-gap, width: 100%, height: rule-strokes.primary)[#align(center + horizon)[#rule()]]
-#let footer-rule() = block(above: spacing.footer-rule-gap, below: spacing.footer-rule-gap, width: 100%, height: rule-strokes.footer)[#align(center + horizon)[#line(length: 100%, stroke: rule-strokes.footer + muted)]]
+#let rule-element() = rule-object(align(center + horizon)[#rule()], rule-strokes.primary, spacing.rule-gap)
+#let footer-rule() = rule-object(align(center + horizon)[#line(length: 100%, stroke: rule-strokes.footer + muted)], rule-strokes.footer, spacing.footer-rule-gap)
 #let foot(n, speaker) = [
   #footer-rule()
   #grid(
