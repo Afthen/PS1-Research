@@ -96,8 +96,9 @@ def check_page_geometry(pdf: Path) -> None:
             f"defense page must be exactly 16 × 9 in (1152 × 648 pt); got {width:.3f} × {height:.3f} pt")
 
 
-def check_rule_element_gap(image: Image.Image) -> None:
-    # Measure visible glyph-ink clearance to both edges of the full-width rule.
+def check_rule_element_gap(pdf: Path, image: Image.Image) -> None:
+    # Find the actual full-width divider stroke, then measure the nearest text
+    # glyph above and below it. Decorative panel borders are not glyph targets.
     x0, x1 = int(45 * SCALE), int(1107 * SCALE)
     y_start, y_end = int(150 * SCALE), min(image.height, int(1100 * SCALE))
     candidates = []
@@ -108,25 +109,26 @@ def check_rule_element_gap(image: Image.Image) -> None:
             run = run + 1 if active else 0
             longest = max(longest, run)
         if longest >= int((x1 - x0) * 0.75):
-            candidates.append(y)
+            candidates.append((y, longest))
     require(bool(candidates), "slide 2 full-width divider was not found in rendered pixels")
     groups = []
-    for y in candidates:
-        if not groups or y > groups[-1][-1] + 1:
-            groups.append([y])
+    for y, length in candidates:
+        if not groups or y > groups[-1][-1][0] + 1:
+            groups.append([(y, length)])
         else:
-            groups[-1].append(y)
-    rule_group = max(groups, key=len)
-    rule_top, rule_bottom = rule_group[0], rule_group[-1]
-    active_rows = [
-        y for y in range(y_start, y_end)
-        if any(image.getpixel((x, y)) >= INK_THRESHOLD for x in range(x0, x1))
-    ]
-    above = [y for y in active_rows if y < rule_top]
-    below = [y for y in active_rows if y > rule_bottom]
-    require(above and below, "slide 2 divider must have visible content on both sides")
-    upper_gap = (rule_top - max(above) - 1) / SCALE
-    lower_gap = (min(below) - rule_bottom - 1) / SCALE
+            groups[-1].append((y, length))
+    rule_group = max(groups, key=lambda group: (max(item[1] for item in group), len(group)))
+    rule_top, rule_bottom = rule_group[0][0], rule_group[-1][0]
+
+    text_bands = [(line, line_ink_band(image, line)) for line in page_lines(pdf, 2)]
+    above = [(line, band) for line, band in text_bands if band[1] < rule_top]
+    below = [(line, band) for line, band in text_bands if band[0] > rule_bottom]
+    require(above and below, "slide 2 divider must have text glyphs on both sides")
+    above_line, above_band = max(above, key=lambda item: item[1][1])
+    below_line, below_band = min(below, key=lambda item: item[1][0])
+    upper_gap = (rule_top - above_band[1] - 1) / SCALE
+    lower_gap = (below_band[0] - rule_bottom - 1) / SCALE
+    print(f"Divider row band: {rule_top}–{rule_bottom}px; nearest upper glyph={above_line.text!r} {above_band}; lower glyph={below_line.text!r} {below_band}")
     print(f"Divider element: upper visible clearance={upper_gap:.2f} pt; lower visible clearance={lower_gap:.2f} pt")
     require(abs(upper_gap - 13.0) <= 1.5, f"divider upper visible clearance {upper_gap:.2f} pt is not 13 ± 1.5 pt")
     require(abs(lower_gap - 13.0) <= 1.5, f"divider lower visible clearance {lower_gap:.2f} pt is not 13 ± 1.5 pt")
@@ -168,7 +170,7 @@ def main() -> None:
             ["pdftoppm", "-f", "2", "-l", "2", "-png", "-r", str(DPI), str(pdf), slide2_prefix],
             check=True, capture_output=True,
         )
-        check_rule_element_gap(Image.open(f"{slide2_prefix}-02.png").convert("L"))
+        check_rule_element_gap(pdf, Image.open(f"{slide2_prefix}-02.png").convert("L"))
         prefix = str(Path(temp) / "slide")
         subprocess.run(
             ["pdftoppm", "-f", "4", "-l", "5", "-png", "-r", str(DPI), str(pdf), prefix],
