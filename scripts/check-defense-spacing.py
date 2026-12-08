@@ -127,8 +127,9 @@ def main() -> None:
         x_error = abs(arrow_center - stage_center)
         middle = (find(p5, "Mass flow + atomization").y1 + bottom.y0) / 2
         arrow_middle = (down.y0 + down.y1) / 2
-        y_error = abs(arrow_middle - middle)
-        print(f"Down arrow: horizontal error={x_error:.2f} pt; vertical error={y_error:.2f} pt")
+        y_delta = arrow_middle - middle
+        y_error = abs(y_delta)
+        print(f"Down arrow: horizontal error={x_error:.2f} pt; vertical delta={y_delta:.2f} pt (absolute {y_error:.2f} pt)")
         require(x_error <= 2.0, "down arrow is not centered on the right-hand stage column")
         require(y_error <= 3.0, "down arrow is not centered in the vertical inter-stage gap")
 
