@@ -29,7 +29,7 @@
 // Keep equation text at the same nominal 12 pt size as the body font.
 #show math.equation: set text(font: "New Computer Modern Math", size: 12pt)
 #set heading(numbering: none)
-#show figure.where(kind: table): set block(above: 0.75em, breakable: true, below: 2em)
+#show figure.where(kind: table): set block(above: 1em, breakable: true, below: 2em)
 #show heading.where(level: 1): set text(size: 12pt, weight: "bold")
 #show heading.where(level: 2): set text(size: 12pt, weight: "bold")
 #show heading.where(level: 3): set text(size: 12pt, weight: "bold", style: "italic")
@@ -86,7 +86,7 @@
   let data = positional.slice(1)
   assert(calc.rem(data.len(), column-count) == 0, message: "Measured table data cells must form complete rows.")
 
-  set par(leading: 0.5em, spacing: 0.5em, first-line-indent: 0pt)
+  set par(justify: false, leading: 0.5em, spacing: 0.5em, first-line-indent: 0pt)
   let total-of = values => values.fold(values.at(0) * 0, (sum, value) => sum + value)
   let median = values => {
     let sorted = values.sorted()
