@@ -34,7 +34,7 @@
 #show math.equation: set text(font: "New Computer Modern Math", size: body-text-size)
 #set heading(numbering: none)
 #show figure.where(kind: table): set block(above: table-figure-above, breakable: true, below: post-table-gap)
-#show figure.where(kind: image): set block(below: figure-caption-below)
+#show figure.where(kind: image): set block(breakable: false, below: figure-caption-below)
 #show figure.caption: set par(first-line-indent: no-first-line-indent)
 #show heading.where(level: 1): set text(size: body-text-size, weight: "bold")
 #show heading.where(level: 2): set text(size: body-text-size, weight: "bold")
