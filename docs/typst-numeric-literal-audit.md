@@ -8,11 +8,11 @@
 
 | Category | Numeric occurrences |
 |---|---:|
-| Structural or inline layout value | 83 |
-| Semantic/research content | 465 |
-| Permitted fractional track | 45 |
-| Formula, physical, statistical, or regulatory constant | 154 |
-| Named layout/design token | 116 |
+| Structural or inline layout value | 230 |
+| Semantic/research content | 491 |
+| Permitted fractional track | 79 |
+| Formula, physical, statistical, or regulatory constant | 155 |
+| Named layout/design token | 121 |
 | **Total** | **863** |
 
 ## Permitted fractional-track values
@@ -49,6 +49,187 @@ The following inventory records every numeric token on each non-comment source l
 
 | Source | Line | Literal(s) | Classification | Rationale | Source excerpt |
 |---|---:|---|---|---|---|
+| `presentation/defense.typ` | 6 | `13.333in` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `width: 13.333in,` |
+| `presentation/defense.typ` | 7 | `7.5in` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `height: 7.5in,` |
+| `presentation/defense.typ` | 8 | `0.72in, 0.52in` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `margin: (x: 0.72in, y: 0.52in),` |
+| `presentation/defense.typ` | 9 | `000000` | Semantic/research content | Year, identifier, count, measured/reported value, standard number, or other research content—not a layout parameter. | `fill: rgb("#000000"),` |
+| `presentation/defense.typ` | 11 | `14pt` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `#set text(font: "Libertinus Serif", size: 14pt, fill: rgb("#FFFFFF"), lang: "en")` |
+| `presentation/defense.typ` | 12 | `0.92em, 0.25em` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `#set par(leading: 0.92em, spacing: 0.25em)` |
+| `presentation/defense.typ` | 14 | `24pt` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `#show math.equation: set text(size: 24pt)` |
+| `presentation/defense.typ` | 17 | `858585` | Semantic/research content | Year, identifier, count, measured/reported value, standard number, or other research content—not a layout parameter. | `#let muted = rgb("#858585")` |
+| `presentation/defense.typ` | 19 | `9pt` | Named layout/design token | Typography, spacing, or geometry; explicit design value. | `#let kicker(value) = text(size: 9pt, weight: "bold", fill: muted)[#value]` |
+| `presentation/defense.typ` | 20 | `29pt` | Named layout/design token | Typography, spacing, or geometry; explicit design value. | `#let slide-title(value) = text(size: 29pt, weight: "bold", fill: ink)[#value]` |
+| `presentation/defense.typ` | 21 | `16pt` | Named layout/design token | Typography, spacing, or geometry; explicit design value. | `#let card-title(value) = text(size: 16pt, weight: "bold", fill: ink)[#value]` |
+| `presentation/defense.typ` | 22 | `12pt` | Named layout/design token | Typography, spacing, or geometry; explicit design value. | `#let body(value) = text(size: 12pt, fill: ink)[#value]` |
+| `presentation/defense.typ` | 23 | `10pt` | Named layout/design token | Typography, spacing, or geometry; explicit design value. | `#let small(value) = text(size: 10pt, fill: faint)[#value]` |
+| `presentation/defense.typ` | 24 | `1` | Semantic/research content | Year, identifier, count, measured/reported value, standard number, or other research content—not a layout parameter. | `#let rule(weight: 1) = context {` |
+| `presentation/defense.typ` | 26 | `14pt` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `set text(font: "Libertinus Serif", size: 14pt, top-edge: "bounds", bottom-edge: "bounds")` |
+| `presentation/defense.typ` | 30 | `100%` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `line(length: 100%, stroke: stroke-width + muted)` |
+| `presentation/defense.typ` | 33 | `1fr` | Permitted fractional track | Explicitly retained under owner direction; allocation is recorded, not refactored. | `#v(1fr)` |
+| `presentation/defense.typ` | 34 | `0.5` | Semantic/research content | Year, identifier, count, measured/reported value, standard number, or other research content—not a layout parameter. | `#rule(weight: 0.5)` |
+| `presentation/defense.typ` | 35 | `5pt` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `#v(5pt)` |
+| `presentation/defense.typ` | 37 | `1fr` | Permitted fractional track | Explicitly retained under owner direction; allocation is recorded, not refactored. | `columns: (1fr, auto),` |
+| `presentation/defense.typ` | 38 | `12pt` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `gutter: 12pt,` |
+| `presentation/defense.typ` | 39 | `8pt` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `[#text(size: 8pt, fill: muted)[PRESENTER · #speaker]],` |
+| `presentation/defense.typ` | 40 | `8pt, 1, 10, 12` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `[#align(right)[#text(size: 8pt, fill: muted)[PROJECT STUDY 1  ·  10-MINUTE PROPOSAL DEFENSE  ·  #n / 12]]],` |
+| `presentation/defense.typ` | 45 | `12pt` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `#v(12pt)` |
+| `presentation/defense.typ` | 47 | `16pt` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `#v(16pt)` |
+| `presentation/defense.typ` | 51 | `8pt` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `#v(8pt)` |
+| `presentation/defense.typ` | 53 | `7pt` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `#v(7pt)` |
+| `presentation/defense.typ` | 59 | `46pt` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `#v(46pt)` |
+| `presentation/defense.typ` | 60 | `1, 9, 2026` | Semantic/research content | Year, identifier, count, measured/reported value, standard number, or other research content—not a layout parameter. | `#kicker("PROJECT STUDY 1  ·  9 DECEMBER 2026")` |
+| `presentation/defense.typ` | 61 | `27pt` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `#v(27pt)` |
+| `presentation/defense.typ` | 62 | `38pt` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `#text(size: 38pt, weight: "bold", fill: ink)[From waste cooking oil#linebreak()to measured shaft power]` |
+| `presentation/defense.typ` | 63 | `20pt` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `#v(20pt)` |
+| `presentation/defense.typ` | 65 | `18pt` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `#v(18pt)` |
+| `presentation/defense.typ` | 66 | `19pt` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `#text(size: 19pt, fill: ink)[Effect of atomizer-inlet WCO temperature#linebreak()in a proposed boiler–steam-expander system]` |
+| `presentation/defense.typ` | 67 | `30pt` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `#v(30pt)` |
+| `presentation/defense.typ` | 68 | `12pt` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `#text(size: 12pt)[Barotilla  ·  Dangka  ·  Enriquez  ·  Malgapo]` |
+| `presentation/defense.typ` | 70 | `01` | Semantic/research content | Year, identifier, count, measured/reported value, standard number, or other research content—not a layout parameter. | `#foot("01", "IMAN")` |
+| `presentation/defense.typ` | 74 | `01` | Structural or inline layout value | Typst structural index, count, or geometry expression. | `#head("01  /  PROBLEM & ENGINEERING RATIONALE", "The fuel condition affects the whole conversion chain.")` |
+| `presentation/defense.typ` | 76 | `1fr, 1fr, 1fr` | Permitted fractional track | Explicitly retained under owner direction; allocation is recorded, not refactored. | `columns: (1fr, 1fr, 1fr),` |
+| `presentation/defense.typ` | 77 | `20pt` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `gutter: 20pt,` |
+| `presentation/defense.typ` | 88 | `22pt` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `#v(22pt)` |
+| `presentation/defense.typ` | 90 | `18pt` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `#v(18pt)` |
+| `presentation/defense.typ` | 92 | `21pt` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `#text(size: 21pt, weight: "bold")[Does atomizer-inlet WCO temperature change shaft-power performance?]` |
+| `presentation/defense.typ` | 93 | `12pt` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `#v(12pt)` |
+| `presentation/defense.typ` | 96 | `02` | Semantic/research content | Year, identifier, count, measured/reported value, standard number, or other research content—not a layout parameter. | `#foot("02", "IMAN")` |
+| `presentation/defense.typ` | 100 | `02` | Structural or inline layout value | Typst structural index, count, or geometry expression. | `#head("02  /  OBJECTIVES & BOUNDARIES", "A focused question, not a broad fuel comparison.")` |
+| `presentation/defense.typ` | 102 | `1.05fr, 0.95fr` | Permitted fractional track | Explicitly retained under owner direction; allocation is recorded, not refactored. | `columns: (1.05fr, 0.95fr),` |
+| `presentation/defense.typ` | 103 | `26pt` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `gutter: 26pt,` |
+| `presentation/defense.typ` | 106 | `10pt` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `#v(10pt)` |
+| `presentation/defense.typ` | 108 | `10pt` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `#v(10pt)` |
+| `presentation/defense.typ` | 109 | `1` | Semantic/research content | Year, identifier, count, measured/reported value, standard number, or other research content—not a layout parameter. | `#body("1. Characterize one traceable WCO batch.\n2. Compare shaft-power-versus-load maps at three feasible atomizer-inlet temperatures.\n3. Evaluate s` |
+| `presentation/defense.typ` | 110 | `12pt` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `#v(12pt)` |
+| `presentation/defense.typ` | 115 | `10pt` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `#v(10pt)` |
+| `presentation/defense.typ` | 117 | `10pt` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `#v(10pt)` |
+| `presentation/defense.typ` | 119 | `12pt` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `#v(12pt)` |
+| `presentation/defense.typ` | 123 | `16pt` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `#v(16pt)` |
+| `presentation/defense.typ` | 125 | `12pt` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `#v(12pt)` |
+| `presentation/defense.typ` | 126 | `12pt` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `#align(center)[#text(size: 12pt, weight: "bold")[No fabrication, pressure testing or firing before qualified review, applicable approvals, inspection ` |
+| `presentation/defense.typ` | 127 | `03` | Semantic/research content | Year, identifier, count, measured/reported value, standard number, or other research content—not a layout parameter. | `#foot("03", "IMAN")` |
+| `presentation/defense.typ` | 131 | `03` | Structural or inline layout value | Typst structural index, count, or geometry expression. | `#head("03  /  LITERATURE SYNTHESIS", "The building blocks already exist in prior research.")` |
+| `presentation/defense.typ` | 133 | `1fr, 1fr` | Permitted fractional track | Explicitly retained under owner direction; allocation is recorded, not refactored. | `columns: (1fr, 1fr),` |
+| `presentation/defense.typ` | 134 | `22pt` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `gutter: 22pt,` |
+| `presentation/defense.typ` | 137 | `18pt` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `#v(18pt)` |
+| `presentation/defense.typ` | 142 | `18pt` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `#v(18pt)` |
+| `presentation/defense.typ` | 146 | `16pt` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `#v(16pt)` |
+| `presentation/defense.typ` | 148 | `10pt` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `#v(10pt)` |
+| `presentation/defense.typ` | 150 | `04` | Semantic/research content | Year, identifier, count, measured/reported value, standard number, or other research content—not a layout parameter. | `#foot("04", "NEIL")` |
+| `presentation/defense.typ` | 154 | `04` | Structural or inline layout value | Typst structural index, count, or geometry expression. | `#head("04  /  THEORETICAL & CONCEPTUAL LOGIC", "Trace the effect from fuel temperature to shaft output.")` |
+| `presentation/defense.typ` | 156 | `1fr, 1fr, 1fr` | Permitted fractional track | Explicitly retained under owner direction; allocation is recorded, not refactored. | `columns: (1fr, auto, 1fr, auto, 1fr),` |
+| `presentation/defense.typ` | 157 | `10pt` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `gutter: 10pt,` |
+| `presentation/defense.typ` | 159 | `8pt` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `#align(center)[#card-title("WCO temperature") #v(8pt) #small("Measured before atomizer")]` |
+| `presentation/defense.typ` | 161 | `22pt` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `[#align(center)[#text(size: 22pt, weight: "bold")[→]]],` |
+| `presentation/defense.typ` | 163 | `8pt` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `#align(center)[#card-title("Fuel properties") #v(8pt) #small("Viscosity + density")]` |
+| `presentation/defense.typ` | 165 | `22pt` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `[#align(center)[#text(size: 22pt, weight: "bold")[→]]],` |
+| `presentation/defense.typ` | 167 | `8pt` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `#align(center)[#card-title("Delivery + spray") #v(8pt) #small("Mass flow + atomization")]` |
+| `presentation/defense.typ` | 170 | `24pt` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `#align(center)[#text(size: 24pt, weight: "bold")[↓]]` |
+| `presentation/defense.typ` | 172 | `1fr, 1fr, 1fr` | Permitted fractional track | Explicitly retained under owner direction; allocation is recorded, not refactored. | `columns: (1fr, auto, 1fr, auto, 1fr),` |
+| `presentation/defense.typ` | 173 | `10pt` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `gutter: 10pt,` |
+| `presentation/defense.typ` | 175 | `8pt` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `#align(center)[#card-title("Combustion") #v(8pt) #small("Heat release")]` |
+| `presentation/defense.typ` | 177 | `22pt` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `[#align(center)[#text(size: 22pt, weight: "bold")[→]]],` |
+| `presentation/defense.typ` | 179 | `8pt` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `#align(center)[#card-title("Steam generation") #v(8pt) #small("Boiler heat transfer")]` |
+| `presentation/defense.typ` | 181 | `22pt` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `[#align(center)[#text(size: 22pt, weight: "bold")[→]]],` |
+| `presentation/defense.typ` | 183 | `8pt` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `#align(center)[#card-title("Shaft output") #v(8pt) #small("Torque × speed")]` |
+| `presentation/defense.typ` | 186 | `18pt` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `#v(18pt)` |
+| `presentation/defense.typ` | 188 | `12pt` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `#v(12pt)` |
+| `presentation/defense.typ` | 189 | `12pt` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `#align(center)[#text(size: 12pt)[The study tests the system-level response while holding the other declared operating conditions as consistent as prac` |
+| `presentation/defense.typ` | 190 | `05` | Semantic/research content | Year, identifier, count, measured/reported value, standard number, or other research content—not a layout parameter. | `#foot("05", "NEIL")` |
+| `presentation/defense.typ` | 194 | `05` | Structural or inline layout value | Typst structural index, count, or geometry expression. | `#head("05  /  BOUNDED RESEARCH GAP", "The contribution is the controlled measurement.")` |
+| `presentation/defense.typ` | 196 | `1fr, 1fr` | Permitted fractional track | Explicitly retained under owner direction; allocation is recorded, not refactored. | `columns: (1fr, 1fr),` |
+| `presentation/defense.typ` | 197 | `26pt` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `gutter: 26pt,` |
+| `presentation/defense.typ` | 200 | `10pt` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `#v(10pt)` |
+| `presentation/defense.typ` | 205 | `10pt` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `#v(10pt)` |
+| `presentation/defense.typ` | 206 | `21pt` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `#text(size: 21pt, weight: "bold")[Measured raw-WCO atomizer-inlet temperature]` |
+| `presentation/defense.typ` | 207 | `8pt` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `#v(8pt)` |
+| `presentation/defense.typ` | 209 | `8pt` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `#v(8pt)` |
+| `presentation/defense.typ` | 210 | `12pt` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `#text(size: 12pt)[With synchronized all-input energy accounting]` |
+| `presentation/defense.typ` | 213 | `18pt` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `#v(18pt)` |
+| `presentation/defense.typ` | 215 | `12pt` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `#v(12pt)` |
+| `presentation/defense.typ` | 216 | `12pt` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `#align(center)[#text(size: 12pt, weight: "bold")[No claim that the architecture, WCO preheating or individual components are new.]]` |
+| `presentation/defense.typ` | 217 | `7pt` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `#v(7pt)` |
+| `presentation/defense.typ` | 219 | `06` | Semantic/research content | Year, identifier, count, measured/reported value, standard number, or other research content—not a layout parameter. | `#foot("06", "NEIL")` |
+| `presentation/defense.typ` | 223 | `06` | Structural or inline layout value | Typst structural index, count, or geometry expression. | `#head("06  /  PROPOSED SYSTEM", "Follow the energy from the feedstock to the brake.")` |
+| `presentation/defense.typ` | 225 | `1fr, 1fr, 1fr` | Permitted fractional track | Explicitly retained under owner direction; allocation is recorded, not refactored. | `columns: (1fr, 1fr, 1fr),` |
+| `presentation/defense.typ` | 226 | `15pt` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `gutter: 15pt,` |
+| `presentation/defense.typ` | 228 | `01` | Semantic/research content | Year, identifier, count, measured/reported value, standard number, or other research content—not a layout parameter. | `#panel("01", "WCO storage", "One traceable, characterized batch")` |
+| `presentation/defense.typ` | 229 | `15pt` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `#v(15pt)` |
+| `presentation/defense.typ` | 230 | `02` | Semantic/research content | Year, identifier, count, measured/reported value, standard number, or other research content—not a layout parameter. | `#panel("02", "Condition + deliver", "Prepare, heat and meter fuel")` |
+| `presentation/defense.typ` | 233 | `03` | Semantic/research content | Year, identifier, count, measured/reported value, standard number, or other research content—not a layout parameter. | `#panel("03", "Burner + atomizer", "Mix fuel spray with combustion air")` |
+| `presentation/defense.typ` | 234 | `15pt` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `#v(15pt)` |
+| `presentation/defense.typ` | 235 | `04` | Semantic/research content | Year, identifier, count, measured/reported value, standard number, or other research content—not a layout parameter. | `#panel("04", "Boiler", "Transfer heat to water and generate steam")` |
+| `presentation/defense.typ` | 238 | `05` | Formula, physical, statistical, or regulatory constant | Part of a stated calculation, unit conversion, uncertainty rule, or cited regulatory threshold; retain with its stated basis. | `#panel("05", "Steam expander", "Convert steam energy to shaft work")` |
+| `presentation/defense.typ` | 239 | `15pt` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `#v(15pt)` |
+| `presentation/defense.typ` | 240 | `06` | Semantic/research content | Year, identifier, count, measured/reported value, standard number, or other research content—not a layout parameter. | `#panel("06", "Brake / dynamometer", "Apply load and measure mechanical output")` |
+| `presentation/defense.typ` | 243 | `18pt` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `#v(18pt)` |
+| `presentation/defense.typ` | 245 | `14pt` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `#v(14pt)` |
+| `presentation/defense.typ` | 246 | `17pt` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `#align(center)[#text(size: 17pt, weight: "bold")[Fuel chemical energy → heat → steam energy → mechanical shaft output]]` |
+| `presentation/defense.typ` | 247 | `10pt` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `#v(10pt)` |
+| `presentation/defense.typ` | 249 | `07` | Semantic/research content | Year, identifier, count, measured/reported value, standard number, or other research content—not a layout parameter. | `#foot("07", "ERNEST")` |
+| `presentation/defense.typ` | 253 | `07` | Structural or inline layout value | Typst structural index, count, or geometry expression. | `#head("07  /  ENGINEERING BASIS", "Each stage has to match the next stage.")` |
+| `presentation/defense.typ` | 255 | `1fr, 1fr` | Permitted fractional track | Explicitly retained under owner direction; allocation is recorded, not refactored. | `columns: (1fr, 1fr),` |
+| `presentation/defense.typ` | 256 | `24pt` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `gutter: 24pt,` |
+| `presentation/defense.typ` | 259 | `18pt` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `#v(18pt)` |
+| `presentation/defense.typ` | 264 | `18pt` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `#v(18pt)` |
+| `presentation/defense.typ` | 268 | `15pt` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `#v(15pt)` |
+| `presentation/defense.typ` | 270 | `10pt` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `#v(10pt)` |
+| `presentation/defense.typ` | 272 | `08` | Semantic/research content | Year, identifier, count, measured/reported value, standard number, or other research content—not a layout parameter. | `#foot("08", "ERNEST")` |
+| `presentation/defense.typ` | 276 | `08` | Structural or inline layout value | Typst structural index, count, or geometry expression. | `#head("08  /  DIRECT OUTPUT MEASUREMENT", "Measure torque and speed at the shaft.")` |
+| `presentation/defense.typ` | 278 | `12pt` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `#v(12pt)` |
+| `presentation/defense.typ` | 279 | `28pt` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `#text(size: 28pt, weight: "bold")[$P_b = tau omega$]` |
+| `presentation/defense.typ` | 280 | `10pt` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `#v(10pt)` |
+| `presentation/defense.typ` | 281 | `18pt, 2, 60` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `#text(size: 18pt)[$omega = (2 pi N) / 60$]` |
+| `presentation/defense.typ` | 283 | `16pt` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `#v(16pt)` |
+| `presentation/defense.typ` | 285 | `1fr, 1fr, 1fr` | Permitted fractional track | Explicitly retained under owner direction; allocation is recorded, not refactored. | `columns: (1fr, 1fr, 1fr),` |
+| `presentation/defense.typ` | 286 | `18pt` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `gutter: 18pt,` |
+| `presentation/defense.typ` | 297 | `14pt` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `#v(14pt)` |
+| `presentation/defense.typ` | 299 | `10pt` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `#v(10pt)` |
+| `presentation/defense.typ` | 301 | `09` | Semantic/research content | Year, identifier, count, measured/reported value, standard number, or other research content—not a layout parameter. | `#foot("09", "ERNEST")` |
+| `presentation/defense.typ` | 305 | `09` | Structural or inline layout value | Typst structural index, count, or geometry expression. | `#head("09  /  EXPERIMENTAL DESIGN", "Change one factor. Keep the comparison fair.")` |
+| `presentation/defense.typ` | 308 | `8pt` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `#v(8pt)` |
+| `presentation/defense.typ` | 309 | `24pt` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `#text(size: 24pt, weight: "bold")[#independent_variable]` |
+| `presentation/defense.typ` | 311 | `18pt` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `#v(18pt)` |
+| `presentation/defense.typ` | 313 | `1fr, 1fr, 1fr` | Permitted fractional track | Explicitly retained under owner direction; allocation is recorded, not refactored. | `columns: (1fr, 1fr, 1fr),` |
+| `presentation/defense.typ` | 314 | `18pt` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `gutter: 18pt,` |
+| `presentation/defense.typ` | 316 | `26pt, 5pt` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `#align(center)[#text(size: 26pt, weight: "bold")[T1] #v(5pt) #small("Lower feasible level")]` |
+| `presentation/defense.typ` | 319 | `26pt, 5pt` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `#align(center)[#text(size: 26pt, weight: "bold")[T2] #v(5pt) #small("Intermediate level")]` |
+| `presentation/defense.typ` | 322 | `26pt, 5pt` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `#align(center)[#text(size: 26pt, weight: "bold")[T3] #v(5pt) #small("Higher feasible level")]` |
+| `presentation/defense.typ` | 325 | `18pt` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `#v(18pt)` |
+| `presentation/defense.typ` | 327 | `14pt` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `#v(14pt)` |
+| `presentation/defense.typ` | 329 | `1fr, 1fr` | Permitted fractional track | Explicitly retained under owner direction; allocation is recorded, not refactored. | `columns: (1fr, 1fr),` |
+| `presentation/defense.typ` | 330 | `24pt` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `gutter: 24pt,` |
+| `presentation/defense.typ` | 333 | `8pt` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `#v(8pt)` |
+| `presentation/defense.typ` | 338 | `8pt` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `#v(8pt)` |
+| `presentation/defense.typ` | 342 | `10pt` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `#v(10pt)` |
+| `presentation/defense.typ` | 344 | `10` | Semantic/research content | Year, identifier, count, measured/reported value, standard number, or other research content—not a layout parameter. | `#foot("10", "MALGAPO")` |
+| `presentation/defense.typ` | 348 | `10` | Structural or inline layout value | Typst structural index, count, or geometry expression. | `#head("10  /  TEST SEQUENCE & DATA QUALITY", "A valid comparison depends on valid measurements.")` |
+| `presentation/defense.typ` | 350 | `1fr, 1fr` | Permitted fractional track | Explicitly retained under owner direction; allocation is recorded, not refactored. | `columns: (1fr, 1fr),` |
+| `presentation/defense.typ` | 351 | `24pt` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `gutter: 24pt,` |
+| `presentation/defense.typ` | 354 | `9pt` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `#v(9pt)` |
+| `presentation/defense.typ` | 355 | `1` | Semantic/research content | Year, identifier, count, measured/reported value, standard number, or other research content—not a layout parameter. | `#body("1. Characterize and prepare one batch.\n2. Validate the fuel circuit without ignition.\n3. Establish the approved treatment temperature.\n4. Op` |
+| `presentation/defense.typ` | 359 | `9pt` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `#v(9pt)` |
+| `presentation/defense.typ` | 363 | `17pt` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `#v(17pt)` |
+| `presentation/defense.typ` | 365 | `12pt` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `#v(12pt)` |
+| `presentation/defense.typ` | 366 | `12pt` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `#align(center)[#text(size: 12pt, weight: "bold")[Calibration, repeatability, uncertainty and deviations must be documented before interpreting differe` |
+| `presentation/defense.typ` | 367 | `11` | Semantic/research content | Year, identifier, count, measured/reported value, standard number, or other research content—not a layout parameter. | `#foot("11", "MALGAPO")` |
+| `presentation/defense.typ` | 371 | `11` | Structural or inline layout value | Typst structural index, count, or geometry expression. | `#head("11  /  PERFORMANCE EVALUATION", "Count every input once. Compare synchronized output.")` |
+| `presentation/defense.typ` | 373 | `24pt, 100%` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `#text(size: 24pt, weight: "bold")[$eta_"sys" = P_b / dot(E)_"in" times 100%$]` |
+| `presentation/defense.typ` | 374 | `10pt` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `#v(10pt)` |
+| `presentation/defense.typ` | 375 | `12pt` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `#text(size: 12pt)[Fuel energy + auxiliary electrical real power + external thermal input]` |
+| `presentation/defense.typ` | 377 | `18pt` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `#v(18pt)` |
+| `presentation/defense.typ` | 379 | `1fr, 1fr` | Permitted fractional track | Explicitly retained under owner direction; allocation is recorded, not refactored. | `columns: (1fr, 1fr),` |
+| `presentation/defense.typ` | 380 | `24pt` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `gutter: 24pt,` |
+| `presentation/defense.typ` | 383 | `7pt` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `#v(7pt)` |
+| `presentation/defense.typ` | 385 | `8pt` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `#v(8pt)` |
+| `presentation/defense.typ` | 390 | `7pt` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `#v(7pt)` |
+| `presentation/defense.typ` | 392 | `8pt` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `#v(8pt)` |
+| `presentation/defense.typ` | 396 | `14pt` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `#v(14pt)` |
+| `presentation/defense.typ` | 398 | `10pt` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `#v(10pt)` |
+| `presentation/defense.typ` | 399 | `15pt` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `#align(center)[#text(size: 15pt, weight: "bold")[One characterized batch · one controlled temperature variable · measured mechanical output]]` |
+| `presentation/defense.typ` | 400 | `7pt` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `#v(7pt)` |
+| `presentation/defense.typ` | 401 | `16pt` | Structural or inline layout value | Typography, spacing, or geometry; explicit design value. | `#align(center)[#text(size: 16pt, weight: "bold")[Thank you. We welcome your questions.]]` |
+| `presentation/defense.typ` | 402 | `12` | Semantic/research content | Year, identifier, count, measured/reported value, standard number, or other research content—not a layout parameter. | `#foot("12", "MALGAPO")` |
 | `manuscript/revised_proposal.typ` | 32 | `1` | Structural or inline layout value | Typst structural index, count, or geometry expression. | `#show heading.where(level: 1): set block(above: heading-block-above, below: chapter-heading-block-below)` |
 | `manuscript/revised_proposal.typ` | 39 | `1` | Structural or inline layout value | Typst structural index, count, or geometry expression. | `#show heading.where(level: 1): set text(size: body-text-size, weight: "bold")` |
 | `manuscript/revised_proposal.typ` | 40 | `2` | Structural or inline layout value | Typst structural index, count, or geometry expression. | `#show heading.where(level: 2): set text(size: body-text-size, weight: "bold")` |
