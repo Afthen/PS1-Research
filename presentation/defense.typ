@@ -60,7 +60,7 @@
 #set par(leading: spacing.line, spacing: spacing.zero)
 // Typst block above/below spacing collapses between adjacent blocks by maximum.
 // This is the shared composition rule: neighboring margins never add together.
-#let previous-fibonacci(size) = if size == 89pt { 55pt } else if size == 55pt { 34pt } else if size == 34pt { 21pt } else if size == 21pt { 13pt } else if size == 13pt { 8pt } else { 5pt }
+#let previous-fibonacci(size) = if size == 89pt { 55pt } else if size == 55pt { 34pt } else if size == 34pt { 21pt } else if size == 21pt { 13pt } else if size == 13pt { 8pt } else { panic("No preceding Fibonacci spacing is defined for this text size.") }
 #let semantic-object(content, size) = block(
   above: previous-fibonacci(size),
   below: previous-fibonacci(size),
@@ -309,24 +309,26 @@
 #slide("05  /  BOUNDED RESEARCH GAP", "The contribution is the controlled measurement.", [
 #two-col(
   [
-    #kicker("ALREADY COVERED")
-    
+    #kicker("ESTABLISHED FOUNDATIONS")
+    #card-title("Prior work covers the components")
     #body("WCO preheating\nAtomization and spray\nWaste-oil combustion\nBoiler and steam systems\nExternal-combustion power concepts")
   ],
   [
-    #kicker("WHAT THIS STUDY WILL TEST")
-    
-    #semantic-object(text(size: type-scale.card-title, weight: "bold")[Measured raw-WCO atomizer-inlet temperature], type-scale.card-title)
-    
+    #kicker("WHAT THIS STUDY MEASURES")
+    #card-title("Measured raw-WCO atomizer-inlet temperature")
     #body("↓\nDirect shaft-power-versus-load response")
-    
-    #semantic-object(text(size: type-scale.supporting)[With synchronized all-input energy accounting], type-scale.supporting)
+    #small("With synchronized all-input energy accounting")
   ],
 )
 #rule-element()
-#align(center)[#semantic-object(text(size: type-scale.supporting, weight: "bold")[No claim that the architecture, WCO preheating or individual components are new.], type-scale.supporting)]
-
-#align(center)[#small("Contribution is limited to one characterized batch, the selected apparatus and the tested safe operating range.")]
+#two-col(
+  [
+    #small("No claim that the architecture, WCO preheating or individual components are new.")
+  ],
+  [
+    #small("Contribution is limited to one characterized batch, the selected apparatus and the tested safe operating range.")
+  ],
+)
 ], "06", "NEIL")
 #pagebreak()
 
