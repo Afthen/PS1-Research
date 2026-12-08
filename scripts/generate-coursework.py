@@ -181,14 +181,14 @@ def render_activity2(cover_blocks: list[tuple[str, str]]) -> str:
         raise SystemExit(f"Activity 2 manuscript roster does not contain the three owner-specified members: {members}.")
     lines = [
         "#align(center)[",
-        '  #text(size: body-text-size, weight: "bold")[ACTIVITY 2 — LEADER AND MEMBERS]',
-        "  #v(coursework-title-gap)",
+        '  #text(size: 12pt, weight: "bold")[ACTIVITY 2 — LEADER AND MEMBERS]',
+        "  #v(12pt)",
         '  #text(weight: "bold")[Project Title] #linebreak()',
         f"  {typst_text(' '.join(title.split()))}",
-        "  #v(coursework-section-gap)",
+        "  #v(14pt)",
         '  #text(weight: "bold")[Leader] #linebreak()',
         f"  {typst_text(leader)}",
-        "  #v(coursework-member-gap)",
+        "  #v(10pt)",
         '  #text(weight: "bold")[Members] #linebreak()',
     ]
     lines.extend(f"  {typst_text(name)} #linebreak()" for name in members)
@@ -212,7 +212,7 @@ def render_activity3(template_path: Path, facts: dict[str, str]) -> str:
         if not match:
             raise SystemExit(f"Activity 3 answer {index} is missing its expected numbered prefix.")
         answers.append(typst_text(" ".join(match.group(1).split())))
-    lines = ['#text(size: body-text-size, weight: "bold")[ACTIVITY 3 — ANSWERS]', "#v(coursework-answer-gap)"]
+    lines = ['#text(size: 12pt, weight: "bold")[ACTIVITY 3 — ANSWERS]', "#v(8pt)"]
     lines.extend(f"+ {answer}" for answer in answers)
     return "\n".join(lines) + "\n"
 
@@ -240,7 +240,7 @@ def render_schedule(schedule_path: Path) -> str:
             raise SystemExit(f"Task weeks must be an inclusive range within Week 1–Week 4: {item}")
         covered_weeks.update(range(start, end + 1))
         week_cells = [
-            '#rect(width: 100%, height: bar-height, fill: rgb("#333333"), radius: bar-radius)' if start <= week <= end else ""
+            '#rect(width: 100%, height: 7pt, fill: rgb("#333333"), radius: 2pt)' if start <= week <= end else ""
             for week in range(1, 5)
         ]
         cells = [typst_cell(title)] + week_cells + [typst_cell(deliverable)]
@@ -255,15 +255,19 @@ def render_schedule(schedule_path: Path) -> str:
 
 
 def validate_coursework_text_sizes(paths: list[Path]) -> None:
-    """Require generated coursework to inherit typography from the shared module."""
+    """Reject explicit non-12 pt text sizes in generated classroom Typst sources.
+
+    Mathematical script sizing is intrinsic to the math font and is not an
+    explicit document text-size override; embedded vector artwork is audited
+    separately at the rendered-PDF stage.
+    """
     for path in paths:
         source = path.read_text(encoding="utf-8")
-        if '#import "/manuscript/typography.typ": *' not in source:
-            raise SystemExit(f"{path.name} does not import the shared Typst typography contract.")
-        declared = sorted(set(re.findall(r"\bsize\s*:\s*([0-9]+(?:\.[0-9]+)?pt)\b", source)))
-        if declared:
+        declared = set(re.findall(r"\bsize\s*:\s*([0-9]+(?:\.[0-9]+)?pt)\b", source))
+        unexpected = sorted(declared - {"12pt"})
+        if unexpected:
             raise SystemExit(
-                f"{path.name} declares literal font sizes {declared}; use shared body-text-size or a named exception token."
+                f"{path.name} declares nonstandard coursework text sizes: {unexpected}; expected 12pt only."
             )
 
 
@@ -282,6 +286,11 @@ def main() -> None:
         return
 
     source = args.source.read_text(encoding="utf-8")
+    helper_start = unique_index(source, "#let measured-table(", "shared measured-table helper")
+    helper_end = unique_index(source, "#set list(", "post-helper list configuration")
+    helper_definition = source[helper_start:helper_end].strip()
+
+
     chapter_i = unique_index(source, "#align(center)[#heading(level: 1, numbering: none)[CHAPTER I:", "Chapter I")
     chapter_ii = unique_index(source, "#align(center)[#heading(level: 1, numbering: none)[CHAPTER II:", "Chapter II")
     chapter_iii = unique_index(source, "#align(center)[#heading(level: 1, numbering: none)[CHAPTER III:", "Chapter III")
@@ -324,54 +333,46 @@ def main() -> None:
         raise SystemExit("Activity 4 combined extract crossed beyond the three requested sections.")
     chunks["activity-4-frameworks"] = frameworks.replace("[*Controlled feedstock and operating conditions*]", "[*Controlled conditions*]")
     chunks["activity-4-frameworks"] = chunks["activity-4-frameworks"].replace("[*System response / dependent variables*]", "[*Measured responses*]")
-    chunks["activity-4-frameworks"] = chunks["activity-4-frameworks"].replace("\n#table(", "\n#v(section-table-gap)\n#table(")
+    chunks["activity-4-frameworks"] = chunks["activity-4-frameworks"].replace("\n#table(", "\n#v(0.5em)\n#table(")
 
     args.output_dir.mkdir(parents=True, exist_ok=True)
     for stale_source in args.output_dir.glob("*.typ"):
         stale_source.unlink()
 
-    preamble = '''// Generated source-linked classroom document layout.
-#import "/manuscript/typography.typ": *
+    preamble = '''// Generated classroom document layout.
 #import "../../research/research-contract.typ": *
 #set page(
   paper: "a4",
-  margin: page-margin,
+  margin: 18mm,
   numbering: "1",
-  footer: context align(center)[#text(size: body-text-size)[Page #counter(page).display("1")]],
+  footer: context align(center)[#text(size: 12pt)[Page #counter(page).display("1")]],
 )
-#set text(font: "Arial", size: body-text-size, lang: "en", hyphenate: false, top-edge: "ascender", bottom-edge: "descender")
-#set par(justify: true, leading: body-leading, spacing: body-paragraph-spacing, first-line-indent: (amount: body-first-line-indent, all: true))
-#show math.equation: set text(font: "New Computer Modern Math", size: body-text-size)
+#set text(font: "Arial", size: 12pt, lang: "en", hyphenate: false, top-edge: "ascender", bottom-edge: "descender")
+#show math.equation: set text(font: "New Computer Modern Math", size: 12pt)
 #show math.frac: it => math.display(it)
-#show heading: set par(first-line-indent: no-first-line-indent)
-#show heading: set block(above: heading-block-above, below: heading-block-below)
-#show heading.where(level: 1): set block(above: heading-block-above, below: chapter-heading-block-below)
+#set par(justify: false, leading: 0.12em, spacing: 0.45em, first-line-indent: 1em)
 #set heading(numbering: none)
-#show figure.where(kind: table): set block(above: table-figure-above, breakable: true, below: post-table-gap)
-#show figure.where(kind: image): set block(below: figure-caption-below)
-#show figure.caption: set par(first-line-indent: no-first-line-indent)
-#show heading.where(level: 1): set text(size: body-text-size, weight: "bold")
-#show heading.where(level: 2): set text(size: body-text-size, weight: "bold")
-#show heading.where(level: 3): set text(size: body-text-size, weight: "bold", style: "italic")
-#set table(stroke: none, column-gutter: table-default-column-gutter, row-gutter: table-default-row-gutter, inset: (x: no-table-cell-inset, y: no-table-cell-inset), align: left)
+#show heading.where(level: 1): set text(size: 12pt, weight: "bold")
+#show heading.where(level: 2): set text(size: 12pt, weight: "bold")
+#show heading.where(level: 3): set text(size: 12pt, weight: "bold", style: "italic")
+#set table(stroke: none, column-gutter: 1em, row-gutter: 1em, inset: (x: 2pt, y: 1pt), align: left)
 #set table.cell(breakable: false)
-#set list(marker: "–", indent: list-indent, body-indent: list-body-indent)
-#set enum(numbering: "1.", indent: list-indent, body-indent: list-body-indent)
+#set list(marker: "–", indent: 1.2em, body-indent: 0.45em)
+#set enum(numbering: "1.")
 '''
-    cover_start_marker = "// BEGIN COURSEWORK COVER EXTRACTION"
-    cover_end_marker = "// END COURSEWORK COVER EXTRACTION"
-    if source.count(cover_start_marker) != 1 or source.count(cover_end_marker) != 1:
-        raise SystemExit("The manuscript must delimit its coursework-extractable cover with one pair of semantic markers.")
-    cover_start = source.find(cover_start_marker)
-    cover_end = source.find(cover_end_marker, cover_start + len(cover_start_marker))
-    if cover_start < 0 or cover_end < 0:
-        raise SystemExit("The manuscript coursework cover markers are missing or out of order.")
-    cover_source = source[cover_start + len(cover_start_marker):cover_end]
+    cover_match = re.search(r"#align\(center\)\[\s*#v\(18mm\)", source[:chapter_i])
+    cover_start = cover_match.start() if cover_match else -1
+    if cover_start < 0 or cover_start >= chapter_i:
+        raise SystemExit("Could not locate the manuscript cover before Chapter I.")
+    cover_break = source.find("#pagebreak()", cover_start)
+    if cover_break < 0:
+        raise SystemExit("The manuscript cover page has no terminating page break.")
+    cover_source = source[cover_start:cover_break]
     cover_blocks = re.findall(r"#text\(([^)]*)\)\[([\s\S]*?)\]", cover_source)
     # The title now lives in a paragraph block so Typst applies proper wrapped-line
     # metrics. Extract it as the same semantic title record used by Activity 2.
     title_block_start = cover_source.find("#block(width: 100%)[")
-    title_style = '#set text(size: body-text-size, weight: "bold", hyphenate: false)'
+    title_style = '#set text(size: 12pt, weight: "bold", hyphenate: false)'
     title_style_end = cover_source.find(title_style, title_block_start)
     paragraph_style_start = cover_source.find("#set par(", title_style_end)
     paragraph_style_end = cover_source.find(")", paragraph_style_start)
@@ -383,9 +384,11 @@ def main() -> None:
     if len(cover_blocks) < 10:
         raise SystemExit(f"Manuscript cover extraction found only {len(cover_blocks)} text blocks.")
 
-    chapter_preamble = preamble + '\n#import "/manuscript/figures/proposed-system-schematic.typ": proposed-system-schematic\n'
-    section_preamble = preamble
-    activity_preamble = preamble
+    chapter_preamble = preamble.replace("margin: 18mm", "margin: 20mm").replace("leading: 0.12em, spacing: 0.45em", "leading: 0.15em, spacing: 0.65em")
+    chapter_preamble += "\n#show figure.where(kind: table): set block(breakable: true)\n"
+    chapter_preamble += '\n#import "/manuscript/figures/proposed-system-schematic.typ": proposed-system-schematic\n'
+    section_preamble = preamble.replace("margin: 18mm", "margin: 15mm").replace("leading: 0.12em, spacing: 0.45em", "leading: 0.1em, spacing: 0.35em")
+    activity_preamble = preamble.replace("margin: 18mm", "margin: 20mm")
 
     facts = contract_values(args.research_contract)
     task_rows = render_schedule(args.schedule)
@@ -402,7 +405,7 @@ def main() -> None:
         activity_preamble + render_activity3(args.activity3_template, facts), encoding="utf-8"
     )
     (args.output_dir / "activity-4-frameworks.typ").write_text(
-        section_preamble + "\n" + chunks["activity-4-frameworks"] + "\n",
+        section_preamble + helper_definition + "\n\n" + chunks["activity-4-frameworks"] + "\n",
         encoding="utf-8",
     )
 
@@ -415,8 +418,23 @@ def main() -> None:
                 "proposed-system-schematic(),",
                 "proposed-system-schematic(compact: true),",
             )
-        body = chunk
-        (args.output_dir / f"{name}.typ").write_text(chapter_preamble + "\n" + body, encoding="utf-8")
+        body = f'''#context {{
+  let small_o_width = measure(text()[o]).width
+  let small_o_height = measure({{ set text(top-edge: "bounds", bottom-edge: "bounds"); [o] }}).height
+  let capital_o_height = measure({{ set text(top-edge: "bounds", bottom-edge: "bounds"); [O] }}).height
+  let regular_ascender = measure({{ set text(weight: "regular", top-edge: "ascender", bottom-edge: "baseline"); [H] }}).height
+  let regular_descender = measure({{ set text(weight: "regular", top-edge: "baseline", bottom-edge: "descender"); [g] }}).height
+  assert(small_o_width > 0pt and small_o_height > 0pt and capital_o_height > small_o_height,
+    message: "Measured chapter optical metrics must be positive and correctly ordered.")
+  assert(regular_ascender > 0pt and regular_descender > 0pt,
+    message: "Measured chapter font line edges must be positive.")
+  set text(spacing: small_o_width, top-edge: regular_ascender, bottom-edge: -regular_descender)
+  set par(justify: false, leading: small_o_height, spacing: capital_o_height, first-line-indent: 1.15em)
+  [
+{chunk}
+  ]
+}}'''
+        (args.output_dir / f"{name}.typ").write_text(chapter_preamble + helper_definition + "\n\n" + body, encoding="utf-8")
 
     expected_typst = {
         "activity-1-gantt", "activity-2-leader-members", "activity-3-answers",
