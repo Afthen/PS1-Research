@@ -118,39 +118,36 @@ def matching_line_size(pdf: Path, page_number: int, prefix: str) -> float:
 
 
 def math_lines(pdf: Path, page_number: int) -> list[tuple[Line, float]]:
-    lines = page_lines(pdf, page_number)
-    spans = pdf_page_spans(pdf, page_number)
-    raw = []
-    for line in lines:
-        matching = [
-            round(span["size"], 1)
-            for _, span in spans
-            if "math" in span.get("font", "").casefold()
-            and min(span["bbox"][2], line.x1) - max(span["bbox"][0], line.x0) > 0.5
-            and min(span["bbox"][3], line.y1) - max(span["bbox"][1], line.y0) > 0.25
-        ]
-        if matching:
-            raw.append((line, max(matching)))
-    raw.sort(key=lambda item: item[0].y0)
-
-    # A stacked fraction can be extracted as separate PDF lines; merge overlapping boxes.
-    clusters: list[tuple[Line, float]] = []
-    for line, size in raw:
-        if clusters and line.y0 <= clusters[-1][0].y1 + 0.5:
-            previous, previous_size = clusters[-1]
-            clusters[-1] = (
+    # Display equations are separate Typst layout blocks. A stacked fraction may
+    # contain several PDF text lines, so group math spans by PDF block—not by
+    # overlapping glyph boxes, which can incorrectly merge adjacent equations.
+    with fitz.open(pdf) as document:
+        page = document[page_number - 1]
+        result = []
+        for block in page.get_text("dict")["blocks"]:
+            if "lines" not in block:
+                continue
+            spans = [
+                span
+                for line in block["lines"]
+                for span in line["spans"]
+                if "math" in span.get("font", "").casefold()
+                and span.get("text", "").strip()
+            ]
+            if not spans:
+                continue
+            boxes = [span["bbox"] for span in spans]
+            result.append((
                 Line(
-                    f"{previous.text} {line.text}",
-                    min(previous.x0, line.x0),
-                    min(previous.y0, line.y0),
-                    max(previous.x1, line.x1),
-                    max(previous.y1, line.y1),
+                    " ".join(span.get("text", "").strip() for span in spans),
+                    min(box[0] for box in boxes),
+                    min(box[1] for box in boxes),
+                    max(box[2] for box in boxes),
+                    max(box[3] for box in boxes),
                 ),
-                max(previous_size, size),
-            )
-        else:
-            clusters.append((line, size))
-    return clusters
+                max(round(span["size"], 1) for span in spans),
+            ))
+        return sorted(result, key=lambda item: item[0].y0)
 
 
 def check_math_size_matches_connected_text(pdf: Path) -> None:
