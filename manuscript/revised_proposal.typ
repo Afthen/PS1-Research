@@ -121,15 +121,19 @@
     // Four equal-height line boxes guarantee a fixed four-line masthead.
     // Disable smart quotes to preserve the supplied punctuation.
     set smartquote(enabled: false)
-    let school-masthead = grid(
-      columns: 1,
-      rows: (14pt, 14pt, 14pt, 14pt),
-      gutter: 0pt,
+    let masthead-line = body => box(
+      width: 100%,
+      height: 14pt,
       align: center,
-      [#text(size: 10pt, weight: "bold")[REPUBLIC OF THE PHILIPPINES]],
-      [#text(size: 10pt, weight: "bold")[EULOGIO "AMANG" RODRIGUEZ INSTITUTE OF SCIENCE AND TECHNOLOGY]],
-      [#text(size: 10pt, weight: "bold")[Nagtahan, Sampaloc, Manila 1008]],
-      [#text(size: 10pt, weight: "bold")[COLLEGE OF ENGINEERING]],
+      body,
+    )
+    let school-masthead = stack(
+      dir: ttb,
+      spacing: 0pt,
+      masthead-line([#text(size: 10pt, weight: "bold")[REPUBLIC OF THE PHILIPPINES]]),
+      masthead-line([#text("EULOGIO \\u{22}AMANG\\u{22} RODRIGUEZ INSTITUTE OF SCIENCE AND TECHNOLOGY", size: 10pt, weight: "bold")]),
+      masthead-line([#text(size: 10pt, weight: "regular")[Nagtahan, Sampaloc, Manila 1008]]),
+      masthead-line([#text(size: 10pt, weight: "bold")[COLLEGE OF ENGINEERING]]),
     )
     let masthead-height = measure(school-masthead).height
     table(
