@@ -393,7 +393,6 @@ def main() -> None:
         "leading: section-leading, spacing: section-spacing",
     )
     activity_preamble = preamble.replace("margin: coursework-page-margin", "margin: chapter-page-margin")
-    activity_preamble = preamble.replace("margin: coursework-page-margin", "margin: chapter-page-margin")
 
     facts = contract_values(args.research_contract)
     task_rows = render_schedule(args.schedule)
