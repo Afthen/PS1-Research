@@ -48,7 +48,6 @@
 // Equation font and size are set by equation-object from its connected text role.
 #let spacing = (
   // Direct Typst layout distances; these are not visible-glyph targets.
-  zero: 0pt,
   standard: 13pt,
   columns: 13pt,
   flow: 13pt,
@@ -56,16 +55,13 @@
   rule-gap: 13pt,
   flow-turn-row-height: 39pt,
 )
-#set par(spacing: spacing.zero)
 // Text-to-text rhythm uses two Fibonacci steps backward; element margins remain one step.
 #let centered-object(content, size) = semantic-text-object(block(width: 100%)[
   #set align(center)
-  #set par(spacing: spacing.zero)
   #content
 ], size)
 #let equation-object(content, size, weight: "regular") = semantic-object(block(width: 100%)[
   #set align(center)
-  #set par(spacing: spacing.zero)
   #show math.equation: set text(font: "New Computer Modern Math", size: size, weight: weight)
   #content
 ], size)
@@ -73,20 +69,16 @@
 #let muted = palette.muted
 #let faint = palette.faint
 #let kicker(value) = semantic-text-object(block(width: 100%)[
-  #set par(spacing: spacing.zero)
   #text(size: type-scale.kicker, weight: "bold", fill: palette.muted)[#value]
 ], type-scale.kicker)
 #let slide-title(value) = semantic-text-object(block(width: 100%)[
-  #set par(spacing: spacing.zero)
   #text(size: type-scale.title, weight: "bold", fill: ink)[#value]
 ], type-scale.title)
 #let hero-line(value) = semantic-text-object(block(width: 100%)[
-  #set par(spacing: spacing.zero)
   #set align(center)
   #text(size: type-scale.hero, weight: "bold", fill: ink)[#value]
 ], type-scale.hero)
 #let card-title(value) = semantic-text-object(block(width: 100%)[
-  #set par(spacing: spacing.zero)
   #text(size: type-scale.card-title, weight: "bold", fill: ink)[#value]
 ], type-scale.card-title)
 #let paragraph-stack(value, size, color) = {
@@ -96,7 +88,6 @@
   for paragraph in paragraphs {
     semantic-text-object(
       block(width: 100%)[
-        #set par(spacing: spacing.zero)
         #text(size: size, fill: color)[#paragraph]
       ],
       size,
