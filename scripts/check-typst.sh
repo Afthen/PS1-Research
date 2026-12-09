@@ -9,7 +9,7 @@ mapfile -d '' sources < <(
   find "$repo_root" -type f -name '*.typ' -not -path '*/.git/*' -print0 | sort -z
 )
 
-if ( ${#sources[@]} == 0 ); then
+if (( ${#sources[@]} == 0 )); then
   echo "No Typst sources found; nothing to compile."
   exit 0
 fi
