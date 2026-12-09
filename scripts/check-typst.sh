@@ -12,6 +12,7 @@
 # Centered semantic objects use an explicit alignment box, not paragraph-local alignment state.
 # Centered labels receive a full-width box so their PDF bounds identify their grid-cell centers.
 # The audit is synchronized with the final centered-text helper line positions.
+# Tuple inventory rationale must match the audit generator verbatim.
 # Numeric audit line references are regenerated from the current centered-object source.
 set -euo pipefail
 
