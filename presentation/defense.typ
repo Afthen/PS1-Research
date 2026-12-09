@@ -186,6 +186,7 @@
   grid(
     columns: (1fr, spacing.flow-arrow-track, 1fr, spacing.flow-arrow-track, 1fr),
     gutter: spacing.flow,
+    width: 100%,
     left,
     left-arrow,
     middle,
