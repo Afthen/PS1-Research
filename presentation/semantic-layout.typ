@@ -16,10 +16,17 @@
   panic("No two-step-back Fibonacci text spacing is defined for this text size.")
 }
 
-#let semantic-text-object(content, size) = par(
-  spacing: two-back-fibonacci(size),
-  content,
-)
+#let semantic-text-object(content, size) = {
+  // Force a real paragraph boundary around each block so Typst applies
+  // block margins between semantic text objects, not as internal line leading.
+  parbreak()
+  block(
+    above: two-back-fibonacci(size),
+    below: two-back-fibonacci(size),
+    width: 100%,
+  )[#content]
+  parbreak()
+}
 
 #let semantic-object(content, size) = block(
   above: previous-fibonacci(size),
