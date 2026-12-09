@@ -10,6 +10,7 @@
 # The turn arrow uses the same three stage columns and equivalent inter-stage pitch.
 # Semantic text objects force paragraph boundaries before native block margins are applied.
 # The numeric inventory tracks the final semantic-layout helper definition.
+# Slide and title layouts align the entire content block as one group to prevent child overlap.
 # PDF regression diagnostics print the exact stage and arrow bounding boxes.
 # Centered semantic objects use an explicit alignment box, not paragraph-local alignment state.
 # Centered labels receive a full-width box so their PDF bounds identify their grid-cell centers.
