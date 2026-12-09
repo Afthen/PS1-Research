@@ -18,12 +18,16 @@
 
 #let semantic-stack-spacing = 0pt
 
-#let semantic-text-object(content, size) = stack(
-  dir: ttb,
-  spacing: semantic-stack-spacing,
-  block[#set par(leading: size); #content],
-  v(two-back-fibonacci(size), weak: true),
-)
+#let semantic-text-object(content, size) = {
+  set par(leading: size, spacing: two-back-fibonacci(size))
+  content
+}
+
+#let semantic-flow(content) = block[
+  for child in content.children {
+    child
+  }
+]
 
 #let semantic-object(content, size) = block(
   above: previous-fibonacci(size),
