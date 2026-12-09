@@ -1,19 +1,19 @@
 // Twelve-slide, 10:00 four-member Project Study 1 proposal-defense deck.
 // Four uninterrupted speaker blocks; 2:30 per member. Q&A follows the prepared talk.
 // Reusable page-frame and rule primitives; slide-specific rhythm remains in semantic tokens.
-llet page-geometry = (
+#let page-geometry = (
   width: 16in,
   height: 9in,
   margin-x: 0.62in,
   margin-y: 0.42in,
 )
-llet rule-strokes = (
+#let rule-strokes = (
   primary: 0.8pt,
   footer: 0.45pt,
 )
 
-limport "../research/research-contract.typ": feedstock_scope, independent_variable, primary_outcome, secondary_outcome, independent_variable_label, primary_outcome_label, secondary_outcome_label, input_boundary, no_generator_scope, budget_ceiling, base_case_target, expander_candidate, expander_alternative
-limport "../manuscript/figures/proposed-system-schematic.typ": proposed-system-schematic
+#import "../research/research-contract.typ": feedstock_scope, independent_variable, primary_outcome, secondary_outcome, independent_variable_label, primary_outcome_label, secondary_outcome_label, input_boundary, no_generator_scope, budget_ceiling, base_case_target, expander_candidate, expander_alternative
+#import "../manuscript/figures/proposed-system-schematic.typ": proposed-system-schematic
 #import "semantic-layout.typ": fibonacci-roles, previous-fibonacci, two-back-fibonacci, semantic-text-object, semantic-object, semantic-container, rule-object
 
 #set page(
@@ -59,11 +59,14 @@ limport "../manuscript/figures/proposed-system-schematic.typ": proposed-system-s
 )
 #set par(leading: spacing.line, spacing: spacing.zero)
 // Text-to-text rhythm uses two Fibonacci steps backward; element margins remain one step.
-#let centered-object(content, size) = semantic-text-object(align(center)[
+#let centered-object(content, size) = semantic-text-object(block(width: 100%)[
+  #set align(center)
   #set par(leading: size, spacing: spacing.zero)
   #content
 ], size)
-#let equation-object(content, size, weight: "regular") = semantic-object(align(center)[
+#let equation-object(content, size, weight: "regular") = semantic-object(block(width: 100%)[
+  #set align(center)
+  #set par(leading: size, spacing: spacing.zero)
   #show math.equation: set text(font: "New Computer Modern Math", size: size, weight: weight)
   #content
 ], size)
@@ -80,7 +83,8 @@ limport "../manuscript/figures/proposed-system-schematic.typ": proposed-system-s
 ], type-scale.title)
 #let hero-line(value) = semantic-text-object(block(width: 100%)[
   #set par(leading: type-scale.hero, spacing: spacing.zero)
-  #align(center)[#text(size: type-scale.hero, weight: "bold", fill: ink)[#value]]
+  #set align(center)
+  #text(size: type-scale.hero, weight: "bold", fill: ink)[#value]
 ], type-scale.hero)
 #let card-title(value) = semantic-text-object(block(width: 100%)[
   #set par(leading: type-scale.card-title, spacing: spacing.zero)
