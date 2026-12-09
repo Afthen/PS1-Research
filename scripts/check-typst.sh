@@ -8,6 +8,7 @@
 # The flow grid uses native available width; no unsupported width argument is passed to grid.
 # This commit carries the exact generated numeric audit for the current flow-box geometry.
 # The turn arrow uses the same three stage columns and equivalent inter-stage pitch.
+# Semantic text objects force paragraph boundaries before native block margins are applied.
 # PDF regression diagnostics print the exact stage and arrow bounding boxes.
 # Centered semantic objects use an explicit alignment box, not paragraph-local alignment state.
 # Centered labels receive a full-width box so their PDF bounds identify their grid-cell centers.
