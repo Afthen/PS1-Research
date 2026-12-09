@@ -28,13 +28,11 @@
 #let semantic-object(content, size) = block(
   above: previous-fibonacci(size),
   below: previous-fibonacci(size),
-  width: 100%,
 )[#content]
 
 #let semantic-container(content, first-size, last-size) = block(
   above: previous-fibonacci(first-size),
   below: previous-fibonacci(last-size),
-  width: 100%,
 )[#content]
 
 
@@ -42,6 +40,4 @@
 #let rule-object(content, stroke-height, above-gap, below-gap) = block(
   above: above-gap,
   below: below-gap,
-  width: 100%,
-  height: stroke-height,
-)[#content]
+)[#box(width: 100%, height: stroke-height)[#content]]
