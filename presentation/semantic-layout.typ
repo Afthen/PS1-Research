@@ -16,11 +16,10 @@
   panic("No two-step-back Fibonacci text spacing is defined for this text size.")
 }
 
-#let semantic-text-object(content, size) = block(
-  above: two-back-fibonacci(size),
-  below: two-back-fibonacci(size),
-  width: 100%,
-)[#content]
+#let semantic-text-object(content, size) = par(
+  spacing: two-back-fibonacci(size),
+  content,
+)
 
 #let semantic-object(content, size) = block(
   above: previous-fibonacci(size),
