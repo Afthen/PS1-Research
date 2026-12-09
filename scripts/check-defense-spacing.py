@@ -152,10 +152,9 @@ def math_lines(pdf: Path, page_number: int) -> list[tuple[Line, float]]:
 
 def check_math_size_matches_connected_text(pdf: Path) -> None:
     equations9 = math_lines(pdf, 9)
-    # The primary expression is one PDF math block. The supporting angular-speed
-    # equation is a stacked fraction, represented by separate numerator/denominator
-    # blocks; validate each block against its connected supporting-text role.
-    require(len(equations9) == 3, f"slide 9 must contain one primary and two supporting fraction blocks; found {len(equations9)}")
+    # The primary power equation and supporting angular-speed equation each
+    # form one PDF math line; the fraction is internally composed by Typst.
+    require(len(equations9) == 2, f"slide 9 must contain the primary and supporting equations; found {len(equations9)}")
     title_size = matching_line_size(pdf, 9, "Measure torque and speed at the shaft.")
     support_size = matching_line_size(pdf, 9, "Measure force at")
     require(
