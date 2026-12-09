@@ -8,7 +8,7 @@
 # The flow grid uses native available width; no unsupported width argument is passed to grid.
 # This commit carries the exact generated numeric audit for the current flow-box geometry.
 # The turn arrow uses the same three stage columns and equivalent inter-stage pitch.
-# Semantic text objects force paragraph boundaries before native block margins are applied.
+# Semantic text objects retain native line boxes and add explicit weak vertical layout gaps.
 # The numeric inventory tracks the final semantic-layout helper definition.
 # Slide and title layouts align the entire content block as one group to prevent child overlap.
 # Audit line references include both full-width slide-group wrappers.
