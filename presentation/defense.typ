@@ -197,21 +197,14 @@
   type-scale.card-title,
   type-scale.supporting,
 )
-#let flow-turn() = semantic-object(box(
-  width: 100%,
-  height: spacing.flow-turn-row-height,
-)[
-  // The full-width grid's rightmost fractional track centers the arrow under stage three.
-  #grid(
-    columns: (1fr, spacing.flow-arrow-track, 1fr, spacing.flow-arrow-track, 1fr),
-    gutter: spacing.flow,
-    [],
-    [],
-    [],
-    [],
-    align(center + horizon)[#text(size: type-scale.symbol, weight: "bold")[↓]],
-  )
-], type-scale.symbol)
+#let flow-turn() = semantic-object(grid(
+  columns: (1fr, 1fr, 1fr),
+  // Match the stage-to-stage pitch in flow-row: one arrow track plus two grid gutters.
+  gutter: spacing.flow-arrow-track + 2 * spacing.flow,
+  [],
+  [],
+  align(center + horizon)[#text(size: type-scale.symbol, weight: "bold")[↓]],
+), type-scale.symbol)
 
 // 01 — 0:15 — IMAN
 #title-slide([
