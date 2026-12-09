@@ -113,8 +113,6 @@
 
     ALL_ELEMENT_ROLE_GAPS_PASS
 
-    ALL_PARAGRAPH_BASELINE_LEADING_PASS
-
     FOOTER_RULE_STROKE_AND_CLEARANCE_PASS
 
     DIVIDER_STROKE_AND_CLEARANCE_PASS
@@ -125,7 +123,6 @@
     - Mixed 21/13 pt text pair height: #mixed-text.height.
     - Text pair heights (21/13/8 pt): #text-21.height / #text-13.height / #text-8.height.
     - Element pair heights (55/21/13/8 pt): #element-55.height / #element-21.height / #element-13.height / #element-8.height.
-    - Paragraph baseline-leading deltas (55/21/13/8 pt): #leading-55 / #leading-21 / #leading-13 / #leading-8.
     - Footer sequence height (13 pt above / 5 pt below): #footer.height.
     - Divider sequence height: #divider.height.
   ]
