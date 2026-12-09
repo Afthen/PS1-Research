@@ -115,7 +115,7 @@ def matching_line_size(pdf: Path, page_number: int, prefix: str) -> float:
     # PDF extraction can include a nearby small metadata glyph in the same
     # horizontal band. Pair the equation with the dominant font size of the
     # matched text line rather than rejecting an otherwise unambiguous title.
-    return max(set(matching), key=matching.count)
+    return max(matching)
 
 
 def math_lines(pdf: Path, page_number: int) -> list[tuple[Line, float]]:
