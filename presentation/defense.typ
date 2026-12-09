@@ -15,7 +15,6 @@
 #import "../research/research-contract.typ": feedstock_scope, independent_variable, primary_outcome, secondary_outcome, independent_variable_label, primary_outcome_label, secondary_outcome_label, input_boundary, no_generator_scope, budget_ceiling, base_case_target, expander_candidate, expander_alternative
 #import "../manuscript/figures/proposed-system-schematic.typ": proposed-system-schematic
 #import "semantic-layout.typ": fibonacci-roles, previous-fibonacci, semantic-text-object, semantic-object, semantic-container, rule-object, semantic-stack-spacing
-#set par(spacing: semantic-stack-spacing)
 
 #set page(
   width: page-geometry.width,
@@ -108,12 +107,10 @@
     [#align(right)[#text(size: type-scale.metadata, fill: muted)[PROJECT STUDY 1  ·  10-MINUTE PROPOSAL DEFENSE  ·  #n / 12]]],
   )
 ]
-#let head(section, title) = stack(
-  dir: ttb,
-  spacing: semantic-stack-spacing,
-  kicker(section),
-  slide-title(title),
-)
+#let head(section, title) = semantic-flow([
+  #kicker(section)
+  #slide-title(title)
+])
 #let slide(section, title, content, n, speaker) = block(
   width: 100%,
   height: 100%,
@@ -122,7 +119,7 @@
     columns: 1fr,
     rows: (auto, 1fr, auto),
     head(section, title),
-    align(horizon)[#box(width: 100%)[#stack(dir: ttb, spacing: semantic-stack-spacing, ..content.children)]],
+    align(horizon)[#box(width: 100%)[#semantic-flow(content)]],
     foot(n, speaker),
   )
 ]
