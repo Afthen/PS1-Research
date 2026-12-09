@@ -68,10 +68,10 @@
   let element-21 = measure(element-pair(21pt))
   let element-13 = measure(element-pair(13pt))
   let element-8 = measure(element-pair(8pt))
-  let leading-55 = measure(paragraph-pair(55pt, 21pt)).height - measure(paragraph-pair(55pt, 0pt)).height
-  let leading-21 = measure(paragraph-pair(21pt, 8pt)).height - measure(paragraph-pair(21pt, 0pt)).height
-  let leading-13 = measure(paragraph-pair(13pt, 5pt)).height - measure(paragraph-pair(13pt, 0pt)).height
-  let leading-8 = measure(paragraph-pair(8pt, 3pt)).height - measure(paragraph-pair(8pt, 0pt)).height
+  let leading-55 = measure(paragraph-pair(55pt, 55pt)).height - measure(paragraph-pair(55pt, 0pt)).height
+  let leading-21 = measure(paragraph-pair(21pt, 21pt)).height - measure(paragraph-pair(21pt, 0pt)).height
+  let leading-13 = measure(paragraph-pair(13pt, 13pt)).height - measure(paragraph-pair(13pt, 0pt)).height
+  let leading-8 = measure(paragraph-pair(8pt, 8pt)).height - measure(paragraph-pair(8pt, 0pt)).height
   let footer = measure(footer-sequence())
   let divider = measure(divider-sequence())
 
@@ -99,6 +99,9 @@
   if element-55.height != 54pt or element-21.height != 33pt or element-13.height != 28pt or element-8.height != 25pt {
     panic("One-step element pair heights were " + repr(element-55.height) + "/" + repr(element-21.height) + "/" + repr(element-13.height) + "/" + repr(element-8.height) + "; expected 54/33/28/23 pt.")
   }
+  if leading-55 != 55pt or leading-21 != 21pt or leading-13 != 13pt or leading-8 != 8pt {
+    panic("Text line boxes must retain their font-size baseline pitch; inter-object gaps are handled separately by block margins.")
+  }
   if footer.height < 33.43pt or footer.height > 33.47pt {
     panic("Footer sequence measured " + repr(footer.height) + "; expected 33.45 ± 0.02 pt.")
   }
@@ -121,7 +124,7 @@
 
     ALL_ELEMENT_ROLE_GAPS_PASS
 
-    ALL_PARAGRAPH_LEADING_GAPS_PASS
+    ALL_PARAGRAPH_BASELINE_LEADING_PASS
 
     FOOTER_RULE_STROKE_AND_CLEARANCE_PASS
 
@@ -133,7 +136,7 @@
     - Mixed 21/13 pt text pair height: #mixed-text.height.
     - Text pair heights (21/13/8 pt): #text-21.height / #text-13.height / #text-8.height.
     - Element pair heights (55/21/13/8 pt): #element-55.height / #element-21.height / #element-13.height / #element-8.height.
-    - Paragraph leading deltas (55/21/13/8 pt): #leading-55 / #leading-21 / #leading-13 / #leading-8.
+    - Paragraph baseline-leading deltas (55/21/13/8 pt): #leading-55 / #leading-21 / #leading-13 / #leading-8.
     - Footer sequence height (13 pt above / 5 pt below): #footer.height.
     - Divider sequence height: #divider.height.
   ]
