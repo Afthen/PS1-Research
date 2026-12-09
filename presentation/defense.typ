@@ -56,10 +56,7 @@
   flow-turn-row-height: 39pt,
 )
 // Text-to-text rhythm uses two Fibonacci steps backward; element margins remain one step.
-#let centered-object(content, size) = semantic-text-object([
-  #set align(center)
-  #content
-], size)
+#let centered-object(content, size) = semantic-text-object(align(center)[#content], size)
 #let equation-object(content, size, weight: "regular") = semantic-object(block(width: 100%)[
   #set align(center)
   #show math.equation: set text(font: "New Computer Modern Math", size: size, weight: weight)
