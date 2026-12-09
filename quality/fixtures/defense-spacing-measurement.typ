@@ -83,8 +83,8 @@
   if direct-equal.height != 33pt {
     panic("Typst block above/below spacing must collapse equal adjacent clearances to one 13 pt gap.")
   }
-  if hero.height != 152pt {
-    panic("Hero pair measured " + repr(hero.height) + "; expected 152 pt with both trailing 21 pt spacers.")
+  if hero.height != 131pt {
+    panic("Hero pair measured " + repr(hero.height) + "; expected 131 pt: 55 pt text + one collapsed 21 pt inter-object gap + 55 pt text.")
   }
   if mixed-text.height != 33pt {
     panic("Adjacent 21 pt and 13 pt text objects must collapse their 8 pt and 5 pt clearances to max(8 pt, 5 pt).")
@@ -123,7 +123,7 @@
 
     - Weak unequal/equal pair heights: #weak-unequal.height / #weak-equal.height.
     - Block unequal/equal pair heights: #direct-unequal.height / #direct-equal.height.
-    - Hero pair height (two 55 pt objects, each with a 21 pt trailing clearance): #hero.height.
+    - Hero pair height (two 55 pt objects with one collapsed 21 pt inter-object clearance): #hero.height.
     - Mixed 21/13 pt text pair height including the final 5 pt trailing clearance: #mixed-text.height.
     - Text pair heights (21/13/8 pt): #text-21.height / #text-13.height / #text-8.height.
     - Element pair heights (55/21/13/8 pt): #element-55.height / #element-21.height / #element-13.height / #element-8.height.
