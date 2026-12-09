@@ -130,7 +130,7 @@
   #grid(
     columns: 1fr,
     rows: (1fr, auto),
-    align(center + horizon)[#box(width: 100%)[#stack(dir: ttb, spacing: semantic-stack-spacing, ..content.children)]],
+    align(center + horizon)[#box(width: 100%)[#semantic-flow(content)]],
     foot(n, speaker),
   )
 ]
