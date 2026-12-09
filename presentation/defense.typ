@@ -183,15 +183,17 @@
   #centered-object(text(size: type-scale.supporting, fill: palette.faint)[#detail], type-scale.supporting)
 ]
 #let flow-row(left, left-arrow, middle, right-arrow, right) = semantic-grid(
-  grid(
-    columns: (1fr, spacing.flow-arrow-track, 1fr, spacing.flow-arrow-track, 1fr),
-    gutter: spacing.flow,
-    left,
-    left-arrow,
-    middle,
-    right-arrow,
-    right,
-  ),
+  box(width: 100%)[
+    #grid(
+      columns: (1fr, spacing.flow-arrow-track, 1fr, spacing.flow-arrow-track, 1fr),
+      gutter: spacing.flow,
+      left,
+      left-arrow,
+      middle,
+      right-arrow,
+      right,
+    )
+  ],
   type-scale.card-title,
   type-scale.supporting,
 )
