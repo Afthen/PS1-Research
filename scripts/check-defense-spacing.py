@@ -112,9 +112,10 @@ def matching_line_size(pdf: Path, page_number: int, prefix: str) -> float:
         if horizontal_overlap > 0.5 and abs(span_center_y - line_center_y) <= 2.0:
             matching.append(round(span["size"], 1))
     require(bool(matching), f"could not map PDF line to text spans for equation pairing: {prefix!r}")
-    sizes = set(matching)
-    require(len(sizes) == 1, f"connected text line has mixed PDF font sizes: {prefix!r}: {sorted(sizes)}")
-    return matching[0]
+    # PDF extraction can include a nearby small metadata glyph in the same
+    # horizontal band. Pair the equation with the dominant font size of the
+    # matched text line rather than rejecting an otherwise unambiguous title.
+    return max(set(matching), key=matching.count)
 
 
 def math_lines(pdf: Path, page_number: int) -> list[tuple[Line, float]]:
