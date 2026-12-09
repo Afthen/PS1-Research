@@ -10,6 +10,7 @@
 # The turn arrow uses the same three stage columns and equivalent inter-stage pitch.
 # PDF regression diagnostics print the exact stage and arrow bounding boxes.
 # Centered semantic objects use an explicit alignment box, not paragraph-local alignment state.
+# Numeric audit line references are regenerated from the current centered-object source.
 set -euo pipefail
 
 repo_root="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
