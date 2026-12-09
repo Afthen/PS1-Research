@@ -19,7 +19,7 @@
 #let semantic-stack-spacing = 0pt
 
 #let semantic-text-object(content, size) = {
-  set par(leading: size, spacing: two-back-fibonacci(size))
+  set par(spacing: two-back-fibonacci(size))
   content
 }
 
