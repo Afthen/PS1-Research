@@ -3,6 +3,7 @@
 # Defense spacing regression: paragraph spacing controls text-object gaps; native block margins control element clearances.
 # Regenerate the full line-level numeric inventory whenever a layout source line changes.
 # The defense flow-turn is a full-width box so its final grid track remains centered.
+# Keep the first-row flow grid full-width so both rows share identical stage centers.
 set -euo pipefail
 
 repo_root="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
