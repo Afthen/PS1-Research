@@ -10,6 +10,7 @@
 # The turn arrow uses the same three stage columns and equivalent inter-stage pitch.
 # PDF regression diagnostics print the exact stage and arrow bounding boxes.
 # Centered semantic objects use an explicit alignment box, not paragraph-local alignment state.
+# Centered labels receive a full-width box so their PDF bounds identify their grid-cell centers.
 # Numeric audit line references are regenerated from the current centered-object source.
 set -euo pipefail
 
