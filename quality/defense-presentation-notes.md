@@ -108,17 +108,15 @@ The slide shows the paper's actual Figure 1, arranged left to right so the six f
 
 Read it as the proposed prototype's design representation. It is a conceptual system schematic, not a photograph, fabrication drawing or evidence that the apparatus has been built. The final equipment, ratings and operating limits remain subject to verification and qualified review.
 
-### Slide 8 — Ernest: Engineering basis and design dependencies (0:55)
+### Slide 8 — Ernest: Engineering basis and design inputs (0:55)
 
-**Paper reference:** Chapter I — “Theoretical Framework,” particularly “Steam Expansion and Brake-Shaft Power” and “System-Input-to-Shaft Energy Boundary”; Chapter III — “Feedstock Properties to Be Characterized,” “System Description and Experimental Boundary,” and “Research Instruments.”
+**Paper reference:** Chapter I — “Theoretical Framework,” particularly “Steam Expansion and Brake-Shaft Power” and “System-Input-to-Shaft Energy Boundary”; Chapter III — “Feedstock Properties to Be Characterized,” “System Description and Experimental Boundary,” “Research Instruments,” and “Research Design.”
 
 **Deck reference:** Page 8 of 12 · Section 07, “Engineering Basis”.
 
-The components must be selected as one connected system. Measured WCO properties will guide filtration, heating, pump and atomizer selection. Since temperature changes density as well as viscosity, equal pump speed does not establish equal fuel mass flow.
+Our design inputs fall into five connected groups. First are the feedstock inputs: the WCO batch and its measured density, viscosity, moisture and heating value. Second are the fuel-delivery inputs: the target fuel mass flow, atomizer-inlet temperature and the fuel circuit's pressure and flow capability. Third are the combustion and boiler inputs: atomizer and burner requirements, combustion-air condition, feedwater condition, and the steam-generation duty and operating conditions. Fourth are the expander and load inputs: the selected expander's required steam-inlet state, its operating limits, and the brake-load and shaft-measurement requirements. Finally, the whole design is constrained by available facilities, verified component ratings, measurement capability, budget and qualified safety approval.
 
-The burner and boiler must be matched to the steam conditions required by the selected expander. Steam state and flow must be measured at defined locations; pressure and temperature alone do not establish quality in a two-phase region.
-
-A small reciprocating steam engine is the leading expander candidate, while an impulse turbine remains an alternative. Final ratings, pressure, flow and setpoints depend on verified equipment, facility capability, calculations, cost and qualified safety review. We will not invent those values.
+These inputs guide equipment selection and sizing; they are not all numerical values already fixed in the proposal. A small reciprocating steam engine is the leading expander candidate, while an impulse turbine remains an alternative. Final ratings, pressure, flow and setpoints depend on verified equipment, facility capability, calculations, cost and qualified review. We will not invent those values.
 
 ### Slide 9 — Ernest: Direct shaft-power measurement (0:40)
 
