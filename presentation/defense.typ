@@ -120,7 +120,7 @@
     columns: 1fr,
     rows: (auto, 1fr, auto),
     head(section, title),
-    align(horizon)[#content],
+    align(horizon)[#block(width: 100%)[#content]],
     foot(n, speaker),
   )
 ]
@@ -131,7 +131,7 @@
   #grid(
     columns: 1fr,
     rows: (1fr, auto),
-    align(center + horizon)[#content],
+    align(center + horizon)[#block(width: 100%)[#content]],
     foot(n, speaker),
   )
 ]
