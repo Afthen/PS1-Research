@@ -17,15 +17,12 @@
 }
 
 #let semantic-text-object(content, size) = {
-  // Force a real paragraph boundary around each block so Typst applies
-  // block margins between semantic text objects, not as internal line leading.
+  // Keep the text's native line box, then add an explicit Typst vertical gap.
+  // The gap is layout space, not a correction based on measured glyph ink.
   parbreak()
-  block(
-    above: two-back-fibonacci(size),
-    below: two-back-fibonacci(size),
-    width: 100%,
-  )[#content]
+  content
   parbreak()
+  v(two-back-fibonacci(size), weak: true)
 }
 
 #let semantic-object(content, size) = block(
