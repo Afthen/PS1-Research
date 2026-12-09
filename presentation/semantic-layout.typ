@@ -18,12 +18,9 @@
 
 #let semantic-stack-spacing = 0pt
 
-#let semantic-text-object(content, size) = stack(
-  dir: ttb,
-  spacing: semantic-stack-spacing,
-  content,
-  v(two-back-fibonacci(size), weak: true),
-)
+#let semantic-text-object(content, size) = block(
+  below: two-back-fibonacci(size),
+)[#content]
 
 #let semantic-object(content, size) = block(
   above: previous-fibonacci(size),
