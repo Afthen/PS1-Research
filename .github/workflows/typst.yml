@@ -1,0 +1,54 @@
+name: Typst Build
+
+on:
+  pull_request:
+    branches:
+      - major-revision
+    paths:
+      - '**/*.typ'
+      - 'scripts/check-typst.sh'
+      - '.github/workflows/typst.yml'
+  push:
+    branches:
+      - major-revision
+    paths:
+      - '**/*.typ'
+      - 'scripts/check-typst.sh'
+      - '.github/workflows/typst.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: typst-build-major-revision-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  compile:
+    name: Compile available Typst sources
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v4
+
+      - name: Install pinned Typst compiler
+        uses: typst-community/setup-typst@v5
+        with:
+          typst-version: 0.15.1
+
+      - name: Report compiler version
+        run: typst --version
+
+      - name: Compile all Typst sources
+        run: bash scripts/check-typst.sh "${RUNNER_TEMP}/major-revision-typst"
+
+      - name: Upload generated PDFs
+        if: ${{ hashFiles('**/*.typ') != '' }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: major-revision-typst-pdfs
+          path: ${{ runner.temp }}/major-revision-typst/
+          if-no-files-found: error
+          retention-days: 14
