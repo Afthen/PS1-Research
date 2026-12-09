@@ -1,6 +1,6 @@
 // Shared semantic-object vertical rhythm for the defense presentation.
 // Spacing is expressed in Typst layout units, not compensated against visible glyph ink.
-// Weak vertical spaces collapse adjacent clearances by maximum, including at grid edges.
+// Typst block above/below margins collapse adjacent clearances by maximum, including at grid edges.
 #let fibonacci-roles = (
   hero: (size: 55pt, element-gap: 34pt, text-gap: 21pt),
   title: (size: 21pt, element-gap: 13pt, text-gap: 8pt),
@@ -16,30 +16,29 @@
   panic("No two-step-back Fibonacci text spacing is defined for this text size.")
 }
 
-#let semantic-text-object(content, size) = {
-  let gap = two-back-fibonacci(size)
-  v(gap, weak: true)
-  content
-  v(gap, weak: true)
-}
+#let semantic-text-object(content, size) = block(
+  above: two-back-fibonacci(size),
+  below: two-back-fibonacci(size),
+  width: 100%,
+)[#content]
 
-#let semantic-object(content, size) = {
-  let gap = previous-fibonacci(size)
-  v(gap, weak: true)
-  content
-  v(gap, weak: true)
-}
+#let semantic-object(content, size) = block(
+  above: previous-fibonacci(size),
+  below: previous-fibonacci(size),
+  width: 100%,
+)[#content]
 
-#let semantic-container(content, first-size, last-size) = {
-  v(previous-fibonacci(first-size), weak: true)
-  content
-  v(previous-fibonacci(last-size), weak: true)
-}
+#let semantic-container(content, first-size, last-size) = block(
+  above: previous-fibonacci(first-size),
+  below: previous-fibonacci(last-size),
+  width: 100%,
+)[#content]
 
 
 // A rule occupies its stroke extent and declares layout clearance on both sides.
-#let rule-object(content, stroke-height, above-gap, below-gap) = {
-  v(above-gap, weak: true)
-  block(width: 100%, height: stroke-height)[#content]
-  v(below-gap, weak: true)
-}
+#let rule-object(content, stroke-height, above-gap, below-gap) = block(
+  above: above-gap,
+  below: below-gap,
+  width: 100%,
+  height: stroke-height,
+)[#content]
