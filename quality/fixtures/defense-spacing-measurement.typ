@@ -2,7 +2,8 @@
 #set page(width: 520pt, height: 1800pt, margin: 24pt, fill: black)
 #set text(font: "Arial", fill: white)
 
-#import "../../presentation/semantic-layout.typ": previous-fibonacci, semantic-object, semantic-text-object, semantic-container, rule-object
+#import "../../presentation/semantic-layout.typ": previous-fibonacci, semantic-object, semantic-text-object, semantic-container, rule-object, semantic-stack-spacing
+#set par(spacing: semantic-stack-spacing)
 
 #let weak-object(top, bottom, height: 10pt) = [
   #v(top, weak: true)
