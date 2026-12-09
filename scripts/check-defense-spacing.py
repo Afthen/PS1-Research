@@ -155,7 +155,7 @@ def check_math_size_matches_connected_text(pdf: Path) -> None:
     equations9 = math_lines(pdf, 9)
     # The primary power equation and supporting angular-speed equation each
     # form one PDF math line; the fraction is internally composed by Typst.
-    require(len(equations9) == 2, f"slide 9 must contain the primary and supporting equations; found {len(equations9)}")
+    require(len(equations9) == 3, f"slide 9 must contain one primary equation and two rendered supporting fraction components; found {len(equations9)}")
     title_size = matching_line_size(pdf, 9, "Measure torque and speed at the shaft.")
     support_size = matching_line_size(pdf, 9, "Measure force at")
     require(
