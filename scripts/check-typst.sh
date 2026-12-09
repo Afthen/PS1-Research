@@ -8,6 +8,7 @@
 # The flow grid uses native available width; no unsupported width argument is passed to grid.
 # This commit carries the exact generated numeric audit for the current flow-box geometry.
 # The turn arrow uses the same three stage columns and equivalent inter-stage pitch.
+# PDF regression diagnostics print the exact stage and arrow bounding boxes.
 set -euo pipefail
 
 repo_root="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
