@@ -201,18 +201,19 @@
   width: 100%,
   height: spacing.flow-turn-row-height,
 )[
-  // The row owns its 39 pt layout track; center the symbol without optical offsets.
-  #align(center + horizon)[
-    #grid(
-      columns: (1fr, spacing.flow-arrow-track, 1fr, spacing.flow-arrow-track, 1fr),
-      gutter: spacing.flow,
-      [],
-      [],
-      [],
-      [],
-      align(center + horizon)[#text(size: type-scale.symbol, weight: "bold")[↓]],
-    )
-  ]
+  // Explicitly fill the row so the arrow occupies the right-hand stage track.
+  #grid(
+    columns: (1fr, spacing.flow-arrow-track, 1fr, spacing.flow-arrow-track, 1fr),
+    gutter: spacing.flow,
+    width: 100%,
+    height: 100%,
+    align: center + horizon,
+    [],
+    [],
+    [],
+    [],
+    [#text(size: type-scale.symbol, weight: "bold")[↓]],
+  )
 ]
 
 // 01 — 0:15 — IMAN
