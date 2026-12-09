@@ -108,11 +108,12 @@
     [#align(right)[#text(size: type-scale.metadata, fill: muted)[PROJECT STUDY 1  ·  10-MINUTE PROPOSAL DEFENSE  ·  #n / 12]]],
   )
 ]
-#let head(section, title) = [
-  #kicker(section)
-  
-  #slide-title(title)
-]
+#let head(section, title) = stack(
+  dir: ttb,
+  spacing: semantic-stack-spacing,
+  kicker(section),
+  slide-title(title),
+)
 #let slide(section, title, content, n, speaker) = block(
   width: 100%,
   height: 100%,
@@ -121,7 +122,7 @@
     columns: 1fr,
     rows: (auto, 1fr, auto),
     head(section, title),
-    align(horizon)[#box(width: 100%)[#stack(dir: ttb, spacing: semantic-stack-spacing, content)]],
+    align(horizon)[#box(width: 100%)[#stack(dir: ttb, spacing: semantic-stack-spacing, ..content.children)]],
     foot(n, speaker),
   )
 ]
@@ -132,7 +133,7 @@
   #grid(
     columns: 1fr,
     rows: (1fr, auto),
-    align(center + horizon)[#box(width: 100%)[#stack(dir: ttb, spacing: semantic-stack-spacing, content)]],
+    align(center + horizon)[#box(width: 100%)[#stack(dir: ttb, spacing: semantic-stack-spacing, ..content.children)]],
     foot(n, speaker),
   )
 ]
