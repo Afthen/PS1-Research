@@ -1,6 +1,7 @@
 #!/usr/bin/env bash
 # Compile every standalone Typst document in the repository. Imported research-contract modules are not PDFs.
 # Defense spacing regression: paragraph spacing controls text-object gaps; native block margins control element clearances.
+# Regenerate the full line-level numeric inventory whenever a layout source line changes.
 set -euo pipefail
 
 repo_root="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
