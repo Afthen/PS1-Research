@@ -202,7 +202,7 @@
   gutter: spacing.flow-arrow-track + 2 * spacing.flow,
   [],
   [],
-  align(center + horizon)[#text(size: type-scale.symbol, weight: "bold")[↓]],
+  align(center + horizon)[#text(font: "DejaVu Sans", size: type-scale.symbol, weight: "bold")[↓]],
 ), type-scale.symbol)
 
 // 01 — 0:15 — IMAN
