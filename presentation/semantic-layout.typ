@@ -16,14 +16,12 @@
   panic("No two-step-back Fibonacci text spacing is defined for this text size.")
 }
 
-#let semantic-text-object(content, size) = {
-  // Keep the text's native line box, then add an explicit Typst vertical gap.
-  // The gap is layout space, not a correction based on measured glyph ink.
-  parbreak()
-  content
-  parbreak()
-  v(two-back-fibonacci(size), weak: true)
-}
+#let semantic-text-object(content, size) = stack(
+  dir: ttb,
+  spacing: 0pt,
+  content,
+  v(two-back-fibonacci(size), weak: true),
+)
 
 #let semantic-object(content, size) = block(
   above: previous-fibonacci(size),
