@@ -201,18 +201,15 @@
   width: 100%,
   height: spacing.flow-turn-row-height,
 )[
-  // Explicitly fill the row so the arrow occupies the right-hand stage track.
+  // The full-width grid's rightmost fractional track centers the arrow under stage three.
   #grid(
     columns: (1fr, spacing.flow-arrow-track, 1fr, spacing.flow-arrow-track, 1fr),
     gutter: spacing.flow,
-    width: 100%,
-    height: 100%,
-    align: center + horizon,
     [],
     [],
     [],
     [],
-    [#text(size: type-scale.symbol, weight: "bold")[↓]],
+    align(center + horizon)[#text(size: type-scale.symbol, weight: "bold")[↓]],
   )
 ]
 
