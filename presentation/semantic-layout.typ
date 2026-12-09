@@ -23,11 +23,7 @@
   content
 }
 
-#let semantic-flow(content) = block[
-  for child in content.children {
-    child
-  }
-]
+#let semantic-flow(content) = block[#content]
 
 #let semantic-object(content, size) = block(
   above: previous-fibonacci(size),
