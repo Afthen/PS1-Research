@@ -15,6 +15,7 @@
 # The grouped content is a zero-gap Typst stack inside the full-width alignment box.
 # Stack helper calls pass content values in code mode without markup sigils.
 # Audit line references include the final stack-based slide and title wrappers.
+# The source excerpts reflect the exact final stack expression lines.
 # Audit line references include both full-width slide-group wrappers.
 # PDF regression diagnostics print the exact stage and arrow bounding boxes.
 # Centered semantic objects use an explicit alignment box, not paragraph-local alignment state.
