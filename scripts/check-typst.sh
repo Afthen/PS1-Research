@@ -14,6 +14,7 @@
 # Slide and title layouts align the entire content block as one group to prevent child overlap.
 # The grouped content is a zero-gap Typst stack inside the full-width alignment box.
 # Sequence children are spread into the stack so headings and body objects cannot share a baseline.
+# Numeric audit line references include the final head and content stack definitions.
 # Stack helper calls pass content values in code mode without markup sigils.
 # Audit line references include the final stack-based slide and title wrappers.
 # The source excerpts reflect the exact final stack expression lines.
