@@ -87,7 +87,7 @@
     panic("Hero pair measured " + repr(hero.height) + "; expected 131 pt: 55 pt text + one collapsed 21 pt inter-object gap + 55 pt text.")
   }
   if mixed-text.height != 33pt {
-    panic("Adjacent 21 pt and 13 pt text objects must collapse their 8 pt and 5 pt clearances to max(8 pt, 5 pt).")
+    panic("Mixed text-pair height: " + repr(mixed-text.height) + "; expected max-collapsed 8 pt gap.")
   }
   if text-21.height != 36pt or text-13.height != 30pt or text-8.height != 26pt {
     panic("Two-step text stacks must include 8/5/3 pt trailing gaps for 21/13/8 pt text.")
