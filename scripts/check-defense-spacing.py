@@ -152,16 +152,20 @@ def math_lines(pdf: Path, page_number: int) -> list[tuple[Line, float]]:
 
 def check_math_size_matches_connected_text(pdf: Path) -> None:
     equations9 = math_lines(pdf, 9)
-    require(len(equations9) == 2, f"slide 9 must contain exactly two math lines; found {len(equations9)}")
+    # The primary expression is one PDF math block. The supporting angular-speed
+    # equation is a stacked fraction, represented by separate numerator/denominator
+    # blocks; validate each block against its connected supporting-text role.
+    require(len(equations9) == 3, f"slide 9 must contain one primary and two supporting fraction blocks; found {len(equations9)}")
     title_size = matching_line_size(pdf, 9, "Measure torque and speed at the shaft.")
     support_size = matching_line_size(pdf, 9, "Measure force at")
     require(
         equations9[0][1] == title_size,
         f"primary equation size does not match connected title: equation={equations9[0][1]} pt, title={title_size} pt",
     )
+    supporting_sizes = [size for _, size in equations9[1:]]
     require(
-        equations9[1][1] == support_size,
-        f"supporting equation size does not match connected text: equation={equations9[1][1]} pt, text={support_size} pt",
+        all(size == support_size for size in supporting_sizes),
+        f"supporting equation numerator/denominator sizes do not match connected text: equations={supporting_sizes} pt, text={support_size} pt",
     )
 
     equations12 = math_lines(pdf, 12)
