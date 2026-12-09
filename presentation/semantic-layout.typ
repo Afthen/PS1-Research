@@ -1,6 +1,6 @@
 // Shared semantic-object vertical rhythm for the defense presentation.
 // Spacing is expressed in Typst layout units, not compensated against visible glyph ink.
-// Typst block above/below margins collapse adjacent clearances by maximum, including at grid edges.
+// Paragraph spacing collapses adjacent text clearances by maximum; element blocks use above/below margins.
 #let fibonacci-roles = (
   hero: (size: 55pt, element-gap: 34pt, text-gap: 21pt),
   title: (size: 21pt, element-gap: 13pt, text-gap: 8pt),
