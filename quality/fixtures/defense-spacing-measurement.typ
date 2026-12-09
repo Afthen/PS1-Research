@@ -83,7 +83,7 @@
     panic("Typst block above/below spacing must collapse equal adjacent clearances to one 13 pt gap.")
   }
   if hero.height != 152pt {
-    panic("Two 55 pt text objects must use the two-step-back 21 pt gap.")
+    panic("Hero pair measured " + repr(hero.height) + "; expected 152 pt with both trailing 21 pt spacers.")
   }
   if mixed-text.height != 33pt {
     panic("Adjacent 21 pt and 13 pt text objects must collapse their 8 pt and 5 pt clearances to max(8 pt, 5 pt).")
