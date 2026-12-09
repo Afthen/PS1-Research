@@ -198,7 +198,6 @@
 #let flow-turn() = block(
   above: previous-fibonacci(type-scale.symbol),
   below: previous-fibonacci(type-scale.symbol),
-  width: 100%,
   height: spacing.flow-turn-row-height,
 )[
   // The full-width grid's rightmost fractional track centers the arrow under stage three.
