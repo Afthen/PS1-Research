@@ -56,7 +56,7 @@
   flow-turn-row-height: 39pt,
 )
 // Text-to-text rhythm uses two Fibonacci steps backward; element margins remain one step.
-#let centered-object(content, size) = semantic-text-object(block(width: 100%)[
+#let centered-object(content, size) = semantic-text-object([
   #set align(center)
   #content
 ], size)
@@ -68,28 +68,29 @@
 #let ink = palette.ink
 #let muted = palette.muted
 #let faint = palette.faint
-#let kicker(value) = semantic-text-object(block(width: 100%)[
-  #text(size: type-scale.kicker, weight: "bold", fill: palette.muted)[#value]
-], type-scale.kicker)
-#let slide-title(value) = semantic-text-object(block(width: 100%)[
-  #text(size: type-scale.title, weight: "bold", fill: ink)[#value]
-], type-scale.title)
-#let hero-line(value) = semantic-text-object(block(width: 100%)[
+#let kicker(value) = semantic-text-object(
+  text(size: type-scale.kicker, weight: "bold", fill: palette.muted)[#value],
+  type-scale.kicker,
+)
+#let slide-title(value) = semantic-text-object(
+  text(size: type-scale.title, weight: "bold", fill: ink)[#value],
+  type-scale.title,
+)
+#let hero-line(value) = semantic-text-object([
   #set align(center)
   #text(size: type-scale.hero, weight: "bold", fill: ink)[#value]
 ], type-scale.hero)
-#let card-title(value) = semantic-text-object(block(width: 100%)[
-  #text(size: type-scale.card-title, weight: "bold", fill: ink)[#value]
-], type-scale.card-title)
+#let card-title(value) = semantic-text-object(
+  text(size: type-scale.card-title, weight: "bold", fill: ink)[#value],
+  type-scale.card-title,
+)
 #let paragraph-stack(value, size, color) = {
-  // Each paragraph is a semantic text object with its own symmetric margin.
+  // Each paragraph is a Typst paragraph with a role-derived spacing value.
   // Single newlines remain line breaks inside a paragraph; blank lines split objects.
   let paragraphs = value.split("\n\n")
   for paragraph in paragraphs {
     semantic-text-object(
-      block(width: 100%)[
-        #text(size: size, fill: color)[#paragraph]
-      ],
+      text(size: size, fill: color)[#paragraph],
       size,
     )
   }
