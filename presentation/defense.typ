@@ -44,7 +44,7 @@
 )
 // Match the manuscript's owner-supplied Arial Narrow text face. Keep equations
 // in New Computer Modern Math so changing the prose face does not alter math.
-#set text(font: "Arial", size: type-scale.body, fill: rgb("#FFFFFF"), lang: "en")
+#set text(font: "Arial", size: type-scale.body, fill: rgb("#FFFFFF"), lang: "en", top-edge: "bounds", bottom-edge: "bounds")
 // Equation font and size are set by equation-object from its connected text role.
 #let spacing = (
   // Direct Typst layout distances; these are not visible-glyph targets.
