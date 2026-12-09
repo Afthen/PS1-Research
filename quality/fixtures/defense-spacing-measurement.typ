@@ -25,14 +25,17 @@
 ]
 #let hero-pair() = block(width: 100%)[
   #semantic-text-object(box(width: 1pt, height: 55pt, fill: white), 55pt)
+
   #semantic-text-object(box(width: 1pt, height: 55pt, fill: white), 55pt)
 ]
 #let mixed-text-pair() = block(width: 100%)[
   #semantic-text-object(box(width: 1pt, height: 10pt, fill: white), 21pt)
+
   #semantic-text-object(box(width: 1pt, height: 10pt, fill: white), 13pt)
 ]
 #let text-pair(size) = block(width: 100%)[
   #semantic-text-object(box(width: 1pt, height: 10pt, fill: white), size)
+
   #semantic-text-object(box(width: 1pt, height: 10pt, fill: white), size)
 ]
 #let element-pair(size) = block(width: 100%)[
