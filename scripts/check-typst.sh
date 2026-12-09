@@ -13,6 +13,7 @@
 # The numeric inventory tracks the final semantic-layout helper definition.
 # Slide and title layouts align the entire content block as one group to prevent child overlap.
 # The grouped content is a zero-gap Typst stack inside the full-width alignment box.
+# Audit line references include the final stack-based slide and title wrappers.
 # Audit line references include both full-width slide-group wrappers.
 # PDF regression diagnostics print the exact stage and arrow bounding boxes.
 # Centered semantic objects use an explicit alignment box, not paragraph-local alignment state.
