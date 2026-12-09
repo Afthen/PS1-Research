@@ -1,19 +1,19 @@
 // Twelve-slide, 10:00 four-member Project Study 1 proposal-defense deck.
 // Four uninterrupted speaker blocks; 2:30 per member. Q&A follows the prepared talk.
 // Reusable page-frame and rule primitives; slide-specific rhythm remains in semantic tokens.
-#let page-geometry = (
+llet page-geometry = (
   width: 16in,
   height: 9in,
   margin-x: 0.62in,
   margin-y: 0.42in,
 )
-#let rule-strokes = (
+llet rule-strokes = (
   primary: 0.8pt,
   footer: 0.45pt,
 )
 
-#import "../research/research-contract.typ": feedstock_scope, independent_variable, primary_outcome, secondary_outcome, independent_variable_label, primary_outcome_label, secondary_outcome_label, input_boundary, no_generator_scope, budget_ceiling, base_case_target, expander_candidate, expander_alternative
-#import "../manuscript/figures/proposed-system-schematic.typ": proposed-system-schematic
+limport "../research/research-contract.typ": feedstock_scope, independent_variable, primary_outcome, secondary_outcome, independent_variable_label, primary_outcome_label, secondary_outcome_label, input_boundary, no_generator_scope, budget_ceiling, base_case_target, expander_candidate, expander_alternative
+limport "../manuscript/figures/proposed-system-schematic.typ": proposed-system-schematic
 #import "semantic-layout.typ": fibonacci-roles, previous-fibonacci, two-back-fibonacci, semantic-text-object, semantic-object, semantic-container, rule-object
 
 #set page(
@@ -49,7 +49,7 @@
 #let spacing = (
   // Direct Typst layout distances; these are not visible-glyph targets.
   zero: 0pt,
-  line: 5pt,
+  line: type-scale.metadata,
   standard: 13pt,
   columns: 13pt,
   flow: 13pt,
@@ -60,7 +60,7 @@
 #set par(leading: spacing.line, spacing: spacing.zero)
 // Text-to-text rhythm uses two Fibonacci steps backward; element margins remain one step.
 #let centered-object(content, size) = semantic-text-object(align(center)[
-  #set par(leading: two-back-fibonacci(size), spacing: spacing.zero)
+  #set par(leading: size, spacing: spacing.zero)
   #content
 ], size)
 #let equation-object(content, size, weight: "regular") = semantic-object(align(center)[
@@ -71,19 +71,19 @@
 #let muted = palette.muted
 #let faint = palette.faint
 #let kicker(value) = semantic-text-object(block(width: 100%)[
-  #set par(leading: two-back-fibonacci(type-scale.kicker), spacing: spacing.zero)
+  #set par(leading: type-scale.kicker, spacing: spacing.zero)
   #text(size: type-scale.kicker, weight: "bold", fill: palette.muted)[#value]
 ], type-scale.kicker)
 #let slide-title(value) = semantic-text-object(block(width: 100%)[
-  #set par(leading: two-back-fibonacci(type-scale.title), spacing: spacing.zero)
+  #set par(leading: type-scale.title, spacing: spacing.zero)
   #text(size: type-scale.title, weight: "bold", fill: ink)[#value]
 ], type-scale.title)
 #let hero-line(value) = semantic-text-object(block(width: 100%)[
-  #set par(leading: two-back-fibonacci(type-scale.hero), spacing: spacing.zero)
+  #set par(leading: type-scale.hero, spacing: spacing.zero)
   #align(center)[#text(size: type-scale.hero, weight: "bold", fill: ink)[#value]]
 ], type-scale.hero)
 #let card-title(value) = semantic-text-object(block(width: 100%)[
-  #set par(leading: two-back-fibonacci(type-scale.card-title), spacing: spacing.zero)
+  #set par(leading: type-scale.card-title, spacing: spacing.zero)
   #text(size: type-scale.card-title, weight: "bold", fill: ink)[#value]
 ], type-scale.card-title)
 #let paragraph-stack(value, size, color) = {
