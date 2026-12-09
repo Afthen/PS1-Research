@@ -16,8 +16,11 @@
   panic("No two-step-back Fibonacci text spacing is defined for this text size.")
 }
 
+#let semantic-stack-spacing = 0pt
+
 #let semantic-text-object(content, size) = stack(
   dir: ttb,
+  spacing: semantic-stack-spacing,
   content,
   v(two-back-fibonacci(size), weak: true),
 )
