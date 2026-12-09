@@ -39,10 +39,6 @@
   #semantic-object(rect(width: 1pt, height: 10pt, fill: white), size)
   #semantic-object(rect(width: 1pt, height: 10pt, fill: white), size)
 ]
-#let paragraph-pair(size, leading) = block(width: 180pt)[
-  #set par(leading: leading, spacing: 0pt)
-  #text(size: size)[TOP#linebreak()BOTTOM]
-]
 #let footer-sequence() = block(width: 100%)[
   #layout-block(5pt, 5pt, 10pt)
   #rule-object(rect(width: 100%, height: 0.45pt, fill: white), 0.45pt, 13pt, 5pt)
@@ -68,10 +64,6 @@
   let element-21 = measure(element-pair(21pt))
   let element-13 = measure(element-pair(13pt))
   let element-8 = measure(element-pair(8pt))
-  let leading-55 = measure(paragraph-pair(55pt, 55pt)).height - measure(paragraph-pair(55pt, 0pt)).height
-  let leading-21 = measure(paragraph-pair(21pt, 21pt)).height - measure(paragraph-pair(21pt, 0pt)).height
-  let leading-13 = measure(paragraph-pair(13pt, 13pt)).height - measure(paragraph-pair(13pt, 0pt)).height
-  let leading-8 = measure(paragraph-pair(8pt, 8pt)).height - measure(paragraph-pair(8pt, 0pt)).height
   let footer = measure(footer-sequence())
   let divider = measure(divider-sequence())
 
