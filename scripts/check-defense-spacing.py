@@ -242,6 +242,7 @@ def check_flow_arrow_centering(pdf: Path) -> None:
     stage_center = (top.x0 + top.x1 + bottom.x0 + bottom.x1) / 4
     arrow_center = (down.x0 + down.x1) / 2
     error = abs(arrow_center - stage_center)
+    print(f"Flow-turn anchors: arrow={down.text!r} [{down.x0:.2f}, {down.x1:.2f}], upper-stage={top.text!r} [{top.x0:.2f}, {top.x1:.2f}], lower-stage={bottom.text!r} [{bottom.x0:.2f}, {bottom.x1:.2f}]")
     print(f"Flow-turn horizontal PDF-box centering error: {error:.2f} pt")
     require(error <= 5.0, "down arrow is not centered on the right-hand stage column")
 
