@@ -121,7 +121,7 @@
     columns: 1fr,
     rows: (auto, 1fr, auto),
     head(section, title),
-    align(horizon)[#block(width: 100%)[#content]],
+    align(horizon)[#box(width: 100%)[#stack(dir: ttb, spacing: semantic-stack-spacing, #content)]],
     foot(n, speaker),
   )
 ]
@@ -132,7 +132,7 @@
   #grid(
     columns: 1fr,
     rows: (1fr, auto),
-    align(center + horizon)[#block(width: 100%)[#content]],
+    align(center + horizon)[#box(width: 100%)[#stack(dir: ttb, spacing: semantic-stack-spacing, #content)]],
     foot(n, speaker),
   )
 ]
