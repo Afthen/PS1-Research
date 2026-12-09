@@ -86,11 +86,11 @@
   if hero.height != 131pt {
     panic("Hero pair measured " + repr(hero.height) + "; expected 131 pt: 55 pt text + one collapsed 21 pt inter-object gap + 55 pt text.")
   }
-  if mixed-text.height != 33pt {
-    panic("Mixed text-pair height: " + repr(mixed-text.height) + "; expected max-collapsed 8 pt gap.")
+  if mixed-text.height != 28pt {
+    panic("Mixed text-pair height: " + repr(mixed-text.height) + "; expected 10 pt + max(8 pt, 5 pt) + 10 pt = 28 pt.")
   }
-  if text-21.height != 36pt or text-13.height != 30pt or text-8.height != 26pt {
-    panic("Two-step text stacks must include 8/5/3 pt trailing gaps for 21/13/8 pt text.")
+  if text-21.height != 28pt or text-13.height != 25pt or text-8.height != 23pt {
+    panic("Two-step text-object block margins must include 8/5/3 pt gaps for 21/13/8 pt text.")
   }
   if element-55.height != 54pt or element-21.height != 33pt or element-13.height != 28pt or element-8.height != 25pt {
     panic("One-step element pair heights were " + repr(element-55.height) + "/" + repr(element-21.height) + "/" + repr(element-13.height) + "/" + repr(element-8.height) + "; expected 54/33/28/25 pt.")
