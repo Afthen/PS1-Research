@@ -332,7 +332,8 @@
   [
     #kicker("WHAT THIS STUDY MEASURES")
     #card-title("Measured raw-WCO atomizer-inlet temperature")
-    #body("↓\nDirect shaft-power-versus-load response")
+    #centered-object(text(size: type-scale.body, weight: "bold")[↓], type-scale.body)
+    #body("Direct shaft-power-versus-load response")
     #small("With synchronized all-input energy accounting")
   ],
 )
