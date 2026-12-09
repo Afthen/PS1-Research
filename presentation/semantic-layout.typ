@@ -18,7 +18,6 @@
 
 #let semantic-text-object(content, size) = stack(
   dir: ttb,
-  spacing: 0pt,
   content,
   v(two-back-fibonacci(size), weak: true),
 )
