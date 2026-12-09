@@ -8,12 +8,12 @@
 
 | Category | Numeric occurrences |
 |---|---:|
-| Structural or inline layout value | 130 |
+| Structural or inline layout value | 129 |
 | Semantic/research content | 463 |
 | Permitted fractional track | 76 |
 | Formula, physical, statistical, or regulatory constant | 158 |
-| Named layout/design token | 179 |
-| **Total** | **1006** |
+| Named layout/design token | 178 |
+| **Total** | **1004** |
 
 ## Permitted fractional-track values
 
@@ -38,16 +38,16 @@ These are deliberately left unchanged, as authorized:
 - `manuscript/figures/proposed-system-schematic.typ:227` — `1fr, 1fr, 1fr`
 - `manuscript/typography.typ:114` — `1fr, 1fr`
 - `coursework/gantt.typ:27` — `3.1fr, 0.62fr, 0.62fr, 0.62fr, 0.62fr, 2.3fr`
-- `presentation/defense.typ:115` — `1fr`
-- `presentation/defense.typ:131` — `1fr`
-- `presentation/defense.typ:132` — `1fr`
-- `presentation/defense.typ:143` — `1fr`
-- `presentation/defense.typ:144` — `1fr`
-- `presentation/defense.typ:158` — `1fr, 1fr`
-- `presentation/defense.typ:170` — `1.05fr, 0.95fr`
-- `presentation/defense.typ:180` — `1fr, 1fr, 1fr`
-- `presentation/defense.typ:195` — `1fr, 1fr, 1fr`
-- `presentation/defense.typ:215` — `1fr, 1fr, 1fr`
+- `presentation/defense.typ:106` — `1fr`
+- `presentation/defense.typ:122` — `1fr`
+- `presentation/defense.typ:123` — `1fr`
+- `presentation/defense.typ:134` — `1fr`
+- `presentation/defense.typ:135` — `1fr`
+- `presentation/defense.typ:149` — `1fr, 1fr`
+- `presentation/defense.typ:161` — `1.05fr, 0.95fr`
+- `presentation/defense.typ:171` — `1fr, 1fr, 1fr`
+- `presentation/defense.typ:186` — `1fr, 1fr, 1fr`
+- `presentation/defense.typ:206` — `1fr, 1fr, 1fr`
 
 ## Interpretation and disposition
 
@@ -488,72 +488,70 @@ The following inventory records every numeric token on each non-comment source l
 | `presentation/defense.typ` | 12 | `0.45pt` | Named layout/design token | Member of a named multi-line design-token tuple; purpose is visible at the enclosing definition. | `footer: 0.45pt,` |
 | `presentation/defense.typ` | 23 | `000000` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `fill: rgb("#000000"),` |
 | `presentation/defense.typ` | 31 | `858585` | Named layout/design token | Member of a named multi-line design-token tuple; purpose is visible at the enclosing definition. | `muted: rgb("#858585"),` |
-| `presentation/defense.typ` | 51 | `0pt` | Named layout/design token | Member of a named multi-line design-token tuple; purpose is visible at the enclosing definition. | `zero: 0pt,` |
-| `presentation/defense.typ` | 52 | `13pt` | Named layout/design token | Member of a named multi-line design-token tuple; purpose is visible at the enclosing definition. | `standard: 13pt,` |
-| `presentation/defense.typ` | 53 | `13pt` | Named layout/design token | Member of a named multi-line design-token tuple; purpose is visible at the enclosing definition. | `columns: 13pt,` |
-| `presentation/defense.typ` | 54 | `13pt` | Named layout/design token | Member of a named multi-line design-token tuple; purpose is visible at the enclosing definition. | `flow: 13pt,` |
-| `presentation/defense.typ` | 55 | `13pt` | Named layout/design token | Member of a named multi-line design-token tuple; purpose is visible at the enclosing definition. | `flow-arrow-track: 13pt,` |
-| `presentation/defense.typ` | 56 | `13pt` | Named layout/design token | Member of a named multi-line design-token tuple; purpose is visible at the enclosing definition. | `rule-gap: 13pt,` |
-| `presentation/defense.typ` | 57 | `39pt` | Named layout/design token | Member of a named multi-line design-token tuple; purpose is visible at the enclosing definition. | `flow-turn-row-height: 39pt,` |
-| `presentation/defense.typ` | 61 | `100%` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let centered-object(content, size) = semantic-text-object(block(width: 100%)[` |
-| `presentation/defense.typ` | 66 | `100%` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let equation-object(content, size, weight: "regular") = semantic-object(block(width: 100%)[` |
-| `presentation/defense.typ` | 75 | `100%` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let kicker(value) = semantic-text-object(block(width: 100%)[` |
-| `presentation/defense.typ` | 79 | `100%` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let slide-title(value) = semantic-text-object(block(width: 100%)[` |
-| `presentation/defense.typ` | 83 | `100%` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let hero-line(value) = semantic-text-object(block(width: 100%)[` |
-| `presentation/defense.typ` | 88 | `100%` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let card-title(value) = semantic-text-object(block(width: 100%)[` |
-| `presentation/defense.typ` | 98 | `100%` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `block(width: 100%)[` |
-| `presentation/defense.typ` | 108 | `100%` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let rule() = line(length: 100%, stroke: rule-strokes.primary + muted)` |
-| `presentation/defense.typ` | 111 | `100%` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let footer-rule() = rule-object(align(center + horizon)[#line(length: 100%, stroke: rule-strokes.footer + muted)], rule-strokes.footer, spacing.rule-` |
-| `presentation/defense.typ` | 115 | `1fr` | Permitted fractional track | Explicitly retained under owner direction; allocation is recorded, not refactored. | `columns: (1fr, auto),` |
-| `presentation/defense.typ` | 118 | `1, 10, 12` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `[#align(right)[#text(size: type-scale.metadata, fill: muted)[PROJECT STUDY 1  ·  10-MINUTE PROPOSAL DEFENSE  ·  #n / 12]]],` |
-| `presentation/defense.typ` | 127 | `100%` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `width: 100%,` |
-| `presentation/defense.typ` | 128 | `100%` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `height: 100%,` |
-| `presentation/defense.typ` | 131 | `1fr` | Permitted fractional track | Explicitly retained under owner direction; allocation is recorded, not refactored. | `columns: 1fr,` |
-| `presentation/defense.typ` | 132 | `1fr` | Permitted fractional track | Explicitly retained under owner direction; allocation is recorded, not refactored. | `rows: (auto, 1fr, auto),` |
-| `presentation/defense.typ` | 139 | `100%` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `width: 100%,` |
-| `presentation/defense.typ` | 140 | `100%` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `height: 100%,` |
-| `presentation/defense.typ` | 143 | `1fr` | Permitted fractional track | Explicitly retained under owner direction; allocation is recorded, not refactored. | `columns: 1fr,` |
-| `presentation/defense.typ` | 144 | `1fr` | Permitted fractional track | Explicitly retained under owner direction; allocation is recorded, not refactored. | `rows: (1fr, auto),` |
-| `presentation/defense.typ` | 158 | `1fr, 1fr` | Permitted fractional track | Explicitly retained under owner direction; allocation is recorded, not refactored. | `#let two-col(left, right, columns: (1fr, 1fr), top-size: type-scale.kicker, bottom-size: type-scale.body) = semantic-grid(` |
-| `presentation/defense.typ` | 170 | `1.05fr, 0.95fr` | Permitted fractional track | Explicitly retained under owner direction; allocation is recorded, not refactored. | `columns: (1.05fr, 0.95fr),` |
-| `presentation/defense.typ` | 180 | `1fr, 1fr, 1fr` | Permitted fractional track | Explicitly retained under owner direction; allocation is recorded, not refactored. | `columns: (1fr, 1fr, 1fr),` |
-| `presentation/defense.typ` | 195 | `1fr, 1fr, 1fr` | Permitted fractional track | Explicitly retained under owner direction; allocation is recorded, not refactored. | `columns: (1fr, spacing.flow-arrow-track, 1fr, spacing.flow-arrow-track, 1fr),` |
-| `presentation/defense.typ` | 209 | `100%` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `width: 100%,` |
-| `presentation/defense.typ` | 215 | `1fr, 1fr, 1fr` | Permitted fractional track | Explicitly retained under owner direction; allocation is recorded, not refactored. | `columns: (1fr, spacing.flow-arrow-track, 1fr, spacing.flow-arrow-track, 1fr),` |
-| `presentation/defense.typ` | 229 | `1, 9, 2026` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `#kicker("PROJECT STUDY 1  ·  9 DECEMBER 2026")` |
-| `presentation/defense.typ` | 241 | `01` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `], "01", "IMAN")` |
-| `presentation/defense.typ` | 245 | `01` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `#slide("01  /  PROBLEM & ENGINEERING RATIONALE", "The fuel condition affects the whole conversion chain.", [` |
-| `presentation/defense.typ` | 260 | `02` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `], "02", "IMAN")` |
-| `presentation/defense.typ` | 264 | `02` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `#slide("02  /  OBJECTIVES & BOUNDARIES", "A focused question, not a broad fuel comparison.", [` |
-| `presentation/defense.typ` | 271 | `1` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `#body("1. Characterize one traceable WCO batch.\n2. Compare shaft-power-versus-load maps at three feasible atomizer-inlet temperatures.\n3. Evaluate s` |
-| `presentation/defense.typ` | 287 | `03` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `], "03", "IMAN")` |
-| `presentation/defense.typ` | 291 | `03` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `#slide("03  /  LITERATURE SYNTHESIS", "The building blocks already exist in prior research.", [` |
-| `presentation/defense.typ` | 306 | `04` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `], "04", "NEIL")` |
-| `presentation/defense.typ` | 310 | `04` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `#slide("04  /  THEORETICAL & CONCEPTUAL LOGIC", "Trace the effect from fuel temperature to shaft output.", [` |
-| `presentation/defense.typ` | 328 | `05` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `], "05", "NEIL")` |
-| `presentation/defense.typ` | 332 | `05` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `#slide("05  /  BOUNDED RESEARCH GAP", "The contribution is the controlled measurement.", [` |
-| `presentation/defense.typ` | 357 | `06` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `], "06", "NEIL")` |
-| `presentation/defense.typ` | 361 | `06` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `#slide("06  /  PROPOSED SYSTEM", "The proposed prototype follows this process boundary.", [` |
-| `presentation/defense.typ` | 364 | `1` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `#centered-object(text(size: type-scale.supporting, fill: palette.faint)[Manuscript Figure 1 · proposed design representation · not fabricated or as-bu` |
-| `presentation/defense.typ` | 365 | `07` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `], "07", "ERNEST")` |
-| `presentation/defense.typ` | 369 | `07` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `#slide("07  /  ENGINEERING BASIS", "Each stage has to match the next stage.", [` |
-| `presentation/defense.typ` | 384 | `08` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `], "08", "ERNEST")` |
-| `presentation/defense.typ` | 388 | `08` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `#slide("08  /  DIRECT OUTPUT MEASUREMENT", "Measure torque and speed at the shaft.", [` |
-| `presentation/defense.typ` | 390 | `2, 60` | Formula, physical, statistical, or regulatory constant | Part of a stated calculation, unit conversion, uncertainty rule, or cited regulatory threshold; retain with its stated basis. | `#equation-object($omega = (2 pi N) / 60$, type-scale.supporting)` |
-| `presentation/defense.typ` | 405 | `09` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `], "09", "ERNEST")` |
-| `presentation/defense.typ` | 409 | `09` | Formula, physical, statistical, or regulatory constant | Part of a stated calculation, unit conversion, uncertainty rule, or cited regulatory threshold; retain with its stated basis. | `#slide("09  /  EXPERIMENTAL DESIGN", "Change one factor. Keep the comparison fair.", [` |
-| `presentation/defense.typ` | 444 | `10` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `], "10", "MALGAPO")` |
-| `presentation/defense.typ` | 448 | `10` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `#slide("10  /  TEST SEQUENCE & DATA QUALITY", "A valid comparison depends on valid measurements.", [` |
-| `presentation/defense.typ` | 453 | `1` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `#body("1. Characterize and prepare one batch.\n2. Validate the fuel circuit without ignition.\n3. Establish the approved treatment temperature.\n4. Op` |
-| `presentation/defense.typ` | 463 | `11` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `], "11", "MALGAPO")` |
-| `presentation/defense.typ` | 467 | `11` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `#slide("11  /  PERFORMANCE EVALUATION", "Count every input once. Compare synchronized output.", [` |
-| `presentation/defense.typ` | 468 | `100%` | Formula, physical, statistical, or regulatory constant | Part of a stated calculation, unit conversion, uncertainty rule, or cited regulatory threshold; retain with its stated basis. | `#equation-object($eta_"sys" = P_b / dot(E)_"in" times 100%$, type-scale.title, weight: "bold")` |
-| `presentation/defense.typ` | 491 | `12` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `], "12", "MALGAPO")` |
+| `presentation/defense.typ` | 51 | `13pt` | Named layout/design token | Member of a named multi-line design-token tuple; purpose is visible at the enclosing definition. | `standard: 13pt,` |
+| `presentation/defense.typ` | 52 | `13pt` | Named layout/design token | Member of a named multi-line design-token tuple; purpose is visible at the enclosing definition. | `columns: 13pt,` |
+| `presentation/defense.typ` | 53 | `13pt` | Named layout/design token | Member of a named multi-line design-token tuple; purpose is visible at the enclosing definition. | `flow: 13pt,` |
+| `presentation/defense.typ` | 54 | `13pt` | Named layout/design token | Member of a named multi-line design-token tuple; purpose is visible at the enclosing definition. | `flow-arrow-track: 13pt,` |
+| `presentation/defense.typ` | 55 | `13pt` | Named layout/design token | Member of a named multi-line design-token tuple; purpose is visible at the enclosing definition. | `rule-gap: 13pt,` |
+| `presentation/defense.typ` | 56 | `39pt` | Named layout/design token | Member of a named multi-line design-token tuple; purpose is visible at the enclosing definition. | `flow-turn-row-height: 39pt,` |
+| `presentation/defense.typ` | 59 | `100%` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let centered-object(content, size) = semantic-text-object(block(width: 100%)[` |
+| `presentation/defense.typ` | 63 | `100%` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let equation-object(content, size, weight: "regular") = semantic-object(block(width: 100%)[` |
+| `presentation/defense.typ` | 71 | `100%` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let kicker(value) = semantic-text-object(block(width: 100%)[` |
+| `presentation/defense.typ` | 74 | `100%` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let slide-title(value) = semantic-text-object(block(width: 100%)[` |
+| `presentation/defense.typ` | 77 | `100%` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let hero-line(value) = semantic-text-object(block(width: 100%)[` |
+| `presentation/defense.typ` | 81 | `100%` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let card-title(value) = semantic-text-object(block(width: 100%)[` |
+| `presentation/defense.typ` | 90 | `100%` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `block(width: 100%)[` |
+| `presentation/defense.typ` | 99 | `100%` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let rule() = line(length: 100%, stroke: rule-strokes.primary + muted)` |
+| `presentation/defense.typ` | 102 | `100%` | Named layout/design token | Named design or layout token; purpose is visible at its definition. | `#let footer-rule() = rule-object(align(center + horizon)[#line(length: 100%, stroke: rule-strokes.footer + muted)], rule-strokes.footer, spacing.rule-` |
+| `presentation/defense.typ` | 106 | `1fr` | Permitted fractional track | Explicitly retained under owner direction; allocation is recorded, not refactored. | `columns: (1fr, auto),` |
+| `presentation/defense.typ` | 109 | `1, 10, 12` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `[#align(right)[#text(size: type-scale.metadata, fill: muted)[PROJECT STUDY 1  ·  10-MINUTE PROPOSAL DEFENSE  ·  #n / 12]]],` |
+| `presentation/defense.typ` | 118 | `100%` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `width: 100%,` |
+| `presentation/defense.typ` | 119 | `100%` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `height: 100%,` |
+| `presentation/defense.typ` | 122 | `1fr` | Permitted fractional track | Explicitly retained under owner direction; allocation is recorded, not refactored. | `columns: 1fr,` |
+| `presentation/defense.typ` | 123 | `1fr` | Permitted fractional track | Explicitly retained under owner direction; allocation is recorded, not refactored. | `rows: (auto, 1fr, auto),` |
+| `presentation/defense.typ` | 130 | `100%` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `width: 100%,` |
+| `presentation/defense.typ` | 131 | `100%` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `height: 100%,` |
+| `presentation/defense.typ` | 134 | `1fr` | Permitted fractional track | Explicitly retained under owner direction; allocation is recorded, not refactored. | `columns: 1fr,` |
+| `presentation/defense.typ` | 135 | `1fr` | Permitted fractional track | Explicitly retained under owner direction; allocation is recorded, not refactored. | `rows: (1fr, auto),` |
+| `presentation/defense.typ` | 149 | `1fr, 1fr` | Permitted fractional track | Explicitly retained under owner direction; allocation is recorded, not refactored. | `#let two-col(left, right, columns: (1fr, 1fr), top-size: type-scale.kicker, bottom-size: type-scale.body) = semantic-grid(` |
+| `presentation/defense.typ` | 161 | `1.05fr, 0.95fr` | Permitted fractional track | Explicitly retained under owner direction; allocation is recorded, not refactored. | `columns: (1.05fr, 0.95fr),` |
+| `presentation/defense.typ` | 171 | `1fr, 1fr, 1fr` | Permitted fractional track | Explicitly retained under owner direction; allocation is recorded, not refactored. | `columns: (1fr, 1fr, 1fr),` |
+| `presentation/defense.typ` | 186 | `1fr, 1fr, 1fr` | Permitted fractional track | Explicitly retained under owner direction; allocation is recorded, not refactored. | `columns: (1fr, spacing.flow-arrow-track, 1fr, spacing.flow-arrow-track, 1fr),` |
+| `presentation/defense.typ` | 200 | `100%` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `width: 100%,` |
+| `presentation/defense.typ` | 206 | `1fr, 1fr, 1fr` | Permitted fractional track | Explicitly retained under owner direction; allocation is recorded, not refactored. | `columns: (1fr, spacing.flow-arrow-track, 1fr, spacing.flow-arrow-track, 1fr),` |
+| `presentation/defense.typ` | 220 | `1, 9, 2026` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `#kicker("PROJECT STUDY 1  ·  9 DECEMBER 2026")` |
+| `presentation/defense.typ` | 232 | `01` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `], "01", "IMAN")` |
+| `presentation/defense.typ` | 236 | `01` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `#slide("01  /  PROBLEM & ENGINEERING RATIONALE", "The fuel condition affects the whole conversion chain.", [` |
+| `presentation/defense.typ` | 251 | `02` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `], "02", "IMAN")` |
+| `presentation/defense.typ` | 255 | `02` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `#slide("02  /  OBJECTIVES & BOUNDARIES", "A focused question, not a broad fuel comparison.", [` |
+| `presentation/defense.typ` | 262 | `1` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `#body("1. Characterize one traceable WCO batch.\n2. Compare shaft-power-versus-load maps at three feasible atomizer-inlet temperatures.\n3. Evaluate s` |
+| `presentation/defense.typ` | 278 | `03` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `], "03", "IMAN")` |
+| `presentation/defense.typ` | 282 | `03` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `#slide("03  /  LITERATURE SYNTHESIS", "The building blocks already exist in prior research.", [` |
+| `presentation/defense.typ` | 297 | `04` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `], "04", "NEIL")` |
+| `presentation/defense.typ` | 301 | `04` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `#slide("04  /  THEORETICAL & CONCEPTUAL LOGIC", "Trace the effect from fuel temperature to shaft output.", [` |
+| `presentation/defense.typ` | 319 | `05` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `], "05", "NEIL")` |
+| `presentation/defense.typ` | 323 | `05` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `#slide("05  /  BOUNDED RESEARCH GAP", "The contribution is the controlled measurement.", [` |
+| `presentation/defense.typ` | 348 | `06` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `], "06", "NEIL")` |
+| `presentation/defense.typ` | 352 | `06` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `#slide("06  /  PROPOSED SYSTEM", "The proposed prototype follows this process boundary.", [` |
+| `presentation/defense.typ` | 355 | `1` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `#centered-object(text(size: type-scale.supporting, fill: palette.faint)[Manuscript Figure 1 · proposed design representation · not fabricated or as-bu` |
+| `presentation/defense.typ` | 356 | `07` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `], "07", "ERNEST")` |
+| `presentation/defense.typ` | 360 | `07` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `#slide("07  /  ENGINEERING BASIS", "Each stage has to match the next stage.", [` |
+| `presentation/defense.typ` | 375 | `08` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `], "08", "ERNEST")` |
+| `presentation/defense.typ` | 379 | `08` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `#slide("08  /  DIRECT OUTPUT MEASUREMENT", "Measure torque and speed at the shaft.", [` |
+| `presentation/defense.typ` | 381 | `2, 60` | Formula, physical, statistical, or regulatory constant | Part of a stated calculation, unit conversion, uncertainty rule, or cited regulatory threshold; retain with its stated basis. | `#equation-object($omega = (2 pi N) / 60$, type-scale.supporting)` |
+| `presentation/defense.typ` | 396 | `09` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `], "09", "ERNEST")` |
+| `presentation/defense.typ` | 400 | `09` | Formula, physical, statistical, or regulatory constant | Part of a stated calculation, unit conversion, uncertainty rule, or cited regulatory threshold; retain with its stated basis. | `#slide("09  /  EXPERIMENTAL DESIGN", "Change one factor. Keep the comparison fair.", [` |
+| `presentation/defense.typ` | 435 | `10` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `], "10", "MALGAPO")` |
+| `presentation/defense.typ` | 439 | `10` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `#slide("10  /  TEST SEQUENCE & DATA QUALITY", "A valid comparison depends on valid measurements.", [` |
+| `presentation/defense.typ` | 444 | `1` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `#body("1. Characterize and prepare one batch.\n2. Validate the fuel circuit without ignition.\n3. Establish the approved treatment temperature.\n4. Op` |
+| `presentation/defense.typ` | 454 | `11` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `], "11", "MALGAPO")` |
+| `presentation/defense.typ` | 458 | `11` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `#slide("11  /  PERFORMANCE EVALUATION", "Count every input once. Compare synchronized output.", [` |
+| `presentation/defense.typ` | 459 | `100%` | Formula, physical, statistical, or regulatory constant | Part of a stated calculation, unit conversion, uncertainty rule, or cited regulatory threshold; retain with its stated basis. | `#equation-object($eta_"sys" = P_b / dot(E)_"in" times 100%$, type-scale.title, weight: "bold")` |
+| `presentation/defense.typ` | 482 | `12` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `], "12", "MALGAPO")` |
 | `presentation/semantic-layout.typ` | 5 | `55pt, 34pt, 21pt` | Named layout/design token | Member of a named multi-line design-token tuple; purpose is visible at the enclosing definition. | `hero: (size: 55pt, element-gap: 34pt, text-gap: 21pt),` |
 | `presentation/semantic-layout.typ` | 6 | `21pt, 13pt, 8pt` | Named layout/design token | Member of a named multi-line design-token tuple; purpose is visible at the enclosing definition. | `title: (size: 21pt, element-gap: 13pt, text-gap: 8pt),` |
 | `presentation/semantic-layout.typ` | 7 | `13pt, 8pt, 5pt` | Named layout/design token | Member of a named multi-line design-token tuple; purpose is visible at the enclosing definition. | `body: (size: 13pt, element-gap: 8pt, text-gap: 5pt),` |
 | `presentation/semantic-layout.typ` | 8 | `8pt, 5pt, 3pt` | Named layout/design token | Member of a named multi-line design-token tuple; purpose is visible at the enclosing definition. | `metadata: (size: 8pt, element-gap: 5pt, text-gap: 3pt),` |
-| `presentation/semantic-layout.typ` | 22 | `100%` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `width: 100%,` |
-| `presentation/semantic-layout.typ` | 28 | `100%` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `width: 100%,` |
-| `presentation/semantic-layout.typ` | 34 | `100%` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `width: 100%,` |
-| `presentation/semantic-layout.typ` | 42 | `100%` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `width: 100%,` |
+| `presentation/semantic-layout.typ` | 27 | `100%` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `width: 100%,` |
+| `presentation/semantic-layout.typ` | 33 | `100%` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `width: 100%,` |
+| `presentation/semantic-layout.typ` | 41 | `100%` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `width: 100%,` |
