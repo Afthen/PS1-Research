@@ -171,15 +171,16 @@ def check_math_size_matches_connected_text(pdf: Path) -> None:
     )
 
     equations12 = math_lines(pdf, 12)
-    require(len(equations12) == 1, f"slide 12 must contain exactly one math line; found {len(equations12)}")
+    require(len(equations12) == 2, f"slide 12 must contain the numerator and denominator blocks of one efficiency fraction; found {len(equations12)}")
     title12_size = matching_line_size(pdf, 12, "Count every input once. Compare synchronized output.")
+    efficiency_sizes = [size for _, size in equations12]
     require(
-        equations12[0][1] == title12_size,
-        f"efficiency equation size does not match connected title: equation={equations12[0][1]} pt, title={title12_size} pt",
+        max(efficiency_sizes) == title12_size and all(size <= title12_size for size in efficiency_sizes),
+        f"efficiency equation base size does not match connected title or a component exceeds it: components={efficiency_sizes} pt, title={title12_size} pt",
     )
     print(
         "Equation font-size pairing: slide 9 primary/supporting equations match "
-        f"{title_size}/{support_size} pt connected text; slide 12 equation matches {title12_size} pt title."
+        f"{title_size}/{support_size} pt connected text; slide 12 efficiency-fraction components inherit {title12_size} pt title size with Typst script scaling."
     )
 
 
