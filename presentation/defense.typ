@@ -200,27 +200,25 @@
   type-scale.card-title,
   type-scale.supporting,
 )
-#let flow-turn() = {
-  v(previous-fibonacci(type-scale.symbol), weak: true)
-  block(
-    width: 100%,
-    height: spacing.flow-turn-row-height,
-  )[
-    // The row owns its 39 pt layout track; center the symbol without optical offsets.
-    #align(center + horizon)[
-      #grid(
-        columns: (1fr, spacing.flow-arrow-track, 1fr, spacing.flow-arrow-track, 1fr),
-        gutter: spacing.flow,
-        [],
-        [],
-        [],
-        [],
-        align(center + horizon)[#text(size: type-scale.symbol, weight: "bold")[↓]],
-      )
-    ]
+#let flow-turn() = block(
+  above: previous-fibonacci(type-scale.symbol),
+  below: previous-fibonacci(type-scale.symbol),
+  width: 100%,
+  height: spacing.flow-turn-row-height,
+)[
+  // The row owns its 39 pt layout track; center the symbol without optical offsets.
+  #align(center + horizon)[
+    #grid(
+      columns: (1fr, spacing.flow-arrow-track, 1fr, spacing.flow-arrow-track, 1fr),
+      gutter: spacing.flow,
+      [],
+      [],
+      [],
+      [],
+      align(center + horizon)[#text(size: type-scale.symbol, weight: "bold")[↓]],
+    )
   ]
-  v(previous-fibonacci(type-scale.symbol), weak: true)
-}
+]
 
 // 01 — 0:15 — IMAN
 #title-slide([
