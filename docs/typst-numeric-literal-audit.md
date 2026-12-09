@@ -8,12 +8,12 @@
 
 | Category | Numeric occurrences |
 |---|---:|
-| Structural or inline layout value | 130 |
+| Structural or inline layout value | 132 |
 | Semantic/research content | 463 |
 | Permitted fractional track | 76 |
 | Formula, physical, statistical, or regulatory constant | 158 |
 | Named layout/design token | 174 |
-| **Total** | **1001** |
+| **Total** | **1003** |
 
 ## Permitted fractional-track values
 
@@ -504,10 +504,12 @@ The following inventory records every numeric token on each non-comment source l
 | `presentation/defense.typ` | 117 | `100%` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `height: 100%,` |
 | `presentation/defense.typ` | 120 | `1fr` | Permitted fractional track | Explicitly retained under owner direction; allocation is recorded, not refactored. | `columns: 1fr,` |
 | `presentation/defense.typ` | 121 | `1fr` | Permitted fractional track | Explicitly retained under owner direction; allocation is recorded, not refactored. | `rows: (auto, 1fr, auto),` |
+| `presentation/defense.typ` | 123 | `100%` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `align(horizon)[#block(width: 100%)[#content]],` |
 | `presentation/defense.typ` | 128 | `100%` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `width: 100%,` |
 | `presentation/defense.typ` | 129 | `100%` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `height: 100%,` |
 | `presentation/defense.typ` | 132 | `1fr` | Permitted fractional track | Explicitly retained under owner direction; allocation is recorded, not refactored. | `columns: 1fr,` |
 | `presentation/defense.typ` | 133 | `1fr` | Permitted fractional track | Explicitly retained under owner direction; allocation is recorded, not refactored. | `rows: (1fr, auto),` |
+| `presentation/defense.typ` | 134 | `100%` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `align(center + horizon)[#block(width: 100%)[#content]],` |
 | `presentation/defense.typ` | 147 | `1fr, 1fr` | Permitted fractional track | Explicitly retained under owner direction; allocation is recorded, not refactored. | `#let two-col(left, right, columns: (1fr, 1fr), top-size: type-scale.kicker, bottom-size: type-scale.body) = semantic-grid(` |
 | `presentation/defense.typ` | 159 | `1.05fr, 0.95fr` | Permitted fractional track | Explicitly retained under owner direction; allocation is recorded, not refactored. | `columns: (1.05fr, 0.95fr),` |
 | `presentation/defense.typ` | 169 | `1fr, 1fr, 1fr` | Permitted fractional track | Explicitly retained under owner direction; allocation is recorded, not refactored. | `columns: (1fr, 1fr, 1fr),` |
