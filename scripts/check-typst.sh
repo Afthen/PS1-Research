@@ -47,7 +47,7 @@ if ! python3 -c 'import fitz' >/dev/null 2>&1; then
 fi
 # The deck checker validates Typst-native layout-spacing assertions and PDF point-size roles.
 # Shared Fibonacci roles define 55/21/13/8 pt type sizes, one-step element gaps, and two-step text gaps.
-# Semantic text, containers, connectors, and rules use Typst block above/below margins with max-collapse.
+# Text-to-text gaps use Typst par.spacing (max-collapse); element/rule gaps use block above/below margins.
 # Divider/footer rules are stroke-aware; the footer uses a 13 pt upper and 5 pt lower layout clearance.
 # The fixture checks equal/unequal block margins, 21 pt hero spacing, mixed text-role collapse, and footer/divider strokes.
 # Typst paragraph leading remains native; two-step Fibonacci gaps are applied between semantic blocks.
