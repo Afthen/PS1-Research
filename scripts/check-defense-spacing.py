@@ -163,9 +163,11 @@ def check_math_size_matches_connected_text(pdf: Path) -> None:
         f"primary equation size does not match connected title: equation={equations9[0][1]} pt, title={title_size} pt",
     )
     supporting_sizes = [size for _, size in equations9[1:]]
+    # Typst correctly scales a fraction denominator in math script style. The
+    # largest component must match the connected text size; no component may exceed it.
     require(
-        all(size == support_size for size in supporting_sizes),
-        f"supporting equation numerator/denominator sizes do not match connected text: equations={supporting_sizes} pt, text={support_size} pt",
+        max(supporting_sizes) == support_size and all(size <= support_size for size in supporting_sizes),
+        f"supporting equation base size does not match connected text or a component exceeds it: components={supporting_sizes} pt, text={support_size} pt",
     )
 
     equations12 = math_lines(pdf, 12)
