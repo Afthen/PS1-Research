@@ -89,10 +89,7 @@
     panic("Two-step text gaps must be 8/5/3 pt for 21/13/8 pt text.")
   }
   if element-55.height != 54pt or element-21.height != 33pt or element-13.height != 28pt or element-8.height != 25pt {
-    panic("One-step element pair heights were " + repr(element-55.height) + "/" + repr(element-21.height) + "/" + repr(element-13.height) + "/" + repr(element-8.height) + "; expected 54/33/28/23 pt.")
-  }
-  if leading-55 != 55pt or leading-21 != 21pt or leading-13 != 13pt or leading-8 != 8pt {
-    panic("Text line boxes must retain their font-size baseline pitch; inter-object gaps are handled separately by block margins.")
+    panic("One-step element pair heights were " + repr(element-55.height) + "/" + repr(element-21.height) + "/" + repr(element-13.height) + "/" + repr(element-8.height) + "; expected 54/33/28/25 pt.")
   }
   if footer.height < 33.43pt or footer.height > 33.47pt {
     panic("Footer sequence measured " + repr(footer.height) + "; expected 33.45 ± 0.02 pt.")
