@@ -8,12 +8,12 @@
 
 | Category | Numeric occurrences |
 |---|---:|
-| Structural or inline layout value | 132 |
+| Structural or inline layout value | 131 |
 | Semantic/research content | 463 |
 | Permitted fractional track | 76 |
 | Formula, physical, statistical, or regulatory constant | 158 |
 | Named layout/design token | 174 |
-| **Total** | **1003** |
+| **Total** | **1002** |
 
 ## Permitted fractional-track values
 
@@ -550,7 +550,6 @@ The following inventory records every numeric token on each non-comment source l
 | `presentation/semantic-layout.typ` | 6 | `21pt, 13pt, 8pt` | Named layout/design token | Member of a named multi-line design-token tuple; purpose is visible at the enclosing definition. | `title: (size: 21pt, element-gap: 13pt, text-gap: 8pt),` |
 | `presentation/semantic-layout.typ` | 7 | `13pt, 8pt, 5pt` | Named layout/design token | Member of a named multi-line design-token tuple; purpose is visible at the enclosing definition. | `body: (size: 13pt, element-gap: 8pt, text-gap: 5pt),` |
 | `presentation/semantic-layout.typ` | 8 | `8pt, 5pt, 3pt` | Named layout/design token | Member of a named multi-line design-token tuple; purpose is visible at the enclosing definition. | `metadata: (size: 8pt, element-gap: 5pt, text-gap: 3pt),` |
-| `presentation/semantic-layout.typ` | 26 | `100%` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `width: 100%,` |
-| `presentation/semantic-layout.typ` | 34 | `100%` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `width: 100%,` |
-| `presentation/semantic-layout.typ` | 40 | `100%` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `width: 100%,` |
-| `presentation/semantic-layout.typ` | 48 | `100%` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `width: 100%,` |
+| `presentation/semantic-layout.typ` | 31 | `100%` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `width: 100%,` |
+| `presentation/semantic-layout.typ` | 37 | `100%` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `width: 100%,` |
+| `presentation/semantic-layout.typ` | 45 | `100%` | Structural or inline layout value | Typst structural index, count, or geometry expression; not a physical spacing or typography measurement. | `width: 100%,` |
