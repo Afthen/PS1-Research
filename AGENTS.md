@@ -72,44 +72,46 @@ These requirements specialize the core rules; the current detailed research deci
 
 ## 7.1 E-12 — Canonical integration work queue
 
-The canonical live work queue is the branch-independent GitHub Issue **[WORK QUEUE] - Canonical E-12 integration slot and candidate register** ([issue #47](https://github.com/Afthen/PS1-Research/issues/47)). It is the sole authority for the repository's active-integration-slot designation and current candidate queue states. Update that issue body in place; do not create a competing queue in a repository file, branch, dashboard, or project-context document. The root `README.md` may link to the queue and candidate `[MASTER PLAN]` roots as a read-only index only. This queue issue is non-owning and is not a parent plan.
+The canonical live work queue is the branch-independent GitHub Issue **[WORK QUEUE] - Canonical integration candidate register** ([issue #47](https://github.com/Afthen/PS1-Research/issues/47)). It is the sole authority for candidate statuses, dependencies, readiness evidence, and the target-branch merge-gate state. Update that issue body in place; do not create a competing queue in a repository file, branch, dashboard, or project-context document. The root `README.md` may link to the queue and candidate `[MASTER PLAN]` roots as a read-only index only. This queue issue is non-owning and is not a parent plan.
 
 ### Candidate registration and required fields
 
 - Every independently mergeable candidate gets exactly one `[MASTER PLAN]` issue before implementation, following M-05. Register that root in the queue before implementation proceeds. The candidate root owns its own four-field scope/invariants/dependencies/exit criteria; the queue does not duplicate its plan.
-- **One active integration slot, not one open candidate:** preserve exactly one global active-integration designation, as required by canonical E-12. Multiple independent focused branches and open PRs may coexist, including multiple non-draft PRs in queued or blocked status, alongside draft PRs. Do not require an unrelated PR to merge or close before another independent PR can become ready for review. Only the single deliberately selected candidate may occupy the active-integration slot and undergo final integration sequencing/merge preparation. Dependencies in a genuine PR stack must still be respected; child PRs do not advance ahead of their parents. Candidate readiness never promotes automatically, and slot selection is not merge approval.
-- Each queue row must identify: Master Plan issue; PR URL/number (or `Not opened yet`); branch and intended target/base; candidate status; exact current branch/PR head SHA (or `Not created yet`); and one concise blocker or next permitted transition. Keep the global slot field separate from the candidate rows.
+- **No artificial candidate cap:** multiple independent PRs may undergo final review, dependency/base validation, exact-head verification, required review, and integration preparation concurrently. Do not designate one active-integration candidate or impose a fixed concurrency number.
+- **Single-agent boundary remains:** M-08 permits exactly one reasoning/execution agent across the connected repository ecosystem. The agent switches between candidates sequentially; deterministic CI, scripts, and ordinary tools may run independently where safe.
+- **Independent progress:** a candidate waiting on owner-controlled evidence, a failed check, or another blocker does not block unrelated candidates. Record the concrete blocker and clearing event; proceed to independent actionable work.
+- Each queue row must identify: Master Plan issue; PR URL/number (or `Not opened yet`); branch and intended target/base; candidate status; dependency links/order; exact current branch/PR head SHA (or `Not created yet`); readiness evidence; and one concise blocker or next permitted transition.
 - Allowed status values:
   - `focused` — implementation is underway on an isolated branch; no PR is being finalized.
-  - `draft` — a draft PR exists and is not in the active integration slot.
-  - `queued` — an open non-draft PR exists but has not been selected for final integration.
+  - `draft` — a draft PR exists and is not yet integration-ready.
+  - `queued` — an open PR awaits a named prerequisite, review, verification, dependency, priority decision, or merge-gate turn.
   - `blocked` — an identified dependency, decision, failed check, or unavailable prerequisite prevents progress; record the specific unblock condition.
-  - `active-integration` — the sole candidate selected for final integration sequencing and merge preparation.
+  - `integration-ready` — dependency graph, target/base, exact head, complete diff, required checks/reviews, and unresolved discussions have been verified; multiple independent candidates may hold this status simultaneously.
+  - `merge-gate-held` — one specific mutation to a target branch is in progress under the serialized target gate.
   - `merged` — terminal status after its PR is merged.
   - `withdrawn` — terminal status after the candidate/PR is closed or abandoned. Preserve its row as provenance.
-- New candidates start as `focused`; this does not select or occupy the integration slot. On PR creation, record its actual URL, base, and head SHA and set `draft` or `queued` according to GitHub's actual PR state. Do not infer status from branch naming.
+- New candidates start as `focused`; this does not select or occupy a slot. On PR creation, record its actual URL, base, and head SHA and set `draft` or `queued` according to GitHub's actual PR state. Do not infer status from branch naming.
 
-### Single-slot designation and transitions
+### Target-branch merge gate
 
-- The queue has exactly one global field: `Active integration candidate: None` or a single linked candidate/PR identifier. `None` is valid and is the default. Exactly one row may have status `active-integration`, and it must match the global field; every other row must be non-active.
-- An open branch/PR becomes `active-integration` only after deliberate selection for the final-integration slot. Before selection, verify its declared dependencies, compare its branch with the then-current target branch, confirm the PR's actual base, inspect the exact current head SHA, and record those facts in the queue. Confirm the slot is empty. Never promote automatically because a PR was opened, checks passed, review began, a branch name looks ready, or it is next in queue order.
-- To select a successor while another candidate is active, first edit the queue to demote/release the current candidate to the status that reflects its actual state and clear the global slot. Re-fetch the queue. Only then revalidate the successor's dependencies/base/head and make a separate queue edit that designates it active. Never overlap two active designations.
-- While a candidate is active, keep its branch, PR base, and exact head SHA current in the queue as the candidate changes. Recheck dependencies/base and exact head before final integration verification or merge preparation. If readiness is lost, release/demote the candidate before another can be selected.
-- Release the slot when the candidate is merged, closed/withdrawn, or explicitly returned to focused/queued/draft/blocked work. Record `merged` or `withdrawn` when terminal; do not erase historical rows. No successor is promoted automatically.
-- Queue designation is not approval to merge, push to the default branch, enable auto-merge, change workflows/rules/settings/permissions, alter standing approvals, or perform external actions. I-10 remains controlling and requires its own direct owner authorization.
+- Maintain one gate state per target branch: `OPEN` or `HELD — PR #N`. This is a serialized mutation lock, not a candidate slot. Multiple independent candidates may be `integration-ready` simultaneously.
+- Before merging, refresh the target and candidate refs, dependency graph/order, complete diff, exact head, required exact-head checks/reviews, and unresolved discussions. Acquire/confirm the target gate and satisfy I-10 approval; perform at most one mutation to that target branch while held.
+- Record the actual result before releasing the gate. After each merge, revalidate every affected candidate against the new target head. Any changed base/head invalidates affected exact-head evidence and requires applicable checks to rerun. For stacked PRs, retarget successors after parent integration and verify their diff excludes already-integrated parent changes.
+- Queue readiness, queue order, and merge-gate position never grant merge approval. I-10 remains controlling for merging, default-branch writes, workflow/rules/settings/permissions changes, and external actions.
+- Use stacks only for genuine technical dependencies. Keep unrelated candidates on independent branches and do not require them to wait for unrelated blockers.
 
 ### Candidate-plan lifecycle and integration history
 
 - Every independently mergeable candidate has exactly one root `[MASTER PLAN]` issue under M-05. Candidate roots have no structural project-wide parent; workstream/task issues may reference them non-owningly.
 - When a candidate is merged or withdrawn, reconcile its exit criteria against the PR/commit/check evidence, then close its Master Plan. Keep the closed issue as archival provenance; do not leave completed candidate plans open or delete them.
-- Issue #47 is both the sole live integration queue and the separate append-only integration-history ledger. The queue's active-slot/current-candidate fields are mutable current state; the history section records material transitions only.
-- **Diff-first, append-second:** before recording a transition, compare actual GitHub state with the latest ledger entry. Append one concise line only when a material state change occurred (candidate/PR creation, active-slot selection/release, merge/withdrawal, material blocker, or significant verification result). Prefer links to the candidate Master Plan, PR, commit, and check; keep details in those records.
+- Issue #47 is both the sole live candidate queue and the separate append-only integration-history ledger. Candidate statuses and target-gate fields are mutable current state; the history section records material transitions only.
+- **Diff-first, append-second:** before recording a transition, compare actual GitHub state with the latest ledger entry. Append one concise line only when a material state change occurred (candidate/PR creation, status/dependency/readiness change, merge-gate acquisition/release, merge/withdrawal, material blocker, or significant verification result). Prefer links to the candidate Master Plan, PR, commit, and check; keep details in those records.
 - No-op checks produce no entry. Do not duplicate an existing transition or rewrite old entries to appear current. Append a correction that points to the superseded entry if a prior line was wrong. Preserve chronology and never silently erase a resolved decision or failed path.
 - Do not mirror this history in README, PROJECT_CONTEXT, lifecycle files, or dashboards. They may link to #47 and summarize stable current state only.
 
 ### Verification and maintenance
 
-Before and after each queue transition, fetch the current queue body, apply a minimal in-place edit, then re-fetch and verify that (1) the global field names zero or one candidate, (2) at most one row is `active-integration`, (3) that row matches the global field, and (4) its branch/base/head and status are consistent with the actual GitHub branch and PR. Check for new owner instructions before final integration or merge activity. Do not change the owner-edited-only Standing Approvals section as part of queue maintenance.
+Before and after each queue transition, fetch the current queue body, apply a minimal in-place edit, then re-fetch and verify candidate identities/statuses/dependencies/exact heads and the target-specific merge-gate state against actual GitHub branches and PRs. Check for new owner instructions before final integration or merge activity. Do not change the owner-edited-only Standing Approvals section as part of queue maintenance.
 
 ## 8. Standing Approvals (Owner-Edited Only)
 
