@@ -10,7 +10,7 @@ This `AGENTS.md` extends the universal rules with research-specific authority, c
 
 Follow canonical E-01 in this exact order before scanning implementation files:
 
-1. Identify and read the relevant candidate's [`[MASTER PLAN]`] issue when the task belongs to an independently mergeable candidate. Read the dashboard [`README.md`](README.md) and inspect the open-issue index for new owner requests, priority items, and replies. Resolve the target issue through its canonical parent links; a repository may have multiple candidate roots. A Master Plan is body-only: never comment on it.
+1. Identify and read the relevant ordinary task issue and its owning PR, if one exists. Read the dashboard [`README.md`](README.md) and inspect the open-issue index for new owner requests, priority items, and replies. Resolve the target issue through its canonical parent/dependency links. Do not create or require a `[MASTER PLAN]` root; historical issues with that title remain ordinary archived records.
 2. Read this [`AGENTS.md`](AGENTS.md).
 3. Read [`CORE_RULES.md`](CORE_RULES.md).
 4. Read the target issue and only the directly implicated files. Read [`PROJECT_CONTEXT.md`](PROJECT_CONTEXT.md) before changing research direction, experimental scope, manuscript claims, apparatus design, or project status. Widen discovery only when the diagnosed dependency requires it.
@@ -31,7 +31,7 @@ Confirm the exact repository, branch, current commit, working tree, and relevant
 - Use the repository's established `[AGENT INBOX]` convention for owner-facing requests and decisions.
 - Keep task discussion and evidence in the relevant task/`[AGENT INBOX]` issue. Update the latest canonical agent-authored reply in place using `<!-- authored-by:assistant | canonical-reply -->`; do not append repetitive progress comments.
 - Every agent-authored issue body, comment, and PR description must begin with `<!-- authored-by:assistant -->`. Verify the marker after writing. Never edit an unmarked owner-authored item.
-- If a `[MASTER PLAN]` issue exists, it is body-only and receives zero comments. Re-fetch its latest body immediately before a minimal structural update. Keep detailed correspondence in a separate task or inbox issue.
+- Follow E-21: one coherent outcome per leaf issue and one owning PR per leaf issue by default. Keep correspondence, decisions, and acceptance updates in the owning issue thread; do not impose a body-only restriction based on a historical title.
 - Check for new inbox/priority issues and new owner replies at boot, between coherent increments, and before finalizing or merging.
 - Before treating an issue or PR as complete/closing it, fetch and read the full issue/PR conversation: top-level comments, inline review comments and replies, review decisions, and timeline events where relevant. Re-check for new comments at task boot, between coherent work increments, immediately before closure, and immediately before merging. A comment is not handled merely because the issue body or canonical agent reply was updated; identify each owner-authored request, resolve it or record its explicit blocker, and update the canonical reply in place. Never close an issue while an owner request remains unaddressed.
 - A blocked decision, failed check/write/sync, required approval, or progress-blocking ambiguity must be surfaced immediately using the short `Blocked:`, `Failed:`, or `Approval needed:` format from `CORE_RULES.md`, with the full record in GitHub.
@@ -72,15 +72,15 @@ These requirements specialize the core rules; the current detailed research deci
 
 ## 7.1 E-12 — Canonical integration work queue
 
-The canonical live work queue is the branch-independent GitHub Issue **[WORK QUEUE] - Canonical integration candidate register** ([issue #47](https://github.com/Afthen/PS1-Research/issues/47)). It is the sole authority for candidate statuses, dependencies, readiness evidence, and the target-branch merge-gate state. Update that issue body in place; do not create a competing queue in a repository file, branch, dashboard, or project-context document. The root `README.md` may link to the queue and candidate `[MASTER PLAN]` roots as a read-only index only. This queue issue is non-owning and is not a parent plan.
+The canonical live work queue is the branch-independent GitHub Issue **[WORK QUEUE] - Canonical integration candidate register** ([issue #47](https://github.com/Afthen/PS1-Research/issues/47)). It is the sole authority for candidate statuses, dependencies, readiness evidence, and the target-branch merge-gate state. Update that issue body in place; do not create a competing queue in a repository file, branch, dashboard, or project-context document. The root `README.md` may link to the queue and owning task issues as a read-only index only. This queue issue is non-owning and is not a parent plan.
 
 ### Candidate registration and required fields
 
-- Every independently mergeable candidate gets exactly one `[MASTER PLAN]` issue before implementation, following M-05. Register that root in the queue before implementation proceeds. The candidate root owns its own four-field scope/invariants/dependencies/exit criteria; the queue does not duplicate its plan.
+- Every implementation candidate has one leaf issue that owns one coherent, independently verifiable outcome and one PR that delivers it by default, following E-21. Register the owning issue and PR in the queue. Use a parent issue only when it genuinely aggregates multiple independently valuable child outcomes; do not create special Master Plan roots or split work by files, tests, or generated artifacts.
 - **No artificial candidate cap:** multiple independent PRs may undergo final review, dependency/base validation, exact-head verification, required review, and integration preparation concurrently. Do not designate one active-integration candidate or impose a fixed concurrency number.
 - **Single-agent boundary remains:** M-08 permits exactly one reasoning/execution agent across the connected repository ecosystem. The agent switches between candidates sequentially; deterministic CI, scripts, and ordinary tools may run independently where safe.
 - **Independent progress:** a candidate waiting on owner-controlled evidence, a failed check, or another blocker does not block unrelated candidates. Record the concrete blocker and clearing event; proceed to independent actionable work.
-- Each queue row must identify: Master Plan issue; PR URL/number (or `Not opened yet`); branch and intended target/base; candidate status; dependency links/order; exact current branch/PR head SHA (or `Not created yet`); readiness evidence; and one concise blocker or next permitted transition.
+- Each queue row must identify: owning leaf issue; PR URL/number (or `Not opened yet`); branch and intended target/base; candidate status; dependency links/order; exact current branch/PR head SHA (or `Not created yet`); readiness evidence; and one concise blocker or next permitted transition.
 - Allowed status values:
   - `focused` — implementation is underway on an isolated branch; no PR is being finalized.
   - `draft` — a draft PR exists and is not yet integration-ready.
@@ -102,10 +102,10 @@ The canonical live work queue is the branch-independent GitHub Issue **[WORK QUE
 
 ### Candidate-plan lifecycle and integration history
 
-- Every independently mergeable candidate has exactly one root `[MASTER PLAN]` issue under M-05. Candidate roots have no structural project-wide parent; workstream/task issues may reference them non-owningly.
-- When a candidate is merged or withdrawn, reconcile its exit criteria against the PR/commit/check evidence, then close its Master Plan. Keep the closed issue as archival provenance; do not leave completed candidate plans open or delete them.
+- Every implementation PR maps to one owning leaf issue by default. Parent issues may aggregate multiple child outcomes only when each child has independent acceptance and verification. Historical `[MASTER PLAN]` issues are retained as ordinary records and are not a template for new work.
+- When a candidate PR is merged or withdrawn, reconcile the owning issue's complete exit criteria against PR/commit/check evidence, then close the leaf issue when its outcome is complete. Close a parent only when all owned child outcomes and parent-level criteria are complete. Preserve closed issues as archival provenance.
 - Issue #47 is both the sole live candidate queue and the separate append-only integration-history ledger. Candidate statuses and target-gate fields are mutable current state; the history section records material transitions only.
-- **Diff-first, append-second:** before recording a transition, compare actual GitHub state with the latest ledger entry. Append one concise line only when a material state change occurred (candidate/PR creation, status/dependency/readiness change, merge-gate acquisition/release, merge/withdrawal, material blocker, or significant verification result). Prefer links to the candidate Master Plan, PR, commit, and check; keep details in those records.
+- **Diff-first, append-second:** before recording a transition, compare actual GitHub state with the latest ledger entry. Append one concise line only when a material state change occurred (candidate/PR creation, status/dependency/readiness change, merge-gate acquisition/release, merge/withdrawal, material blocker, or significant verification result). Prefer links to the owning issue, PR, commit, and check; keep details in those records.
 - No-op checks produce no entry. Do not duplicate an existing transition or rewrite old entries to appear current. Append a correction that points to the superseded entry if a prior line was wrong. Preserve chronology and never silently erase a resolved decision or failed path.
 - Do not mirror this history in README, PROJECT_CONTEXT, lifecycle files, or dashboards. They may link to #47 and summarize stable current state only.
 
